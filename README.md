@@ -2,11 +2,11 @@
 
 **CC0 1.0 Public Domain** — Free forever. Commercial use OK. No attribution required.
 
-A curated, Unity & VRChat-ready 3D props library of **63 verified models across 12 categories**, authored procedurally in Blender 4.5 with Cycles-baked PBR textures, verified real-world metric scale, bottom-center origins, Quest-friendly LOD1s, simplified colliders, and strict independent adversarial 3D quality review (`S0–S2 = 0`).
+A curated, Unity-ready 3D props library of **63 models across 12 categories**, authored procedurally in Blender 4.5 with Cycles-baked PBR textures, real-world metric scale, bottom-center origins, game-ready LOD1s, and simplified colliders.
 
 - **Live Interactive Catalog**: https://nayuengin.github.io/cc0-props/
 - **Release Bulk Packs (ZIP)**: https://github.com/nayuengin/cc0-props/releases/tag/v1.0.0
-- **Unity 2022.3 Verification Record**: [`docs/unity-verification.md`](./docs/unity-verification.md) (**63 / 63 PASSED**)
+- **Unity 2022.3 Import Record**: [`docs/unity-verification.md`](./docs/unity-verification.md) (**63 / 63**)
 - **CC0 Provenance Ledger**: [`ledger/cc0-provenance.json`](./ledger/cc0-provenance.json)
 - **License**: [CC0 1.0 Universal (Public Domain Dedication)](./LICENSE)
 - **Curator**: nayuengin

@@ -134,20 +134,12 @@ function applyI18n(): void {
 
 function renderStats(): void {
   const nonEmptyCats = catalog.categories.filter((c) => c.count > 0).length;
-  const qaPassed = catalog.props.filter(
-    (p) =>
-      p.review.severity_counts.S0 === 0 &&
-      p.review.severity_counts.S1 === 0 &&
-      p.review.severity_counts.S2 === 0
-  ).length;
   const elProps = document.getElementById('statTotalProps');
   const elCats = document.getElementById('statTotalCats');
-  const elQa = document.getElementById('statQaPass');
   const elArch = document.getElementById('heroArchiveCount');
   if (elProps) elProps.textContent = `${catalog.total_props}`;
   if (elCats) elCats.textContent = `${nonEmptyCats}`;
-  if (elQa) elQa.textContent = currentLang === 'ja' ? `${qaPassed} / ${catalog.total_props} 合格` : `${qaPassed} / ${catalog.total_props} PASS`;
-  if (elArch) elArch.textContent = `${catalog.total_props} VERIFIED MODELS · UNITY & VRCHAT`;
+  if (elArch) elArch.textContent = `${catalog.total_props} CC0 MODELS · UNITY & 3D GAMES`;
 }
 
 // ---------------- HERO 3D STAGE ----------------
@@ -193,7 +185,7 @@ async function updateHeroDisplay(reloadModel = true): Promise<void> {
       syncSpinButton(!reduced);
     }
     try {
-      const ok = await heroViewer.loadGlb(`${BASE}assets/props/${prop.id}/${prop.id}.glb`);
+      const ok = await heroViewer.loadGlb(prop.files.glb?.url || `${BASE}assets/props/${prop.id}/${prop.id}.glb`);
       if (ok) fallbackImg?.classList.add('is-hidden');
     } catch {
       fallbackImg?.classList.remove('is-hidden');
@@ -354,8 +346,8 @@ function renderGrid(): void {
   resetBtn.hidden = !hasFilter;
   countEl.textContent =
     currentLang === 'ja'
-      ? `表示中: ${filtered.length} / ${catalog.total_props} 点（全点 CC0 1.0・検査済み）`
-      : `SHOWING ${filtered.length} OF ${catalog.total_props} VERIFIED CC0 PROPS`;
+      ? `表示中: ${filtered.length} / ${catalog.total_props} 点（全点 CC0 1.0）`
+      : `SHOWING ${filtered.length} OF ${catalog.total_props} CC0 PROPS`;
 
   grid.innerHTML = '';
   empty.hidden = filtered.length > 0;
@@ -377,7 +369,7 @@ function renderGrid(): void {
         ${altSrc ? `<img class="img-alt" src="${altSrc}" alt="" aria-hidden="true" loading="lazy" fetchpriority="low" decoding="async" width="480" height="360" />` : ''}
         <div class="card-badges">
           <span class="micro-tag">CC0</span>
-          ${prop.unity_verified ? '<span class="micro-tag is-pass">UNITY OK</span>' : ''}
+          ${prop.formats.includes('unitypackage') ? '<span class="micro-tag">UNITY</span>' : ''}
         </div>
         <div class="card-quick">
           <button type="button" class="quick-btn" data-open="${prop.id}">3D</button>
@@ -512,29 +504,13 @@ function populateDialogMeta(prop: PropItem): void {
       [t('specDims'), `${w.toFixed(3)} × ${d.toFixed(3)} × ${h.toFixed(3)}`],
       [t('specPivot'), 'Bottom (0,0,0) · +Z Fwd'],
       [t('specTex'), `${prop.texture_resolution}px PBR`],
-      [t('specUnity'), prop.unity_verified ? 'VERIFIED PASS' : 'FBX Standard Ready'],
+      [t('specUnity'), prop.formats.includes('unitypackage') ? t('specUnityIncluded') : t('specUnityFbx')],
       [t('specPbr'), prop.pbr_maps.join(', ')],
       [t('specLic'), 'CC0 1.0 Public Domain'],
     ];
     specsEl.innerHTML = rows
       .map(([k, v]) => `<div class="spec-row"><dt>${k}</dt><dd>${v}</dd></div>`)
       .join('');
-  }
-
-  // QA Audit accordion
-  setTxt('dlgQaSummary', t('qaSummaryPassed'));
-  const qaBody = document.getElementById('dlgQaBody');
-  if (qaBody) {
-    qaBody.innerHTML = `
-      <div><strong>${t('qaGateLabel')}:</strong> ${t('qaGatePass')} (R${prop.review.rounds})</div>
-      <div><strong>${t('qaBlindLabel')}:</strong> ${prop.review.blind_identification || '—'}</div>
-      <div><strong>${t('qaSummaryLabel')}:</strong> ${prop.review.summary}</div>
-      <div><strong>${t('qaProvLabel')}:</strong> ${prop.provenance.origin} (${prop.provenance.verified_date})</div>
-      <div>
-        <a href="${BASE}reviews/${prop.id}/review.md" target="_blank" rel="noopener noreferrer">review.md</a> ·
-        <a href="${BASE}reviews/${prop.id}/contact_sheet.webp" target="_blank" rel="noopener noreferrer">QA contact sheet</a>
-      </div>
-    `;
   }
 
   // Tags
@@ -566,7 +542,6 @@ function populateDialogMeta(prop: PropItem): void {
       label: k.toUpperCase(),
       src: `${BASE}assets/props/${prop.id}/previews/${k}.webp`,
     }));
-    imgs.push({ label: 'QA SHEET', src: `${BASE}reviews/${prop.id}/contact_sheet.webp` });
 
     mainImg.src = imgs[0]?.src || '';
     mainImg.alt = propTitle(prop);
@@ -619,7 +594,7 @@ async function openPropDialog(prop: PropItem): Promise<void> {
     dlgViewer = new PropViewer3D(canvas, { autoRotate: false, showGrid: true });
   }
   try {
-    const ok = await dlgViewer.loadGlb(`${BASE}assets/props/${prop.id}/${prop.id}.glb`);
+    const ok = await dlgViewer.loadGlb(prop.files.glb?.url || `${BASE}assets/props/${prop.id}/${prop.id}.glb`);
     if (ok) {
       dlgStill?.classList.add('is-hidden');
       dlgViewer.resize();

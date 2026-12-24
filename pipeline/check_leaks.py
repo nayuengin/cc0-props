@@ -24,6 +24,17 @@ FORBIDDEN_PATTERNS = [
     (re.compile(r"Generated-by:", re.IGNORECASE), "AI attribution"),
 ]
 
+# Forbidden VRChat/platform-specific branding in public deliverables, site, README, scripts, and package docs
+FORBIDDEN_PLATFORM_PATTERNS = [
+    (re.compile(r"vrchat", re.IGNORECASE), "forbidden VRChat wording"),
+    (re.compile(r"\bvrc\b", re.IGNORECASE), "forbidden VRC wording"),
+    (re.compile(r"creator\s*companion", re.IGNORECASE), "forbidden Creator Companion wording"),
+    (re.compile(r"\bliltoon\b", re.IGNORECASE), "forbidden lilToon wording"),
+    (re.compile(r"\bfilamented\b", re.IGNORECASE), "forbidden Filamented wording"),
+    (re.compile(r"ワールド"), "forbidden VRChat-world wording"),
+]
+PLATFORM_CHECK_PREFIXES = ("site/", "README.md", "assets/props/", "scripts/props/", "pipeline/build_prop.py", "pipeline/prompts.py")
+
 TEXT_EXTS = {
     ".py", ".md", ".txt", ".json", ".js", ".mjs", ".ts", ".tsx", ".jsx",
     ".css", ".html", ".yml", ".yaml", ".toml", ".sh", ".cs", ".svg", ".astro",
@@ -61,10 +72,21 @@ def main() -> int:
         except OSError:
             continue
         rel = path.relative_to(ROOT).as_posix()
+        check_platform = (
+            rel in PLATFORM_CHECK_PREFIXES
+            or any(rel.startswith(pfx) for pfx in PLATFORM_CHECK_PREFIXES if pfx.endswith("/"))
+        ) and not rel.startswith("site/src/data/catalog.json")
+        check_site_pass = rel in ("site/index.html", "site/src/i18n.ts", "site/src/main.ts")
         for lineno, line in enumerate(text.splitlines(), 1):
             for pat, reason in FORBIDDEN_PATTERNS:
                 if pat.search(line):
                     hits.append(f"{rel}:{lineno}: [{reason}] {line.strip()[:120]}")
+            if check_platform:
+                for pat, reason in FORBIDDEN_PLATFORM_PATTERNS:
+                    if pat.search(line):
+                        hits.append(f"{rel}:{lineno}: [{reason}] {line.strip()[:120]}")
+            if check_site_pass and "合格" in line:
+                hits.append(f"{rel}:{lineno}: [forbidden visible 合格 label on site] {line.strip()[:120]}")
     if hits:
         print("LEAK CHECK FAILED:", file=sys.stderr)
         for h in hits:

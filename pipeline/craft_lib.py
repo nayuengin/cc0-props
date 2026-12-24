@@ -867,7 +867,7 @@ def generate_lod1(
     target_ratio: float = 0.55,
     col: bpy.types.Collection | None = None,
 ) -> list[bpy.types.Object]:
-    """Create joint-safe, UV-seam-preserving LOD1 duplicates for Quest / distant viewing.
+    """Create joint-safe, UV-seam-preserving LOD1 duplicates for mobile / distant viewing.
 
     1) Drops tiny secondary fasteners/screws (< 32mm max dim and < 0.3% total volume) that are invisible at LOD1 distance.
     2) Applies Planar decimation (<= 8 deg, preserving UV/Material/Sharp borders) first so joints and silhouettes never pull apart.

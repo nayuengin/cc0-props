@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
-"""Atomic cross-process PC-wide Blender/Angelo launcher guard (max 2 total PC-wide including children).
+"""Atomic cross-process fail-closed PC-wide Blender/Angelo launcher guard (max 2 total PC-wide including children).
 
 Holds an exclusive cross-process file lock BEFORE spawning blender.exe so concurrent drychecks
-and builds can never race past the PC-wide check simultaneously (zero TOCTOU).
+and builds can never race past the PC-wide check simultaneously (zero TOCTOU), and refuses to
+launch if live process count cannot be verified.
 
 Usage:
   python pipeline/run_blender_guarded.py --slots 1 -- --python pipeline/drycheck_prop.py -- --script ...
@@ -21,7 +22,7 @@ REPO_ROOT = Path(__file__).resolve().parent.parent
 if str(REPO_ROOT) not in sys.path:
     sys.path.insert(0, str(REPO_ROOT))
 
-from pipeline.gpu_lock import LOCK_DIR, count_pc_blender_angelo
+from pipeline.gpu_lock import LOCK_DIR, ProcessCountError, wait_for_pc_blender_slots
 
 BLENDER_EXE = r"C:\Program Files\Blender Foundation\Blender 4.5\blender.exe"
 
@@ -39,6 +40,7 @@ def main() -> int:
     ap.add_argument("--slots", type=int, default=1, help="Blender slots needed (1 for drycheck, 2 for build_prop+reimport)")
     ap.add_argument("--max-pc-total", type=int, default=2, help="PC-wide cap on blender.exe + angelo.exe")
     ap.add_argument("--timeout", type=int, default=2400)
+    ap.add_argument("--max-probe-failures", type=int, default=20)
     args = ap.parse_args(own_argv)
 
     LOCK_DIR.mkdir(parents=True, exist_ok=True)
@@ -55,12 +57,18 @@ def main() -> int:
             except OSError:
                 time.sleep(1.0)
 
-        # 2. Re-check live PC-wide blender.exe + angelo.exe count immediately before launch
-        while True:
-            running = count_pc_blender_angelo(exclude_pid=None)
-            if running + args.slots <= args.max_pc_total:
-                break
-            time.sleep(3.0)
+        # 2. Fail-closed PC-wide blender.exe + angelo.exe verification immediately before launch
+        try:
+            wait_for_pc_blender_slots(
+                slots_needed=args.slots,
+                max_pc_total=args.max_pc_total,
+                exclude_self=False,
+                poll_sec=3.0,
+                max_consecutive_failures=args.max_probe_failures,
+            )
+        except ProcessCountError as exc:
+            print(f"[run_blender_guarded] REFUSED LAUNCH: {exc}", file=sys.stderr, flush=True)
+            return 2
 
         cmd = [BLENDER_EXE, "--background", "--factory-startup", "--python-exit-code", "1", *blender_args]
         proc = subprocess.Popen(cmd)

@@ -91,6 +91,7 @@ def main() -> int:
     ap.add_argument("--release-zips-dir", default="", help="Directory to write release ZIP assets (e.g. dist-zips)")
     ap.add_argument("--zips-only", action="store_true", help="Only build release ZIP assets into --release-zips-dir (skip site/public staging)")
     ap.add_argument("--offload-direct-binaries", action="store_true", help="Point direct .fbx/.unitypackage links to raw GitHub when Pages approaches 1 GB")
+    ap.add_argument("--offload-glb", action="store_true", help="Point .glb viewer/download links to CORS-enabled raw.githubusercontent.com for 100+ prop libraries")
     args = ap.parse_args()
 
     if not CATALOG_JSON.is_file():
@@ -99,6 +100,7 @@ def main() -> int:
 
     release_tag = args.release_tag.strip()
     offload_direct = args.offload_direct_binaries
+    offload_glb = args.offload_glb
     repo_slug = DEFAULT_REPO_SLUG
     if args.use_release_config and RELEASE_CONFIG.is_file():
         cfg = json.loads(RELEASE_CONFIG.read_text(encoding="utf-8"))
@@ -106,6 +108,8 @@ def main() -> int:
             release_tag = str(cfg.get("release_tag", "")).strip()
         if not offload_direct:
             offload_direct = bool(cfg.get("offload_direct_binaries", False))
+        if not offload_glb:
+            offload_glb = bool(cfg.get("offload_glb", False))
         repo_slug = str(cfg.get("repo_slug", DEFAULT_REPO_SLUG)).strip() or DEFAULT_REPO_SLUG
 
     release_base = f"https://github.com/{repo_slug}/releases/download/{release_tag}" if release_tag else ""
@@ -145,10 +149,15 @@ def main() -> int:
             for wp in (src_dir / "previews").glob("*.webp"):
                 shutil.copy2(wp, dst_prop / "previews" / wp.name)
 
-            # Stage GLB for fast same-origin Three.js 3D viewer & direct GLB download
+            # Stage GLB locally or point to CORS-enabled raw.githubusercontent.com for 100+ prop scale
             glb_src = src_dir / f"{pid}.glb"
             if glb_src.is_file():
-                shutil.copy2(glb_src, dst_prop / glb_src.name)
+                if offload_glb and "glb" in prop.get("files", {}):
+                    prop["files"]["glb"]["url"] = f"{raw_base}/assets/props/{pid}/{glb_src.name}"
+                else:
+                    shutil.copy2(glb_src, dst_prop / glb_src.name)
+                    if "glb" in prop.get("files", {}):
+                        prop["files"]["glb"].pop("url", None)
 
             # Stage FBX & unitypackage unless offloaded to raw GitHub
             for key, direct_name in (("fbx", f"{pid}.fbx"), ("unitypackage", f"{pid}.unitypackage")):

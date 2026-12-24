@@ -7,10 +7,10 @@
 - **Origin / Pivot**: Bottom-center (0, 0, 0) — drop directly onto floors/tables
 - **Scale & Axis**: 1.0 meter scale, Unity Y-up, +Z forward
 
-## Unity / VRChat Quick Setup
+## Unity Quick Setup
 
 ### Option A: Ready-to-Use UnityPackage (Recommended)
-1. Drag `retro-crt-monitor.unitypackage` into your Unity 2022.3 / VRChat World project.
+1. Drag `retro-crt-monitor.unitypackage` into your Unity 2022.3+ project.
 2. Drag the Prefab from `Assets/CC0Props/electronics/retro-crt-monitor/` directly into your scene.
    - Standard PBR Material, Normal Map, MetallicSmoothness, AO, Collider, and LODGroup are pre-configured.
 
@@ -22,7 +22,7 @@
    - `metallic_smoothness.png`: sRGB **OFF** (RGB = Metallic, Alpha = Smoothness)
    - `ao.png`: sRGB **OFF**
    - `emission.png`: sRGB ON
-3. Create a **Standard** (or **lilToon / Filamented**) material:
+3. Create a **Standard** (or **URP / HDRP / custom PBR**) material:
    - Albedo -> `albedo.png`
    - Metallic -> `metallic_smoothness.png` (Smoothness Source: Metallic Alpha, Smoothness = 1.0)
    - Normal Map -> `normal.png`

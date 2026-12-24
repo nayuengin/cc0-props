@@ -11,7 +11,7 @@ BLENDER_EXE = r"C:\Program Files\Blender Foundation\Blender 4.5\blender.exe"
 
 def make_producer_prompt(props: list[dict[str, Any]], round_num: int = 1) -> str:
     props_json = json.dumps(props, indent=2, ensure_ascii=False)
-    return f"""You are a Senior 3D Technical Artist & Procedural Blender 4.5 Author working on the **CC0 Props Library** (public domain CC0 1.0, Unity 2022.3 & VRChat ready).
+    return f"""You are a Senior 3D Technical Artist & Procedural Blender 4.5 Author working on the **CC0 Props Library** (public domain CC0 1.0, Unity 2022.3 & 3D game/engine ready).
 
 ## Your Assigned Batch (STOP CONDITION: Finish ONLY these {len(props)} props)
 ```json
@@ -30,7 +30,7 @@ def make_producer_prompt(props: list[dict[str, Any]], round_num: int = 1) -> str
    - **Materials & weathering**: Combine 2–4 distinct physically readable materials (e.g., wood + brass hardware + fabric/leather, ceramic glaze + unglazed foot ring, brushed steel + rubber feet + enamel). Keep clean items (tableware, food, white linens, ceramic plates) CLEAN — no mechanical grime on food or dishes!
    - **Food**: Follow real culinary construction (layers, crust/crumb contrast, natural irregularity, clean plate/tray presentation — must look genuinely appetizing!).
    - **Silhouette & Proportions**: Must be immediately recognizable from silhouette alone across Front, Back, Side, Top, and 3/4 views.
-   - **Curved silhouettes & close-up texel sharpness**: Prominent curves (handles, rims, arches, backrests, vessel shoulders) MUST keep bend angles `≤ 12°` per segment (never visibly faceted!). Prefer `tex_res: 1024` for any prop with fine wood grain, speckles, crazing, weave, or close-up detail so VRChat hand-held inspection stays razor-sharp!
+   - **Curved silhouettes & close-up texel sharpness**: Prominent curves (handles, rims, arches, backrests, vessel shoulders) MUST keep bend angles `≤ 12°` per segment (never visibly faceted!). Prefer `tex_res: 1024` for any prop with fine wood grain, speckles, crazing, weave, or close-up detail so hand-held close-up inspection stays razor-sharp!
    - **Front direction**: Front of prop faces `-Y` in Blender (which exports to `+Z` forward in Unity).
    - **Triangle budgets**: Respect `budget_tier` (`small`: 200–2000 tris, `medium`: 1000–5000 tris, `furniture`: 1500–8000 tris, `large`: 3000–15000 tris). Aim for rich smooth silhouettes (not blockout, not wasteful over-subdivision).
 3. **Required Script Contract (`scripts/props/<category>/<id>.py`)**:
@@ -89,7 +89,7 @@ def make_author_batch_prompt(props: list[dict[str, Any]]) -> str:
     Full Cycles PBR baking, rendering, and independent adversarial visual review run immediately in the GPU/Reviewer stage.
     """
     props_json = json.dumps(props, indent=2, ensure_ascii=False)
-    return f"""You are a Senior 3D Technical Artist & Procedural Blender 4.5 Author working on the **CC0 Props Library** (public domain CC0 1.0, Unity 2022.3 & VRChat ready).
+    return f"""You are a Senior 3D Technical Artist & Procedural Blender 4.5 Author working on the **CC0 Props Library** (public domain CC0 1.0, Unity 2022.3 & 3D game/engine ready).
 
 ## Your Assigned Mini-Batch (STOP CONDITION: Author and dry-check ONLY these {len(props)} props)
 ```json
@@ -100,7 +100,7 @@ def make_author_batch_prompt(props: list[dict[str, Any]]) -> str:
 1. **100% Original CC0 Procedural Authoring**:
    - Write ONE deterministic Python script per prop at `scripts/props/<category>/<id>.py`.
    - Use ONLY original procedural geometry (`pipeline.craft_lib` + `bmesh`/`bpy`) and procedural Cycles-baked PBR shaders (`pipeline.pbr_materials`). ZERO external textures, ZERO third-party meshes, ZERO trademarks/IP logos.
-   - NEVER write PC hostnames, personal usernames/paths, external handles, or AI attribution into any file.
+   - NEVER write PC hostnames, personal usernames/paths, external brand handles, social-VR platform/world or custom-shader brand terms, or AI attribution into any file, tag, or description. Keep all descriptions & tags strictly general-purpose Unity & 3D game/scene oriented!
    - NEVER call `agy`, `codex`, `claude`, `grok`, or `yomiyasu` CLIs!
 2. **Museum-Grade Craftsmanship (Avoid Every Common Adversarial Rejection Cause!)**:
    - **Real joinery & flush seating**: No floating parts, no gaps under seats/tabletops/lids! Embed tenons, dowels, handles, spindles, rivets, and brackets cleanly 2–15 mm into receiving parts so cross-section cutaways prove real mechanical attachment (ZERO surface-glued contact!).
@@ -108,7 +108,8 @@ def make_author_batch_prompt(props: list[dict[str, Any]]) -> str:
    - **Smooth silhouettes (`<= 12 deg` per curve bend)**: Never leave visible polygonal faceting on prominent curves (handles, vessel bellies, chair crests, arches, rims, stems, domes). Allocate triangles to visible contours, not flat planes!
    - **Both ends of wires/cords/handles/chains/straps**: Every cord, chain, handle, bail, stem, or strap MUST attach cleanly on BOTH ends into sockets, ferrules, grommets, lugs, luted clay pads, or plugs.
    - **Material distinction & clean food/tableware**: Combine 2–4 physically distinct materials (`mat_wood`, `mat_metal`, `mat_ceramic`, `mat_fabric`, `mat_leather`, `mat_stone`, `mat_glass`, `mat_foliage`, `mat_food`, `mat_emissive`). Keep dishes, porcelain, linens, and food CLEAN (zero mechanical grime on foodware!).
-   - **High close-up texel clarity**: Set `"tex_res": 1024` for medium/furniture/detailed props (512 only for very simple small items).
+   - **Botanical & food grounding rule**: Every plant stem, frond, leaf, cactus pad, or flower MUST be physically rooted deep (`>= 10–15 mm`) inside the soil mound or socketed with clear 3D overlap into its parent stem/trunk (ZERO floating leaf cards!). Every food item, berry, garnish, or utensil MUST physically rest on or embed cleanly into its plate/icing/bowl with exact computed contact `z` (ZERO floating toppings!).
+   - **High close-up texel clarity**: Set `"tex_res": 1024` for small/medium detailed props (and `2048` for large furniture/hero surfaces) so hand-held close-up inspection stays sharp with zero stair-stepped grain!
    - **Front faces `-Y`** (exports to Unity `+Z` forward). Author naturally resting near `z=0` and centered near `(0, 0)` so `closeup_targets` coordinates stay exact!
    - **Polygon budgets**: `small`: 200–2000 tris, `medium`: 1000–5000 tris, `furniture`: 1500–8000 tris, `large`: 3000–15000 tris.
 3. **Exact Helper API (`pipeline.craft_lib` & `pipeline.pbr_materials`)**:
@@ -116,9 +117,9 @@ def make_author_batch_prompt(props: list[dict[str, Any]]) -> str:
    - `pbr_materials`: `mat_wood(name, species='oak'|'walnut'|'cedar'|'pine'|'birch'|'ebony'|'bamboo'|'cherry'|'ash', finish='satin'|'matte'|'lacquer', wear=0.14, grain_axis='Z', color_override=None, seed=0.0)`, `mat_metal(name, kind='brass'|'aged_brass'|'brushed_steel'|'chrome'|'cast_iron'|'forged_iron'|'copper'|'aluminum', color=None, roughness=None, wear=0.18, painted=False, seed=0.0)`, `mat_ceramic(name, color=(0.86,0.84,0.80), glaze='glossy'|'matte'|'speckled'|'terracotta'|'porcelain', seed=0.0)`, `mat_fabric(name, color=(0.62,0.58,0.52), weave='linen'|'canvas'|'velvet'|'tatami'|'washi'|'knit', seed=0.0)`, `mat_leather(name, color=(0.22,0.11,0.06), wear=0.16, seed=0.0)`, `mat_stone(name, kind='granite'|'concrete'|'marble'|'slate', color=None, seed=0.0)`, `mat_plastic(name, color=(0.78,0.76,0.70), roughness=0.36, seed=0.0)`, `mat_rubber(name, color=(0.07,0.075,0.08), seed=0.0)`, `mat_paper(name, color=(0.86,0.82,0.74), seed=0.0)`, `mat_foliage(name, color=(0.14,0.34,0.11), vein_color=None, roughness=0.42, seed=0.0)`, `mat_soil(name, seed=0.0)`, `mat_food(name, kind='crust'|'crumb'|'cream'|'strawberry'|'broth'|'dango'|'pumpkin', color=None, seed=0.0)`, `mat_emissive(name, color=(1.0,0.82,0.52), strength=3.5, base_color=None)`, `mat_glass(name, color=(0.86,0.94,0.92), roughness=0.06, alpha=0.32, ior=1.48)` (put glass objects in `"glass_objects"`!).
    - Required exports per script: `PROP_META` dict (`id`, `name_ja`, `name_en`, `category`, `budget_tier`, `tex_res`, `tags` (JP+EN), `description_ja`, `description_en`, `collider_mode`, optional `wall_mounted`, `closeup_targets` (4 tuples of `(label, (tx,ty,tz), (ox,oy,oz))` including ground contact + main joints!), `cross_sections` (2 tuples of `(label, 'X'|'Y', pos)`)) AND `def build() -> dict: return {{"objects": opaque_objs, "glass_objects": glass_objs}}`.
 
-## Fast Direct Execution Loop (STRICT — 3–5 tool calls max, ZERO custom Blender renders or `build_prop.py`!)
+## Direct Execution Loop (STRICT — ZERO custom Blender renders or `build_prop.py`!)
 - **NEVER** run `pipeline/build_prop.py` and **NEVER** write/run custom temporary Blender render, probe, or UV-simulation scripts! Our dedicated GPU builder queue handles ALL Cycles baking & rendering right after you finish.
-- **WORK FAST & DIRECTLY**: Target **3–5 tool calls total** (~5–8 minutes). Write clean, well-proportioned code on the first pass, verify with `drycheck_prop.py`, and STOP immediately!
+- **DO NOT** skip or cut short `drycheck_prop.py` validation — verify every prop thoroughly until `hard_gate_pass == true`, `non_manifold_edges == 0`, `grounded_ok == true`, and `stable_ok == true`.
 1. Write all {len(props)} scripts directly using `Write` (do NOT read `BRIEF.md`, `REPORT.md`, `pipeline/*.py`, or other props).
 2. Run ONLY the 3-second geometry/budget/grounding/stability dry-check for EACH script via Bash:
    ```powershell
@@ -160,7 +161,7 @@ def make_reviewer_prompt(prop_ids: list[str], round_num: int = 1, prior_reviews:
    - **Severity Grading**:
      - `S0` (Immediate Reject): Structural impossibility, unrecognizable object/purpose, broken geometry, unusable export, ungrounded floating object.
      - `S1` (Mandatory Fix): Floating sub-part, gap or unintended penetration, red inverted normals in backface view, z-fighting, painted black hole instead of real recess/opening, wire/handle/cord terminating in mid-air or stabbed without fitting, surface-glued load-bearing joint with zero seating/fastening, broken FBX/LOD1/GLB re-import (e.g., hole closed or support lost in LOD1).
-     - `S2` (Quality Insufficient): Box-primitive look / weak silhouette, flat plastic shading where material differences (wood/metal/ceramic/fabric/food) are unreadable, dirty/grimy tableware or food, uniform mechanical weathering, visible faceted curves on prominent silhouettes, severe UV stretching in UV checker, insufficient detail for close-up VRChat inspection.
+     - `S2` (Quality Insufficient): Box-primitive look / weak silhouette, flat plastic shading where material differences (wood/metal/ceramic/fabric/food) are unreadable, dirty/grimy tableware or food, uniform mechanical weathering, visible faceted curves on prominent silhouettes, severe UV stretching in UV checker, insufficient detail for close-up inspection.
      - `S3` (Optional Polish): Nice-to-have enhancements that do not impair validity or quality.
    - **Acceptance Rule**: `verdict = "PASS"` **ONLY IF** `S0 == 0 AND S1 == 0 AND S2 == 0` AND you personally opened and inspected ALL 6 evidence images for that prop! Even ONE S0, S1, or S2 finding MUST produce `verdict = "REJECT"`.
 
@@ -216,9 +217,9 @@ def make_fixer_prompt(reject_items: list[dict[str, Any]], next_round: int) -> st
 {items_json}
 ```
 
-## Fast Direct Fixer Contract (STRICT STOP CONDITION — 6–8 tool calls max, ZERO custom probe/simulation scripts, ZERO `build_prop.py`!)
+## Direct Fixer Contract (ZERO custom probe/simulation scripts, ZERO `build_prop.py`!)
 - **NEVER** call `pipeline/build_prop.py` and **NEVER** write/run custom temporary Blender render, probe, or UV-simulation Python scripts in `/tmp` or `.tmp`! Our dedicated GPU queue builds and renders every fixed script right after you finish.
-- **WORK FAST & DIRECTLY**: Target **5–8 tool calls total** (~4–7 minutes). Do NOT over-analyze or iterate on synthetic simulations!
+- **DO NOT** cut short verification — always run `drycheck_prop.py` after your final edits and confirm every `S0–S2` finding is genuinely fixed at root cause.
 - **NEVER** call `agy`, `codex`, `claude`, `grok`, or `yomiyasu` CLIs.
 1. For each prop, read its `scripts/props/<category>/<id>.py` AND open ONLY the specific previous-round evidence PNGs needed to see each `S0`/`S1`/`S2` defect (`reviews/<id>/evidence_raw/r{next_round - 1}/...`).
 2. Edit ONLY `scripts/props/<category>/<id>.py` to genuinely fix the **root geometric/structural/material/UV cause** of EVERY `S0`, `S1`, and `S2` finding (and quick `S3` wins if clear):
