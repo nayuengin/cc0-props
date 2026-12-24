@@ -1,0 +1,519 @@
+{
+  "prop_id": "wall-sconce-brass",
+  "budget_tier": "medium",
+  "budget_range_tris": [
+    400,
+    5000
+  ],
+  "triangles": 4990,
+  "polygons": 2902,
+  "vertices": 2527,
+  "invalid_vertices": 0,
+  "degenerate_faces": 0,
+  "zero_length_edges": 0,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "loose_vertices": 0,
+  "missing_material_faces": 0,
+  "uv_layers_min": 2,
+  "bbox_min_m": [
+    -0.07426,
+    -0.10982,
+    0.0
+  ],
+  "bbox_max_m": [
+    0.07426,
+    0.10982,
+    0.3
+  ],
+  "dimensions_m": [
+    0.14853,
+    0.21964,
+    0.3
+  ],
+  "center_of_mass_m": [
+    0.0,
+    -0.00755,
+    0.12077
+  ],
+  "stability_margin_m": -0.01483,
+  "wall_mounted": true,
+  "grounded_ok": true,
+  "centered_ok": true,
+  "stable_ok": true,
+  "within_budget": true,
+  "hard_gate_pass": true,
+  "hard_gate_errors": [],
+  "parts": [
+    {
+      "name": "backplate",
+      "triangles": 284,
+      "vertices": 144,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_wall-sconce-brass"
+      ],
+      "bbox_min_m": [
+        -0.0625,
+        0.1006,
+        0.1275
+      ],
+      "bbox_max_m": [
+        0.0625,
+        0.1098,
+        0.2525
+      ]
+    },
+    {
+      "name": "backplate_boss",
+      "triangles": 108,
+      "vertices": 56,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_wall-sconce-brass"
+      ],
+      "bbox_min_m": [
+        -0.0361,
+        0.0983,
+        0.1539
+      ],
+      "bbox_max_m": [
+        0.0361,
+        0.1038,
+        0.2261
+      ]
+    },
+    {
+      "name": "mounting_screw_left",
+      "triangles": 132,
+      "vertices": 68,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_wall-sconce-brass"
+      ],
+      "bbox_min_m": [
+        -0.0489,
+        0.0988,
+        0.1847
+      ],
+      "bbox_max_m": [
+        -0.0381,
+        0.1048,
+        0.1953
+      ]
+    },
+    {
+      "name": "mounting_screw_right",
+      "triangles": 132,
+      "vertices": 68,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_wall-sconce-brass"
+      ],
+      "bbox_min_m": [
+        0.0381,
+        0.0988,
+        0.1847
+      ],
+      "bbox_max_m": [
+        0.0489,
+        0.1048,
+        0.1953
+      ]
+    },
+    {
+      "name": "hub_collar",
+      "triangles": 318,
+      "vertices": 161,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_wall-sconce-brass"
+      ],
+      "bbox_min_m": [
+        -0.0243,
+        0.0726,
+        0.1656
+      ],
+      "bbox_max_m": [
+        0.0245,
+        0.1003,
+        0.2144
+      ]
+    },
+    {
+      "name": "gooseneck_arm",
+      "triangles": 596,
+      "vertices": 300,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_wall-sconce-brass"
+      ],
+      "bbox_min_m": [
+        -0.0065,
+        -0.0417,
+        0.1835
+      ],
+      "bbox_max_m": [
+        0.0065,
+        0.0878,
+        0.3
+      ]
+    },
+    {
+      "name": "gallery_cup",
+      "triangles": 416,
+      "vertices": 210,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_wall-sconce-brass"
+      ],
+      "bbox_min_m": [
+        -0.0362,
+        -0.0712,
+        0.15
+      ],
+      "bbox_max_m": [
+        0.0362,
+        0.0008,
+        0.1887
+      ]
+    },
+    {
+      "name": "gallery_ferrule",
+      "triangles": 76,
+      "vertices": 40,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_wall-sconce-brass"
+      ],
+      "bbox_min_m": [
+        -0.0112,
+        -0.0464,
+        0.1855
+      ],
+      "bbox_max_m": [
+        0.0112,
+        -0.024,
+        0.199
+      ]
+    },
+    {
+      "name": "knurled_ring_front",
+      "triangles": 220,
+      "vertices": 112,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_wall-sconce-brass"
+      ],
+      "bbox_min_m": [
+        -0.0389,
+        -0.0741,
+        0.1652
+      ],
+      "bbox_max_m": [
+        0.0389,
+        -0.0352,
+        0.1752
+      ]
+    },
+    {
+      "name": "knurled_ring_back",
+      "triangles": 220,
+      "vertices": 112,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_wall-sconce-brass"
+      ],
+      "bbox_min_m": [
+        -0.0389,
+        -0.0352,
+        0.1652
+      ],
+      "bbox_max_m": [
+        0.0389,
+        0.0037,
+        0.1752
+      ]
+    },
+    {
+      "name": "milk_glass_globe",
+      "triangles": 1956,
+      "vertices": 980,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_wall-sconce-brass"
+      ],
+      "bbox_min_m": [
+        -0.0743,
+        -0.1098,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.0743,
+        0.0395,
+        0.1692
+      ]
+    },
+    {
+      "name": "lampholder",
+      "triangles": 28,
+      "vertices": 16,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_wall-sconce-brass"
+      ],
+      "bbox_min_m": [
+        -0.015,
+        -0.0502,
+        0.136
+      ],
+      "bbox_max_m": [
+        0.015,
+        -0.0202,
+        0.175
+      ]
+    },
+    {
+      "name": "bulb",
+      "triangles": 78,
+      "vertices": 41,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_wall-sconce-brass"
+      ],
+      "bbox_min_m": [
+        -0.025,
+        -0.0602,
+        0.069
+      ],
+      "bbox_max_m": [
+        0.025,
+        -0.0102,
+        0.142
+      ]
+    },
+    {
+      "name": "thumbscrew_0",
+      "triangles": 142,
+      "vertices": 73,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_wall-sconce-brass"
+      ],
+      "bbox_min_m": [
+        -0.006,
+        -0.0838,
+        0.1522
+      ],
+      "bbox_max_m": [
+        0.006,
+        -0.064,
+        0.1642
+      ]
+    },
+    {
+      "name": "thumbscrew_1",
+      "triangles": 142,
+      "vertices": 73,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_wall-sconce-brass"
+      ],
+      "bbox_min_m": [
+        0.024,
+        -0.0224,
+        0.1522
+      ],
+      "bbox_max_m": [
+        0.0444,
+        -0.0061,
+        0.1642
+      ]
+    },
+    {
+      "name": "thumbscrew_2",
+      "triangles": 142,
+      "vertices": 73,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_wall-sconce-brass"
+      ],
+      "bbox_min_m": [
+        -0.0444,
+        -0.0224,
+        0.1522
+      ],
+      "bbox_max_m": [
+        -0.024,
+        -0.0061,
+        0.1642
+      ]
+    }
+  ],
+  "built_at_utc": "2026-12-24T18:14:29.457945+00:00",
+  "blender_version": "4.5.13 LTS",
+  "texture_resolution": 2048,
+  "has_lod1": true,
+  "lod1_triangles": 4008,
+  "collider_triangles": 72,
+  "collider_mode": "convex",
+  "has_glass": false,
+  "has_emission": true,
+  "files": {
+    "fbx": {
+      "name": "wall-sconce-brass.fbx",
+      "bytes": 493260,
+      "sha256": "c65bbba275fc4a7eba7c193fee5c825fa07bea5b9f295eb359d1eedc0cef716a"
+    },
+    "glb": {
+      "name": "wall-sconce-brass.glb",
+      "bytes": 6270728,
+      "sha256": "ba91fc06e61afdd5c943c5a104b3988c948939394a0e03fa400cf98a61ec1f71"
+    },
+    "collider": {
+      "name": "wall-sconce-brass_collider.fbx",
+      "bytes": 13276,
+      "sha256": "1b4acf0b2aa5f348b0d0d7a51efd68615c0f7312909fb440c9a4dc8632e17b4d"
+    },
+    "lod1": {
+      "name": "wall-sconce-brass_lod1.fbx",
+      "bytes": 444684,
+      "sha256": "8d68d4ca6199dd0d7a07a586ded443f8551eafa437f260703df3122c816a955a"
+    }
+  },
+  "textures": {
+    "albedo": {
+      "name": "albedo.png",
+      "bytes": 1641001
+    },
+    "roughness": {
+      "name": "roughness.png",
+      "bytes": 626773
+    },
+    "metallic": {
+      "name": "metallic.png",
+      "bytes": 157168
+    },
+    "normal": {
+      "name": "normal.png",
+      "bytes": 737687
+    },
+    "ao": {
+      "name": "ao.png",
+      "bytes": 904920
+    },
+    "emission": {
+      "name": "emission.png",
+      "bytes": 1024773
+    },
+    "metallic_smoothness": {
+      "name": "metallic_smoothness.png",
+      "bytes": 1121522
+    }
+  },
+  "reimport": {
+    "fbx": {
+      "ok": true,
+      "file": "wall-sconce-brass.fbx",
+      "file_bytes": 493260,
+      "mesh_objects": 1,
+      "vertices": 2527,
+      "triangles": 4990,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_wall-sconce-brass"
+      ],
+      "bbox_min_m": [
+        -0.07426,
+        -0.10982,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.07426,
+        0.10982,
+        0.3
+      ],
+      "dimensions_m": [
+        0.14853,
+        0.21964,
+        0.3
+      ]
+    },
+    "lod1": {
+      "ok": true,
+      "file": "wall-sconce-brass_lod1.fbx",
+      "file_bytes": 444684,
+      "mesh_objects": 1,
+      "vertices": 2036,
+      "triangles": 4008,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_wall-sconce-brass"
+      ],
+      "bbox_min_m": [
+        -0.07426,
+        -0.11028,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.07386,
+        0.10982,
+        0.3
+      ],
+      "dimensions_m": [
+        0.14812,
+        0.2201,
+        0.3
+      ]
+    },
+    "glb": {
+      "ok": true,
+      "file": "wall-sconce-brass.glb",
+      "file_bytes": 6270728,
+      "mesh_objects": 1,
+      "vertices": 5334,
+      "triangles": 4990,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_wall-sconce-brass"
+      ],
+      "bbox_min_m": [
+        -0.07426,
+        -0.10982,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.07426,
+        0.10982,
+        0.3
+      ],
+      "dimensions_m": [
+        0.14853,
+        0.21964,
+        0.3
+      ]
+    }
+  }
+}

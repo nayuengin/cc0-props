@@ -1,0 +1,735 @@
+{
+  "prop_id": "wooden-bar-stool-espresso",
+  "budget_tier": "furniture",
+  "budget_range_tris": [
+    600,
+    8000
+  ],
+  "triangles": 7988,
+  "polygons": 4672,
+  "vertices": 4036,
+  "invalid_vertices": 0,
+  "degenerate_faces": 0,
+  "zero_length_edges": 0,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "loose_vertices": 0,
+  "missing_material_faces": 0,
+  "uv_layers_min": 2,
+  "bbox_min_m": [
+    -0.19998,
+    -0.19998,
+    0.0
+  ],
+  "bbox_max_m": [
+    0.19998,
+    0.19998,
+    0.75
+  ],
+  "dimensions_m": [
+    0.39997,
+    0.39997,
+    0.75
+  ],
+  "center_of_mass_m": [
+    0.0,
+    0.0,
+    0.52549
+  ],
+  "stability_margin_m": 0.19998,
+  "wall_mounted": false,
+  "grounded_ok": true,
+  "centered_ok": true,
+  "stable_ok": true,
+  "within_budget": true,
+  "hard_gate_pass": true,
+  "hard_gate_errors": [],
+  "parts": [
+    {
+      "name": "seat",
+      "triangles": 788,
+      "vertices": 396,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_wooden-bar-stool-espresso"
+      ],
+      "bbox_min_m": [
+        -0.178,
+        -0.178,
+        0.7108
+      ],
+      "bbox_max_m": [
+        0.178,
+        0.178,
+        0.75
+      ]
+    },
+    {
+      "name": "ring_collar",
+      "triangles": 576,
+      "vertices": 288,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_wooden-bar-stool-espresso"
+      ],
+      "bbox_min_m": [
+        -0.149,
+        -0.149,
+        0.6754
+      ],
+      "bbox_max_m": [
+        0.149,
+        0.149,
+        0.7118
+      ]
+    },
+    {
+      "name": "foot_ring",
+      "triangles": 1600,
+      "vertices": 800,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_wooden-bar-stool-espresso"
+      ],
+      "bbox_min_m": [
+        -0.1826,
+        -0.1826,
+        0.2774
+      ],
+      "bbox_max_m": [
+        0.1826,
+        0.1826,
+        0.2926
+      ]
+    },
+    {
+      "name": "leg_0",
+      "triangles": 436,
+      "vertices": 220,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_wooden-bar-stool-espresso"
+      ],
+      "bbox_min_m": [
+        0.066,
+        0.066,
+        0.004
+      ],
+      "bbox_max_m": [
+        0.2,
+        0.2,
+        0.7074
+      ]
+    },
+    {
+      "name": "glide_0",
+      "triangles": 92,
+      "vertices": 48,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_wooden-bar-stool-espresso"
+      ],
+      "bbox_min_m": [
+        0.1791,
+        0.1791,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.1979,
+        0.1979,
+        0.0062
+      ]
+    },
+    {
+      "name": "bracket_0",
+      "triangles": 516,
+      "vertices": 256,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_wooden-bar-stool-espresso"
+      ],
+      "bbox_min_m": [
+        0.1067,
+        0.1067,
+        0.2734
+      ],
+      "bbox_max_m": [
+        0.1622,
+        0.1622,
+        0.3092
+      ]
+    },
+    {
+      "name": "rivet_0_0",
+      "triangles": 68,
+      "vertices": 36,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_wooden-bar-stool-espresso"
+      ],
+      "bbox_min_m": [
+        0.1388,
+        0.1587,
+        0.2892
+      ],
+      "bbox_max_m": [
+        0.148,
+        0.1618,
+        0.2983
+      ]
+    },
+    {
+      "name": "rivet_0_1",
+      "triangles": 68,
+      "vertices": 36,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_wooden-bar-stool-espresso"
+      ],
+      "bbox_min_m": [
+        0.1587,
+        0.1388,
+        0.2892
+      ],
+      "bbox_max_m": [
+        0.1618,
+        0.148,
+        0.2983
+      ]
+    },
+    {
+      "name": "leg_1",
+      "triangles": 436,
+      "vertices": 220,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_wooden-bar-stool-espresso"
+      ],
+      "bbox_min_m": [
+        -0.2,
+        0.066,
+        0.004
+      ],
+      "bbox_max_m": [
+        -0.066,
+        0.2,
+        0.7074
+      ]
+    },
+    {
+      "name": "glide_1",
+      "triangles": 92,
+      "vertices": 48,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_wooden-bar-stool-espresso"
+      ],
+      "bbox_min_m": [
+        -0.1979,
+        0.1791,
+        0.0
+      ],
+      "bbox_max_m": [
+        -0.1791,
+        0.1979,
+        0.0062
+      ]
+    },
+    {
+      "name": "bracket_1",
+      "triangles": 516,
+      "vertices": 256,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_wooden-bar-stool-espresso"
+      ],
+      "bbox_min_m": [
+        -0.1622,
+        0.1067,
+        0.2734
+      ],
+      "bbox_max_m": [
+        -0.1067,
+        0.1622,
+        0.3092
+      ]
+    },
+    {
+      "name": "rivet_1_0",
+      "triangles": 68,
+      "vertices": 36,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_wooden-bar-stool-espresso"
+      ],
+      "bbox_min_m": [
+        -0.1618,
+        0.1388,
+        0.2892
+      ],
+      "bbox_max_m": [
+        -0.1587,
+        0.148,
+        0.2983
+      ]
+    },
+    {
+      "name": "rivet_1_1",
+      "triangles": 68,
+      "vertices": 36,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_wooden-bar-stool-espresso"
+      ],
+      "bbox_min_m": [
+        -0.148,
+        0.1587,
+        0.2892
+      ],
+      "bbox_max_m": [
+        -0.1388,
+        0.1618,
+        0.2983
+      ]
+    },
+    {
+      "name": "leg_2",
+      "triangles": 436,
+      "vertices": 220,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_wooden-bar-stool-espresso"
+      ],
+      "bbox_min_m": [
+        -0.2,
+        -0.2,
+        0.004
+      ],
+      "bbox_max_m": [
+        -0.066,
+        -0.066,
+        0.7074
+      ]
+    },
+    {
+      "name": "glide_2",
+      "triangles": 92,
+      "vertices": 48,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_wooden-bar-stool-espresso"
+      ],
+      "bbox_min_m": [
+        -0.1979,
+        -0.1979,
+        0.0
+      ],
+      "bbox_max_m": [
+        -0.1791,
+        -0.1791,
+        0.0062
+      ]
+    },
+    {
+      "name": "bracket_2",
+      "triangles": 516,
+      "vertices": 256,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_wooden-bar-stool-espresso"
+      ],
+      "bbox_min_m": [
+        -0.1622,
+        -0.1622,
+        0.2734
+      ],
+      "bbox_max_m": [
+        -0.1067,
+        -0.1067,
+        0.3092
+      ]
+    },
+    {
+      "name": "rivet_2_0",
+      "triangles": 68,
+      "vertices": 36,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_wooden-bar-stool-espresso"
+      ],
+      "bbox_min_m": [
+        -0.148,
+        -0.1618,
+        0.2892
+      ],
+      "bbox_max_m": [
+        -0.1388,
+        -0.1587,
+        0.2983
+      ]
+    },
+    {
+      "name": "rivet_2_1",
+      "triangles": 68,
+      "vertices": 36,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_wooden-bar-stool-espresso"
+      ],
+      "bbox_min_m": [
+        -0.1618,
+        -0.148,
+        0.2892
+      ],
+      "bbox_max_m": [
+        -0.1587,
+        -0.1388,
+        0.2983
+      ]
+    },
+    {
+      "name": "leg_3",
+      "triangles": 436,
+      "vertices": 220,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_wooden-bar-stool-espresso"
+      ],
+      "bbox_min_m": [
+        0.066,
+        -0.2,
+        0.004
+      ],
+      "bbox_max_m": [
+        0.2,
+        -0.066,
+        0.7074
+      ]
+    },
+    {
+      "name": "glide_3",
+      "triangles": 92,
+      "vertices": 48,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_wooden-bar-stool-espresso"
+      ],
+      "bbox_min_m": [
+        0.1791,
+        -0.1979,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.1979,
+        -0.1791,
+        0.0062
+      ]
+    },
+    {
+      "name": "bracket_3",
+      "triangles": 516,
+      "vertices": 256,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_wooden-bar-stool-espresso"
+      ],
+      "bbox_min_m": [
+        0.1067,
+        -0.1622,
+        0.2734
+      ],
+      "bbox_max_m": [
+        0.1622,
+        -0.1067,
+        0.3092
+      ]
+    },
+    {
+      "name": "rivet_3_0",
+      "triangles": 68,
+      "vertices": 36,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_wooden-bar-stool-espresso"
+      ],
+      "bbox_min_m": [
+        0.1587,
+        -0.148,
+        0.2892
+      ],
+      "bbox_max_m": [
+        0.1618,
+        -0.1388,
+        0.2983
+      ]
+    },
+    {
+      "name": "rivet_3_1",
+      "triangles": 68,
+      "vertices": 36,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_wooden-bar-stool-espresso"
+      ],
+      "bbox_min_m": [
+        0.1388,
+        -0.1618,
+        0.2892
+      ],
+      "bbox_max_m": [
+        0.148,
+        -0.1587,
+        0.2983
+      ]
+    },
+    {
+      "name": "seat_screw_0",
+      "triangles": 76,
+      "vertices": 42,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_wooden-bar-stool-espresso"
+      ],
+      "bbox_min_m": [
+        0.1058,
+        -0.0058,
+        0.6795
+      ],
+      "bbox_max_m": [
+        0.1221,
+        0.0058,
+        0.7262
+      ]
+    },
+    {
+      "name": "seat_screw_1",
+      "triangles": 76,
+      "vertices": 42,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_wooden-bar-stool-espresso"
+      ],
+      "bbox_min_m": [
+        -0.0058,
+        0.1058,
+        0.6795
+      ],
+      "bbox_max_m": [
+        0.0058,
+        0.1221,
+        0.7262
+      ]
+    },
+    {
+      "name": "seat_screw_2",
+      "triangles": 76,
+      "vertices": 42,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_wooden-bar-stool-espresso"
+      ],
+      "bbox_min_m": [
+        -0.1221,
+        -0.0058,
+        0.6795
+      ],
+      "bbox_max_m": [
+        -0.1058,
+        0.0058,
+        0.7262
+      ]
+    },
+    {
+      "name": "seat_screw_3",
+      "triangles": 76,
+      "vertices": 42,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_wooden-bar-stool-espresso"
+      ],
+      "bbox_min_m": [
+        -0.0058,
+        -0.1221,
+        0.6795
+      ],
+      "bbox_max_m": [
+        0.0058,
+        -0.1058,
+        0.7262
+      ]
+    }
+  ],
+  "built_at_utc": "2026-12-24T20:12:49.994705+00:00",
+  "blender_version": "4.5.13 LTS",
+  "texture_resolution": 2048,
+  "has_lod1": true,
+  "lod1_triangles": 5198,
+  "collider_triangles": 84,
+  "collider_mode": "boxes",
+  "has_glass": false,
+  "has_emission": false,
+  "files": {
+    "fbx": {
+      "name": "wooden-bar-stool-espresso.fbx",
+      "bytes": 768764,
+      "sha256": "757fc77e1fa6b6cd774a53d4c7afb0fa478611d14099433d8656e66a1e75fce8"
+    },
+    "glb": {
+      "name": "wooden-bar-stool-espresso.glb",
+      "bytes": 9366008,
+      "sha256": "e0620c0b729d90d550eb65250950d3677b0cbaaaf91c2cfca72a69e9dafaddac"
+    },
+    "collider": {
+      "name": "wooden-bar-stool-espresso_collider.fbx",
+      "bytes": 22972,
+      "sha256": "316a5a215c493ff3bf9e2f618b7fe4178e78da3b244382ceda8bdf4fce6d675b"
+    },
+    "lod1": {
+      "name": "wooden-bar-stool-espresso_lod1.fbx",
+      "bytes": 601660,
+      "sha256": "d40d9fc1f8df8c7869d3d53832997f2c2a8ed5d6bf7fc402ed195f5c6b9ee198"
+    }
+  },
+  "textures": {
+    "albedo": {
+      "name": "albedo.png",
+      "bytes": 2837164
+    },
+    "roughness": {
+      "name": "roughness.png",
+      "bytes": 1322028
+    },
+    "metallic": {
+      "name": "metallic.png",
+      "bytes": 81736
+    },
+    "normal": {
+      "name": "normal.png",
+      "bytes": 1883914
+    },
+    "ao": {
+      "name": "ao.png",
+      "bytes": 1352921
+    },
+    "metallic_smoothness": {
+      "name": "metallic_smoothness.png",
+      "bytes": 1942552
+    }
+  },
+  "reimport": {
+    "fbx": {
+      "ok": true,
+      "file": "wooden-bar-stool-espresso.fbx",
+      "file_bytes": 768764,
+      "mesh_objects": 1,
+      "vertices": 4036,
+      "triangles": 7988,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_wooden-bar-stool-espresso"
+      ],
+      "bbox_min_m": [
+        -0.19998,
+        -0.19998,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.19998,
+        0.19998,
+        0.75
+      ],
+      "dimensions_m": [
+        0.39997,
+        0.39997,
+        0.75
+      ]
+    },
+    "lod1": {
+      "ok": true,
+      "file": "wooden-bar-stool-espresso_lod1.fbx",
+      "file_bytes": 601660,
+      "mesh_objects": 1,
+      "vertices": 2625,
+      "triangles": 5198,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_wooden-bar-stool-espresso"
+      ],
+      "bbox_min_m": [
+        -0.19995,
+        -0.19995,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.19995,
+        0.19995,
+        0.75002
+      ],
+      "dimensions_m": [
+        0.3999,
+        0.3999,
+        0.75002
+      ]
+    },
+    "glb": {
+      "ok": true,
+      "file": "wooden-bar-stool-espresso.glb",
+      "file_bytes": 9366008,
+      "mesh_objects": 1,
+      "vertices": 7853,
+      "triangles": 7988,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_wooden-bar-stool-espresso"
+      ],
+      "bbox_min_m": [
+        -0.19998,
+        -0.19998,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.19998,
+        0.19998,
+        0.75
+      ],
+      "dimensions_m": [
+        0.39997,
+        0.39997,
+        0.75
+      ]
+    }
+  }
+}

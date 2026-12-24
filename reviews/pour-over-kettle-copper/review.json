@@ -1,0 +1,218 @@
+{
+  "prop_id": "pour-over-kettle-copper",
+  "round": 2,
+  "reviewed_at": "2026-12-25T00:00:00Z",
+  "reviewer_model": "claude-opus-5-6 (effort:max, independent)",
+  "verdict": "PASS",
+  "blind_identification": "A copper gooseneck kettle for pour-over coffee, with a stepped lid, a dark turned wooden knob, and a black handle that has a wooden grip, brass ferrules and brass wall fittings. The task text had already named the prop, so this was not strictly blind, but the image alone is unambiguous.",
+  "evidence_inspected": [
+    "01_hero_blind.png",
+    "02_multiview_sheet.png",
+    "03_clay_wire_sheet.png",
+    "04_closeup_joints.png",
+    "05_cross_section.png",
+    "06_export_reimport_compare.png",
+    "metrics.json"
+  ],
+  "parts_checked": [
+    {
+      "id": "P01",
+      "name": "KettleBody - hollow tinned body with rolled base bead and spout port",
+      "status": "PASS"
+    },
+    {
+      "id": "P02",
+      "name": "KettleLid - stepped lid with inner skirt and three vents",
+      "status": "PASS"
+    },
+    {
+      "id": "P03",
+      "name": "KettleKnob - turned walnut finial",
+      "status": "PASS"
+    },
+    {
+      "id": "P04",
+      "name": "KettleKnobScrew",
+      "status": "PASS"
+    },
+    {
+      "id": "P05",
+      "name": "KettleSpout - hollow gooseneck",
+      "status": "PASS"
+    },
+    {
+      "id": "P06",
+      "name": "KettleHandle - dark polymer rod",
+      "status": "PASS"
+    },
+    {
+      "id": "P07",
+      "name": "KettleGrip - walnut grip with raised brass ferrules",
+      "status": "PASS"
+    },
+    {
+      "id": "P08",
+      "name": "KettleUpperBoss",
+      "status": "PASS"
+    },
+    {
+      "id": "P09",
+      "name": "KettleUpperBossRivet",
+      "status": "PASS"
+    },
+    {
+      "id": "P10",
+      "name": "KettleLowerBoss",
+      "status": "PASS"
+    },
+    {
+      "id": "P11",
+      "name": "KettleLowerBossRivet",
+      "status": "PASS"
+    }
+  ],
+  "joints_checked": [
+    {
+      "id": "J01",
+      "pair": "KettleBody base bead <-> ground",
+      "intent": "grounding",
+      "status": "PASS",
+      "note": "The lowest point is z = 0.0 and the base bead rests on the floor with a contact shadow in Macro 1."
+    },
+    {
+      "id": "J02",
+      "pair": "KettleSpout <-> KettleBody",
+      "intent": "brazed port",
+      "status": "PASS",
+      "note": "The root passes through a real opening in the wall. In section the bore runs unbroken from the tip into the tinned interior, and the second section looks straight into the open port."
+    },
+    {
+      "id": "J03",
+      "pair": "KettleLid <-> KettleBody rim",
+      "intent": "seated lid",
+      "status": "PASS",
+      "note": "The skirt reaches about 7 mm below the body rim (lid bottom at z 117.0 mm, body top at 124.0 mm), so the lid cannot slide off sideways."
+    },
+    {
+      "id": "J04",
+      "pair": "KettleKnob <-> KettleLid",
+      "intent": "screw fastening",
+      "status": "PASS",
+      "note": "The screw spans z 130.3 to 147.0 mm and the knob base is at 133.0 mm, so about 14 mm of it sits in the knob. No gap shows under the knob in Macro 2."
+    },
+    {
+      "id": "J05",
+      "pair": "KettleUpperBoss <-> KettleBody",
+      "intent": "brazed boss",
+      "status": "PASS",
+      "note": "No gap is visible between flange and wall in the section or in Macro 4."
+    },
+    {
+      "id": "J06",
+      "pair": "KettleLowerBoss <-> KettleBody",
+      "intent": "brazed boss",
+      "status": "PASS",
+      "note": "No gap is visible between flange and wall in the section."
+    },
+    {
+      "id": "J07",
+      "pair": "KettleHandle <-> KettleUpperBoss",
+      "intent": "socket and cross rivet",
+      "status": "PASS",
+      "note": "The rod end sits up to 12 mm inside the socket, and a cross rivet passes through both."
+    },
+    {
+      "id": "J08",
+      "pair": "KettleHandle <-> KettleLowerBoss",
+      "intent": "socket and cross rivet",
+      "status": "PASS",
+      "note": "Same construction as the upper boss. The section shows the rod end and the rivet overlapping inside the socket."
+    },
+    {
+      "id": "J09",
+      "pair": "KettleGrip <-> KettleHandle",
+      "intent": "sleeve on rod",
+      "status": "PASS",
+      "note": "The grip surrounds the rod along its full length, and both ferrule ends close onto the rod without a gap. The grip is modelled as a closed solid around the rod with no separate bore, which cannot be seen from outside."
+    }
+  ],
+  "structural_review": {
+    "fastening": "PASS - Knob screwed through the lid, handle socketed and cross-riveted at both ends, spout set into a real port.",
+    "load_path": "PASS - The handle load reaches the body through two seated bosses. Body and spout show real wall thickness in section.",
+    "stability": "PASS - The centre of mass is about 2 mm from the centre of the base, with a 69.1 mm margin.",
+    "material_grain_direction": "PASS - Wood grain runs along the grip and up the knob neck, and brushing runs around the body and lid."
+  },
+  "severity_counts": {
+    "S0": 0,
+    "S1": 0,
+    "S2": 0,
+    "S3": 8
+  },
+  "findings": [
+    {
+      "id": "F01",
+      "severity": "S3",
+      "location": "KettleSpout elbow and KettleBody base bead (04 Macro 1)",
+      "observed": "The outer contour of the elbow is a run of straight segments with corners of roughly 10 to 13 degrees, and the base bead outline shows long flats. Both are coarser than in the round 1 macro. At hero distance both still read as smooth curves.",
+      "impact": "Noticeable only at macro range. By estimate the flats deviate from the true curve by about 0.2 to 0.3 mm, less than the roughly 0.4 to 0.5 mm on the knob and grip rejected in round 1. It does show that triangles were taken from visible contours.",
+      "fix_instruction": "Optional. Add two or three rings through the elbow and more segments on the bead, paid for by thinning the hidden inner body wall and the lid underside."
+    },
+    {
+      "id": "F02",
+      "severity": "S3",
+      "location": "KettleGrip side contour (04 Macro 3)",
+      "observed": "The wood between the ferrules is two straight tapers that meet in a soft corner of roughly 4 to 6 degrees halfway down each side. In the round 1 macro this was a smooth barrel curve.",
+      "impact": "The ferrules and the grip cross-section now read as round, which resolves round 1 F01, but the swell of the grip looks slightly bent at very close range.",
+      "fix_instruction": "Optional. Add one ring on each side of the middle ring and place all three on a smooth arc, for about 80 triangles."
+    },
+    {
+      "id": "F03",
+      "severity": "S3",
+      "location": "KettleBody side contour at about 40 percent of its height (02 Left and Right, 03 wireframe, 05 right panel)",
+      "observed": "The wireframe shows one ring between the base and the shoulder where round 1 had two, so the wall bends at a single soft corner on both sides.",
+      "impact": "Shading stays smooth and the hero view looks right, but the side views lose part of the continuously curved, spun profile.",
+      "fix_instruction": "Optional. Restore the second ring near the bend on the outer wall, for about 80 triangles."
+    },
+    {
+      "id": "F04",
+      "severity": "S3",
+      "location": "KettleKnob (04 Macro 2)",
+      "observed": "The crown and base now read as round, with only faint flats at the far left and right of the crown. The 256 vertices would fit 16 segments by 16 rings, fewer than the 20 segments requested in round 1, but the images do not confirm the count. Grain contrast is lower than in round 1, though the bands are still wide and regular.",
+      "impact": "The visual target of round 1 F02 is met, so this does not block acceptance.",
+      "fix_instruction": "Optional. Use 20 segments by 12 rings, about 476 triangles against the current 508, and make the grain finer and less regular."
+    },
+    {
+      "id": "F05",
+      "severity": "S3",
+      "location": "Three lid vents (04 Macro 2)",
+      "observed": "The vents are real through-holes: 420 vertices and 848 triangles in one closed shell give exactly three. They still appear as flat black ovals with slightly angular outlines and no visible edge thickness.",
+      "impact": "They can be mistaken for painted dots or rubber studs. In LOD1 they are too small to confirm by eye, but the unchanged Euler sum (12 in both LODs) indicates that they were not closed.",
+      "fix_instruction": "Optional. Add a small bevel or rolled lip to each hole and keep the hole wall copper-coloured."
+    },
+    {
+      "id": "F06",
+      "severity": "S3",
+      "location": "Brushed copper on the body and spout root (04 Macro 1 and 4)",
+      "observed": "The brushing still breaks into stepped diagonal lines on the body and smears into broad bands across the spout root.",
+      "impact": "Weakens the fine brushed-metal look at close range. The surface still reads clearly as copper.",
+      "fix_instruction": "Optional. Align the body UVs so the brushing follows texel rows, and give the spout its own brushing direction along the tube."
+    },
+    {
+      "id": "F07",
+      "severity": "S3",
+      "location": "Spout root flange (04 Macro 1)",
+      "observed": "The flange ends in a thin bare edge with a slightly angular outline and no braze line.",
+      "impact": "The joint is sound in section but looks pressed on from outside.",
+      "fix_instruction": "Optional. Add a small fillet bead around the flange."
+    },
+    {
+      "id": "F08",
+      "severity": "S3",
+      "location": "KettleUpperBoss flange and KettleUpperBossRivet head (04 Macro 4)",
+      "observed": "The flange outline has small flats, and the lower right edge of the rivet head looks slightly ragged where it meets the socket.",
+      "impact": "Both parts are small, and this is noticeable only at macro range.",
+      "fix_instruction": "Optional. Add a few segments to the flange ring and sink the rivet head slightly deeper into the socket."
+    }
+  ],
+  "summary": "PASS: both round 1 S2 findings are resolved, because the grip, ferrules, handle rod and knob now read as round in Macro 2 and 3, and no S0, S1 or S2 defect was found in the rest of the model. The spout elbow, base bead, grip sides and body wall are slightly coarser than in round 1, but this shows only at macro range or as soft corners in the side views, so it is recorded as optional S3 polish."
+}

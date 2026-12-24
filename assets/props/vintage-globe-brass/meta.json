@@ -1,0 +1,57 @@
+{
+  "id": "vintage-globe-brass",
+  "name_ja": "真鍮子午線リングの卓上地球儀",
+  "name_en": "Vintage Brass Desktop Globe",
+  "category": "books-stationery",
+  "budget_tier": "medium",
+  "tags": [
+    "地球儀",
+    "卓上",
+    "真鍮",
+    "アンティーク",
+    "書斎",
+    "ウォールナット",
+    "教室",
+    "globe",
+    "desktop",
+    "brass",
+    "vintage",
+    "study",
+    "walnut",
+    "classroom"
+  ],
+  "description_ja": "ウォールナットの挽物台座に真鍮の支柱と子午線アームを組み、地軸を23.5度傾けた卓上地球儀です。羊皮紙色の大陸と落ち着いた青緑の海に細い経緯線を引き、アームには緯度の目盛りを付けました。書斎や教室の机に置きやすい大きさです。",
+  "description_en": "A desktop globe with its axis tilted 23.5 degrees on a turned walnut pedestal. A riveted brass fork carries the graduated semi-meridian arm, and the matte parchment map shows stylised continents, muted teal seas and a fine graticule. Sized for a study or classroom desk.",
+  "license": "CC0-1.0",
+  "triangles": 4990,
+  "lod1_triangles": 3544,
+  "collider_triangles": 72,
+  "dimensions_m": [
+    0.22083,
+    0.206,
+    0.33996
+  ],
+  "texture_resolution": 2048,
+  "has_lod1": true,
+  "has_glass": false,
+  "has_emission": false,
+  "formats": [
+    "fbx",
+    "glb",
+    "collider",
+    "lod1",
+    "unitypackage"
+  ],
+  "pbr_maps": [
+    "albedo",
+    "ao",
+    "metallic",
+    "metallic_smoothness",
+    "normal",
+    "roughness"
+  ],
+  "script_path": "scripts/props/books-stationery/vintage-globe-brass.py",
+  "hard_gate_pass": true,
+  "unity_verified": true,
+  "unity_version": "2022.3.22f1"
+}

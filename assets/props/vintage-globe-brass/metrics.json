@@ -1,0 +1,395 @@
+{
+  "prop_id": "vintage-globe-brass",
+  "budget_tier": "medium",
+  "budget_range_tris": [
+    400,
+    5000
+  ],
+  "triangles": 4990,
+  "polygons": 3773,
+  "vertices": 2515,
+  "invalid_vertices": 0,
+  "degenerate_faces": 0,
+  "zero_length_edges": 0,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "loose_vertices": 0,
+  "missing_material_faces": 0,
+  "uv_layers_min": 2,
+  "bbox_min_m": [
+    -0.11042,
+    -0.103,
+    0.0
+  ],
+  "bbox_max_m": [
+    0.11042,
+    0.103,
+    0.33996
+  ],
+  "dimensions_m": [
+    0.22083,
+    0.206,
+    0.33996
+  ],
+  "center_of_mass_m": [
+    -0.00425,
+    0.0,
+    0.14241
+  ],
+  "stability_margin_m": 0.07001,
+  "wall_mounted": false,
+  "grounded_ok": true,
+  "centered_ok": true,
+  "stable_ok": true,
+  "within_budget": true,
+  "hard_gate_pass": true,
+  "hard_gate_errors": [],
+  "parts": [
+    {
+      "name": "FeltPad",
+      "triangles": 92,
+      "vertices": 48,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_vintage-globe-brass"
+      ],
+      "bbox_min_m": [
+        -0.0776,
+        -0.07,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.0624,
+        0.07,
+        0.003
+      ]
+    },
+    {
+      "name": "WalnutPedestal",
+      "triangles": 876,
+      "vertices": 440,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_vintage-globe-brass"
+      ],
+      "bbox_min_m": [
+        -0.0856,
+        -0.078,
+        0.0012
+      ],
+      "bbox_max_m": [
+        0.0704,
+        0.078,
+        0.0378
+      ]
+    },
+    {
+      "name": "BrassStem",
+      "triangles": 608,
+      "vertices": 306,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_vintage-globe-brass"
+      ],
+      "bbox_min_m": [
+        -0.0266,
+        -0.0187,
+        0.0185
+      ],
+      "bbox_max_m": [
+        0.0114,
+        0.0187,
+        0.101
+      ]
+    },
+    {
+      "name": "ForkTineFront",
+      "triangles": 68,
+      "vertices": 36,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_vintage-globe-brass"
+      ],
+      "bbox_min_m": [
+        -0.0156,
+        -0.0074,
+        0.0945
+      ],
+      "bbox_max_m": [
+        0.0004,
+        -0.003,
+        0.1134
+      ]
+    },
+    {
+      "name": "ForkTineBack",
+      "triangles": 68,
+      "vertices": 36,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_vintage-globe-brass"
+      ],
+      "bbox_min_m": [
+        -0.0156,
+        0.003,
+        0.0945
+      ],
+      "bbox_max_m": [
+        0.0004,
+        0.0074,
+        0.1134
+      ]
+    },
+    {
+      "name": "ForkRivet",
+      "triangles": 164,
+      "vertices": 84,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_vintage-globe-brass"
+      ],
+      "bbox_min_m": [
+        -0.0118,
+        -0.0098,
+        0.1013
+      ],
+      "bbox_max_m": [
+        -0.0034,
+        0.0098,
+        0.1098
+      ]
+    },
+    {
+      "name": "MeridianArm",
+      "triangles": 492,
+      "vertices": 248,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_vintage-globe-brass"
+      ],
+      "bbox_min_m": [
+        -0.0578,
+        -0.0035,
+        0.1003
+      ],
+      "bbox_max_m": [
+        0.1104,
+        0.0035,
+        0.3269
+      ]
+    },
+    {
+      "name": "NorthPivotFinial",
+      "triangles": 392,
+      "vertices": 198,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_vintage-globe-brass"
+      ],
+      "bbox_min_m": [
+        0.0221,
+        -0.0103,
+        0.3031
+      ],
+      "bbox_max_m": [
+        0.0488,
+        0.0103,
+        0.34
+      ]
+    },
+    {
+      "name": "SouthPivotNut",
+      "triangles": 230,
+      "vertices": 117,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_vintage-globe-brass"
+      ],
+      "bbox_min_m": [
+        -0.0614,
+        -0.0103,
+        0.1044
+      ],
+      "bbox_max_m": [
+        -0.0366,
+        0.0103,
+        0.1333
+      ]
+    },
+    {
+      "name": "GlobeSphere",
+      "triangles": 2000,
+      "vertices": 1002,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_vintage-globe-brass"
+      ],
+      "bbox_min_m": [
+        -0.1104,
+        -0.103,
+        0.1155
+      ],
+      "bbox_max_m": [
+        0.0953,
+        0.103,
+        0.3211
+      ]
+    }
+  ],
+  "built_at_utc": "2026-12-24T19:35:27.467147+00:00",
+  "blender_version": "4.5.13 LTS",
+  "texture_resolution": 2048,
+  "has_lod1": true,
+  "lod1_triangles": 3544,
+  "collider_triangles": 72,
+  "collider_mode": "convex",
+  "has_glass": false,
+  "has_emission": false,
+  "files": {
+    "fbx": {
+      "name": "vintage-globe-brass.fbx",
+      "bytes": 479148,
+      "sha256": "16d04246ee9b183c3c2bec299a0b09c3bd001b348a517f33d375cfb63512594f"
+    },
+    "glb": {
+      "name": "vintage-globe-brass.glb",
+      "bytes": 7799868,
+      "sha256": "e69232852e3428c661f5a96ecdebebf2c422cdc935f4b8f2a25ca48c7d3a5d8d"
+    },
+    "collider": {
+      "name": "vintage-globe-brass_collider.fbx",
+      "bytes": 13260,
+      "sha256": "0f1ab9eb7b233d5ad0e8c4d1482b2a167240ef104ddafaec38144c903d16cdac"
+    },
+    "lod1": {
+      "name": "vintage-globe-brass_lod1.fbx",
+      "bytes": 389484,
+      "sha256": "ff46a38083ad655423bc09ffdbcc1a019f8617abd184e6e5977df08a09f8af8c"
+    }
+  },
+  "textures": {
+    "albedo": {
+      "name": "albedo.png",
+      "bytes": 2540447
+    },
+    "roughness": {
+      "name": "roughness.png",
+      "bytes": 908624
+    },
+    "metallic": {
+      "name": "metallic.png",
+      "bytes": 36837
+    },
+    "normal": {
+      "name": "normal.png",
+      "bytes": 1983557
+    },
+    "ao": {
+      "name": "ao.png",
+      "bytes": 942204
+    },
+    "metallic_smoothness": {
+      "name": "metallic_smoothness.png",
+      "bytes": 1330284
+    }
+  },
+  "reimport": {
+    "fbx": {
+      "ok": true,
+      "file": "vintage-globe-brass.fbx",
+      "file_bytes": 479148,
+      "mesh_objects": 1,
+      "vertices": 2515,
+      "triangles": 4990,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_vintage-globe-brass"
+      ],
+      "bbox_min_m": [
+        -0.11042,
+        -0.103,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.11042,
+        0.103,
+        0.33996
+      ],
+      "dimensions_m": [
+        0.22083,
+        0.206,
+        0.33996
+      ]
+    },
+    "lod1": {
+      "ok": true,
+      "file": "vintage-globe-brass_lod1.fbx",
+      "file_bytes": 389484,
+      "mesh_objects": 1,
+      "vertices": 1792,
+      "triangles": 3544,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_vintage-globe-brass"
+      ],
+      "bbox_min_m": [
+        -0.11045,
+        -0.103,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.11042,
+        0.103,
+        0.33996
+      ],
+      "dimensions_m": [
+        0.22087,
+        0.20599,
+        0.33996
+      ]
+    },
+    "glb": {
+      "ok": true,
+      "file": "vintage-globe-brass.glb",
+      "file_bytes": 7799868,
+      "mesh_objects": 1,
+      "vertices": 4253,
+      "triangles": 4990,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_vintage-globe-brass"
+      ],
+      "bbox_min_m": [
+        -0.11042,
+        -0.103,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.11042,
+        0.103,
+        0.33996
+      ],
+      "dimensions_m": [
+        0.22083,
+        0.206,
+        0.33996
+      ]
+    }
+  }
+}

@@ -1,0 +1,201 @@
+{
+  "prop_id": "wooden-desk-organizer",
+  "round": 2,
+  "reviewed_at": "2026-12-25T00:00:00Z",
+  "reviewer_model": "claude-opus-5-6 (effort:max, independent)",
+  "verdict": "PASS",
+  "blind_identification": "Recorded before opening meta.json: a walnut desktop organizer with three stepped compartments and a partly open drawer with a brass knob, holding pencils, a red-topped notepad and a brass ruler. Purpose: storing stationery on a desk. Recognized immediately.",
+  "evidence_inspected": [
+    "01_hero_blind.png",
+    "02_multiview_sheet.png",
+    "03_clay_wire_sheet.png",
+    "04_closeup_joints.png",
+    "05_cross_section.png",
+    "06_export_reimport_compare.png",
+    "metrics.json"
+  ],
+  "parts_checked": [
+    {
+      "id": "P01",
+      "name": "side_left / side_right",
+      "status": "PASS"
+    },
+    {
+      "id": "P02",
+      "name": "front_lip",
+      "status": "PASS"
+    },
+    {
+      "id": "P03",
+      "name": "front_rail",
+      "status": "PASS"
+    },
+    {
+      "id": "P04",
+      "name": "back_panel",
+      "status": "PASS"
+    },
+    {
+      "id": "P05",
+      "name": "base_panel",
+      "status": "PASS"
+    },
+    {
+      "id": "P06",
+      "name": "tray_floor",
+      "status": "PASS"
+    },
+    {
+      "id": "P07",
+      "name": "divider_front / divider_rear",
+      "status": "PASS"
+    },
+    {
+      "id": "P08",
+      "name": "drawer_front",
+      "status": "PASS"
+    },
+    {
+      "id": "P09",
+      "name": "drawer_side_left / drawer_side_right / drawer_back / drawer_bottom",
+      "status": "PASS"
+    },
+    {
+      "id": "P10",
+      "name": "knob / knob_shank",
+      "status": "PASS"
+    },
+    {
+      "id": "P11",
+      "name": "ruler / ruler_scale",
+      "status": "PASS"
+    },
+    {
+      "id": "P12",
+      "name": "notepad (pad_board, pad_sheaf_rear/middle/front, pad_tape, pad_rules)",
+      "status": "PASS"
+    },
+    {
+      "id": "P13",
+      "name": "pencils: navy, brick, teal, mustard (shaft, cedar, lead, ferrule, eraser)",
+      "status": "PASS"
+    }
+  ],
+  "joints_checked": [
+    {
+      "id": "J01",
+      "pair": "side panels, back_panel, front_rail <-> floor",
+      "intent": "grounding",
+      "status": "PASS",
+      "note": "All four perimeter boards reach z 0.000 m. The base panel is raised 2.5 mm, visible as a recess in the underside view."
+    },
+    {
+      "id": "J02",
+      "pair": "front_lip <-> side_left / side_right",
+      "intent": "finger joint",
+      "status": "PASS",
+      "note": "Prior F01 (S1) is fixed. The black void at the rear lower corner of the lowest lip finger is gone in Macro 1, and the light specks seen in the round 1 Right and Left views no longer appear."
+    },
+    {
+      "id": "J03",
+      "pair": "front_rail <-> side_left / side_right",
+      "intent": "finger joint",
+      "status": "PASS",
+      "note": "The small dark notch above the rail finger in the round 1 macro is closed as well. No light leak in the side views."
+    },
+    {
+      "id": "J04",
+      "pair": "back_panel <-> side_left / side_right",
+      "intent": "finger joint",
+      "status": "PASS",
+      "note": "Interlocked with no opening in the Back, Right and Left views. Finger ends are now 0.1 mm proud instead of 0.5 mm, so prior F03 is fixed."
+    },
+    {
+      "id": "J05",
+      "pair": "base_panel <-> sides, front_rail, back_panel",
+      "intent": "groove",
+      "status": "PASS",
+      "note": "Housed 3 mm into the boards on all four sides."
+    },
+    {
+      "id": "J06",
+      "pair": "tray_floor <-> sides, front_lip, divider_rear",
+      "intent": "dado",
+      "status": "PASS",
+      "note": "Housed 3 mm into the sides and lip and 2.5 mm into the rear divider. Continuous in the section view."
+    },
+    {
+      "id": "J07",
+      "pair": "divider_front / divider_rear <-> sides, tray_floor, base_panel",
+      "intent": "dado",
+      "status": "PASS",
+      "note": "Both dividers enter the sides by 3 mm, and each is set 2.5 mm into the panel below it."
+    },
+    {
+      "id": "J08",
+      "pair": "drawer sides <-> front_rail, base_panel",
+      "intent": "sliding bearing",
+      "status": "PASS",
+      "note": "Drawer sides run at z 0.0080 m on the rail top (0.0080 m) and base top (0.0079 m). They reach 0.7 mm below the drawer front, so the front clears the rail. Clearance around the drawer front is an even 0.6 to 0.7 mm."
+    },
+    {
+      "id": "J09",
+      "pair": "drawer_bottom / drawer_back / drawer sides <-> each other and drawer_front",
+      "intent": "groove",
+      "status": "PASS",
+      "note": "Bottom and back are housed 2.5 mm into the sides. The sides enter the front by 3 mm and the bottom by 2.5 mm. The drawer cavity is real."
+    },
+    {
+      "id": "J10",
+      "pair": "knob / knob_shank <-> drawer_front",
+      "intent": "fastener",
+      "status": "PASS",
+      "note": "Shank runs 5.5 mm into the 7 mm drawer front, and the knob base is seated 0.4 mm. No gap in Macro 2."
+    },
+    {
+      "id": "J11",
+      "pair": "standing pencils and ruler <-> base_panel and compartment walls",
+      "intent": "resting contact",
+      "status": "PASS",
+      "note": "All stand on the base top at 0.0079 m and lean on the back panel or rear divider."
+    },
+    {
+      "id": "J12",
+      "pair": "notepad and mustard pencil <-> tray_floor",
+      "intent": "resting contact",
+      "status": "PASS",
+      "note": "Both rest on the tray top at 0.0456 m. The notepad leans on the rear divider."
+    }
+  ],
+  "structural_review": {
+    "fastening": "PASS - Finger joints are closed at every visible corner, grooves and dados are seated 2.5 to 3 mm, and the knob shank runs 5.5 mm into the drawer front.",
+    "load_path": "PASS - Contents load the tray and base panels, which are housed in the sides, front and back boards that stand on the floor.",
+    "stability": "PASS - Center of mass is 48 mm high with a 0.050 m stability margin, including the partly open drawer.",
+    "material_grain_direction": "PASS - Grain runs along each board. Prior F02 (S2) is fixed: the lines are now fine and shallow, the panels read as flat boards, and finger ends show a distinct end-grain tone."
+  },
+  "severity_counts": {
+    "S0": 0,
+    "S1": 0,
+    "S2": 0,
+    "S3": 2
+  },
+  "findings": [
+    {
+      "id": "F01",
+      "severity": "S3",
+      "location": "LOD1 (06 and metrics.json)",
+      "observed": "Unchanged from round 1 (prior F04). LOD1 has 3978 triangles against 4644 in LOD0, a reduction of only 14 percent. Shape and openings are preserved.",
+      "impact": "Switching to LOD1 saves very little.",
+      "fix_instruction": "Simplify the 620-triangle knob and the pencil ends hidden inside the compartments for LOD1."
+    },
+    {
+      "id": "F02",
+      "severity": "S3",
+      "location": "ruler, just below the compartment rim (04 Macro 4)",
+      "observed": "Unchanged from round 1 (prior F05). The clean brass changes to a mottled dark patch with an irregular boundary.",
+      "impact": "It reads as a stain instead of soft shade inside the compartment. It is only noticeable up close.",
+      "fix_instruction": "Keep occlusion out of the brass base color, or soften the transition."
+    }
+  ],
+  "summary": "PASS: both blocking findings from round 1 are resolved, since the front-lip finger joints no longer have open corners and the walnut grain now reads as flat boards. No new S0 to S2 defect was found, and the two remaining items (small LOD1 saving, dark patch on the ruler) are optional polish."
+}

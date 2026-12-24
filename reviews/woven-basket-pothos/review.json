@@ -1,0 +1,195 @@
+{
+  "prop_id": "woven-basket-pothos",
+  "round": 2,
+  "reviewed_at": "2026-12-25T00:00:00Z",
+  "reviewer_model": "claude-opus-5-6 (effort:max, independent)",
+  "verdict": "PASS",
+  "blind_identification": "A variegated pothos houseplant, with a mound of heart-shaped leaves and a few trailing vines, in a round coiled basket with a rope rim. One rope loop handle shows on the right; the other is hidden behind leaves. It reads at once as indoor plant decor. The review request had already named the prop, so this confirms that it is recognisable but is not a true blind test.",
+  "evidence_inspected": [
+    "01_hero_blind.png",
+    "02_multiview_sheet.png",
+    "03_clay_wire_sheet.png",
+    "04_closeup_joints.png",
+    "05_cross_section.png",
+    "06_export_reimport_compare.png",
+    "metrics.json"
+  ],
+  "parts_checked": [
+    {
+      "id": "P01",
+      "name": "basket_body",
+      "status": "PASS"
+    },
+    {
+      "id": "P02",
+      "name": "basket_rim_rope",
+      "status": "PASS"
+    },
+    {
+      "id": "P03",
+      "name": "basket_handles (2)",
+      "status": "PASS"
+    },
+    {
+      "id": "P04",
+      "name": "handle_bindings (4)",
+      "status": "PASS"
+    },
+    {
+      "id": "P05",
+      "name": "nursery_pot",
+      "status": "PASS"
+    },
+    {
+      "id": "P06",
+      "name": "soil",
+      "status": "PASS"
+    },
+    {
+      "id": "P07",
+      "name": "pothos_stems (22)",
+      "status": "PASS"
+    },
+    {
+      "id": "P08",
+      "name": "pothos_leaves (22)",
+      "status": "PASS"
+    }
+  ],
+  "joints_checked": [
+    {
+      "id": "J01",
+      "pair": "basket_body <-> ground",
+      "intent": "grounding",
+      "status": "PASS",
+      "note": "Lowest point is z 0.0 mm and the section shows a flat base on the floor. A trailing leaf hides part of the contact line in Macro 1; the visible parts show a clean contact shadow and no gap."
+    },
+    {
+      "id": "J02",
+      "pair": "basket_handles <-> handle_bindings",
+      "intent": "handle termination",
+      "status": "PASS",
+      "note": "Round 1 F01 (S1) is resolved. All four ends pass into a three-turn binding, seen in Macro 3 and in the Right, Left and Top views. The rope stops about 4 mm inside the binding ends in Y, so no cut end is exposed."
+    },
+    {
+      "id": "J03",
+      "pair": "handle_bindings <-> basket_body",
+      "intent": "lashing seat",
+      "status": "PASS",
+      "note": "The bindings are seated in the top coil. In the handle section both cut bindings meet the cut wall, and Macro 3 shows no gap around them."
+    },
+    {
+      "id": "J04",
+      "pair": "basket_rim_rope <-> basket_body",
+      "intent": "rim binding",
+      "status": "PASS",
+      "note": "The rope overlaps the top of the body by 7.8 mm (z 152.2 to 160.0 mm) and runs as a closed ring with no loose end."
+    },
+    {
+      "id": "J05",
+      "pair": "nursery_pot <-> basket floor",
+      "intent": "resting contact",
+      "status": "PASS",
+      "note": "The pot base at z 11.5 mm sits on the basket floor in the section, with a real air gap around its sides."
+    },
+    {
+      "id": "J06",
+      "pair": "soil <-> nursery_pot",
+      "intent": "fill",
+      "status": "PASS",
+      "note": "Soil fills the pot from z 14.0 to 156.0 mm, below the pot rim at 165.0 mm."
+    },
+    {
+      "id": "J07",
+      "pair": "pothos_stems <-> soil",
+      "intent": "planted",
+      "status": "PASS",
+      "note": "Stems continue below the soil surface, the deepest to z 80.6 mm."
+    },
+    {
+      "id": "J08",
+      "pair": "pothos_stems <-> pothos_leaves",
+      "intent": "attachment",
+      "status": "PASS",
+      "note": "Round 1 F04 (S2) is resolved. No black slivers show in the Right, Left or Back views, and no leaf floats. A minor close-range remainder is listed in F06."
+    },
+    {
+      "id": "J09",
+      "pair": "trailing vines <-> rim",
+      "intent": "drape",
+      "status": "PASS",
+      "note": "Vines cross the rim and run through to their leaves; none ends in mid-air. The hard bends are listed in F01."
+    }
+  ],
+  "structural_review": {
+    "fastening": "PASS - Each of the four rope handle ends is lashed to the top coil with a three-turn binding that covers the cut end.",
+    "load_path": "PASS - Lifting load runs from the handle rope through the bindings into the top coil of the wall. Plant, soil and pot rest on the basket floor and the ground.",
+    "stability": "PASS - Centre of mass is 2.8 mm off the axis at 124.2 mm height, with an 84.6 mm stability margin.",
+    "material_grain_direction": "PASS - Coils run around the body with the wraps crossing them, and the strand lines twist along the rim and handle ropes."
+  },
+  "severity_counts": {
+    "S0": 0,
+    "S1": 0,
+    "S2": 0,
+    "S3": 7
+  },
+  "findings": [
+    {
+      "id": "F01",
+      "severity": "S3",
+      "location": "trailing vines in pothos_stems; Right and Left views above the rim, Macro 2 and Macro 3",
+      "observed": "The vines still turn in a few hard corners. Where they cross the rim they form flat-topped arches that show against the background in the side views. Carried over from round 1 F05.",
+      "impact": "They look like bent wire from the side and at close range. They are thin, connected at both ends and mostly hidden by leaves from the front.",
+      "fix_instruction": "Move rings from the straight upright petioles to the rim crossing and the hanging bends, so that each turn is spread over at least 4 rings."
+    },
+    {
+      "id": "F02",
+      "severity": "S3",
+      "location": "handle_bindings; right edge of Macro 2, Front and Back views where the handles meet the basket",
+      "observed": "The outer end of the binding is a flat polygon that renders very dark brown next to light tan turns. In the Front and Back views it shows as small dark spots beside the handles.",
+      "impact": "The spots can pass for small holes at a glance, although the mesh is closed and the rope end is covered.",
+      "fix_instruction": "Dome the end cap by moving its centre vertex outward, and check the baked occlusion on that face."
+    },
+    {
+      "id": "F03",
+      "severity": "S3",
+      "location": "pothos_leaves outline; Macro 1, Macro 2 and Macro 4",
+      "observed": "Round 1 F03 (S2) is resolved: the leaves read as curved hearts with drawn-out tips in the hero and multiview images. At close range the outline still shows straight segments, most clearly at the single corner on each side where the tip begins.",
+      "impact": "Slight low-poly look when the plant is held close to the face.",
+      "fix_instruction": "Add one outline point per side just above the tip. This costs 88 triangles for 22 leaves, which can come from the hidden inner wall of basket_body."
+    },
+    {
+      "id": "F04",
+      "severity": "S3",
+      "location": "pothos_leaves texture; Macro 1, Macro 2 and Macro 4",
+      "observed": "Fine, evenly spaced ribs run along the blade and across the cream streaks, and the streak edges are stair-stepped.",
+      "impact": "Pothos side veins angle out from the midrib, so the ribs look like corduroy up close. They are faint in the hero image.",
+      "fix_instruction": "Replace the parallel ribs with soft side veins angled from the midrib, and give the leaf islands more texture space."
+    },
+    {
+      "id": "F05",
+      "severity": "S3",
+      "location": "basket_body surface; Macro 2, Macro 3 and Underside view",
+      "observed": "The wraps around each coil are mostly colour with little relief, the brown bands kink halfway up each coil, and a hard-edged darker strip runs directly below the rim rope. The flat base shows radial stripes converging on the centre, with no coil rings visible at this size.",
+      "impact": "The coils are real geometry and the basket reads correctly at normal distance, but the weave looks printed at close range.",
+      "fix_instruction": "Deepen the grooves between wraps in the normal map, keep the bands straight across each coil, soften the strip below the rim, and add concentric coil rings to the base."
+    },
+    {
+      "id": "F06",
+      "severity": "S3",
+      "location": "leaf and petiole junctions; Macro 4",
+      "observed": "A petiole ends as a short square stub at the notch of the lower left leaf, and one leaf base near the upper middle still shades to almost black.",
+      "impact": "Noticeable only at close range. Neither shows in the three views that failed in round 1.",
+      "fix_instruction": "Taper the petiole end into the midrib and raise the minimum baked occlusion at the leaf bases."
+    },
+    {
+      "id": "F07",
+      "severity": "S3",
+      "location": "basket_body in LOD1; 06_export_reimport_compare",
+      "observed": "The stitch pattern is still less regular in LOD1 than in LOD0. The rim opening, handles and overall size are preserved, and the top is only 1.5 mm lower. Carried over from round 1 F06.",
+      "impact": "The basket surface may shift slightly when the LOD switches.",
+      "fix_instruction": "Keep the coil edge loops during decimation and take the reduction from the inner wall, nursery pot and soil."
+    }
+  ],
+  "summary": "All four blocking findings from round 1 are resolved: every handle end is lashed to the top coil with a three-turn binding, the rim and handles read as twisted rope, the leaves have curved heart outlines, and the black slivers at the leaf joints are gone from the Right, Left and Back views. No S0, S1 or S2 issue was found in the six evidence images or metrics; seven optional S3 polish items remain, including the vine bends and LOD1 pattern shift carried over from round 1."
+}

@@ -1,0 +1,200 @@
+{
+  "prop_id": "steel-toolbox-olive",
+  "round": 2,
+  "reviewed_at": "2026-12-25T00:00:00Z",
+  "reviewer_model": "claude-opus-5-6 (effort:max, independent)",
+  "verdict": "PASS",
+  "blind_identification": "A hip-roof steel toolbox in olive paint, with a black-gripped carrying handle, two brass draw latches and a center padlock hasp. Its purpose, carrying and locking away hand tools, was clear from the hero image before opening any metadata.",
+  "evidence_inspected": [
+    "01_hero_blind.png",
+    "02_multiview_sheet.png",
+    "03_clay_wire_sheet.png",
+    "04_closeup_joints.png",
+    "05_cross_section.png",
+    "06_export_reimport_compare.png",
+    "metrics.json"
+  ],
+  "parts_checked": [
+    {
+      "id": "P01",
+      "name": "Tub body and folded end pans",
+      "status": "PASS"
+    },
+    {
+      "id": "P02",
+      "name": "Hip-roof lid and lid end pans",
+      "status": "PASS"
+    },
+    {
+      "id": "P03",
+      "name": "Rolled lid edge",
+      "status": "PASS"
+    },
+    {
+      "id": "P04",
+      "name": "Skids under the tub (corner_ribs)",
+      "status": "PASS"
+    },
+    {
+      "id": "P05",
+      "name": "Piano hinge",
+      "status": "PASS"
+    },
+    {
+      "id": "P06",
+      "name": "Draw latches (2): strike plate, bail, lever, base plate",
+      "status": "PASS"
+    },
+    {
+      "id": "P07",
+      "name": "Padlock hasp: strap, knuckle, slot, staple",
+      "status": "PASS"
+    },
+    {
+      "id": "P08",
+      "name": "Rivets",
+      "status": "PASS"
+    },
+    {
+      "id": "P09",
+      "name": "Handle tube and pins",
+      "status": "PASS"
+    },
+    {
+      "id": "P10",
+      "name": "Handle grip",
+      "status": "PASS"
+    },
+    {
+      "id": "P11",
+      "name": "Handle saddles (2)",
+      "status": "PASS"
+    },
+    {
+      "id": "P12",
+      "name": "Olive paint finish and weathering (round 1 S2, now resolved)",
+      "status": "PASS"
+    },
+    {
+      "id": "P13",
+      "name": "Diagnostics: UV0 checker without severe stretch, no red faces in the normals view",
+      "status": "PASS"
+    },
+    {
+      "id": "P14",
+      "name": "Exports: FBX 4992, LOD1 4254, GLB 4992 triangles, matching size and hardware intact in LOD1",
+      "status": "PASS"
+    }
+  ],
+  "joints_checked": [
+    {
+      "id": "J01",
+      "pair": "Skids <-> Floor",
+      "intent": "grounding",
+      "status": "PASS",
+      "note": "Both skids touch z = 0 and lift the tub 5.5 mm off the floor. Macro 4 shows the rear rib meeting the ground."
+    },
+    {
+      "id": "J02",
+      "pair": "Tub sheet <-> Tub end pans",
+      "intent": "folded seam",
+      "status": "PASS",
+      "note": "The end-pan flanges overlap the tub sheet by about 11 mm."
+    },
+    {
+      "id": "J03",
+      "pair": "Lid sheet <-> Lid end pans",
+      "intent": "folded seam",
+      "status": "PASS",
+      "note": "The end-pan flanges overlap the lid sheet by about 14 mm."
+    },
+    {
+      "id": "J04",
+      "pair": "Lid skirt <-> Tub rim",
+      "intent": "overlap",
+      "status": "PASS",
+      "note": "The skirt covers the rim by 9 mm. Both sections show thin sheet walls and an open interior."
+    },
+    {
+      "id": "J05",
+      "pair": "Lid <-> Tub through the piano hinge",
+      "intent": "fastener",
+      "status": "PASS",
+      "note": "Both leaves are riveted, and the knuckles interleave around a pin that is visible at the end. The hinge is set 0.5 mm into the tub wall."
+    },
+    {
+      "id": "J06",
+      "pair": "Latch bail <-> Strike hook and lever pivot",
+      "intent": "draw latch",
+      "status": "PASS",
+      "note": "The wire bail hooks under the strike plate at the top and ends on the pivot barrel at the bottom, so neither end is loose."
+    },
+    {
+      "id": "J07",
+      "pair": "Hasp strap <-> Staple",
+      "intent": "slot and staple",
+      "status": "PASS",
+      "note": "The staple comes out through a real slot in the strap."
+    },
+    {
+      "id": "J08",
+      "pair": "Handle tube <-> Saddles",
+      "intent": "pinned",
+      "status": "PASS",
+      "note": "Each tube end hangs on a pin between two saddle ears."
+    },
+    {
+      "id": "J09",
+      "pair": "Saddles <-> Lid crest",
+      "intent": "fastener",
+      "status": "PASS",
+      "note": "Each saddle plate is set 0.4 mm into the crest and held by two rivets."
+    },
+    {
+      "id": "J10",
+      "pair": "Grip <-> Handle tube",
+      "intent": "sleeve",
+      "status": "PASS",
+      "note": "The grip covers 120 mm of the straight run, with no gap at the end shown in Macro 3."
+    }
+  ],
+  "structural_review": {
+    "fastening": "PASS - Hinge, latches, hasp and saddles are all riveted, and the handle is pinned.",
+    "load_path": "PASS - Lifting load goes from the handle through pins, saddles and rivets into the lid, then through the hinge, latches and hasp into the tub.",
+    "stability": "PASS - The center of mass is 83 mm high and stays well inside the skids, with a 0.083 m margin in metrics.json.",
+    "material_grain_direction": "N/A - No wood parts."
+  },
+  "severity_counts": {
+    "S0": 0,
+    "S1": 0,
+    "S2": 0,
+    "S3": 3
+  },
+  "findings": [
+    {
+      "id": "F01",
+      "severity": "S3",
+      "location": "Rolled lid edge (01_hero_blind; 02 Front; 04 Macro 1 and 2)",
+      "observed": "Partly improved since round 1 (F02). The paint chips now have crisp edges with uneven lengths and gaps, but they are still near-white, and their outlines look stepped at macro distance.",
+      "impact": "The placement makes sense for real wear, so this is polish. Up close, the marks read slightly as white paint instead of bare steel.",
+      "fix_instruction": "Darken the exposed metal toward mid-gray steel and smooth the stepped outline of the chip mask."
+    },
+    {
+      "id": "F02",
+      "severity": "S3",
+      "location": "Grip ends and rivet heads (04 Macro 2 and 3)",
+      "observed": "Unchanged since round 1 (F03). The grip is still 12-sided (48 vertices in metrics.json) and shows corners at its end rim. The brass-plate and saddle rivet heads are 8-sided.",
+      "impact": "These are small parts and the corners show only at close range.",
+      "fix_instruction": "Raise the grip to 16 or 18 segments, which adds about 32 or 48 triangles. Only 8 are free under the 5000 cap, so recover the rest from low-visibility geometry such as the inner side of the end pans, keeping the mesh closed."
+    },
+    {
+      "id": "F03",
+      "severity": "S3",
+      "location": "LOD1 export (06 Re-import LOD1; metrics.json)",
+      "observed": "LOD1 has 4254 triangles against 4992 in the full model, a reduction of about 15%.",
+      "impact": "LOD1 keeps the shape, openings and supports, but it saves little rendering cost at a distance.",
+      "fix_instruction": "Simplify or drop the latch, hasp and hinge rivets (624 triangles in the full model) in LOD1, and keep the latches, hasp, hinge, handle and skids."
+    }
+  ],
+  "summary": "PASS with no S0, S1 or S2 findings: the round 1 scuff problem is fixed, with clean panel centers and wear in varied directions gathered at the lower edges, corners, latches and handle saddles. Construction, normals, UVs and all three exports show no regressions, and the three S3 notes are optional polish."
+}

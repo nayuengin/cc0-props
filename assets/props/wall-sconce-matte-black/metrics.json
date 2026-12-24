@@ -1,0 +1,519 @@
+{
+  "prop_id": "wall-sconce-matte-black",
+  "budget_tier": "medium",
+  "budget_range_tris": [
+    400,
+    5000
+  ],
+  "triangles": 4982,
+  "polygons": 2978,
+  "vertices": 2523,
+  "invalid_vertices": 0,
+  "degenerate_faces": 0,
+  "zero_length_edges": 0,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "loose_vertices": 0,
+  "missing_material_faces": 0,
+  "uv_layers_min": 2,
+  "bbox_min_m": [
+    -0.07449,
+    -0.10993,
+    0.0
+  ],
+  "bbox_max_m": [
+    0.07449,
+    0.10993,
+    0.3
+  ],
+  "dimensions_m": [
+    0.14898,
+    0.21987,
+    0.3
+  ],
+  "center_of_mass_m": [
+    0.0,
+    -0.00689,
+    0.12171
+  ],
+  "stability_margin_m": -0.01537,
+  "wall_mounted": true,
+  "grounded_ok": true,
+  "centered_ok": true,
+  "stable_ok": true,
+  "within_budget": true,
+  "hard_gate_pass": true,
+  "hard_gate_errors": [],
+  "parts": [
+    {
+      "name": "backplate",
+      "triangles": 392,
+      "vertices": 198,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_wall-sconce-matte-black"
+      ],
+      "bbox_min_m": [
+        -0.0625,
+        0.1007,
+        0.1276
+      ],
+      "bbox_max_m": [
+        0.0625,
+        0.1099,
+        0.2524
+      ]
+    },
+    {
+      "name": "backplate_boss",
+      "triangles": 140,
+      "vertices": 72,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_wall-sconce-matte-black"
+      ],
+      "bbox_min_m": [
+        -0.0361,
+        0.0984,
+        0.1539
+      ],
+      "bbox_max_m": [
+        0.0361,
+        0.1039,
+        0.2261
+      ]
+    },
+    {
+      "name": "mounting_screw_left",
+      "triangles": 132,
+      "vertices": 68,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_wall-sconce-matte-black"
+      ],
+      "bbox_min_m": [
+        -0.0489,
+        0.0989,
+        0.1847
+      ],
+      "bbox_max_m": [
+        -0.0381,
+        0.1049,
+        0.1953
+      ]
+    },
+    {
+      "name": "mounting_screw_right",
+      "triangles": 132,
+      "vertices": 68,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_wall-sconce-matte-black"
+      ],
+      "bbox_min_m": [
+        0.0381,
+        0.0989,
+        0.1847
+      ],
+      "bbox_max_m": [
+        0.0489,
+        0.1049,
+        0.1953
+      ]
+    },
+    {
+      "name": "hub_collar",
+      "triangles": 500,
+      "vertices": 252,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_wall-sconce-matte-black"
+      ],
+      "bbox_min_m": [
+        -0.0245,
+        0.0727,
+        0.1655
+      ],
+      "bbox_max_m": [
+        0.0245,
+        0.1004,
+        0.2145
+      ]
+    },
+    {
+      "name": "gooseneck_arm",
+      "triangles": 596,
+      "vertices": 300,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_wall-sconce-matte-black"
+      ],
+      "bbox_min_m": [
+        -0.0065,
+        -0.0416,
+        0.1835
+      ],
+      "bbox_max_m": [
+        0.0065,
+        0.0879,
+        0.3
+      ]
+    },
+    {
+      "name": "gallery_cup",
+      "triangles": 318,
+      "vertices": 161,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_wall-sconce-matte-black"
+      ],
+      "bbox_min_m": [
+        -0.0362,
+        -0.0711,
+        0.15
+      ],
+      "bbox_max_m": [
+        0.0362,
+        0.0009,
+        0.192
+      ]
+    },
+    {
+      "name": "gallery_ferrule",
+      "triangles": 76,
+      "vertices": 40,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_wall-sconce-matte-black"
+      ],
+      "bbox_min_m": [
+        -0.0112,
+        -0.0463,
+        0.1855
+      ],
+      "bbox_max_m": [
+        0.0112,
+        -0.0239,
+        0.199
+      ]
+    },
+    {
+      "name": "knurled_ring_front",
+      "triangles": 220,
+      "vertices": 112,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_wall-sconce-matte-black"
+      ],
+      "bbox_min_m": [
+        -0.0389,
+        -0.074,
+        0.1652
+      ],
+      "bbox_max_m": [
+        0.0389,
+        -0.0351,
+        0.1752
+      ]
+    },
+    {
+      "name": "knurled_ring_back",
+      "triangles": 220,
+      "vertices": 112,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_wall-sconce-matte-black"
+      ],
+      "bbox_min_m": [
+        -0.0389,
+        -0.0351,
+        0.1652
+      ],
+      "bbox_max_m": [
+        0.0389,
+        0.0039,
+        0.1752
+      ]
+    },
+    {
+      "name": "milk_glass_globe",
+      "triangles": 1744,
+      "vertices": 874,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_wall-sconce-matte-black"
+      ],
+      "bbox_min_m": [
+        -0.0745,
+        -0.1099,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.0745,
+        0.0398,
+        0.1692
+      ]
+    },
+    {
+      "name": "lampholder",
+      "triangles": 28,
+      "vertices": 16,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_wall-sconce-matte-black"
+      ],
+      "bbox_min_m": [
+        -0.015,
+        -0.0501,
+        0.136
+      ],
+      "bbox_max_m": [
+        0.015,
+        -0.0201,
+        0.175
+      ]
+    },
+    {
+      "name": "bulb",
+      "triangles": 58,
+      "vertices": 31,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_wall-sconce-matte-black"
+      ],
+      "bbox_min_m": [
+        -0.025,
+        -0.0567,
+        0.069
+      ],
+      "bbox_max_m": [
+        0.025,
+        -0.0134,
+        0.142
+      ]
+    },
+    {
+      "name": "thumbscrew_0",
+      "triangles": 142,
+      "vertices": 73,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_wall-sconce-matte-black"
+      ],
+      "bbox_min_m": [
+        -0.0056,
+        -0.0837,
+        0.1527
+      ],
+      "bbox_max_m": [
+        0.0056,
+        -0.0639,
+        0.1637
+      ]
+    },
+    {
+      "name": "thumbscrew_1",
+      "triangles": 142,
+      "vertices": 73,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_wall-sconce-matte-black"
+      ],
+      "bbox_min_m": [
+        0.024,
+        -0.0223,
+        0.1527
+      ],
+      "bbox_max_m": [
+        0.0442,
+        -0.0063,
+        0.1637
+      ]
+    },
+    {
+      "name": "thumbscrew_2",
+      "triangles": 142,
+      "vertices": 73,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_wall-sconce-matte-black"
+      ],
+      "bbox_min_m": [
+        -0.0442,
+        -0.0223,
+        0.1527
+      ],
+      "bbox_max_m": [
+        -0.024,
+        -0.0063,
+        0.1637
+      ]
+    }
+  ],
+  "built_at_utc": "2026-12-24T20:29:14.902302+00:00",
+  "blender_version": "4.5.13 LTS",
+  "texture_resolution": 2048,
+  "has_lod1": true,
+  "lod1_triangles": 3912,
+  "collider_triangles": 72,
+  "collider_mode": "convex",
+  "has_glass": false,
+  "has_emission": true,
+  "files": {
+    "fbx": {
+      "name": "wall-sconce-matte-black.fbx",
+      "bytes": 492924,
+      "sha256": "bee3e0260bddb03ef30a96984de66659b0656dd69b039afa2a6caaaebcd09c7d"
+    },
+    "glb": {
+      "name": "wall-sconce-matte-black.glb",
+      "bytes": 6514116,
+      "sha256": "27b6bc70f6edfd6ea1792801e7cdee77929c163b4540fe02096bdaead7f94045"
+    },
+    "collider": {
+      "name": "wall-sconce-matte-black_collider.fbx",
+      "bytes": 13292,
+      "sha256": "875b6116205135cd155779a7eacec9beec00b6dc920f9900d536b45921b0bcf2"
+    },
+    "lod1": {
+      "name": "wall-sconce-matte-black_lod1.fbx",
+      "bytes": 451660,
+      "sha256": "35f7f080ef8f0de8124511ea8af8485129523f1231a955cb87919c86c58df2b1"
+    }
+  },
+  "textures": {
+    "albedo": {
+      "name": "albedo.png",
+      "bytes": 1508683
+    },
+    "roughness": {
+      "name": "roughness.png",
+      "bytes": 693509
+    },
+    "metallic": {
+      "name": "metallic.png",
+      "bytes": 98535
+    },
+    "normal": {
+      "name": "normal.png",
+      "bytes": 848228
+    },
+    "ao": {
+      "name": "ao.png",
+      "bytes": 908240
+    },
+    "emission": {
+      "name": "emission.png",
+      "bytes": 1184156
+    },
+    "metallic_smoothness": {
+      "name": "metallic_smoothness.png",
+      "bytes": 1162117
+    }
+  },
+  "reimport": {
+    "fbx": {
+      "ok": true,
+      "file": "wall-sconce-matte-black.fbx",
+      "file_bytes": 492924,
+      "mesh_objects": 1,
+      "vertices": 2523,
+      "triangles": 4982,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_wall-sconce-matte-black"
+      ],
+      "bbox_min_m": [
+        -0.07449,
+        -0.10993,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.07449,
+        0.10993,
+        0.3
+      ],
+      "dimensions_m": [
+        0.14898,
+        0.21987,
+        0.3
+      ]
+    },
+    "lod1": {
+      "ok": true,
+      "file": "wall-sconce-matte-black_lod1.fbx",
+      "file_bytes": 451660,
+      "mesh_objects": 1,
+      "vertices": 1988,
+      "triangles": 3912,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_wall-sconce-matte-black"
+      ],
+      "bbox_min_m": [
+        -0.07443,
+        -0.11003,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.07444,
+        0.10993,
+        0.3
+      ],
+      "dimensions_m": [
+        0.14887,
+        0.21996,
+        0.3
+      ]
+    },
+    "glb": {
+      "ok": true,
+      "file": "wall-sconce-matte-black.glb",
+      "file_bytes": 6514116,
+      "mesh_objects": 1,
+      "vertices": 5536,
+      "triangles": 4982,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_wall-sconce-matte-black"
+      ],
+      "bbox_min_m": [
+        -0.07449,
+        -0.10993,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.07449,
+        0.10993,
+        0.3
+      ],
+      "dimensions_m": [
+        0.14898,
+        0.21987,
+        0.3
+      ]
+    }
+  }
+}

@@ -1,0 +1,192 @@
+{
+  "prop_id": "steel-toolbox-red",
+  "round": 2,
+  "reviewed_at": "2026-12-25T00:00:00Z",
+  "reviewer_model": "claude-opus-5-6 (effort:max, independent)",
+  "verdict": "PASS",
+  "blind_identification": "Red-painted steel hip-roof toolbox with a tubular carry handle and black grip, two chrome draw latches and a centre padlock hasp. Purpose: storing and carrying hand tools.",
+  "evidence_inspected": [
+    "01_hero_blind.png",
+    "02_multiview_sheet.png",
+    "03_clay_wire_sheet.png",
+    "04_closeup_joints.png",
+    "05_cross_section.png",
+    "06_export_reimport_compare.png",
+    "metrics.json"
+  ],
+  "parts_checked": [
+    {
+      "id": "P01",
+      "name": "Tub (hollow sheet-steel body)",
+      "status": "PASS"
+    },
+    {
+      "id": "P02",
+      "name": "Hip-roof lid",
+      "status": "PASS"
+    },
+    {
+      "id": "P03",
+      "name": "Lid rolled edge",
+      "status": "PASS"
+    },
+    {
+      "id": "P04",
+      "name": "Corner rib feet",
+      "status": "PASS"
+    },
+    {
+      "id": "P05",
+      "name": "Piano hinge (leaves, knuckles, pin, leaf rivets)",
+      "status": "PASS"
+    },
+    {
+      "id": "P06",
+      "name": "Left and right draw latches (plates, pivot, bail, rivets)",
+      "status": "PASS"
+    },
+    {
+      "id": "P07",
+      "name": "Padlock hasp (strap, knuckle, staple, rivets)",
+      "status": "PASS"
+    },
+    {
+      "id": "P08",
+      "name": "Handle tube and grip",
+      "status": "PASS"
+    },
+    {
+      "id": "P09",
+      "name": "Handle saddles, pins and rivets",
+      "status": "PASS"
+    },
+    {
+      "id": "P10",
+      "name": "LOD1 mesh",
+      "status": "PASS"
+    },
+    {
+      "id": "P11",
+      "name": "Pressed end caps on tub and lid",
+      "status": "PASS"
+    }
+  ],
+  "joints_checked": [
+    {
+      "id": "J01",
+      "pair": "lid <-> tub",
+      "intent": "overlap seating",
+      "status": "PASS",
+      "note": "The lid skirt reaches down to z=0.103 and the tub rim rises to z=0.112, a 9 mm overlap. Sections show real sheet thickness and a hollow interior."
+    },
+    {
+      "id": "J02",
+      "pair": "piano_hinge leaves <-> lid / tub",
+      "intent": "fastener",
+      "status": "PASS",
+      "note": "Prior F02 resolved: rivet heads now sit on both leaves, roughly 65-70 mm apart (Macro 4)."
+    },
+    {
+      "id": "J03",
+      "pair": "draw latch base <-> tub",
+      "intent": "fastener",
+      "status": "PASS",
+      "note": "Two rivets on the base plate (Macro 1)."
+    },
+    {
+      "id": "J04",
+      "pair": "latch hook plate <-> lid",
+      "intent": "fastener",
+      "status": "PASS",
+      "note": "Two rivets, with a folded lip that captures the bail. The dark patch beside the lip reads as the lip's reflection in the chrome, not a painted hole; it disappears in the front view."
+    },
+    {
+      "id": "J05",
+      "pair": "latch bail <-> hook lip / pivot barrel",
+      "intent": "captured wire",
+      "status": "PASS",
+      "note": "Both wire legs were traced from under the hook lip into the pivot barrel, clear of the rolled edge; no free ends."
+    },
+    {
+      "id": "J06",
+      "pair": "hasp strap <-> staple",
+      "intent": "slot",
+      "status": "PASS",
+      "note": "The staple loop passes through a real slot in the strap (Macro 2)."
+    },
+    {
+      "id": "J07",
+      "pair": "handle_tube <-> handle_saddles",
+      "intent": "pin",
+      "status": "PASS",
+      "note": "The tube end sits between two saddle ears and is held by a headed pin (Macro 3); the section shows both ends seated the same way."
+    },
+    {
+      "id": "J08",
+      "pair": "handle_saddles <-> lid crest",
+      "intent": "fastener",
+      "status": "PASS",
+      "note": "Base plates are riveted fore and aft and seated 0.4 mm into the crest (saddle min z=0.1646, lid top z=0.165)."
+    },
+    {
+      "id": "J09",
+      "pair": "corner rib feet <-> ground",
+      "intent": "grounding",
+      "status": "PASS",
+      "note": "Min z is 0.0 in both LOD0 and LOD1. The ribs carry the box and the tub end caps clear the floor by 5.5 mm."
+    },
+    {
+      "id": "J10",
+      "pair": "handle_grip <-> handle_tube",
+      "intent": "sleeve",
+      "status": "PASS",
+      "note": "The tube enters the grip end cleanly, with no gap or offset (Macro 3)."
+    },
+    {
+      "id": "J11",
+      "pair": "lid_rolled_edge end <-> hinge pin end",
+      "intent": "clearance",
+      "status": "PASS",
+      "note": "Prior F04 addressed: the bead now stops just outside the hinge pin instead of running into the barrel (Macro 4)."
+    }
+  ],
+  "structural_review": {
+    "fastening": "PASS - both hinge leaves are now riveted; latches, hasp and handle saddles are riveted and the handle is pinned",
+    "load_path": "PASS - handle to pins to saddles to lid, then through the front latches and the riveted rear hinge to the tub; rib feet carry the box on the ground",
+    "stability": "PASS - 0.083 m stability margin, COM centred at x=0.000, y=0.003 m",
+    "material_grain_direction": "N/A - sheet steel, plated hardware and rubber"
+  },
+  "severity_counts": {
+    "S0": 0,
+    "S1": 0,
+    "S2": 0,
+    "S3": 3
+  },
+  "findings": [
+    {
+      "id": "F01",
+      "severity": "S3",
+      "location": "LOD1 mesh - 06 middle panel and metrics.json",
+      "observed": "LOD1 re-imports at 4254 tris against 4992 in LOD0, a 15% reduction. Panel shading, openings and feet all match LOD0.",
+      "impact": "The LOD switch is visually safe but saves little rendering cost.",
+      "fix_instruction": "If a lighter LOD1 is wanted, simplify the rivets, hinge knuckles and latch wires further, and keep the lid and tub panels out of decimation as they are now."
+    },
+    {
+      "id": "F02",
+      "severity": "S3",
+      "location": "Grip end and saddle rivet (04 Macro 3), latch lever tip (04 Macro 1)",
+      "observed": "The grip's end chamfer, the saddle rivet head and the lever tip are cut into a few straight segments.",
+      "impact": "Noticeable only at very close range.",
+      "fix_instruction": "The budget is full (4992 of 5000 tris), so add segments here only if they can be moved from less visible parts."
+    },
+    {
+      "id": "F03",
+      "severity": "S3",
+      "location": "05_cross_section.png left panel - lid skirt and tub rim",
+      "observed": "The toolbox fills just over a quarter of the frame width, so the overlap is only a few pixels wide and the point where the lid bears on the tub cannot be seen.",
+      "impact": "Overlap and wall thickness are confirmed, but a vertical stop for the lid is not. The area is hidden when the lid is closed, and the hinge and latches hold the lid in place.",
+      "fix_instruction": "Add a close section crop at the front rim in the next evidence run. If it shows no stop, add a small inner ledge where the lid meets the tub rim."
+    }
+  ],
+  "summary": "Accepted: both prior S2 findings are resolved, with LOD1 panels now shading the same even red as the FBX and GLB, and rivets fastening both hinge leaves to the lid and tub. No S0-S2 defects were found in the rest of the model; three optional S3 notes cover LOD1 savings, close-range facets and section framing."
+}

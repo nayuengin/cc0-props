@@ -1,0 +1,60 @@
+{
+  "id": "retro-crt-monitor",
+  "name_ja": "90年代レトロCRTモニター",
+  "name_en": "90s Retro Beige CRT Monitor",
+  "category": "electronics",
+  "budget_tier": "medium",
+  "tags": [
+    "CRTモニター",
+    "ブラウン管",
+    "レトロ",
+    "90年代",
+    "パソコン",
+    "ディスプレイ",
+    "オフィス",
+    "家電",
+    "crt",
+    "monitor",
+    "retro",
+    "90s",
+    "computer",
+    "beige",
+    "display",
+    "office"
+  ],
+  "description_ja": "暖かみのあるベージュの筐体が懐かしい、90年代風のデスクトップCRTモニターです。深く奥まったベゼルの中に、ゆるやかに膨らんだ暗色ガラスの画面を収めました。前面下部には電源ボタンと緑のランプ、明るさ・コントラストのつまみを並べ、後方へすぼまる背面には、放熱スリットと電源・VGA端子のくぼみまで立体で作り込んでいます。首振り台座付きで、レトロな部屋や昔のオフィスの机にそのまま置けます。",
+  "description_en": "A warm-beige 1990s-style desktop CRT monitor. A subtly convex, dark tinted glass tube sits deep inside the bezel, with a power button, green power LED and brightness/contrast dials along the chin. The tapered rear housing has real cut-through cooling slots and a recessed power/VGA port bay, and the case rests on a tilt-and-swivel pedestal. Ready for retro bedrooms, offices and computer labs.",
+  "license": "CC0-1.0",
+  "triangles": 4988,
+  "lod1_triangles": 3794,
+  "collider_triangles": 72,
+  "dimensions_m": [
+    0.41,
+    0.42,
+    0.39
+  ],
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "has_glass": false,
+  "has_emission": true,
+  "formats": [
+    "fbx",
+    "glb",
+    "collider",
+    "lod1",
+    "unitypackage"
+  ],
+  "pbr_maps": [
+    "albedo",
+    "ao",
+    "emission",
+    "metallic",
+    "metallic_smoothness",
+    "normal",
+    "roughness"
+  ],
+  "script_path": "scripts/props/electronics/retro-crt-monitor.py",
+  "hard_gate_pass": true,
+  "unity_verified": true,
+  "unity_version": "2022.3.22f1"
+}

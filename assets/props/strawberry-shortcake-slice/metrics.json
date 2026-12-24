@@ -1,0 +1,315 @@
+{
+  "prop_id": "strawberry-shortcake-slice",
+  "budget_tier": "small",
+  "budget_range_tris": [
+    150,
+    2000
+  ],
+  "triangles": 1984,
+  "polygons": 1423,
+  "vertices": 1010,
+  "invalid_vertices": 0,
+  "degenerate_faces": 0,
+  "zero_length_edges": 0,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "loose_vertices": 0,
+  "missing_material_faces": 0,
+  "uv_layers_min": 2,
+  "bbox_min_m": [
+    -0.095,
+    -0.095,
+    0.0
+  ],
+  "bbox_max_m": [
+    0.095,
+    0.095,
+    0.09546
+  ],
+  "dimensions_m": [
+    0.19,
+    0.19,
+    0.09546
+  ],
+  "center_of_mass_m": [
+    0.0002,
+    -0.00031,
+    0.01889
+  ],
+  "stability_margin_m": 0.05422,
+  "wall_mounted": false,
+  "grounded_ok": true,
+  "centered_ok": true,
+  "stable_ok": true,
+  "within_budget": true,
+  "hard_gate_pass": true,
+  "hard_gate_errors": [],
+  "parts": [
+    {
+      "name": "PorcelainPlate",
+      "triangles": 576,
+      "vertices": 290,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_strawberry-shortcake-slice"
+      ],
+      "bbox_min_m": [
+        -0.095,
+        -0.095,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.095,
+        0.095,
+        0.0184
+      ]
+    },
+    {
+      "name": "CakeWedge",
+      "triangles": 220,
+      "vertices": 112,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_strawberry-shortcake-slice"
+      ],
+      "bbox_min_m": [
+        -0.0545,
+        -0.0184,
+        0.0066
+      ],
+      "bbox_max_m": [
+        0.04,
+        0.0485,
+        0.0614
+      ]
+    },
+    {
+      "name": "PipedRosettes",
+      "triangles": 538,
+      "vertices": 275,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_strawberry-shortcake-slice"
+      ],
+      "bbox_min_m": [
+        -0.0108,
+        -0.0152,
+        0.0606
+      ],
+      "bbox_max_m": [
+        0.0327,
+        0.038,
+        0.0738
+      ]
+    },
+    {
+      "name": "WholeStrawberry",
+      "triangles": 280,
+      "vertices": 142,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_strawberry-shortcake-slice"
+      ],
+      "bbox_min_m": [
+        -0.0086,
+        -0.0087,
+        0.0641
+      ],
+      "bbox_max_m": [
+        0.0152,
+        0.0153,
+        0.0908
+      ]
+    },
+    {
+      "name": "StrawberryCalyx",
+      "triangles": 110,
+      "vertices": 59,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_strawberry-shortcake-slice"
+      ],
+      "bbox_min_m": [
+        -0.008,
+        -0.008,
+        0.0863
+      ],
+      "bbox_max_m": [
+        0.0155,
+        0.0112,
+        0.0955
+      ]
+    },
+    {
+      "name": "CakeFork",
+      "triangles": 260,
+      "vertices": 132,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_strawberry-shortcake-slice"
+      ],
+      "bbox_min_m": [
+        -0.0765,
+        -0.057,
+        0.0147
+      ],
+      "bbox_max_m": [
+        0.0785,
+        -0.039,
+        0.0216
+      ]
+    }
+  ],
+  "built_at_utc": "2026-12-24T18:07:34.871229+00:00",
+  "blender_version": "4.5.13 LTS",
+  "texture_resolution": 2048,
+  "has_lod1": true,
+  "lod1_triangles": 1614,
+  "collider_triangles": 72,
+  "collider_mode": "convex",
+  "has_glass": false,
+  "has_emission": false,
+  "files": {
+    "fbx": {
+      "name": "strawberry-shortcake-slice.fbx",
+      "bytes": 233932,
+      "sha256": "90b6fbfbd36d5ff86a245509b33f1b774de31e05db1526368395c05ace0dee23"
+    },
+    "glb": {
+      "name": "strawberry-shortcake-slice.glb",
+      "bytes": 4403912,
+      "sha256": "ff15585f72e36f067061031b31ebe7f5189710176459b6ef7f92e5d3f0232d75"
+    },
+    "collider": {
+      "name": "strawberry-shortcake-slice_collider.fbx",
+      "bytes": 13356,
+      "sha256": "ba35e38900a9ad22da624f9cb065a9446c8dadb4f4c6e91f72306d05b35a58d2"
+    },
+    "lod1": {
+      "name": "strawberry-shortcake-slice_lod1.fbx",
+      "bytes": 211644,
+      "sha256": "863a18864c48683c02e19ffaf37e087f9d03db78c6beb1abc86f67b36c3ed65a"
+    }
+  },
+  "textures": {
+    "albedo": {
+      "name": "albedo.png",
+      "bytes": 1139645
+    },
+    "roughness": {
+      "name": "roughness.png",
+      "bytes": 259496
+    },
+    "metallic": {
+      "name": "metallic.png",
+      "bytes": 25037
+    },
+    "normal": {
+      "name": "normal.png",
+      "bytes": 808869
+    },
+    "ao": {
+      "name": "ao.png",
+      "bytes": 1124415
+    },
+    "metallic_smoothness": {
+      "name": "metallic_smoothness.png",
+      "bytes": 437493
+    }
+  },
+  "reimport": {
+    "fbx": {
+      "ok": true,
+      "file": "strawberry-shortcake-slice.fbx",
+      "file_bytes": 233932,
+      "mesh_objects": 1,
+      "vertices": 1010,
+      "triangles": 1984,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_strawberry-shortcake-slice"
+      ],
+      "bbox_min_m": [
+        -0.095,
+        -0.095,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.095,
+        0.095,
+        0.09546
+      ],
+      "dimensions_m": [
+        0.19,
+        0.19,
+        0.09546
+      ]
+    },
+    "lod1": {
+      "ok": true,
+      "file": "strawberry-shortcake-slice_lod1.fbx",
+      "file_bytes": 211644,
+      "mesh_objects": 1,
+      "vertices": 825,
+      "triangles": 1614,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_strawberry-shortcake-slice"
+      ],
+      "bbox_min_m": [
+        -0.095,
+        -0.095,
+        -1e-05
+      ],
+      "bbox_max_m": [
+        0.095,
+        0.095,
+        0.09546
+      ],
+      "dimensions_m": [
+        0.19,
+        0.19,
+        0.09547
+      ]
+    },
+    "glb": {
+      "ok": true,
+      "file": "strawberry-shortcake-slice.glb",
+      "file_bytes": 4403912,
+      "mesh_objects": 1,
+      "vertices": 2078,
+      "triangles": 1984,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_strawberry-shortcake-slice"
+      ],
+      "bbox_min_m": [
+        -0.095,
+        -0.095,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.095,
+        0.095,
+        0.09546
+      ],
+      "dimensions_m": [
+        0.19,
+        0.19,
+        0.09546
+      ]
+    }
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "id": "steel-toolbox-red",
+  "name_ja": "赤いスチール工具箱",
+  "name_en": "Red Painted Steel Toolbox",
+  "category": "tools",
+  "budget_tier": "medium",
+  "tags": [
+    "工具箱",
+    "ツールボックス",
+    "スチール",
+    "赤",
+    "ガレージ",
+    "整備",
+    "作業場",
+    "DIY",
+    "toolbox",
+    "tool chest",
+    "steel",
+    "red",
+    "mechanic",
+    "garage",
+    "workshop"
+  ],
+  "description_ja": "山形の蓋がついた、赤い焼付塗装のスチール工具箱です。蓋の縁は丸く巻き込まれ、背面は上下の葉が交互に噛み合うピアノヒンジで留まっています。正面にはクロームのパッチン錠が二つと、南京錠を掛けられる掛け金。天面の持ち手は、ブラケットにピンで留めたスチールパイプに黒いグリップを通したものです。",
+  "description_en": "A hip-roof mechanic's toolbox in red enamelled sheet steel. The lid closes over the tub with a rolled edge and swings on a piano hinge with interleaved knuckles. Two chrome draw latches and a padlock hasp are riveted to the front, and a tubular steel handle with a black grip is pinned into bracket saddles on the crest.",
+  "license": "CC0-1.0",
+  "triangles": 4992,
+  "lod1_triangles": 4256,
+  "collider_triangles": 72,
+  "dimensions_m": [
+    0.43955,
+    0.19982,
+    0.21
+  ],
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "has_glass": false,
+  "has_emission": false,
+  "formats": [
+    "fbx",
+    "glb",
+    "collider",
+    "lod1",
+    "unitypackage"
+  ],
+  "pbr_maps": [
+    "albedo",
+    "ao",
+    "metallic",
+    "metallic_smoothness",
+    "normal",
+    "roughness"
+  ],
+  "script_path": "scripts/props/tools/steel-toolbox-red.py",
+  "hard_gate_pass": true,
+  "unity_verified": true,
+  "unity_version": "2022.3.22f1"
+}

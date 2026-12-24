@@ -1,0 +1,197 @@
+{
+  "prop_id": "tatami-zaisu-chair",
+  "round": 2,
+  "reviewed_at": "2026-12-25T00:00:00Z",
+  "reviewer_model": "claude-opus-5-6 (effort:max, independent)",
+  "verdict": "PASS",
+  "blind_identification": "A Japanese legless floor chair (zaisu): an L-shaped bent plywood shell with a hand slot, a tatami mat with dark borders, and an indigo seat cushion and back pad tied on with cream tape. Object and purpose were clear at once. The task brief had already named the prop, so the test was not fully blind.",
+  "evidence_inspected": [
+    "01_hero_blind.png",
+    "02_multiview_sheet.png",
+    "03_clay_wire_sheet.png",
+    "04_closeup_joints.png",
+    "05_cross_section.png",
+    "06_export_reimport_compare.png",
+    "metrics.json"
+  ],
+  "parts_checked": [
+    {
+      "id": "P01",
+      "name": "bentwood_shell",
+      "status": "PASS"
+    },
+    {
+      "id": "P02",
+      "name": "shell hand slot (real through-opening, still open in LOD1)",
+      "status": "PASS"
+    },
+    {
+      "id": "P03",
+      "name": "tatami_seat_mat",
+      "status": "PASS"
+    },
+    {
+      "id": "P04",
+      "name": "zabuton_seat_pad",
+      "status": "PASS"
+    },
+    {
+      "id": "P05",
+      "name": "backrest_pad",
+      "status": "PASS"
+    },
+    {
+      "id": "P06",
+      "name": "seat and back tufts",
+      "status": "PASS"
+    },
+    {
+      "id": "P07",
+      "name": "seat_tie_band / back_tie_band",
+      "status": "PASS"
+    },
+    {
+      "id": "P08",
+      "name": "bows x4 (knots, loops, tails)",
+      "status": "PASS"
+    },
+    {
+      "id": "P09",
+      "name": "rear ribs x2",
+      "status": "PASS"
+    },
+    {
+      "id": "P10",
+      "name": "felt strips x4",
+      "status": "PASS"
+    }
+  ],
+  "joints_checked": [
+    {
+      "id": "J01",
+      "pair": "bentwood_shell <-> seat felts <-> floor",
+      "intent": "grounding",
+      "status": "PASS",
+      "note": "The felts span z 0 to 0.0078 m against a shell underside at 0.006 m, so they are seated 1.8 mm and rest on the floor."
+    },
+    {
+      "id": "J02",
+      "pair": "rear ribs <-> bentwood_shell",
+      "intent": "housing",
+      "status": "PASS",
+      "note": "The left section and Macro 4 show the ribs following the shell with no open gap. The depth of the housing cannot be measured from this evidence."
+    },
+    {
+      "id": "J03",
+      "pair": "rear ribs <-> rib felts <-> floor",
+      "intent": "grounding",
+      "status": "PASS",
+      "note": "Rib underside z 0.004 m against felt top 0.0055 m: seated 1.5 mm. The rib toe clears the floor by 4 mm."
+    },
+    {
+      "id": "J04",
+      "pair": "tatami_seat_mat <-> bentwood_shell",
+      "intent": "surface contact",
+      "status": "PASS",
+      "note": "The mat now runs back to y 0.110 m and follows the bend of the shell. Macro 2 and Macro 3 show its edge tight on the shell."
+    },
+    {
+      "id": "J05",
+      "pair": "zabuton_seat_pad <-> tatami_seat_mat",
+      "intent": "surface contact",
+      "status": "PASS",
+      "note": "The round-1 S1 gap is closed. Neither side view shows daylight, the left section shows the cushion bedded on the mat, and the mat now reaches 4.8 mm past the rear of the cushion."
+    },
+    {
+      "id": "J06",
+      "pair": "backrest_pad <-> bentwood_shell",
+      "intent": "surface contact and tie",
+      "status": "PASS",
+      "note": "The upper part of the pad bears on the shell, and the pad is tied at both sides."
+    },
+    {
+      "id": "J07",
+      "pair": "seat_tie_band <-> shell and seat cushion",
+      "intent": "tie",
+      "status": "PASS",
+      "note": "The band runs under the shell, up both sides and through the knots to the edge of the cushion (Macro 2, Top and Underside views)."
+    },
+    {
+      "id": "J08",
+      "pair": "back_tie_band <-> shell and back pad",
+      "intent": "tie",
+      "status": "PASS",
+      "note": "The band is continuous across the back and reaches both sides of the pad (Front and Back views)."
+    },
+    {
+      "id": "J09",
+      "pair": "bow loops and tails <-> knots",
+      "intent": "tie",
+      "status": "PASS",
+      "note": "All loops and tails start from a knot. The tails are free ribbon ends and are now cut cleanly."
+    }
+  ],
+  "structural_review": {
+    "fastening": "PASS - The ribs follow the shell without a gap, and both tie bands wrap the shell and reach the cushions.",
+    "load_path": "PASS - Load passes from the cushion to the mat, shell, ribs and felts, then to the floor, with no gap in the sections or side views.",
+    "stability": "PASS - The centre of mass is 176 mm inside the support edge, and all four felts sit at z = 0.",
+    "material_grain_direction": "PASS - The shell grain now runs front to back on the seat and up the back, so it follows the bend."
+  },
+  "severity_counts": {
+    "S0": 0,
+    "S1": 0,
+    "S2": 0,
+    "S3": 6
+  },
+  "findings": [
+    {
+      "id": "F01",
+      "severity": "S3",
+      "location": "bentwood_shell laminated edge: 04_closeup_joints Macro 2 and Macro 3",
+      "observed": "The ply lines now run continuously, but their borders have fine saw-teeth along the side edge, and the lines fray where the front edge turns the corner.",
+      "impact": "This is what remains of round-1 F03. It shows only at macro distance, and the hero and side views show clean, parallel plies.",
+      "fix_instruction": "Straighten the UV strip of the edge so that the ply lines run parallel to the texture pixels, and carry one strip around the corner."
+    },
+    {
+      "id": "F02",
+      "severity": "S3",
+      "location": "bentwood_shell faces: 01_hero_blind, 02_multiview_sheet Front and Back views, 04_closeup_joints Macro 4",
+      "observed": "The grain now follows the bend, but it is drawn as evenly spaced raised ridges.",
+      "impact": "The surface reads as wood, but up close it looks a little like corduroy instead of smooth ash veneer.",
+      "fix_instruction": "Lower the normal strength further, and vary the spacing, width and darkness of the lines."
+    },
+    {
+      "id": "F03",
+      "severity": "S3",
+      "location": "rear_rib_left and rear_rib_right, rear edge: 04_closeup_joints Macro 4, 02_multiview_sheet Back view",
+      "observed": "The grain on the curved rear edge turns into stepped zigzag bands that do not line up with the vertical grain on the sides.",
+      "impact": "The texture on the ribs looks as if it had slipped. This is seen only from behind and at close range.",
+      "fix_instruction": "Map the wood along the curve of the rib so that the lines run down the rear edge and meet the side grain at the corners."
+    },
+    {
+      "id": "F04",
+      "severity": "S3",
+      "location": "tatami_seat_mat: 04_closeup_joints Macro 1 and Macro 3",
+      "observed": "The rush weave is faint and blurred, so the mat is recognised by its colour and dark borders more than by its texture.",
+      "impact": "It still reads as tatami, but it looks close to plain cloth at macro distance.",
+      "fix_instruction": "Sharpen the rush ribs and raise their contrast in the albedo and normal maps."
+    },
+    {
+      "id": "F05",
+      "severity": "S3",
+      "location": "zabuton_seat_pad, backrest_pad and seat tuft: 04_closeup_joints Macro 1 and Macro 3",
+      "observed": "The cushions have no visible seam or piping, and from a low angle the seat tuft looks like a few loose flat chips.",
+      "impact": "The soft parts look a little unfinished at close range.",
+      "fix_instruction": "Add a seam line along the cushion edge in the normal map, and raise the cross-stitch so that the whole X shows above the dimple."
+    },
+    {
+      "id": "F06",
+      "severity": "S3",
+      "location": "LOD1: 06_export_reimport_compare, metrics.json",
+      "observed": "LOD1 keeps 4,092 of 4,992 triangles (82.0%). Shape, hand slot, bows and materials match.",
+      "impact": "The distance model saves little rendering cost.",
+      "fix_instruction": "Aim for about half of the LOD0 count, starting with the bows and the bevels of the shell, and keep the hand slot open."
+    }
+  ],
+  "summary": "PASS: the round-1 S1 and all three S2 findings are resolved, because the cushion now beds on a longer mat with no daylight, the shell grain follows the bend, the ply lines are continuous and the cushion outlines are smooth. No S0, S1 or S2 defect was found, and the six remaining points are optional S3 polish, mostly texture detail seen at macro distance."
+}

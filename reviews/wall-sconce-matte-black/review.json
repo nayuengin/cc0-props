@@ -1,0 +1,211 @@
+{
+  "prop_id": "wall-sconce-matte-black",
+  "round": 2,
+  "reviewed_at": "2026-12-25T00:00:00Z",
+  "reviewer_model": "claude-opus-5-6 (effort:max, independent)",
+  "verdict": "PASS",
+  "blind_identification": "A wall-mounted sconce: a matte black gooseneck arm on a round screwed backplate, holding a ribbed milk-glass globe under a black cup with a toothed brass ring and thumbscrews. Its purpose, wall lighting, was clear before reading any metadata.",
+  "evidence_inspected": [
+    "01_hero_blind.png",
+    "02_multiview_sheet.png",
+    "03_clay_wire_sheet.png",
+    "04_closeup_joints.png",
+    "05_cross_section.png",
+    "06_export_reimport_compare.png",
+    "metrics.json"
+  ],
+  "parts_checked": [
+    {
+      "id": "P01",
+      "name": "Backplate",
+      "status": "PASS"
+    },
+    {
+      "id": "P02",
+      "name": "Backplate boss",
+      "status": "PASS"
+    },
+    {
+      "id": "P03",
+      "name": "Mounting screws (2)",
+      "status": "PASS"
+    },
+    {
+      "id": "P04",
+      "name": "Hub collar",
+      "status": "PASS"
+    },
+    {
+      "id": "P05",
+      "name": "Gooseneck arm",
+      "status": "PASS"
+    },
+    {
+      "id": "P06",
+      "name": "Gallery ferrule and cup",
+      "status": "PASS"
+    },
+    {
+      "id": "P07",
+      "name": "Knurled brass ring (two halves)",
+      "status": "PASS"
+    },
+    {
+      "id": "P08",
+      "name": "Ribbed milk-glass globe",
+      "status": "PASS"
+    },
+    {
+      "id": "P09",
+      "name": "Lampholder and bulb",
+      "status": "PASS"
+    },
+    {
+      "id": "P10",
+      "name": "Thumbscrews (3)",
+      "status": "PASS"
+    },
+    {
+      "id": "P11",
+      "name": "Diagnostics: UV0 checker without severe stretch, no red faces in the normals view, 0 non-manifold and 0 boundary edges",
+      "status": "PASS"
+    },
+    {
+      "id": "P12",
+      "name": "Exports: FBX 4982, LOD1 3912, GLB 4982 triangles (budget 5000), size within 0.2 mm and all parts kept in LOD1",
+      "status": "PASS"
+    },
+    {
+      "id": "P13",
+      "name": "Round 1 S2 re-check: vertex counts fit 36 segments on the hub collar (was 23) and 66 on the backplate; thumbscrew heads are round with smooth-shaded barrels (were 8-sided)",
+      "status": "PASS"
+    }
+  ],
+  "joints_checked": [
+    {
+      "id": "J01",
+      "pair": "Backplate <-> Wall",
+      "intent": "wall mount",
+      "status": "PASS",
+      "note": "The back is flat and nothing sticks out behind it."
+    },
+    {
+      "id": "J02",
+      "pair": "Mounting screws <-> Backplate",
+      "intent": "fastener",
+      "status": "PASS",
+      "note": "The heads stand 1.8 mm proud with real slots, and the screws go 4.2 mm into the plate. They do not reach the wall side; see F04."
+    },
+    {
+      "id": "J03",
+      "pair": "Hub collar <-> Boss <-> Backplate",
+      "intent": "seated flange",
+      "status": "PASS",
+      "note": "The hub sits 2 mm into the boss and the boss sits 3.2 mm into the plate. The dark line in the section matches this overlap and is not a gap."
+    },
+    {
+      "id": "J04",
+      "pair": "Arm <-> Hub collar",
+      "intent": "socket",
+      "status": "PASS",
+      "note": "The arm goes about 15 mm into the collar."
+    },
+    {
+      "id": "J05",
+      "pair": "Arm <-> Gallery ferrule",
+      "intent": "socket",
+      "status": "PASS",
+      "note": "The section shows the arm end inside the ferrule. The exact depth cannot be read from the metrics."
+    },
+    {
+      "id": "J06",
+      "pair": "Ferrule <-> Gallery cup",
+      "intent": "seated collar",
+      "status": "PASS",
+      "note": "The two overlap by 6.5 mm in height, and Macro 2 shows no gap where they meet."
+    },
+    {
+      "id": "J07",
+      "pair": "Thumbscrews <-> Cup wall and globe neck",
+      "intent": "clamp",
+      "status": "PASS",
+      "note": "The screws run about 7 mm inward from the outside of the cup, and the section shows the front one reaching the glass neck."
+    },
+    {
+      "id": "J08",
+      "pair": "Globe neck <-> Gallery cup",
+      "intent": "insertion",
+      "status": "PASS",
+      "note": "The neck rises 19 mm inside the cup, and both sections show real glass thickness."
+    },
+    {
+      "id": "J09",
+      "pair": "Knurled ring <-> Gallery cup",
+      "intent": "collar fit",
+      "status": "PASS",
+      "note": "The ring wraps the cup with no visible gap, seam or overlap flicker."
+    },
+    {
+      "id": "J10",
+      "pair": "Bulb <-> Lampholder <-> Cup",
+      "intent": "socket",
+      "status": "PASS",
+      "note": "The lampholder is seated in the cup and the bulb sits 6 mm into it."
+    }
+  ],
+  "structural_review": {
+    "fastening": "PASS - The globe is clamped by three thumbscrews, both arm ends are socketed, and the plate has two slotted screws.",
+    "load_path": "PASS - The globe hangs from the thumbscrews and cup. The ferrule, arm, hub and backplate carry the load to the wall without a break.",
+    "stability": "PASS - The prop is wall-mounted, so the negative freestanding margin in metrics.json (-0.015 m) does not apply.",
+    "material_grain_direction": "N/A - No wood parts."
+  },
+  "severity_counts": {
+    "S0": 0,
+    "S1": 0,
+    "S2": 0,
+    "S3": 5
+  },
+  "findings": [
+    {
+      "id": "F01",
+      "severity": "S3",
+      "location": "Lower arm bend and mounting-screw heads (04 Macro 3); bottom rim of the gallery cup (04 Macro 2)",
+      "observed": "In the macros, the outer edge of the arm bend and the ends of the cup rim still show short, slight straight runs, and the 11 mm screw heads show small facets. These parts look unchanged from round 1.",
+      "impact": "Shows only at very close range. The outlines read as smooth in the hero, multi-view and export images.",
+      "fix_instruction": "Optional: add rings to the lower arm bend first, then segments to the cup rim. Only 18 triangles are free, so the rest would have to come from the globe (1744 triangles)."
+    },
+    {
+      "id": "F02",
+      "severity": "S3",
+      "location": "Knurled brass ring (04 Macro 2)",
+      "observed": "Unchanged from round 1 (F02). The teeth are clear at the front but merge into flat, pale panels at both sides, with a stepped lower edge.",
+      "impact": "The only accent on the fixture looks slightly painted at close range. It still reads as brass in the hero view.",
+      "fix_instruction": "Optional: darken the grooves all the way round and strengthen the hairline and roughness variation."
+    },
+    {
+      "id": "F03",
+      "severity": "S3",
+      "location": "Globe surface (01_hero_blind; 04 Macro 1)",
+      "observed": "Unchanged from round 1 (F03). The tan veins are fairly strong, and a large round blotch sits on the front of the globe.",
+      "impact": "The surface can look like marble or staining instead of frosted glass, but recognition is not affected.",
+      "fix_instruction": "Optional: lower the vein contrast by about a third and shift the pattern so that no large blotch sits on the front."
+    },
+    {
+      "id": "F04",
+      "severity": "S3",
+      "location": "Back of the backplate and mounting screws (02 Back view; metrics.json)",
+      "observed": "Unchanged from round 1 (F04). The back is a plain closed disc, and the screws stop 5 mm short of the wall side.",
+      "impact": "Hidden once mounted. It shows only if the prop is seen from behind.",
+      "fix_instruction": "Optional: run the screw shanks through the plate, or add two keyhole slots to the back."
+    },
+    {
+      "id": "F05",
+      "severity": "S3",
+      "location": "Globe inner wall (05_cross_section, both sections)",
+      "observed": "The inner wall is now a coarse polygon, so the glass thickness varies from roughly 3 mm to 10 mm in the section images.",
+      "impact": "Not visible, because the globe material is opaque. It would show only if someone swapped in a transparent glass material.",
+      "fix_instruction": "No change needed for the opaque version. For a transparent variant, rebuild the inner wall so that it follows the outer shape at an even thickness."
+    }
+  ],
+  "summary": "PASS: the round 1 S2 is resolved, because the hub collar, backplate rim and thumbscrew heads now read as round, and no S0, S1 or S2 defect was found in the rest of the model. Structure, normals and all three exports check out, and the five S3 notes are optional polish."
+}

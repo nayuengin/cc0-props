@@ -1,0 +1,59 @@
+{
+  "id": "wooden-desk-organizer",
+  "name_ja": "木製デスクオーガナイザーと文具セット",
+  "name_en": "Wooden Desk Organizer with Stationery",
+  "category": "books-stationery",
+  "budget_tier": "medium",
+  "tags": [
+    "文房具",
+    "卓上収納",
+    "ペン立て",
+    "引き出し",
+    "鉛筆",
+    "定規",
+    "メモ帳",
+    "ウォールナット",
+    "stationery",
+    "desk organizer",
+    "pencil holder",
+    "drawer",
+    "pencil",
+    "ruler",
+    "notepad",
+    "walnut"
+  ],
+  "description_ja": "あられ組みで仕上げた、ウォールナット材の卓上収納です。高さの違う3段の仕切りと、真鍮のつまみが付いた小さな引き出しを備えています。六角軸の鉛筆4本、縁を斜めに削いだ真鍮の定規、メモ帳が入っています。",
+  "description_en": "A finger-jointed walnut desk caddy with three stepped compartments and a small birch drawer on a turned brass knob. It holds four sharpened hexagonal pencils, a bevel-edged brass ruler and a small notepad.",
+  "license": "CC0-1.0",
+  "triangles": 4644,
+  "lod1_triangles": 3978,
+  "collider_triangles": 72,
+  "dimensions_m": [
+    0.2392,
+    0.1296,
+    0.18001
+  ],
+  "texture_resolution": 2048,
+  "has_lod1": true,
+  "has_glass": false,
+  "has_emission": false,
+  "formats": [
+    "fbx",
+    "glb",
+    "collider",
+    "lod1",
+    "unitypackage"
+  ],
+  "pbr_maps": [
+    "albedo",
+    "ao",
+    "metallic",
+    "metallic_smoothness",
+    "normal",
+    "roughness"
+  ],
+  "script_path": "scripts/props/books-stationery/wooden-desk-organizer.py",
+  "hard_gate_pass": true,
+  "unity_verified": true,
+  "unity_version": "2022.3.22f1"
+}

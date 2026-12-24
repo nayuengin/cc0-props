@@ -1,0 +1,1595 @@
+{
+  "prop_id": "work-sawhorse",
+  "budget_tier": "furniture",
+  "budget_range_tris": [
+    600,
+    8000
+  ],
+  "triangles": 6928,
+  "polygons": 4594,
+  "vertices": 3712,
+  "invalid_vertices": 0,
+  "degenerate_faces": 0,
+  "zero_length_edges": 0,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "loose_vertices": 0,
+  "missing_material_faces": 0,
+  "uv_layers_min": 2,
+  "bbox_min_m": [
+    -0.46,
+    -0.26001,
+    0.0
+  ],
+  "bbox_max_m": [
+    0.46,
+    0.26001,
+    0.76
+  ],
+  "dimensions_m": [
+    0.92,
+    0.52002,
+    0.76
+  ],
+  "center_of_mass_m": [
+    0.00012,
+    4e-05,
+    0.41885
+  ],
+  "stability_margin_m": 0.25997,
+  "wall_mounted": false,
+  "grounded_ok": true,
+  "centered_ok": true,
+  "stable_ok": true,
+  "within_budget": true,
+  "hard_gate_pass": true,
+  "hard_gate_errors": [],
+  "parts": [
+    {
+      "name": "top_beam",
+      "triangles": 268,
+      "vertices": 136,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_work-sawhorse"
+      ],
+      "bbox_min_m": [
+        -0.46,
+        -0.038,
+        0.664
+      ],
+      "bbox_max_m": [
+        0.46,
+        0.038,
+        0.76
+      ]
+    },
+    {
+      "name": "leg_left_front",
+      "triangles": 68,
+      "vertices": 36,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_work-sawhorse"
+      ],
+      "bbox_min_m": [
+        -0.4017,
+        -0.26,
+        0.0
+      ],
+      "bbox_max_m": [
+        -0.2413,
+        -0.0283,
+        0.722
+      ]
+    },
+    {
+      "name": "leg_left_back",
+      "triangles": 68,
+      "vertices": 36,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_work-sawhorse"
+      ],
+      "bbox_min_m": [
+        -0.4017,
+        0.0283,
+        0.0
+      ],
+      "bbox_max_m": [
+        -0.2413,
+        0.26,
+        0.722
+      ]
+    },
+    {
+      "name": "leg_right_front",
+      "triangles": 68,
+      "vertices": 36,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_work-sawhorse"
+      ],
+      "bbox_min_m": [
+        0.2413,
+        -0.26,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.4017,
+        -0.0283,
+        0.722
+      ]
+    },
+    {
+      "name": "leg_right_back",
+      "triangles": 68,
+      "vertices": 36,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_work-sawhorse"
+      ],
+      "bbox_min_m": [
+        0.2413,
+        0.0283,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.4017,
+        0.26,
+        0.722
+      ]
+    },
+    {
+      "name": "saddle_plates_left",
+      "triangles": 264,
+      "vertices": 136,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_work-sawhorse"
+      ],
+      "bbox_min_m": [
+        -0.374,
+        -0.0414,
+        0.6606
+      ],
+      "bbox_max_m": [
+        -0.206,
+        0.0414,
+        0.734
+      ]
+    },
+    {
+      "name": "leg_sockets_left",
+      "triangles": 280,
+      "vertices": 144,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_work-sawhorse"
+      ],
+      "bbox_min_m": [
+        -0.3481,
+        -0.108,
+        0.545
+      ],
+      "bbox_max_m": [
+        -0.2383,
+        0.108,
+        0.716
+      ]
+    },
+    {
+      "name": "hinge_barrel_left",
+      "triangles": 180,
+      "vertices": 96,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_work-sawhorse"
+      ],
+      "bbox_min_m": [
+        -0.3736,
+        -0.0065,
+        0.6486
+      ],
+      "bbox_max_m": [
+        -0.2064,
+        0.0065,
+        0.6616
+      ]
+    },
+    {
+      "name": "tie_gusset_left",
+      "triangles": 44,
+      "vertices": 24,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_work-sawhorse"
+      ],
+      "bbox_min_m": [
+        -0.3776,
+        -0.1514,
+        0.372
+      ],
+      "bbox_max_m": [
+        -0.3507,
+        0.1514,
+        0.442
+      ]
+    },
+    {
+      "name": "shelf_cleat_left",
+      "triangles": 44,
+      "vertices": 24,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_work-sawhorse"
+      ],
+      "bbox_min_m": [
+        -0.3061,
+        -0.2157,
+        0.148
+      ],
+      "bbox_max_m": [
+        -0.2788,
+        0.2157,
+        0.203
+      ]
+    },
+    {
+      "name": "through_bolts_left",
+      "triangles": 264,
+      "vertices": 144,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_work-sawhorse"
+      ],
+      "bbox_min_m": [
+        -0.3661,
+        -0.05,
+        0.6902
+      ],
+      "bbox_max_m": [
+        -0.2137,
+        0.0559,
+        0.7098
+      ]
+    },
+    {
+      "name": "washer_beam_0_head_left",
+      "triangles": 76,
+      "vertices": 40,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_work-sawhorse"
+      ],
+      "bbox_min_m": [
+        -0.3681,
+        -0.0434,
+        0.6884
+      ],
+      "bbox_max_m": [
+        -0.3449,
+        -0.0411,
+        0.7116
+      ]
+    },
+    {
+      "name": "washer_beam_0_nut_left",
+      "triangles": 76,
+      "vertices": 40,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_work-sawhorse"
+      ],
+      "bbox_min_m": [
+        -0.3681,
+        0.0411,
+        0.6884
+      ],
+      "bbox_max_m": [
+        -0.3449,
+        0.0434,
+        0.7116
+      ]
+    },
+    {
+      "name": "washer_beam_1_head_left",
+      "triangles": 76,
+      "vertices": 40,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_work-sawhorse"
+      ],
+      "bbox_min_m": [
+        -0.2351,
+        -0.0434,
+        0.6884
+      ],
+      "bbox_max_m": [
+        -0.2119,
+        -0.0411,
+        0.7116
+      ]
+    },
+    {
+      "name": "washer_beam_1_nut_left",
+      "triangles": 76,
+      "vertices": 40,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_work-sawhorse"
+      ],
+      "bbox_min_m": [
+        -0.2351,
+        0.0411,
+        0.6884
+      ],
+      "bbox_max_m": [
+        -0.2119,
+        0.0434,
+        0.7116
+      ]
+    },
+    {
+      "name": "hinge_pins_left",
+      "triangles": 88,
+      "vertices": 48,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_work-sawhorse"
+      ],
+      "bbox_min_m": [
+        -0.3758,
+        -0.0047,
+        0.6504
+      ],
+      "bbox_max_m": [
+        -0.2042,
+        0.0047,
+        0.6598
+      ]
+    },
+    {
+      "name": "coach_screws_left",
+      "triangles": 208,
+      "vertices": 120,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_work-sawhorse"
+      ],
+      "bbox_min_m": [
+        -0.3081,
+        -0.1079,
+        0.5678
+      ],
+      "bbox_max_m": [
+        -0.2825,
+        0.1079,
+        0.6513
+      ]
+    },
+    {
+      "name": "washer_socket_front_0_left",
+      "triangles": 76,
+      "vertices": 40,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_work-sawhorse"
+      ],
+      "bbox_min_m": [
+        -0.3038,
+        -0.0854,
+        0.6288
+      ],
+      "bbox_max_m": [
+        -0.2806,
+        -0.0772,
+        0.6511
+      ]
+    },
+    {
+      "name": "washer_socket_front_1_left",
+      "triangles": 76,
+      "vertices": 40,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_work-sawhorse"
+      ],
+      "bbox_min_m": [
+        -0.3101,
+        -0.1027,
+        0.5688
+      ],
+      "bbox_max_m": [
+        -0.2869,
+        -0.0944,
+        0.5911
+      ]
+    },
+    {
+      "name": "tie_bolt_heads_left",
+      "triangles": 280,
+      "vertices": 144,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_work-sawhorse"
+      ],
+      "bbox_min_m": [
+        -0.3796,
+        -0.134,
+        0.395
+      ],
+      "bbox_max_m": [
+        -0.3726,
+        0.134,
+        0.4189
+      ]
+    },
+    {
+      "name": "tie_bolts_left",
+      "triangles": 312,
+      "vertices": 176,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_work-sawhorse"
+      ],
+      "bbox_min_m": [
+        -0.3756,
+        -0.141,
+        0.3785
+      ],
+      "bbox_max_m": [
+        -0.2571,
+        0.1345,
+        0.4119
+      ]
+    },
+    {
+      "name": "washer_tie_front_left",
+      "triangles": 76,
+      "vertices": 40,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_work-sawhorse"
+      ],
+      "bbox_min_m": [
+        -0.2768,
+        -0.1337,
+        0.3851
+      ],
+      "bbox_max_m": [
+        -0.2722,
+        -0.1105,
+        0.4082
+      ]
+    },
+    {
+      "name": "cleat_screw_front_0_left",
+      "triangles": 36,
+      "vertices": 20,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_work-sawhorse"
+      ],
+      "bbox_min_m": [
+        -0.2808,
+        -0.1977,
+        0.1845
+      ],
+      "bbox_max_m": [
+        -0.2777,
+        -0.187,
+        0.1956
+      ]
+    },
+    {
+      "name": "cleat_screw_front_1_left",
+      "triangles": 36,
+      "vertices": 20,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_work-sawhorse"
+      ],
+      "bbox_min_m": [
+        -0.2838,
+        -0.1917,
+        0.1565
+      ],
+      "bbox_max_m": [
+        -0.2806,
+        -0.1811,
+        0.1676
+      ]
+    },
+    {
+      "name": "washer_socket_back_0_left",
+      "triangles": 76,
+      "vertices": 40,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_work-sawhorse"
+      ],
+      "bbox_min_m": [
+        -0.3038,
+        0.0772,
+        0.6288
+      ],
+      "bbox_max_m": [
+        -0.2806,
+        0.0854,
+        0.6511
+      ]
+    },
+    {
+      "name": "washer_socket_back_1_left",
+      "triangles": 76,
+      "vertices": 40,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_work-sawhorse"
+      ],
+      "bbox_min_m": [
+        -0.3101,
+        0.0944,
+        0.5688
+      ],
+      "bbox_max_m": [
+        -0.2869,
+        0.1027,
+        0.5911
+      ]
+    },
+    {
+      "name": "washer_tie_back_left",
+      "triangles": 76,
+      "vertices": 40,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_work-sawhorse"
+      ],
+      "bbox_min_m": [
+        -0.2768,
+        0.1105,
+        0.3851
+      ],
+      "bbox_max_m": [
+        -0.2722,
+        0.1337,
+        0.4082
+      ]
+    },
+    {
+      "name": "cleat_screw_back_0_left",
+      "triangles": 36,
+      "vertices": 20,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_work-sawhorse"
+      ],
+      "bbox_min_m": [
+        -0.2808,
+        0.187,
+        0.1845
+      ],
+      "bbox_max_m": [
+        -0.2777,
+        0.1977,
+        0.1956
+      ]
+    },
+    {
+      "name": "cleat_screw_back_1_left",
+      "triangles": 36,
+      "vertices": 20,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_work-sawhorse"
+      ],
+      "bbox_min_m": [
+        -0.2838,
+        0.1811,
+        0.1565
+      ],
+      "bbox_max_m": [
+        -0.2806,
+        0.1917,
+        0.1676
+      ]
+    },
+    {
+      "name": "saddle_plates_right",
+      "triangles": 264,
+      "vertices": 136,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_work-sawhorse"
+      ],
+      "bbox_min_m": [
+        0.206,
+        -0.0414,
+        0.6606
+      ],
+      "bbox_max_m": [
+        0.374,
+        0.0414,
+        0.734
+      ]
+    },
+    {
+      "name": "leg_sockets_right",
+      "triangles": 280,
+      "vertices": 144,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_work-sawhorse"
+      ],
+      "bbox_min_m": [
+        0.2383,
+        -0.108,
+        0.545
+      ],
+      "bbox_max_m": [
+        0.3481,
+        0.108,
+        0.716
+      ]
+    },
+    {
+      "name": "hinge_barrel_right",
+      "triangles": 180,
+      "vertices": 96,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_work-sawhorse"
+      ],
+      "bbox_min_m": [
+        0.2064,
+        -0.0065,
+        0.6486
+      ],
+      "bbox_max_m": [
+        0.3736,
+        0.0065,
+        0.6616
+      ]
+    },
+    {
+      "name": "tie_gusset_right",
+      "triangles": 44,
+      "vertices": 24,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_work-sawhorse"
+      ],
+      "bbox_min_m": [
+        0.3507,
+        -0.1514,
+        0.372
+      ],
+      "bbox_max_m": [
+        0.3776,
+        0.1514,
+        0.442
+      ]
+    },
+    {
+      "name": "shelf_cleat_right",
+      "triangles": 44,
+      "vertices": 24,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_work-sawhorse"
+      ],
+      "bbox_min_m": [
+        0.2788,
+        -0.2157,
+        0.148
+      ],
+      "bbox_max_m": [
+        0.3061,
+        0.2157,
+        0.203
+      ]
+    },
+    {
+      "name": "through_bolts_right",
+      "triangles": 264,
+      "vertices": 144,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_work-sawhorse"
+      ],
+      "bbox_min_m": [
+        0.2139,
+        -0.05,
+        0.6902
+      ],
+      "bbox_max_m": [
+        0.3663,
+        0.0559,
+        0.7098
+      ]
+    },
+    {
+      "name": "washer_beam_0_head_right",
+      "triangles": 76,
+      "vertices": 40,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_work-sawhorse"
+      ],
+      "bbox_min_m": [
+        0.2119,
+        -0.0434,
+        0.6884
+      ],
+      "bbox_max_m": [
+        0.2351,
+        -0.0411,
+        0.7116
+      ]
+    },
+    {
+      "name": "washer_beam_0_nut_right",
+      "triangles": 76,
+      "vertices": 40,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_work-sawhorse"
+      ],
+      "bbox_min_m": [
+        0.2119,
+        0.0411,
+        0.6884
+      ],
+      "bbox_max_m": [
+        0.2351,
+        0.0434,
+        0.7116
+      ]
+    },
+    {
+      "name": "washer_beam_1_head_right",
+      "triangles": 76,
+      "vertices": 40,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_work-sawhorse"
+      ],
+      "bbox_min_m": [
+        0.3449,
+        -0.0434,
+        0.6884
+      ],
+      "bbox_max_m": [
+        0.3681,
+        -0.0411,
+        0.7116
+      ]
+    },
+    {
+      "name": "washer_beam_1_nut_right",
+      "triangles": 76,
+      "vertices": 40,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_work-sawhorse"
+      ],
+      "bbox_min_m": [
+        0.3449,
+        0.0411,
+        0.6884
+      ],
+      "bbox_max_m": [
+        0.3681,
+        0.0434,
+        0.7116
+      ]
+    },
+    {
+      "name": "hinge_pins_right",
+      "triangles": 88,
+      "vertices": 48,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_work-sawhorse"
+      ],
+      "bbox_min_m": [
+        0.2042,
+        -0.0047,
+        0.6504
+      ],
+      "bbox_max_m": [
+        0.3758,
+        0.0047,
+        0.6598
+      ]
+    },
+    {
+      "name": "coach_screws_right",
+      "triangles": 208,
+      "vertices": 120,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_work-sawhorse"
+      ],
+      "bbox_min_m": [
+        0.2825,
+        -0.1079,
+        0.5678
+      ],
+      "bbox_max_m": [
+        0.3081,
+        0.1079,
+        0.6513
+      ]
+    },
+    {
+      "name": "washer_socket_front_0_right",
+      "triangles": 76,
+      "vertices": 40,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_work-sawhorse"
+      ],
+      "bbox_min_m": [
+        0.2806,
+        -0.0854,
+        0.6288
+      ],
+      "bbox_max_m": [
+        0.3038,
+        -0.0772,
+        0.6511
+      ]
+    },
+    {
+      "name": "washer_socket_front_1_right",
+      "triangles": 76,
+      "vertices": 40,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_work-sawhorse"
+      ],
+      "bbox_min_m": [
+        0.2869,
+        -0.1027,
+        0.5688
+      ],
+      "bbox_max_m": [
+        0.3101,
+        -0.0944,
+        0.5911
+      ]
+    },
+    {
+      "name": "tie_bolt_heads_right",
+      "triangles": 280,
+      "vertices": 144,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_work-sawhorse"
+      ],
+      "bbox_min_m": [
+        0.3726,
+        -0.134,
+        0.395
+      ],
+      "bbox_max_m": [
+        0.3796,
+        0.134,
+        0.4189
+      ]
+    },
+    {
+      "name": "tie_bolts_right",
+      "triangles": 312,
+      "vertices": 176,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_work-sawhorse"
+      ],
+      "bbox_min_m": [
+        0.2569,
+        -0.1322,
+        0.3764
+      ],
+      "bbox_max_m": [
+        0.3756,
+        0.139,
+        0.414
+      ]
+    },
+    {
+      "name": "washer_tie_front_right",
+      "triangles": 76,
+      "vertices": 40,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_work-sawhorse"
+      ],
+      "bbox_min_m": [
+        0.2722,
+        -0.1337,
+        0.3851
+      ],
+      "bbox_max_m": [
+        0.2768,
+        -0.1105,
+        0.4082
+      ]
+    },
+    {
+      "name": "cleat_screw_front_0_right",
+      "triangles": 36,
+      "vertices": 20,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_work-sawhorse"
+      ],
+      "bbox_min_m": [
+        0.2777,
+        -0.1977,
+        0.1845
+      ],
+      "bbox_max_m": [
+        0.2808,
+        -0.187,
+        0.1956
+      ]
+    },
+    {
+      "name": "cleat_screw_front_1_right",
+      "triangles": 36,
+      "vertices": 20,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_work-sawhorse"
+      ],
+      "bbox_min_m": [
+        0.2806,
+        -0.1917,
+        0.1565
+      ],
+      "bbox_max_m": [
+        0.2838,
+        -0.1811,
+        0.1676
+      ]
+    },
+    {
+      "name": "washer_socket_back_0_right",
+      "triangles": 76,
+      "vertices": 40,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_work-sawhorse"
+      ],
+      "bbox_min_m": [
+        0.2806,
+        0.0772,
+        0.6288
+      ],
+      "bbox_max_m": [
+        0.3038,
+        0.0854,
+        0.6511
+      ]
+    },
+    {
+      "name": "washer_socket_back_1_right",
+      "triangles": 76,
+      "vertices": 40,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_work-sawhorse"
+      ],
+      "bbox_min_m": [
+        0.2869,
+        0.0944,
+        0.5688
+      ],
+      "bbox_max_m": [
+        0.3101,
+        0.1027,
+        0.5911
+      ]
+    },
+    {
+      "name": "washer_tie_back_right",
+      "triangles": 76,
+      "vertices": 40,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_work-sawhorse"
+      ],
+      "bbox_min_m": [
+        0.2722,
+        0.1105,
+        0.3851
+      ],
+      "bbox_max_m": [
+        0.2768,
+        0.1337,
+        0.4082
+      ]
+    },
+    {
+      "name": "cleat_screw_back_0_right",
+      "triangles": 36,
+      "vertices": 20,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_work-sawhorse"
+      ],
+      "bbox_min_m": [
+        0.2777,
+        0.187,
+        0.1845
+      ],
+      "bbox_max_m": [
+        0.2808,
+        0.1977,
+        0.1956
+      ]
+    },
+    {
+      "name": "cleat_screw_back_1_right",
+      "triangles": 36,
+      "vertices": 20,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_work-sawhorse"
+      ],
+      "bbox_min_m": [
+        0.2806,
+        0.1811,
+        0.1565
+      ],
+      "bbox_max_m": [
+        0.2838,
+        0.1917,
+        0.1676
+      ]
+    },
+    {
+      "name": "shelf_slat_0",
+      "triangles": 44,
+      "vertices": 24,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_work-sawhorse"
+      ],
+      "bbox_min_m": [
+        -0.345,
+        -0.149,
+        0.2027
+      ],
+      "bbox_max_m": [
+        0.345,
+        -0.057,
+        0.2207
+      ]
+    },
+    {
+      "name": "shelf_screw_0_front_left",
+      "triangles": 36,
+      "vertices": 20,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_work-sawhorse"
+      ],
+      "bbox_min_m": [
+        -0.2648,
+        -0.1346,
+        0.2204
+      ],
+      "bbox_max_m": [
+        -0.2552,
+        -0.1254,
+        0.2215
+      ]
+    },
+    {
+      "name": "shelf_screw_0_back_left",
+      "triangles": 36,
+      "vertices": 20,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_work-sawhorse"
+      ],
+      "bbox_min_m": [
+        -0.2648,
+        -0.0806,
+        0.2204
+      ],
+      "bbox_max_m": [
+        -0.2552,
+        -0.0714,
+        0.2215
+      ]
+    },
+    {
+      "name": "shelf_screw_0_front_right",
+      "triangles": 36,
+      "vertices": 20,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_work-sawhorse"
+      ],
+      "bbox_min_m": [
+        0.2552,
+        -0.1346,
+        0.2204
+      ],
+      "bbox_max_m": [
+        0.2648,
+        -0.1254,
+        0.2215
+      ]
+    },
+    {
+      "name": "shelf_screw_0_back_right",
+      "triangles": 36,
+      "vertices": 20,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_work-sawhorse"
+      ],
+      "bbox_min_m": [
+        0.2552,
+        -0.0806,
+        0.2204
+      ],
+      "bbox_max_m": [
+        0.2648,
+        -0.0714,
+        0.2215
+      ]
+    },
+    {
+      "name": "shelf_slat_1",
+      "triangles": 44,
+      "vertices": 24,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_work-sawhorse"
+      ],
+      "bbox_min_m": [
+        -0.345,
+        -0.046,
+        0.2027
+      ],
+      "bbox_max_m": [
+        0.345,
+        0.046,
+        0.2207
+      ]
+    },
+    {
+      "name": "shelf_screw_1_front_left",
+      "triangles": 36,
+      "vertices": 20,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_work-sawhorse"
+      ],
+      "bbox_min_m": [
+        -0.2648,
+        -0.0316,
+        0.2204
+      ],
+      "bbox_max_m": [
+        -0.2552,
+        -0.0224,
+        0.2215
+      ]
+    },
+    {
+      "name": "shelf_screw_1_back_left",
+      "triangles": 36,
+      "vertices": 20,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_work-sawhorse"
+      ],
+      "bbox_min_m": [
+        -0.2648,
+        0.0224,
+        0.2204
+      ],
+      "bbox_max_m": [
+        -0.2552,
+        0.0316,
+        0.2215
+      ]
+    },
+    {
+      "name": "shelf_screw_1_front_right",
+      "triangles": 36,
+      "vertices": 20,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_work-sawhorse"
+      ],
+      "bbox_min_m": [
+        0.2552,
+        -0.0316,
+        0.2204
+      ],
+      "bbox_max_m": [
+        0.2648,
+        -0.0224,
+        0.2215
+      ]
+    },
+    {
+      "name": "shelf_screw_1_back_right",
+      "triangles": 36,
+      "vertices": 20,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_work-sawhorse"
+      ],
+      "bbox_min_m": [
+        0.2552,
+        0.0224,
+        0.2204
+      ],
+      "bbox_max_m": [
+        0.2648,
+        0.0316,
+        0.2215
+      ]
+    },
+    {
+      "name": "shelf_slat_2",
+      "triangles": 44,
+      "vertices": 24,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_work-sawhorse"
+      ],
+      "bbox_min_m": [
+        -0.345,
+        0.057,
+        0.2027
+      ],
+      "bbox_max_m": [
+        0.345,
+        0.149,
+        0.2207
+      ]
+    },
+    {
+      "name": "shelf_screw_2_front_left",
+      "triangles": 36,
+      "vertices": 20,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_work-sawhorse"
+      ],
+      "bbox_min_m": [
+        -0.2648,
+        0.0714,
+        0.2204
+      ],
+      "bbox_max_m": [
+        -0.2552,
+        0.0806,
+        0.2215
+      ]
+    },
+    {
+      "name": "shelf_screw_2_back_left",
+      "triangles": 36,
+      "vertices": 20,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_work-sawhorse"
+      ],
+      "bbox_min_m": [
+        -0.2648,
+        0.1254,
+        0.2204
+      ],
+      "bbox_max_m": [
+        -0.2552,
+        0.1346,
+        0.2215
+      ]
+    },
+    {
+      "name": "shelf_screw_2_front_right",
+      "triangles": 36,
+      "vertices": 20,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_work-sawhorse"
+      ],
+      "bbox_min_m": [
+        0.2552,
+        0.0714,
+        0.2204
+      ],
+      "bbox_max_m": [
+        0.2648,
+        0.0806,
+        0.2215
+      ]
+    },
+    {
+      "name": "shelf_screw_2_back_right",
+      "triangles": 36,
+      "vertices": 20,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_work-sawhorse"
+      ],
+      "bbox_min_m": [
+        0.2552,
+        0.1254,
+        0.2204
+      ],
+      "bbox_max_m": [
+        0.2648,
+        0.1346,
+        0.2215
+      ]
+    },
+    {
+      "name": "shelf_batten_left",
+      "triangles": 44,
+      "vertices": 24,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_work-sawhorse"
+      ],
+      "bbox_min_m": [
+        -0.275,
+        -0.14,
+        0.181
+      ],
+      "bbox_max_m": [
+        -0.245,
+        0.14,
+        0.203
+      ]
+    },
+    {
+      "name": "shelf_batten_right",
+      "triangles": 44,
+      "vertices": 24,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_work-sawhorse"
+      ],
+      "bbox_min_m": [
+        0.245,
+        -0.14,
+        0.181
+      ],
+      "bbox_max_m": [
+        0.275,
+        0.14,
+        0.203
+      ]
+    }
+  ],
+  "built_at_utc": "2026-12-24T18:09:54.146906+00:00",
+  "blender_version": "4.5.13 LTS",
+  "texture_resolution": 2048,
+  "has_lod1": true,
+  "lod1_triangles": 4688,
+  "collider_triangles": 72,
+  "collider_mode": "boxes",
+  "has_glass": false,
+  "has_emission": false,
+  "files": {
+    "fbx": {
+      "name": "work-sawhorse.fbx",
+      "bytes": 683564,
+      "sha256": "1296f427adf891ddc0f737f214ccfb4a03b9f563fbe6440915db756aa8762622"
+    },
+    "glb": {
+      "name": "work-sawhorse.glb",
+      "bytes": 7395424,
+      "sha256": "88d606785e16e608f8ea7e912e1dfb6ff2c022506bdf5317fcb29f874169da75"
+    },
+    "collider": {
+      "name": "work-sawhorse_collider.fbx",
+      "bytes": 20892,
+      "sha256": "a8f9ca2189eaee11ee4dc2183cbd5edd17225001cbc327131df35348e8fbfc34"
+    },
+    "lod1": {
+      "name": "work-sawhorse_lod1.fbx",
+      "bytes": 481116,
+      "sha256": "b02ed59eb5e0badb25afafec4e3c364b8298911012e3b58c41943138049e9f24"
+    }
+  },
+  "textures": {
+    "albedo": {
+      "name": "albedo.png",
+      "bytes": 2126045
+    },
+    "roughness": {
+      "name": "roughness.png",
+      "bytes": 1345065
+    },
+    "metallic": {
+      "name": "metallic.png",
+      "bytes": 91474
+    },
+    "normal": {
+      "name": "normal.png",
+      "bytes": 717575
+    },
+    "ao": {
+      "name": "ao.png",
+      "bytes": 1264340
+    },
+    "metallic_smoothness": {
+      "name": "metallic_smoothness.png",
+      "bytes": 1976937
+    }
+  },
+  "reimport": {
+    "fbx": {
+      "ok": true,
+      "file": "work-sawhorse.fbx",
+      "file_bytes": 683564,
+      "mesh_objects": 1,
+      "vertices": 3712,
+      "triangles": 6928,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_work-sawhorse"
+      ],
+      "bbox_min_m": [
+        -0.46,
+        -0.26001,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.46,
+        0.26001,
+        0.76
+      ],
+      "dimensions_m": [
+        0.92,
+        0.52002,
+        0.76
+      ]
+    },
+    "lod1": {
+      "ok": true,
+      "file": "work-sawhorse_lod1.fbx",
+      "file_bytes": 481116,
+      "mesh_objects": 1,
+      "vertices": 2512,
+      "triangles": 4688,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_work-sawhorse"
+      ],
+      "bbox_min_m": [
+        -0.46,
+        -0.26001,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.46,
+        0.26001,
+        0.76
+      ],
+      "dimensions_m": [
+        0.92,
+        0.52002,
+        0.76
+      ]
+    },
+    "glb": {
+      "ok": true,
+      "file": "work-sawhorse.glb",
+      "file_bytes": 7395424,
+      "mesh_objects": 1,
+      "vertices": 8229,
+      "triangles": 6928,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_work-sawhorse"
+      ],
+      "bbox_min_m": [
+        -0.46,
+        -0.26001,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.46,
+        0.26001,
+        0.76
+      ],
+      "dimensions_m": [
+        0.92,
+        0.52002,
+        0.76
+      ]
+    }
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "id": "succulent-trio-tray",
+  "name_ja": "コンクリート鉢の多肉植物3点セット",
+  "name_en": "Succulent Trio on Cedar Tray",
+  "category": "plants",
+  "budget_tier": "medium",
+  "tags": [
+    "多肉植物",
+    "エケベリア",
+    "ハオルチア",
+    "金のなる木",
+    "コンクリート鉢",
+    "杉トレー",
+    "窓辺",
+    "観葉植物",
+    "succulent",
+    "echeveria",
+    "haworthia",
+    "jade plant",
+    "concrete pot",
+    "cedar tray",
+    "windowsill",
+    "plant"
+  ],
+  "description_ja": "細長い杉のトレーに、六角・円筒・縦溝の3種類のコンクリート鉢を並べた多肉植物のセットです。くすんだセージ色のエケベリア、白い縞が入った青緑のハオルチア、葉の縁が赤く色づいた金のなる木を、化粧石と一緒に植え込んでいます。",
+  "description_en": "Three matte concrete mini pots (hexagonal, cylindrical and fluted) on a slender recessed cedar tray. They hold a dusty sage echeveria, a zebra-banded blue-green haworthia and a rose-edged jade plant, each dressed with pebbles.",
+  "license": "CC0-1.0",
+  "triangles": 4980,
+  "lod1_triangles": 3938,
+  "collider_triangles": 72,
+  "dimensions_m": [
+    0.33,
+    0.1268,
+    0.13527
+  ],
+  "texture_resolution": 2048,
+  "has_lod1": true,
+  "has_glass": false,
+  "has_emission": false,
+  "formats": [
+    "fbx",
+    "glb",
+    "collider",
+    "lod1",
+    "unitypackage"
+  ],
+  "pbr_maps": [
+    "albedo",
+    "ao",
+    "metallic",
+    "metallic_smoothness",
+    "normal",
+    "roughness"
+  ],
+  "script_path": "scripts/props/plants/succulent-trio-tray.py",
+  "hard_gate_pass": true,
+  "unity_verified": true,
+  "unity_version": "2022.3.22f1"
+}

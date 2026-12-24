@@ -1,0 +1,615 @@
+{
+  "prop_id": "succulent-trio-tray",
+  "budget_tier": "medium",
+  "budget_range_tris": [
+    400,
+    5000
+  ],
+  "triangles": 4980,
+  "polygons": 3846,
+  "vertices": 2690,
+  "invalid_vertices": 0,
+  "degenerate_faces": 0,
+  "zero_length_edges": 0,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "loose_vertices": 0,
+  "missing_material_faces": 0,
+  "uv_layers_min": 2,
+  "bbox_min_m": [
+    -0.165,
+    -0.0634,
+    0.0
+  ],
+  "bbox_max_m": [
+    0.165,
+    0.0634,
+    0.13527
+  ],
+  "dimensions_m": [
+    0.33,
+    0.1268,
+    0.13527
+  ],
+  "center_of_mass_m": [
+    -0.00018,
+    8e-05,
+    0.0351
+  ],
+  "stability_margin_m": 0.06242,
+  "wall_mounted": false,
+  "grounded_ok": true,
+  "centered_ok": true,
+  "stable_ok": true,
+  "within_budget": true,
+  "hard_gate_pass": true,
+  "hard_gate_errors": [],
+  "parts": [
+    {
+      "name": "tray_floor",
+      "triangles": 12,
+      "vertices": 8,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_succulent-trio-tray"
+      ],
+      "bbox_min_m": [
+        -0.156,
+        -0.0575,
+        0.004
+      ],
+      "bbox_max_m": [
+        0.156,
+        0.0575,
+        0.012
+      ]
+    },
+    {
+      "name": "tray_rail_front",
+      "triangles": 108,
+      "vertices": 56,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_succulent-trio-tray"
+      ],
+      "bbox_min_m": [
+        -0.165,
+        -0.0625,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.165,
+        -0.0535,
+        0.026
+      ]
+    },
+    {
+      "name": "tray_rail_back",
+      "triangles": 108,
+      "vertices": 56,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_succulent-trio-tray"
+      ],
+      "bbox_min_m": [
+        -0.165,
+        0.0535,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.165,
+        0.0625,
+        0.026
+      ]
+    },
+    {
+      "name": "tray_end_left",
+      "triangles": 108,
+      "vertices": 56,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_succulent-trio-tray"
+      ],
+      "bbox_min_m": [
+        -0.161,
+        -0.0585,
+        0.001
+      ],
+      "bbox_max_m": [
+        -0.152,
+        0.0585,
+        0.032
+      ]
+    },
+    {
+      "name": "tray_end_right",
+      "triangles": 108,
+      "vertices": 56,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_succulent-trio-tray"
+      ],
+      "bbox_min_m": [
+        0.152,
+        -0.0585,
+        0.001
+      ],
+      "bbox_max_m": [
+        0.161,
+        0.0585,
+        0.032
+      ]
+    },
+    {
+      "name": "tray_pegs",
+      "triangles": 144,
+      "vertices": 80,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_succulent-trio-tray"
+      ],
+      "bbox_min_m": [
+        -0.1591,
+        -0.0634,
+        0.011
+      ],
+      "bbox_max_m": [
+        0.1591,
+        0.0634,
+        0.016
+      ]
+    },
+    {
+      "name": "pot_hexagonal",
+      "triangles": 248,
+      "vertices": 126,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_succulent-trio-tray"
+      ],
+      "bbox_min_m": [
+        -0.1423,
+        -0.0372,
+        0.0112
+      ],
+      "bbox_max_m": [
+        -0.0597,
+        0.0372,
+        0.0732
+      ]
+    },
+    {
+      "name": "pot_cylindrical",
+      "triangles": 444,
+      "vertices": 224,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_succulent-trio-tray"
+      ],
+      "bbox_min_m": [
+        -0.04,
+        -0.04,
+        0.0112
+      ],
+      "bbox_max_m": [
+        0.04,
+        0.04,
+        0.073
+      ]
+    },
+    {
+      "name": "pot_fluted",
+      "triangles": 626,
+      "vertices": 315,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_succulent-trio-tray"
+      ],
+      "bbox_min_m": [
+        0.0588,
+        -0.0421,
+        0.0112
+      ],
+      "bbox_max_m": [
+        0.1432,
+        0.0421,
+        0.0737
+      ]
+    },
+    {
+      "name": "soil",
+      "triangles": 170,
+      "vertices": 91,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_succulent-trio-tray"
+      ],
+      "bbox_min_m": [
+        -0.1388,
+        -0.0366,
+        0.0192
+      ],
+      "bbox_max_m": [
+        0.1376,
+        0.0366,
+        0.0694
+      ]
+    },
+    {
+      "name": "pebbles_hexagonal",
+      "triangles": 180,
+      "vertices": 108,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_succulent-trio-tray"
+      ],
+      "bbox_min_m": [
+        -0.1243,
+        -0.0257,
+        0.065
+      ],
+      "bbox_max_m": [
+        -0.075,
+        0.0304,
+        0.0723
+      ]
+    },
+    {
+      "name": "pebbles_cylindrical",
+      "triangles": 200,
+      "vertices": 120,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_succulent-trio-tray"
+      ],
+      "bbox_min_m": [
+        -0.0268,
+        -0.0284,
+        0.0647
+      ],
+      "bbox_max_m": [
+        0.0301,
+        0.0289,
+        0.0721
+      ]
+    },
+    {
+      "name": "pebbles_fluted",
+      "triangles": 200,
+      "vertices": 120,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_succulent-trio-tray"
+      ],
+      "bbox_min_m": [
+        0.0739,
+        -0.0273,
+        0.0647
+      ],
+      "bbox_max_m": [
+        0.1313,
+        0.0284,
+        0.0725
+      ]
+    },
+    {
+      "name": "echeveria_leaves",
+      "triangles": 804,
+      "vertices": 440,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_succulent-trio-tray"
+      ],
+      "bbox_min_m": [
+        -0.139,
+        -0.0329,
+        0.0682
+      ],
+      "bbox_max_m": [
+        -0.0609,
+        0.0332,
+        0.104
+      ]
+    },
+    {
+      "name": "echeveria_crown",
+      "triangles": 44,
+      "vertices": 24,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_succulent-trio-tray"
+      ],
+      "bbox_min_m": [
+        -0.1078,
+        -0.0068,
+        0.0572
+      ],
+      "bbox_max_m": [
+        -0.0942,
+        0.0068,
+        0.0977
+      ]
+    },
+    {
+      "name": "haworthia_leaves",
+      "triangles": 476,
+      "vertices": 266,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_succulent-trio-tray"
+      ],
+      "bbox_min_m": [
+        -0.0366,
+        -0.0279,
+        0.0625
+      ],
+      "bbox_max_m": [
+        0.033,
+        0.0386,
+        0.1171
+      ]
+    },
+    {
+      "name": "jade_trunk",
+      "triangles": 76,
+      "vertices": 40,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_succulent-trio-tray"
+      ],
+      "bbox_min_m": [
+        0.0942,
+        -0.0054,
+        0.0548
+      ],
+      "bbox_max_m": [
+        0.1071,
+        0.007,
+        0.0922
+      ]
+    },
+    {
+      "name": "jade_branch_0",
+      "triangles": 44,
+      "vertices": 24,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_succulent-trio-tray"
+      ],
+      "bbox_min_m": [
+        0.0833,
+        -0.0079,
+        0.0839
+      ],
+      "bbox_max_m": [
+        0.1049,
+        0.0026,
+        0.1044
+      ]
+    },
+    {
+      "name": "jade_branch_1",
+      "triangles": 44,
+      "vertices": 24,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_succulent-trio-tray"
+      ],
+      "bbox_min_m": [
+        0.0999,
+        -0.012,
+        0.0846
+      ],
+      "bbox_max_m": [
+        0.1158,
+        0.0022,
+        0.1113
+      ]
+    },
+    {
+      "name": "jade_branch_2",
+      "triangles": 44,
+      "vertices": 24,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_succulent-trio-tray"
+      ],
+      "bbox_min_m": [
+        0.0993,
+        -0.0041,
+        0.0852
+      ],
+      "bbox_max_m": [
+        0.1067,
+        0.0131,
+        0.1194
+      ]
+    },
+    {
+      "name": "jade_leaves",
+      "triangles": 792,
+      "vertices": 432,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_succulent-trio-tray"
+      ],
+      "bbox_min_m": [
+        0.0671,
+        -0.0268,
+        0.0947
+      ],
+      "bbox_max_m": [
+        0.1303,
+        0.0304,
+        0.1353
+      ]
+    }
+  ],
+  "built_at_utc": "2026-12-24T19:08:07.645777+00:00",
+  "blender_version": "4.5.13 LTS",
+  "texture_resolution": 2048,
+  "has_lod1": true,
+  "lod1_triangles": 3938,
+  "collider_triangles": 72,
+  "collider_mode": "convex",
+  "has_glass": false,
+  "has_emission": false,
+  "files": {
+    "fbx": {
+      "name": "succulent-trio-tray.fbx",
+      "bytes": 645468,
+      "sha256": "ae446313bb3254164a91d719dd98b7bc52ac363ffe5bb5ae70afe5681ade8a70"
+    },
+    "glb": {
+      "name": "succulent-trio-tray.glb",
+      "bytes": 6536816,
+      "sha256": "328d6aec4fae17cf3cc21d239a71666b82c9afe161a259d125e21d72374cadae"
+    },
+    "collider": {
+      "name": "succulent-trio-tray_collider.fbx",
+      "bytes": 13724,
+      "sha256": "020d3c9e1496e54191d6a20159d36f1c77f5f33282b34470c81605d51e962e83"
+    },
+    "lod1": {
+      "name": "succulent-trio-tray_lod1.fbx",
+      "bytes": 539100,
+      "sha256": "f8837ea48872e3455dcb1bbb1a32f97fec48938bb201c29d17a04cec79f582be"
+    }
+  },
+  "textures": {
+    "albedo": {
+      "name": "albedo.png",
+      "bytes": 2289703
+    },
+    "roughness": {
+      "name": "roughness.png",
+      "bytes": 514112
+    },
+    "metallic": {
+      "name": "metallic.png",
+      "bytes": 4145
+    },
+    "normal": {
+      "name": "normal.png",
+      "bytes": 1473944
+    },
+    "ao": {
+      "name": "ao.png",
+      "bytes": 957108
+    },
+    "metallic_smoothness": {
+      "name": "metallic_smoothness.png",
+      "bytes": 728259
+    }
+  },
+  "reimport": {
+    "fbx": {
+      "ok": true,
+      "file": "succulent-trio-tray.fbx",
+      "file_bytes": 645468,
+      "mesh_objects": 1,
+      "vertices": 2690,
+      "triangles": 4980,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_succulent-trio-tray"
+      ],
+      "bbox_min_m": [
+        -0.165,
+        -0.0634,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.165,
+        0.0634,
+        0.13527
+      ],
+      "dimensions_m": [
+        0.33,
+        0.1268,
+        0.13527
+      ]
+    },
+    "lod1": {
+      "ok": true,
+      "file": "succulent-trio-tray_lod1.fbx",
+      "file_bytes": 539100,
+      "mesh_objects": 1,
+      "vertices": 2169,
+      "triangles": 3938,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_succulent-trio-tray"
+      ],
+      "bbox_min_m": [
+        -0.165,
+        -0.0634,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.165,
+        0.0634,
+        0.13527
+      ],
+      "dimensions_m": [
+        0.33,
+        0.1268,
+        0.13527
+      ]
+    },
+    "glb": {
+      "ok": true,
+      "file": "succulent-trio-tray.glb",
+      "file_bytes": 6536816,
+      "mesh_objects": 1,
+      "vertices": 6270,
+      "triangles": 4980,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_succulent-trio-tray"
+      ],
+      "bbox_min_m": [
+        -0.165,
+        -0.0634,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.165,
+        0.0634,
+        0.13527
+      ],
+      "dimensions_m": [
+        0.33,
+        0.1268,
+        0.13527
+      ]
+    }
+  }
+}

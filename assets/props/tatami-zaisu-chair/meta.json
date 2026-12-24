@@ -1,0 +1,56 @@
+{
+  "id": "tatami-zaisu-chair",
+  "name_ja": "曲げ木と畳クッションの座椅子",
+  "name_en": "Bentwood Tatami Zaisu Floor Chair",
+  "category": "japanese",
+  "budget_tier": "medium",
+  "tags": [
+    "座椅子",
+    "曲げ木",
+    "座布団",
+    "畳",
+    "藍染め",
+    "和室",
+    "旅館",
+    "zaisu",
+    "floor chair",
+    "bentwood",
+    "zabuton",
+    "tatami",
+    "japanese"
+  ],
+  "description_ja": "旅館の和室に似合う、曲げ木の座椅子です。ダークアッシュの積層合板を座面から背もたれまで一続きのL字に曲げ、背の裏を二本のリブで支えています。座面には縁付きの畳を敷き、藍色の座布団と背当てを木綿のひもで結び留めました。床に触れる面には薄いフェルトを貼っています。",
+  "description_en": "A ryokan-style floor chair. One continuous dark-ash bentwood shell, braced by two rear ribs, carries a bordered tatami mat, an indigo zabuton and a backrest pad, both tied on with cotton tape. Slim felt strips protect the floor.",
+  "license": "CC0-1.0",
+  "triangles": 4992,
+  "lod1_triangles": 4092,
+  "collider_triangles": 48,
+  "dimensions_m": [
+    0.4576,
+    0.54321,
+    0.44171
+  ],
+  "texture_resolution": 2048,
+  "has_lod1": true,
+  "has_glass": false,
+  "has_emission": false,
+  "formats": [
+    "fbx",
+    "glb",
+    "collider",
+    "lod1",
+    "unitypackage"
+  ],
+  "pbr_maps": [
+    "albedo",
+    "ao",
+    "metallic",
+    "metallic_smoothness",
+    "normal",
+    "roughness"
+  ],
+  "script_path": "scripts/props/japanese/tatami-zaisu-chair.py",
+  "hard_gate_pass": true,
+  "unity_verified": true,
+  "unity_version": "2022.3.22f1"
+}

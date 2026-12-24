@@ -1,0 +1,55 @@
+{
+  "id": "pour-over-kettle",
+  "name_ja": "ドリップ用グースネックケトル",
+  "name_en": "Matte Black Gooseneck Kettle",
+  "category": "kitchen",
+  "budget_tier": "medium",
+  "tags": [
+    "ケトル",
+    "ドリップポット",
+    "やかん",
+    "コーヒー",
+    "キッチン",
+    "カフェ",
+    "kettle",
+    "gooseneck",
+    "pour over",
+    "coffee",
+    "kitchen",
+    "cafe"
+  ],
+  "description_ja": "マットブラックの粉体塗装で仕上げたハンドドリップ用ケトル。注ぎ口は底近くからS字を描いて細く伸び、先端を斜めに切り落としています。段付きの蓋には3つの蒸気穴とウォールナットの挽き物つまみを配し、断熱ハンドルは金属の台座にリベットで留めています。",
+  "description_en": "A matte-black gooseneck kettle for pour-over coffee. The slender spout sweeps up from the base in an S-curve to a bevel-cut tip, the stepped lid carries three steam vents and a turned walnut knob, and the insulated D-handle is riveted into steel bosses.",
+  "license": "CC0-1.0",
+  "triangles": 4992,
+  "lod1_triangles": 3614,
+  "collider_triangles": 72,
+  "dimensions_m": [
+    0.26993,
+    0.14484,
+    0.16996
+  ],
+  "texture_resolution": 2048,
+  "has_lod1": true,
+  "has_glass": false,
+  "has_emission": false,
+  "formats": [
+    "fbx",
+    "glb",
+    "collider",
+    "lod1",
+    "unitypackage"
+  ],
+  "pbr_maps": [
+    "albedo",
+    "ao",
+    "metallic",
+    "metallic_smoothness",
+    "normal",
+    "roughness"
+  ],
+  "script_path": "scripts/props/kitchen/pour-over-kettle.py",
+  "hard_gate_pass": true,
+  "unity_verified": true,
+  "unity_version": "2022.3.22f1"
+}

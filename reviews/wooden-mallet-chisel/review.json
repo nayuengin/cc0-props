@@ -1,0 +1,181 @@
+{
+  "prop_id": "wooden-mallet-chisel",
+  "round": 2,
+  "reviewed_at": "2026-12-25T00:00:00Z",
+  "reviewer_model": "claude-opus-5-6 (effort:max, independent)",
+  "verdict": "PASS",
+  "blind_identification": "A square-headed wooden joiner's mallet lying on its side, its handle passing through the head and locked by two dark wedges, next to a bevel-edge chisel with a pale turned handle, a brass ferrule and a steel blade. Use: striking the chisel to cut mortises and other wood joints. Recognised immediately.",
+  "evidence_inspected": [
+    "01_hero_blind.png",
+    "02_multiview_sheet.png",
+    "03_clay_wire_sheet.png",
+    "04_closeup_joints.png",
+    "05_cross_section.png",
+    "06_export_reimport_compare.png",
+    "metrics.json"
+  ],
+  "parts_checked": [
+    {
+      "id": "P01",
+      "name": "mallet_head",
+      "status": "PASS"
+    },
+    {
+      "id": "P02",
+      "name": "mallet_handle with through-tenon",
+      "status": "PASS"
+    },
+    {
+      "id": "P03",
+      "name": "mallet_wedge_0 and mallet_wedge_1",
+      "status": "PASS"
+    },
+    {
+      "id": "P04",
+      "name": "chisel_blade",
+      "status": "PASS"
+    },
+    {
+      "id": "P05",
+      "name": "chisel_forging (bolster and neck)",
+      "status": "PASS"
+    },
+    {
+      "id": "P06",
+      "name": "chisel_tang (checked from metrics only)",
+      "status": "PASS"
+    },
+    {
+      "id": "P07",
+      "name": "chisel_ferrule",
+      "status": "PASS"
+    },
+    {
+      "id": "P08",
+      "name": "chisel_handle",
+      "status": "PASS"
+    },
+    {
+      "id": "P09",
+      "name": "LOD1 mesh",
+      "status": "PASS"
+    },
+    {
+      "id": "P10",
+      "name": "FBX and GLB re-imports",
+      "status": "PASS"
+    }
+  ],
+  "joints_checked": [
+    {
+      "id": "J01",
+      "pair": "mallet_handle tenon <-> mallet_head",
+      "intent": "mortise",
+      "status": "PASS",
+      "note": "The closed head mesh (90 vertices, 180 triangles, no boundary or non-manifold edges) has exactly one through-hole, so the mortise is real geometry. The left panel of 05 shows the tenon running unbroken through the head and out of the far face, and Macro 1 shows only a hairline around it."
+    },
+    {
+      "id": "J02",
+      "pair": "mallet_wedge_0/1 <-> mallet_handle tenon",
+      "intent": "fastener",
+      "status": "PASS",
+      "note": "Each wedge is about 36 mm long, with about 25 mm of that inside the head. They are 3.8 mm thick across Y, so they spread the tenon along the head's grain and would not split the head. Macro 1 shows both seated with no open gap or z-fighting."
+    },
+    {
+      "id": "J03",
+      "pair": "mallet_handle shoulder <-> mallet_head entry face",
+      "intent": "seat",
+      "status": "PASS",
+      "note": "Macro 4 shows the shoulder tight against the head face, with a thin contact shadow and no gap."
+    },
+    {
+      "id": "J04",
+      "pair": "chisel_forging <-> chisel_blade",
+      "intent": "one-piece forging",
+      "status": "PASS",
+      "note": "No gap or break is visible at the junction in the Hero, Top or Underside views. The chisel is yawed about 8 degrees, so the bounding boxes in metrics do not prove how deeply the two meshes overlap."
+    },
+    {
+      "id": "J05",
+      "pair": "chisel_tang <-> chisel_forging and chisel_handle",
+      "intent": "tang seat",
+      "status": "PASS",
+      "note": "Metrics place a tang about 49 mm long, almost all of it inside the handle, with its front end reaching into the bolster. No image shows it, because the right panel of 05 still does not separate the tang from the grip (F02)."
+    },
+    {
+      "id": "J06",
+      "pair": "chisel_ferrule <-> chisel_handle neck and bolster (LOD0)",
+      "intent": "ferrule",
+      "status": "PASS",
+      "note": "The ferrule is a closed ring with a real bore (90 vertices, 180 triangles). Macro 2 shows it seated between the handle shoulder and the bolster, with a thin shadow line at the bolster and no gap."
+    },
+    {
+      "id": "J07",
+      "pair": "chisel_ferrule <-> chisel_handle neck and bolster (LOD1)",
+      "intent": "ferrule",
+      "status": "PASS",
+      "note": "The round 1 S1 is resolved. The centre panel of 06 now shows the ferrule as a continuous gold band, and LOD1 rose from 1166 to 1412 triangles. A very thin brownish line remains at the front rim (F01). The evidence shows LOD1 from the hero angle only."
+    },
+    {
+      "id": "J08",
+      "pair": "mallet_head <-> ground",
+      "intent": "grounding",
+      "status": "PASS",
+      "note": "The head lies flat at z=0. Estimated from the part sizes in metrics, the mallet's own centre of mass falls about 20 mm inside the head footprint, so the overhanging handle does not tip it."
+    },
+    {
+      "id": "J09",
+      "pair": "chisel_handle and chisel_blade <-> ground",
+      "intent": "grounding",
+      "status": "PASS",
+      "note": "The handle belly and the cutting edge both reach z=0 in metrics. Macro 3 shows a thin contact shadow along the full width of the edge."
+    }
+  ],
+  "structural_review": {
+    "fastening": "PASS - the double-wedged through-tenon holds the mallet head and the ferruled tang holds the chisel handle; LOD1 now keeps the ferrule.",
+    "load_path": "PASS - the mallet load runs from head to tenon to handle, and the chisel load runs from handle to bolster to blade, with no visible break.",
+    "stability": "PASS - both tools rest at z=0 and the set has a 56 mm stability margin.",
+    "material_grain_direction": "PASS - in the Top view the grain runs along the handle and along the striking axis of the head."
+  },
+  "severity_counts": {
+    "S0": 0,
+    "S1": 0,
+    "S2": 0,
+    "S3": 4
+  },
+  "findings": [
+    {
+      "id": "F01",
+      "severity": "S3",
+      "location": "LOD1 mesh, front rim of the chisel ferrule (06, centre panel)",
+      "observed": "The brass band is back, but its front rim, next to the steel bolster, shows a very thin brownish line. The same rim is plain gold in the FBX and GLB panels.",
+      "impact": "This is a small colour mismatch between LOD0 and LOD1. It is barely visible at the distance where LOD1 is used.",
+      "fix_instruction": "Check the UVs of the ferrule's front-rim faces in the LOD1 mesh and move any that fall outside the brass island back into it. Add a close-up of the LOD1 ferrule to the evidence."
+    },
+    {
+      "id": "F02",
+      "severity": "S3",
+      "location": "05, right panel (chisel_ferrule_tang_and_grip)",
+      "observed": "Unchanged from round 1. The cut crosses the chisel grip and shows one small orange disc. The tang, the wood around it and the ferrule wall cannot be told apart.",
+      "impact": "The tang seat can only be confirmed from the numbers in metrics, not from the section image.",
+      "fix_instruction": "Place the second section plane vertically along the chisel's long axis, through blade, bolster, tang and handle, and frame it so that the chisel fills the panel."
+    },
+    {
+      "id": "F03",
+      "severity": "S3",
+      "location": "Mallet head, tenon end and both handles (02 Front and Back, 04 Macro 1 and Macro 4)",
+      "observed": "Unchanged from round 1. The grain bands are broad and high in contrast, with ragged edges. The striking faces show diagonal ripples of the same width and contrast as the bands on the long-grain faces.",
+      "impact": "End grain and long grain look alike, and the beech looks closer to a coarse softwood. All of these parts still read clearly as wood.",
+      "fix_instruction": "On the beech, narrow the bands, smooth their edges and lower their contrast by about a third. Give the striking faces, tenon end and handle butts a finer end-grain pattern of rings and pores."
+    },
+    {
+      "id": "F04",
+      "severity": "S3",
+      "location": "Chisel neck and ferrule rim (04 Macro 2), mallet head entry face (04 Macro 4)",
+      "observed": "Unchanged from round 1. The underside of the neck shows several short straight segments, and the ferrule rim shows small flats. A tiny bright zigzag mark remains on the head face at the right of Macro 4.",
+      "impact": "These are visible only from a few centimetres away. The neck looks smooth in the hero view.",
+      "fix_instruction": "Use some of the 108 spare triangles for one or two extra loops in the neck curve. Find the source of the zigzag mark and re-bake the head."
+    }
+  ],
+  "summary": "The only blocking finding from round 1 is resolved: LOD1 shows the brass ferrule again, and no regression appears in the joints, normals, UVs, grounding or re-imports. Four optional S3 items remain, three of them carried over from round 1, so the prop passes."
+}

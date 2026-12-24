@@ -1,0 +1,375 @@
+{
+  "prop_id": "wooden-mallet-chisel",
+  "budget_tier": "small",
+  "budget_range_tris": [
+    150,
+    2000
+  ],
+  "triangles": 1892,
+  "polygons": 1148,
+  "vertices": 960,
+  "invalid_vertices": 0,
+  "degenerate_faces": 0,
+  "zero_length_edges": 0,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "loose_vertices": 0,
+  "missing_material_faces": 0,
+  "uv_layers_min": 2,
+  "bbox_min_m": [
+    -0.15,
+    -0.10458,
+    0.0
+  ],
+  "bbox_max_m": [
+    0.15,
+    0.10458,
+    0.068
+  ],
+  "dimensions_m": [
+    0.3,
+    0.20916,
+    0.068
+  ],
+  "center_of_mass_m": [
+    0.0492,
+    0.01533,
+    0.02971
+  ],
+  "stability_margin_m": 0.05643,
+  "wall_mounted": false,
+  "grounded_ok": true,
+  "centered_ok": true,
+  "stable_ok": true,
+  "within_budget": true,
+  "hard_gate_pass": true,
+  "hard_gate_errors": [],
+  "parts": [
+    {
+      "name": "mallet_head",
+      "triangles": 180,
+      "vertices": 90,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_wooden-mallet-chisel"
+      ],
+      "bbox_min_m": [
+        0.047,
+        -0.0338,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.139,
+        0.1046,
+        0.068
+      ]
+    },
+    {
+      "name": "mallet_handle",
+      "triangles": 428,
+      "vertices": 216,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_wooden-mallet-chisel"
+      ],
+      "bbox_min_m": [
+        -0.15,
+        0.0174,
+        0.0197
+      ],
+      "bbox_max_m": [
+        0.1492,
+        0.0534,
+        0.0483
+      ]
+    },
+    {
+      "name": "mallet_wedge_0",
+      "triangles": 20,
+      "vertices": 12,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_wooden-mallet-chisel"
+      ],
+      "bbox_min_m": [
+        0.1135,
+        0.0273,
+        0.0236
+      ],
+      "bbox_max_m": [
+        0.15,
+        0.0311,
+        0.0444
+      ]
+    },
+    {
+      "name": "mallet_wedge_1",
+      "triangles": 20,
+      "vertices": 12,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_wooden-mallet-chisel"
+      ],
+      "bbox_min_m": [
+        0.1135,
+        0.0397,
+        0.0236
+      ],
+      "bbox_max_m": [
+        0.15,
+        0.0435,
+        0.0444
+      ]
+    },
+    {
+      "name": "chisel_blade",
+      "triangles": 28,
+      "vertices": 16,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_wooden-mallet-chisel"
+      ],
+      "bbox_min_m": [
+        0.027,
+        -0.1046,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.1313,
+        -0.0659,
+        0.0095
+      ]
+    },
+    {
+      "name": "chisel_forging",
+      "triangles": 412,
+      "vertices": 208,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_wooden-mallet-chisel"
+      ],
+      "bbox_min_m": [
+        -0.0141,
+        -0.0901,
+        0.0014
+      ],
+      "bbox_max_m": [
+        0.0305,
+        -0.0623,
+        0.0215
+      ]
+    },
+    {
+      "name": "chisel_tang",
+      "triangles": 12,
+      "vertices": 8,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_wooden-mallet-chisel"
+      ],
+      "bbox_min_m": [
+        -0.0603,
+        -0.0754,
+        0.0084
+      ],
+      "bbox_max_m": [
+        -0.011,
+        -0.0643,
+        0.0152
+      ]
+    },
+    {
+      "name": "chisel_ferrule",
+      "triangles": 180,
+      "vertices": 90,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_wooden-mallet-chisel"
+      ],
+      "bbox_min_m": [
+        -0.0298,
+        -0.0833,
+        0.0003
+      ],
+      "bbox_max_m": [
+        -0.0112,
+        -0.0588,
+        0.0235
+      ]
+    },
+    {
+      "name": "chisel_handle",
+      "triangles": 612,
+      "vertices": 308,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_wooden-mallet-chisel"
+      ],
+      "bbox_min_m": [
+        -0.1302,
+        -0.0822,
+        0.0
+      ],
+      "bbox_max_m": [
+        -0.0114,
+        -0.0429,
+        0.0317
+      ]
+    }
+  ],
+  "built_at_utc": "2026-12-24T17:27:21.316656+00:00",
+  "blender_version": "4.5.13 LTS",
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "lod1_triangles": 1412,
+  "collider_triangles": 72,
+  "collider_mode": "convex",
+  "has_glass": false,
+  "has_emission": false,
+  "files": {
+    "fbx": {
+      "name": "wooden-mallet-chisel.fbx",
+      "bytes": 202508,
+      "sha256": "d1994974696573418015108aae47baa515595e2f09fd9e482ddbb74acaeb63b3"
+    },
+    "glb": {
+      "name": "wooden-mallet-chisel.glb",
+      "bytes": 2468160,
+      "sha256": "bd1a873c85074e1ba6092e414d9cd3f9a6db7fad28d0f0e6c83e9707f6c92a0c"
+    },
+    "collider": {
+      "name": "wooden-mallet-chisel_collider.fbx",
+      "bytes": 13324,
+      "sha256": "e5d9602b04525018d34c143e14c9f6cb97d2dbbb5401eaf37709b8fd3888ecbb"
+    },
+    "lod1": {
+      "name": "wooden-mallet-chisel_lod1.fbx",
+      "bytes": 171084,
+      "sha256": "6212a4243aceb34c070107bf4aafb897521005981c8abb905d02b9aa6a629e6b"
+    }
+  },
+  "textures": {
+    "albedo": {
+      "name": "albedo.png",
+      "bytes": 659404
+    },
+    "roughness": {
+      "name": "roughness.png",
+      "bytes": 423140
+    },
+    "metallic": {
+      "name": "metallic.png",
+      "bytes": 14544
+    },
+    "normal": {
+      "name": "normal.png",
+      "bytes": 631119
+    },
+    "ao": {
+      "name": "ao.png",
+      "bytes": 227126
+    },
+    "metallic_smoothness": {
+      "name": "metallic_smoothness.png",
+      "bytes": 605956
+    }
+  },
+  "reimport": {
+    "fbx": {
+      "ok": true,
+      "file": "wooden-mallet-chisel.fbx",
+      "file_bytes": 202508,
+      "mesh_objects": 1,
+      "vertices": 960,
+      "triangles": 1892,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_wooden-mallet-chisel"
+      ],
+      "bbox_min_m": [
+        -0.15,
+        -0.10458,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.15,
+        0.10458,
+        0.068
+      ],
+      "dimensions_m": [
+        0.3,
+        0.20916,
+        0.068
+      ]
+    },
+    "lod1": {
+      "ok": true,
+      "file": "wooden-mallet-chisel_lod1.fbx",
+      "file_bytes": 171084,
+      "mesh_objects": 1,
+      "vertices": 720,
+      "triangles": 1412,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_wooden-mallet-chisel"
+      ],
+      "bbox_min_m": [
+        -0.15002,
+        -0.10458,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.15,
+        0.10458,
+        0.068
+      ],
+      "dimensions_m": [
+        0.30002,
+        0.20916,
+        0.068
+      ]
+    },
+    "glb": {
+      "ok": true,
+      "file": "wooden-mallet-chisel.glb",
+      "file_bytes": 2468160,
+      "mesh_objects": 1,
+      "vertices": 1771,
+      "triangles": 1892,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_wooden-mallet-chisel"
+      ],
+      "bbox_min_m": [
+        -0.15,
+        -0.10458,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.15,
+        0.10458,
+        0.068
+      ],
+      "dimensions_m": [
+        0.3,
+        0.20916,
+        0.068
+      ]
+    }
+  }
+}

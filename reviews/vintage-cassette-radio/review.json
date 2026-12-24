@@ -1,0 +1,304 @@
+{
+  "prop_id": "vintage-cassette-radio",
+  "round": 3,
+  "reviewed_at": "2026-12-25T00:00:00Z",
+  "reviewer_model": "claude-opus-5-6 (effort:max, independent)",
+  "verdict": "PASS",
+  "blind_identification": "A 1980s-style portable stereo radio-cassette player (boombox). I saw two round speakers behind perforated silver rings, a cassette window with two reels, six piano-style keys with playback symbols, an FM/AM tuning scale with an orange needle, two knobs, a small slide switch, a metal carry handle with a black grip, and a telescopic antenna lying along the top. Use: playing tapes and listening to the radio. Recognised immediately.",
+  "evidence_inspected": [
+    "01_hero_blind.png",
+    "02_multiview_sheet.png",
+    "03_clay_wire_sheet.png",
+    "04_closeup_joints.png",
+    "05_cross_section.png",
+    "06_export_reimport_compare.png",
+    "metrics.json"
+  ],
+  "parts_checked": [
+    {
+      "id": "P01",
+      "name": "radio_cabinet",
+      "status": "PASS"
+    },
+    {
+      "id": "P02",
+      "name": "radio_baffle and radio_control_panel",
+      "status": "PASS"
+    },
+    {
+      "id": "P03",
+      "name": "speaker bezels, bezel cloth and surrounds (L/R)",
+      "status": "PASS"
+    },
+    {
+      "id": "P04",
+      "name": "radio_speaker_cone_l and radio_speaker_cone_r",
+      "status": "PASS"
+    },
+    {
+      "id": "P05",
+      "name": "speaker dust caps and magnets (L/R)",
+      "status": "PASS"
+    },
+    {
+      "id": "P06",
+      "name": "deck well, deck door and deck window",
+      "status": "PASS"
+    },
+    {
+      "id": "P07",
+      "name": "cassette halves, stripes, tape packs, hubs and spindles",
+      "status": "PASS"
+    },
+    {
+      "id": "P08",
+      "name": "dial plate, marks, needle and dial window",
+      "status": "PASS"
+    },
+    {
+      "id": "P09",
+      "name": "six transport keys, key symbols and key slot",
+      "status": "PASS"
+    },
+    {
+      "id": "P10",
+      "name": "volume and tuning knobs with pointers",
+      "status": "PASS"
+    },
+    {
+      "id": "P11",
+      "name": "band switch and power lamp",
+      "status": "PASS"
+    },
+    {
+      "id": "P12",
+      "name": "handle bar, grip, lugs and pins",
+      "status": "PASS"
+    },
+    {
+      "id": "P13",
+      "name": "antenna, swivel and clip",
+      "status": "PASS"
+    },
+    {
+      "id": "P14",
+      "name": "four rubber feet",
+      "status": "PASS"
+    },
+    {
+      "id": "P15",
+      "name": "battery hatch, latch, spec plate and cabinet screws",
+      "status": "PASS"
+    },
+    {
+      "id": "P16",
+      "name": "LOD1 mesh",
+      "status": "PASS"
+    },
+    {
+      "id": "P17",
+      "name": "FBX and GLB exports",
+      "status": "PASS"
+    }
+  ],
+  "joints_checked": [
+    {
+      "id": "J01",
+      "pair": "radio_foot (x4) <-> ground",
+      "intent": "grounding",
+      "status": "PASS",
+      "note": "LOD0, LOD1, FBX and GLB all start at z=0, and Macro 4 shows the foot touching the floor."
+    },
+    {
+      "id": "J02",
+      "pair": "radio_foot (x4) <-> radio_cabinet",
+      "intent": "seat",
+      "status": "PASS",
+      "note": "The feet run 2.8 mm up into the cabinet base, so they are not surface-glued."
+    },
+    {
+      "id": "J03",
+      "pair": "radio_handle_bar <-> radio_handle_lugs through radio_handle_pin",
+      "intent": "hinge pin",
+      "status": "PASS",
+      "note": "Macro 3 shows the bar end between two lug plates with the pin through them. The metrics show mirrored parts at the other end."
+    },
+    {
+      "id": "J04",
+      "pair": "radio_handle_lugs <-> radio_cabinet top",
+      "intent": "moulded-in mount",
+      "status": "PASS",
+      "note": "The lugs sit 1.4 mm into the top shell."
+    },
+    {
+      "id": "J05",
+      "pair": "radio_antenna <-> radio_antenna_swivel",
+      "intent": "socket",
+      "status": "PASS",
+      "note": "The rod starts 8.8 mm inside the swivel post, and the post sits 2 mm into the cabinet top. The other end is a free tip, as on a real folded antenna."
+    },
+    {
+      "id": "J06",
+      "pair": "radio_antenna <-> radio_antenna_clip",
+      "intent": "rest clip",
+      "status": "PASS",
+      "note": "The rod rests in a clip about two thirds of the way along, and the clip is seated 2 mm into the cabinet top."
+    },
+    {
+      "id": "J07",
+      "pair": "radio_speaker_cone_l/r <-> radio_speaker_surround_l/r",
+      "intent": "covered rim",
+      "status": "PASS",
+      "note": "The S1 finding from round 2 (F01) is fixed. The cone rim now has 18 sides and a radius of 35.6 mm, or 35.1 mm at its narrowest, and the surround covers it all the way round. Macro 2 shows no black gap between the two parts. They still do not touch in depth (F02)."
+    },
+    {
+      "id": "J08",
+      "pair": "radio_speaker_cone_l/r <-> speaker magnet and dust cap",
+      "intent": "seat",
+      "status": "PASS",
+      "note": "The cone neck overlaps the magnet by 2.2 mm and the dust cap covers the neck. The right panel of 05 shows both drivers behind the baffle."
+    },
+    {
+      "id": "J09",
+      "pair": "radio_speaker_bezel_l/r <-> radio_baffle",
+      "intent": "seat",
+      "status": "PASS",
+      "note": "The bezels overlap the baffle front by 0.5 mm, and Macro 4 shows no gap along the lower edge."
+    },
+    {
+      "id": "J10",
+      "pair": "radio_deck_door <-> radio_deck_well",
+      "intent": "seat",
+      "status": "PASS",
+      "note": "The door reaches 0.5 mm past the front edge of the well, and 05 shows a real recessed well behind it."
+    },
+    {
+      "id": "J11",
+      "pair": "cassette <-> deck spindles and deck well",
+      "intent": "nested assembly",
+      "status": "PASS",
+      "note": "Macro 1 shows both spindles inside the toothed hubs. The cassette has no side walls, but the door hides this (F07)."
+    },
+    {
+      "id": "J12",
+      "pair": "radio_transport_key_1..6 <-> radio_key_slot",
+      "intent": "key slot",
+      "status": "PASS",
+      "note": "The keys pass through a real opening in the baffle and overlap the slot plate behind it by 0.3 mm."
+    },
+    {
+      "id": "J13",
+      "pair": "radio_knob_volume and radio_knob_tuning <-> radio_control_panel",
+      "intent": "seat",
+      "status": "PASS",
+      "note": "Both knobs overlap the panel front by 0.4 mm and show no gap in the Top view."
+    },
+    {
+      "id": "J14",
+      "pair": "radio_dial_needle <-> radio_control_panel",
+      "intent": "captured ends",
+      "status": "PASS",
+      "note": "The needle runs 0.6 mm past the dial window at the top and bottom, within the thickness of the panel, so it does not float in front of the scale."
+    },
+    {
+      "id": "J15",
+      "pair": "radio_battery_hatch <-> radio_cabinet rear wall",
+      "intent": "inset panel",
+      "status": "PASS",
+      "note": "The hatch sits 2.4 mm into the rear wall and stands 0.4 mm proud of it."
+    },
+    {
+      "id": "J16",
+      "pair": "LOD1 <-> LOD0",
+      "intent": "LOD parity",
+      "status": "PASS",
+      "note": "The feet, lugs, knobs, keys, lamp, switch and reels are all present in LOD1, and the bezel perforations are still visible. Height and depth match LOD0 and the width differs by 0.24 mm. The bezels look coarser (F01)."
+    },
+    {
+      "id": "J17",
+      "pair": "FBX and GLB <-> authored model",
+      "intent": "export parity",
+      "status": "PASS",
+      "note": "Both files have 4989 triangles, the same bounding box as the authored model and both materials. The FBX and GLB panels in 06 look the same."
+    }
+  ],
+  "structural_review": {
+    "fastening": "PASS - the handle bar is pinned through both pairs of lugs, the antenna is held by its swivel and clip, and the feet, lugs, bezels, knobs and keys all overlap the parts that carry them.",
+    "load_path": "PASS - the carrying load runs from the handle through the pins and lugs into the cabinet top. The weight runs through the cabinet walls, which 05 shows as continuous, into four feet.",
+    "stability": "PASS - the centre of mass is over the feet with a 44.6 mm margin, and the model starts at z=0.",
+    "material_grain_direction": "N/A - there is no wood."
+  },
+  "severity_counts": {
+    "S0": 0,
+    "S1": 0,
+    "S2": 0,
+    "S3": 8
+  },
+  "findings": [
+    {
+      "id": "F01",
+      "severity": "S3",
+      "location": "LOD1 speaker bezels (06, centre panel)",
+      "observed": "The inner edge of both bezels is now a visible polygon with roughly ten sides, while LOD0 beside it looks round. The perforations and all supports are still there. LOD1 has 3642 triangles against 4989, a cut of 27%, so F02 from round 2 is mostly met.",
+      "impact": "The speakers may visibly change shape when the engine switches from LOD0 to LOD1. No opening is closed, no support is lost and the outline of the radio is unchanged, so this does not block acceptance.",
+      "fix_instruction": "Give the bezel opening in LOD1 at least 16 sides. Save triangles on parts that cannot be seen instead, such as the magnets and the rear faces of the cones."
+    },
+    {
+      "id": "F02",
+      "severity": "S3",
+      "location": "radio_speaker_cone_l/r against radio_speaker_surround_l/r (metrics)",
+      "observed": "The back of the surround is at Y -45.2 mm and the front of the cone is at Y -44.6 mm. The rim is covered by the surround but sits 0.6 mm behind it, so the two parts do not touch.",
+      "impact": "The surround hides this space in every supplied view and the cabinet is closed behind it, so it does not block acceptance. A real cone would be bonded to its surround.",
+      "fix_instruction": "Move the inner edge of each surround back until it sinks about 0.5 mm into the cone face. This needs no extra triangles."
+    },
+    {
+      "id": "F03",
+      "severity": "S3",
+      "location": "Speaker cones and dust caps (04, Macro 2)",
+      "observed": "The cone shape is now correct, but its surface is still plain brown-grey and the dust cap fades into it without a clear edge. The surface has not changed since round 1.",
+      "impact": "The speakers look convincing in the hero view but plain at close range.",
+      "fix_instruction": "Add two or three concentric ribs and a fine paper grain in the normal and albedo maps, and a thin dark line where the cap meets the cone."
+    },
+    {
+      "id": "F04",
+      "severity": "S3",
+      "location": "Cabinet sides (02, Right, Left and Underside)",
+      "observed": "In the Right view the front half shows a pebbled grain and the rear half looks smooth. The left side looks smooth in the Left view but strongly pebbled in the Underside view. The mismatch on the right side has not changed since round 1.",
+      "impact": "The two halves of the cabinet do not look like the same moulded plastic.",
+      "fix_instruction": "Use the same grain size and normal strength on both halves and both sides, and check that the side UV islands have the same texel density."
+    },
+    {
+      "id": "F05",
+      "severity": "S3",
+      "location": "Band switch (01, and metrics for radio_band_switch_plate and radio_band_switch_slider)",
+      "observed": "The black plate still stands 0.6 mm proud of the control panel, with the slider on top of it. This has not changed since round 1.",
+      "impact": "It reads as a switch from normal distance, but up close there is no slot for the slider to move in.",
+      "fix_instruction": "Cut a recess about 1.5 mm deep into the control panel and seat the slider inside it."
+    },
+    {
+      "id": "F06",
+      "severity": "S3",
+      "location": "Printed marks (metrics: dial marks, spec print, cassette stripes, key symbols)",
+      "observed": "The printing is still made of separate single-sided planes that use 145 triangles. The dial marks and spec print sit 0.3 mm in front of their plates and the cassette stripes 0.2 mm. None of the renders shows flicker.",
+      "impact": "Planes this close to a surface can flicker at long range, and they take triangles from a prop that has only 11 to spare.",
+      "fix_instruction": "Bake the marks into the albedo of the dial plate, spec plate, cassette and keys, and use the recovered triangles for F05, F07 and F08."
+    },
+    {
+      "id": "F07",
+      "severity": "S3",
+      "location": "Cassette shell (metrics: radio_cassette_front and radio_cassette_back)",
+      "observed": "The cassette is still two separate 2.9 mm plates with 6.8 mm of open space between them and no side walls. This has not changed since round 2.",
+      "impact": "The deck door hides the open edge from outside, so this does not block acceptance. It would show if the deck were opened or the cassette were reused on its own.",
+      "fix_instruction": "Join the two halves with a simple side wall (8 triangles)."
+    },
+    {
+      "id": "F08",
+      "severity": "S3",
+      "location": "LOD0 speaker bezels (04, Macro 2 and Macro 4)",
+      "observed": "At macro range the inner edge of the bezel shows straight segments with corners, and the perforations are six-sided. In the hero and Front views the opening looks round.",
+      "impact": "The facets show only when a speaker fills the view, and they are not on the outline of the radio.",
+      "fix_instruction": "Add sides to the inner edge of the bezel, using triangles freed by F06. The perforations can stay six-sided if that is the intended design."
+    }
+  ],
+  "summary": "The S1 defect from round 2 is fixed: the speaker cones now sit behind their surrounds with no visible black gaps, and the normals view is fully blue. I found no S0, S1 or S2 defects in the six evidence images or the metrics, so the prop passes with eight optional S3 items."
+}

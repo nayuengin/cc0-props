@@ -1,0 +1,61 @@
+{
+  "id": "stone-toro-lantern",
+  "name_ja": "御影石の春日灯籠（石灯籠）",
+  "name_en": "Granite Kasuga Stone Garden Lantern",
+  "category": "japanese",
+  "budget_tier": "furniture",
+  "tags": [
+    "石灯籠",
+    "春日灯籠",
+    "灯籠",
+    "日本庭園",
+    "神社",
+    "寺",
+    "御影石",
+    "和風",
+    "照明",
+    "stone lantern",
+    "toro",
+    "kasuga lantern",
+    "japanese garden",
+    "shrine",
+    "temple",
+    "granite",
+    "light"
+  ],
+  "description_ja": "御影石を彫り出した六角の春日灯籠です。格狭間を刻んだ段付きの基礎に反花を重ね、節のある円柱の竿が蓮弁の中台を支えます。中が空洞の火袋には、前後のアーチ窓と側面の日月の窓を実際に貫通させ、奥には灯明がほのかに灯ります。反りのある笠には蕨手、頂には宝珠を備えています。",
+  "description_en": "A hexagonal Kasuga lantern carved from granite. A stepped base with recessed panels and downturned lotus petals carries a banded round shaft and a lotus-petal platform. The hollow firebox is pierced with arched openings front and back plus sun and crescent-moon windows, with a softly glowing candle inside, under a flared roof with curled warabite corners and a lotus-bud jewel.",
+  "license": "CC0-1.0",
+  "triangles": 7956,
+  "lod1_triangles": 5470,
+  "collider_triangles": 72,
+  "dimensions_m": [
+    0.5822,
+    0.5042,
+    1.38
+  ],
+  "texture_resolution": 2048,
+  "has_lod1": true,
+  "has_glass": false,
+  "has_emission": true,
+  "formats": [
+    "fbx",
+    "glb",
+    "collider",
+    "lod1",
+    "unitypackage"
+  ],
+  "pbr_maps": [
+    "albedo",
+    "ao",
+    "emission",
+    "metallic",
+    "metallic_smoothness",
+    "normal",
+    "roughness"
+  ],
+  "script_path": "scripts/props/japanese/stone-toro-lantern.py",
+  "hard_gate_pass": true,
+  "unity_verified": true,
+  "unity_version": "2022.3.22f1"
+}

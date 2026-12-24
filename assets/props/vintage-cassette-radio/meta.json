@@ -1,0 +1,63 @@
+{
+  "id": "vintage-cassette-radio",
+  "name_ja": "レトロ・ラジカセ（ポータブルカセットラジオ）",
+  "name_en": "Vintage Portable Cassette Radio",
+  "category": "electronics",
+  "budget_tier": "medium",
+  "tags": [
+    "ラジカセ",
+    "カセットラジオ",
+    "カセットテープ",
+    "ラジオ",
+    "レトロ",
+    "昭和",
+    "家電",
+    "オーディオ",
+    "スピーカー",
+    "アンテナ",
+    "boombox",
+    "cassette radio",
+    "cassette player",
+    "portable stereo",
+    "radio",
+    "retro",
+    "vintage",
+    "80s",
+    "electronics",
+    "speaker"
+  ],
+  "description_ja": "ブラシ仕上げの銀色パネルと、つや消しチャコールの筐体を組み合わせた、1980年代風のポータブルカセットラジオです。左右のスピーカーは穴あきリングの奥にコーンが沈み、カセット扉の窓からは2つのリールが見えます。オレンジの指針が付いた選局目盛り、ピアノ式の操作キー6個、ローレット加工のつまみ2個、上面の金具を軸に倒せる金属ハンドル、角の回転台座に付いた伸縮アンテナを、すべて立体で作っています。",
+  "description_en": "A 1980s-style portable cassette radio with a brushed-silver baffle set in a matte-charcoal cabinet. Recessed driver cones sit behind perforated speaker bezels, the deck window shows both tape reels, and the tuning scale carries an orange needle. Six piano-style transport keys, two knurled knobs, a folding metal carry handle on hinge lugs and a telescopic chrome antenna on a corner swivel are all modelled as real geometry.",
+  "license": "CC0-1.0",
+  "triangles": 4989,
+  "lod1_triangles": 3642,
+  "collider_triangles": 72,
+  "dimensions_m": [
+    0.42,
+    0.1284,
+    0.24
+  ],
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "has_glass": true,
+  "has_emission": false,
+  "formats": [
+    "fbx",
+    "glb",
+    "collider",
+    "lod1",
+    "unitypackage"
+  ],
+  "pbr_maps": [
+    "albedo",
+    "ao",
+    "metallic",
+    "metallic_smoothness",
+    "normal",
+    "roughness"
+  ],
+  "script_path": "scripts/props/electronics/vintage-cassette-radio.py",
+  "hard_gate_pass": true,
+  "unity_verified": true,
+  "unity_version": "2022.3.22f1"
+}

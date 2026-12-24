@@ -1,0 +1,62 @@
+{
+  "id": "steel-toolbox-olive",
+  "name_ja": "スチールツールボックス（オリーブ）",
+  "name_en": "Olive Drab Steel Toolbox",
+  "category": "tools",
+  "budget_tier": "medium",
+  "tags": [
+    "工具箱",
+    "ツールボックス",
+    "スチール",
+    "オリーブドラブ",
+    "ミリタリー",
+    "真鍮",
+    "ガレージ",
+    "整備",
+    "作業場",
+    "DIY",
+    "toolbox",
+    "tool chest",
+    "steel",
+    "olive drab",
+    "military surplus",
+    "brass",
+    "mechanic",
+    "garage",
+    "workshop"
+  ],
+  "description_ja": "野外の整備場で使い込まれたような、つや消しオリーブドラブ塗装のスチール工具箱です。広い面の塗装はきれいに残り、細かな擦り傷は底の縁と四隅、錠の下、持ち手の付け根に集まっています。丸く巻き込んだ蓋の縁や両端の折り目、持ち手の角、底のリブは塗装が欠けて、鋼の地肌がのぞいています。正面には、くすんだ真鍮のパッチン錠が二つと、南京錠を掛けられる掛け金。背面は、黒みを帯びたスチールの長いピアノヒンジで留まっています。持ち手は、ブラケットにピンで留めた同色のスチールパイプに黒いグリップを通したものです。",
+  "description_en": "A hip-roof field-workshop toolbox in matte olive-drab enamelled sheet steel. The broad panels are still clean: fine scuffs gather along the lower edges and corners, below the latches and around the handle, and the paint has chipped to bare steel on the rolled lid edge, the folded lid ends, the edges of the handle and the ribs the box stands on. Two aged satin-brass draw latches and a matching padlock hasp are riveted to the front, a matte dark-steel piano hinge runs along the back, and the olive tubular handle pinned to the crest carries a black grip.",
+  "license": "CC0-1.0",
+  "triangles": 4992,
+  "lod1_triangles": 4256,
+  "collider_triangles": 72,
+  "dimensions_m": [
+    0.43955,
+    0.19982,
+    0.21
+  ],
+  "texture_resolution": 2048,
+  "has_lod1": true,
+  "has_glass": false,
+  "has_emission": false,
+  "formats": [
+    "fbx",
+    "glb",
+    "collider",
+    "lod1",
+    "unitypackage"
+  ],
+  "pbr_maps": [
+    "albedo",
+    "ao",
+    "metallic",
+    "metallic_smoothness",
+    "normal",
+    "roughness"
+  ],
+  "script_path": "scripts/props/tools/steel-toolbox-olive.py",
+  "hard_gate_pass": true,
+  "unity_verified": true,
+  "unity_version": "2022.3.22f1"
+}

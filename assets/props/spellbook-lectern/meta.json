@@ -1,0 +1,59 @@
+{
+  "id": "spellbook-lectern",
+  "name_ja": "魔導書付き木製書見台（レクターン）",
+  "name_en": "Carved Wood Spellbook Lectern",
+  "category": "fantasy",
+  "budget_tier": "furniture",
+  "tags": [
+    "書見台",
+    "レクターン",
+    "魔導書",
+    "グリモワール",
+    "ファンタジー",
+    "魔法使い",
+    "図書館",
+    "木製",
+    "lectern",
+    "spellbook",
+    "grimoire",
+    "book stand",
+    "fantasy",
+    "wizard",
+    "library",
+    "oak"
+  ],
+  "description_ja": "段付きの十字脚で立つ、濃色オーク材の背の高い書見台です。縦溝を彫った八角柱に真鍮のカラーを巻き、傾斜した天板の手前には真鍮の縁受けを付けました。天板には、真鍮の角金具で補強した分厚い革装の魔導書が開いた状態で載っています。波打つページやめくれた紙の角、しおり紐は立体で作り、紙面には手書き風の文字、金箔の飾り文字、ルーン文字を巡らせた魔法陣を描いています。",
+  "description_en": "A tall dark-oak reading lectern on a stepped cross base with scrolled bracket feet. A fluted octagonal column with brass collars carries a sloped desk with a rolled brass lip, holding a thick leather-bound grimoire lying open with curved pages, hand-lettered script, a gilded initial, a rune-ringed magic circle, brass corner bosses and ribbon markers.",
+  "license": "CC0-1.0",
+  "triangles": 7934,
+  "lod1_triangles": 6546,
+  "collider_triangles": 72,
+  "dimensions_m": [
+    0.58,
+    0.48,
+    1.17849
+  ],
+  "texture_resolution": 2048,
+  "has_lod1": true,
+  "has_glass": false,
+  "has_emission": false,
+  "formats": [
+    "fbx",
+    "glb",
+    "collider",
+    "lod1",
+    "unitypackage"
+  ],
+  "pbr_maps": [
+    "albedo",
+    "ao",
+    "metallic",
+    "metallic_smoothness",
+    "normal",
+    "roughness"
+  ],
+  "script_path": "scripts/props/fantasy/spellbook-lectern.py",
+  "hard_gate_pass": true,
+  "unity_verified": true,
+  "unity_version": "2022.3.22f1"
+}

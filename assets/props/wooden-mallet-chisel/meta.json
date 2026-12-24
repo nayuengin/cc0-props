@@ -1,0 +1,58 @@
+{
+  "id": "wooden-mallet-chisel",
+  "name_ja": "木工用木槌と鑿（ノミ）セット",
+  "name_en": "Joiner Mallet & Bevel Chisel Set",
+  "category": "tools",
+  "budget_tier": "small",
+  "tags": [
+    "木槌",
+    "鑿",
+    "ノミ",
+    "木工",
+    "大工道具",
+    "手工具",
+    "工房",
+    "作業場",
+    "mallet",
+    "chisel",
+    "woodworking",
+    "joinery",
+    "carpentry",
+    "hand tool",
+    "workshop"
+  ],
+  "description_ja": "ブナの木槌と、両側面を斜めに落とした西洋鑿を並べた木工道具のセットです。木槌は打面に傾きをつけた頭に柄を貫通させ、突き出した先端を二本のクルミの楔で締めています。鑿は鍛造鋼の刃から円錐形の鍔までが一体で、真鍮の口金をはめたろくろ挽きのトネリコ柄に差し込まれています。作業台や工房の棚に置く小物としてお使いください。",
+  "description_en": "A beech joiner's mallet paired with a bevel-edge chisel. The mallet has splayed striking faces and a through-tenoned handle locked by two walnut wedges; the chisel's forged blade, neck and conical bolster are seated in a turned ash handle with a brass ferrule. Sized for a workbench or a workshop shelf.",
+  "license": "CC0-1.0",
+  "triangles": 1892,
+  "lod1_triangles": 1412,
+  "collider_triangles": 72,
+  "dimensions_m": [
+    0.3,
+    0.20916,
+    0.068
+  ],
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "has_glass": false,
+  "has_emission": false,
+  "formats": [
+    "fbx",
+    "glb",
+    "collider",
+    "lod1",
+    "unitypackage"
+  ],
+  "pbr_maps": [
+    "albedo",
+    "ao",
+    "metallic",
+    "metallic_smoothness",
+    "normal",
+    "roughness"
+  ],
+  "script_path": "scripts/props/tools/wooden-mallet-chisel.py",
+  "hard_gate_pass": true,
+  "unity_verified": true,
+  "unity_version": "2022.3.22f1"
+}

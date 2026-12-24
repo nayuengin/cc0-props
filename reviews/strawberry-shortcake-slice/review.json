@@ -1,0 +1,152 @@
+{
+  "prop_id": "strawberry-shortcake-slice",
+  "round": 2,
+  "reviewed_at": "2026-12-25T00:00:00Z",
+  "reviewer_model": "claude-opus-5-6 (effort:max, independent)",
+  "verdict": "PASS",
+  "blind_identification": "Slice of Japanese strawberry shortcake on a white plate: three sponge layers with cream and sliced strawberries between them, a whole strawberry with its leaves on top, piped cream beside it, and a metal cake fork across the front of the plate. Object and use were clear at once.",
+  "evidence_inspected": [
+    "01_hero_blind.png",
+    "02_multiview_sheet.png",
+    "03_clay_wire_sheet.png",
+    "04_closeup_joints.png",
+    "05_cross_section.png",
+    "06_export_reimport_compare.png",
+    "metrics.json"
+  ],
+  "parts_checked": [
+    {
+      "id": "P01",
+      "name": "PorcelainPlate",
+      "status": "PASS"
+    },
+    {
+      "id": "P02",
+      "name": "CakeWedge",
+      "status": "PASS"
+    },
+    {
+      "id": "P03",
+      "name": "Strawberry sections on the cut faces, now part of CakeWedge (round 1 F03)",
+      "status": "PASS"
+    },
+    {
+      "id": "P04",
+      "name": "PipedRosettes (round 1 F02)",
+      "status": "PASS"
+    },
+    {
+      "id": "P05",
+      "name": "WholeStrawberry and StrawberryCalyx",
+      "status": "PASS"
+    },
+    {
+      "id": "P06",
+      "name": "CakeFork",
+      "status": "PASS"
+    },
+    {
+      "id": "P07",
+      "name": "FBX, LOD1 and GLB re-imports (round 1 F01)",
+      "status": "PASS"
+    }
+  ],
+  "joints_checked": [
+    {
+      "id": "J01",
+      "pair": "Plate foot ring <-> ground",
+      "intent": "grounding",
+      "status": "PASS",
+      "note": "min_z is 0.00 mm, and both sections show the foot ring on the ground at each side."
+    },
+    {
+      "id": "J02",
+      "pair": "CakeWedge <-> plate well",
+      "intent": "resting contact",
+      "status": "PASS",
+      "note": "The cake base is at z = 6.6 mm. Both sections and Macro 3 show it meeting the well with no gap."
+    },
+    {
+      "id": "J03",
+      "pair": "Strawberry sections <-> cut faces of the cake",
+      "intent": "flush knife cut",
+      "status": "PASS",
+      "note": "The separate slice part is gone and the sections are baked into the wedge texture, so they are flush. The side-view outlines no longer show bumps."
+    },
+    {
+      "id": "J04",
+      "pair": "PipedRosettes <-> cake top",
+      "intent": "seating",
+      "status": "PASS",
+      "note": "The rosette base at z = 60.6 mm sits 0.8 mm into the cake top at 61.4 mm."
+    },
+    {
+      "id": "J05",
+      "pair": "WholeStrawberry <-> centre rosette",
+      "intent": "pressed seating",
+      "status": "PASS",
+      "note": "Both sections show the berry pressed into the cream, and Macro 1 shows no gap."
+    },
+    {
+      "id": "J06",
+      "pair": "StrawberryCalyx <-> WholeStrawberry",
+      "intent": "attachment",
+      "status": "PASS",
+      "note": "The calyx starts 4.5 mm below the top of the berry, and its leaves spread from the crown."
+    },
+    {
+      "id": "J07",
+      "pair": "CakeFork <-> plate rim",
+      "intent": "resting contact",
+      "status": "PASS",
+      "note": "The fork now lies 48 mm in front of the plate centre. On its centre line the tines end 5.5 mm and the handle 3.5 mm inside the rim; the front tine tip is about level with the rim edge. Macro 3 shows the front tine lying along the rim slope with no clear gap."
+    }
+  ],
+  "structural_review": {
+    "fastening": "PASS - Food and tableware need no fasteners. The rosettes are seated in the cake top and the berry is pressed into the cream.",
+    "load_path": "PASS - Berry, cream and cake bear on the plate well, and the plate bears on its foot ring. The fork bridges the front of the plate and bears on the rim slope.",
+    "stability": "PASS - The centre of mass is within 1 mm of the plate axis at z = 18.9 mm, with a 54.2 mm margin.",
+    "material_grain_direction": "N/A - Sponge, cream, fruit, porcelain and steel have no directional grain."
+  },
+  "severity_counts": {
+    "S0": 0,
+    "S1": 0,
+    "S2": 0,
+    "S3": 4
+  },
+  "findings": [
+    {
+      "id": "F01",
+      "severity": "S3",
+      "location": "Two small cream dollops, 04_closeup_joints.png Macro 1 and hero view",
+      "observed": "Round 1 F02 is resolved: the cream now has rounded lobes, soft ridges and peaks. The two small dollops still have nearly straight sides that meet the base at a hard corner, and their ridges barely twist.",
+      "impact": "From the hero camera they look a little like plain cones, but they still read as piped cream.",
+      "fix_instruction": "Optional: add one ring near the base so that the sides bulge before they taper, and increase the twist towards the peak."
+    },
+    {
+      "id": "F02",
+      "severity": "S3",
+      "location": "Whole strawberry, 04_closeup_joints.png Macro 1; plate rim, Macro 3",
+      "observed": "Both outlines still show short straight segments at close range (round 1 F06, unchanged).",
+      "impact": "Minor: both look round in the hero view and in the multiview sheet.",
+      "fix_instruction": "Optional: add radial segments to the plate rim first. The model already uses 1,984 of 2,000 triangles, so take them from the cut faces of the cake, which look flat but are still subdivided in the wireframe view."
+    },
+    {
+      "id": "F03",
+      "severity": "S3",
+      "location": "Fork tines, 04_closeup_joints.png Macro 3",
+      "observed": "The three tines end in square, blunt faces.",
+      "impact": "The tips look cut off at close range. A cake fork normally tapers to rounded points.",
+      "fix_instruction": "Optional: narrow the last 3-4 mm of each tine towards its tip."
+    },
+    {
+      "id": "F04",
+      "severity": "S3",
+      "location": "Sponge layers, 04_closeup_joints.png Macro 2",
+      "observed": "The stepped borders and outlined pores from round 1 F04 are gone. The crumb is now faint: small dots on an almost even tone.",
+      "impact": "The sponge looks slightly flat at close range, although the layers are clear at normal distance.",
+      "fix_instruction": "Optional: add low-contrast tone variation and a few larger, irregular pores to the albedo and normal maps."
+    }
+  ],
+  "summary": "All round 1 S1 and S2 defects are fixed: LOD1 keeps a round plate and clean shading, the cream reads as piped cream, and the strawberry sections are flush with the cut faces. The slice is recognisable, stable and correctly seated, and only four optional S3 items remain."
+}

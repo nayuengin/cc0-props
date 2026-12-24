@@ -1,0 +1,395 @@
+{
+  "prop_id": "pour-over-kettle",
+  "budget_tier": "medium",
+  "budget_range_tris": [
+    400,
+    5000
+  ],
+  "triangles": 4992,
+  "polygons": 2974,
+  "vertices": 2506,
+  "invalid_vertices": 0,
+  "degenerate_faces": 0,
+  "zero_length_edges": 0,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "loose_vertices": 0,
+  "missing_material_faces": 0,
+  "uv_layers_min": 2,
+  "bbox_min_m": [
+    -0.13496,
+    -0.07242,
+    0.0
+  ],
+  "bbox_max_m": [
+    0.13496,
+    0.07242,
+    0.16996
+  ],
+  "dimensions_m": [
+    0.26993,
+    0.14484,
+    0.16996
+  ],
+  "center_of_mass_m": [
+    0.00022,
+    -1e-05,
+    0.06248
+  ],
+  "stability_margin_m": 0.07178,
+  "wall_mounted": false,
+  "grounded_ok": true,
+  "centered_ok": true,
+  "stable_ok": true,
+  "within_budget": true,
+  "hard_gate_pass": true,
+  "hard_gate_errors": [],
+  "parts": [
+    {
+      "name": "KettleBody",
+      "triangles": 1228,
+      "vertices": 614,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_pour-over-kettle"
+      ],
+      "bbox_min_m": [
+        -0.0725,
+        -0.0724,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.0723,
+        0.0724,
+        0.124
+      ]
+    },
+    {
+      "name": "KettleLid",
+      "triangles": 848,
+      "vertices": 420,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_pour-over-kettle"
+      ],
+      "bbox_min_m": [
+        -0.0488,
+        -0.0487,
+        0.117
+      ],
+      "bbox_max_m": [
+        0.0486,
+        0.0487,
+        0.1345
+      ]
+    },
+    {
+      "name": "KettleKnob",
+      "triangles": 572,
+      "vertices": 288,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_pour-over-kettle"
+      ],
+      "bbox_min_m": [
+        -0.0138,
+        -0.0135,
+        0.133
+      ],
+      "bbox_max_m": [
+        0.0136,
+        0.0135,
+        0.17
+      ]
+    },
+    {
+      "name": "KettleKnobScrew",
+      "triangles": 44,
+      "vertices": 24,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_pour-over-kettle"
+      ],
+      "bbox_min_m": [
+        -0.0047,
+        -0.004,
+        0.1303
+      ],
+      "bbox_max_m": [
+        0.0045,
+        0.004,
+        0.147
+      ]
+    },
+    {
+      "name": "KettleSpout",
+      "triangles": 1120,
+      "vertices": 560,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_pour-over-kettle"
+      ],
+      "bbox_min_m": [
+        -0.135,
+        -0.0158,
+        0.0182
+      ],
+      "bbox_max_m": [
+        -0.0616,
+        0.0158,
+        0.1351
+      ]
+    },
+    {
+      "name": "KettleHandle",
+      "triangles": 396,
+      "vertices": 200,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_pour-over-kettle"
+      ],
+      "bbox_min_m": [
+        0.0575,
+        -0.0095,
+        0.0228
+      ],
+      "bbox_max_m": [
+        0.135,
+        0.0095,
+        0.1123
+      ]
+    },
+    {
+      "name": "KettleUpperBoss",
+      "triangles": 276,
+      "vertices": 140,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_pour-over-kettle"
+      ],
+      "bbox_min_m": [
+        0.0515,
+        -0.0125,
+        0.0861
+      ],
+      "bbox_max_m": [
+        0.0694,
+        0.0125,
+        0.106
+      ]
+    },
+    {
+      "name": "KettleUpperBossRivet",
+      "triangles": 116,
+      "vertices": 60,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_pour-over-kettle"
+      ],
+      "bbox_min_m": [
+        0.0592,
+        -0.0111,
+        0.0945
+      ],
+      "bbox_max_m": [
+        0.0654,
+        0.0111,
+        0.1007
+      ]
+    },
+    {
+      "name": "KettleLowerBoss",
+      "triangles": 276,
+      "vertices": 140,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_pour-over-kettle"
+      ],
+      "bbox_min_m": [
+        0.0656,
+        -0.0125,
+        0.0225
+      ],
+      "bbox_max_m": [
+        0.0828,
+        0.0125,
+        0.0435
+      ]
+    },
+    {
+      "name": "KettleLowerBossRivet",
+      "triangles": 116,
+      "vertices": 60,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_pour-over-kettle"
+      ],
+      "bbox_min_m": [
+        0.0729,
+        -0.0111,
+        0.0287
+      ],
+      "bbox_max_m": [
+        0.0791,
+        0.0111,
+        0.0349
+      ]
+    }
+  ],
+  "built_at_utc": "2026-12-24T18:11:57.301823+00:00",
+  "blender_version": "4.5.13 LTS",
+  "texture_resolution": 2048,
+  "has_lod1": true,
+  "lod1_triangles": 3614,
+  "collider_triangles": 72,
+  "collider_mode": "convex",
+  "has_glass": false,
+  "has_emission": false,
+  "files": {
+    "fbx": {
+      "name": "pour-over-kettle.fbx",
+      "bytes": 486332,
+      "sha256": "8dcc8a37cc040ae62f45c2c2b058f61624e21bcca4167e586d446dd81f50d7ba"
+    },
+    "glb": {
+      "name": "pour-over-kettle.glb",
+      "bytes": 7383388,
+      "sha256": "b426e1e8b025f5a9675497d576a1d1661bb726c05eda180b8356dd118e1bba1f"
+    },
+    "collider": {
+      "name": "pour-over-kettle_collider.fbx",
+      "bytes": 13228,
+      "sha256": "d907c75371239e835d8d8af067b92c1ac0f3ab0c3d0023785d2235cb6f2376ca"
+    },
+    "lod1": {
+      "name": "pour-over-kettle_lod1.fbx",
+      "bytes": 398076,
+      "sha256": "cee6578465535deb026197145a237819929d6028fdfbfb0968574431201963b6"
+    }
+  },
+  "textures": {
+    "albedo": {
+      "name": "albedo.png",
+      "bytes": 1746859
+    },
+    "roughness": {
+      "name": "roughness.png",
+      "bytes": 1318839
+    },
+    "metallic": {
+      "name": "metallic.png",
+      "bytes": 102883
+    },
+    "normal": {
+      "name": "normal.png",
+      "bytes": 1843878
+    },
+    "ao": {
+      "name": "ao.png",
+      "bytes": 782441
+    },
+    "metallic_smoothness": {
+      "name": "metallic_smoothness.png",
+      "bytes": 2041568
+    }
+  },
+  "reimport": {
+    "fbx": {
+      "ok": true,
+      "file": "pour-over-kettle.fbx",
+      "file_bytes": 486332,
+      "mesh_objects": 1,
+      "vertices": 2506,
+      "triangles": 4992,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_pour-over-kettle"
+      ],
+      "bbox_min_m": [
+        -0.13496,
+        -0.07242,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.13496,
+        0.07242,
+        0.16996
+      ],
+      "dimensions_m": [
+        0.26993,
+        0.14484,
+        0.16996
+      ]
+    },
+    "lod1": {
+      "ok": true,
+      "file": "pour-over-kettle_lod1.fbx",
+      "file_bytes": 398076,
+      "mesh_objects": 1,
+      "vertices": 1817,
+      "triangles": 3614,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_pour-over-kettle"
+      ],
+      "bbox_min_m": [
+        -0.13494,
+        -0.07236,
+        -2e-05
+      ],
+      "bbox_max_m": [
+        0.13496,
+        0.07242,
+        0.16999
+      ],
+      "dimensions_m": [
+        0.2699,
+        0.14477,
+        0.17001
+      ]
+    },
+    "glb": {
+      "ok": true,
+      "file": "pour-over-kettle.glb",
+      "file_bytes": 7383388,
+      "mesh_objects": 1,
+      "vertices": 4443,
+      "triangles": 4992,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_pour-over-kettle"
+      ],
+      "bbox_min_m": [
+        -0.13496,
+        -0.07242,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.13496,
+        0.07242,
+        0.16996
+      ],
+      "dimensions_m": [
+        0.26993,
+        0.14484,
+        0.16996
+      ]
+    }
+  }
+}

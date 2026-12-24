@@ -1,0 +1,419 @@
+{
+  "prop_id": "stone-toro-lantern",
+  "budget_tier": "furniture",
+  "budget_range_tris": [
+    600,
+    8000
+  ],
+  "triangles": 7956,
+  "polygons": 4672,
+  "vertices": 3986,
+  "invalid_vertices": 0,
+  "degenerate_faces": 0,
+  "zero_length_edges": 0,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "loose_vertices": 0,
+  "missing_material_faces": 0,
+  "uv_layers_min": 2,
+  "bbox_min_m": [
+    -0.2911,
+    -0.2521,
+    0.0
+  ],
+  "bbox_max_m": [
+    0.2911,
+    0.2521,
+    1.38
+  ],
+  "dimensions_m": [
+    0.5822,
+    0.5042,
+    1.38
+  ],
+  "center_of_mass_m": [
+    0.0,
+    -0.0,
+    0.60541
+  ],
+  "stability_margin_m": 0.2269,
+  "wall_mounted": false,
+  "grounded_ok": true,
+  "centered_ok": true,
+  "stable_ok": true,
+  "within_budget": true,
+  "hard_gate_pass": true,
+  "hard_gate_errors": [],
+  "parts": [
+    {
+      "name": "toro_kiso_base",
+      "triangles": 476,
+      "vertices": 240,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_stone-toro-lantern"
+      ],
+      "bbox_min_m": [
+        -0.258,
+        -0.2269,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.258,
+        0.2269,
+        0.116
+      ]
+    },
+    {
+      "name": "toro_kiso_lotus",
+      "triangles": 572,
+      "vertices": 288,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_stone-toro-lantern"
+      ],
+      "bbox_min_m": [
+        -0.1775,
+        -0.1775,
+        0.107
+      ],
+      "bbox_max_m": [
+        0.1775,
+        0.1775,
+        0.203
+      ]
+    },
+    {
+      "name": "toro_sao_shaft",
+      "triangles": 948,
+      "vertices": 476,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_stone-toro-lantern"
+      ],
+      "bbox_min_m": [
+        -0.1015,
+        -0.1015,
+        0.19
+      ],
+      "bbox_max_m": [
+        0.1015,
+        0.1015,
+        0.66
+      ]
+    },
+    {
+      "name": "toro_chudai_lotus",
+      "triangles": 644,
+      "vertices": 324,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_stone-toro-lantern"
+      ],
+      "bbox_min_m": [
+        -0.1705,
+        -0.1705,
+        0.649
+      ],
+      "bbox_max_m": [
+        0.1705,
+        0.1705,
+        0.737
+      ]
+    },
+    {
+      "name": "toro_chudai_slab",
+      "triangles": 164,
+      "vertices": 84,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_stone-toro-lantern"
+      ],
+      "bbox_min_m": [
+        -0.202,
+        -0.178,
+        0.725
+      ],
+      "bbox_max_m": [
+        0.202,
+        0.178,
+        0.81
+      ]
+    },
+    {
+      "name": "toro_hibukuro_firebox",
+      "triangles": 1044,
+      "vertices": 510,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_stone-toro-lantern"
+      ],
+      "bbox_min_m": [
+        -0.146,
+        -0.129,
+        0.802
+      ],
+      "bbox_max_m": [
+        0.146,
+        0.129,
+        1.002
+      ]
+    },
+    {
+      "name": "toro_candle_dish",
+      "triangles": 116,
+      "vertices": 60,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_stone-toro-lantern"
+      ],
+      "bbox_min_m": [
+        -0.043,
+        -0.043,
+        0.803
+      ],
+      "bbox_max_m": [
+        0.043,
+        0.043,
+        0.827
+      ]
+    },
+    {
+      "name": "toro_candle",
+      "triangles": 92,
+      "vertices": 48,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_stone-toro-lantern"
+      ],
+      "bbox_min_m": [
+        -0.0185,
+        -0.0185,
+        0.82
+      ],
+      "bbox_max_m": [
+        0.0185,
+        0.0185,
+        0.873
+      ]
+    },
+    {
+      "name": "toro_candle_flame",
+      "triangles": 78,
+      "vertices": 41,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_stone-toro-lantern"
+      ],
+      "bbox_min_m": [
+        -0.0105,
+        -0.01,
+        0.869
+      ],
+      "bbox_max_m": [
+        0.0105,
+        0.01,
+        0.925
+      ]
+    },
+    {
+      "name": "toro_kasa_roof",
+      "triangles": 2864,
+      "vertices": 1434,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_stone-toro-lantern"
+      ],
+      "bbox_min_m": [
+        -0.2911,
+        -0.2521,
+        0.994
+      ],
+      "bbox_max_m": [
+        0.2911,
+        0.2521,
+        1.178
+      ]
+    },
+    {
+      "name": "toro_hoju_jewel",
+      "triangles": 958,
+      "vertices": 481,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_stone-toro-lantern"
+      ],
+      "bbox_min_m": [
+        -0.0695,
+        -0.0695,
+        1.158
+      ],
+      "bbox_max_m": [
+        0.0695,
+        0.0695,
+        1.38
+      ]
+    }
+  ],
+  "built_at_utc": "2026-12-24T18:38:15.070055+00:00",
+  "blender_version": "4.5.13 LTS",
+  "texture_resolution": 2048,
+  "has_lod1": true,
+  "lod1_triangles": 5470,
+  "collider_triangles": 72,
+  "collider_mode": "convex",
+  "has_glass": false,
+  "has_emission": true,
+  "files": {
+    "fbx": {
+      "name": "stone-toro-lantern.fbx",
+      "bytes": 789724,
+      "sha256": "7e05e685856d311e3c679c300867f961b1fdbf00bc9bc97a16300646d003a381"
+    },
+    "glb": {
+      "name": "stone-toro-lantern.glb",
+      "bytes": 12577240,
+      "sha256": "22b5430e765ceed07a7ec036b3d9dfa422fee40e63fdc507e5ebe89b24cc6c82"
+    },
+    "collider": {
+      "name": "stone-toro-lantern_collider.fbx",
+      "bytes": 13532,
+      "sha256": "f235f909aa9d59b97a07fe640c5d72cd5d02f0a1b7f71e6a9c877c1dbefeffbb"
+    },
+    "lod1": {
+      "name": "stone-toro-lantern_lod1.fbx",
+      "bytes": 650028,
+      "sha256": "59a5523235f78b42b78ab6b99fecafb0fc53802902f55e9fce9031199631852c"
+    }
+  },
+  "textures": {
+    "albedo": {
+      "name": "albedo.png",
+      "bytes": 4702506
+    },
+    "roughness": {
+      "name": "roughness.png",
+      "bytes": 1769305
+    },
+    "metallic": {
+      "name": "metallic.png",
+      "bytes": 4145
+    },
+    "normal": {
+      "name": "normal.png",
+      "bytes": 2916446
+    },
+    "ao": {
+      "name": "ao.png",
+      "bytes": 1246779
+    },
+    "emission": {
+      "name": "emission.png",
+      "bytes": 25287
+    },
+    "metallic_smoothness": {
+      "name": "metallic_smoothness.png",
+      "bytes": 2487484
+    }
+  },
+  "reimport": {
+    "fbx": {
+      "ok": true,
+      "file": "stone-toro-lantern.fbx",
+      "file_bytes": 789724,
+      "mesh_objects": 1,
+      "vertices": 3986,
+      "triangles": 7956,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_stone-toro-lantern"
+      ],
+      "bbox_min_m": [
+        -0.2911,
+        -0.2521,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.2911,
+        0.2521,
+        1.38
+      ],
+      "dimensions_m": [
+        0.5822,
+        0.5042,
+        1.38
+      ]
+    },
+    "lod1": {
+      "ok": true,
+      "file": "stone-toro-lantern_lod1.fbx",
+      "file_bytes": 650028,
+      "mesh_objects": 1,
+      "vertices": 2743,
+      "triangles": 5470,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_stone-toro-lantern"
+      ],
+      "bbox_min_m": [
+        -0.2911,
+        -0.2521,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.2911,
+        0.2521,
+        1.38
+      ],
+      "dimensions_m": [
+        0.5822,
+        0.5042,
+        1.38
+      ]
+    },
+    "glb": {
+      "ok": true,
+      "file": "stone-toro-lantern.glb",
+      "file_bytes": 12577240,
+      "mesh_objects": 1,
+      "vertices": 7836,
+      "triangles": 7956,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_stone-toro-lantern"
+      ],
+      "bbox_min_m": [
+        -0.2911,
+        -0.2521,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.2911,
+        0.2521,
+        1.38
+      ],
+      "dimensions_m": [
+        0.5822,
+        0.5042,
+        1.38
+      ]
+    }
+  }
+}

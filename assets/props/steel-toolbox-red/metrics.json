@@ -1,0 +1,575 @@
+{
+  "prop_id": "steel-toolbox-red",
+  "budget_tier": "medium",
+  "budget_range_tris": [
+    400,
+    5000
+  ],
+  "triangles": 4992,
+  "polygons": 3140,
+  "vertices": 2662,
+  "invalid_vertices": 0,
+  "degenerate_faces": 0,
+  "zero_length_edges": 0,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "loose_vertices": 0,
+  "missing_material_faces": 0,
+  "uv_layers_min": 2,
+  "bbox_min_m": [
+    -0.21978,
+    -0.09991,
+    0.0
+  ],
+  "bbox_max_m": [
+    0.21978,
+    0.09991,
+    0.21
+  ],
+  "dimensions_m": [
+    0.43955,
+    0.19982,
+    0.21
+  ],
+  "center_of_mass_m": [
+    0.0,
+    0.00308,
+    0.08308
+  ],
+  "stability_margin_m": 0.08284,
+  "wall_mounted": false,
+  "grounded_ok": true,
+  "centered_ok": true,
+  "stable_ok": true,
+  "within_budget": true,
+  "hard_gate_pass": true,
+  "hard_gate_errors": [],
+  "parts": [
+    {
+      "name": "tub",
+      "triangles": 100,
+      "vertices": 52,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_steel-toolbox-red"
+      ],
+      "bbox_min_m": [
+        -0.2126,
+        -0.086,
+        0.0065
+      ],
+      "bbox_max_m": [
+        0.2126,
+        0.091,
+        0.112
+      ]
+    },
+    {
+      "name": "tub_end_left",
+      "triangles": 228,
+      "vertices": 116,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_steel-toolbox-red"
+      ],
+      "bbox_min_m": [
+        -0.2146,
+        -0.087,
+        0.0055
+      ],
+      "bbox_max_m": [
+        -0.2015,
+        0.092,
+        0.1122
+      ]
+    },
+    {
+      "name": "tub_end_right",
+      "triangles": 228,
+      "vertices": 116,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_steel-toolbox-red"
+      ],
+      "bbox_min_m": [
+        0.2015,
+        -0.087,
+        0.0055
+      ],
+      "bbox_max_m": [
+        0.2146,
+        0.092,
+        0.1122
+      ]
+    },
+    {
+      "name": "lid",
+      "triangles": 148,
+      "vertices": 76,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_steel-toolbox-red"
+      ],
+      "bbox_min_m": [
+        -0.2152,
+        -0.0894,
+        0.103
+      ],
+      "bbox_max_m": [
+        0.2152,
+        0.0944,
+        0.165
+      ]
+    },
+    {
+      "name": "lid_end_left",
+      "triangles": 316,
+      "vertices": 160,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_steel-toolbox-red"
+      ],
+      "bbox_min_m": [
+        -0.2172,
+        -0.0904,
+        0.1028
+      ],
+      "bbox_max_m": [
+        -0.2015,
+        0.0954,
+        0.166
+      ]
+    },
+    {
+      "name": "lid_end_right",
+      "triangles": 316,
+      "vertices": 160,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_steel-toolbox-red"
+      ],
+      "bbox_min_m": [
+        0.2015,
+        -0.0904,
+        0.1028
+      ],
+      "bbox_max_m": [
+        0.2172,
+        0.0954,
+        0.166
+      ]
+    },
+    {
+      "name": "lid_rolled_edge",
+      "triangles": 212,
+      "vertices": 108,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_steel-toolbox-red"
+      ],
+      "bbox_min_m": [
+        -0.2198,
+        -0.092,
+        0.1009
+      ],
+      "bbox_max_m": [
+        0.2198,
+        0.097,
+        0.1055
+      ]
+    },
+    {
+      "name": "corner_ribs",
+      "triangles": 280,
+      "vertices": 144,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_steel-toolbox-red"
+      ],
+      "bbox_min_m": [
+        -0.1875,
+        -0.0892,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.1875,
+        0.0942,
+        0.0352
+      ]
+    },
+    {
+      "name": "piano_hinge",
+      "triangles": 408,
+      "vertices": 236,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_steel-toolbox-red"
+      ],
+      "bbox_min_m": [
+        -0.1925,
+        0.0905,
+        0.0836
+      ],
+      "bbox_max_m": [
+        0.1925,
+        0.0999,
+        0.1158
+      ]
+    },
+    {
+      "name": "hasp_plates",
+      "triangles": 240,
+      "vertices": 124,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_steel-toolbox-red"
+      ],
+      "bbox_min_m": [
+        -0.0215,
+        -0.0951,
+        0.0575
+      ],
+      "bbox_max_m": [
+        0.0215,
+        -0.0856,
+        0.1228
+      ]
+    },
+    {
+      "name": "hasp_knuckle_staple",
+      "triangles": 164,
+      "vertices": 86,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_steel-toolbox-red"
+      ],
+      "bbox_min_m": [
+        -0.015,
+        -0.0999,
+        0.0684
+      ],
+      "bbox_max_m": [
+        0.015,
+        -0.0855,
+        0.1106
+      ]
+    },
+    {
+      "name": "latch_plates",
+      "triangles": 416,
+      "vertices": 228,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_steel-toolbox-red"
+      ],
+      "bbox_min_m": [
+        -0.1435,
+        -0.0996,
+        0.0402
+      ],
+      "bbox_max_m": [
+        0.1435,
+        -0.0856,
+        0.1228
+      ]
+    },
+    {
+      "name": "latch_pivots_and_bails",
+      "triangles": 416,
+      "vertices": 224,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_steel-toolbox-red"
+      ],
+      "bbox_min_m": [
+        -0.1393,
+        -0.0985,
+        0.0771
+      ],
+      "bbox_max_m": [
+        0.1393,
+        -0.0894,
+        0.1168
+      ]
+    },
+    {
+      "name": "latch_hasp_hinge_rivets",
+      "triangles": 624,
+      "vertices": 360,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_steel-toolbox-red"
+      ],
+      "bbox_min_m": [
+        -0.1701,
+        -0.0921,
+        0.0583
+      ],
+      "bbox_max_m": [
+        0.1701,
+        0.0965,
+        0.1201
+      ]
+    },
+    {
+      "name": "handle_tube",
+      "triangles": 356,
+      "vertices": 180,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_steel-toolbox-red"
+      ],
+      "bbox_min_m": [
+        -0.0884,
+        -0.0018,
+        0.1692
+      ],
+      "bbox_max_m": [
+        0.0884,
+        0.0068,
+        0.2073
+      ]
+    },
+    {
+      "name": "handle_grip",
+      "triangles": 92,
+      "vertices": 48,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_steel-toolbox-red"
+      ],
+      "bbox_min_m": [
+        -0.06,
+        -0.0047,
+        0.1956
+      ],
+      "bbox_max_m": [
+        0.06,
+        0.0097,
+        0.21
+      ]
+    },
+    {
+      "name": "handle_saddles",
+      "triangles": 208,
+      "vertices": 112,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_steel-toolbox-red"
+      ],
+      "bbox_min_m": [
+        -0.0961,
+        -0.02,
+        0.1646
+      ],
+      "bbox_max_m": [
+        0.0961,
+        0.025,
+        0.1812
+      ]
+    },
+    {
+      "name": "handle_pins",
+      "triangles": 120,
+      "vertices": 64,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_steel-toolbox-red"
+      ],
+      "bbox_min_m": [
+        -0.0916,
+        -0.0002,
+        0.1725
+      ],
+      "bbox_max_m": [
+        0.0916,
+        0.0052,
+        0.1779
+      ]
+    },
+    {
+      "name": "handle_rivets",
+      "triangles": 120,
+      "vertices": 68,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_steel-toolbox-red"
+      ],
+      "bbox_min_m": [
+        -0.0872,
+        -0.0166,
+        0.1664
+      ],
+      "bbox_max_m": [
+        0.0872,
+        0.0216,
+        0.168
+      ]
+    }
+  ],
+  "built_at_utc": "2026-12-24T18:00:34.646821+00:00",
+  "blender_version": "4.5.13 LTS",
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "lod1_triangles": 4256,
+  "collider_triangles": 72,
+  "collider_mode": "convex",
+  "has_glass": false,
+  "has_emission": false,
+  "files": {
+    "fbx": {
+      "name": "steel-toolbox-red.fbx",
+      "bytes": 452236,
+      "sha256": "1cd1ae4714d19cf802429e932c38daa637d4e98f1a8c660ea48de068d1eb7141"
+    },
+    "glb": {
+      "name": "steel-toolbox-red.glb",
+      "bytes": 2079916,
+      "sha256": "d9387668f6a98d38694bf345ffcd922e4467af45679d7aeab0235b43c05a596e"
+    },
+    "collider": {
+      "name": "steel-toolbox-red_collider.fbx",
+      "bytes": 13132,
+      "sha256": "417348a36ea5d87df65e7adf82a48123a69daf2c8b8e5c74c72112e80b28956b"
+    },
+    "lod1": {
+      "name": "steel-toolbox-red_lod1.fbx",
+      "bytes": 448828,
+      "sha256": "4e83b072e848f3052363e88e249850a804fecc920c36c985192bcb5f926fb484"
+    }
+  },
+  "textures": {
+    "albedo": {
+      "name": "albedo.png",
+      "bytes": 457889
+    },
+    "roughness": {
+      "name": "roughness.png",
+      "bytes": 365822
+    },
+    "metallic": {
+      "name": "metallic.png",
+      "bytes": 44657
+    },
+    "normal": {
+      "name": "normal.png",
+      "bytes": 321406
+    },
+    "ao": {
+      "name": "ao.png",
+      "bytes": 220980
+    },
+    "metallic_smoothness": {
+      "name": "metallic_smoothness.png",
+      "bytes": 573520
+    }
+  },
+  "reimport": {
+    "fbx": {
+      "ok": true,
+      "file": "steel-toolbox-red.fbx",
+      "file_bytes": 452236,
+      "mesh_objects": 1,
+      "vertices": 2662,
+      "triangles": 4992,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_steel-toolbox-red"
+      ],
+      "bbox_min_m": [
+        -0.21978,
+        -0.09991,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.21978,
+        0.09991,
+        0.21
+      ],
+      "dimensions_m": [
+        0.43955,
+        0.19982,
+        0.21
+      ]
+    },
+    "lod1": {
+      "ok": true,
+      "file": "steel-toolbox-red_lod1.fbx",
+      "file_bytes": 448828,
+      "mesh_objects": 1,
+      "vertices": 2294,
+      "triangles": 4254,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_steel-toolbox-red"
+      ],
+      "bbox_min_m": [
+        -0.21978,
+        -0.09991,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.21978,
+        0.09964,
+        0.21
+      ],
+      "dimensions_m": [
+        0.43955,
+        0.19955,
+        0.21
+      ]
+    },
+    "glb": {
+      "ok": true,
+      "file": "steel-toolbox-red.glb",
+      "file_bytes": 2079916,
+      "mesh_objects": 1,
+      "vertices": 5590,
+      "triangles": 4992,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_steel-toolbox-red"
+      ],
+      "bbox_min_m": [
+        -0.21978,
+        -0.09991,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.21978,
+        0.09991,
+        0.21
+      ],
+      "dimensions_m": [
+        0.43955,
+        0.19982,
+        0.21
+      ]
+    }
+  }
+}

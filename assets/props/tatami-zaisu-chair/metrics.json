@@ -1,0 +1,915 @@
+{
+  "prop_id": "tatami-zaisu-chair",
+  "budget_tier": "medium",
+  "budget_range_tris": [
+    400,
+    5000
+  ],
+  "triangles": 4992,
+  "polygons": 2788,
+  "vertices": 2566,
+  "invalid_vertices": 0,
+  "degenerate_faces": 0,
+  "zero_length_edges": 0,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "loose_vertices": 0,
+  "missing_material_faces": 0,
+  "uv_layers_min": 2,
+  "bbox_min_m": [
+    -0.2288,
+    -0.2716,
+    0.0
+  ],
+  "bbox_max_m": [
+    0.2288,
+    0.2716,
+    0.44171
+  ],
+  "dimensions_m": [
+    0.4576,
+    0.54321,
+    0.44171
+  ],
+  "center_of_mass_m": [
+    0.0,
+    0.02376,
+    0.09132
+  ],
+  "stability_margin_m": 0.17597,
+  "wall_mounted": false,
+  "grounded_ok": true,
+  "centered_ok": true,
+  "stable_ok": true,
+  "within_budget": true,
+  "hard_gate_pass": true,
+  "hard_gate_errors": [],
+  "parts": [
+    {
+      "name": "bentwood_shell",
+      "triangles": 1520,
+      "vertices": 760,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_tatami-zaisu-chair"
+      ],
+      "bbox_min_m": [
+        -0.2275,
+        -0.2716,
+        0.006
+      ],
+      "bbox_max_m": [
+        0.2275,
+        0.2716,
+        0.4417
+      ]
+    },
+    {
+      "name": "tatami_seat_mat",
+      "triangles": 200,
+      "vertices": 102,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_tatami-zaisu-chair"
+      ],
+      "bbox_min_m": [
+        -0.205,
+        -0.2542,
+        0.0184
+      ],
+      "bbox_max_m": [
+        0.205,
+        0.1098,
+        0.0399
+      ]
+    },
+    {
+      "name": "zabuton_seat_pad",
+      "triangles": 640,
+      "vertices": 322,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_tatami-zaisu-chair"
+      ],
+      "bbox_min_m": [
+        -0.1809,
+        -0.2114,
+        0.024
+      ],
+      "bbox_max_m": [
+        0.1809,
+        0.105,
+        0.0766
+      ]
+    },
+    {
+      "name": "backrest_pad",
+      "triangles": 560,
+      "vertices": 282,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_tatami-zaisu-chair"
+      ],
+      "bbox_min_m": [
+        -0.1625,
+        0.1063,
+        0.0725
+      ],
+      "bbox_max_m": [
+        0.1625,
+        0.1871,
+        0.2785
+      ]
+    },
+    {
+      "name": "seat_tuft_a",
+      "triangles": 36,
+      "vertices": 20,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_tatami-zaisu-chair"
+      ],
+      "bbox_min_m": [
+        -0.0102,
+        -0.0634,
+        0.0682
+      ],
+      "bbox_max_m": [
+        0.0102,
+        -0.0431,
+        0.0729
+      ]
+    },
+    {
+      "name": "seat_tuft_b",
+      "triangles": 36,
+      "vertices": 20,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_tatami-zaisu-chair"
+      ],
+      "bbox_min_m": [
+        -0.0102,
+        -0.0634,
+        0.0682
+      ],
+      "bbox_max_m": [
+        0.0102,
+        -0.0431,
+        0.0728
+      ]
+    },
+    {
+      "name": "back_tuft_a",
+      "triangles": 36,
+      "vertices": 20,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_tatami-zaisu-chair"
+      ],
+      "bbox_min_m": [
+        -0.01,
+        0.1224,
+        0.1701
+      ],
+      "bbox_max_m": [
+        0.01,
+        0.1314,
+        0.1902
+      ]
+    },
+    {
+      "name": "back_tuft_b",
+      "triangles": 36,
+      "vertices": 20,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_tatami-zaisu-chair"
+      ],
+      "bbox_min_m": [
+        -0.01,
+        0.1224,
+        0.1701
+      ],
+      "bbox_max_m": [
+        0.01,
+        0.1314,
+        0.1902
+      ]
+    },
+    {
+      "name": "seat_tie_band",
+      "triangles": 156,
+      "vertices": 80,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_tatami-zaisu-chair"
+      ],
+      "bbox_min_m": [
+        -0.2288,
+        -0.0605,
+        0.0047
+      ],
+      "bbox_max_m": [
+        0.2288,
+        -0.0465,
+        0.0405
+      ]
+    },
+    {
+      "name": "back_tie_band",
+      "triangles": 164,
+      "vertices": 84,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_tatami-zaisu-chair"
+      ],
+      "bbox_min_m": [
+        -0.2135,
+        0.1572,
+        0.2254
+      ],
+      "bbox_max_m": [
+        0.2135,
+        0.1933,
+        0.2491
+      ]
+    },
+    {
+      "name": "seat_bow_left_knot",
+      "triangles": 60,
+      "vertices": 32,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_tatami-zaisu-chair"
+      ],
+      "bbox_min_m": [
+        -0.1995,
+        -0.0593,
+        0.0305
+      ],
+      "bbox_max_m": [
+        -0.1899,
+        -0.0477,
+        0.0389
+      ]
+    },
+    {
+      "name": "seat_bow_left_loop_a",
+      "triangles": 68,
+      "vertices": 36,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_tatami-zaisu-chair"
+      ],
+      "bbox_min_m": [
+        -0.1988,
+        -0.0522,
+        0.0309
+      ],
+      "bbox_max_m": [
+        -0.1869,
+        -0.0243,
+        0.0422
+      ]
+    },
+    {
+      "name": "seat_bow_left_loop_b",
+      "triangles": 68,
+      "vertices": 36,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_tatami-zaisu-chair"
+      ],
+      "bbox_min_m": [
+        -0.1988,
+        -0.0826,
+        0.0309
+      ],
+      "bbox_max_m": [
+        -0.1869,
+        -0.0547,
+        0.0422
+      ]
+    },
+    {
+      "name": "seat_bow_left_tail_a",
+      "triangles": 28,
+      "vertices": 16,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_tatami-zaisu-chair"
+      ],
+      "bbox_min_m": [
+        -0.2097,
+        -0.0532,
+        0.0223
+      ],
+      "bbox_max_m": [
+        -0.1925,
+        -0.0257,
+        0.0342
+      ]
+    },
+    {
+      "name": "seat_bow_left_tail_b",
+      "triangles": 28,
+      "vertices": 16,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_tatami-zaisu-chair"
+      ],
+      "bbox_min_m": [
+        -0.2097,
+        -0.0812,
+        0.0223
+      ],
+      "bbox_max_m": [
+        -0.1925,
+        -0.0538,
+        0.0342
+      ]
+    },
+    {
+      "name": "back_bow_left_knot",
+      "triangles": 60,
+      "vertices": 32,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_tatami-zaisu-chair"
+      ],
+      "bbox_min_m": [
+        -0.1802,
+        0.1569,
+        0.2355
+      ],
+      "bbox_max_m": [
+        -0.1697,
+        0.1661,
+        0.2478
+      ]
+    },
+    {
+      "name": "back_bow_left_loop_a",
+      "triangles": 68,
+      "vertices": 36,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_tatami-zaisu-chair"
+      ],
+      "bbox_min_m": [
+        -0.1859,
+        0.1608,
+        0.2421
+      ],
+      "bbox_max_m": [
+        -0.1714,
+        0.1746,
+        0.2688
+      ]
+    },
+    {
+      "name": "back_bow_left_loop_b",
+      "triangles": 68,
+      "vertices": 36,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_tatami-zaisu-chair"
+      ],
+      "bbox_min_m": [
+        -0.186,
+        0.1511,
+        0.2138
+      ],
+      "bbox_max_m": [
+        -0.1714,
+        0.1645,
+        0.2407
+      ]
+    },
+    {
+      "name": "back_bow_left_tail_a",
+      "triangles": 28,
+      "vertices": 16,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_tatami-zaisu-chair"
+      ],
+      "bbox_min_m": [
+        -0.1965,
+        0.1569,
+        0.2159
+      ],
+      "bbox_max_m": [
+        -0.1734,
+        0.1648,
+        0.2411
+      ]
+    },
+    {
+      "name": "back_bow_left_tail_b",
+      "triangles": 28,
+      "vertices": 16,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_tatami-zaisu-chair"
+      ],
+      "bbox_min_m": [
+        -0.1765,
+        0.1558,
+        0.2104
+      ],
+      "bbox_max_m": [
+        -0.1636,
+        0.1636,
+        0.2402
+      ]
+    },
+    {
+      "name": "rear_rib_left",
+      "triangles": 212,
+      "vertices": 108,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_tatami-zaisu-chair"
+      ],
+      "bbox_min_m": [
+        -0.13,
+        0.0585,
+        0.004
+      ],
+      "bbox_max_m": [
+        -0.11,
+        0.224,
+        0.2104
+      ]
+    },
+    {
+      "name": "rib_felt_left",
+      "triangles": 44,
+      "vertices": 24,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_tatami-zaisu-chair"
+      ],
+      "bbox_min_m": [
+        -0.127,
+        0.0963,
+        0.0
+      ],
+      "bbox_max_m": [
+        -0.113,
+        0.2013,
+        0.0055
+      ]
+    },
+    {
+      "name": "seat_bow_right_knot",
+      "triangles": 60,
+      "vertices": 32,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_tatami-zaisu-chair"
+      ],
+      "bbox_min_m": [
+        0.1899,
+        -0.0593,
+        0.0305
+      ],
+      "bbox_max_m": [
+        0.1995,
+        -0.0477,
+        0.0389
+      ]
+    },
+    {
+      "name": "seat_bow_right_loop_a",
+      "triangles": 68,
+      "vertices": 36,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_tatami-zaisu-chair"
+      ],
+      "bbox_min_m": [
+        0.1869,
+        -0.0522,
+        0.0309
+      ],
+      "bbox_max_m": [
+        0.1988,
+        -0.0243,
+        0.0422
+      ]
+    },
+    {
+      "name": "seat_bow_right_loop_b",
+      "triangles": 68,
+      "vertices": 36,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_tatami-zaisu-chair"
+      ],
+      "bbox_min_m": [
+        0.1869,
+        -0.0826,
+        0.0309
+      ],
+      "bbox_max_m": [
+        0.1988,
+        -0.0547,
+        0.0422
+      ]
+    },
+    {
+      "name": "seat_bow_right_tail_a",
+      "triangles": 28,
+      "vertices": 16,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_tatami-zaisu-chair"
+      ],
+      "bbox_min_m": [
+        0.1925,
+        -0.0532,
+        0.0223
+      ],
+      "bbox_max_m": [
+        0.2097,
+        -0.0257,
+        0.0342
+      ]
+    },
+    {
+      "name": "seat_bow_right_tail_b",
+      "triangles": 28,
+      "vertices": 16,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_tatami-zaisu-chair"
+      ],
+      "bbox_min_m": [
+        0.1925,
+        -0.0812,
+        0.0223
+      ],
+      "bbox_max_m": [
+        0.2097,
+        -0.0538,
+        0.0342
+      ]
+    },
+    {
+      "name": "back_bow_right_knot",
+      "triangles": 60,
+      "vertices": 32,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_tatami-zaisu-chair"
+      ],
+      "bbox_min_m": [
+        0.1697,
+        0.1569,
+        0.2355
+      ],
+      "bbox_max_m": [
+        0.1802,
+        0.1661,
+        0.2478
+      ]
+    },
+    {
+      "name": "back_bow_right_loop_a",
+      "triangles": 68,
+      "vertices": 36,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_tatami-zaisu-chair"
+      ],
+      "bbox_min_m": [
+        0.1714,
+        0.1608,
+        0.2421
+      ],
+      "bbox_max_m": [
+        0.1859,
+        0.1746,
+        0.2688
+      ]
+    },
+    {
+      "name": "back_bow_right_loop_b",
+      "triangles": 68,
+      "vertices": 36,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_tatami-zaisu-chair"
+      ],
+      "bbox_min_m": [
+        0.1714,
+        0.1511,
+        0.2138
+      ],
+      "bbox_max_m": [
+        0.186,
+        0.1645,
+        0.2407
+      ]
+    },
+    {
+      "name": "back_bow_right_tail_a",
+      "triangles": 28,
+      "vertices": 16,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_tatami-zaisu-chair"
+      ],
+      "bbox_min_m": [
+        0.1734,
+        0.1569,
+        0.2159
+      ],
+      "bbox_max_m": [
+        0.1965,
+        0.1648,
+        0.2411
+      ]
+    },
+    {
+      "name": "back_bow_right_tail_b",
+      "triangles": 28,
+      "vertices": 16,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_tatami-zaisu-chair"
+      ],
+      "bbox_min_m": [
+        0.1636,
+        0.1558,
+        0.2104
+      ],
+      "bbox_max_m": [
+        0.1765,
+        0.1636,
+        0.2402
+      ]
+    },
+    {
+      "name": "rear_rib_right",
+      "triangles": 212,
+      "vertices": 108,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_tatami-zaisu-chair"
+      ],
+      "bbox_min_m": [
+        0.11,
+        0.0585,
+        0.004
+      ],
+      "bbox_max_m": [
+        0.13,
+        0.224,
+        0.2104
+      ]
+    },
+    {
+      "name": "rib_felt_right",
+      "triangles": 44,
+      "vertices": 24,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_tatami-zaisu-chair"
+      ],
+      "bbox_min_m": [
+        0.113,
+        0.0963,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.127,
+        0.2013,
+        0.0055
+      ]
+    },
+    {
+      "name": "seat_felt_front",
+      "triangles": 44,
+      "vertices": 24,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_tatami-zaisu-chair"
+      ],
+      "bbox_min_m": [
+        -0.195,
+        -0.1522,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.195,
+        -0.1302,
+        0.0078
+      ]
+    },
+    {
+      "name": "seat_felt_rear",
+      "triangles": 44,
+      "vertices": 24,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_tatami-zaisu-chair"
+      ],
+      "bbox_min_m": [
+        -0.195,
+        0.0228,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.195,
+        0.0448,
+        0.0078
+      ]
+    }
+  ],
+  "built_at_utc": "2026-12-24T19:18:44.131902+00:00",
+  "blender_version": "4.5.13 LTS",
+  "texture_resolution": 2048,
+  "has_lod1": true,
+  "lod1_triangles": 4092,
+  "collider_triangles": 48,
+  "collider_mode": "boxes",
+  "has_glass": false,
+  "has_emission": false,
+  "files": {
+    "fbx": {
+      "name": "tatami-zaisu-chair.fbx",
+      "bytes": 476924,
+      "sha256": "2f01b804b275253942ce7ed4ae326f134187aa5adeb96a6f3c6eaa2457a214f2"
+    },
+    "glb": {
+      "name": "tatami-zaisu-chair.glb",
+      "bytes": 7212300,
+      "sha256": "54783cc9844b689dd2030d3e3259092ce2ce5c0f1986b66861c2ec194c0caa2a"
+    },
+    "collider": {
+      "name": "tatami-zaisu-chair_collider.fbx",
+      "bytes": 17244,
+      "sha256": "5f1a36c86101f445f279f4725e92def687b151cea479d16b7aa698535020ac4b"
+    },
+    "lod1": {
+      "name": "tatami-zaisu-chair_lod1.fbx",
+      "bytes": 422236,
+      "sha256": "88b00f5ed4171d3fedab954cf5cbe8d2fa708afa5f9446e83502405fc0c4a0a9"
+    }
+  },
+  "textures": {
+    "albedo": {
+      "name": "albedo.png",
+      "bytes": 2560081
+    },
+    "roughness": {
+      "name": "roughness.png",
+      "bytes": 757282
+    },
+    "metallic": {
+      "name": "metallic.png",
+      "bytes": 4145
+    },
+    "normal": {
+      "name": "normal.png",
+      "bytes": 1657258
+    },
+    "ao": {
+      "name": "ao.png",
+      "bytes": 909937
+    },
+    "metallic_smoothness": {
+      "name": "metallic_smoothness.png",
+      "bytes": 1129945
+    }
+  },
+  "reimport": {
+    "fbx": {
+      "ok": true,
+      "file": "tatami-zaisu-chair.fbx",
+      "file_bytes": 476924,
+      "mesh_objects": 1,
+      "vertices": 2566,
+      "triangles": 4992,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_tatami-zaisu-chair"
+      ],
+      "bbox_min_m": [
+        -0.2288,
+        -0.2716,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.2288,
+        0.2716,
+        0.44171
+      ],
+      "dimensions_m": [
+        0.4576,
+        0.54321,
+        0.44171
+      ]
+    },
+    "lod1": {
+      "ok": true,
+      "file": "tatami-zaisu-chair_lod1.fbx",
+      "file_bytes": 422236,
+      "mesh_objects": 1,
+      "vertices": 2116,
+      "triangles": 4092,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_tatami-zaisu-chair"
+      ],
+      "bbox_min_m": [
+        -0.2288,
+        -0.2716,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.2288,
+        0.2716,
+        0.44171
+      ],
+      "dimensions_m": [
+        0.4576,
+        0.54321,
+        0.44171
+      ]
+    },
+    "glb": {
+      "ok": true,
+      "file": "tatami-zaisu-chair.glb",
+      "file_bytes": 7212300,
+      "mesh_objects": 1,
+      "vertices": 4534,
+      "triangles": 4992,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_tatami-zaisu-chair"
+      ],
+      "bbox_min_m": [
+        -0.2288,
+        -0.2716,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.2288,
+        0.2716,
+        0.44171
+      ],
+      "dimensions_m": [
+        0.4576,
+        0.54321,
+        0.44171
+      ]
+    }
+  }
+}

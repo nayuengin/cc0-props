@@ -1,0 +1,178 @@
+{
+  "prop_id": "vintage-globe-brass",
+  "round": 2,
+  "reviewed_at": "2026-12-25T00:00:00Z",
+  "reviewer_model": "claude-opus-5-6 (effort:max, independent)",
+  "verdict": "PASS",
+  "blind_identification": "A desktop globe of the Earth, tilted on a brass half-ring with a ball finial, a turned brass stem and a round dark wood base. It reads clearly as a globe for a study or classroom, and its outline looks round. The task brief had already named the prop, so the test was not fully blind.",
+  "evidence_inspected": [
+    "01_hero_blind.png",
+    "02_multiview_sheet.png",
+    "03_clay_wire_sheet.png",
+    "04_closeup_joints.png",
+    "05_cross_section.png",
+    "06_export_reimport_compare.png",
+    "metrics.json"
+  ],
+  "parts_checked": [
+    {
+      "id": "P01",
+      "name": "FeltPad",
+      "status": "PASS"
+    },
+    {
+      "id": "P02",
+      "name": "WalnutPedestal",
+      "status": "PASS"
+    },
+    {
+      "id": "P03",
+      "name": "BrassStem",
+      "status": "PASS"
+    },
+    {
+      "id": "P04",
+      "name": "ForkTineFront / ForkTineBack",
+      "status": "PASS"
+    },
+    {
+      "id": "P05",
+      "name": "ForkRivet",
+      "status": "PASS"
+    },
+    {
+      "id": "P06",
+      "name": "MeridianArm",
+      "status": "PASS"
+    },
+    {
+      "id": "P07",
+      "name": "NorthPivotFinial",
+      "status": "PASS"
+    },
+    {
+      "id": "P08",
+      "name": "SouthPivotNut",
+      "status": "PASS"
+    },
+    {
+      "id": "P09",
+      "name": "GlobeSphere",
+      "status": "PASS"
+    }
+  ],
+  "joints_checked": [
+    {
+      "id": "J01",
+      "pair": "FeltPad <-> floor",
+      "intent": "grounding",
+      "status": "PASS",
+      "note": "The pad sits at z = 0."
+    },
+    {
+      "id": "J02",
+      "pair": "WalnutPedestal <-> FeltPad",
+      "intent": "inset pad",
+      "status": "PASS",
+      "note": "The pad is set 1.8 mm into the pedestal and carries it, so the wooden rim clears the floor by 1.2 mm."
+    },
+    {
+      "id": "J03",
+      "pair": "BrassStem <-> WalnutPedestal",
+      "intent": "tenon",
+      "status": "PASS",
+      "note": "The stem goes 19 mm into the pedestal, and the section view agrees."
+    },
+    {
+      "id": "J04",
+      "pair": "ForkTineFront, ForkTineBack <-> BrassStem",
+      "intent": "seated",
+      "status": "PASS",
+      "note": "Both tines are set 6.5 mm into the head of the stem."
+    },
+    {
+      "id": "J05",
+      "pair": "ForkRivet <-> fork tines <-> MeridianArm",
+      "intent": "fastener",
+      "status": "PASS",
+      "note": "The rivet passes through both tines and the arm, and stands 2.4 mm proud on each side. There is no gap between the arm and the tines."
+    },
+    {
+      "id": "J06",
+      "pair": "NorthPivotFinial <-> MeridianArm <-> GlobeSphere",
+      "intent": "pivot pin",
+      "status": "PASS",
+      "note": "The pin passes through the arm, and its washer is sunk into the globe at the pole."
+    },
+    {
+      "id": "J07",
+      "pair": "SouthPivotNut <-> MeridianArm <-> GlobeSphere",
+      "intent": "pivot pin",
+      "status": "PASS",
+      "note": "Macro 2 shows a continuous nut, pin and washer. The section view still shows black patches here and small dark ones at the stem and fork. They sit where parts overlap, and metrics.json reports no open or non-manifold edges, so they are probably overlapping cut caps and not voids. The evidence does not confirm this."
+    }
+  ],
+  "structural_review": {
+    "fastening": "PASS - The rivet passes through both tines and the arm, and both pivots pass through the arm into the globe.",
+    "load_path": "PASS - The globe's weight runs through the two pivots, arm, rivet, fork and stem into the pedestal and felt pad.",
+    "stability": "PASS - metrics.json gives a 70 mm margin for the centre of mass, and the lowest point is at z = 0.",
+    "material_grain_direction": "PASS - The grain runs one way across the base, as in a piece turned from a single board."
+  },
+  "severity_counts": {
+    "S0": 0,
+    "S1": 0,
+    "S2": 0,
+    "S3": 6
+  },
+  "findings": [
+    {
+      "id": "F01",
+      "severity": "S3",
+      "location": "WalnutPedestal material: 04_closeup_joints Macro 1",
+      "observed": "Round 1 F02 is reduced to a close-range issue. The hero and multiview images show a smooth satin base, but in Macro 1 the fine grain lines still break up the highlight, so the surface looks ribbed, like the layer lines of a 3D print.",
+      "impact": "A finished walnut base should have a continuous sheen. The base still reads as wood and the ribbing does not show at hero distance, so it is not blocking.",
+      "fix_instruction": "Remove the grain from the normal map on the base, and even out the roughness between light and dark grain, so that only the albedo carries it."
+    },
+    {
+      "id": "F02",
+      "severity": "S3",
+      "location": "GlobeSphere map: 04_closeup_joints Macro 4, 01_hero_blind",
+      "observed": "The graticule lines are now smooth, but small dark specks remain inland: at least two in Macro 4 and one in Africa in the hero view. The map has no labels.",
+      "impact": "The specks look like dirt or printing errors when a visitor reads the map up close.",
+      "fix_instruction": "Filter out map features smaller than the coast outline. Labels are optional."
+    },
+    {
+      "id": "F03",
+      "severity": "S3",
+      "location": "NorthPivotFinial, SouthPivotNut and MeridianArm: 04_closeup_joints Macro 2 and Macro 3",
+      "observed": "Straight segments are visible on the finial ball, the south washer and nut, and the curve of the arm.",
+      "impact": "The brass hardware looks low-poly at macro distance. It looks round in the hero view.",
+      "fix_instruction": "Optional: add segments. The prop is at 4,990 of 5,000 triangles, so they would have to come from another part."
+    },
+    {
+      "id": "F04",
+      "severity": "S3",
+      "location": "MeridianArm graduations: 04_closeup_joints Macro 2 and Macro 3",
+      "observed": "The marks are now part of the texture and no longer stand proud of the arm. They are soft-edged black dashes, and the one in Macro 3 does not reach either edge of the arm.",
+      "impact": "They look like ink dashes instead of engraved graduations.",
+      "fix_instruction": "Start each mark at one edge of the arm, make the marks thinner, and give the arm more texture space."
+    },
+    {
+      "id": "F05",
+      "severity": "S3",
+      "location": "LOD1: 06_export_reimport_compare, metrics.json",
+      "observed": "LOD1 keeps 3,544 of 4,990 triangles (71.0%). Its shape and supports are intact in the one angle shown.",
+      "impact": "The distance model saves little rendering cost.",
+      "fix_instruction": "Aim for about half of the LOD0 count, taking most of it from the pedestal, stem and pivots and keeping the globe outline round."
+    },
+    {
+      "id": "F06",
+      "severity": "S3",
+      "location": "GlobeSphere UV0: 03_clay_wire_sheet UV0 Checker",
+      "observed": "A zigzag UV seam crosses the visible side of the globe. None of the renders shows a line there.",
+      "impact": "It is harmless in this evidence, but a seam through the map can show as a thin line at distance in the engine, which these renders do not test.",
+      "fix_instruction": "Look at the globe from a distance in Unity, and increase the texture bleed around the UV islands if a line appears."
+    }
+  ],
+  "summary": "Round 1 F01 is resolved, because the globe's outline now looks round at normal viewing distance, and round 1 F02 is reduced to fine ribbing on the walnut base that shows only up close (S3). The joints are sound, all three exports match and no S0, S1 or S2 defect was found."
+}

@@ -1,0 +1,160 @@
+{
+  "prop_id": "pour-over-kettle",
+  "round": 2,
+  "reviewed_at": "2026-12-25T00:00:00Z",
+  "reviewer_model": "claude-opus-5-6 (effort:max, independent)",
+  "verdict": "PASS",
+  "blind_identification": "Matte-black gooseneck kettle with a wooden lid knob and a side loop handle held by two bright metal sleeves. Purpose: pouring hot water slowly for drip coffee. The sleeves looked like clean, round fittings.",
+  "evidence_inspected": [
+    "01_hero_blind.png",
+    "02_multiview_sheet.png",
+    "03_clay_wire_sheet.png",
+    "04_closeup_joints.png",
+    "05_cross_section.png",
+    "06_export_reimport_compare.png",
+    "metrics.json"
+  ],
+  "parts_checked": [
+    {
+      "id": "P01",
+      "name": "KettleBody wall, rim and base bead",
+      "status": "PASS"
+    },
+    {
+      "id": "P02",
+      "name": "KettleLid with three steam vents",
+      "status": "PASS"
+    },
+    {
+      "id": "P03",
+      "name": "KettleKnob",
+      "status": "PASS"
+    },
+    {
+      "id": "P04",
+      "name": "KettleKnobScrew",
+      "status": "PASS"
+    },
+    {
+      "id": "P05",
+      "name": "KettleSpout",
+      "status": "PASS"
+    },
+    {
+      "id": "P06",
+      "name": "KettleHandle",
+      "status": "PASS"
+    },
+    {
+      "id": "P07",
+      "name": "KettleUpperBoss and KettleLowerBoss",
+      "status": "PASS"
+    },
+    {
+      "id": "P08",
+      "name": "KettleUpperBossRivet and KettleLowerBossRivet",
+      "status": "PASS"
+    },
+    {
+      "id": "P09",
+      "name": "FBX, LOD1 and GLB exports",
+      "status": "PASS"
+    }
+  ],
+  "joints_checked": [
+    {
+      "id": "J01",
+      "pair": "KettleBody <-> Ground",
+      "intent": "grounding",
+      "status": "PASS",
+      "note": "The base starts at z = 0.0 mm."
+    },
+    {
+      "id": "J02",
+      "pair": "KettleSpout <-> KettleBody",
+      "intent": "hollow welded joint",
+      "status": "PASS",
+      "note": "The lengthwise section shows an open bore from the body to the tip, and the second section shows the opening in the wall from inside. Outside, a flared collar closes the joint without a gap (Macro 1)."
+    },
+    {
+      "id": "J03",
+      "pair": "KettleLid <-> KettleBody rim",
+      "intent": "skirt seat",
+      "status": "PASS",
+      "note": "The lid skirt reaches down to z = 117 mm, 7 mm below the rim at 124 mm."
+    },
+    {
+      "id": "J04",
+      "pair": "KettleLid <-> Steam vents",
+      "intent": "through-holes",
+      "status": "PASS",
+      "note": "Macro 3 shows depth in all three vents. The closed lid mesh (420 vertices, 848 triangles) has the count of a solid with exactly three through-holes, and the count for the whole model gives the same result in LOD0 and LOD1, which indicates that the openings survive in LOD1. The vent is too small to judge in the new section view."
+    },
+    {
+      "id": "J05",
+      "pair": "KettleKnob <-> KettleLid",
+      "intent": "fastener",
+      "status": "PASS",
+      "note": "The screw runs 14 mm into the knob, and the knob sits 1.5 mm into the lid top."
+    },
+    {
+      "id": "J06",
+      "pair": "KettleUpperBoss flange <-> KettleBody wall",
+      "intent": "welded flange",
+      "status": "PASS",
+      "note": "Macro 4 shows an even, round flange that follows the wall, with no shards and no gap. This resolves round-1 F01 at the upper boss."
+    },
+    {
+      "id": "J07",
+      "pair": "KettleLowerBoss flange <-> KettleBody wall",
+      "intent": "welded flange",
+      "status": "PASS",
+      "note": "The flange has the same clean, round seat in the hero view and in all three re-imports. This resolves round-1 F01 at the lower boss."
+    },
+    {
+      "id": "J08",
+      "pair": "KettleHandle ends <-> Boss sleeves",
+      "intent": "socket",
+      "status": "PASS",
+      "note": "The section shows both handle ends inside their sleeves, with about 12 mm of engagement at the upper boss."
+    },
+    {
+      "id": "J09",
+      "pair": "Boss rivets <-> Boss sleeves and KettleHandle",
+      "intent": "fastener",
+      "status": "PASS",
+      "note": "Each rivet spans 22 mm across the sleeve, and a domed head shows in Macro 4."
+    }
+  ],
+  "structural_review": {
+    "fastening": "PASS - The flanges sit evenly on the wall, rivets pass through sleeve and handle, and a screw holds the knob.",
+    "load_path": "PASS - Handle, sleeves, flanges and wall connect without a break in the section.",
+    "stability": "PASS - The centre of mass is centred at z = 62.5 mm, with a 71.8 mm margin.",
+    "material_grain_direction": "PASS - The grain runs along the turning axis at the neck of the knob and curves over the ball, as in turned wood."
+  },
+  "severity_counts": {
+    "S0": 0,
+    "S1": 0,
+    "S2": 0,
+    "S3": 2
+  },
+  "findings": [
+    {
+      "id": "F01",
+      "severity": "S3",
+      "location": "KettleSpout bends (Macros 1 and 2), KettleBody shoulder (Macros 2 and 4), base bead (Macro 1), flange rim and rivet head (Macro 4)",
+      "observed": "The spout mouth and lid step are now smooth. Each spout segment turns by about 10 degrees (my estimate from Macros 1 and 2), close to the density requested in round 1, so round-1 F02 is resolved. Slight corners remain on the spout bends, at the body shoulder, on the left edge of the base bead, and on the flange rim and rivet head.",
+      "impact": "They show only when the part fills the view. The outline holds up in the hero and side views.",
+      "fix_instruction": "Optional. The model uses 4992 of 5000 triangles, so take some from the knob (572) and add one ring at the body shoulder and one or two in each spout bend."
+    },
+    {
+      "id": "F02",
+      "severity": "S3",
+      "location": "KettleKnob (Macro 3)",
+      "observed": "The wood figure is now clear, but the dark stripes are broad and evenly bold.",
+      "impact": "The knob looks closer to zebrawood than to the walnut named in the metadata.",
+      "fix_instruction": "Lower the stripe contrast and add finer, uneven lines between the stripes."
+    }
+  ],
+  "summary": "Passed: both handle flanges now sit evenly on the wall without shards, and the spout and lid curves are smooth enough for close viewing, so the round-1 S1 and S2 findings are resolved. The hollow spout, vents, lid seat, riveted handle and re-imports all check out, and two minor points remain."
+}

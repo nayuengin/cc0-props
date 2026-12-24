@@ -1,0 +1,355 @@
+{
+  "prop_id": "traffic-cone-reflective",
+  "budget_tier": "small",
+  "budget_range_tris": [
+    150,
+    2000
+  ],
+  "triangles": 1936,
+  "polygons": 980,
+  "vertices": 976,
+  "invalid_vertices": 0,
+  "degenerate_faces": 0,
+  "zero_length_edges": 0,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "loose_vertices": 0,
+  "missing_material_faces": 0,
+  "uv_layers_min": 2,
+  "bbox_min_m": [
+    -0.18,
+    -0.18,
+    0.0
+  ],
+  "bbox_max_m": [
+    0.18,
+    0.18,
+    0.7
+  ],
+  "dimensions_m": [
+    0.36,
+    0.36,
+    0.7
+  ],
+  "center_of_mass_m": [
+    -0.0,
+    -0.0,
+    0.29059
+  ],
+  "stability_margin_m": 0.178,
+  "wall_mounted": false,
+  "grounded_ok": true,
+  "centered_ok": true,
+  "stable_ok": true,
+  "within_budget": true,
+  "hard_gate_pass": true,
+  "hard_gate_errors": [],
+  "parts": [
+    {
+      "name": "rubber_base",
+      "triangles": 576,
+      "vertices": 288,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_traffic-cone-reflective"
+      ],
+      "bbox_min_m": [
+        -0.18,
+        -0.18,
+        0.004
+      ],
+      "bbox_max_m": [
+        0.18,
+        0.18,
+        0.0434
+      ]
+    },
+    {
+      "name": "orange_cone",
+      "triangles": 720,
+      "vertices": 360,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_traffic-cone-reflective"
+      ],
+      "bbox_min_m": [
+        -0.1505,
+        -0.1505,
+        0.007
+      ],
+      "bbox_max_m": [
+        0.1505,
+        0.1505,
+        0.7
+      ]
+    },
+    {
+      "name": "lower_band",
+      "triangles": 288,
+      "vertices": 144,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_traffic-cone-reflective"
+      ],
+      "bbox_min_m": [
+        -0.0896,
+        -0.0896,
+        0.3025
+      ],
+      "bbox_max_m": [
+        0.0896,
+        0.0896,
+        0.4075
+      ]
+    },
+    {
+      "name": "upper_band",
+      "triangles": 288,
+      "vertices": 144,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_traffic-cone-reflective"
+      ],
+      "bbox_min_m": [
+        -0.067,
+        -0.067,
+        0.4525
+      ],
+      "bbox_max_m": [
+        0.067,
+        0.067,
+        0.6075
+      ]
+    },
+    {
+      "name": "pad_fr",
+      "triangles": 16,
+      "vertices": 10,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_traffic-cone-reflective"
+      ],
+      "bbox_min_m": [
+        0.112,
+        -0.166,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.166,
+        -0.112,
+        0.007
+      ]
+    },
+    {
+      "name": "pad_fl",
+      "triangles": 16,
+      "vertices": 10,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_traffic-cone-reflective"
+      ],
+      "bbox_min_m": [
+        -0.166,
+        -0.166,
+        0.0
+      ],
+      "bbox_max_m": [
+        -0.112,
+        -0.112,
+        0.007
+      ]
+    },
+    {
+      "name": "pad_br",
+      "triangles": 16,
+      "vertices": 10,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_traffic-cone-reflective"
+      ],
+      "bbox_min_m": [
+        0.112,
+        0.112,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.166,
+        0.166,
+        0.007
+      ]
+    },
+    {
+      "name": "pad_bl",
+      "triangles": 16,
+      "vertices": 10,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_traffic-cone-reflective"
+      ],
+      "bbox_min_m": [
+        -0.166,
+        0.112,
+        0.0
+      ],
+      "bbox_max_m": [
+        -0.112,
+        0.166,
+        0.007
+      ]
+    }
+  ],
+  "built_at_utc": "2026-12-24T19:34:08.791228+00:00",
+  "blender_version": "4.5.13 LTS",
+  "texture_resolution": 2048,
+  "has_lod1": true,
+  "lod1_triangles": 1506,
+  "collider_triangles": 72,
+  "collider_mode": "convex",
+  "has_glass": false,
+  "has_emission": false,
+  "files": {
+    "fbx": {
+      "name": "traffic-cone-reflective.fbx",
+      "bytes": 192684,
+      "sha256": "e469dbae048856b08455a7c865c219086befc6165655fb345d2f67722af963b6"
+    },
+    "glb": {
+      "name": "traffic-cone-reflective.glb",
+      "bytes": 5270320,
+      "sha256": "66504f750ed821c0fbfe02db04b33597f22fcd7eec53a21f7ba11f2198460402"
+    },
+    "collider": {
+      "name": "traffic-cone-reflective_collider.fbx",
+      "bytes": 13308,
+      "sha256": "846a9debec9aef618cc895b8ab153f704707647bf4ad5ecf01ad9c60a7ff8bca"
+    },
+    "lod1": {
+      "name": "traffic-cone-reflective_lod1.fbx",
+      "bytes": 172156,
+      "sha256": "3202a35b607ce268db838c091f98b639b1effb8f64d77ddccd4c9dbf348104de"
+    }
+  },
+  "textures": {
+    "albedo": {
+      "name": "albedo.png",
+      "bytes": 1860269
+    },
+    "roughness": {
+      "name": "roughness.png",
+      "bytes": 307315
+    },
+    "metallic": {
+      "name": "metallic.png",
+      "bytes": 251038
+    },
+    "normal": {
+      "name": "normal.png",
+      "bytes": 1140297
+    },
+    "ao": {
+      "name": "ao.png",
+      "bytes": 842835
+    },
+    "metallic_smoothness": {
+      "name": "metallic_smoothness.png",
+      "bytes": 835996
+    }
+  },
+  "reimport": {
+    "fbx": {
+      "ok": true,
+      "file": "traffic-cone-reflective.fbx",
+      "file_bytes": 192684,
+      "mesh_objects": 1,
+      "vertices": 976,
+      "triangles": 1936,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_traffic-cone-reflective"
+      ],
+      "bbox_min_m": [
+        -0.18,
+        -0.18,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.18,
+        0.18,
+        0.7
+      ],
+      "dimensions_m": [
+        0.36,
+        0.36,
+        0.7
+      ]
+    },
+    "lod1": {
+      "ok": true,
+      "file": "traffic-cone-reflective_lod1.fbx",
+      "file_bytes": 172156,
+      "mesh_objects": 1,
+      "vertices": 761,
+      "triangles": 1506,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_traffic-cone-reflective"
+      ],
+      "bbox_min_m": [
+        -0.17973,
+        -0.17973,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.17973,
+        0.17973,
+        0.7
+      ],
+      "dimensions_m": [
+        0.35946,
+        0.35946,
+        0.7
+      ]
+    },
+    "glb": {
+      "ok": true,
+      "file": "traffic-cone-reflective.glb",
+      "file_bytes": 5270320,
+      "mesh_objects": 1,
+      "vertices": 2080,
+      "triangles": 1936,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_traffic-cone-reflective"
+      ],
+      "bbox_min_m": [
+        -0.18,
+        -0.18,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.18,
+        0.18,
+        0.7
+      ],
+      "dimensions_m": [
+        0.36,
+        0.36,
+        0.7
+      ]
+    }
+  }
+}

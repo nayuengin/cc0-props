@@ -1,0 +1,221 @@
+{
+  "prop_id": "spellbook-lectern",
+  "round": 2,
+  "reviewed_at": "2026-12-25T00:00:00Z",
+  "reviewer_model": "claude-opus-5-6 (effort:max, independent)",
+  "verdict": "PASS",
+  "blind_identification": "Dark carved wooden lectern on a fluted column with brass collars and four scroll feet, holding a large open book with a decorated initial, handwritten script, a hexagram magic circle and ribbon markers. I read it at once as a wizard's spellbook stand, and the pages now read as real writing.",
+  "evidence_inspected": [
+    "01_hero_blind.png",
+    "02_multiview_sheet.png",
+    "03_clay_wire_sheet.png",
+    "04_closeup_joints.png",
+    "05_cross_section.png",
+    "06_export_reimport_compare.png",
+    "metrics.json"
+  ],
+  "parts_checked": [
+    {
+      "id": "P01",
+      "name": "Foot pads (x4)",
+      "status": "PASS"
+    },
+    {
+      "id": "P02",
+      "name": "Scroll feet and scroll eyes (x4)",
+      "status": "PASS"
+    },
+    {
+      "id": "P03",
+      "name": "Stepped octagonal hub",
+      "status": "PASS"
+    },
+    {
+      "id": "P04",
+      "name": "Turned vase - grain now wraps cleanly, no pinch on the foot torus",
+      "status": "PASS"
+    },
+    {
+      "id": "P05",
+      "name": "Fluted shaft, capital, abacus",
+      "status": "PASS"
+    },
+    {
+      "id": "P06",
+      "name": "Brass collars, lip, screws, corner guards - tarnished grooves and edge highlights added",
+      "status": "PASS"
+    },
+    {
+      "id": "P07",
+      "name": "Head block, battens, scroll brackets - grain soft but consistent with neighbours",
+      "status": "PASS"
+    },
+    {
+      "id": "P08",
+      "name": "Desk board, crest star and studs",
+      "status": "PASS"
+    },
+    {
+      "id": "P09",
+      "name": "Leather cover and page blocks",
+      "status": "PASS"
+    },
+    {
+      "id": "P10",
+      "name": "Curled leaf - no red left in the normals panel",
+      "status": "PASS"
+    },
+    {
+      "id": "P11",
+      "name": "Script, illuminated initial and magic circle - redrawn as lettering with a smooth rune ring",
+      "status": "PASS"
+    },
+    {
+      "id": "P12",
+      "name": "Ribbon markers - now converge at the spine head",
+      "status": "PASS"
+    }
+  ],
+  "joints_checked": [
+    {
+      "id": "J01",
+      "pair": "Foot pads <-> ground",
+      "intent": "grounding",
+      "status": "PASS",
+      "note": "min_z = 0 on four flat pads; stability margin 167 mm."
+    },
+    {
+      "id": "J02",
+      "pair": "Scroll feet <-> foot pads",
+      "intent": "seating",
+      "status": "PASS",
+      "note": "Scroll bottoms sink 3.4 mm into the pads; Macro 1 shows clean contact."
+    },
+    {
+      "id": "J03",
+      "pair": "Front/back scroll feet <-> hub",
+      "intent": "tenon",
+      "status": "PASS",
+      "note": "40 mm insertion, solid in the side section."
+    },
+    {
+      "id": "J04",
+      "pair": "Left/right scroll feet <-> hub",
+      "intent": "tenon",
+      "status": "PASS",
+      "note": "Same 40 mm insertion as front/back. The hub mesh has no pocket, so the dark rectangles in the front section are not a void (F01)."
+    },
+    {
+      "id": "J05",
+      "pair": "Hub <-> vase <-> shaft <-> capital <-> abacus",
+      "intent": "stacked tenon with brass collars",
+      "status": "PASS",
+      "note": "Overlaps of 8, 13, 15 and 7.5 mm; collars cover both shaft ends."
+    },
+    {
+      "id": "J06",
+      "pair": "Abacus <-> head block <-> desk board",
+      "intent": "seating",
+      "status": "PASS",
+      "note": "Head block sits 6 mm into the abacus and its sloped top meets the desk underside."
+    },
+    {
+      "id": "J07",
+      "pair": "Scroll brackets <-> head block and battens",
+      "intent": "tenon and bearing",
+      "status": "PASS",
+      "note": "14 mm into the head block and 15 mm across each batten."
+    },
+    {
+      "id": "J08",
+      "pair": "Brass lip <-> desk front edge",
+      "intent": "fastener",
+      "status": "PASS",
+      "note": "Lip touches the desk edge and carries four screw heads."
+    },
+    {
+      "id": "J09",
+      "pair": "Book cover <-> desk and lip",
+      "intent": "resting contact",
+      "status": "PASS",
+      "note": "Cover lies on the slope and is stopped by the lip, with no visible gap."
+    },
+    {
+      "id": "J10",
+      "pair": "Curled leaf <-> right page block",
+      "intent": "bound sheet",
+      "status": "PASS",
+      "note": "Closed thin sheet lying on the page block; only the outer corner lifts."
+    },
+    {
+      "id": "J11",
+      "pair": "Ribbon markers <-> book",
+      "intent": "bound at spine head",
+      "status": "PASS",
+      "note": "Both ribbons start at the spine head, follow the gutter and hang plumb over the lip."
+    }
+  ],
+  "structural_review": {
+    "fastening": "PASS - Every column course, foot, bracket and the head block is seated by a measurable overlap, and the lip is screwed.",
+    "load_path": "PASS - Desk -> head block and brackets -> abacus -> capital -> shaft -> vase -> hub -> feet -> pads, continuous in the side section.",
+    "stability": "PASS - COM at z 0.831 m stays 167 mm inside the 480 mm four-foot base.",
+    "material_grain_direction": "PASS - Vertical grain on the hub, vase and column and lengthwise grain on the desk read correctly; the feet are blotchy but not misdirected (F02)."
+  },
+  "severity_counts": {
+    "S0": 0,
+    "S1": 0,
+    "S2": 0,
+    "S3": 6
+  },
+  "findings": [
+    {
+      "id": "F01",
+      "severity": "S3",
+      "location": "Left/right foot tenons and bracket joints - 05 front section",
+      "observed": "The two dark rectangles from round 1 are still present, about 60-97 mm from the axis. The mirrored bracket joints also differ from each other: a full-height dark line on the left, a small dark square on the right.",
+      "impact": "Evidence quality only. The hub's 144 vertices and 284 triangles equal an uncut 8-sided, 18-ring solid, and all four feet enter it by the same 40 mm, so there is no void. The section cap most likely leaves areas unfilled where two solids overlap.",
+      "fix_instruction": "Cap each part separately, or merge the parts before cutting, so overlapping tenons render as solid orange."
+    },
+    {
+      "id": "F02",
+      "severity": "S3",
+      "location": "Scroll feet - 04 Macro 1",
+      "observed": "The new scroll eyes are 8-sided cones with smooth shading and read as a crease rather than a carved spiral. The oak on the scroll and arm is cloudy and blotchy beside the clean vertical grain on the hub.",
+      "impact": "Small loss of craft at floor level; not noticeable in the hero or multiview images.",
+      "fix_instruction": "Cut a shallow spiral groove or use a bevelled round button with at least 16 sides, and run the grain along the arm of the foot."
+    },
+    {
+      "id": "F03",
+      "severity": "S3",
+      "location": "Turned vase outline - 04 Macro 2",
+      "observed": "The belly and neck outline shows short straight segments at macro distance; the vase has 22 sides and 17 rings.",
+      "impact": "Visible only from very close, low viewpoints; the outline looks smooth in the hero and multiview images.",
+      "fix_instruction": "Add rings at the belly and neck, paid for by simplifying the two collars, which use 528 triangles each."
+    },
+    {
+      "id": "F04",
+      "severity": "S3",
+      "location": "Brass lip and screws - 04 Macro 3",
+      "observed": "The grooves now carry dark tarnish and the rolled edges catch light, but the broad face is still an even pale gold with a few grey smudges, and the screw heads are plain discs without slots.",
+      "impact": "The lip reads as brass but remains the plainest metal part, directly in front of the reader.",
+      "fix_instruction": "Add fine lengthwise brushing and a soft roughness variation to the broad face, and cut a slot with a dark rim into each screw head."
+    },
+    {
+      "id": "F05",
+      "severity": "S3",
+      "location": "Page script and rune ring - 04 Macro 4",
+      "observed": "Letter and rune edges are soft at macro distance.",
+      "impact": "The text stays legible but blurs slightly when a player leans in to read it.",
+      "fix_instruction": "Give the two page faces a larger share of the 2048 atlas, about 1.5 times their current texel density."
+    },
+    {
+      "id": "F06",
+      "severity": "S3",
+      "location": "LOD1 export - metrics.json and 06 LOD1 panel",
+      "observed": "LOD1 has 6546 triangles against 7934 in LOD0, a saving of only 17.5%. The authored and re-imported LOD1 counts now match.",
+      "impact": "Shape and materials are intact, but the LOD gives little performance benefit.",
+      "fix_instruction": "Reduce the collars, shaft flutes and page blocks more strongly, aiming for about half of LOD0, while keeping the feet, brackets and ribbons."
+    }
+  ],
+  "summary": "All three blocking findings from round 1 are fixed: the curled leaf shows no inverted faces, the pages carry real lettering and a smooth rune circle, and the brass and oak hold up in the macros. No S0, S1 or S2 defect was found in the six evidence images or the metrics, so the lectern passes with six optional S3 notes."
+}

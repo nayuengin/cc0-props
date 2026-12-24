@@ -1,0 +1,237 @@
+{
+  "prop_id": "succulent-trio-tray",
+  "round": 3,
+  "reviewed_at": "2026-12-25T00:00:00Z",
+  "reviewer_model": "claude-opus-5-6 (effort:max, independent)",
+  "verdict": "PASS",
+  "blind_identification": "Three small potted succulents standing in a row in a shallow wooden tray: a sage-green rosette in a light grey six-sided pot, a white-banded spiky plant in a charcoal round pot, and a small red-edged jade tree in a beige pot. A windowsill or desk decoration, recognised immediately. The request had already given the prop name and the round 2 findings, so this was not a fully blind test.",
+  "evidence_inspected": [
+    "01_hero_blind.png",
+    "02_multiview_sheet.png",
+    "03_clay_wire_sheet.png",
+    "04_closeup_joints.png",
+    "05_cross_section.png",
+    "06_export_reimport_compare.png",
+    "metrics.json"
+  ],
+  "parts_checked": [
+    {
+      "id": "P01",
+      "name": "tray_floor",
+      "status": "PASS"
+    },
+    {
+      "id": "P02",
+      "name": "tray_rail_front / tray_rail_back",
+      "status": "PASS"
+    },
+    {
+      "id": "P03",
+      "name": "tray_end_left / tray_end_right",
+      "status": "PASS"
+    },
+    {
+      "id": "P04",
+      "name": "tray_pegs (4)",
+      "status": "PASS"
+    },
+    {
+      "id": "P05",
+      "name": "pot_hexagonal",
+      "status": "PASS"
+    },
+    {
+      "id": "P06",
+      "name": "pot_cylindrical",
+      "status": "PASS"
+    },
+    {
+      "id": "P07",
+      "name": "pot_fluted",
+      "status": "PASS"
+    },
+    {
+      "id": "P08",
+      "name": "soil (3 fills)",
+      "status": "PASS"
+    },
+    {
+      "id": "P09",
+      "name": "pebbles (29 across 3 pots)",
+      "status": "PASS"
+    },
+    {
+      "id": "P10",
+      "name": "echeveria_leaves / echeveria_crown",
+      "status": "PASS"
+    },
+    {
+      "id": "P11",
+      "name": "haworthia_leaves",
+      "status": "PASS"
+    },
+    {
+      "id": "P12",
+      "name": "jade_trunk / jade_branch_0-2",
+      "status": "PASS"
+    },
+    {
+      "id": "P13",
+      "name": "jade_leaves",
+      "status": "PASS"
+    },
+    {
+      "id": "P14",
+      "name": "FBX, LOD1 and GLB re-imports",
+      "status": "PASS"
+    }
+  ],
+  "joints_checked": [
+    {
+      "id": "J01",
+      "pair": "tray rails <-> ground",
+      "intent": "grounding",
+      "status": "PASS",
+      "note": "Rails start at z 0.0 mm, and Macro 1 shows a continuous contact line."
+    },
+    {
+      "id": "J02",
+      "pair": "tray_floor <-> rails",
+      "intent": "groove",
+      "status": "PASS",
+      "note": "Floor edge at y 57.5 mm against the rail inner face at 53.5 mm gives a 4 mm seat. The small black mark at the left rail in the second section lies in this overlap, so I read it as a section-cap artefact, not a void."
+    },
+    {
+      "id": "J03",
+      "pair": "tray_floor <-> end boards",
+      "intent": "groove",
+      "status": "PASS",
+      "note": "Floor edge at x 156 mm against the end board inner face at 152 mm gives a 4 mm seat."
+    },
+    {
+      "id": "J04",
+      "pair": "end boards <-> rails",
+      "intent": "housed joint",
+      "status": "PASS",
+      "note": "End boards enter the 9 mm rails by 5 mm; no gap at the corner in Macro 1."
+    },
+    {
+      "id": "J05",
+      "pair": "pegs <-> rails",
+      "intent": "fastener",
+      "status": "PASS",
+      "note": "Pegs stand 0.9 mm proud of the rail face. Their inner depth is not shown in the evidence."
+    },
+    {
+      "id": "J06",
+      "pair": "pots <-> tray_floor",
+      "intent": "resting contact",
+      "status": "PASS",
+      "note": "Pot bases at z 11.2 mm, floor top at 12.0 mm: 0.8 mm seat, no visible gap."
+    },
+    {
+      "id": "J07",
+      "pair": "soil <-> pot cavities",
+      "intent": "fill",
+      "status": "PASS",
+      "note": "Both sections show real pot walls and floors, with soil filling the cavity."
+    },
+    {
+      "id": "J08",
+      "pair": "echeveria_crown <-> soil",
+      "intent": "planted",
+      "status": "PASS",
+      "note": "Crown base at z 57.2 mm; embedded in the soil in the lengthwise section."
+    },
+    {
+      "id": "J09",
+      "pair": "haworthia_leaves <-> soil",
+      "intent": "planted",
+      "status": "PASS",
+      "note": "Leaf bases reach z 62.5 mm and enter the soil in Macro 3."
+    },
+    {
+      "id": "J10",
+      "pair": "jade_trunk <-> soil",
+      "intent": "planted",
+      "status": "PASS",
+      "note": "Trunk base at z 54.8 mm; embedded in both sections."
+    },
+    {
+      "id": "J11",
+      "pair": "jade branches <-> trunk",
+      "intent": "fork",
+      "status": "PASS",
+      "note": "Branches start 7 to 8 mm below the trunk top, so they are seated. The visible crease is covered in F05."
+    },
+    {
+      "id": "J12",
+      "pair": "leaves <-> crown / branches",
+      "intent": "attachment",
+      "status": "PASS",
+      "note": "No detached leaf found in Macros 2 to 4."
+    },
+    {
+      "id": "J13",
+      "pair": "pebbles <-> soil",
+      "intent": "resting contact",
+      "status": "PASS",
+      "note": "Pebbles are partly sunk into the soil; none float."
+    }
+  ],
+  "structural_review": {
+    "fastening": "PASS - Floor is let into the rails and end boards by 4 mm, and the end boards are housed 5 mm into the rails and pegged.",
+    "load_path": "PASS - Plants to soil to pot floor to tray floor to rails to ground, with no break in either section.",
+    "stability": "PASS - Centre of mass is near the tray centre at 35 mm height, with a 62.4 mm stability margin.",
+    "material_grain_direction": "PASS - Grain runs along the length of the rails, end boards and floor."
+  },
+  "severity_counts": {
+    "S0": 0,
+    "S1": 0,
+    "S2": 0,
+    "S3": 5
+  },
+  "findings": [
+    {
+      "id": "F01",
+      "severity": "S3",
+      "location": "Rail end face, end-board end and peg at the tray corner; 04_closeup_joints Macro 1",
+      "observed": "The round 2 S2 is resolved: the broad faces of the tray now show straight cedar grain at roughly 2 mm pitch, with no stair-steps. On the narrow rail end face and the rounded end of the end board, the lines still break into a small zigzag instead of showing end grain. The peg is a plain olive disc.",
+      "impact": "Noticeable only at macro range, on faces about 9 mm wide. The tray holds up at close range as a whole.",
+      "fix_instruction": "Optional: give these faces an end-grain pattern and more UV space, and give the pegs a warmer tone with end grain."
+    },
+    {
+      "id": "F02",
+      "severity": "S3",
+      "location": "echeveria_leaves; Macro 2",
+      "observed": "The black slit seen in the rosette in round 2 is gone. The lower right outer leaf still ends in a near-vertical cut, and leaf outlines still show straight segments.",
+      "impact": "That leaf looks clipped up close. The plant reads as natural in the hero.",
+      "fix_instruction": "Optional: narrow the shoulder ring of that leaf so that it tapers to a clear point like its neighbours."
+    },
+    {
+      "id": "F03",
+      "severity": "S3",
+      "location": "soil; Macros 2 to 4",
+      "observed": "The soil now has dark flecks instead of plain brown, but they are flat, soft-edged, stretched sideways and evenly spread.",
+      "impact": "It reads as soil in the hero, but looks like a printed pattern at macro range.",
+      "fix_instruction": "Optional: mix in finer crumbs of varied size, and add slight relief in the normal map."
+    },
+    {
+      "id": "F04",
+      "severity": "S3",
+      "location": "pot_fluted and pot_cylindrical; 01_hero_blind, 06_export_reimport_compare",
+      "observed": "The LOD0 flutes are still so shallow that the beige pot reads as a faceted cone. LOD1 shows darker vertical ribs on that pot, and vertical streaks on the charcoal pot, which is smooth in LOD0.",
+      "impact": "The pots may visibly change when the LOD switches. Their openings, rims and outlines are intact in LOD1.",
+      "fix_instruction": "Optional: deepen the LOD0 flutes to about 1.5 to 2 mm, and transfer the LOD0 normals to the LOD1 pots."
+    },
+    {
+      "id": "F05",
+      "severity": "S3",
+      "location": "jade_trunk fork; Macro 4",
+      "observed": "Little changed from round 2: the branches still meet the trunk with a hard crease.",
+      "impact": "The fork looks assembled rather than grown up close, but it is seated and stable.",
+      "fix_instruction": "Optional: sink the branch bases a little deeper and widen their first ring so that the fork blends into the trunk."
+    }
+  ],
+  "summary": "The round 2 S2 is resolved: the tray now shows clean, straight cedar grain on its broad faces at macro range, and the black slit in the rosette is gone. Structure, grounding, normals and exports are sound, and the five remaining findings are optional polish."
+}

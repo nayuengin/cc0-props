@@ -1,0 +1,57 @@
+{
+  "id": "strawberry-shortcake-slice",
+  "name_ja": "苺ショートケーキ（皿・フォーク付き）",
+  "name_en": "Strawberry Shortcake Slice & Fork",
+  "category": "food",
+  "budget_tier": "small",
+  "tags": [
+    "ショートケーキ",
+    "苺",
+    "ケーキ",
+    "スイーツ",
+    "カフェ",
+    "皿",
+    "フォーク",
+    "strawberry shortcake",
+    "cake",
+    "dessert",
+    "sweets",
+    "cafe",
+    "plate",
+    "fork"
+  ],
+  "description_ja": "白磁の皿に載せた苺のショートケーキ。3段のスポンジの間に生クリームと苺を2層はさみ、絞りクリームの上にヘタ付きの苺を丸ごと一粒飾りました。皿の縁にはケーキフォークを添えています。",
+  "description_en": "Japanese strawberry shortcake on white porcelain: three sponge layers, two layers of whipped cream and sliced strawberries, piped rosettes, a whole strawberry with its calyx and a steel cake fork.",
+  "license": "CC0-1.0",
+  "triangles": 1984,
+  "lod1_triangles": 1614,
+  "collider_triangles": 72,
+  "dimensions_m": [
+    0.19,
+    0.19,
+    0.09546
+  ],
+  "texture_resolution": 2048,
+  "has_lod1": true,
+  "has_glass": false,
+  "has_emission": false,
+  "formats": [
+    "fbx",
+    "glb",
+    "collider",
+    "lod1",
+    "unitypackage"
+  ],
+  "pbr_maps": [
+    "albedo",
+    "ao",
+    "metallic",
+    "metallic_smoothness",
+    "normal",
+    "roughness"
+  ],
+  "script_path": "scripts/props/food/strawberry-shortcake-slice.py",
+  "hard_gate_pass": true,
+  "unity_verified": true,
+  "unity_version": "2022.3.22f1"
+}

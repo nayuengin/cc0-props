@@ -1,0 +1,59 @@
+{
+  "id": "traffic-cone-reflective",
+  "name_ja": "反射帯付き三角コーン（パイロン）",
+  "name_en": "Reflective Safety Traffic Cone",
+  "category": "vehicle-props",
+  "budget_tier": "small",
+  "tags": [
+    "三角コーン",
+    "パイロン",
+    "工事現場",
+    "道路",
+    "駐車場",
+    "安全用品",
+    "反射材",
+    "オレンジ",
+    "traffic cone",
+    "pylon",
+    "road work",
+    "parking",
+    "construction",
+    "safety",
+    "reflective",
+    "orange"
+  ],
+  "description_ja": "黒いゴム製の重り台座に、オレンジ色の中空コーンをはめ込んだ高さ70cmの三角コーンです。広がった裾は台座の縁の下に収まり、上部の開口には本物の肉厚があります。2本の白い反射帯は本体より1.5mm盛り上がったスリーブで、六角形のプリズム模様が光を受けて輝きます。",
+  "description_en": "A 70 cm safety cone: a hollow orange body whose flared foot is locked under the lip of a weighted black rubber base, with real wall thickness at the open top. Two white reflective collars stand 1.5 mm proud of the shell and catch the light on a honeycomb of prism cells.",
+  "license": "CC0-1.0",
+  "triangles": 1936,
+  "lod1_triangles": 1506,
+  "collider_triangles": 72,
+  "dimensions_m": [
+    0.36,
+    0.36,
+    0.7
+  ],
+  "texture_resolution": 2048,
+  "has_lod1": true,
+  "has_glass": false,
+  "has_emission": false,
+  "formats": [
+    "fbx",
+    "glb",
+    "collider",
+    "lod1",
+    "unitypackage"
+  ],
+  "pbr_maps": [
+    "albedo",
+    "ao",
+    "metallic",
+    "metallic_smoothness",
+    "normal",
+    "roughness"
+  ],
+  "script_path": "scripts/props/vehicle-props/traffic-cone-reflective.py",
+  "hard_gate_pass": true,
+  "unity_verified": true,
+  "unity_version": "2022.3.22f1"
+}

@@ -1,0 +1,208 @@
+{
+  "prop_id": "retro-crt-monitor",
+  "round": 2,
+  "reviewed_at": "2026-12-25T00:00:00Z",
+  "reviewer_model": "claude-opus-5-6 (effort:max, independent)",
+  "verdict": "PASS",
+  "blind_identification": "A beige 1990s CRT computer monitor with a deep bezel, a dark screen, two small knobs, a green power light, a round power button, side vents and a swivel foot. Object and era were clear at once. The task brief had already named the prop, so the test was not fully blind.",
+  "evidence_inspected": [
+    "01_hero_blind.png",
+    "02_multiview_sheet.png",
+    "03_clay_wire_sheet.png",
+    "04_closeup_joints.png",
+    "05_cross_section.png",
+    "06_export_reimport_compare.png",
+    "metrics.json"
+  ],
+  "parts_checked": [
+    {
+      "id": "P01",
+      "name": "crt_bezel",
+      "status": "PASS"
+    },
+    {
+      "id": "P02",
+      "name": "crt_housing",
+      "status": "PASS"
+    },
+    {
+      "id": "P03",
+      "name": "crt_vent_baffles",
+      "status": "PASS"
+    },
+    {
+      "id": "P04",
+      "name": "crt_swivel_base",
+      "status": "PASS"
+    },
+    {
+      "id": "P05",
+      "name": "crt_tilt_collar",
+      "status": "PASS"
+    },
+    {
+      "id": "P06",
+      "name": "crt_picture_tube",
+      "status": "PASS"
+    },
+    {
+      "id": "P07",
+      "name": "crt_faceplate_glass",
+      "status": "PASS"
+    },
+    {
+      "id": "P08",
+      "name": "crt_blank_badge",
+      "status": "PASS"
+    },
+    {
+      "id": "P09",
+      "name": "crt_dial_0 + crt_dial_1 with marks",
+      "status": "PASS"
+    },
+    {
+      "id": "P10",
+      "name": "crt_power_button",
+      "status": "PASS"
+    },
+    {
+      "id": "P11",
+      "name": "crt_power_led",
+      "status": "PASS"
+    },
+    {
+      "id": "P12",
+      "name": "crt_port_tray",
+      "status": "PASS"
+    },
+    {
+      "id": "P13",
+      "name": "crt_power_inlet + crt_power_pins",
+      "status": "PASS"
+    },
+    {
+      "id": "P14",
+      "name": "crt_vga_shell + crt_vga_insert",
+      "status": "PASS"
+    }
+  ],
+  "joints_checked": [
+    {
+      "id": "J01",
+      "pair": "crt_swivel_base <-> ground",
+      "intent": "grounding",
+      "status": "PASS",
+      "note": "The underside of the foot is at z = 0, with a clean contact line in Macro 2."
+    },
+    {
+      "id": "J02",
+      "pair": "crt_swivel_base <-> crt_tilt_collar",
+      "intent": "dome nested in collar",
+      "status": "PASS",
+      "note": "Both sections show the collar resting on the dome (dome top z 0.0606 m, collar z 0.039 to 0.060 m)."
+    },
+    {
+      "id": "J03",
+      "pair": "crt_tilt_collar <-> crt_housing",
+      "intent": "seated support",
+      "status": "PASS",
+      "note": "3 mm overlap (collar top z 0.060 m, housing underside z 0.057 m)."
+    },
+    {
+      "id": "J04",
+      "pair": "crt_bezel <-> crt_housing",
+      "intent": "lapped shell joint",
+      "status": "PASS",
+      "note": "The shells lap by 18.5 mm. The seam's colour differs between the right side and the rest (F01)."
+    },
+    {
+      "id": "J05",
+      "pair": "crt_faceplate_glass <-> crt_bezel",
+      "intent": "glass captured behind the opening",
+      "status": "PASS",
+      "note": "The glass edge is hidden behind the bezel lip on all sides. The glass shows clear reflections in the Front and Underside views, and a soft gradient in the hero view."
+    },
+    {
+      "id": "J06",
+      "pair": "crt_picture_tube <-> crt_faceplate_glass, crt_bezel",
+      "intent": "tube seated behind the glass",
+      "status": "PASS",
+      "note": "The left section shows a thin, even gap between the glass and the tube face, and the rim of the tube meets the bezel."
+    },
+    {
+      "id": "J07",
+      "pair": "crt_vent_baffles <-> crt_housing",
+      "intent": "internal light block",
+      "status": "PASS",
+      "note": "Both plates stand on the housing floor (plate bottom z 0.060 m, housing underside z 0.057 m). The slots read evenly dark in the Right and Left views."
+    },
+    {
+      "id": "J08",
+      "pair": "Dials, LED and power button <-> bezel chin",
+      "intent": "seated controls",
+      "status": "PASS",
+      "note": "All are set into the chin, and the button has a real clearance ring in Macro 1."
+    },
+    {
+      "id": "J09",
+      "pair": "crt_port_tray <-> crt_housing",
+      "intent": "recessed bay",
+      "status": "PASS",
+      "note": "The tray sits inside a real opening, 2.3 mm behind the rear face."
+    },
+    {
+      "id": "J10",
+      "pair": "Power inlet and VGA connector <-> crt_port_tray",
+      "intent": "panel-mounted sockets",
+      "status": "PASS",
+      "note": "Both are set into the back wall of the tray. The inlet cavity, pins and VGA holes are real geometry, and the VGA plate now stands out from the tray."
+    }
+  ],
+  "structural_review": {
+    "fastening": "PASS - The shell halves are lapped, and the controls, ports and new vent baffles are all seated.",
+    "load_path": "PASS - Both sections show an unbroken path from the housing to the collar, dome, foot and ground.",
+    "stability": "PASS - The centre of mass is 103.9 mm inside the edge of the foot, and the lowest point is at z = 0.",
+    "material_grain_direction": "N/A - No wood parts."
+  },
+  "severity_counts": {
+    "S0": 0,
+    "S1": 0,
+    "S2": 0,
+    "S3": 4
+  },
+  "findings": [
+    {
+      "id": "F01",
+      "severity": "S3",
+      "location": "Seam between crt_bezel and crt_housing, right side (+X): 01_hero_blind, 02_multiview_sheet Right view, 06_export_reimport_compare",
+      "observed": "A hard black line runs along the right seam from about z = 0.075 m to z = 0.355 m and stops about 35 mm below the top edge. The left side and the top show the same seam as a soft beige groove. In the clay panel the right seam is only a faint groove, so the black appears to come from the texture and not from an open gap.",
+      "impact": "At normal distance it passes for a case seam. Up close, the abrupt end and the mismatch with the left side look like a baking error.",
+      "fix_instruction": "Check the baked albedo and AO on the faces inside the right seam, give those UV islands more margin and re-bake. Confirm that the Right and Left views match."
+    },
+    {
+      "id": "F02",
+      "severity": "S3",
+      "location": "Screen opening and control recess: 04_closeup_joints Macro 1",
+      "observed": "The lower corner of the screen opening and the round end of the control recess are made of visible straight segments.",
+      "impact": "The moulded curves look slightly low-poly at macro distance. The hero view is not affected.",
+      "fix_instruction": "If triangles can be freed elsewhere, add segments to these corners. The prop is at 4,988 of 5,000 triangles."
+    },
+    {
+      "id": "F03",
+      "severity": "S3",
+      "location": "crt_housing: 02_multiview_sheet Back view, 04_closeup_joints Macro 4",
+      "observed": "The case is smooth and bare, with no moulded plastic grain, screw recesses or rating label. Round 1 noted the same.",
+      "impact": "The back looks plain next to the detailed front.",
+      "fix_instruction": "Add a fine plastic grain and screw recesses to the normal map, and a blank rating plate to the albedo."
+    },
+    {
+      "id": "F04",
+      "severity": "S3",
+      "location": "LOD1: 06_export_reimport_compare, metrics.json",
+      "observed": "LOD1 keeps 3,794 of 4,988 triangles (76.1%). Its shape, screen opening and controls match in the comparison view.",
+      "impact": "The distance model saves little rendering cost.",
+      "fix_instruction": "Aim for about half of the LOD0 count, starting with the VGA insert, the dials and the internal tube."
+    }
+  ],
+  "summary": "PASS: both round-1 S2 findings are resolved, because baffles now make the side slots evenly dark and the screen is free of grain, with clear reflections in the Front and Underside views. No S0, S1 or S2 defect was found, and of the four optional S3 points the one-sided black line in the case seam is the most worthwhile to fix."
+}

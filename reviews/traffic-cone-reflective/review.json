@@ -1,0 +1,128 @@
+{
+  "prop_id": "traffic-cone-reflective",
+  "round": 2,
+  "reviewed_at": "2026-12-25T00:00:00Z",
+  "reviewer_model": "claude-opus-5-6 (effort:max, independent)",
+  "verdict": "PASS",
+  "blind_identification": "An orange traffic safety cone with two light grey honeycomb reflective collars, an open top and a heavy black square base. Object and use were obvious, and the orange foot meets the base in a clean ring. The task brief had already named the prop, so the test was not fully blind.",
+  "evidence_inspected": [
+    "01_hero_blind.png",
+    "02_multiview_sheet.png",
+    "03_clay_wire_sheet.png",
+    "04_closeup_joints.png",
+    "05_cross_section.png",
+    "06_export_reimport_compare.png",
+    "metrics.json"
+  ],
+  "parts_checked": [
+    {
+      "id": "P01",
+      "name": "rubber_base",
+      "status": "PASS"
+    },
+    {
+      "id": "P02",
+      "name": "orange_cone",
+      "status": "PASS"
+    },
+    {
+      "id": "P03",
+      "name": "lower_band",
+      "status": "PASS"
+    },
+    {
+      "id": "P04",
+      "name": "upper_band",
+      "status": "PASS"
+    },
+    {
+      "id": "P05",
+      "name": "pad_fr + pad_fl + pad_br + pad_bl",
+      "status": "PASS"
+    }
+  ],
+  "joints_checked": [
+    {
+      "id": "J01",
+      "pair": "corner pads <-> ground",
+      "intent": "grounding",
+      "status": "PASS",
+      "note": "All four pads have their lowest point at z = 0.000 in metrics.json, and Macro 1 shows one pad meeting the floor."
+    },
+    {
+      "id": "J02",
+      "pair": "corner pads <-> rubber_base",
+      "intent": "embedded feet",
+      "status": "PASS",
+      "note": "The pads reach 3 mm into the base (pad top 0.007, base underside 0.004)."
+    },
+    {
+      "id": "J03",
+      "pair": "orange_cone foot <-> rubber_base lip",
+      "intent": "foot captured in a moulded seat",
+      "status": "PASS",
+      "note": "Round 1 F01 is resolved. The seam is a clean ring in the Top view, and the dark strip beside it has an even width in Macro 2. The foot radius is 150.5 mm and the visible seam is at about 144 mm, so about 6 mm of the foot runs under the lip."
+    },
+    {
+      "id": "J04",
+      "pair": "lower_band <-> orange_cone",
+      "intent": "raised collar seated on the shell",
+      "status": "PASS",
+      "note": "Round 1 F02 is resolved. The band edges are clean in the FBX, LOD1 and GLB re-imports."
+    },
+    {
+      "id": "J05",
+      "pair": "upper_band <-> orange_cone",
+      "intent": "raised collar seated on the shell",
+      "status": "PASS",
+      "note": "The collar stands slightly proud of the shell in Macro 4 with no visible gap, and it is clean in LOD1."
+    }
+  ],
+  "structural_review": {
+    "fastening": "PASS - The flared foot is captured under the base lip, and both collars sit on the shell without gaps.",
+    "load_path": "PASS - Load runs from the hollow shell through the foot and base into four corner pads, and the section shows real wall thickness.",
+    "stability": "PASS - The centre of mass is centred, with a 178 mm margin in metrics.json.",
+    "material_grain_direction": "N/A - No wood parts."
+  },
+  "severity_counts": {
+    "S0": 0,
+    "S1": 0,
+    "S2": 0,
+    "S3": 4
+  },
+  "findings": [
+    {
+      "id": "F01",
+      "severity": "S3",
+      "location": "Open top rim and foot edge: 04_closeup_joints Macro 2 and Macro 3",
+      "observed": "Straight segments are visible along the rim and the foot edge at close range.",
+      "impact": "Noticeable only at macro distance. Both edges look round in the hero and multiview images.",
+      "fix_instruction": "Optional: add radial segments. The prop is at 1,936 of 2,000 triangles, so they would have to come from elsewhere in the model."
+    },
+    {
+      "id": "F02",
+      "severity": "S3",
+      "location": "LOD1: 06_export_reimport_compare, metrics.json",
+      "observed": "LOD1 keeps 1,506 of 1,936 triangles (77.8%). The shape, top opening and bands are intact in the one angle shown. The underside of LOD1 is not shown.",
+      "impact": "The distance model saves little rendering cost.",
+      "fix_instruction": "Aim for about half of the LOD0 count, using one lower segment count for the cone, base and bands together so that the seams stay aligned."
+    },
+    {
+      "id": "F03",
+      "severity": "S3",
+      "location": "lower_band and upper_band pattern: 04_closeup_joints Macro 4",
+      "observed": "The honeycomb cells are about 11 mm wide, estimated from the 67 mm band radius in metrics.json, and the bright glints have ragged edges.",
+      "impact": "Real prismatic sheeting has cells only a few millimetres wide, so the pattern looks oversized up close. It still reads clearly as reflective material, which resolves round 1 F03.",
+      "fix_instruction": "Optional: halve the cell size if the texture resolution can hold it."
+    },
+    {
+      "id": "F04",
+      "severity": "S3",
+      "location": "orange_cone and rubber_base surfaces: 04_closeup_joints Macro 1 to Macro 3",
+      "observed": "The orange shell and the rubber base are clean and uniform, with no mould line, grain or scuffs.",
+      "impact": "Acceptable for a new cone, but plain at close range.",
+      "fix_instruction": "Optional: add light scuffs where cones really wear, at the base corners and along the stacking contact line."
+    }
+  ],
+  "summary": "All three blocking findings from round 1 are resolved: the foot meets the base in a clean ring, the LOD1 bands are intact, and the collars now show a prismatic honeycomb that catches the light. No S0, S1 or S2 defect was found, and the four remaining S3 items are optional polish."
+}

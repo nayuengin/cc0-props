@@ -1,0 +1,415 @@
+{
+  "prop_id": "pour-over-kettle-copper",
+  "budget_tier": "medium",
+  "budget_range_tris": [
+    400,
+    5000
+  ],
+  "triangles": 4992,
+  "polygons": 3032,
+  "vertices": 2508,
+  "invalid_vertices": 0,
+  "degenerate_faces": 0,
+  "zero_length_edges": 0,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "loose_vertices": 0,
+  "missing_material_faces": 0,
+  "uv_layers_min": 2,
+  "bbox_min_m": [
+    -0.13508,
+    -0.07249,
+    0.0
+  ],
+  "bbox_max_m": [
+    0.13508,
+    0.07249,
+    0.16375
+  ],
+  "dimensions_m": [
+    0.27017,
+    0.14497,
+    0.16375
+  ],
+  "center_of_mass_m": [
+    0.00134,
+    -1e-05,
+    0.06237
+  ],
+  "stability_margin_m": 0.0691,
+  "wall_mounted": false,
+  "grounded_ok": true,
+  "centered_ok": true,
+  "stable_ok": true,
+  "within_budget": true,
+  "hard_gate_pass": true,
+  "hard_gate_errors": [],
+  "parts": [
+    {
+      "name": "KettleBody",
+      "triangles": 912,
+      "vertices": 456,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_pour-over-kettle-copper"
+      ],
+      "bbox_min_m": [
+        -0.0733,
+        -0.0725,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.0717,
+        0.0725,
+        0.124
+      ]
+    },
+    {
+      "name": "KettleLid",
+      "triangles": 848,
+      "vertices": 420,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_pour-over-kettle-copper"
+      ],
+      "bbox_min_m": [
+        -0.0495,
+        -0.0487,
+        0.117
+      ],
+      "bbox_max_m": [
+        0.0479,
+        0.0487,
+        0.1345
+      ]
+    },
+    {
+      "name": "KettleKnob",
+      "triangles": 508,
+      "vertices": 256,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_pour-over-kettle-copper"
+      ],
+      "bbox_min_m": [
+        -0.0142,
+        -0.0134,
+        0.133
+      ],
+      "bbox_max_m": [
+        0.0126,
+        0.0134,
+        0.1637
+      ]
+    },
+    {
+      "name": "KettleKnobScrew",
+      "triangles": 44,
+      "vertices": 24,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_pour-over-kettle-copper"
+      ],
+      "bbox_min_m": [
+        -0.0054,
+        -0.004,
+        0.1303
+      ],
+      "bbox_max_m": [
+        0.0038,
+        0.004,
+        0.147
+      ]
+    },
+    {
+      "name": "KettleSpout",
+      "triangles": 936,
+      "vertices": 468,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_pour-over-kettle-copper"
+      ],
+      "bbox_min_m": [
+        -0.1351,
+        -0.0158,
+        0.0182
+      ],
+      "bbox_max_m": [
+        -0.0614,
+        0.0158,
+        0.135
+      ]
+    },
+    {
+      "name": "KettleHandle",
+      "triangles": 604,
+      "vertices": 304,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_pour-over-kettle-copper"
+      ],
+      "bbox_min_m": [
+        0.0567,
+        -0.0095,
+        0.0228
+      ],
+      "bbox_max_m": [
+        0.1342,
+        0.0095,
+        0.1122
+      ]
+    },
+    {
+      "name": "KettleGrip",
+      "triangles": 356,
+      "vertices": 180,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_pour-over-kettle-copper"
+      ],
+      "bbox_min_m": [
+        0.1132,
+        -0.0112,
+        0.0413
+      ],
+      "bbox_max_m": [
+        0.1351,
+        0.0112,
+        0.0843
+      ]
+    },
+    {
+      "name": "KettleUpperBoss",
+      "triangles": 276,
+      "vertices": 140,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_pour-over-kettle-copper"
+      ],
+      "bbox_min_m": [
+        0.0508,
+        -0.0125,
+        0.0861
+      ],
+      "bbox_max_m": [
+        0.0687,
+        0.0125,
+        0.106
+      ]
+    },
+    {
+      "name": "KettleUpperBossRivet",
+      "triangles": 116,
+      "vertices": 60,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_pour-over-kettle-copper"
+      ],
+      "bbox_min_m": [
+        0.0585,
+        -0.0111,
+        0.0945
+      ],
+      "bbox_max_m": [
+        0.0647,
+        0.0111,
+        0.1007
+      ]
+    },
+    {
+      "name": "KettleLowerBoss",
+      "triangles": 276,
+      "vertices": 140,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_pour-over-kettle-copper"
+      ],
+      "bbox_min_m": [
+        0.0645,
+        -0.0125,
+        0.0225
+      ],
+      "bbox_max_m": [
+        0.0814,
+        0.0125,
+        0.0435
+      ]
+    },
+    {
+      "name": "KettleLowerBossRivet",
+      "triangles": 116,
+      "vertices": 60,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_pour-over-kettle-copper"
+      ],
+      "bbox_min_m": [
+        0.0715,
+        -0.0111,
+        0.0287
+      ],
+      "bbox_max_m": [
+        0.0777,
+        0.0111,
+        0.0349
+      ]
+    }
+  ],
+  "built_at_utc": "2026-12-24T20:20:30.786118+00:00",
+  "blender_version": "4.5.13 LTS",
+  "texture_resolution": 2048,
+  "has_lod1": true,
+  "lod1_triangles": 3614,
+  "collider_triangles": 72,
+  "collider_mode": "convex",
+  "has_glass": false,
+  "has_emission": false,
+  "files": {
+    "fbx": {
+      "name": "pour-over-kettle-copper.fbx",
+      "bytes": 493484,
+      "sha256": "e120195e891c7bae566e355d87dedcf71752b33a6b98e2a3fb89d6e34fa2d4e5"
+    },
+    "glb": {
+      "name": "pour-over-kettle-copper.glb",
+      "bytes": 6988392,
+      "sha256": "c40e2857e985a8d8590f4065cc00a3962b6f68445a42fc82ba9f6e1c8784c9dd"
+    },
+    "collider": {
+      "name": "pour-over-kettle-copper_collider.fbx",
+      "bytes": 13244,
+      "sha256": "e69f1d80cf65cb84fcf3f0dfceab066a579bb9b28fdd38977c055cb67d1d0071"
+    },
+    "lod1": {
+      "name": "pour-over-kettle-copper_lod1.fbx",
+      "bytes": 403292,
+      "sha256": "6e0e41e913bedf4e7ecf1ddcfe1b4e681d314c90819cc4acac9bbf956b8cd971"
+    }
+  },
+  "textures": {
+    "albedo": {
+      "name": "albedo.png",
+      "bytes": 1981971
+    },
+    "roughness": {
+      "name": "roughness.png",
+      "bytes": 1099450
+    },
+    "metallic": {
+      "name": "metallic.png",
+      "bytes": 115171
+    },
+    "normal": {
+      "name": "normal.png",
+      "bytes": 1570990
+    },
+    "ao": {
+      "name": "ao.png",
+      "bytes": 771324
+    },
+    "metallic_smoothness": {
+      "name": "metallic_smoothness.png",
+      "bytes": 1755640
+    }
+  },
+  "reimport": {
+    "fbx": {
+      "ok": true,
+      "file": "pour-over-kettle-copper.fbx",
+      "file_bytes": 493484,
+      "mesh_objects": 1,
+      "vertices": 2508,
+      "triangles": 4992,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_pour-over-kettle-copper"
+      ],
+      "bbox_min_m": [
+        -0.13508,
+        -0.07249,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.13508,
+        0.07249,
+        0.16375
+      ],
+      "dimensions_m": [
+        0.27017,
+        0.14497,
+        0.16375
+      ]
+    },
+    "lod1": {
+      "ok": true,
+      "file": "pour-over-kettle-copper_lod1.fbx",
+      "file_bytes": 403292,
+      "mesh_objects": 1,
+      "vertices": 1819,
+      "triangles": 3614,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_pour-over-kettle-copper"
+      ],
+      "bbox_min_m": [
+        -0.13515,
+        -0.07241,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.13508,
+        0.07241,
+        0.16378
+      ],
+      "dimensions_m": [
+        0.27023,
+        0.14482,
+        0.16378
+      ]
+    },
+    "glb": {
+      "ok": true,
+      "file": "pour-over-kettle-copper.glb",
+      "file_bytes": 6988392,
+      "mesh_objects": 1,
+      "vertices": 4597,
+      "triangles": 4992,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_pour-over-kettle-copper"
+      ],
+      "bbox_min_m": [
+        -0.13508,
+        -0.07249,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.13508,
+        0.07249,
+        0.16375
+      ],
+      "dimensions_m": [
+        0.27017,
+        0.14497,
+        0.16375
+      ]
+    }
+  }
+}

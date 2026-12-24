@@ -1,0 +1,59 @@
+{
+  "id": "pour-over-kettle-copper",
+  "name_ja": "銅製ドリップケトル",
+  "name_en": "Brushed Copper Pour-Over Kettle",
+  "category": "kitchen",
+  "budget_tier": "medium",
+  "tags": [
+    "ケトル",
+    "ドリップポット",
+    "銅製",
+    "真鍮",
+    "ウォールナット",
+    "コーヒー",
+    "キッチン",
+    "カフェ",
+    "kettle",
+    "gooseneck",
+    "pour over",
+    "copper",
+    "brass",
+    "walnut",
+    "coffee",
+    "kitchen"
+  ],
+  "description_ja": "ヘラ絞りの銅に、胴を巡る細かなヘアラインを施したハンドドリップ用ケトル。底のまわりには、使い込んだ銅らしい飴色の焼けがほのかに浮かびます。蓋のつまみは艶を抑えた濃色ウォールナットの挽き物。黒い樹脂のハンドルにはウォールナットの握りをかぶせ、両端を真鍮の口金で留めています。",
+  "description_en": "A spun-copper gooseneck kettle for pour-over coffee, brushed on the lathe to a fine horizontal grain. A soft amber patina gathers around the base, the lid carries a flared finial turned from matte dark walnut, and the dark polymer handle wears a satin walnut grip held between brass ferrules.",
+  "license": "CC0-1.0",
+  "triangles": 4992,
+  "lod1_triangles": 3614,
+  "collider_triangles": 72,
+  "dimensions_m": [
+    0.27017,
+    0.14497,
+    0.16375
+  ],
+  "texture_resolution": 2048,
+  "has_lod1": true,
+  "has_glass": false,
+  "has_emission": false,
+  "formats": [
+    "fbx",
+    "glb",
+    "collider",
+    "lod1",
+    "unitypackage"
+  ],
+  "pbr_maps": [
+    "albedo",
+    "ao",
+    "metallic",
+    "metallic_smoothness",
+    "normal",
+    "roughness"
+  ],
+  "script_path": "scripts/props/kitchen/pour-over-kettle-copper.py",
+  "hard_gate_pass": true,
+  "unity_verified": true,
+  "unity_version": "2022.3.22f1"
+}

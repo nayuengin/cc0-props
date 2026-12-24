@@ -1,0 +1,193 @@
+{
+  "prop_id": "stone-toro-lantern",
+  "round": 2,
+  "reviewed_at": "2026-12-25T00:00:00Z",
+  "reviewer_model": "claude-opus-5-6 (effort:max, independent)",
+  "verdict": "PASS",
+  "blind_identification": "A tall hexagonal Japanese stone lantern in speckled grey granite: stepped base, round banded post, wide platform, firebox with an arched window and a crescent moon, curved roof with curled corners, and an onion-shaped jewel on top. Its purpose as a garden or shrine light was clear at once.",
+  "evidence_inspected": [
+    "01_hero_blind.png",
+    "02_multiview_sheet.png",
+    "03_clay_wire_sheet.png",
+    "04_closeup_joints.png",
+    "05_cross_section.png",
+    "06_export_reimport_compare.png",
+    "metrics.json"
+  ],
+  "parts_checked": [
+    {
+      "id": "P01",
+      "name": "toro_kiso_base with recessed panels",
+      "status": "PASS"
+    },
+    {
+      "id": "P02",
+      "name": "toro_kiso_lotus",
+      "status": "PASS"
+    },
+    {
+      "id": "P03",
+      "name": "toro_sao_shaft with bands",
+      "status": "PASS"
+    },
+    {
+      "id": "P04",
+      "name": "toro_chudai_lotus",
+      "status": "PASS"
+    },
+    {
+      "id": "P05",
+      "name": "toro_chudai_slab",
+      "status": "PASS"
+    },
+    {
+      "id": "P06",
+      "name": "toro_hibukuro_firebox with arch, sun and moon openings",
+      "status": "PASS"
+    },
+    {
+      "id": "P07",
+      "name": "toro_candle_dish, toro_candle and toro_candle_flame",
+      "status": "PASS"
+    },
+    {
+      "id": "P08",
+      "name": "toro_kasa_roof with warabite corner scrolls",
+      "status": "PASS"
+    },
+    {
+      "id": "P09",
+      "name": "toro_hoju_jewel",
+      "status": "PASS"
+    },
+    {
+      "id": "P10",
+      "name": "Granite material (all stone parts)",
+      "status": "PASS"
+    },
+    {
+      "id": "P11",
+      "name": "LOD1 re-import",
+      "status": "PASS"
+    }
+  ],
+  "joints_checked": [
+    {
+      "id": "J01",
+      "pair": "toro_kiso_base <-> ground",
+      "intent": "grounding",
+      "status": "PASS",
+      "note": "Flat hexagonal underside at z = 0, with a clean contact line in Macro 1."
+    },
+    {
+      "id": "J02",
+      "pair": "toro_kiso_lotus <-> toro_kiso_base",
+      "intent": "stacked seat",
+      "status": "PASS",
+      "note": "9 mm overlap."
+    },
+    {
+      "id": "J03",
+      "pair": "toro_sao_shaft <-> toro_kiso_lotus",
+      "intent": "tenon",
+      "status": "PASS",
+      "note": "13 mm overlap."
+    },
+    {
+      "id": "J04",
+      "pair": "toro_sao_shaft <-> toro_chudai_lotus",
+      "intent": "tenon",
+      "status": "PASS",
+      "note": "11 mm overlap."
+    },
+    {
+      "id": "J05",
+      "pair": "toro_chudai_lotus <-> toro_chudai_slab",
+      "intent": "stacked seat",
+      "status": "PASS",
+      "note": "12 mm overlap, with no gap in Macro 2."
+    },
+    {
+      "id": "J06",
+      "pair": "toro_hibukuro_firebox <-> toro_chudai_slab",
+      "intent": "stacked seat",
+      "status": "PASS",
+      "note": "8 mm overlap. The section shows a hollow firebox with real wall thickness."
+    },
+    {
+      "id": "J07",
+      "pair": "toro_kasa_roof <-> toro_hibukuro_firebox",
+      "intent": "stacked seat",
+      "status": "PASS",
+      "note": "8 mm overlap."
+    },
+    {
+      "id": "J08",
+      "pair": "toro_hoju_jewel <-> toro_kasa_roof",
+      "intent": "tenon",
+      "status": "PASS",
+      "note": "20 mm overlap."
+    },
+    {
+      "id": "J09",
+      "pair": "Warabite scrolls <-> roof corners",
+      "intent": "carved in one piece",
+      "status": "PASS",
+      "note": "The scrolls are now part of the roof mesh, with tapered roots, spiral tips and no exposed cut ends. This fixes round 1 F02."
+    },
+    {
+      "id": "J10",
+      "pair": "toro_candle_dish and toro_candle <-> firebox floor",
+      "intent": "resting",
+      "status": "PASS",
+      "note": "The dish seats 7 mm into the platform top, the candle 7 mm into the dish, and the flame 4 mm into the candle."
+    }
+  ],
+  "structural_review": {
+    "fastening": "PASS - Every stone course is seated 8 to 20 mm into the next, and the scrolls are part of the roof.",
+    "load_path": "PASS - Jewel -> roof -> firebox walls -> platform -> shaft -> lotus -> base is continuous in both sections.",
+    "stability": "PASS - The centre of mass is centred at z = 0.605 m, with a 227 mm stability margin.",
+    "material_grain_direction": "N/A - Carved stone."
+  },
+  "severity_counts": {
+    "S0": 0,
+    "S1": 0,
+    "S2": 0,
+    "S3": 4
+  },
+  "findings": [
+    {
+      "id": "F01",
+      "severity": "S3",
+      "location": "Side faces of toro_kiso_base and the lotus petals (01, 02, 04 Macros 1 and 2)",
+      "observed": "The recessed base panels named in the metadata can barely be seen. Macro 1 shows only a few faint lines that look like scratches. The strong speckle also hides much of the petal relief that is clear in the clay view.",
+      "impact": "Some carved detail is lost, but recognition, structure and silhouette are unaffected.",
+      "fix_instruction": "Optional: darken the recess edges, make the panels slightly deeper, and use smaller or lower-contrast speckle."
+    },
+    {
+      "id": "F02",
+      "severity": "S3",
+      "location": "Granite texture on the slab edge and petals (04 Macro 2), firebox (04 Macro 3) and roof near the scrolls (04 Macro 4)",
+      "observed": "The grains stretch into streaks on sloping and bevelled faces, and their edges look stair-stepped on the firebox. The UV checker shows no severe stretch.",
+      "impact": "The stone still reads clearly as granite, but the texture is noticeable at very close range.",
+      "fix_instruction": "Optional: use the same speckle scale in every direction, and give the firebox and roof more texture space."
+    },
+    {
+      "id": "F03",
+      "severity": "S3",
+      "location": "toro_candle and toro_candle_flame (02 Front and Back, 04 Macro 3)",
+      "observed": "The candle body looks as bright as the flame and shows no shading, so the two merge into one flat cream shape.",
+      "impact": "The candle looks simplified when viewed through the arch.",
+      "fix_instruction": "Optional: limit the glow to the flame and the top few millimetres of wax."
+    },
+    {
+      "id": "F04",
+      "severity": "S3",
+      "location": "Outline of toro_chudai_lotus and the shaft band (04 Macro 2), roof eave (04 Macro 4)",
+      "observed": "The curves are made of a few straight segments with visible corners at close range.",
+      "impact": "Slightly low-poly up close; the wide views look smooth.",
+      "fix_instruction": "Optional: add a few profile points there and take the triangles from toro_hoju_jewel, which uses 958."
+    }
+  ],
+  "summary": "Both round 1 S2 findings are fixed: the surface now reads as speckled granite, and the corner scrolls grow out of the roof mesh with tapered roots and no exposed ends. Structure, real openings, normals and LOD1 are sound, and the four remaining notes are optional polish."
+}

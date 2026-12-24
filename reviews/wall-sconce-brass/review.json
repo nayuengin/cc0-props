@@ -1,0 +1,161 @@
+{
+  "prop_id": "wall-sconce-brass",
+  "round": 2,
+  "reviewed_at": "2026-12-25T00:00:00Z",
+  "reviewer_model": "claude-opus-5-6 (effort:max, independent)",
+  "verdict": "PASS",
+  "blind_identification": "A brass wall light with a round backplate and stepped hub, a gooseneck arm, a domed shade holder with a knurled ring and thumbscrews, and a ribbed, softly glowing milk-glass globe. Object and use are clear at first glance.",
+  "evidence_inspected": [
+    "01_hero_blind.png",
+    "02_multiview_sheet.png",
+    "03_clay_wire_sheet.png",
+    "04_closeup_joints.png",
+    "05_cross_section.png",
+    "06_export_reimport_compare.png",
+    "metrics.json"
+  ],
+  "parts_checked": [
+    {
+      "id": "P01",
+      "name": "backplate and backplate_boss",
+      "status": "PASS"
+    },
+    {
+      "id": "P02",
+      "name": "mounting_screw_left and mounting_screw_right",
+      "status": "PASS"
+    },
+    {
+      "id": "P03",
+      "name": "hub_collar",
+      "status": "PASS"
+    },
+    {
+      "id": "P04",
+      "name": "gooseneck_arm",
+      "status": "PASS"
+    },
+    {
+      "id": "P05",
+      "name": "gallery_cup, gallery_ferrule and knurled ring",
+      "status": "PASS"
+    },
+    {
+      "id": "P06",
+      "name": "milk_glass_globe",
+      "status": "PASS"
+    },
+    {
+      "id": "P07",
+      "name": "lampholder and bulb",
+      "status": "PASS"
+    },
+    {
+      "id": "P08",
+      "name": "thumbscrew_0 to thumbscrew_2",
+      "status": "PASS"
+    },
+    {
+      "id": "P09",
+      "name": "FBX, LOD1 and GLB exports",
+      "status": "PASS"
+    }
+  ],
+  "joints_checked": [
+    {
+      "id": "J01",
+      "pair": "backplate <-> wall",
+      "intent": "flush mounting",
+      "status": "PASS",
+      "note": "The rear face is flat and is the rearmost point of the prop (y = 109.8 mm)."
+    },
+    {
+      "id": "J02",
+      "pair": "mounting screws <-> backplate",
+      "intent": "fastener",
+      "status": "PASS",
+      "note": "The heads face the installer and the shanks run into the plate. The slots are now straight and cleanly cut (Macro 3)."
+    },
+    {
+      "id": "J03",
+      "pair": "hub_collar <-> backplate_boss <-> backplate",
+      "intent": "boss",
+      "status": "PASS",
+      "note": "The hub overlaps the boss by 2.0 mm, and the boss overlaps the plate by 3.2 mm. Macros 3 and 4 show no gap."
+    },
+    {
+      "id": "J04",
+      "pair": "gooseneck_arm <-> hub_collar",
+      "intent": "socket",
+      "status": "PASS",
+      "note": "Wall end traced: the arm runs 15.2 mm into the hub."
+    },
+    {
+      "id": "J05",
+      "pair": "gooseneck_arm <-> gallery_ferrule <-> gallery_cup",
+      "intent": "socket",
+      "status": "PASS",
+      "note": "Lamp end traced: the arm passes right through the ferrule and ends 5.2 mm below the top of the gallery cup."
+    },
+    {
+      "id": "J06",
+      "pair": "milk_glass_globe neck <-> gallery_cup",
+      "intent": "seating",
+      "status": "PASS",
+      "note": "The top of the globe is 19.2 mm above the lower edge of the holder."
+    },
+    {
+      "id": "J07",
+      "pair": "thumbscrews <-> globe neck",
+      "intent": "clamp",
+      "status": "PASS",
+      "note": "The screw tips reach 28.8 mm from the globe axis, and the section shows one meeting the glass neck."
+    },
+    {
+      "id": "J08",
+      "pair": "bulb <-> lampholder <-> gallery_cup",
+      "intent": "socket",
+      "status": "PASS",
+      "note": "The bulb sits 6.0 mm inside the lampholder, which meets the gallery dome in the section."
+    }
+  ],
+  "structural_review": {
+    "fastening": "PASS - Two slotted wall screws and three thumbscrews are present, correctly oriented and seated.",
+    "load_path": "PASS - The path from globe to thumbscrews, gallery, ferrule, arm, hub, boss and backplate is continuous.",
+    "stability": "PASS - Wall-mounted, so the negative free-standing margin (-14.8 mm) is expected.",
+    "material_grain_direction": "N/A - No wood or other directional material."
+  },
+  "severity_counts": {
+    "S0": 0,
+    "S1": 0,
+    "S2": 0,
+    "S3": 3
+  },
+  "findings": [
+    {
+      "id": "F01",
+      "severity": "S3",
+      "location": "hub_collar and thumbscrews: 04_closeup_joints.png Macros 2 and 3",
+      "observed": "At macro range, the round edges of the hub show straight segments, and the thumbscrew heads look slightly crumpled.",
+      "impact": "Both read as clean turned parts in the hero and side views, so this matters only at very close range.",
+      "fix_instruction": "Optional: give the hub about 28 segments and mark the edges of the thumbscrew heads sharp. Only 10 triangles are free, so take the extra from the hidden inner wall of the globe."
+    },
+    {
+      "id": "F02",
+      "severity": "S3",
+      "location": "milk_glass_globe: UV checker panel in 03_clay_wire_sheet.png",
+      "observed": "The checks still break into narrow vertical slivers on the left side of the globe.",
+      "impact": "No seam is visible in any render, but anyone who repaints the globe will have to work across many small islands.",
+      "fix_instruction": "Optional: unwrap the globe as one strip with a single seam on the wall side."
+    },
+    {
+      "id": "F03",
+      "severity": "S3",
+      "location": "Globe interior and gooseneck arm: 05_cross_section.png",
+      "observed": "The inner wall of the globe is still a coarser polygon than the outer wall. The arm is a solid bar with no channel for wiring.",
+      "impact": "Both are hidden in use because the globe is opaque and the arm is closed at both ends.",
+      "fix_instruction": "Optional: no change is needed for release."
+    }
+  ],
+  "summary": "All three round 1 S2 defects are fixed: the globe shows clear ribs, highlights and a soft glow gradient, LOD1 matches the full model without damaged brass, and the knurled ring has fine, even teeth with no burnt patch at the thumbscrew. No S0, S1 or S2 issue was found in any of the six evidence images, and the three S3 notes are optional."
+}

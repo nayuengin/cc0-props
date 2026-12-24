@@ -1,0 +1,192 @@
+{
+  "prop_id": "wooden-bar-stool-espresso",
+  "round": 3,
+  "reviewed_at": "2026-12-25T00:00:00Z",
+  "reviewer_model": "claude-opus-5-6 (effort:max, independent)",
+  "verdict": "PASS",
+  "blind_identification": "Recorded before opening meta.json: a tall backless bar stool in dark espresso-stained wood with a round seat, four splayed turned legs with a bead near the top, and a brass foot ring held by a brass bracket on each leg. Purpose: seating at a bar or high counter. Recognized immediately, although the review brief had already named the prop.",
+  "evidence_inspected": [
+    "01_hero_blind.png",
+    "02_multiview_sheet.png",
+    "03_clay_wire_sheet.png",
+    "04_closeup_joints.png",
+    "05_cross_section.png",
+    "06_export_reimport_compare.png",
+    "metrics.json"
+  ],
+  "parts_checked": [
+    {
+      "id": "P01",
+      "name": "seat (dished round top)",
+      "status": "PASS"
+    },
+    {
+      "id": "P02",
+      "name": "ring_collar (annular collar under the seat)",
+      "status": "PASS"
+    },
+    {
+      "id": "P03",
+      "name": "foot_ring (closed loop)",
+      "status": "PASS"
+    },
+    {
+      "id": "P04",
+      "name": "leg_0 to leg_3 (turned, with bead)",
+      "status": "PASS"
+    },
+    {
+      "id": "P05",
+      "name": "glide_0 to glide_3",
+      "status": "PASS"
+    },
+    {
+      "id": "P06",
+      "name": "bracket_0 to bracket_3 (rims now chamfered and rounder, prior F01 resolved)",
+      "status": "PASS"
+    },
+    {
+      "id": "P07",
+      "name": "rivets, 2 per bracket",
+      "status": "PASS"
+    },
+    {
+      "id": "P08",
+      "name": "seat_screw_0 to seat_screw_3",
+      "status": "PASS"
+    },
+    {
+      "id": "P09",
+      "name": "FBX, GLB and LOD1 re-imports (same shape, scale and materials; LOD1 keeps the ring and all four brackets)",
+      "status": "PASS"
+    }
+  ],
+  "joints_checked": [
+    {
+      "id": "J01",
+      "pair": "seat <-> ring_collar",
+      "intent": "face contact",
+      "status": "PASS",
+      "note": "Seat bottom z 0.7108 and collar top z 0.7118 overlap by 1.0 mm. The section shows continuous solid contact."
+    },
+    {
+      "id": "J02",
+      "pair": "seat_screw_0-3 <-> ring_collar + seat",
+      "intent": "fastener",
+      "status": "PASS",
+      "note": "Screws span z 0.6795 to 0.7262 and reach 15.4 mm into the seat. A head is visible on the collar underside in Macro 3."
+    },
+    {
+      "id": "J03",
+      "pair": "leg_0-3 <-> ring_collar",
+      "intent": "mortise",
+      "status": "PASS",
+      "note": "Leg tops at z 0.7074 sit up to 32.0 mm inside the collar (z 0.6754 to 0.7118) and stop 3.4 mm below the seat. The section shows solid wood around the tenon with no gap."
+    },
+    {
+      "id": "J04",
+      "pair": "bracket band <-> leg",
+      "intent": "wrap-around band",
+      "status": "PASS",
+      "note": "The band closes fully around the leg in Macro 1 and 2 with no visible gap. Each bracket is a closed mesh of 256 vertices and 516 triangles, which fits a single body with two real through holes (band and knuckle)."
+    },
+    {
+      "id": "J05",
+      "pair": "rivets <-> bracket band",
+      "intent": "fastener",
+      "status": "PASS",
+      "note": "Each dome is 3.1 mm deep overall and sits in the band wall with no gap in Macro 1 and 2. The rebuilt band did not leave any rivet floating."
+    },
+    {
+      "id": "J06",
+      "pair": "foot_ring <-> bracket knuckles",
+      "intent": "captured in bore",
+      "status": "PASS",
+      "note": "The ring is one closed loop through four bored knuckles, so it has no loose ends and cannot come out. A thin clearance line is still visible at the knuckle mouth (F04)."
+    },
+    {
+      "id": "J07",
+      "pair": "bracket knuckle <-> bracket band",
+      "intent": "solid bridge",
+      "status": "PASS",
+      "note": "Macro 2 shows a solid neck joining knuckle and band with no gap."
+    },
+    {
+      "id": "J08",
+      "pair": "glide_0-3 <-> leg_0-3",
+      "intent": "seated pad",
+      "status": "PASS",
+      "note": "Glide top z 0.0062 and leg bottom z 0.0040 give 2.2 mm of seating."
+    },
+    {
+      "id": "J09",
+      "pair": "glide_0-3 <-> floor",
+      "intent": "grounding",
+      "status": "PASS",
+      "note": "All four glides have min z 0.0, and Macro 4 shows a contact shadow under the foot."
+    }
+  ],
+  "structural_review": {
+    "fastening": "PASS - Legs are blind-tenoned up to 32.0 mm into the collar, four screws tie the collar to the seat, and each bracket is a closed band around its leg. The rivets are modelled as seated heads only.",
+    "load_path": "PASS - Sitting load goes from the seat to the collar, then through the tenons and legs to the glides. Foot load goes from the ring to the knuckles, bridges, bands and legs.",
+    "stability": "PASS - Center of mass is centered at height 0.525 m, and the glides reach about 0.198 m out on each side, which gives a tipping angle of about 21 degrees.",
+    "material_grain_direction": "PASS - Leg grain runs lengthwise and seat grain runs in one direction across the top."
+  },
+  "severity_counts": {
+    "S0": 0,
+    "S1": 0,
+    "S2": 0,
+    "S3": 6
+  },
+  "findings": [
+    {
+      "id": "F02",
+      "severity": "S3",
+      "location": "Macro 1: rivets; meta.json descriptions",
+      "observed": "Carried over from round 2. The rivet domes are almost the same color as the band, but the Japanese and English descriptions both say they are darker.",
+      "impact": "The published text does not match the model, and the rivets get lost against the band.",
+      "fix_instruction": "Give the rivets a clearly darker bronze albedo, or remove that wording from both descriptions."
+    },
+    {
+      "id": "F03",
+      "severity": "S3",
+      "location": "Macro 1-2: foot ring and brackets",
+      "observed": "Carried over from round 2. The brass shows mottled, slightly lumpy noise with no directional brush lines, although both descriptions call it brushed.",
+      "impact": "It still reads clearly as brass, but closer to a cast or hammered finish than to the stated one.",
+      "fix_instruction": "Reduce the low-frequency bump and add fine streaks to roughness and normal, running along the ring and around the bands. Otherwise correct the text."
+    },
+    {
+      "id": "F04",
+      "severity": "S3",
+      "location": "Macro 2: foot ring at the open end of the knuckle",
+      "observed": "Carried over from round 2. A thin dark clearance line is visible between the tube and the bore on the outer side of the arc, which fits a straight bore around a curved tube. No set screw, pin or braze fixes the ring.",
+      "impact": "The closed knuckles hold the ring, so this is not a structural failure, but a real ring built this way could turn and rattle.",
+      "fix_instruction": "Sweep the bore along the arc of the ring and close the clearance to about 0.2 mm."
+    },
+    {
+      "id": "F05",
+      "severity": "S3",
+      "location": "05_cross_section.png, right panel",
+      "observed": "Carried over from round 2. The cut face fills the whole inside of the foot ring with overlapping polygons, and each leg with its band is one solid circle. The hero and underside views show the ring is open, so this is a capping error in the evidence, not asset geometry.",
+      "impact": "Band wall thickness cannot be measured from the section. The band and its fit were judged from Macro 1 and 2 and from the mesh counts in metrics.json instead.",
+      "fix_instruction": "Cap nested loops as rings (outer minus inner), or cut vertically through one knuckle, and re-render the panel."
+    },
+    {
+      "id": "F06",
+      "severity": "S3",
+      "location": "Top view: seat; Macro 3-4: grain edges",
+      "observed": "Carried over from round 2. The seat top carries evenly spaced wavy stripes across its full width. Up close the dark bands have stepped edges and no fine pores are visible, although both descriptions mention open pores.",
+      "impact": "It reads as wood, but looks procedural on the surface users see most.",
+      "fix_instruction": "Vary the ring spacing, add a cathedral area near the seat center and fine pore streaks, and soften the stepped band edges."
+    },
+    {
+      "id": "F07",
+      "severity": "S3",
+      "location": "Macro 3: lower outer edge of ring_collar; Macro 1-2: lower band edge, knuckle rims and rivet domes",
+      "observed": "New entry, but not a regression: the collar edge looks the same in the round 2 macro. Slight corners can be found on the collar edge where it curves away at lower right, and fainter ones on the bracket rims and rivet domes.",
+      "impact": "They show only at macro distance. The seat, collar, ring and brackets all read as round in the hero, multi-view, clay and re-import sheets, so this does not reach the S2 rule for prominent silhouettes.",
+      "fix_instruction": "Optional. Add radial segments to the collar only if the triangles come from hidden surfaces, because the model already uses 7988 of 8000. Do not take them from the foot ring or brackets."
+    }
+  ],
+  "summary": "PASS: the brackets were rebuilt with more geometry (256 vertices and 516 triangles each, up from 220 and 444) and chamfered rims, and they now read as round in Macro 1 and 2, which resolves prior F01, the only blocking finding. Structure, grounding, normals, UVs and export parity all pass with no regression against the saved round 2 clay, macro and re-import sheets, and the six remaining S3 items are optional polish."
+}

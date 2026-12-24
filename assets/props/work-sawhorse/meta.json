@@ -1,0 +1,63 @@
+{
+  "id": "work-sawhorse",
+  "name_ja": "木工用折りたたみソーホース（作業馬）",
+  "name_en": "Carpenter Timber Sawhorse",
+  "category": "tools",
+  "budget_tier": "furniture",
+  "tags": [
+    "ソーホース",
+    "作業馬",
+    "木工",
+    "大工道具",
+    "作業台",
+    "折りたたみ",
+    "工房",
+    "ガレージ",
+    "建築現場",
+    "DIY",
+    "sawhorse",
+    "trestle",
+    "carpentry",
+    "woodworking",
+    "workshop",
+    "garage",
+    "construction",
+    "timber",
+    "pine",
+    "workbench"
+  ],
+  "description_ja": "面取りした太い松材のビームを、亜鉛めっき鋼の鞍型金具で受ける木工用の作業馬です。外へ開いた四本の脚は、頭を欠き込んで金具の受けに納め、六角ボルトがビームを貫いて両側から締めています。中ほどの貫板は蝶ナットで留め、下段のすのこ棚は受け桟に載せてあります。棚と貫板を外してビームのボルトを抜けば、金具の蝶番で脚を畳めます。ビームの上端には、のこぎりの切り跡が残っています。",
+  "description_en": "A heavy-duty pine sawhorse with a thick chamfered beam seated in hinged, galvanised steel saddle brackets. Each splayed leg is notched at the head so the bracket bears on a level shoulder, and hex bolts run right through the beam. Wing-nut tie gussets brace the legs at mid height and a slatted tool shelf rests on cleats below. Lift off the shelf, release the ties and pull the beam bolts, and the legs fold on the bracket hinges. Saw kerfs mark the well-used top edge.",
+  "license": "CC0-1.0",
+  "triangles": 6928,
+  "lod1_triangles": 4688,
+  "collider_triangles": 72,
+  "dimensions_m": [
+    0.92,
+    0.52002,
+    0.76
+  ],
+  "texture_resolution": 2048,
+  "has_lod1": true,
+  "has_glass": false,
+  "has_emission": false,
+  "formats": [
+    "fbx",
+    "glb",
+    "collider",
+    "lod1",
+    "unitypackage"
+  ],
+  "pbr_maps": [
+    "albedo",
+    "ao",
+    "metallic",
+    "metallic_smoothness",
+    "normal",
+    "roughness"
+  ],
+  "script_path": "scripts/props/tools/work-sawhorse.py",
+  "hard_gate_pass": true,
+  "unity_verified": true,
+  "unity_version": "2022.3.22f1"
+}

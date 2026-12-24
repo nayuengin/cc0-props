@@ -1,0 +1,355 @@
+{
+  "prop_id": "woven-basket-pothos",
+  "budget_tier": "medium",
+  "budget_range_tris": [
+    400,
+    5000
+  ],
+  "triangles": 4994,
+  "polygons": 3293,
+  "vertices": 2603,
+  "invalid_vertices": 0,
+  "degenerate_faces": 0,
+  "zero_length_edges": 0,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "loose_vertices": 0,
+  "missing_material_faces": 0,
+  "uv_layers_min": 2,
+  "bbox_min_m": [
+    -0.17486,
+    -0.17823,
+    0.0
+  ],
+  "bbox_max_m": [
+    0.17486,
+    0.17823,
+    0.33496
+  ],
+  "dimensions_m": [
+    0.34973,
+    0.35646,
+    0.33496
+  ],
+  "center_of_mass_m": [
+    0.00198,
+    0.00203,
+    0.12419
+  ],
+  "stability_margin_m": 0.08459,
+  "wall_mounted": false,
+  "grounded_ok": true,
+  "centered_ok": true,
+  "stable_ok": true,
+  "within_budget": true,
+  "hard_gate_pass": true,
+  "hard_gate_errors": [],
+  "parts": [
+    {
+      "name": "basket_body",
+      "triangles": 1172,
+      "vertices": 588,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_woven-basket-pothos"
+      ],
+      "bbox_min_m": [
+        -0.1232,
+        -0.1191,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.1232,
+        0.1273,
+        0.16
+      ]
+    },
+    {
+      "name": "basket_rim_rope",
+      "triangles": 448,
+      "vertices": 224,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_woven-basket-pothos"
+      ],
+      "bbox_min_m": [
+        -0.1098,
+        -0.1057,
+        0.1522
+      ],
+      "bbox_max_m": [
+        0.1098,
+        0.1139,
+        0.1738
+      ]
+    },
+    {
+      "name": "basket_handles",
+      "triangles": 356,
+      "vertices": 182,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_woven-basket-pothos"
+      ],
+      "bbox_min_m": [
+        -0.1749,
+        -0.0603,
+        0.1395
+      ],
+      "bbox_max_m": [
+        0.1749,
+        0.0684,
+        0.1812
+      ]
+    },
+    {
+      "name": "handle_bindings",
+      "triangles": 384,
+      "vertices": 200,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_woven-basket-pothos"
+      ],
+      "bbox_min_m": [
+        -0.1211,
+        -0.0643,
+        0.1368
+      ],
+      "bbox_max_m": [
+        0.1211,
+        0.0725,
+        0.1566
+      ]
+    },
+    {
+      "name": "nursery_pot",
+      "triangles": 172,
+      "vertices": 88,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_woven-basket-pothos"
+      ],
+      "bbox_min_m": [
+        -0.0855,
+        -0.0805,
+        0.0115
+      ],
+      "bbox_max_m": [
+        0.0855,
+        0.0887,
+        0.165
+      ]
+    },
+    {
+      "name": "soil",
+      "triangles": 92,
+      "vertices": 48,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_woven-basket-pothos"
+      ],
+      "bbox_min_m": [
+        -0.0822,
+        -0.0781,
+        0.014
+      ],
+      "bbox_max_m": [
+        0.0822,
+        0.0863,
+        0.156
+      ]
+    },
+    {
+      "name": "pothos_stems",
+      "triangles": 1050,
+      "vertices": 569,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_woven-basket-pothos"
+      ],
+      "bbox_min_m": [
+        -0.091,
+        -0.1524,
+        0.0806
+      ],
+      "bbox_max_m": [
+        0.1163,
+        0.1513,
+        0.3265
+      ]
+    },
+    {
+      "name": "pothos_leaves",
+      "triangles": 1320,
+      "vertices": 704,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_woven-basket-pothos"
+      ],
+      "bbox_min_m": [
+        -0.1559,
+        -0.1782,
+        0.0156
+      ],
+      "bbox_max_m": [
+        0.156,
+        0.1782,
+        0.335
+      ]
+    }
+  ],
+  "built_at_utc": "2026-12-24T18:25:08.515062+00:00",
+  "blender_version": "4.5.13 LTS",
+  "texture_resolution": 2048,
+  "has_lod1": true,
+  "lod1_triangles": 3428,
+  "collider_triangles": 72,
+  "collider_mode": "convex",
+  "has_glass": false,
+  "has_emission": false,
+  "files": {
+    "fbx": {
+      "name": "woven-basket-pothos.fbx",
+      "bytes": 587516,
+      "sha256": "223e1ef6eaf591aefcfd48528c3138bdbf2696a1d576e694c7ea6a28b1766918"
+    },
+    "glb": {
+      "name": "woven-basket-pothos.glb",
+      "bytes": 7415828,
+      "sha256": "80b2aeadad9a8234a8973c44a68297ee282b41c5e7c610404b0fc41af24d7981"
+    },
+    "collider": {
+      "name": "woven-basket-pothos_collider.fbx",
+      "bytes": 13308,
+      "sha256": "e750c427385369088ec21de64365b08e4578bd5958a1a5df7e0abab70ac45283"
+    },
+    "lod1": {
+      "name": "woven-basket-pothos_lod1.fbx",
+      "bytes": 482348,
+      "sha256": "94b62355672d5ac6de0d93efc07823b1e59f3e06e49b548a4faef6d575b5146c"
+    }
+  },
+  "textures": {
+    "albedo": {
+      "name": "albedo.png",
+      "bytes": 2972210
+    },
+    "roughness": {
+      "name": "roughness.png",
+      "bytes": 250231
+    },
+    "metallic": {
+      "name": "metallic.png",
+      "bytes": 4145
+    },
+    "normal": {
+      "name": "normal.png",
+      "bytes": 1748048
+    },
+    "ao": {
+      "name": "ao.png",
+      "bytes": 1165874
+    },
+    "metallic_smoothness": {
+      "name": "metallic_smoothness.png",
+      "bytes": 351151
+    }
+  },
+  "reimport": {
+    "fbx": {
+      "ok": true,
+      "file": "woven-basket-pothos.fbx",
+      "file_bytes": 587516,
+      "mesh_objects": 1,
+      "vertices": 2603,
+      "triangles": 4994,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_woven-basket-pothos"
+      ],
+      "bbox_min_m": [
+        -0.17486,
+        -0.17823,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.17486,
+        0.17823,
+        0.33496
+      ],
+      "dimensions_m": [
+        0.34973,
+        0.35646,
+        0.33496
+      ]
+    },
+    "lod1": {
+      "ok": true,
+      "file": "woven-basket-pothos_lod1.fbx",
+      "file_bytes": 482348,
+      "mesh_objects": 1,
+      "vertices": 1820,
+      "triangles": 3428,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_woven-basket-pothos"
+      ],
+      "bbox_min_m": [
+        -0.17486,
+        -0.17823,
+        -4e-05
+      ],
+      "bbox_max_m": [
+        0.17486,
+        0.17823,
+        0.33349
+      ],
+      "dimensions_m": [
+        0.34973,
+        0.35646,
+        0.33352
+      ]
+    },
+    "glb": {
+      "ok": true,
+      "file": "woven-basket-pothos.glb",
+      "file_bytes": 7415828,
+      "mesh_objects": 1,
+      "vertices": 5590,
+      "triangles": 4994,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_woven-basket-pothos"
+      ],
+      "bbox_min_m": [
+        -0.17486,
+        -0.17823,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.17486,
+        0.17823,
+        0.33496
+      ],
+      "dimensions_m": [
+        0.34973,
+        0.35646,
+        0.33496
+      ]
+    }
+  }
+}

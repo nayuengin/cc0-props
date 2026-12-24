@@ -1,0 +1,58 @@
+{
+  "id": "wall-sconce-brass",
+  "name_ja": "ミルクガラス真鍮ウォールブラケットライト",
+  "name_en": "Brass Milk-Glass Wall Sconce",
+  "category": "lighting",
+  "budget_tier": "medium",
+  "tags": [
+    "照明",
+    "ウォールライト",
+    "ブラケットライト",
+    "壁掛け",
+    "真鍮",
+    "ミルクガラス",
+    "レトロ",
+    "lighting",
+    "wall sconce",
+    "wall lamp",
+    "wall mounted",
+    "brass",
+    "milk glass",
+    "gooseneck"
+  ],
+  "description_ja": "挽き物の丸い真鍮プレートから、グースネックのアームが弧を描いて伸びる壁付けライトです。ローレット入りの真鍮ホルダーが、縦リブの入った乳白ガラスのグローブを3本のつまみネジで留めています。グローブはやわらかな暖色に光ります。",
+  "description_en": "A wall sconce with a turned round brass backplate, two slotted mounting screws and a gooseneck arm rising from a cast hub collar. A knurled brass gallery grips the ribbed milk-glass globe with three thumbscrews, and the globe gives off a soft warm glow.",
+  "license": "CC0-1.0",
+  "triangles": 4990,
+  "lod1_triangles": 4008,
+  "collider_triangles": 72,
+  "dimensions_m": [
+    0.14853,
+    0.21964,
+    0.3
+  ],
+  "texture_resolution": 2048,
+  "has_lod1": true,
+  "has_glass": false,
+  "has_emission": true,
+  "formats": [
+    "fbx",
+    "glb",
+    "collider",
+    "lod1",
+    "unitypackage"
+  ],
+  "pbr_maps": [
+    "albedo",
+    "ao",
+    "emission",
+    "metallic",
+    "metallic_smoothness",
+    "normal",
+    "roughness"
+  ],
+  "script_path": "scripts/props/lighting/wall-sconce-brass.py",
+  "hard_gate_pass": true,
+  "unity_verified": true,
+  "unity_version": "2022.3.22f1"
+}

@@ -1,0 +1,59 @@
+{
+  "id": "woven-basket-pothos",
+  "name_ja": "編みカゴ鉢のポトス観葉植物",
+  "name_en": "Pothos Plant in Woven Basket",
+  "category": "plants",
+  "budget_tier": "medium",
+  "tags": [
+    "ポトス",
+    "観葉植物",
+    "編みカゴ",
+    "シーグラス",
+    "鉢カバー",
+    "つる植物",
+    "インテリア",
+    "北欧",
+    "pothos",
+    "houseplant",
+    "woven basket",
+    "seagrass",
+    "planter",
+    "trailing vine",
+    "variegated",
+    "interior"
+  ],
+  "description_ja": "シーグラスを巻き上げて編んだ、持ち手つきのカゴに入ったポトスです。縄を巻いた縁の内側には育苗ポットと土が見え、ハート形の斑入りの葉22枚が、こんもりと茂りながら縁を越えて垂れ下がります。",
+  "description_en": "A lush pothos in a coiled seagrass planter basket with a rope-laid rim and twin loop handles. The nursery pot and soil show inside the rim, and 22 heart-shaped variegated leaves mound up and trail over the edge.",
+  "license": "CC0-1.0",
+  "triangles": 4994,
+  "lod1_triangles": 3428,
+  "collider_triangles": 72,
+  "dimensions_m": [
+    0.34973,
+    0.35646,
+    0.33496
+  ],
+  "texture_resolution": 2048,
+  "has_lod1": true,
+  "has_glass": false,
+  "has_emission": false,
+  "formats": [
+    "fbx",
+    "glb",
+    "collider",
+    "lod1",
+    "unitypackage"
+  ],
+  "pbr_maps": [
+    "albedo",
+    "ao",
+    "metallic",
+    "metallic_smoothness",
+    "normal",
+    "roughness"
+  ],
+  "script_path": "scripts/props/plants/woven-basket-pothos.py",
+  "hard_gate_pass": true,
+  "unity_verified": true,
+  "unity_version": "2022.3.22f1"
+}
