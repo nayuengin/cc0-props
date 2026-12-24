@@ -45,7 +45,7 @@ jobs:
 
       - name: Install site dependencies
         working-directory: site
-        run: pnpm install --frozen-lockfile || pnpm install
+        run: pnpm install --frozen-lockfile --config.strictDepBuilds=false || pnpm install --config.strictDepBuilds=false
 
       - name: Build static site
         working-directory: site
