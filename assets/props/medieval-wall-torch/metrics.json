@@ -1,0 +1,739 @@
+{
+  "prop_id": "medieval-wall-torch",
+  "budget_tier": "small",
+  "budget_range_tris": [
+    150,
+    2000
+  ],
+  "triangles": 1992,
+  "polygons": 1205,
+  "vertices": 1044,
+  "invalid_vertices": 0,
+  "degenerate_faces": 0,
+  "zero_length_edges": 0,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "loose_vertices": 0,
+  "missing_material_faces": 0,
+  "uv_layers_min": 2,
+  "bbox_min_m": [
+    -0.08,
+    -0.1215,
+    0.0
+  ],
+  "bbox_max_m": [
+    0.08,
+    0.1215,
+    0.56
+  ],
+  "dimensions_m": [
+    0.16,
+    0.243,
+    0.56
+  ],
+  "center_of_mass_m": [
+    0.00024,
+    0.01264,
+    0.27741
+  ],
+  "stability_margin_m": -1.0,
+  "wall_mounted": true,
+  "grounded_ok": true,
+  "centered_ok": true,
+  "stable_ok": true,
+  "within_budget": true,
+  "hard_gate_pass": true,
+  "hard_gate_errors": [],
+  "parts": [
+    {
+      "name": "torch_backplate",
+      "triangles": 68,
+      "vertices": 36,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_medieval-wall-torch"
+      ],
+      "bbox_min_m": [
+        -0.08,
+        0.1145,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.08,
+        0.1215,
+        0.36
+      ]
+    },
+    {
+      "name": "torch_wall_head_anchor_0",
+      "triangles": 14,
+      "vertices": 9,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_medieval-wall-torch"
+      ],
+      "bbox_min_m": [
+        -0.0074,
+        0.1055,
+        0.0346
+      ],
+      "bbox_max_m": [
+        0.0074,
+        0.1175,
+        0.0494
+      ]
+    },
+    {
+      "name": "torch_wall_head_anchor_1",
+      "triangles": 14,
+      "vertices": 9,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_medieval-wall-torch"
+      ],
+      "bbox_min_m": [
+        0.0483,
+        0.1055,
+        0.1723
+      ],
+      "bbox_max_m": [
+        0.0637,
+        0.1175,
+        0.1877
+      ]
+    },
+    {
+      "name": "torch_wall_head_anchor_2",
+      "triangles": 14,
+      "vertices": 9,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_medieval-wall-torch"
+      ],
+      "bbox_min_m": [
+        -0.0075,
+        0.1055,
+        0.3105
+      ],
+      "bbox_max_m": [
+        0.0075,
+        0.1175,
+        0.3255
+      ]
+    },
+    {
+      "name": "torch_wall_head_anchor_3",
+      "triangles": 14,
+      "vertices": 9,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_medieval-wall-torch"
+      ],
+      "bbox_min_m": [
+        -0.0639,
+        0.1055,
+        0.1721
+      ],
+      "bbox_max_m": [
+        -0.0481,
+        0.1175,
+        0.1879
+      ]
+    },
+    {
+      "name": "torch_lower_bracket_foot",
+      "triangles": 20,
+      "vertices": 12,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_medieval-wall-torch"
+      ],
+      "bbox_min_m": [
+        -0.012,
+        0.1095,
+        0.086
+      ],
+      "bbox_max_m": [
+        0.012,
+        0.116,
+        0.138
+      ]
+    },
+    {
+      "name": "torch_lower_bracket_arm",
+      "triangles": 20,
+      "vertices": 12,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_medieval-wall-torch"
+      ],
+      "bbox_min_m": [
+        -0.007,
+        0.0578,
+        0.1054
+      ],
+      "bbox_max_m": [
+        0.007,
+        0.112,
+        0.1229
+      ]
+    },
+    {
+      "name": "torch_lower_bracket_ring",
+      "triangles": 140,
+      "vertices": 70,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_medieval-wall-torch"
+      ],
+      "bbox_min_m": [
+        -0.0225,
+        0.0156,
+        0.0967
+      ],
+      "bbox_max_m": [
+        0.0225,
+        0.0633,
+        0.1271
+      ]
+    },
+    {
+      "name": "torch_lower_peened_head_-1",
+      "triangles": 38,
+      "vertices": 21,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_medieval-wall-torch"
+      ],
+      "bbox_min_m": [
+        -0.006,
+        0.1051,
+        0.0888
+      ],
+      "bbox_max_m": [
+        0.006,
+        0.1103,
+        0.1002
+      ]
+    },
+    {
+      "name": "torch_lower_peened_head_1",
+      "triangles": 38,
+      "vertices": 21,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_medieval-wall-torch"
+      ],
+      "bbox_min_m": [
+        -0.006,
+        0.1051,
+        0.1238
+      ],
+      "bbox_max_m": [
+        0.006,
+        0.1103,
+        0.1352
+      ]
+    },
+    {
+      "name": "torch_upper_bracket_foot",
+      "triangles": 20,
+      "vertices": 12,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_medieval-wall-torch"
+      ],
+      "bbox_min_m": [
+        -0.012,
+        0.1095,
+        0.242
+      ],
+      "bbox_max_m": [
+        0.012,
+        0.116,
+        0.294
+      ]
+    },
+    {
+      "name": "torch_upper_bracket_arm",
+      "triangles": 36,
+      "vertices": 20,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_medieval-wall-torch"
+      ],
+      "bbox_min_m": [
+        -0.007,
+        -0.0004,
+        0.2614
+      ],
+      "bbox_max_m": [
+        0.007,
+        0.112,
+        0.2827
+      ]
+    },
+    {
+      "name": "torch_upper_bracket_ring",
+      "triangles": 140,
+      "vertices": 70,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_medieval-wall-torch"
+      ],
+      "bbox_min_m": [
+        -0.0225,
+        -0.0426,
+        0.2564
+      ],
+      "bbox_max_m": [
+        0.0225,
+        0.0052,
+        0.2868
+      ]
+    },
+    {
+      "name": "torch_upper_peened_head_-1",
+      "triangles": 38,
+      "vertices": 21,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_medieval-wall-torch"
+      ],
+      "bbox_min_m": [
+        -0.006,
+        0.1051,
+        0.2448
+      ],
+      "bbox_max_m": [
+        0.006,
+        0.1103,
+        0.2562
+      ]
+    },
+    {
+      "name": "torch_upper_peened_head_1",
+      "triangles": 38,
+      "vertices": 21,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_medieval-wall-torch"
+      ],
+      "bbox_min_m": [
+        -0.006,
+        0.1051,
+        0.2798
+      ],
+      "bbox_max_m": [
+        0.006,
+        0.1103,
+        0.2912
+      ]
+    },
+    {
+      "name": "torch_oak_shaft",
+      "triangles": 248,
+      "vertices": 126,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_medieval-wall-torch"
+      ],
+      "bbox_min_m": [
+        -0.018,
+        -0.0734,
+        0.0245
+      ],
+      "bbox_max_m": [
+        0.0187,
+        0.0847,
+        0.382
+      ]
+    },
+    {
+      "name": "torch_butt_ferrule",
+      "triangles": 126,
+      "vertices": 65,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_medieval-wall-torch"
+      ],
+      "bbox_min_m": [
+        -0.02,
+        0.0444,
+        0.0081
+      ],
+      "bbox_max_m": [
+        0.02,
+        0.0892,
+        0.0538
+      ]
+    },
+    {
+      "name": "torch_ember_cup",
+      "triangles": 364,
+      "vertices": 182,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_medieval-wall-torch"
+      ],
+      "bbox_min_m": [
+        -0.053,
+        -0.1094,
+        0.3117
+      ],
+      "bbox_max_m": [
+        0.053,
+        -0.0079,
+        0.4026
+      ]
+    },
+    {
+      "name": "torch_basket_claw_0",
+      "triangles": 22,
+      "vertices": 13,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_medieval-wall-torch"
+      ],
+      "bbox_min_m": [
+        -0.0058,
+        -0.1215,
+        0.3509
+      ],
+      "bbox_max_m": [
+        0.0058,
+        -0.0983,
+        0.4077
+      ]
+    },
+    {
+      "name": "torch_basket_claw_1",
+      "triangles": 22,
+      "vertices": 13,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_medieval-wall-torch"
+      ],
+      "bbox_min_m": [
+        0.0431,
+        -0.089,
+        0.3611
+      ],
+      "bbox_max_m": [
+        0.0561,
+        -0.0625,
+        0.4195
+      ]
+    },
+    {
+      "name": "torch_basket_claw_2",
+      "triangles": 22,
+      "vertices": 13,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_medieval-wall-torch"
+      ],
+      "bbox_min_m": [
+        0.0231,
+        -0.0365,
+        0.3803
+      ],
+      "bbox_max_m": [
+        0.037,
+        -0.0118,
+        0.4386
+      ]
+    },
+    {
+      "name": "torch_basket_claw_3",
+      "triangles": 22,
+      "vertices": 13,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_medieval-wall-torch"
+      ],
+      "bbox_min_m": [
+        -0.037,
+        -0.0365,
+        0.3803
+      ],
+      "bbox_max_m": [
+        -0.0231,
+        -0.0118,
+        0.4386
+      ]
+    },
+    {
+      "name": "torch_basket_claw_4",
+      "triangles": 22,
+      "vertices": 13,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_medieval-wall-torch"
+      ],
+      "bbox_min_m": [
+        -0.0561,
+        -0.089,
+        0.3611
+      ],
+      "bbox_max_m": [
+        -0.0431,
+        -0.0625,
+        0.4195
+      ]
+    },
+    {
+      "name": "torch_pitch_cloth",
+      "triangles": 124,
+      "vertices": 64,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_medieval-wall-torch"
+      ],
+      "bbox_min_m": [
+        -0.0483,
+        -0.1095,
+        0.3583
+      ],
+      "bbox_max_m": [
+        0.0505,
+        -0.014,
+        0.4251
+      ]
+    },
+    {
+      "name": "torch_flame_core",
+      "triangles": 240,
+      "vertices": 122,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_medieval-wall-torch"
+      ],
+      "bbox_min_m": [
+        -0.0367,
+        -0.1041,
+        0.392
+      ],
+      "bbox_max_m": [
+        0.041,
+        -0.0339,
+        0.56
+      ]
+    },
+    {
+      "name": "torch_flame_lick_0",
+      "triangles": 64,
+      "vertices": 34,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_medieval-wall-torch"
+      ],
+      "bbox_min_m": [
+        0.0061,
+        -0.0904,
+        0.406
+      ],
+      "bbox_max_m": [
+        0.0478,
+        -0.0674,
+        0.5
+      ]
+    },
+    {
+      "name": "torch_flame_lick_1",
+      "triangles": 64,
+      "vertices": 34,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_medieval-wall-torch"
+      ],
+      "bbox_min_m": [
+        -0.0373,
+        -0.0671,
+        0.412
+      ],
+      "bbox_max_m": [
+        -0.0004,
+        -0.0447,
+        0.515
+      ]
+    }
+  ],
+  "built_at_utc": "2026-12-24T19:06:50.316363+00:00",
+  "blender_version": "4.5.13 LTS",
+  "texture_resolution": 2048,
+  "has_lod1": true,
+  "lod1_triangles": 1488,
+  "collider_triangles": 72,
+  "collider_mode": "convex",
+  "has_glass": false,
+  "has_emission": true,
+  "files": {
+    "fbx": {
+      "name": "medieval-wall-torch.fbx",
+      "bytes": 223020,
+      "sha256": "a886646226d7939f469531450c482c0818fc0b2743dee7965fdcd231f066a1c1"
+    },
+    "glb": {
+      "name": "medieval-wall-torch.glb",
+      "bytes": 8413232,
+      "sha256": "1411c43e99321375e65a555c6a4fe18499c6ed0cdc5882a06f92fbc965e37734"
+    },
+    "collider": {
+      "name": "medieval-wall-torch_collider.fbx",
+      "bytes": 13884,
+      "sha256": "f792515fb7de78bde773d34c6b20ecb3721e9f3d5e81366ccae5ace153ee91d5"
+    },
+    "lod1": {
+      "name": "medieval-wall-torch_lod1.fbx",
+      "bytes": 192828,
+      "sha256": "ae8fe4da1f9026b03080530920f5fd97a23b2d6708ebb62a916394b2f1384124"
+    }
+  },
+  "textures": {
+    "albedo": {
+      "name": "albedo.png",
+      "bytes": 2272624
+    },
+    "roughness": {
+      "name": "roughness.png",
+      "bytes": 875976
+    },
+    "metallic": {
+      "name": "metallic.png",
+      "bytes": 76294
+    },
+    "normal": {
+      "name": "normal.png",
+      "bytes": 2530627
+    },
+    "ao": {
+      "name": "ao.png",
+      "bytes": 1089907
+    },
+    "emission": {
+      "name": "emission.png",
+      "bytes": 379128
+    },
+    "metallic_smoothness": {
+      "name": "metallic_smoothness.png",
+      "bytes": 1302760
+    }
+  },
+  "reimport": {
+    "fbx": {
+      "ok": true,
+      "file": "medieval-wall-torch.fbx",
+      "file_bytes": 223020,
+      "mesh_objects": 1,
+      "vertices": 1044,
+      "triangles": 1992,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_medieval-wall-torch"
+      ],
+      "bbox_min_m": [
+        -0.08,
+        -0.1215,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.08,
+        0.1215,
+        0.56
+      ],
+      "dimensions_m": [
+        0.16,
+        0.243,
+        0.56
+      ]
+    },
+    "lod1": {
+      "ok": true,
+      "file": "medieval-wall-torch_lod1.fbx",
+      "file_bytes": 192828,
+      "mesh_objects": 1,
+      "vertices": 792,
+      "triangles": 1488,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_medieval-wall-torch"
+      ],
+      "bbox_min_m": [
+        -0.08,
+        -0.1215,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.08,
+        0.1215,
+        0.56
+      ],
+      "dimensions_m": [
+        0.16,
+        0.243,
+        0.56
+      ]
+    },
+    "glb": {
+      "ok": true,
+      "file": "medieval-wall-torch.glb",
+      "file_bytes": 8413232,
+      "mesh_objects": 1,
+      "vertices": 2183,
+      "triangles": 1992,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_medieval-wall-torch"
+      ],
+      "bbox_min_m": [
+        -0.08,
+        -0.1215,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.08,
+        0.1215,
+        0.56
+      ],
+      "dimensions_m": [
+        0.16,
+        0.243,
+        0.56
+      ]
+    }
+  }
+}

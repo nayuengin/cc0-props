@@ -1,0 +1,237 @@
+{
+  "prop_id": "paper-chochin-lantern",
+  "round": 2,
+  "reviewed_at": "2026-12-25T00:00:00Z",
+  "reviewer_model": "claude-opus-5-6 (effort:max, independent)",
+  "verdict": "PASS",
+  "blind_identification": "A ribbed Japanese paper lantern (chochin) with red ends, a cream middle and black collars, hung by a brass wire from a peg on a wooden stand. Its use as Japanese-style festival or room lighting is clear at once. The task brief had already named the prop, so the test was not fully blind.",
+  "evidence_inspected": [
+    "01_hero_blind.png",
+    "02_multiview_sheet.png",
+    "03_clay_wire_sheet.png",
+    "04_closeup_joints.png",
+    "05_cross_section.png",
+    "06_export_reimport_compare.png",
+    "metrics.json"
+  ],
+  "parts_checked": [
+    {
+      "id": "P01",
+      "name": "base_runner_l / base_runner_r",
+      "status": "PASS"
+    },
+    {
+      "id": "P02",
+      "name": "base_board",
+      "status": "PASS"
+    },
+    {
+      "id": "P03",
+      "name": "post_shoe",
+      "status": "PASS"
+    },
+    {
+      "id": "P04",
+      "name": "post / post_cap",
+      "status": "PASS"
+    },
+    {
+      "id": "P05",
+      "name": "arm / arm_through_tenon",
+      "status": "PASS"
+    },
+    {
+      "id": "P06",
+      "name": "arm_brace",
+      "status": "PASS"
+    },
+    {
+      "id": "P07",
+      "name": "tenon_pin",
+      "status": "PASS"
+    },
+    {
+      "id": "P08",
+      "name": "hanging_peg",
+      "status": "PASS"
+    },
+    {
+      "id": "P09",
+      "name": "washi_body",
+      "status": "PASS"
+    },
+    {
+      "id": "P10",
+      "name": "collar_top",
+      "status": "PASS"
+    },
+    {
+      "id": "P11",
+      "name": "collar_bottom_cup",
+      "status": "PASS"
+    },
+    {
+      "id": "P12",
+      "name": "candle / candle_wick / candle_flame",
+      "status": "PASS"
+    },
+    {
+      "id": "P13",
+      "name": "bail_wire",
+      "status": "PASS"
+    },
+    {
+      "id": "P14",
+      "name": "bail_rosette_l / bail_rosette_r",
+      "status": "PASS"
+    }
+  ],
+  "joints_checked": [
+    {
+      "id": "J01",
+      "pair": "base_runner_l, base_runner_r <-> floor",
+      "intent": "grounding",
+      "status": "PASS",
+      "note": "Both runners sit at z = 0."
+    },
+    {
+      "id": "J02",
+      "pair": "base_board <-> base_runner_l, base_runner_r",
+      "intent": "housed joint",
+      "status": "PASS",
+      "note": "The board and runners overlap by 2.5 mm, with no gap."
+    },
+    {
+      "id": "J03",
+      "pair": "post <-> base_board",
+      "intent": "mortise",
+      "status": "PASS",
+      "note": "The post goes 18 mm into the 22.5 mm board, and the section view agrees."
+    },
+    {
+      "id": "J04",
+      "pair": "post_shoe <-> base_board",
+      "intent": "seated collar",
+      "status": "PASS",
+      "note": "Seated 3 mm deep. The shoe now sits fully on the board (rear edge y 0.135 m against 0.138 m), so the round-1 overhang is gone."
+    },
+    {
+      "id": "J05",
+      "pair": "arm, arm_through_tenon <-> post",
+      "intent": "through mortise and tenon",
+      "status": "PASS",
+      "note": "The arm is housed 8 mm into the post, and the tenon comes out 13 mm behind it."
+    },
+    {
+      "id": "J06",
+      "pair": "tenon_pin <-> arm_through_tenon, post",
+      "intent": "fastener",
+      "status": "PASS",
+      "note": "The pin now bears on the rear face of the post (pin front y 0.1259 m, post rear y 0.126 m), so the round-1 gap of 4.8 mm is closed."
+    },
+    {
+      "id": "J07",
+      "pair": "arm_brace <-> arm, post",
+      "intent": "mortise",
+      "status": "PASS",
+      "note": "Both ends are embedded about 12 mm."
+    },
+    {
+      "id": "J08",
+      "pair": "hanging_peg <-> arm",
+      "intent": "socket",
+      "status": "PASS",
+      "note": "The peg goes 14 mm into the end of the arm."
+    },
+    {
+      "id": "J09",
+      "pair": "bail_wire <-> hanging_peg",
+      "intent": "hook contact",
+      "status": "PASS",
+      "note": "The wire rests on the peg shaft, and the peg head stops it slipping off."
+    },
+    {
+      "id": "J10",
+      "pair": "bail_wire <-> collar_top",
+      "intent": "socket with rosette",
+      "status": "PASS",
+      "note": "Both wire ends go 10 mm into the collar through brass rosettes."
+    },
+    {
+      "id": "J11",
+      "pair": "washi_body <-> collar_top, collar_bottom_cup",
+      "intent": "seated edge",
+      "status": "PASS",
+      "note": "The paper overlaps each collar by 4 mm, with no gap."
+    },
+    {
+      "id": "J12",
+      "pair": "candle <-> collar_bottom_cup",
+      "intent": "seated",
+      "status": "PASS",
+      "note": "The section view shows the candle standing in the cup. The wick and flame overlap their neighbours, with no gap."
+    },
+    {
+      "id": "J13",
+      "pair": "post_cap <-> post",
+      "intent": "seated cap",
+      "status": "PASS",
+      "note": "The cap overlaps the top of the post by 6 mm."
+    }
+  ],
+  "structural_review": {
+    "fastening": "PASS - Every joint in the stand is housed, socketed or pinned, and the tenon pin now holds the arm against the post.",
+    "load_path": "PASS - The lantern's weight runs from the wire to the peg, arm and brace, then down the post into the base board and runners. The paper body clears the post by 9 mm.",
+    "stability": "PASS - The centre of mass is 115 mm inside the support edge, and the lowest point is at z = 0.",
+    "material_grain_direction": "PASS - Grain follows the long axis of the post, arm and brace. The cross-grain brace from round 1 is fixed."
+  },
+  "severity_counts": {
+    "S0": 0,
+    "S1": 0,
+    "S2": 0,
+    "S3": 5
+  },
+  "findings": [
+    {
+      "id": "F01",
+      "severity": "S3",
+      "location": "washi_body, red bands: 04_closeup_joints Macro 3, 01_hero_blind",
+      "observed": "The pale fibres in the red paper are roughly 2 mm wide at macro scale and branch like marble veins. In the hero view they read as pale flecks, close to worn paint.",
+      "impact": "The surface does read as matte paper, but real washi fibres are finer and longer.",
+      "fix_instruction": "Make the fibres about half as wide, longer and mostly unbranched, and lower their contrast against the red."
+    },
+    {
+      "id": "F02",
+      "severity": "S3",
+      "location": "bail_wire and collar_top: 04_closeup_joints Macro 2 and Macro 3",
+      "observed": "The wire bends in visible straight segments on both sides of the peg, and the outline of the top collar shows corners.",
+      "impact": "These round parts look slightly low-poly at macro distance. The hero view is not affected.",
+      "fix_instruction": "If triangles can be freed elsewhere, add a few segments to the bends in the wire and a few sides to the collar. The prop is at 4,974 of 5,000 triangles."
+    },
+    {
+      "id": "F03",
+      "severity": "S3",
+      "location": "base_board: 04_closeup_joints Macro 1",
+      "observed": "The grain is a set of evenly spaced raised ridges. They carry over the bevel and make the side edge look corrugated.",
+      "impact": "Up close the board looks more like a rippled panel than planed cedar.",
+      "fix_instruction": "Lower the normal strength on the board, and vary the spacing and width of the grain lines."
+    },
+    {
+      "id": "F04",
+      "severity": "S3",
+      "location": "washi_body UV0: 03_clay_wire_sheet UV checker panel",
+      "observed": "The checker is not badly stretched, but its squares break into horizontal slivers along jagged borders that follow the ribs.",
+      "impact": "The baked texture shows no visible seams. A user who wants to add lettering or a crest to the lantern would have to paint across broken UV islands.",
+      "fix_instruction": "Unwrap the outer paper surface as one cylindrical strip with a single vertical seam on the post side."
+    },
+    {
+      "id": "F05",
+      "severity": "S3",
+      "location": "LOD1: 06_export_reimport_compare, metrics.json",
+      "observed": "LOD1 keeps 3,856 of 4,974 triangles (77.5%). Its shape, top opening and supports are intact.",
+      "impact": "The distance model saves little rendering cost.",
+      "fix_instruction": "Aim for about half of the LOD0 count, starting with the inner paper surface and the candle."
+    }
+  ],
+  "summary": "PASS: both round-1 S2 findings are resolved, because the ribs now show in the hero, clay and macro views and the paper reads as matte, fibrous washi that is brighter near the candle. No S0, S1 or S2 defect was found in the joints, normals or exports, and the five remaining points are optional S3 polish."
+}

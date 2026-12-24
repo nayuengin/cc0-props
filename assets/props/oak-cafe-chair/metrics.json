@@ -1,0 +1,955 @@
+{
+  "prop_id": "oak-cafe-chair",
+  "budget_tier": "furniture",
+  "budget_range_tris": [
+    600,
+    8000
+  ],
+  "triangles": 7706,
+  "polygons": 4306,
+  "vertices": 3949,
+  "invalid_vertices": 0,
+  "degenerate_faces": 0,
+  "zero_length_edges": 0,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "loose_vertices": 0,
+  "missing_material_faces": 0,
+  "uv_layers_min": 2,
+  "bbox_min_m": [
+    -0.23069,
+    -0.24427,
+    0.0
+  ],
+  "bbox_max_m": [
+    0.23069,
+    0.24427,
+    0.82
+  ],
+  "dimensions_m": [
+    0.46138,
+    0.48855,
+    0.82
+  ],
+  "center_of_mass_m": [
+    -0.0,
+    0.01897,
+    0.41669
+  ],
+  "stability_margin_m": 0.21007,
+  "wall_mounted": false,
+  "grounded_ok": true,
+  "centered_ok": true,
+  "stable_ok": true,
+  "within_budget": true,
+  "hard_gate_pass": true,
+  "hard_gate_errors": [],
+  "parts": [
+    {
+      "name": "Seat",
+      "triangles": 1390,
+      "vertices": 697,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_oak-cafe-chair"
+      ],
+      "bbox_min_m": [
+        -0.2178,
+        -0.2395,
+        0.423
+      ],
+      "bbox_max_m": [
+        0.2178,
+        0.1875,
+        0.455
+      ]
+    },
+    {
+      "name": "FrontLeg_R",
+      "triangles": 444,
+      "vertices": 224,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_oak-cafe-chair"
+      ],
+      "bbox_min_m": [
+        0.1618,
+        -0.2443,
+        0.003
+      ],
+      "bbox_max_m": [
+        0.217,
+        -0.1681,
+        0.44
+      ]
+    },
+    {
+      "name": "BackPost_R",
+      "triangles": 764,
+      "vertices": 384,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_oak-cafe-chair"
+      ],
+      "bbox_min_m": [
+        0.1633,
+        0.1478,
+        0.003
+      ],
+      "bbox_max_m": [
+        0.2101,
+        0.229,
+        0.788
+      ]
+    },
+    {
+      "name": "SideApron_R",
+      "triangles": 172,
+      "vertices": 88,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_oak-cafe-chair"
+      ],
+      "bbox_min_m": [
+        0.1697,
+        -0.1866,
+        0.368
+      ],
+      "bbox_max_m": [
+        0.193,
+        0.1647,
+        0.4275
+      ]
+    },
+    {
+      "name": "SideRung_R",
+      "triangles": 164,
+      "vertices": 84,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_oak-cafe-chair"
+      ],
+      "bbox_min_m": [
+        0.1816,
+        -0.2147,
+        0.1542
+      ],
+      "bbox_max_m": [
+        0.2042,
+        0.1947,
+        0.1758
+      ]
+    },
+    {
+      "name": "Glides_R",
+      "triangles": 112,
+      "vertices": 60,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_oak-cafe-chair"
+      ],
+      "bbox_min_m": [
+        0.1885,
+        -0.2416,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.2145,
+        0.2265,
+        0.008
+      ]
+    },
+    {
+      "name": "Brace_FR_Plate",
+      "triangles": 28,
+      "vertices": 16,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_oak-cafe-chair"
+      ],
+      "bbox_min_m": [
+        0.1147,
+        -0.1808,
+        0.386
+      ],
+      "bbox_max_m": [
+        0.1725,
+        -0.1217,
+        0.412
+      ]
+    },
+    {
+      "name": "Brace_FR_ScrewA",
+      "triangles": 72,
+      "vertices": 40,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_oak-cafe-chair"
+      ],
+      "bbox_min_m": [
+        0.1202,
+        -0.1885,
+        0.3949
+      ],
+      "bbox_max_m": [
+        0.1286,
+        -0.1741,
+        0.4031
+      ]
+    },
+    {
+      "name": "Brace_FR_ScrewB",
+      "triangles": 72,
+      "vertices": 40,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_oak-cafe-chair"
+      ],
+      "bbox_min_m": [
+        0.1664,
+        -0.1363,
+        0.3948
+      ],
+      "bbox_max_m": [
+        0.1808,
+        -0.128,
+        0.4032
+      ]
+    },
+    {
+      "name": "Brace_FR_Washer",
+      "triangles": 48,
+      "vertices": 26,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_oak-cafe-chair"
+      ],
+      "bbox_min_m": [
+        0.1452,
+        -0.1659,
+        0.3905
+      ],
+      "bbox_max_m": [
+        0.1582,
+        -0.1529,
+        0.4075
+      ]
+    },
+    {
+      "name": "Brace_FR_HangerBolt",
+      "triangles": 60,
+      "vertices": 32,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_oak-cafe-chair"
+      ],
+      "bbox_min_m": [
+        0.1439,
+        -0.1851,
+        0.393
+      ],
+      "bbox_max_m": [
+        0.1774,
+        -0.1516,
+        0.405
+      ]
+    },
+    {
+      "name": "Brace_BR_Plate",
+      "triangles": 28,
+      "vertices": 16,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_oak-cafe-chair"
+      ],
+      "bbox_min_m": [
+        0.1144,
+        0.0994,
+        0.386
+      ],
+      "bbox_max_m": [
+        0.1714,
+        0.1578,
+        0.412
+      ]
+    },
+    {
+      "name": "Brace_BR_ScrewA",
+      "triangles": 72,
+      "vertices": 40,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_oak-cafe-chair"
+      ],
+      "bbox_min_m": [
+        0.1195,
+        0.1513,
+        0.3949
+      ],
+      "bbox_max_m": [
+        0.1279,
+        0.1657,
+        0.4031
+      ]
+    },
+    {
+      "name": "Brace_BR_ScrewB",
+      "triangles": 72,
+      "vertices": 40,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_oak-cafe-chair"
+      ],
+      "bbox_min_m": [
+        0.1657,
+        0.1052,
+        0.3948
+      ],
+      "bbox_max_m": [
+        0.1801,
+        0.1134,
+        0.4032
+      ]
+    },
+    {
+      "name": "Brace_BR_Washer",
+      "triangles": 48,
+      "vertices": 26,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_oak-cafe-chair"
+      ],
+      "bbox_min_m": [
+        0.1445,
+        0.1301,
+        0.3905
+      ],
+      "bbox_max_m": [
+        0.1575,
+        0.1431,
+        0.4075
+      ]
+    },
+    {
+      "name": "Brace_BR_HangerBolt",
+      "triangles": 60,
+      "vertices": 32,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_oak-cafe-chair"
+      ],
+      "bbox_min_m": [
+        0.1431,
+        0.1287,
+        0.393
+      ],
+      "bbox_max_m": [
+        0.1767,
+        0.1623,
+        0.405
+      ]
+    },
+    {
+      "name": "FrontLeg_L",
+      "triangles": 444,
+      "vertices": 224,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_oak-cafe-chair"
+      ],
+      "bbox_min_m": [
+        -0.217,
+        -0.2443,
+        0.003
+      ],
+      "bbox_max_m": [
+        -0.1618,
+        -0.1681,
+        0.44
+      ]
+    },
+    {
+      "name": "BackPost_L",
+      "triangles": 764,
+      "vertices": 384,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_oak-cafe-chair"
+      ],
+      "bbox_min_m": [
+        -0.2101,
+        0.1478,
+        0.003
+      ],
+      "bbox_max_m": [
+        -0.1633,
+        0.229,
+        0.788
+      ]
+    },
+    {
+      "name": "SideApron_L",
+      "triangles": 172,
+      "vertices": 88,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_oak-cafe-chair"
+      ],
+      "bbox_min_m": [
+        -0.193,
+        -0.1866,
+        0.368
+      ],
+      "bbox_max_m": [
+        -0.1697,
+        0.1647,
+        0.4275
+      ]
+    },
+    {
+      "name": "SideRung_L",
+      "triangles": 164,
+      "vertices": 84,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_oak-cafe-chair"
+      ],
+      "bbox_min_m": [
+        -0.2042,
+        -0.2147,
+        0.1542
+      ],
+      "bbox_max_m": [
+        -0.1816,
+        0.1947,
+        0.1758
+      ]
+    },
+    {
+      "name": "Glides_L",
+      "triangles": 112,
+      "vertices": 60,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_oak-cafe-chair"
+      ],
+      "bbox_min_m": [
+        -0.2145,
+        -0.2416,
+        0.0
+      ],
+      "bbox_max_m": [
+        -0.1885,
+        0.2265,
+        0.008
+      ]
+    },
+    {
+      "name": "Brace_FL_Plate",
+      "triangles": 28,
+      "vertices": 16,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_oak-cafe-chair"
+      ],
+      "bbox_min_m": [
+        -0.1725,
+        -0.1808,
+        0.386
+      ],
+      "bbox_max_m": [
+        -0.1147,
+        -0.1217,
+        0.412
+      ]
+    },
+    {
+      "name": "Brace_FL_ScrewA",
+      "triangles": 72,
+      "vertices": 40,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_oak-cafe-chair"
+      ],
+      "bbox_min_m": [
+        -0.1286,
+        -0.1885,
+        0.3949
+      ],
+      "bbox_max_m": [
+        -0.1202,
+        -0.1741,
+        0.4031
+      ]
+    },
+    {
+      "name": "Brace_FL_ScrewB",
+      "triangles": 72,
+      "vertices": 40,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_oak-cafe-chair"
+      ],
+      "bbox_min_m": [
+        -0.1808,
+        -0.1363,
+        0.3948
+      ],
+      "bbox_max_m": [
+        -0.1664,
+        -0.128,
+        0.4032
+      ]
+    },
+    {
+      "name": "Brace_FL_Washer",
+      "triangles": 48,
+      "vertices": 26,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_oak-cafe-chair"
+      ],
+      "bbox_min_m": [
+        -0.1582,
+        -0.1659,
+        0.3905
+      ],
+      "bbox_max_m": [
+        -0.1452,
+        -0.1529,
+        0.4075
+      ]
+    },
+    {
+      "name": "Brace_FL_HangerBolt",
+      "triangles": 60,
+      "vertices": 32,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_oak-cafe-chair"
+      ],
+      "bbox_min_m": [
+        -0.1774,
+        -0.1851,
+        0.393
+      ],
+      "bbox_max_m": [
+        -0.1439,
+        -0.1516,
+        0.405
+      ]
+    },
+    {
+      "name": "Brace_BL_Plate",
+      "triangles": 28,
+      "vertices": 16,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_oak-cafe-chair"
+      ],
+      "bbox_min_m": [
+        -0.1714,
+        0.0994,
+        0.386
+      ],
+      "bbox_max_m": [
+        -0.1144,
+        0.1578,
+        0.412
+      ]
+    },
+    {
+      "name": "Brace_BL_ScrewA",
+      "triangles": 72,
+      "vertices": 40,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_oak-cafe-chair"
+      ],
+      "bbox_min_m": [
+        -0.1279,
+        0.1513,
+        0.3949
+      ],
+      "bbox_max_m": [
+        -0.1195,
+        0.1657,
+        0.4031
+      ]
+    },
+    {
+      "name": "Brace_BL_ScrewB",
+      "triangles": 72,
+      "vertices": 40,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_oak-cafe-chair"
+      ],
+      "bbox_min_m": [
+        -0.1801,
+        0.1052,
+        0.3948
+      ],
+      "bbox_max_m": [
+        -0.1657,
+        0.1134,
+        0.4032
+      ]
+    },
+    {
+      "name": "Brace_BL_Washer",
+      "triangles": 48,
+      "vertices": 26,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_oak-cafe-chair"
+      ],
+      "bbox_min_m": [
+        -0.1575,
+        0.1301,
+        0.3905
+      ],
+      "bbox_max_m": [
+        -0.1445,
+        0.1431,
+        0.4075
+      ]
+    },
+    {
+      "name": "Brace_BL_HangerBolt",
+      "triangles": 60,
+      "vertices": 32,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_oak-cafe-chair"
+      ],
+      "bbox_min_m": [
+        -0.1767,
+        0.1287,
+        0.393
+      ],
+      "bbox_max_m": [
+        -0.1431,
+        0.1623,
+        0.405
+      ]
+    },
+    {
+      "name": "FrontApron",
+      "triangles": 172,
+      "vertices": 88,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_oak-cafe-chair"
+      ],
+      "bbox_min_m": [
+        -0.1779,
+        -0.2022,
+        0.368
+      ],
+      "bbox_max_m": [
+        0.1779,
+        -0.176,
+        0.4275
+      ]
+    },
+    {
+      "name": "BackApron",
+      "triangles": 172,
+      "vertices": 88,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_oak-cafe-chair"
+      ],
+      "bbox_min_m": [
+        -0.1778,
+        0.1546,
+        0.368
+      ],
+      "bbox_max_m": [
+        0.1778,
+        0.1791,
+        0.4275
+      ]
+    },
+    {
+      "name": "CrossRung",
+      "triangles": 164,
+      "vertices": 84,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_oak-cafe-chair"
+      ],
+      "bbox_min_m": [
+        -0.1929,
+        -0.02,
+        0.155
+      ],
+      "bbox_max_m": [
+        0.1929,
+        0.0001,
+        0.175
+      ]
+    },
+    {
+      "name": "CrestRail",
+      "triangles": 884,
+      "vertices": 444,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_oak-cafe-chair"
+      ],
+      "bbox_min_m": [
+        -0.2307,
+        0.1861,
+        0.7472
+      ],
+      "bbox_max_m": [
+        0.2307,
+        0.2443,
+        0.82
+      ]
+    },
+    {
+      "name": "Spindle_L",
+      "triangles": 164,
+      "vertices": 84,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_oak-cafe-chair"
+      ],
+      "bbox_min_m": [
+        -0.0958,
+        0.1488,
+        0.436
+      ],
+      "bbox_max_m": [
+        -0.0702,
+        0.2297,
+        0.7884
+      ]
+    },
+    {
+      "name": "Spindle_C",
+      "triangles": 164,
+      "vertices": 84,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_oak-cafe-chair"
+      ],
+      "bbox_min_m": [
+        -0.0083,
+        0.1488,
+        0.436
+      ],
+      "bbox_max_m": [
+        0.0083,
+        0.2342,
+        0.7884
+      ]
+    },
+    {
+      "name": "Spindle_R",
+      "triangles": 164,
+      "vertices": 84,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_oak-cafe-chair"
+      ],
+      "bbox_min_m": [
+        0.0702,
+        0.1488,
+        0.436
+      ],
+      "bbox_max_m": [
+        0.0958,
+        0.2297,
+        0.7884
+      ]
+    }
+  ],
+  "built_at_utc": "2026-12-24T17:15:37.782165+00:00",
+  "blender_version": "4.5.13 LTS",
+  "texture_resolution": 2048,
+  "has_lod1": true,
+  "lod1_triangles": 3992,
+  "collider_triangles": 72,
+  "collider_mode": "boxes",
+  "has_glass": false,
+  "has_emission": false,
+  "files": {
+    "fbx": {
+      "name": "oak-cafe-chair.fbx",
+      "bytes": 717676,
+      "sha256": "62b97d50262c758ccef3fa49059f97dda494ce714b3ece618505d01e6c58a8a6"
+    },
+    "glb": {
+      "name": "oak-cafe-chair.glb",
+      "bytes": 9071452,
+      "sha256": "6f28127db1ab15b7960742acc6ef2b69f7721b5269b44d8d3d9d577ed4cb8144"
+    },
+    "collider": {
+      "name": "oak-cafe-chair_collider.fbx",
+      "bytes": 20892,
+      "sha256": "6a966ac4fcfbe366fcd0bfaa211912f06214d49b75698c98610cbfc5763bc381"
+    },
+    "lod1": {
+      "name": "oak-cafe-chair_lod1.fbx",
+      "bytes": 435340,
+      "sha256": "38bc2b60b68166de4c2f3e510e8e8a3c2d3f4bcfb309d78718ea1b843aef723f"
+    }
+  },
+  "textures": {
+    "albedo": {
+      "name": "albedo.png",
+      "bytes": 2582330
+    },
+    "roughness": {
+      "name": "roughness.png",
+      "bytes": 1578471
+    },
+    "metallic": {
+      "name": "metallic.png",
+      "bytes": 123013
+    },
+    "normal": {
+      "name": "normal.png",
+      "bytes": 1587571
+    },
+    "ao": {
+      "name": "ao.png",
+      "bytes": 1332598
+    },
+    "metallic_smoothness": {
+      "name": "metallic_smoothness.png",
+      "bytes": 2415838
+    }
+  },
+  "reimport": {
+    "fbx": {
+      "ok": true,
+      "file": "oak-cafe-chair.fbx",
+      "file_bytes": 717676,
+      "mesh_objects": 1,
+      "vertices": 3949,
+      "triangles": 7706,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_oak-cafe-chair"
+      ],
+      "bbox_min_m": [
+        -0.23069,
+        -0.24427,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.23069,
+        0.24427,
+        0.82
+      ],
+      "dimensions_m": [
+        0.46138,
+        0.48855,
+        0.82
+      ]
+    },
+    "lod1": {
+      "ok": true,
+      "file": "oak-cafe-chair_lod1.fbx",
+      "file_bytes": 435340,
+      "mesh_objects": 1,
+      "vertices": 2052,
+      "triangles": 3992,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_oak-cafe-chair"
+      ],
+      "bbox_min_m": [
+        -0.23069,
+        -0.24427,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.23069,
+        0.24402,
+        0.82
+      ],
+      "dimensions_m": [
+        0.46138,
+        0.4883,
+        0.82
+      ]
+    },
+    "glb": {
+      "ok": true,
+      "file": "oak-cafe-chair.glb",
+      "file_bytes": 9071452,
+      "mesh_objects": 1,
+      "vertices": 7052,
+      "triangles": 7706,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_oak-cafe-chair"
+      ],
+      "bbox_min_m": [
+        -0.23069,
+        -0.24427,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.23069,
+        0.24427,
+        0.82
+      ],
+      "dimensions_m": [
+        0.46138,
+        0.48855,
+        0.82
+      ]
+    }
+  }
+}

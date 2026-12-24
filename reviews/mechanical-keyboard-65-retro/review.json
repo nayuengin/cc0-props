@@ -1,0 +1,188 @@
+{
+  "prop_id": "mechanical-keyboard-65-retro",
+  "round": 1,
+  "reviewed_at": "2026-12-25T00:00:00Z",
+  "reviewer_model": "claude-opus-5-6 (effort:max, independent)",
+  "verdict": "PASS",
+  "blind_identification": "A compact retro 65 percent mechanical keyboard: beige case, off-white and grey keycaps, red Esc and Enter, and a knurled knob at top right. Object and purpose were obvious without metadata.",
+  "evidence_inspected": [
+    "01_hero_blind.png",
+    "02_multiview_sheet.png",
+    "03_clay_wire_sheet.png",
+    "04_closeup_joints.png",
+    "05_cross_section.png",
+    "06_export_reimport_compare.png",
+    "metrics.json"
+  ],
+  "parts_checked": [
+    {
+      "id": "P01",
+      "name": "kb_case with key well, knob pocket and USB port",
+      "status": "PASS"
+    },
+    {
+      "id": "P02",
+      "name": "kb_keycaps_ivory, kb_keycaps_accent and kb_spacebar",
+      "status": "PASS"
+    },
+    {
+      "id": "P03",
+      "name": "kb_switch_rows",
+      "status": "PASS"
+    },
+    {
+      "id": "P04",
+      "name": "kb_knob_grip, kb_knob_cap and kb_knob_mark",
+      "status": "PASS"
+    },
+    {
+      "id": "P05",
+      "name": "kb_usb_shell, kb_usb_plug and kb_usb_sleeve",
+      "status": "PASS"
+    },
+    {
+      "id": "P06",
+      "name": "kb_braided_cable",
+      "status": "PASS"
+    },
+    {
+      "id": "P07",
+      "name": "kb_aviator_shell, sleeve, insert and pins",
+      "status": "PASS"
+    },
+    {
+      "id": "P08",
+      "name": "kb_bar_foot",
+      "status": "PASS"
+    },
+    {
+      "id": "P09",
+      "name": "kb_rubber_pads",
+      "status": "PASS"
+    },
+    {
+      "id": "P10",
+      "name": "kb_case_bolts",
+      "status": "PASS"
+    }
+  ],
+  "joints_checked": [
+    {
+      "id": "J01",
+      "pair": "kb_rubber_pads <-> Ground",
+      "intent": "grounding",
+      "status": "PASS",
+      "note": "min_z is 0.0: two front pads plus a strip under the bar foot. Macro 4 shows the strip in contact."
+    },
+    {
+      "id": "J02",
+      "pair": "kb_bar_foot <-> kb_case",
+      "intent": "embedded",
+      "status": "PASS",
+      "note": "The foot meets the case underside with no gap in Macro 4 and in the knob_pocket_and_foot section."
+    },
+    {
+      "id": "J03",
+      "pair": "kb_keycaps and kb_spacebar <-> kb_switch_rows",
+      "intent": "seated on switch bars",
+      "status": "PASS",
+      "note": "Both sections show each cut cap carried by a bar below it. No cap floats."
+    },
+    {
+      "id": "J04",
+      "pair": "kb_switch_rows <-> kb_case",
+      "intent": "seated on deck",
+      "status": "PASS",
+      "note": "The bars stand on the case deck in both sections."
+    },
+    {
+      "id": "J05",
+      "pair": "kb_knob_grip <-> kb_case pocket",
+      "intent": "recessed pocket",
+      "status": "PASS",
+      "note": "Macro 1 shows a real round pocket with clearance, and the section shows the knob bearing on the case."
+    },
+    {
+      "id": "J06",
+      "pair": "kb_knob_cap <-> kb_knob_grip",
+      "intent": "embedded",
+      "status": "PASS",
+      "note": "1.8 mm overlap (z 0.0334-0.0352)."
+    },
+    {
+      "id": "J07",
+      "pair": "kb_usb_shell and kb_usb_plug <-> kb_case port",
+      "intent": "plug in recessed port",
+      "status": "PASS",
+      "note": "The shell (y 0.0434-0.0464) and plug nose (from y 0.0456) sit inside the rear face (y 0.049) and overlap each other by 0.8 mm. Contact inside the slot cannot be resolved in 05 (F01, F03)."
+    },
+    {
+      "id": "J08",
+      "pair": "kb_braided_cable <-> kb_usb_sleeve and kb_aviator_sleeve",
+      "intent": "strain-relief sleeve",
+      "status": "PASS",
+      "note": "The cable enters each sleeve by about 6.5 mm, and each sleeve enters its connector by about 1 mm."
+    },
+    {
+      "id": "J09",
+      "pair": "kb_aviator_shell <-> Ground",
+      "intent": "resting free end",
+      "status": "PASS",
+      "note": "The free end is a real connector with insert and pins, resting on the floor at z=0. The cable does not end in mid-air."
+    },
+    {
+      "id": "J10",
+      "pair": "kb_case_bolts <-> kb_case",
+      "intent": "fastener",
+      "status": "PASS",
+      "note": "Bolt heads sit against the underside with no visible gap in the side and underside views."
+    }
+  ],
+  "structural_review": {
+    "fastening": "PASS - Caps, knob, bar foot, bolts and cable fittings are all seated, with no floating part visible.",
+    "load_path": "PASS - Keycaps to switch bars to case to bar foot and pads to ground is legible in the section.",
+    "stability": "PASS - Grounded at z=0 with a 50.7 mm stability margin.",
+    "material_grain_direction": "N/A - Moulded plastic and metal parts only."
+  },
+  "severity_counts": {
+    "S0": 0,
+    "S1": 0,
+    "S2": 0,
+    "S3": 4
+  },
+  "findings": [
+    {
+      "id": "F01",
+      "severity": "S3",
+      "location": "kb_usb_shell and kb_usb_plug at the rear port, 04 Macro 2",
+      "observed": "The right-angle plug hides its metal shell, the dark slot behind it is visibly larger than the connector, and the rounded ends of the port show a few straight segments. Bounds place the shell and the plug nose inside the case rear face.",
+      "impact": "The plug is seated, but the insertion is hard to read at close range.",
+      "fix_instruction": "Shrink the slot to about 0.5 mm clearance around the shell, leave about 1 mm of metal visible, and use at least 6 segments per rounded port end."
+    },
+    {
+      "id": "F02",
+      "severity": "S3",
+      "location": "kb_keycaps_ivory and kb_keycaps_accent, 04 Macros 1 and 3",
+      "observed": "Keycap corners are single flat chamfers, which gives octagonal tops, and the tops have no visible dish.",
+      "impact": "The caps look simplified at roughly 10 cm; at normal desk distance they read correctly.",
+      "fix_instruction": "Add a shallow dish through the normal map. If triangles allow, use two-segment corners on Esc, Enter and the outer columns."
+    },
+    {
+      "id": "F03",
+      "severity": "S3",
+      "location": "05_cross_section.png, both panels",
+      "observed": "The keyboard fills only about 115 px and 170 px of the 560 px panels, roughly 1 mm per pixel. Caps, switch bars, case, knob and bar foot are legible; the inside of the USB slot is not.",
+      "impact": "This is an evidence limit, not an asset defect: USB seating had to be judged from bounds and Macro 2.",
+      "fix_instruction": "Frame the section cameras to the cut part's bounds and add a separate crop for the USB port."
+    },
+    {
+      "id": "F04",
+      "severity": "S3",
+      "location": "kb_usb_plug, 04 Macro 2",
+      "observed": "The brushed-metal finish smears into a blotchy highlight along the top bevel, and the side face is a flat grey.",
+      "impact": "The plug reads closer to painted plastic than to brushed metal.",
+      "fix_instruction": "Give the connector UV islands more texture resolution and a cleaner bevel normal."
+    }
+  ],
+  "summary": "PASS with no S0, S1 or S2: caps, switch bars, case, knob, bar foot and cable fittings are all seated, normals are clean, and FBX, LOD1 and GLB match. Four optional S3 items cover USB legibility, keycap shape, section framing and connector finish."
+}

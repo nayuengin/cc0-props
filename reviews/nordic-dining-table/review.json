@@ -1,0 +1,193 @@
+{
+  "prop_id": "nordic-dining-table",
+  "round": 2,
+  "reviewed_at": "2026-12-25T00:00:00Z",
+  "reviewer_model": "claude-opus-5-6 (effort:max, independent)",
+  "verdict": "PASS",
+  "blind_identification": "The task prompt had already named the prop, so this was a recognisability check and not a true blind test. From the hero image alone I see a rectangular Scandinavian / mid-century dining table in oak for about four people, with a recessed apron, splayed tapered legs, brass ferrules and small levelling feet. Object and purpose are clear at once, and the black line at the near apron corner from round 1 is no longer visible.",
+  "evidence_inspected": [
+    "01_hero_blind.png",
+    "02_multiview_sheet.png",
+    "03_clay_wire_sheet.png",
+    "04_closeup_joints.png",
+    "05_cross_section.png",
+    "06_export_reimport_compare.png",
+    "metrics.json"
+  ],
+  "parts_checked": [
+    {
+      "id": "P01",
+      "name": "Tabletop (one solid with six board seams)",
+      "status": "PASS"
+    },
+    {
+      "id": "P02",
+      "name": "Apron rails (2 long, 2 short)",
+      "status": "PASS"
+    },
+    {
+      "id": "P03",
+      "name": "Centre rail",
+      "status": "PASS"
+    },
+    {
+      "id": "P04",
+      "name": "Legs with posts (4)",
+      "status": "PASS"
+    },
+    {
+      "id": "P05",
+      "name": "Brass ferrules (4)",
+      "status": "PASS"
+    },
+    {
+      "id": "P06",
+      "name": "Levelling feet: pad, stem, nut (4 sets)",
+      "status": "PASS"
+    },
+    {
+      "id": "P07",
+      "name": "Steel corner braces (4)",
+      "status": "PASS"
+    },
+    {
+      "id": "P08",
+      "name": "Leg bolts and brace screws",
+      "status": "PASS"
+    },
+    {
+      "id": "P09",
+      "name": "Tabletop buttons and screws (6 sets)",
+      "status": "PASS"
+    },
+    {
+      "id": "P10",
+      "name": "LOD1 export",
+      "status": "PASS"
+    },
+    {
+      "id": "P11",
+      "name": "FBX and GLB exports",
+      "status": "PASS"
+    }
+  ],
+  "joints_checked": [
+    {
+      "id": "J01",
+      "pair": "Foot pads <-> floor",
+      "intent": "grounding",
+      "status": "PASS",
+      "note": "Pad z-min is 0.000 on all four feet; Macro 3 shows the pad sitting on the floor with a contact shadow."
+    },
+    {
+      "id": "J02",
+      "pair": "Leveller stem and nut <-> ferrule",
+      "intent": "fastener",
+      "status": "PASS",
+      "note": "The stem now reaches z 0.052, which is 30.5 mm into the ferrule and 7 mm into the leg end (round 1: 1.0 mm into the ferrule). The nut top is flush with the ferrule underside at z 0.0215."
+    },
+    {
+      "id": "J03",
+      "pair": "Leg end <-> ferrule",
+      "intent": "socket",
+      "status": "PASS",
+      "note": "Leg runs 15 mm into the ferrule (leg z-min 0.045, ferrule top 0.060); Macro 3 shows a closed rim around the wood."
+    },
+    {
+      "id": "J04",
+      "pair": "Leg shoulder <-> apron underside",
+      "intent": "shoulder bearing",
+      "status": "PASS",
+      "note": "Shoulder closes against the rail underside in Macro 2; only a thin contact shadow is visible."
+    },
+    {
+      "id": "J05",
+      "pair": "Leg post <-> corner brace",
+      "intent": "fastener",
+      "status": "PASS",
+      "note": "Two hex bolts pass through the plate into the post, which reaches the tabletop underside at z 0.712."
+    },
+    {
+      "id": "J06",
+      "pair": "Corner brace <-> apron rails",
+      "intent": "fastener",
+      "status": "PASS",
+      "note": "Flanges sit flush on the rail inner faces, one screw each, 13 mm into a 24 mm rail with no break-out."
+    },
+    {
+      "id": "J07",
+      "pair": "Long rail <-> short rail (mitre)",
+      "intent": "mitre",
+      "status": "PASS",
+      "note": "Prior F01 is fixed. The black strip is gone in the hero, Macro 2 and Macro 4, and the corner is a narrow wood-coloured arris. Rail extents (long x-max 0.6534, short y-min -0.3284) are consistent with both rails ending at one shared point, and the plan section is closed at all four corners."
+    },
+    {
+      "id": "J08",
+      "pair": "Centre rail <-> long rails",
+      "intent": "mortise",
+      "status": "PASS",
+      "note": "Rail ends run 14 mm into each long rail and stop 10 mm short of the outer face; continuous in the plan section."
+    },
+    {
+      "id": "J09",
+      "pair": "Tabletop <-> apron (buttons)",
+      "intent": "fastener",
+      "status": "PASS",
+      "note": "Six buttons run 6 mm into the rails; their screws go 8 mm into the 28 mm top and do not break through."
+    },
+    {
+      "id": "J10",
+      "pair": "Board <-> board",
+      "intent": "edge joint",
+      "status": "PASS",
+      "note": "The top is now one solid mesh. The wireframe shows edges along all five seams, and in Macro 4 the nearest seam reads as a thin darker line along the grain with no gap."
+    }
+  ],
+  "structural_review": {
+    "fastening": "PASS - Steel corner braces take two hex bolts into each leg post and one screw per flange into the rails, and six screwed buttons hold the top. The apron mitre now closes cleanly.",
+    "load_path": "PASS - The top rests on the rails and leg posts at z 0.712, the leg shoulder bears on the rail underside at z 0.634, the leg seats in the ferrule, and the stem, nut and pad carry load to the floor. The ferrule and leveller were judged from metrics and Macro 3 because the section does not cut them (F03).",
+    "stability": "PASS - Grounded at z 0, centre of mass central in plan at 0.670 m height, stability margin 0.386 m.",
+    "material_grain_direction": "PASS - Grain follows the length of the boards, rails and legs. Prior F03 is fixed: all six boards share one grain scale in the hero and top views, with small tone differences between boards."
+  },
+  "severity_counts": {
+    "S0": 0,
+    "S1": 0,
+    "S2": 0,
+    "S3": 4
+  },
+  "findings": [
+    {
+      "id": "F01",
+      "severity": "S3",
+      "location": "Oak on the tabletop, apron and legs at macro range (Macro 1, Macro 2, Macro 4)",
+      "observed": "Prior F02 no longer blocks. The atlas is now 2048 px, roughly 1.0 to 1.2 mm per texel (reviewer estimate from surface area), which meets the target of about 1 mm set in round 1. Growth rings now have defined edges where round 1 was smeared. At macro range the band edges are still serrated, and no oak pores can be made out.",
+      "impact": "Minor. The surface reads as wood in the hero and in every macro. The texel steps show only at macro range, where the grain looks closer to softwood than oak.",
+      "fix_instruction": "Optional: overlap the UVs of the four legs and shrink the islands of hidden faces to free atlas space for the top, and add short, fine pore marks along the grain."
+    },
+    {
+      "id": "F02",
+      "severity": "S3",
+      "location": "LOD1 (06_export_reimport_compare.png, centre panel, and metrics.json)",
+      "observed": "Prior F04 is fixed: the LOD1 panel shows no dark streaks and matches the FBX and GLB panels in shape, supports and material. LOD1 keeps 5778 of 7808 triangles, a saving of 26%, compared with 39% in round 1 (4766 of 7852).",
+      "impact": "The LOD switch should look right, but it gives little performance benefit.",
+      "fix_instruction": "Optional: reduce the rings on the legs and feet and remove any hidden hardware still present in LOD1, keeping UV borders protected."
+    },
+    {
+      "id": "F03",
+      "severity": "S3",
+      "location": "Evidence coverage (03_clay_wire_sheet.png, 04_closeup_joints.png, 05_cross_section.png)",
+      "observed": "The leg section plane still leaves the splayed legs at mid-height, so the ferrule and leveller are never shown cut. The normals view still covers only faces visible from above, and only one of the four outer mitres has a macro.",
+      "impact": "No defect is indicated: metrics report no boundary, non-manifold or degenerate geometry, and the underside render looks complete. The ferrule interior and the underside normals are still not proven by an image.",
+      "fix_instruction": "Optional: add a section plane that contains one leg's splayed axis down to the pad, and an underside normals view."
+    },
+    {
+      "id": "F04",
+      "severity": "S3",
+      "location": "Collider (metrics.json: collider_triangles 12, collider_mode boxes)",
+      "observed": "Twelve triangles is a single box, which cannot describe both the top and the four legs. The evidence does not show its extents.",
+      "impact": "Either the legs have no collision, or the space under the top is blocked for chairs and avatars.",
+      "fix_instruction": "Optional: use one box for the top and apron plus one per leg, or confirm that the single box covers only the top."
+    }
+  ],
+  "summary": "PASS: all four blocking findings from round 1 are resolved, with no black strip on the apron mitre, sharper oak on a 2048 px atlas, one grain scale across the six boards, and an LOD1 that matches LOD0 without dark streaks. No S0, S1 or S2 defect was found in the evidence, and the four S3 notes cover grain serration at macro range, a small LOD1 saving, missing section and underside normals views, and a single-box collider."
+}

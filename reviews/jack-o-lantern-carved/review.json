@@ -1,0 +1,160 @@
+{
+  "prop_id": "jack-o-lantern-carved",
+  "round": 2,
+  "reviewed_at": "2026-12-25T00:00:00Z",
+  "reviewer_model": "claude-opus-5-6 (effort:max, independent)",
+  "verdict": "PASS",
+  "blind_identification": "A carved Halloween pumpkin lantern (jack-o'-lantern): ribbed orange body with fine speckles, triangular eyes and nose, a zig-zag grin lit warmly from inside, a separately cut lid with a locating notch, and a curved fluted stem. The purpose was obvious at once. From the hero angle only the glow is visible, not the candle itself.",
+  "evidence_inspected": [
+    "01_hero_blind.png",
+    "02_multiview_sheet.png",
+    "03_clay_wire_sheet.png",
+    "04_closeup_joints.png",
+    "05_cross_section.png",
+    "06_export_reimport_compare.png",
+    "metrics.json"
+  ],
+  "parts_checked": [
+    {
+      "id": "P01",
+      "name": "pumpkin_shell body form and outline (R1 F03 resolved: smooth in all elevations, only slight corners at macro range)",
+      "status": "PASS"
+    },
+    {
+      "id": "P02",
+      "name": "pumpkin_shell carved openings (real through-cuts; R1 F01 and F02 resolved: no colour leak by the nose, clean cut edges)",
+      "status": "PASS"
+    },
+    {
+      "id": "P03",
+      "name": "pumpkin_lid",
+      "status": "PASS"
+    },
+    {
+      "id": "P04",
+      "name": "pumpkin_stem (R1 F02 resolved: soft fibre streaks along the flutes)",
+      "status": "PASS"
+    },
+    {
+      "id": "P05",
+      "name": "candle_wax with candle_run_a and candle_run_b (R1 F04 resolved: rim, wick and flame visible through the mouth)",
+      "status": "PASS"
+    },
+    {
+      "id": "P06",
+      "name": "candle_wick",
+      "status": "PASS"
+    },
+    {
+      "id": "P07",
+      "name": "candle_flame (optional polish in F01)",
+      "status": "PASS"
+    }
+  ],
+  "joints_checked": [
+    {
+      "id": "J01",
+      "pair": "pumpkin_shell <-> ground",
+      "intent": "grounding",
+      "status": "PASS",
+      "note": "Bounding box starts at z=0.000. Macro 4 shows the rib lobes on the floor with a contact shadow."
+    },
+    {
+      "id": "J02",
+      "pair": "pumpkin_lid <-> pumpkin_shell",
+      "intent": "tapered plug seat with notch key",
+      "status": "PASS",
+      "note": "Both sections show a plug that is wider at the top than at the bottom, so the lid cannot drop through. The notch tab is real geometry in Macro 2. The seat is only a few pixels tall in the section (see F05)."
+    },
+    {
+      "id": "J03",
+      "pair": "pumpkin_stem <-> pumpkin_lid",
+      "intent": "socket",
+      "status": "PASS",
+      "note": "Stem starts at z=0.2112, inside the lid's height range (0.1985-0.2275), and Macro 2 shows no outer gap at the stem foot."
+    },
+    {
+      "id": "J04",
+      "pair": "candle_wax <-> pumpkin_shell inner floor",
+      "intent": "seating",
+      "status": "PASS",
+      "note": "Candle bottom at z=0.0225 meets the inner floor in both section panels."
+    },
+    {
+      "id": "J05",
+      "pair": "candle_wick <-> candle_wax",
+      "intent": "embedded wick",
+      "status": "PASS",
+      "note": "Wick starts at z=0.0413, 11.2 mm below the wax rim at 0.0525, and rises from inside the melted well."
+    },
+    {
+      "id": "J06",
+      "pair": "candle_flame <-> candle_wick",
+      "intent": "flame on wick",
+      "status": "PASS",
+      "note": "Flame base z=0.0548 overlaps the wick tip at z=0.0585 by 3.7 mm; the join is visible in Macro 3."
+    },
+    {
+      "id": "J07",
+      "pair": "candle_run_a / candle_run_b <-> candle_wax",
+      "intent": "fused drip",
+      "status": "PASS",
+      "note": "Drip bounds overlap the front side of the candle and no floating drip is visible."
+    }
+  ],
+  "structural_review": {
+    "fastening": "PASS - The lid is a removable tapered plug keyed by a notch tab, and the stem foot is embedded in the lid. No separate fasteners are expected.",
+    "load_path": "PASS - Lid and stem rest in the tapered opening, carried by a thick shell down to the rib lobes on the ground. The candle stands on the inner floor.",
+    "stability": "PASS - Centre of mass at z=0.120 m, about 0.5 mm from the axis, with a 44.0 mm margin.",
+    "material_grain_direction": "PASS - Stem fibres follow the twisted flutes."
+  },
+  "severity_counts": {
+    "S0": 0,
+    "S1": 0,
+    "S2": 0,
+    "S3": 5
+  },
+  "findings": [
+    {
+      "id": "F01",
+      "severity": "S3",
+      "location": "candle_flame - Macro 3 and Front view",
+      "observed": "The flame is flat white with no colour gradient, and its outline in Macro 3 is angular, with roughly eight visible corners.",
+      "impact": "It is recognisable as a flame on a wick, but looks like a paper cut-out at close range in the middle of the mouth.",
+      "fix_instruction": "Optional: shade the emission from pale yellow at the core to orange at the tip and edge, and add a ring or two at the shoulder. 76 triangles are free under the 5000 limit."
+    },
+    {
+      "id": "F02",
+      "severity": "S3",
+      "location": "candle_wax - Macro 1 and Macro 3",
+      "observed": "The wax is close in brightness and hue to the cavity wall behind it, so the rim has little contrast. In Macro 1 the visible part reads as a pale block beside the wick.",
+      "impact": "The candle is identified mainly by its flame and wick rather than by the wax.",
+      "fix_instruction": "Optional: lower the wax emission slightly, or darken the cavity wall directly behind the candle."
+    },
+    {
+      "id": "F03",
+      "severity": "S3",
+      "location": "pumpkin_shell skin - Macros 1 to 4",
+      "observed": "The new speckles are soft yellow-green dots of similar size, spread evenly over the skin.",
+      "impact": "They break up the flat orange noted in R1 F06, but look slightly blurry and stamped at close range.",
+      "fix_instruction": "Optional: vary the size and density, cluster the speckles toward the shoulders and rib crests, and sharpen the smallest ones."
+    },
+    {
+      "id": "F04",
+      "severity": "S3",
+      "location": "LOD1 - 06 re-import",
+      "observed": "The rib valleys appear as thinner, darker lines than in the FBX and GLB renders.",
+      "impact": "Slight shading change at the LOD switch. The outline, openings and materials match.",
+      "fix_instruction": "Optional: transfer the LOD0 normals to LOD1, or keep one more edge loop beside each valley."
+    },
+    {
+      "id": "F05",
+      "severity": "S3",
+      "location": "pumpkin_lid seat and pumpkin_stem foot - 05_cross_section.png",
+      "observed": "The lid seat is still only a few pixels tall, and small dark wedges remain beside the stem foot in the right section. The magnified section requested in R1 F05 was not added.",
+      "impact": "Both contacts were judged at the limit of image resolution. This is a limit of the evidence; no outer gap is visible in Macro 2.",
+      "fix_instruction": "Optional: add a magnified section of the lid edge and stem foot."
+    }
+  ],
+  "summary": "PASS: all four R1 S2 findings are resolved - the colour leak by the nose is gone, cut edges and stem fibres are clean, the body outline is smooth in every elevation, and the flame, wick and wax rim are visible through the mouth. No new S0-S2 defect was found; five optional S3 items remain, led by the flat white, angular flame."
+}

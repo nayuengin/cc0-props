@@ -1,0 +1,226 @@
+{
+  "prop_id": "iron-bound-treasure-chest",
+  "round": 3,
+  "reviewed_at": "2026-12-25T00:00:00Z",
+  "reviewer_model": "claude-opus-5-6 (effort:max, independent)",
+  "verdict": "PASS",
+  "blind_identification": "Closed wooden treasure chest with a barrel-vault lid, bound in riveted dark iron straps, with a hasp and padlock over a keyhole plate on the front and a drop-ring handle on the visible end. Its use as lockable storage for valuables was clear at once, and the ironwork showed no camouflage-like pattern. The review brief had already named the prop, so this confirms that it reads clearly but is not a true blind test.",
+  "evidence_inspected": [
+    "01_hero_blind.png",
+    "02_multiview_sheet.png",
+    "03_clay_wire_sheet.png",
+    "04_closeup_joints.png",
+    "05_cross_section.png",
+    "06_export_reimport_compare.png",
+    "metrics.json"
+  ],
+  "parts_checked": [
+    {
+      "id": "P01",
+      "name": "Oak long walls and lid staves (slightly soft up close, F02)",
+      "status": "PASS"
+    },
+    {
+      "id": "P02",
+      "name": "Oak end walls, lid ends and floor",
+      "status": "PASS"
+    },
+    {
+      "id": "P03",
+      "name": "Iron bands, lid hoops and corner irons (round 2 F01 resolved, no patch pattern)",
+      "status": "PASS"
+    },
+    {
+      "id": "P04",
+      "name": "Escutcheon, hasp and handle plates (round 2 F01 resolved, no patch pattern)",
+      "status": "PASS"
+    },
+    {
+      "id": "P05",
+      "name": "Padlock body with recessed keyhole",
+      "status": "PASS"
+    },
+    {
+      "id": "P06",
+      "name": "Round bars: ring handles, loops, staple and shackle",
+      "status": "PASS"
+    },
+    {
+      "id": "P07",
+      "name": "Rivets (optional polish, F03)",
+      "status": "PASS"
+    },
+    {
+      "id": "P08",
+      "name": "Rear hinge barrels (optional polish, F04)",
+      "status": "PASS"
+    },
+    {
+      "id": "P09",
+      "name": "Skids, left and right (optional polish, F06)",
+      "status": "PASS"
+    },
+    {
+      "id": "P10",
+      "name": "Hollow interior of body and lid",
+      "status": "PASS"
+    },
+    {
+      "id": "P11",
+      "name": "Normals view, all visible exterior faces (no red)",
+      "status": "PASS"
+    },
+    {
+      "id": "P12",
+      "name": "UV checker (no severe stretch)",
+      "status": "PASS"
+    },
+    {
+      "id": "P13",
+      "name": "FBX, LOD1 and GLB re-imports (shape, bounds and material match)",
+      "status": "PASS"
+    }
+  ],
+  "joints_checked": [
+    {
+      "id": "J01",
+      "pair": "Skids <-> ground",
+      "intent": "grounding",
+      "status": "PASS",
+      "note": "min_z = 0.0 and grounded_ok = true. Macro 4 shows the skid standing on the floor."
+    },
+    {
+      "id": "J02",
+      "pair": "Skids <-> floor boards",
+      "intent": "housed joint",
+      "status": "PASS",
+      "note": "Skid tops reach z = 30 mm and the boards start at z = 22 mm, so the skids are let in by 8 mm."
+    },
+    {
+      "id": "J03",
+      "pair": "Lid <-> body rim",
+      "intent": "seated closure",
+      "status": "PASS",
+      "note": "Both sections show a continuous wall with an inner lip across the parting line."
+    },
+    {
+      "id": "J04",
+      "pair": "Hinge barrels <-> lid and body straps",
+      "intent": "hinge",
+      "status": "PASS",
+      "note": "In Macro 3 the three-knuckle barrel sits on the parting line and spans the strap width, with a rivet through the strap just below it."
+    },
+    {
+      "id": "J05",
+      "pair": "Straps <-> bands and boards",
+      "intent": "fastener",
+      "status": "PASS",
+      "note": "Straps step over the horizontal bands and carry rivets on both lid and body. No z-fighting is visible at the overlaps."
+    },
+    {
+      "id": "J06",
+      "pair": "Staple <-> hasp slot",
+      "intent": "pass-through",
+      "status": "PASS",
+      "note": "Macro 1 shows a real slot, with the staple leaving and returning through it."
+    },
+    {
+      "id": "J07",
+      "pair": "Padlock shackle <-> staple and lock body",
+      "intent": "hanging lock",
+      "status": "PASS",
+      "note": "The shackle runs through the staple and both legs enter the lock body."
+    },
+    {
+      "id": "J08",
+      "pair": "Ring handles <-> loops <-> backplates",
+      "intent": "hanging ring on riveted plate",
+      "status": "PASS",
+      "note": "Macro 2 shows the loop leaving the riveted plate above the closed ring and returning to it below."
+    },
+    {
+      "id": "J09",
+      "pair": "Keyholes <-> escutcheon and padlock",
+      "intent": "real recess",
+      "status": "PASS",
+      "note": "The padlock keyhole shows side walls in Macro 1. The escutcheon keyhole is cropped there, but a lit inner surface is visible inside the opening."
+    },
+    {
+      "id": "J10",
+      "pair": "Corner irons <-> bottom band",
+      "intent": "lapped",
+      "status": "PASS",
+      "note": "The band laps over the corner iron with no gap or z-fighting in Macro 4."
+    },
+    {
+      "id": "J11",
+      "pair": "Hasp leaf <-> lid",
+      "intent": "riveted plate",
+      "status": "PASS",
+      "note": "The leaf follows the curve of the lid with no visible gap, and two small rivets sit just above its hinge in the hero."
+    }
+  ],
+  "structural_review": {
+    "fastening": "PASS - Straps, plates, corner irons and the hasp leaf are riveted, and the skids are let into the floor by 8 mm.",
+    "load_path": "PASS - The lid bears on the body rim through a lipped joint, and walls and floor bear on two skids that run from front to back under both long walls.",
+    "stability": "PASS - Centre of mass is at (0.000, 0.006, 0.225) m with a stability margin of 179 mm.",
+    "material_grain_direction": "PASS - Grain follows the length of each board on the front, ends and lid staves."
+  },
+  "severity_counts": {
+    "S0": 0,
+    "S1": 0,
+    "S2": 0,
+    "S3": 6
+  },
+  "findings": [
+    {
+      "id": "F01",
+      "severity": "S3",
+      "location": "Iron surfaces: bands, straps, escutcheon and ring handles (04 all macros)",
+      "observed": "The camouflage-like patches from round 2 are gone, and bright wear is now mostly on the hasp, padlock, lid front edge, ring handles and bottom corners. Soft hammer dishes show on the lid strap in Macro 3, but the escutcheon in Macro 1 and the bottom band in Macro 4 look almost smooth. On the ring in Macro 2 the polished area starts along a fairly abrupt edge.",
+      "impact": "The metal reads clearly as dark iron, but at arm's length it looks closer to rolled sheet than to hand-forged strap.",
+      "fix_instruction": "If this surface is reworked, deepen the hammer dishes slightly in the normal map on the escutcheon and bands, and soften the edge of the polished area on the rings. Do not bring patches back into the albedo."
+    },
+    {
+      "id": "F02",
+      "severity": "S3",
+      "location": "Oak boards (04 all macros)",
+      "observed": "At macro distance the grain fibres are still slightly blurred, and the pores are short dark dashes of similar length on every board.",
+      "impact": "The boards read clearly as oak at normal viewing distance and are only a little soft at arm's length.",
+      "fix_instruction": "If atlas space can be freed from the interior, sharpen the fibre lines and vary the pore length from board to board."
+    },
+    {
+      "id": "F03",
+      "severity": "S3",
+      "location": "Rivet heads and hasp slot ends (04 Macros 1, 3 and 4)",
+      "observed": "Rivet heads have a visibly angular outline, clearest on the rivet below the hinge in Macro 3. The rounded end of the hasp slot in Macro 1 is also made of a few straight segments.",
+      "impact": "Noticeable only at very close range on small parts. At hero distance the rivets read as round.",
+      "fix_instruction": "Smooth the heads in the normal map, or move triangles from rarely seen rivets to those around the lock and handles. Only 22 triangles remain in the budget."
+    },
+    {
+      "id": "F04",
+      "severity": "S3",
+      "location": "Rear hinge barrels (04 Macro 3)",
+      "observed": "The barrel shows three knuckles, but its visible end is a plain closed face with no pin. The reddish specks reported in round 2 are not visible in this round's Back view.",
+      "impact": "The part still reads as a hinge and is supported on both sides of the parting line.",
+      "fix_instruction": "Add small pin heads at the barrel ends if triangles can be saved elsewhere."
+    },
+    {
+      "id": "F05",
+      "severity": "S3",
+      "location": "LOD1 (06 centre panel, metrics.json)",
+      "observed": "LOD1 keeps 5510 of 7978 triangles, a reduction of about 31 percent. Shape, bounds and material match LOD0.",
+      "impact": "Nothing is broken, but LOD1 saves little at distance.",
+      "fix_instruction": "Aim for about half of LOD0 by simplifying the rivets and round bars first, while keeping the lock, handles and strap steps."
+    },
+    {
+      "id": "F06",
+      "severity": "S3",
+      "location": "Skid, lower corner and end grain (04 Macro 4)",
+      "observed": "The small chamfer face at the lower corner of the skid is solid black. metrics.json reports 0 boundary edges, so the face is present and the fault is most likely in the baked texture. The end grain beside it is an even mottle that looks more like cork than oak.",
+      "impact": "Visible only from floor level at close range, on a part that is mostly hidden under the chest.",
+      "fix_instruction": "Give the skid corner faces a valid UV area inside the skid island and bake again. Use growth rings or ray lines for the end grain."
+    }
+  ],
+  "summary": "The camouflage-like iron surface that caused the round 2 rejection is gone, and the straps now read as dark iron with wear mostly on handled and knocked areas. No S0, S1 or S2 defect was found in structure, joinery, materials, normals or exports, so the prop passes with six optional polish items."
+}

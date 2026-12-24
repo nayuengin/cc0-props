@@ -1,0 +1,200 @@
+{
+  "prop_id": "lounge-armchair-linen",
+  "round": 1,
+  "reviewed_at": "2026-12-25T00:00:00Z",
+  "reviewer_model": "claude-opus-5-6 (effort:max, independent)",
+  "verdict": "PASS",
+  "blind_identification": "A Scandinavian mid-century lounge armchair with an oak frame, sloping armrests, a slatted back and seat, and two thick oatmeal-coloured linen cushions. Recognised at once as living-room or lounge seating.",
+  "evidence_inspected": [
+    "01_hero_blind.png",
+    "02_multiview_sheet.png",
+    "03_clay_wire_sheet.png",
+    "04_closeup_joints.png",
+    "05_cross_section.png",
+    "06_export_reimport_compare.png",
+    "metrics.json"
+  ],
+  "parts_checked": [
+    {
+      "id": "P01",
+      "name": "front_leg_L / front_leg_R",
+      "status": "PASS"
+    },
+    {
+      "id": "P02",
+      "name": "rear_post_L / rear_post_R",
+      "status": "PASS"
+    },
+    {
+      "id": "P03",
+      "name": "side_rail_L / side_rail_R",
+      "status": "PASS"
+    },
+    {
+      "id": "P04",
+      "name": "armrest_L / armrest_R",
+      "status": "PASS"
+    },
+    {
+      "id": "P05",
+      "name": "tenon_wedge_L / tenon_wedge_R",
+      "status": "PASS"
+    },
+    {
+      "id": "P06",
+      "name": "front_rail_bolt_L / front_rail_bolt_R",
+      "status": "PASS"
+    },
+    {
+      "id": "P07",
+      "name": "rear_rail_bolt_L / rear_rail_bolt_R",
+      "status": "PASS"
+    },
+    {
+      "id": "P08",
+      "name": "front_rail",
+      "status": "PASS"
+    },
+    {
+      "id": "P09",
+      "name": "rear_rail",
+      "status": "PASS"
+    },
+    {
+      "id": "P10",
+      "name": "crest_rail",
+      "status": "PASS"
+    },
+    {
+      "id": "P11",
+      "name": "back_slat_0 to back_slat_2",
+      "status": "PASS"
+    },
+    {
+      "id": "P12",
+      "name": "seat_slat_0 to seat_slat_5",
+      "status": "PASS"
+    },
+    {
+      "id": "P13",
+      "name": "seat_cushion",
+      "status": "PASS"
+    },
+    {
+      "id": "P14",
+      "name": "back_cushion",
+      "status": "PASS"
+    }
+  ],
+  "joints_checked": [
+    {
+      "id": "J01",
+      "pair": "front legs and rear posts <-> ground",
+      "intent": "grounding",
+      "status": "PASS",
+      "note": "All four feet are cut flat at z=0, and Macro 1 shows the front foot on the floor."
+    },
+    {
+      "id": "J02",
+      "pair": "side rails <-> front legs and rear posts",
+      "intent": "mortise",
+      "status": "PASS",
+      "note": "The side-frame section shows the rail ends seated inside both the leg and the post."
+    },
+    {
+      "id": "J03",
+      "pair": "front_rail <-> front legs",
+      "intent": "mortise and bolt",
+      "status": "PASS",
+      "note": "The rail enters each leg by 11 mm and is backed by a capped bolt on the outside."
+    },
+    {
+      "id": "J04",
+      "pair": "rear_rail <-> rear posts",
+      "intent": "mortise and bolt",
+      "status": "PASS",
+      "note": "The rail enters each post by 10 mm and is backed by a capped bolt."
+    },
+    {
+      "id": "J05",
+      "pair": "armrests <-> front legs",
+      "intent": "wedged through-tenon",
+      "status": "PASS",
+      "note": "The leg passes through the armrest, stands slightly proud and carries a real dark wedge (Macro 2)."
+    },
+    {
+      "id": "J06",
+      "pair": "armrests <-> rear posts",
+      "intent": "blind tenon",
+      "status": "PASS",
+      "note": "The section shows the armrest continuing into the post, and Macro 3 shows a tight shoulder with no gap."
+    },
+    {
+      "id": "J07",
+      "pair": "back slats and crest_rail <-> rear posts",
+      "intent": "mortise",
+      "status": "PASS",
+      "note": "The ends sit 12 mm inside the posts, and Macro 4 shows clean shoulders."
+    },
+    {
+      "id": "J08",
+      "pair": "seat slats <-> side rails",
+      "intent": "housed joint",
+      "status": "PASS",
+      "note": "The slats enter the rails by 10 mm at each end."
+    },
+    {
+      "id": "J09",
+      "pair": "seat_cushion <-> seat slats and front_rail",
+      "intent": "resting",
+      "status": "PASS",
+      "note": "The cushion section shows it lying on the slats. The top of the front rail is level with the slat deck."
+    },
+    {
+      "id": "J10",
+      "pair": "back_cushion <-> back slats and seat_cushion",
+      "intent": "resting",
+      "status": "PASS",
+      "note": "The cushion leans on the slats and rests on the back of the seat cushion, with soft contact and no visible clipping."
+    }
+  ],
+  "structural_review": {
+    "fastening": "PASS - Wedged through-tenons at the front legs, blind tenons at the rear posts, and capped bolts on the front and rear rails.",
+    "load_path": "PASS - Seat load goes from cushion to slats, side rails and legs. Back load goes from cushion to slats and crest rail, then into the rear posts.",
+    "stability": "PASS - Four feet at z=0, centre of mass inside the footprint, 277 mm margin.",
+    "material_grain_direction": "PASS - Grain follows the length of the legs, posts, rails, slats and arms, and the exposed tenon end has a different, end-grain pattern."
+  },
+  "severity_counts": {
+    "S0": 0,
+    "S1": 0,
+    "S2": 0,
+    "S3": 3
+  },
+  "findings": [
+    {
+      "id": "F01",
+      "severity": "S3",
+      "location": "Oak grain - 04 Macro 2, Macro 3 and Macro 4",
+      "observed": "The grain bands have ragged, stepped edges at close range and look a little like contour lines on a map.",
+      "impact": "The wood reads correctly as oak at normal distance, and only looks less natural when the viewer is very close.",
+      "fix_instruction": "Smooth the band edges, make the dark lines thinner, and add fine pores along the grain."
+    },
+    {
+      "id": "F02",
+      "severity": "S3",
+      "location": "Linen weave - 04 Macro 4, 01 hero",
+      "observed": "The weave shows as squares of about 3-4 mm, which is coarse for linen, and faint curved moire lines appear on the cushion faces in the hero.",
+      "impact": "It still reads as woven fabric, but slightly closer to a waffle weave.",
+      "fix_instruction": "Reduce the weave spacing to about 1-1.5 mm and keep its normal strength low so it does not shimmer at distance."
+    },
+    {
+      "id": "F03",
+      "severity": "S3",
+      "location": "Cushion mesh - 03 wireframe",
+      "observed": "Each cushion uses 1932 triangles, many of them in dense corner rings that fan into long slivers towards the middle of each face. No shading artefact is visible.",
+      "impact": "No visible effect now, but the middle of the cushion has few points to shape.",
+      "fix_instruction": "Spread the loops more evenly across the faces, which would also allow a slight sitting hollow for a used, comfortable look."
+    }
+  ],
+  "summary": "Passes with no S0, S1 or S2 findings: every frame joint is seated, the cushions rest on real slats, and the materials and exports hold up across all six evidence images. The three S3 notes are optional polish."
+}

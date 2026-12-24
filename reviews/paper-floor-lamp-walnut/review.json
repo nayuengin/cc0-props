@@ -1,0 +1,224 @@
+{
+  "prop_id": "paper-floor-lamp-walnut",
+  "round": 1,
+  "reviewed_at": "2026-12-25T00:00:00Z",
+  "reviewer_model": "claude-opus-5-6 (effort:max, independent)",
+  "verdict": "PASS",
+  "blind_identification": "A Japanese andon-style floor lamp: a square dark-wood lattice around a lit paper cylinder, on a square wooden base with a cord and two-blade plug. Its purpose, soft ambient room light, was clear before reading any metadata.",
+  "evidence_inspected": [
+    "01_hero_blind.png",
+    "02_multiview_sheet.png",
+    "03_clay_wire_sheet.png",
+    "04_closeup_joints.png",
+    "05_cross_section.png",
+    "06_export_reimport_compare.png",
+    "metrics.json"
+  ],
+  "parts_checked": [
+    {
+      "id": "P01",
+      "name": "Plinth",
+      "status": "PASS"
+    },
+    {
+      "id": "P02",
+      "name": "Floor pads (4)",
+      "status": "PASS"
+    },
+    {
+      "id": "P03",
+      "name": "Corner stiles (4)",
+      "status": "PASS"
+    },
+    {
+      "id": "P04",
+      "name": "Lower and upper ring rails (8)",
+      "status": "PASS"
+    },
+    {
+      "id": "P05",
+      "name": "Lattice crossbars (16)",
+      "status": "PASS"
+    },
+    {
+      "id": "P06",
+      "name": "Lattice uprights (8)",
+      "status": "PASS"
+    },
+    {
+      "id": "P07",
+      "name": "Washi shade",
+      "status": "PASS"
+    },
+    {
+      "id": "P08",
+      "name": "Shade carriers (2)",
+      "status": "PASS"
+    },
+    {
+      "id": "P09",
+      "name": "Shade pins (4)",
+      "status": "PASS"
+    },
+    {
+      "id": "P10",
+      "name": "Brass post and flange",
+      "status": "PASS"
+    },
+    {
+      "id": "P11",
+      "name": "Socket and bulb",
+      "status": "PASS"
+    },
+    {
+      "id": "P12",
+      "name": "Cord, grommet and strain-relief boots",
+      "status": "PASS"
+    },
+    {
+      "id": "P13",
+      "name": "Foot switch",
+      "status": "PASS"
+    },
+    {
+      "id": "P14",
+      "name": "Two-blade plug",
+      "status": "PASS"
+    },
+    {
+      "id": "P15",
+      "name": "Diagnostics: UV0 checker without severe stretch, no red faces in the normals view",
+      "status": "PASS"
+    },
+    {
+      "id": "P16",
+      "name": "Exports: FBX 4966, LOD1 3690, GLB 4966 triangles, matching size, shade still open in LOD1",
+      "status": "PASS"
+    }
+  ],
+  "joints_checked": [
+    {
+      "id": "J01",
+      "pair": "Floor pads <-> Plinth",
+      "intent": "grounding",
+      "status": "PASS",
+      "note": "The pads touch z = 0 and sit 3 mm into the underside of the plinth."
+    },
+    {
+      "id": "J02",
+      "pair": "Stiles <-> Plinth",
+      "intent": "mortise",
+      "status": "PASS",
+      "note": "Each stile goes 12.5 mm into the plinth."
+    },
+    {
+      "id": "J03",
+      "pair": "Face rails <-> Side rails <-> Stiles",
+      "intent": "cross-lap with through stile",
+      "status": "PASS",
+      "note": "The rails overlap 14 mm in height at each corner and the stile runs through both, standing 12 mm above the top ring. Only 2 mm of rail is left on each side of the stile, which is thin for real timber but does not show as a defect."
+    },
+    {
+      "id": "J04",
+      "pair": "Crossbars <-> Stiles",
+      "intent": "stub tenon",
+      "status": "PASS",
+      "note": "Each end is seated 4 mm."
+    },
+    {
+      "id": "J05",
+      "pair": "Uprights <-> Ring rails",
+      "intent": "stub tenon",
+      "status": "PASS",
+      "note": "Each end is seated 6 mm."
+    },
+    {
+      "id": "J06",
+      "pair": "Shade carriers <-> Lower ring rails",
+      "intent": "stub tenon",
+      "status": "PASS",
+      "note": "Each carrier end sits 4 mm into a rail, and the two carriers cross at the center."
+    },
+    {
+      "id": "J07",
+      "pair": "Shade <-> Carriers",
+      "intent": "resting seat",
+      "status": "PASS",
+      "note": "The bottom edge of the shade is at 108.5 mm and the carrier tops are at 109 and 111 mm, so the shade rests in them and does not float."
+    },
+    {
+      "id": "J08",
+      "pair": "Shade <-> Upper ring rails",
+      "intent": "pinned",
+      "status": "PASS",
+      "note": "Four pins go 5 mm into the rails and pass through the shade wall. One pin end is visible inside the shade in Macro 2."
+    },
+    {
+      "id": "J09",
+      "pair": "Post and flange <-> Plinth",
+      "intent": "socket with flange",
+      "status": "PASS",
+      "note": "The post goes 18 mm into the plinth and the flange sits 0.8 mm into its top face."
+    },
+    {
+      "id": "J10",
+      "pair": "Bulb <-> Socket <-> Post",
+      "intent": "socket",
+      "status": "PASS",
+      "note": "The socket overlaps the post by 10 mm and the bulb sits 26.5 mm into the socket."
+    },
+    {
+      "id": "J11",
+      "pair": "Cord <-> Socket, post, plinth, grommet",
+      "intent": "continuous cord run",
+      "status": "PASS",
+      "note": "The cord starts inside the socket, runs down the hollow post and through the plinth, and leaves by the grommet and boot at the back. The mesh counts of the post and plinth fit parts with a through-hole."
+    },
+    {
+      "id": "J12",
+      "pair": "Cord <-> Foot switch <-> Plug",
+      "intent": "strain relief",
+      "status": "PASS",
+      "note": "Boots cover both switch entries and the plug entry. No cord end is loose."
+    }
+  ],
+  "structural_review": {
+    "fastening": "PASS - Frame joints are seated 4 to 14 mm and the post 18 mm. No load-bearing part is only stuck to a surface.",
+    "load_path": "PASS - The shade rests on carriers held in the lower ring. The stiles take that load into the plinth and pads, and the lamp post is anchored in the plinth separately.",
+    "stability": "PASS - The center of mass is 0.557 m high and stays over the base, with a 0.137 m margin in metrics.json.",
+    "material_grain_direction": "PASS - Grain follows the length of the stiles, rails and plinth, and the cut ends show an end-grain pattern."
+  },
+  "severity_counts": {
+    "S0": 0,
+    "S1": 0,
+    "S2": 0,
+    "S3": 3
+  },
+  "findings": [
+    {
+      "id": "F01",
+      "severity": "S3",
+      "location": "Cord bend below the grommet, grommet and foot switch ends (04_closeup_joints, Macro 4)",
+      "observed": "The cord turns a visible corner where it reaches the floor, and the grommet and switch ends show straight segments.",
+      "impact": "Noticeable only at close range on the floor behind the lamp. The main silhouette is not affected.",
+      "fix_instruction": "Add 3 to 4 rings at the floor bend and about double the segments on the switch ends. Only 34 triangles are free, so take the rest from the socket (280 triangles), which is seen only from above."
+    },
+    {
+      "id": "F02",
+      "severity": "S3",
+      "location": "Wood grain and washi fibres (04_closeup_joints, Macro 2 and 3)",
+      "observed": "Texture detail looks soft at this range. Estimated from the part sizes, the 2048 map gives about 1 pixel per mm.",
+      "impact": "Fine at normal viewing distance, slightly blurry when a user leans in.",
+      "fix_instruction": "Shrink the UV area of the shade's inner wall, which is seen only from above, and give that space to the frame and the outer shade."
+    },
+    {
+      "id": "F03",
+      "severity": "S3",
+      "location": "05_cross_section, top_ring_joinery cut",
+      "observed": "The cut fills the whole shade bore with orange, as if the shade were solid. The top view shows it open, and 512 triangles on 256 vertices with no boundary edges fits a tube with an inner and outer wall.",
+      "impact": "This is an evidence problem, not a model defect, but the shade wall thickness cannot be read from this cut.",
+      "fix_instruction": "Keep nested loops open when capping the section, then render this image again."
+    }
+  ],
+  "summary": "PASS: no S0, S1 or S2 defects were found, the lattice is properly jointed, the shade is carried and pinned, and the cord is continuous from socket to plug. Three optional S3 items remain: segmented cord and switch curves, soft texture up close, and a section render that fills the shade bore."
+}

@@ -1,0 +1,147 @@
+{
+  "prop_id": "oak-cutting-board-knife",
+  "round": 2,
+  "reviewed_at": "2026-12-25T00:00:00Z",
+  "reviewer_model": "claude-opus-5-6 (effort:max, independent)",
+  "verdict": "PASS",
+  "blind_identification": "Thick end-grain chopping board with a groove around the edge and a finger slot in the short side, with a wooden-handled, three-rivet kitchen knife lying on top. Purpose: food preparation. Recognised immediately.",
+  "evidence_inspected": [
+    "01_hero_blind.png",
+    "02_multiview_sheet.png",
+    "03_clay_wire_sheet.png",
+    "04_closeup_joints.png",
+    "05_cross_section.png",
+    "06_export_reimport_compare.png",
+    "metrics.json"
+  ],
+  "parts_checked": [
+    {
+      "id": "P01",
+      "name": "Board (end-grain slab, juice groove, finger recesses)",
+      "status": "PASS"
+    },
+    {
+      "id": "P02",
+      "name": "Foot_1 to Foot_4 (rubber feet)",
+      "status": "PASS"
+    },
+    {
+      "id": "P03",
+      "name": "BladeAndTang",
+      "status": "PASS"
+    },
+    {
+      "id": "P04",
+      "name": "Bolster",
+      "status": "PASS"
+    },
+    {
+      "id": "P05",
+      "name": "Handle (walnut scales)",
+      "status": "PASS"
+    },
+    {
+      "id": "P06",
+      "name": "Rivet_1 to Rivet_3",
+      "status": "PASS"
+    }
+  ],
+  "joints_checked": [
+    {
+      "id": "J01",
+      "pair": "Feet <-> Floor",
+      "intent": "grounding",
+      "status": "PASS",
+      "note": "All four feet start at z = 0.0 mm."
+    },
+    {
+      "id": "J02",
+      "pair": "Feet <-> Board underside",
+      "intent": "recessed seat",
+      "status": "PASS",
+      "note": "Feet reach z = 6 mm and the board starts at z = 3 mm, so each foot is seated 3 mm deep."
+    },
+    {
+      "id": "J03",
+      "pair": "Handle <-> Board top",
+      "intent": "resting contact",
+      "status": "PASS",
+      "note": "Handle minimum z is 37.9 mm against a board top of 38.0 mm: 0.1 mm contact overlap. The butt rises slightly because the underside of the handle is curved."
+    },
+    {
+      "id": "J04",
+      "pair": "Blade tip <-> Board top",
+      "intent": "resting contact",
+      "status": "PASS",
+      "note": "Blade minimum z is 37.8 mm, and Macro 4 shows the tip meeting the board."
+    },
+    {
+      "id": "J05",
+      "pair": "Tang <-> Handle scales",
+      "intent": "full-tang sandwich",
+      "status": "PASS",
+      "note": "The tang runs the full handle length (x max 143.2 mm against 143.0 mm) and is visible along the side of the handle in Macro 1."
+    },
+    {
+      "id": "J06",
+      "pair": "Rivets <-> Handle and tang",
+      "intent": "fastener",
+      "status": "PASS",
+      "note": "The rivets are 15.7 to 17.6 mm long, which spans the thickness of the handle."
+    },
+    {
+      "id": "J07",
+      "pair": "Bolster <-> Blade and handle",
+      "intent": "socketed transition",
+      "status": "PASS",
+      "note": "The bolster overlaps the handle by about 10 mm, with no gap in Macro 1."
+    }
+  ],
+  "structural_review": {
+    "fastening": "PASS - Full tang, three through-rivets, an overlapping bolster and feet seated 3 mm into the board.",
+    "load_path": "PASS - The knife rests on its tip and handle, and the solid slab carries the load to four feet.",
+    "stability": "PASS - Centre of mass at z = 23 mm near the centre, with a 103 mm stability margin.",
+    "material_grain_direction": "PASS - Rings on the top face and vertical fibre lines on the sides match end-grain blocks, and the walnut grain runs along the handle."
+  },
+  "severity_counts": {
+    "S0": 0,
+    "S1": 0,
+    "S2": 0,
+    "S3": 4
+  },
+  "findings": [
+    {
+      "id": "F01",
+      "severity": "S3",
+      "location": "Rivet_1 to Rivet_3; 04 Macro 1, 06_export_reimport_compare",
+      "observed": "The rivets now have a low crown and a dark rim, but their faces are a flat, saturated yellow with little metallic highlight. In all three re-import panels they look pale cream instead of yellow; at 3 to 4 px each, the panels are too small to tell a highlight from a colour shift.",
+      "impact": "They look slightly painted at close range. They still read as brass fasteners.",
+      "fix_instruction": "Use a less saturated brass with metallic 1.0 and roughness of about 0.25, and check the rivet colour once in a close-up of the re-imported file."
+    },
+    {
+      "id": "F02",
+      "severity": "S3",
+      "location": "Juice groove; 01 hero, 02 Top view",
+      "observed": "The groove is real geometry, but it is shallow with soft lips, so it shows only as a faint double line in the hero and top view.",
+      "impact": "The feature is easy to miss at normal distance.",
+      "fix_instruction": "Deepen the groove by about 1 mm or tighten its lip radius without adding triangles (1986 of 2000 used)."
+    },
+    {
+      "id": "F03",
+      "severity": "S3",
+      "location": "Bolster; 04 Macro 1",
+      "observed": "The transition to the blade is made of a few flat planes that meet in a hard point at the front.",
+      "impact": "It looks folded rather than forged at very close range.",
+      "fix_instruction": "Soften the normals across the front planes or round the front point."
+    },
+    {
+      "id": "F04",
+      "severity": "S3",
+      "location": "meta.json, name_en",
+      "observed": "The English name says Chef Knife, while the Japanese name and both descriptions say santoku. The straight edge and dropped spine in the top view match a santoku.",
+      "impact": "The English name does not match the model or the rest of the metadata.",
+      "fix_instruction": "Rename it to Oak Cutting Board & Santoku Knife."
+    }
+  ],
+  "summary": "All three round 1 S2 findings are resolved: the oak top is flat with fine end-grain figure, the blade has a clear grind line and edge bevel, and the walnut handle shows fine streaks without stair-steps. Structure, grounding, normals, UVs and all three exports are sound, and only four optional S3 points remain."
+}

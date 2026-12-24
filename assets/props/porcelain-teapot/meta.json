@@ -1,0 +1,59 @@
+{
+  "id": "porcelain-teapot",
+  "name_ja": "白磁急須・ティーポット",
+  "name_en": "Porcelain Teapot with Bamboo Handle",
+  "category": "kitchen",
+  "budget_tier": "medium",
+  "tags": [
+    "急須",
+    "土瓶",
+    "ティーポット",
+    "白磁",
+    "磁器",
+    "竹",
+    "茶器",
+    "お茶",
+    "和風",
+    "teapot",
+    "porcelain",
+    "bamboo handle",
+    "tea",
+    "japanese",
+    "tableware",
+    "kitchen"
+  ],
+  "description_ja": "象牙色の釉薬をかけた丸い白磁の土瓶です。胴から滑らかに立ち上がる中空の注ぎ口、蒸気穴のある落とし込みの蓋、無釉の高台を備え、肩の2つの耳に竹の弦を差し込んで真鍮線で巻き留めています。",
+  "description_en": "Rounded ivory-white porcelain teapot with a hollow spout that flares out of the body, a nested lid with a steam hole, an unglazed foot ring, and an arched bamboo handle socketed over two shoulder lugs and bound with brass wire.",
+  "license": "CC0-1.0",
+  "triangles": 4972,
+  "lod1_triangles": 3618,
+  "collider_triangles": 72,
+  "dimensions_m": [
+    0.19112,
+    0.13824,
+    0.18872
+  ],
+  "texture_resolution": 2048,
+  "has_lod1": true,
+  "has_glass": false,
+  "has_emission": false,
+  "formats": [
+    "fbx",
+    "glb",
+    "collider",
+    "lod1",
+    "unitypackage"
+  ],
+  "pbr_maps": [
+    "albedo",
+    "ao",
+    "metallic",
+    "metallic_smoothness",
+    "normal",
+    "roughness"
+  ],
+  "script_path": "scripts/props/kitchen/porcelain-teapot.py",
+  "hard_gate_pass": true,
+  "unity_verified": true,
+  "unity_version": "2022.3.22f1"
+}

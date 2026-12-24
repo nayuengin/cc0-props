@@ -1,0 +1,60 @@
+{
+  "id": "industrial-pendant-light-copper",
+  "name_ja": "インダストリアルペンダントライト（コッパー）",
+  "name_en": "Copper Industrial Pendant Light",
+  "category": "lighting",
+  "budget_tier": "medium",
+  "tags": [
+    "照明",
+    "ペンダントライト",
+    "天井照明",
+    "銅",
+    "コッパー",
+    "インダストリアル",
+    "真鍮",
+    "フィラメント電球",
+    "lighting",
+    "pendant light",
+    "ceiling lamp",
+    "copper",
+    "patina",
+    "industrial",
+    "brass",
+    "filament bulb"
+  ],
+  "description_ja": "へら絞りの銅シェードを手磨きで仕上げた、工業風のペンダントライトです。赤みのある琥珀色の地金に淡い古色が残り、首まわりに近づくほど色が深まります。内側は艶のある白のホーローで、縁の巻き返しは銅の地肌を見せています。通気窓を並べた首金具、ワイヤーガード、段付きの天井カップは古色仕上げの真鍮です。焦げ茶の布巻きコードの先に、琥珀色のフィラメント電球がともります。",
+  "description_en": "An industrial pendant light with a spun copper dome, hand-rubbed so that a soft patina stays in the rose-amber metal and deepens toward the neck. A bare copper rim frames the gloss-white vitreous enamel inside. The slotted gallery, wire guard and stepped ceiling canopy are antique brass, and an amber filament bulb hangs from a dark-brown braided cloth cord.",
+  "license": "CC0-1.0",
+  "triangles": 4998,
+  "lod1_triangles": 4326,
+  "collider_triangles": 72,
+  "dimensions_m": [
+    0.33958,
+    0.33958,
+    0.572
+  ],
+  "texture_resolution": 2048,
+  "has_lod1": true,
+  "has_glass": true,
+  "has_emission": true,
+  "formats": [
+    "fbx",
+    "glb",
+    "collider",
+    "lod1",
+    "unitypackage"
+  ],
+  "pbr_maps": [
+    "albedo",
+    "ao",
+    "emission",
+    "metallic",
+    "metallic_smoothness",
+    "normal",
+    "roughness"
+  ],
+  "script_path": "scripts/props/lighting/industrial-pendant-light-copper.py",
+  "hard_gate_pass": true,
+  "unity_verified": true,
+  "unity_version": "2022.3.22f1"
+}

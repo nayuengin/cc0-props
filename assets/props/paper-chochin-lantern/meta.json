@@ -1,0 +1,59 @@
+{
+  "id": "paper-chochin-lantern",
+  "name_ja": "提灯スタンド付き和風赤白提灯",
+  "name_en": "Ribbed Japanese Chochin Paper Lantern",
+  "category": "japanese",
+  "budget_tier": "medium",
+  "tags": [
+    "提灯",
+    "ちょうちん",
+    "赤白",
+    "和紙",
+    "祭り",
+    "和風",
+    "灯り",
+    "杉",
+    "chochin",
+    "paper lantern",
+    "japanese",
+    "festival",
+    "washi",
+    "cedar stand",
+    "candle light"
+  ],
+  "description_ja": "杉のスタンドに吊るした、赤白の和紙提灯です。竹ひごの骨に沿って胴が細かく波打ち、上下の口輪は艶のある黒漆塗り。金具の弦を木の掛け釘に掛けて吊るし、内側ではろうそくの火が暖かく灯ります。床置きにも卓上にも使えます。",
+  "description_en": "A red and warm-cream washi chochin hanging from a mortised cedar stand. The oval paper body ripples over its bamboo ribs between glossy black lacquered collars, and a brass bail hooks over the stand's turned peg. A lit candle stands inside the bottom collar and glows through the paper.",
+  "license": "CC0-1.0",
+  "triangles": 4974,
+  "lod1_triangles": 3856,
+  "collider_triangles": 72,
+  "dimensions_m": [
+    0.28,
+    0.28,
+    0.58
+  ],
+  "texture_resolution": 2048,
+  "has_lod1": true,
+  "has_glass": false,
+  "has_emission": true,
+  "formats": [
+    "fbx",
+    "glb",
+    "collider",
+    "lod1",
+    "unitypackage"
+  ],
+  "pbr_maps": [
+    "albedo",
+    "ao",
+    "emission",
+    "metallic",
+    "metallic_smoothness",
+    "normal",
+    "roughness"
+  ],
+  "script_path": "scripts/props/japanese/paper-chochin-lantern.py",
+  "hard_gate_pass": true,
+  "unity_verified": true,
+  "unity_version": "2022.3.22f1"
+}

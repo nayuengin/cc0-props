@@ -1,0 +1,185 @@
+{
+  "prop_id": "oak-cafe-chair-walnut",
+  "round": 3,
+  "reviewed_at": "2026-12-25T00:00:00Z",
+  "reviewer_model": "claude-opus-5-6 (effort:max, independent)",
+  "verdict": "PASS",
+  "blind_identification": "A dark wooden cafe or dining chair with three curved back slats held by brass screws, a padded tan leather seat with cream stitching, tapered legs and an H-shaped stretcher. Purpose: seating at a table.",
+  "evidence_inspected": [
+    "01_hero_blind.png",
+    "02_multiview_sheet.png",
+    "03_clay_wire_sheet.png",
+    "04_closeup_joints.png",
+    "05_cross_section.png",
+    "06_export_reimport_compare.png",
+    "metrics.json"
+  ],
+  "parts_checked": [
+    {
+      "id": "P01",
+      "name": "Front legs (x2)",
+      "status": "PASS"
+    },
+    {
+      "id": "P02",
+      "name": "Rear saber posts (x2)",
+      "status": "PASS"
+    },
+    {
+      "id": "P03",
+      "name": "Front, side and rear aprons",
+      "status": "PASS"
+    },
+    {
+      "id": "P04",
+      "name": "Side stretchers",
+      "status": "PASS"
+    },
+    {
+      "id": "P05",
+      "name": "Cross stretcher",
+      "status": "PASS"
+    },
+    {
+      "id": "P06",
+      "name": "Crest rail",
+      "status": "PASS"
+    },
+    {
+      "id": "P07",
+      "name": "Middle and lower back slats",
+      "status": "PASS"
+    },
+    {
+      "id": "P08",
+      "name": "Slotted brass screws (x8)",
+      "status": "PASS"
+    },
+    {
+      "id": "P09",
+      "name": "Leather seat cushion and welt piping",
+      "status": "PASS"
+    },
+    {
+      "id": "P10",
+      "name": "Saddle stitching",
+      "status": "PASS"
+    },
+    {
+      "id": "P11",
+      "name": "Seat cleats, corner blocks and dust cover",
+      "status": "PASS"
+    },
+    {
+      "id": "P12",
+      "name": "Floor glides (x4)",
+      "status": "PASS"
+    },
+    {
+      "id": "P13",
+      "name": "LOD1 mesh, including all eight screw heads",
+      "status": "PASS"
+    },
+    {
+      "id": "P14",
+      "name": "FBX and GLB re-imports",
+      "status": "PASS"
+    }
+  ],
+  "joints_checked": [
+    {
+      "id": "J01",
+      "pair": "front_apron <-> front_leg",
+      "intent": "mortise",
+      "status": "PASS",
+      "note": "The section shows the tenons inside both legs. The apron ends at x=+/-0.210 m, 20 mm past the legs' inner limit of 0.190 m."
+    },
+    {
+      "id": "J02",
+      "pair": "side_apron <-> front_leg / rear_post",
+      "intent": "mortise",
+      "status": "PASS",
+      "note": "By the part bounds, the apron ends sit about 13 mm inside the front leg and 17 mm inside the rear post. No gap is visible in the views."
+    },
+    {
+      "id": "J03",
+      "pair": "rear_apron <-> rear_post",
+      "intent": "mortise",
+      "status": "PASS",
+      "note": "The apron ends at x=+/-0.184 m, 20 mm past the posts' inner limit of 0.164 m."
+    },
+    {
+      "id": "J04",
+      "pair": "side_stretcher <-> front_leg",
+      "intent": "mortise",
+      "status": "PASS",
+      "note": "The through-tenon end is visible on the front face of the leg in the hero view."
+    },
+    {
+      "id": "J05",
+      "pair": "side_stretcher <-> rear_post",
+      "intent": "mortise",
+      "status": "PASS",
+      "note": "The stretcher ends at y=0.209 m, inside the rear post."
+    },
+    {
+      "id": "J06",
+      "pair": "cross_stretcher <-> side_stretcher",
+      "intent": "mortise",
+      "status": "PASS",
+      "note": "Macro 3 shows the through-tenon end standing slightly proud of the outer face."
+    },
+    {
+      "id": "J07",
+      "pair": "crest/slats <-> rear_post",
+      "intent": "fastener",
+      "status": "PASS",
+      "note": "Eight slotted brass screw heads sit in the slat faces in line with the posts. All eight now also appear in the LOD1 panel, in the same positions as in the FBX and GLB panels, so round 2 F01 is fixed. Only the heads are modelled; the hidden shanks were left out on round 1 advice."
+    },
+    {
+      "id": "J08",
+      "pair": "seat_cushion <-> seat_cleats",
+      "intent": "seating",
+      "status": "PASS",
+      "note": "The cushion base at z=0.4105 m rests on the cleat tops at 0.411 m, inside the apron rim."
+    },
+    {
+      "id": "J09",
+      "pair": "floor_glides <-> legs / ground",
+      "intent": "grounding",
+      "status": "PASS",
+      "note": "The glides are recessed 3 mm into the leg ends and touch z=0."
+    }
+  ],
+  "structural_review": {
+    "fastening": "PASS - Mortise-and-tenon aprons and stretchers, with slotted brass screws on the crest and slats. The screws are now present in LOD1 as well.",
+    "load_path": "PASS - Cushion to cleats to aprons to tenoned legs to glides on the floor.",
+    "stability": "PASS - Stability margin is 0.215 m, with the centre of mass near the centre of the seat.",
+    "material_grain_direction": "PASS - The grain follows the length of the legs, aprons, stretchers and slats. It is coarse up close (F01)."
+  },
+  "severity_counts": {
+    "S0": 0,
+    "S1": 0,
+    "S2": 0,
+    "S3": 2
+  },
+  "findings": [
+    {
+      "id": "F01",
+      "severity": "S3",
+      "location": "Wooden parts in 04_closeup_joints.png Macro 1 to 4, and the Back and Top panels of 02_multiview_sheet.png",
+      "observed": "The grain is unchanged from round 2 (F02): broad, soft ridges with stair-stepped edges. Pale speckled patches also remain where wood is seen at a shallow angle: on the side aprons and side stretchers in the Back view, and on the front legs in the Top view.",
+      "impact": "The parts still read clearly as wood, but the surface looks coarse up close and may shimmer as the viewer moves.",
+      "fix_instruction": "Optional: lower the strength of the grain in the normal map, smooth the stair-stepped edges and add fine walnut pore streaks."
+    },
+    {
+      "id": "F02",
+      "severity": "S3",
+      "location": "Seat welt to the right of the front corner, 04_closeup_joints.png Macro 1",
+      "observed": "The thin dark line along the outer side of the welt is still there (round 2 F03). It looks like a UV seam.",
+      "impact": "A small mark on otherwise clean leather piping, visible only up close.",
+      "fix_instruction": "Optional: move the welt's UV seam to its hidden lower side, or increase the bake margin there."
+    }
+  ],
+  "summary": "The only round 2 blocker is fixed: all eight brass screws now appear in LOD1, in the same positions as in the full-detail model. The evidence images and metrics show no S0, S1 or S2 problem, so the chair passes with two optional S3 notes."
+}

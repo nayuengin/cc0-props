@@ -1,0 +1,59 @@
+{
+  "id": "oak-cafe-chair-walnut",
+  "name_ja": "ウォールナット革張りカフェチェア",
+  "name_en": "Walnut Leather Cafe Chair",
+  "category": "furniture",
+  "budget_tier": "furniture",
+  "tags": [
+    "椅子",
+    "チェア",
+    "カフェ",
+    "カフェチェア",
+    "ウォールナット",
+    "革張り",
+    "木製",
+    "家具",
+    "chair",
+    "cafe chair",
+    "dining chair",
+    "walnut",
+    "leather",
+    "brass",
+    "furniture",
+    "seat"
+  ],
+  "description_ja": "ウォールナットを濃色に仕上げたカフェチェアです。ホゾ組みの脚と幕板に、パイピングとステッチを施したコニャック色の革座面を落とし込み、曲げ木の背板は真鍮のマイナスねじで留めています。",
+  "description_en": "Cafe chair in dark-stained walnut: saber rear posts, mortise-and-tenon aprons and an H-stretcher with through tenons, a piped and saddle-stitched cognac leather slip seat dropped into the apron rim, and three bent back slats fixed with slotted brass screws.",
+  "license": "CC0-1.0",
+  "triangles": 7980,
+  "lod1_triangles": 6270,
+  "collider_triangles": 12,
+  "dimensions_m": [
+    0.45986,
+    0.49882,
+    0.81991
+  ],
+  "texture_resolution": 2048,
+  "has_lod1": true,
+  "has_glass": false,
+  "has_emission": false,
+  "formats": [
+    "fbx",
+    "glb",
+    "collider",
+    "lod1",
+    "unitypackage"
+  ],
+  "pbr_maps": [
+    "albedo",
+    "ao",
+    "metallic",
+    "metallic_smoothness",
+    "normal",
+    "roughness"
+  ],
+  "script_path": "scripts/props/furniture/oak-cafe-chair-walnut.py",
+  "hard_gate_pass": true,
+  "unity_verified": true,
+  "unity_version": "2022.3.22f1"
+}

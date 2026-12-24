@@ -1,0 +1,58 @@
+{
+  "id": "jack-o-lantern-carved",
+  "name_ja": "彫刻ジャック・オー・ランタン",
+  "name_en": "Carved Halloween Jack-o-Lantern",
+  "category": "seasonal",
+  "budget_tier": "medium",
+  "tags": [
+    "ハロウィン",
+    "かぼちゃ",
+    "ジャック・オー・ランタン",
+    "ランタン",
+    "キャンドル",
+    "秋",
+    "季節",
+    "halloween",
+    "pumpkin",
+    "jack-o-lantern",
+    "lantern",
+    "candle",
+    "autumn",
+    "seasonal"
+  ],
+  "description_ja": "中身をくり抜き、三角の目と鼻、ギザギザの口を彫り抜いたハロウィンのかぼちゃランタンです。切り口には厚みのある淡い果肉が見え、中では火の灯ったキャンドルが温かく光ります。切り欠きで向きが合うふたは別体で、ねじれたヘタが付いています。",
+  "description_en": "A hollow carved pumpkin lantern with triangular eyes, a nose and a jagged grin cut right through a thick shell, exposing pale flesh. A lit wax pillar candle glows on the inner floor, and the separate lid is keyed by a notch and topped with a gnarled, curving stem.",
+  "license": "CC0-1.0",
+  "triangles": 4924,
+  "lod1_triangles": 3452,
+  "collider_triangles": 72,
+  "dimensions_m": [
+    0.28224,
+    0.27799,
+    0.29963
+  ],
+  "texture_resolution": 2048,
+  "has_lod1": true,
+  "has_glass": false,
+  "has_emission": true,
+  "formats": [
+    "fbx",
+    "glb",
+    "collider",
+    "lod1",
+    "unitypackage"
+  ],
+  "pbr_maps": [
+    "albedo",
+    "ao",
+    "emission",
+    "metallic",
+    "metallic_smoothness",
+    "normal",
+    "roughness"
+  ],
+  "script_path": "scripts/props/seasonal/jack-o-lantern-carved.py",
+  "hard_gate_pass": true,
+  "unity_verified": true,
+  "unity_version": "2022.3.22f1"
+}

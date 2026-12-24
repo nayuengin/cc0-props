@@ -1,0 +1,220 @@
+{
+  "prop_id": "industrial-pendant-light-copper",
+  "round": 1,
+  "reviewed_at": "2026-12-25T00:00:00Z",
+  "reviewer_model": "claude-opus-5-6 (effort:max, independent)",
+  "verdict": "PASS",
+  "blind_identification": "A ceiling pendant lamp with a copper bell shade, a slotted brass gallery, a dark cloth cord and a stepped brass ceiling canopy with two mounting screws. Its use as overhead lighting was clear at once, even though the bulb cannot be seen from this angle.",
+  "evidence_inspected": [
+    "01_hero_blind.png",
+    "02_multiview_sheet.png",
+    "03_clay_wire_sheet.png",
+    "04_closeup_joints.png",
+    "05_cross_section.png",
+    "06_export_reimport_compare.png",
+    "metrics.json"
+  ],
+  "parts_checked": [
+    {
+      "id": "P01",
+      "name": "shade - spun copper dome with white enamel interior and rolled rim",
+      "status": "PASS"
+    },
+    {
+      "id": "P02",
+      "name": "collar_flange, vented_collar and collar_dome - slotted brass gallery",
+      "status": "PASS"
+    },
+    {
+      "id": "P03",
+      "name": "lamp_socket and bulb_screw_base",
+      "status": "PASS"
+    },
+    {
+      "id": "P04",
+      "name": "bulb_glass, filament_stem and filament_0 to filament_9",
+      "status": "PASS"
+    },
+    {
+      "id": "P05",
+      "name": "braided_cord",
+      "status": "PASS"
+    },
+    {
+      "id": "P06",
+      "name": "strain_relief, canopy_step and canopy_cup",
+      "status": "PASS"
+    },
+    {
+      "id": "P07",
+      "name": "canopy_mounting_plate and two plate screws",
+      "status": "PASS"
+    },
+    {
+      "id": "P08",
+      "name": "guard_standoff_0 to guard_standoff_5 and their hex bolts",
+      "status": "PASS"
+    },
+    {
+      "id": "P09",
+      "name": "guard_rib_0 to guard_rib_5, guard_hub_ring and guard_mid_ring",
+      "status": "PASS"
+    }
+  ],
+  "joints_checked": [
+    {
+      "id": "J01",
+      "pair": "shade rim <-> ground",
+      "intent": "grounding in display pose",
+      "status": "PASS",
+      "note": "The full rolled rim rests at z = 0. The wire guard stays 4.3 mm above the floor."
+    },
+    {
+      "id": "J02",
+      "pair": "braided_cord <-> canopy_mounting_plate",
+      "intent": "upper cord anchor",
+      "status": "PASS",
+      "note": "The section shows the cord running through the hollow canopy cup and ending inside the mounting plate."
+    },
+    {
+      "id": "J03",
+      "pair": "braided_cord <-> strain_relief and canopy_step",
+      "intent": "cord exit fitting",
+      "status": "PASS",
+      "note": "The cord leaves through a tapered brass strain relief. The strain relief overlaps the canopy step by 2.5 mm."
+    },
+    {
+      "id": "J04",
+      "pair": "braided_cord <-> collar_dome and lamp_socket",
+      "intent": "lower cord anchor",
+      "status": "PASS",
+      "note": "The cord enters the neck of the dome and ends 7.5 mm inside the top of the socket. Both cord ends are accounted for."
+    },
+    {
+      "id": "J05",
+      "pair": "collar_dome <-> vented_collar",
+      "intent": "seated and brazed",
+      "status": "PASS",
+      "note": "The posts between the slots seat 1 mm into the dome skirt. The slots are real openings; background light shows through them in Macro 3."
+    },
+    {
+      "id": "J06",
+      "pair": "vented_collar <-> collar_flange",
+      "intent": "seated and brazed",
+      "status": "PASS",
+      "note": "2.2 mm vertical overlap."
+    },
+    {
+      "id": "J07",
+      "pair": "collar_flange <-> shade neck",
+      "intent": "clamped neck opening",
+      "status": "PASS",
+      "note": "The flange passes through the neck opening and overlaps the shade edge from above and inside."
+    },
+    {
+      "id": "J08",
+      "pair": "bulb_screw_base <-> lamp_socket",
+      "intent": "screw socket",
+      "status": "PASS",
+      "note": "18 mm of the 23 mm base sits inside the socket."
+    },
+    {
+      "id": "J09",
+      "pair": "bulb_glass <-> bulb_screw_base",
+      "intent": "cemented neck",
+      "status": "PASS",
+      "note": "The glass neck sits 7 mm inside the base."
+    },
+    {
+      "id": "J10",
+      "pair": "filaments <-> filament_stem",
+      "intent": "wire support",
+      "status": "PASS",
+      "note": "The ten strands form a closed zigzag: upper ends meet the stem and lower ends meet in pairs."
+    },
+    {
+      "id": "J11",
+      "pair": "guard_standoffs <-> shade flare",
+      "intent": "bolted fastening",
+      "status": "PASS",
+      "note": "Six bolts pass through the flare, with a hex head outside and a standoff inside."
+    },
+    {
+      "id": "J12",
+      "pair": "guard_ribs <-> standoffs, guard_mid_ring and guard_hub_ring",
+      "intent": "welded wire guard",
+      "status": "PASS",
+      "note": "Every rib ends in a standoff at one end and in the hub ring at the other. The section shows one rib continuous from side to side."
+    },
+    {
+      "id": "J13",
+      "pair": "plate screws <-> canopy_cup and canopy_mounting_plate",
+      "intent": "ceiling fastening",
+      "status": "PASS",
+      "note": "Heads sit under the cup, and the shafts pass through the plate and stand 12 mm above the canopy to enter the ceiling."
+    }
+  ],
+  "structural_review": {
+    "fastening": "PASS - Every load-bearing connection is seated, screwed or bolted. No part is only laid against a surface.",
+    "load_path": "PASS - The weight runs from shade and guard through the flange, gallery posts and dome into the cord, then to the mounting plate and ceiling screws.",
+    "stability": "PASS - The lamp hangs on its own axis (centre of mass at x = y = 0). In the display pose it rests on the full rim with a 169 mm margin.",
+    "material_grain_direction": "PASS - Spinning lines on the copper run around the shade axis, as they should on a spun part."
+  },
+  "severity_counts": {
+    "S0": 0,
+    "S1": 0,
+    "S2": 0,
+    "S3": 6
+  },
+  "findings": [
+    {
+      "id": "F01",
+      "severity": "S3",
+      "location": "Canopy tiers, gallery flange and shade rim (04 Macro 1, 3 and 4)",
+      "observed": "The circular edges show straight segments at macro range, most clearly on the two largest canopy tiers. In the hero and multiview images the same outlines look round.",
+      "impact": "Minor for a fixture that hangs at or near ceiling height.",
+      "fix_instruction": "Optional. Raise the canopy parts to 28-32 radial segments. The mesh is at 4998 of 5000 triangles, so remove some profile rings from the shade first."
+    },
+    {
+      "id": "F02",
+      "severity": "S3",
+      "location": "Canopy screw heads (04 Macro 4)",
+      "observed": "The slot is so wide for the head that the right-hand screw looks like a broken ring and the left-hand one like a small square hole.",
+      "impact": "Reads as damaged hardware in close-up.",
+      "fix_instruction": "Optional. Narrow the slot to about one fifth of the head diameter, or use a plain domed head."
+    },
+    {
+      "id": "F03",
+      "severity": "S3",
+      "location": "Highlight band on the copper shade (04 Macro 1 and 2)",
+      "observed": "The fine spinning lines break into a regular comb-like pattern where the highlight falls.",
+      "impact": "Normal-map aliasing that shows at macro range only.",
+      "fix_instruction": "Optional. Unwrap the shade as a straight strip so the rings follow texel rows, or weaken the ring normals."
+    },
+    {
+      "id": "F04",
+      "severity": "S3",
+      "location": "Patina on the brass canopy and copper shade (02 front, back and side views)",
+      "observed": "Long, soft horizontal streaks make the canopy band in particular look a little like wood grain at mid distance. The patina does vary with height, deeper at the crown and cleaner at the rim, so it is not uniform grime.",
+      "impact": "Slightly weakens the metal reading at mid distance. Copper and brass are still clearly distinguishable.",
+      "fix_instruction": "Optional. Shorten and soften the streaks, and let some tarnish gather around the guard bolts and under the gallery flange."
+    },
+    {
+      "id": "F05",
+      "severity": "S3",
+      "location": "LOD1 (06 middle panel; metrics.json totals)",
+      "observed": "The rolled rim is brighter at the lower right than in the FBX and GLB panels. The vertex and triangle totals also give an Euler sum of 66 for LOD1 against 68 for LOD0, which suggests that one small closed shell was dropped or altered. LOD1 is shown only from above, so its guard, bulb and filaments could not be checked. This is an open check, not a confirmed defect.",
+      "impact": "Possible small change at the LOD switch. Canopy, cord, gallery slots and shade are all intact in the LOD1 panel. LOD1 also saves only about 13 percent of the triangles.",
+      "fix_instruction": "Render LOD1 from below and compare its number of closed shells with LOD0. If a guard part is missing, treat it as S1 and rebuild LOD1. Keep the original rim normals when decimating."
+    },
+    {
+      "id": "F06",
+      "severity": "S3",
+      "location": "bulb_glass (05 both sections)",
+      "observed": "The bulb is one closed outer surface without an inner wall, so the section shows it as a filled volume.",
+      "impact": "Fine for alpha-blended real-time glass. A renderer with refraction would treat it as a solid lens.",
+      "fix_instruction": "Optional. Add an inner glass wall only if refractive rendering is planned."
+    }
+  ],
+  "summary": "PASS: the lamp is recognisable at once, both cord ends are anchored in real fittings, the gallery slots and hollow canopy are true geometry, and an unbroken load path runs from the shade to the ceiling screws. Six optional items remain, of which the LOD1 underside check in F05 should be done first because the evidence does not show it."
+}

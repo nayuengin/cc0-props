@@ -1,0 +1,435 @@
+{
+  "prop_id": "jerrycan-steel-olive",
+  "budget_tier": "medium",
+  "budget_range_tris": [
+    400,
+    5000
+  ],
+  "triangles": 4990,
+  "polygons": 2890,
+  "vertices": 2545,
+  "invalid_vertices": 0,
+  "degenerate_faces": 0,
+  "zero_length_edges": 0,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "loose_vertices": 0,
+  "missing_material_faces": 0,
+  "uv_layers_min": 2,
+  "bbox_min_m": [
+    -0.175,
+    -0.085,
+    0.0
+  ],
+  "bbox_max_m": [
+    0.175,
+    0.085,
+    0.46958
+  ],
+  "dimensions_m": [
+    0.35,
+    0.17,
+    0.46958
+  ],
+  "center_of_mass_m": [
+    -0.00058,
+    -1e-05,
+    0.23994
+  ],
+  "stability_margin_m": 0.06857,
+  "wall_mounted": false,
+  "grounded_ok": true,
+  "centered_ok": true,
+  "stable_ok": true,
+  "within_budget": true,
+  "hard_gate_pass": true,
+  "hard_gate_errors": [],
+  "parts": [
+    {
+      "name": "pressed_body",
+      "triangles": 2340,
+      "vertices": 1172,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_jerrycan-steel-olive"
+      ],
+      "bbox_min_m": [
+        -0.1695,
+        -0.085,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.1695,
+        0.085,
+        0.414
+      ]
+    },
+    {
+      "name": "seam_flange",
+      "triangles": 370,
+      "vertices": 185,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_jerrycan-steel-olive"
+      ],
+      "bbox_min_m": [
+        -0.175,
+        -0.0028,
+        0.006
+      ],
+      "bbox_max_m": [
+        0.175,
+        0.0028,
+        0.4195
+      ]
+    },
+    {
+      "name": "carry_handle_0",
+      "triangles": 276,
+      "vertices": 140,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_jerrycan-steel-olive"
+      ],
+      "bbox_min_m": [
+        -0.135,
+        -0.0525,
+        0.4
+      ],
+      "bbox_max_m": [
+        0.059,
+        -0.0355,
+        0.4696
+      ]
+    },
+    {
+      "name": "carry_handle_1",
+      "triangles": 276,
+      "vertices": 140,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_jerrycan-steel-olive"
+      ],
+      "bbox_min_m": [
+        -0.135,
+        -0.0085,
+        0.4
+      ],
+      "bbox_max_m": [
+        0.059,
+        0.0085,
+        0.4696
+      ]
+    },
+    {
+      "name": "carry_handle_2",
+      "triangles": 276,
+      "vertices": 140,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_jerrycan-steel-olive"
+      ],
+      "bbox_min_m": [
+        -0.135,
+        0.0355,
+        0.4
+      ],
+      "bbox_max_m": [
+        0.059,
+        0.0525,
+        0.4696
+      ]
+    },
+    {
+      "name": "shoulder_gussets",
+      "triangles": 232,
+      "vertices": 132,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_jerrycan-steel-olive"
+      ],
+      "bbox_min_m": [
+        -0.142,
+        -0.06,
+        0.406
+      ],
+      "bbox_max_m": [
+        0.062,
+        0.06,
+        0.448
+      ]
+    },
+    {
+      "name": "spout_neck",
+      "triangles": 240,
+      "vertices": 122,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_jerrycan-steel-olive"
+      ],
+      "bbox_min_m": [
+        0.0975,
+        -0.0293,
+        0.342
+      ],
+      "bbox_max_m": [
+        0.1545,
+        0.0293,
+        0.399
+      ]
+    },
+    {
+      "name": "cap_gasket",
+      "triangles": 96,
+      "vertices": 50,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_jerrycan-steel-olive"
+      ],
+      "bbox_min_m": [
+        0.1138,
+        -0.0284,
+        0.3583
+      ],
+      "bbox_max_m": [
+        0.1565,
+        0.0284,
+        0.401
+      ]
+    },
+    {
+      "name": "spout_cap",
+      "triangles": 240,
+      "vertices": 122,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_jerrycan-steel-olive"
+      ],
+      "bbox_min_m": [
+        0.1145,
+        -0.0313,
+        0.359
+      ],
+      "bbox_max_m": [
+        0.1636,
+        0.0313,
+        0.4081
+      ]
+    },
+    {
+      "name": "cap_yoke_and_lugs",
+      "triangles": 260,
+      "vertices": 140,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_jerrycan-steel-olive"
+      ],
+      "bbox_min_m": [
+        0.0894,
+        -0.016,
+        0.3304
+      ],
+      "bbox_max_m": [
+        0.1748,
+        0.016,
+        0.416
+      ]
+    },
+    {
+      "name": "cam_lever",
+      "triangles": 108,
+      "vertices": 56,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_jerrycan-steel-olive"
+      ],
+      "bbox_min_m": [
+        0.1641,
+        -0.0115,
+        0.3327
+      ],
+      "bbox_max_m": [
+        0.1746,
+        0.0115,
+        0.3669
+      ]
+    },
+    {
+      "name": "latch_hardware",
+      "triangles": 276,
+      "vertices": 146,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_jerrycan-steel-olive"
+      ],
+      "bbox_min_m": [
+        0.1063,
+        -0.0313,
+        0.3311
+      ],
+      "bbox_max_m": [
+        0.1715,
+        0.0195,
+        0.413
+      ]
+    }
+  ],
+  "built_at_utc": "2026-12-24T17:48:43.610831+00:00",
+  "blender_version": "4.5.13 LTS",
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "lod1_triangles": 4092,
+  "collider_triangles": 72,
+  "collider_mode": "convex",
+  "has_glass": false,
+  "has_emission": false,
+  "files": {
+    "fbx": {
+      "name": "jerrycan-steel-olive.fbx",
+      "bytes": 441244,
+      "sha256": "1a3a86a5ccdcfa4ec5eee67d2b696645f8740b1936234af503b7b560f5f51a2c"
+    },
+    "glb": {
+      "name": "jerrycan-steel-olive.glb",
+      "bytes": 2063004,
+      "sha256": "f3e34fbe700849b4de86f701ea712d4b1fce7b12a4e67ba5d49c6723d0b71ba4"
+    },
+    "collider": {
+      "name": "jerrycan-steel-olive_collider.fbx",
+      "bytes": 13004,
+      "sha256": "2750f229973898020a74ce8507c7f0863ee75b7d7b072c872105709458aa72e4"
+    },
+    "lod1": {
+      "name": "jerrycan-steel-olive_lod1.fbx",
+      "bytes": 398796,
+      "sha256": "182bf78de32c2690d2367fa1392f0735930a756e19098c27539a8dbae7913e3c"
+    }
+  },
+  "textures": {
+    "albedo": {
+      "name": "albedo.png",
+      "bytes": 477015
+    },
+    "roughness": {
+      "name": "roughness.png",
+      "bytes": 360795
+    },
+    "metallic": {
+      "name": "metallic.png",
+      "bytes": 33492
+    },
+    "normal": {
+      "name": "normal.png",
+      "bytes": 348115
+    },
+    "ao": {
+      "name": "ao.png",
+      "bytes": 237345
+    },
+    "metallic_smoothness": {
+      "name": "metallic_smoothness.png",
+      "bytes": 561449
+    }
+  },
+  "reimport": {
+    "fbx": {
+      "ok": true,
+      "file": "jerrycan-steel-olive.fbx",
+      "file_bytes": 441244,
+      "mesh_objects": 1,
+      "vertices": 2545,
+      "triangles": 4990,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_jerrycan-steel-olive"
+      ],
+      "bbox_min_m": [
+        -0.175,
+        -0.085,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.175,
+        0.085,
+        0.46958
+      ],
+      "dimensions_m": [
+        0.35,
+        0.17,
+        0.46958
+      ]
+    },
+    "lod1": {
+      "ok": true,
+      "file": "jerrycan-steel-olive_lod1.fbx",
+      "file_bytes": 398796,
+      "mesh_objects": 1,
+      "vertices": 2096,
+      "triangles": 4092,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_jerrycan-steel-olive"
+      ],
+      "bbox_min_m": [
+        -0.175,
+        -0.085,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.175,
+        0.085,
+        0.46958
+      ],
+      "dimensions_m": [
+        0.35,
+        0.17,
+        0.46958
+      ]
+    },
+    "glb": {
+      "ok": true,
+      "file": "jerrycan-steel-olive.glb",
+      "file_bytes": 2063004,
+      "mesh_objects": 1,
+      "vertices": 4420,
+      "triangles": 4990,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_jerrycan-steel-olive"
+      ],
+      "bbox_min_m": [
+        -0.175,
+        -0.085,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.175,
+        0.085,
+        0.46958
+      ],
+      "dimensions_m": [
+        0.35,
+        0.17,
+        0.46958
+      ]
+    }
+  }
+}

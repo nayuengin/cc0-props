@@ -1,0 +1,578 @@
+{
+  "prop_id": "japanese-wind-chime-furin",
+  "budget_tier": "medium",
+  "budget_range_tris": [
+    400,
+    5000
+  ],
+  "triangles": 4992,
+  "polygons": 2684,
+  "vertices": 2530,
+  "invalid_vertices": 0,
+  "degenerate_faces": 0,
+  "zero_length_edges": 0,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "loose_vertices": 0,
+  "missing_material_faces": 0,
+  "uv_layers_min": 2,
+  "bbox_min_m": [
+    -0.08,
+    -0.08,
+    0.0
+  ],
+  "bbox_max_m": [
+    0.08,
+    0.08,
+    0.42
+  ],
+  "dimensions_m": [
+    0.16,
+    0.16,
+    0.42
+  ],
+  "center_of_mass_m": [
+    -0.00944,
+    -0.00056,
+    0.14768
+  ],
+  "stability_margin_m": 0.07056,
+  "wall_mounted": false,
+  "grounded_ok": true,
+  "centered_ok": true,
+  "stable_ok": true,
+  "within_budget": true,
+  "hard_gate_pass": true,
+  "hard_gate_errors": [],
+  "parts": [
+    {
+      "name": "cedar_plinth",
+      "triangles": 108,
+      "vertices": 56,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_japanese-wind-chime-furin"
+      ],
+      "bbox_min_m": [
+        -0.08,
+        -0.08,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.08,
+        0.08,
+        0.024
+      ]
+    },
+    {
+      "name": "slate_weight",
+      "triangles": 188,
+      "vertices": 96,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_japanese-wind-chime-furin"
+      ],
+      "bbox_min_m": [
+        -0.03,
+        -0.038,
+        0.014
+      ],
+      "bbox_max_m": [
+        0.046,
+        0.038,
+        0.0256
+      ]
+    },
+    {
+      "name": "cedar_post",
+      "triangles": 132,
+      "vertices": 72,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_japanese-wind-chime-furin"
+      ],
+      "bbox_min_m": [
+        -0.069,
+        -0.009,
+        0.0095
+      ],
+      "bbox_max_m": [
+        -0.051,
+        0.009,
+        0.419
+      ]
+    },
+    {
+      "name": "cedar_arm",
+      "triangles": 156,
+      "vertices": 80,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_japanese-wind-chime-furin"
+      ],
+      "bbox_min_m": [
+        -0.075,
+        -0.01,
+        0.4
+      ],
+      "bbox_max_m": [
+        0.0409,
+        0.01,
+        0.4175
+      ]
+    },
+    {
+      "name": "tenon_wedge",
+      "triangles": 44,
+      "vertices": 24,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_japanese-wind-chime-furin"
+      ],
+      "bbox_min_m": [
+        -0.061,
+        -0.0047,
+        0.41
+      ],
+      "bbox_max_m": [
+        -0.059,
+        0.0047,
+        0.42
+      ]
+    },
+    {
+      "name": "draw_peg",
+      "triangles": 92,
+      "vertices": 48,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_japanese-wind-chime-furin"
+      ],
+      "bbox_min_m": [
+        -0.0626,
+        -0.0108,
+        0.4064
+      ],
+      "bbox_max_m": [
+        -0.0574,
+        0.0108,
+        0.4116
+      ]
+    },
+    {
+      "name": "hook_ferrule",
+      "triangles": 156,
+      "vertices": 80,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_japanese-wind-chime-furin"
+      ],
+      "bbox_min_m": [
+        0.0032,
+        -0.0048,
+        0.3972
+      ],
+      "bbox_max_m": [
+        0.0128,
+        0.0048,
+        0.4015
+      ]
+    },
+    {
+      "name": "brass_hook",
+      "triangles": 316,
+      "vertices": 160,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_japanese-wind-chime-furin"
+      ],
+      "bbox_min_m": [
+        0.0009,
+        -0.0012,
+        0.3773
+      ],
+      "bbox_max_m": [
+        0.0151,
+        0.0012,
+        0.409
+      ]
+    },
+    {
+      "name": "strip_eyelet",
+      "triangles": 160,
+      "vertices": 80,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_japanese-wind-chime-furin"
+      ],
+      "bbox_min_m": [
+        0.0042,
+        -0.0012,
+        0.2517
+      ],
+      "bbox_max_m": [
+        0.0118,
+        0.0012,
+        0.2593
+      ]
+    },
+    {
+      "name": "washi_tanzaku",
+      "triangles": 160,
+      "vertices": 80,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_japanese-wind-chime-furin"
+      ],
+      "bbox_min_m": [
+        -0.009,
+        -0.022,
+        0.112
+      ],
+      "bbox_max_m": [
+        0.025,
+        0.0005,
+        0.264
+      ]
+    },
+    {
+      "name": "cord_loop_hook",
+      "triangles": 128,
+      "vertices": 66,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_japanese-wind-chime-furin"
+      ],
+      "bbox_min_m": [
+        0.0073,
+        -0.0028,
+        0.3659
+      ],
+      "bbox_max_m": [
+        0.0087,
+        0.0028,
+        0.3813
+      ]
+    },
+    {
+      "name": "cord_main",
+      "triangles": 20,
+      "vertices": 12,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_japanese-wind-chime-furin"
+      ],
+      "bbox_min_m": [
+        0.0073,
+        -0.0009,
+        0.27
+      ],
+      "bbox_max_m": [
+        0.0087,
+        0.0009,
+        0.366
+      ]
+    },
+    {
+      "name": "cord_loop_strip",
+      "triangles": 128,
+      "vertices": 66,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_japanese-wind-chime-furin"
+      ],
+      "bbox_min_m": [
+        0.0073,
+        -0.0032,
+        0.2558
+      ],
+      "bbox_max_m": [
+        0.0087,
+        0.0032,
+        0.2702
+      ]
+    },
+    {
+      "name": "knot_hook",
+      "triangles": 284,
+      "vertices": 144,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_japanese-wind-chime-furin"
+      ],
+      "bbox_min_m": [
+        0.0039,
+        -0.0041,
+        0.3617
+      ],
+      "bbox_max_m": [
+        0.0114,
+        0.0023,
+        0.3679
+      ]
+    },
+    {
+      "name": "knot_crown",
+      "triangles": 80,
+      "vertices": 42,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_japanese-wind-chime-furin"
+      ],
+      "bbox_min_m": [
+        0.0052,
+        -0.003,
+        0.3446
+      ],
+      "bbox_max_m": [
+        0.0111,
+        0.003,
+        0.3512
+      ]
+    },
+    {
+      "name": "knot_bead",
+      "triangles": 80,
+      "vertices": 42,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_japanese-wind-chime-furin"
+      ],
+      "bbox_min_m": [
+        0.0057,
+        -0.0025,
+        0.2889
+      ],
+      "bbox_max_m": [
+        0.0105,
+        0.0025,
+        0.2945
+      ]
+    },
+    {
+      "name": "knot_strip",
+      "triangles": 284,
+      "vertices": 144,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_japanese-wind-chime-furin"
+      ],
+      "bbox_min_m": [
+        0.0039,
+        -0.0041,
+        0.2681
+      ],
+      "bbox_max_m": [
+        0.0114,
+        0.0023,
+        0.2743
+      ]
+    },
+    {
+      "name": "glass_bell",
+      "triangles": 2196,
+      "vertices": 1098,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "glass_aqua"
+      ],
+      "bbox_min_m": [
+        -0.0305,
+        -0.0385,
+        0.2899
+      ],
+      "bbox_max_m": [
+        0.0465,
+        0.0385,
+        0.3535
+      ]
+    },
+    {
+      "name": "glass_clapper",
+      "triangles": 280,
+      "vertices": 140,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "glass_aqua"
+      ],
+      "bbox_min_m": [
+        0.0,
+        -0.008,
+        0.2941
+      ],
+      "bbox_max_m": [
+        0.016,
+        0.008,
+        0.3079
+      ]
+    }
+  ],
+  "built_at_utc": "2026-12-24T19:15:42.793546+00:00",
+  "blender_version": "4.5.13 LTS",
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "lod1_triangles": 4266,
+  "collider_triangles": 72,
+  "collider_mode": "convex",
+  "has_glass": true,
+  "has_emission": false,
+  "files": {
+    "fbx": {
+      "name": "japanese-wind-chime-furin.fbx",
+      "bytes": 476748,
+      "sha256": "9cea82b1a05d2f6db5e09b64b15f6264e29dcb857eb0b81ac3a554cf0dc991df"
+    },
+    "glb": {
+      "name": "japanese-wind-chime-furin.glb",
+      "bytes": 2539928,
+      "sha256": "92d5c16a8cae003260621fc245208dcb18423e7edd20a5c4699b6d77c5fc847d"
+    },
+    "collider": {
+      "name": "japanese-wind-chime-furin_collider.fbx",
+      "bytes": 13532,
+      "sha256": "e643a9e4e60198ae148480577980ffb92a7de99e4a4ebd464a2ea85ec1f079f1"
+    },
+    "lod1": {
+      "name": "japanese-wind-chime-furin_lod1.fbx",
+      "bytes": 449484,
+      "sha256": "2ceb15713a365e40ad74116c8626cfcf31bd2c7312f547e966144c36e02aebac"
+    }
+  },
+  "textures": {
+    "albedo": {
+      "name": "albedo.png",
+      "bytes": 548340
+    },
+    "roughness": {
+      "name": "roughness.png",
+      "bytes": 274143
+    },
+    "metallic": {
+      "name": "metallic.png",
+      "bytes": 8921
+    },
+    "normal": {
+      "name": "normal.png",
+      "bytes": 736051
+    },
+    "ao": {
+      "name": "ao.png",
+      "bytes": 343916
+    },
+    "metallic_smoothness": {
+      "name": "metallic_smoothness.png",
+      "bytes": 386131
+    }
+  },
+  "reimport": {
+    "fbx": {
+      "ok": true,
+      "file": "japanese-wind-chime-furin.fbx",
+      "file_bytes": 476748,
+      "mesh_objects": 2,
+      "vertices": 2530,
+      "triangles": 4992,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_japanese-wind-chime-furin",
+        "glass_aqua"
+      ],
+      "bbox_min_m": [
+        -0.08,
+        -0.08,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.08,
+        0.08,
+        0.42
+      ],
+      "dimensions_m": [
+        0.16,
+        0.16,
+        0.42
+      ]
+    },
+    "lod1": {
+      "ok": true,
+      "file": "japanese-wind-chime-furin_lod1.fbx",
+      "file_bytes": 449484,
+      "mesh_objects": 2,
+      "vertices": 2167,
+      "triangles": 4266,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_japanese-wind-chime-furin",
+        "glass_aqua"
+      ],
+      "bbox_min_m": [
+        -0.08,
+        -0.08,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.08,
+        0.08,
+        0.42
+      ],
+      "dimensions_m": [
+        0.16,
+        0.16,
+        0.42
+      ]
+    },
+    "glb": {
+      "ok": true,
+      "file": "japanese-wind-chime-furin.glb",
+      "file_bytes": 2539928,
+      "mesh_objects": 2,
+      "vertices": 4415,
+      "triangles": 4992,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_japanese-wind-chime-furin",
+        "glass_aqua"
+      ],
+      "bbox_min_m": [
+        -0.08,
+        -0.08,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.08,
+        0.08,
+        0.42
+      ],
+      "dimensions_m": [
+        0.16,
+        0.16,
+        0.42
+      ]
+    }
+  }
+}

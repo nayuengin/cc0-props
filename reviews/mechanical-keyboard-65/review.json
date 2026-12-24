@@ -1,0 +1,169 @@
+{
+  "prop_id": "mechanical-keyboard-65",
+  "round": 2,
+  "reviewed_at": "2026-12-25T00:00:00Z",
+  "reviewer_model": "claude-opus-5-6 (effort:max, independent)",
+  "verdict": "PASS",
+  "blind_identification": "Compact mechanical keyboard with cream keycaps, red Esc and Enter keys, a dark grey case and a brass rotary knob at the top right. Purpose: typing at a desk. Most key legends were already readable at this distance.",
+  "evidence_inspected": [
+    "01_hero_blind.png",
+    "02_multiview_sheet.png",
+    "03_clay_wire_sheet.png",
+    "04_closeup_joints.png",
+    "05_cross_section.png",
+    "06_export_reimport_compare.png",
+    "metrics.json"
+  ],
+  "parts_checked": [
+    {
+      "id": "P01",
+      "name": "Case",
+      "status": "PASS"
+    },
+    {
+      "id": "P02",
+      "name": "Off-white keycaps and spacebar",
+      "status": "PASS"
+    },
+    {
+      "id": "P03",
+      "name": "Accent keycaps (Esc, Enter)",
+      "status": "PASS"
+    },
+    {
+      "id": "P04",
+      "name": "Switch support rows",
+      "status": "PASS"
+    },
+    {
+      "id": "P05",
+      "name": "Knurled brass knob, cap and indicator mark",
+      "status": "PASS"
+    },
+    {
+      "id": "P06",
+      "name": "USB-C port shell, plug and sleeve",
+      "status": "PASS"
+    },
+    {
+      "id": "P07",
+      "name": "Braided cable",
+      "status": "PASS"
+    },
+    {
+      "id": "P08",
+      "name": "Aviator connector (sleeve, shell, insert, pins)",
+      "status": "PASS"
+    },
+    {
+      "id": "P09",
+      "name": "Brass bar foot",
+      "status": "PASS"
+    },
+    {
+      "id": "P10",
+      "name": "Rubber pads",
+      "status": "PASS"
+    },
+    {
+      "id": "P11",
+      "name": "Case bolts",
+      "status": "PASS"
+    },
+    {
+      "id": "P12",
+      "name": "FBX, LOD1 and GLB exports",
+      "status": "PASS"
+    }
+  ],
+  "joints_checked": [
+    {
+      "id": "J01",
+      "pair": "Keycaps <-> Switch rows",
+      "intent": "seating",
+      "status": "PASS",
+      "note": "Both sections show the keycaps seated on the row supports, with real gaps between the rows."
+    },
+    {
+      "id": "J02",
+      "pair": "Knob <-> Case pocket",
+      "intent": "recess",
+      "status": "PASS",
+      "note": "The grip starts at z = 23.9 mm, below the highest point of the case at 28.4 mm. Macro 1 shows the open ring of the pocket around it."
+    },
+    {
+      "id": "J03",
+      "pair": "USB-C plug <-> Port",
+      "intent": "socket",
+      "status": "PASS",
+      "note": "The plug nose enters a real recess in the back wall (Macro 2) and overlaps the port shell by 0.8 mm."
+    },
+    {
+      "id": "J04",
+      "pair": "Cable <-> USB plug sleeve",
+      "intent": "strain relief",
+      "status": "PASS",
+      "note": "The braided cable runs into the orange sleeve without a gap. The red tint on the case wall above the sleeve does not appear in the back view, so I read it as a reflection and not as a baked stain."
+    },
+    {
+      "id": "J05",
+      "pair": "Cable <-> Aviator connector",
+      "intent": "strain relief",
+      "status": "PASS",
+      "note": "The cable runs 6.5 mm into the connector sleeve, and the connector lies on the desk at z = 0.0 mm. There is no free end."
+    },
+    {
+      "id": "J06",
+      "pair": "Bar foot <-> Case underside",
+      "intent": "seating",
+      "status": "PASS",
+      "note": "The foot meets the case bottom without a gap and sets the typing angle (Macro 4)."
+    },
+    {
+      "id": "J07",
+      "pair": "Rubber pads <-> Ground",
+      "intent": "grounding",
+      "status": "PASS",
+      "note": "The pads reach z = 0.0 mm. Macro 4 shows the rear strip in contact with the ground."
+    }
+  ],
+  "structural_review": {
+    "fastening": "PASS - The plug sits in a recessed port, sleeves hold the cable at both ends, the knob sits in its pocket, and four bolts are modelled in the case underside.",
+    "load_path": "PASS - Keycaps bear on the switch rows, then on the case, the bar foot and the pads.",
+    "stability": "PASS - The centre of mass is close to the middle at z = 16.9 mm, with a 50.7 mm margin.",
+    "material_grain_direction": "N/A - Metal, plastic and rubber."
+  },
+  "severity_counts": {
+    "S0": 0,
+    "S1": 0,
+    "S2": 0,
+    "S3": 3
+  },
+  "findings": [
+    {
+      "id": "F01",
+      "severity": "S3",
+      "location": "LOD1 (metrics.json, middle panel of the re-import comparison)",
+      "observed": "The key grid and knob are now clean, so round-1 F02 is resolved. LOD1 still has 3952 of 4996 triangles (21 % fewer), and the re-import drops 4 more (3948), probably degenerate faces.",
+      "impact": "The saving at distance is small.",
+      "fix_instruction": "Remove parts that cannot be seen at LOD1 distance first, such as the switch rows, case bolts and connector pins, and simplify the knob flutes. Clean up zero-area faces before export."
+    },
+    {
+      "id": "F02",
+      "severity": "S3",
+      "location": "kb_switch_rows, seen through the key gaps (05 sections)",
+      "observed": "Each key row still rests on one continuous box (5 boxes, 60 triangles in total) instead of individual switches. This repeats round-1 F04.",
+      "impact": "Only noticeable through the key gaps at low viewing angles.",
+      "fix_instruction": "If triangles become available, split the boxes into individual switch housings where the gaps are visible."
+    },
+    {
+      "id": "F03",
+      "severity": "S3",
+      "location": "Keycap corners (Macro 1, Macro 3) and rim of the USB-C recess (Macro 2)",
+      "observed": "Each keycap corner is a single flat chamfer, and the rounded ends of the port recess show corners.",
+      "impact": "The keycaps look slightly cut at macro distance, but their shape and row profile read correctly.",
+      "fix_instruction": "Soften the keycap corners with the normal map, and move a few triangles from the knob (472 for grip and cap) to the rim of the recess."
+    }
+  ],
+  "summary": "Passed: legends such as ESC and DEL are now sharp in close-up, and LOD1 keeps a regular key grid and a clean knob, so both round-1 S2 findings are resolved. The cable was traced to a fitting at both ends, the knob, port, foot and pads are properly seated, and three minor points remain."
+}

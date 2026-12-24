@@ -1,0 +1,535 @@
+{
+  "prop_id": "open-leather-journal",
+  "budget_tier": "small",
+  "budget_range_tris": [
+    150,
+    2000
+  ],
+  "triangles": 1994,
+  "polygons": 1080,
+  "vertices": 1031,
+  "invalid_vertices": 0,
+  "degenerate_faces": 0,
+  "zero_length_edges": 0,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "loose_vertices": 0,
+  "missing_material_faces": 0,
+  "uv_layers_min": 2,
+  "bbox_min_m": [
+    -0.155,
+    -0.11294,
+    0.0
+  ],
+  "bbox_max_m": [
+    0.155,
+    0.11294,
+    0.04204
+  ],
+  "dimensions_m": [
+    0.31,
+    0.22588,
+    0.04204
+  ],
+  "center_of_mass_m": [
+    -0.00622,
+    0.00624,
+    0.00923
+  ],
+  "stability_margin_m": 0.1067,
+  "wall_mounted": false,
+  "grounded_ok": true,
+  "centered_ok": true,
+  "stable_ok": true,
+  "within_budget": true,
+  "hard_gate_pass": true,
+  "hard_gate_errors": [],
+  "parts": [
+    {
+      "name": "pages_right",
+      "triangles": 108,
+      "vertices": 56,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_open-leather-journal"
+      ],
+      "bbox_min_m": [
+        0.001,
+        -0.0956,
+        0.003
+      ],
+      "bbox_max_m": [
+        0.1495,
+        0.1074,
+        0.0284
+      ]
+    },
+    {
+      "name": "pages_left",
+      "triangles": 140,
+      "vertices": 72,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_open-leather-journal"
+      ],
+      "bbox_min_m": [
+        -0.1495,
+        -0.0956,
+        0.003
+      ],
+      "bbox_max_m": [
+        0.0012,
+        0.1074,
+        0.0252
+      ]
+    },
+    {
+      "name": "loose_leaf",
+      "triangles": 36,
+      "vertices": 20,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_open-leather-journal"
+      ],
+      "bbox_min_m": [
+        -0.1435,
+        -0.0945,
+        0.0222
+      ],
+      "bbox_max_m": [
+        -0.088,
+        0.1067,
+        0.0265
+      ]
+    },
+    {
+      "name": "cover",
+      "triangles": 356,
+      "vertices": 180,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_open-leather-journal"
+      ],
+      "bbox_min_m": [
+        -0.155,
+        -0.1011,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.155,
+        0.1129,
+        0.0032
+      ]
+    },
+    {
+      "name": "bookmark_cord",
+      "triangles": 326,
+      "vertices": 165,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_open-leather-journal"
+      ],
+      "bbox_min_m": [
+        -0.0388,
+        -0.1129,
+        0.0003
+      ],
+      "bbox_max_m": [
+        0.0005,
+        0.1058,
+        0.027
+      ]
+    },
+    {
+      "name": "gutter_thread_1",
+      "triangles": 36,
+      "vertices": 20,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_open-leather-journal"
+      ],
+      "bbox_min_m": [
+        -0.0004,
+        -0.0784,
+        0.0035
+      ],
+      "bbox_max_m": [
+        0.0005,
+        -0.0477,
+        0.0062
+      ]
+    },
+    {
+      "name": "gutter_thread_2",
+      "triangles": 36,
+      "vertices": 20,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_open-leather-journal"
+      ],
+      "bbox_min_m": [
+        -0.0004,
+        -0.0324,
+        0.0035
+      ],
+      "bbox_max_m": [
+        0.0005,
+        -0.0017,
+        0.0062
+      ]
+    },
+    {
+      "name": "gutter_thread_3",
+      "triangles": 36,
+      "vertices": 20,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_open-leather-journal"
+      ],
+      "bbox_min_m": [
+        -0.0004,
+        0.0136,
+        0.0035
+      ],
+      "bbox_max_m": [
+        0.0005,
+        0.0443,
+        0.0062
+      ]
+    },
+    {
+      "name": "gutter_thread_4",
+      "triangles": 36,
+      "vertices": 20,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_open-leather-journal"
+      ],
+      "bbox_min_m": [
+        -0.0004,
+        0.0596,
+        0.0035
+      ],
+      "bbox_max_m": [
+        0.0005,
+        0.0903,
+        0.0062
+      ]
+    },
+    {
+      "name": "pen_body",
+      "triangles": 356,
+      "vertices": 180,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_open-leather-journal"
+      ],
+      "bbox_min_m": [
+        0.0612,
+        -0.0391,
+        0.0258
+      ],
+      "bbox_max_m": [
+        0.1148,
+        0.0831,
+        0.0398
+      ]
+    },
+    {
+      "name": "pen_finial",
+      "triangles": 68,
+      "vertices": 36,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_open-leather-journal"
+      ],
+      "bbox_min_m": [
+        0.1045,
+        0.078,
+        0.0277
+      ],
+      "bbox_max_m": [
+        0.1155,
+        0.0864,
+        0.0386
+      ]
+    },
+    {
+      "name": "pen_cap_band",
+      "triangles": 156,
+      "vertices": 80,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_open-leather-journal"
+      ],
+      "bbox_min_m": [
+        0.0851,
+        0.0306,
+        0.0255
+      ],
+      "bbox_max_m": [
+        0.1006,
+        0.0413,
+        0.0402
+      ]
+    },
+    {
+      "name": "pen_barrel_ring",
+      "triangles": 156,
+      "vertices": 80,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_open-leather-journal"
+      ],
+      "bbox_min_m": [
+        0.0669,
+        -0.0202,
+        0.0266
+      ],
+      "bbox_max_m": [
+        0.0785,
+        -0.0139,
+        0.0384
+      ]
+    },
+    {
+      "name": "pen_clip",
+      "triangles": 44,
+      "vertices": 24,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_open-leather-journal"
+      ],
+      "bbox_min_m": [
+        0.0976,
+        0.0398,
+        0.0363
+      ],
+      "bbox_max_m": [
+        0.1139,
+        0.0799,
+        0.042
+      ]
+    },
+    {
+      "name": "pen_nib",
+      "triangles": 56,
+      "vertices": 30,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_open-leather-journal"
+      ],
+      "bbox_min_m": [
+        0.0572,
+        -0.0571,
+        0.0323
+      ],
+      "bbox_max_m": [
+        0.069,
+        -0.0327,
+        0.0354
+      ]
+    },
+    {
+      "name": "pen_feed",
+      "triangles": 20,
+      "vertices": 12,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_open-leather-journal"
+      ],
+      "bbox_min_m": [
+        0.0588,
+        -0.0525,
+        0.0307
+      ],
+      "bbox_max_m": [
+        0.0683,
+        -0.0329,
+        0.0351
+      ]
+    },
+    {
+      "name": "pen_nib_slit",
+      "triangles": 28,
+      "vertices": 16,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_open-leather-journal"
+      ],
+      "bbox_min_m": [
+        0.0582,
+        -0.0551,
+        0.0331
+      ],
+      "bbox_max_m": [
+        0.0634,
+        -0.0423,
+        0.0353
+      ]
+    }
+  ],
+  "built_at_utc": "2026-12-24T19:53:57.438893+00:00",
+  "blender_version": "4.5.13 LTS",
+  "texture_resolution": 2048,
+  "has_lod1": true,
+  "lod1_triangles": 1650,
+  "collider_triangles": 72,
+  "collider_mode": "convex",
+  "has_glass": false,
+  "has_emission": false,
+  "files": {
+    "fbx": {
+      "name": "open-leather-journal.fbx",
+      "bytes": 222924,
+      "sha256": "0ecb3ef7cdeedd76405c098b33e487f609aa681dc73b92a347fc6dd5b34a8b1c"
+    },
+    "glb": {
+      "name": "open-leather-journal.glb",
+      "bytes": 12717372,
+      "sha256": "ffb6dcf914bb0643b2156ea29da5849dde6a8b2d6537882e889bde3559c9ccb7"
+    },
+    "collider": {
+      "name": "open-leather-journal_collider.fbx",
+      "bytes": 13916,
+      "sha256": "79a68f11dadfeac3e32b6ff1aaaee80bff3dc08536dae1a5db085c1d8ffe96be"
+    },
+    "lod1": {
+      "name": "open-leather-journal_lod1.fbx",
+      "bytes": 207036,
+      "sha256": "a73740dec8a985e238907b5e17569c1875726c13216732f1ab38243ec9793ebb"
+    }
+  },
+  "textures": {
+    "albedo": {
+      "name": "albedo.png",
+      "bytes": 4069073
+    },
+    "roughness": {
+      "name": "roughness.png",
+      "bytes": 1331370
+    },
+    "metallic": {
+      "name": "metallic.png",
+      "bytes": 18222
+    },
+    "normal": {
+      "name": "normal.png",
+      "bytes": 4256203
+    },
+    "ao": {
+      "name": "ao.png",
+      "bytes": 1458560
+    },
+    "metallic_smoothness": {
+      "name": "metallic_smoothness.png",
+      "bytes": 1938463
+    }
+  },
+  "reimport": {
+    "fbx": {
+      "ok": true,
+      "file": "open-leather-journal.fbx",
+      "file_bytes": 222924,
+      "mesh_objects": 1,
+      "vertices": 1031,
+      "triangles": 1994,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_open-leather-journal"
+      ],
+      "bbox_min_m": [
+        -0.155,
+        -0.11294,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.155,
+        0.11294,
+        0.04204
+      ],
+      "dimensions_m": [
+        0.31,
+        0.22588,
+        0.04204
+      ]
+    },
+    "lod1": {
+      "ok": true,
+      "file": "open-leather-journal_lod1.fbx",
+      "file_bytes": 207036,
+      "mesh_objects": 1,
+      "vertices": 859,
+      "triangles": 1650,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_open-leather-journal"
+      ],
+      "bbox_min_m": [
+        -0.155,
+        -0.11294,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.155,
+        0.11294,
+        0.04204
+      ],
+      "dimensions_m": [
+        0.31,
+        0.22588,
+        0.04204
+      ]
+    },
+    "glb": {
+      "ok": true,
+      "file": "open-leather-journal.glb",
+      "file_bytes": 12717372,
+      "mesh_objects": 1,
+      "vertices": 2296,
+      "triangles": 1994,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_open-leather-journal"
+      ],
+      "bbox_min_m": [
+        -0.155,
+        -0.11294,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.155,
+        0.11294,
+        0.04204
+      ],
+      "dimensions_m": [
+        0.31,
+        0.22588,
+        0.04204
+      ]
+    }
+  }
+}

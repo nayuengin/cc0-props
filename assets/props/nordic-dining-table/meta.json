@@ -1,0 +1,62 @@
+{
+  "id": "nordic-dining-table",
+  "name_ja": "北欧オークダイニングテーブル",
+  "name_en": "Nordic Oak Dining Table",
+  "category": "furniture",
+  "budget_tier": "furniture",
+  "tags": [
+    "ダイニングテーブル",
+    "テーブル",
+    "食卓",
+    "机",
+    "北欧",
+    "オーク",
+    "無垢材",
+    "木製",
+    "家具",
+    "インテリア",
+    "dining table",
+    "table",
+    "nordic",
+    "scandinavian",
+    "oak",
+    "solid wood",
+    "wooden",
+    "furniture",
+    "brass"
+  ],
+  "description_ja": "オークの無垢板を6枚はぎ合わせた、北欧スタイルの4人掛けダイニングテーブルです。天板の裏を縁に向かって斜めに削いで、薄く軽やかに見せています。先細りの楕円脚を、留め継ぎの幕板に鋼の隅金具とボルトで固定し、脚先には真鍮のアジャスターを付けています。",
+  "description_en": "Four-seat Nordic dining table in solid oak. Six edge-joined boards with fine V-groove seams form a top whose underside is bevelled to a slim edge, carried on a recessed mitred apron. Splayed, tapered oval legs are bolted to steel corner brace plates and stand on adjustable brass levelling feet.",
+  "license": "CC0-1.0",
+  "triangles": 7808,
+  "lod1_triangles": 5778,
+  "collider_triangles": 12,
+  "dimensions_m": [
+    1.5,
+    0.85,
+    0.74
+  ],
+  "texture_resolution": 2048,
+  "has_lod1": true,
+  "has_glass": false,
+  "has_emission": false,
+  "formats": [
+    "fbx",
+    "glb",
+    "collider",
+    "lod1",
+    "unitypackage"
+  ],
+  "pbr_maps": [
+    "albedo",
+    "ao",
+    "metallic",
+    "metallic_smoothness",
+    "normal",
+    "roughness"
+  ],
+  "script_path": "scripts/props/furniture/nordic-dining-table.py",
+  "hard_gate_pass": true,
+  "unity_verified": true,
+  "unity_version": "2022.3.22f1"
+}

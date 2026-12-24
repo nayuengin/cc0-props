@@ -1,0 +1,395 @@
+{
+  "prop_id": "porcelain-teapot",
+  "budget_tier": "medium",
+  "budget_range_tris": [
+    400,
+    5000
+  ],
+  "triangles": 4972,
+  "polygons": 2840,
+  "vertices": 2498,
+  "invalid_vertices": 0,
+  "degenerate_faces": 0,
+  "zero_length_edges": 0,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "loose_vertices": 0,
+  "missing_material_faces": 0,
+  "uv_layers_min": 2,
+  "bbox_min_m": [
+    -0.09556,
+    -0.06912,
+    0.0
+  ],
+  "bbox_max_m": [
+    0.09556,
+    0.06912,
+    0.18872
+  ],
+  "dimensions_m": [
+    0.19112,
+    0.13824,
+    0.18872
+  ],
+  "center_of_mass_m": [
+    -0.01932,
+    -1e-05,
+    0.05641
+  ],
+  "stability_margin_m": 0.028,
+  "wall_mounted": false,
+  "grounded_ok": true,
+  "centered_ok": true,
+  "stable_ok": true,
+  "within_budget": true,
+  "hard_gate_pass": true,
+  "hard_gate_errors": [],
+  "parts": [
+    {
+      "name": "Body",
+      "triangles": 1434,
+      "vertices": 717,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_porcelain-teapot"
+      ],
+      "bbox_min_m": [
+        -0.0956,
+        -0.0691,
+        0.0072
+      ],
+      "bbox_max_m": [
+        0.0426,
+        0.0691,
+        0.0893
+      ]
+    },
+    {
+      "name": "FootRing",
+      "triangles": 300,
+      "vertices": 150,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_porcelain-teapot"
+      ],
+      "bbox_min_m": [
+        -0.0617,
+        -0.0354,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.0095,
+        0.0354,
+        0.0088
+      ]
+    },
+    {
+      "name": "Spout",
+      "triangles": 656,
+      "vertices": 328,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_porcelain-teapot"
+      ],
+      "bbox_min_m": [
+        0.0306,
+        -0.0215,
+        0.02
+      ],
+      "bbox_max_m": [
+        0.0956,
+        0.0215,
+        0.0967
+      ]
+    },
+    {
+      "name": "Lid",
+      "triangles": 562,
+      "vertices": 281,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_porcelain-teapot"
+      ],
+      "bbox_min_m": [
+        -0.0597,
+        -0.0336,
+        0.08
+      ],
+      "bbox_max_m": [
+        0.0075,
+        0.0336,
+        0.0981
+      ]
+    },
+    {
+      "name": "LidKnob",
+      "triangles": 252,
+      "vertices": 128,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_porcelain-teapot"
+      ],
+      "bbox_min_m": [
+        -0.0355,
+        -0.0094,
+        0.0968
+      ],
+      "bbox_max_m": [
+        -0.0167,
+        0.0094,
+        0.1125
+      ]
+    },
+    {
+      "name": "BambooHandle",
+      "triangles": 616,
+      "vertices": 310,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_porcelain-teapot"
+      ],
+      "bbox_min_m": [
+        -0.0799,
+        -0.0061,
+        0.093
+      ],
+      "bbox_max_m": [
+        0.0273,
+        0.0061,
+        0.1887
+      ]
+    },
+    {
+      "name": "Lug_+1",
+      "triangles": 164,
+      "vertices": 84,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_porcelain-teapot"
+      ],
+      "bbox_min_m": [
+        0.013,
+        -0.0092,
+        0.0725
+      ],
+      "bbox_max_m": [
+        0.0309,
+        0.0092,
+        0.103
+      ]
+    },
+    {
+      "name": "WireWrap_+1",
+      "triangles": 412,
+      "vertices": 208,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_porcelain-teapot"
+      ],
+      "bbox_min_m": [
+        0.0155,
+        -0.0064,
+        0.0944
+      ],
+      "bbox_max_m": [
+        0.0284,
+        0.0064,
+        0.1024
+      ]
+    },
+    {
+      "name": "Lug_-1",
+      "triangles": 164,
+      "vertices": 84,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_porcelain-teapot"
+      ],
+      "bbox_min_m": [
+        -0.083,
+        -0.0092,
+        0.0725
+      ],
+      "bbox_max_m": [
+        -0.0651,
+        0.0092,
+        0.103
+      ]
+    },
+    {
+      "name": "WireWrap_-1",
+      "triangles": 412,
+      "vertices": 208,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_porcelain-teapot"
+      ],
+      "bbox_min_m": [
+        -0.0805,
+        -0.0065,
+        0.0944
+      ],
+      "bbox_max_m": [
+        -0.0676,
+        0.0064,
+        0.1024
+      ]
+    }
+  ],
+  "built_at_utc": "2026-12-24T18:37:21.545003+00:00",
+  "blender_version": "4.5.13 LTS",
+  "texture_resolution": 2048,
+  "has_lod1": true,
+  "lod1_triangles": 3618,
+  "collider_triangles": 72,
+  "collider_mode": "convex",
+  "has_glass": false,
+  "has_emission": false,
+  "files": {
+    "fbx": {
+      "name": "porcelain-teapot.fbx",
+      "bytes": 505788,
+      "sha256": "4e4ec8f883144aac5097b276289245609f45437037579b6e2efa18ebd9d8e1dd"
+    },
+    "glb": {
+      "name": "porcelain-teapot.glb",
+      "bytes": 3544136,
+      "sha256": "b4d64a6336df9d29fe2e492a77a498211315abb21a80b0cf6782b381725f56a6"
+    },
+    "collider": {
+      "name": "porcelain-teapot_collider.fbx",
+      "bytes": 13308,
+      "sha256": "95f861eb8ddb5d56a0e7366a6e7797901127b6914bdc57bd434e82dcc27a255a"
+    },
+    "lod1": {
+      "name": "porcelain-teapot_lod1.fbx",
+      "bytes": 423884,
+      "sha256": "20602dcb70481c5317005a355ce866c7ada809ae3aa3325a39f36577dd159861"
+    }
+  },
+  "textures": {
+    "albedo": {
+      "name": "albedo.png",
+      "bytes": 893591
+    },
+    "roughness": {
+      "name": "roughness.png",
+      "bytes": 337287
+    },
+    "metallic": {
+      "name": "metallic.png",
+      "bytes": 30174
+    },
+    "normal": {
+      "name": "normal.png",
+      "bytes": 347819
+    },
+    "ao": {
+      "name": "ao.png",
+      "bytes": 874634
+    },
+    "metallic_smoothness": {
+      "name": "metallic_smoothness.png",
+      "bytes": 543334
+    }
+  },
+  "reimport": {
+    "fbx": {
+      "ok": true,
+      "file": "porcelain-teapot.fbx",
+      "file_bytes": 505788,
+      "mesh_objects": 1,
+      "vertices": 2498,
+      "triangles": 4972,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_porcelain-teapot"
+      ],
+      "bbox_min_m": [
+        -0.09556,
+        -0.06912,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.09556,
+        0.06912,
+        0.18872
+      ],
+      "dimensions_m": [
+        0.19112,
+        0.13824,
+        0.18872
+      ]
+    },
+    "lod1": {
+      "ok": true,
+      "file": "porcelain-teapot_lod1.fbx",
+      "file_bytes": 423884,
+      "mesh_objects": 1,
+      "vertices": 1821,
+      "triangles": 3618,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_porcelain-teapot"
+      ],
+      "bbox_min_m": [
+        -0.09548,
+        -0.0691,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.09556,
+        0.06914,
+        0.18872
+      ],
+      "dimensions_m": [
+        0.19104,
+        0.13823,
+        0.18872
+      ]
+    },
+    "glb": {
+      "ok": true,
+      "file": "porcelain-teapot.glb",
+      "file_bytes": 3544136,
+      "mesh_objects": 1,
+      "vertices": 4845,
+      "triangles": 4972,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_porcelain-teapot"
+      ],
+      "bbox_min_m": [
+        -0.09556,
+        -0.06912,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.09556,
+        0.06912,
+        0.18872
+      ],
+      "dimensions_m": [
+        0.19112,
+        0.13824,
+        0.18872
+      ]
+    }
+  }
+}

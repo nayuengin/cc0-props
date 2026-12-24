@@ -1,0 +1,59 @@
+{
+  "id": "oak-cutting-board-walnut",
+  "name_ja": "ウォールナットまな板と包丁セット",
+  "name_en": "Walnut Cutting Board & Chef Knife",
+  "category": "kitchen",
+  "budget_tier": "small",
+  "tags": [
+    "まな板",
+    "カッティングボード",
+    "包丁",
+    "三徳包丁",
+    "ウォールナット",
+    "メープル",
+    "キッチン",
+    "調理器具",
+    "cutting board",
+    "chopping board",
+    "black walnut",
+    "maple",
+    "carbon steel",
+    "santoku",
+    "chef knife",
+    "kitchen"
+  ],
+  "description_ja": "板目のブラックウォールナット材を3枚はぎ合わせ、オイルで半つやに仕上げた厚いまな板と、三徳型の包丁のセットです。まな板は外周の溝、両側面の手掛け、4つのゴム足まで形状で作っています。包丁はヘアライン仕上げの炭素鋼で、フルタングの柄にはちみつ色のメープルを使い、真鍮リベット3本で留めています。",
+  "description_en": "Thick chopping board edge-glued from three flat-sawn black walnut staves with a satin oil finish, a routed juice groove, finger recesses on both short sides and four rubber feet, plus a brushed full-tang santoku-style chef's knife in high-carbon steel whose honey-maple handle is fixed with three brass rivets.",
+  "license": "CC0-1.0",
+  "triangles": 1986,
+  "lod1_triangles": 1614,
+  "collider_triangles": 72,
+  "dimensions_m": [
+    0.38,
+    0.26,
+    0.0561
+  ],
+  "texture_resolution": 2048,
+  "has_lod1": true,
+  "has_glass": false,
+  "has_emission": false,
+  "formats": [
+    "fbx",
+    "glb",
+    "collider",
+    "lod1",
+    "unitypackage"
+  ],
+  "pbr_maps": [
+    "albedo",
+    "ao",
+    "metallic",
+    "metallic_smoothness",
+    "normal",
+    "roughness"
+  ],
+  "script_path": "scripts/props/kitchen/oak-cutting-board-walnut.py",
+  "hard_gate_pass": true,
+  "unity_verified": true,
+  "unity_version": "2022.3.22f1"
+}

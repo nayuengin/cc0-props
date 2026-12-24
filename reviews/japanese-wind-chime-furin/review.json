@@ -1,0 +1,201 @@
+{
+  "prop_id": "japanese-wind-chime-furin",
+  "round": 2,
+  "reviewed_at": "2026-12-25T00:00:00Z",
+  "reviewer_model": "claude-opus-5-6 (effort:max, independent)",
+  "verdict": "PASS",
+  "blind_identification": "A tabletop Japanese wind chime (furin): a clear glass dome hanging on a red cord from a small brass hook on an L-shaped wooden stand, with a pale blue paper strip (tanzaku) below and a dark round disc set into the square wooden base. The purpose was obvious at once. The glass bell is easy to find but low in contrast, and the job of the dark disc was unclear.",
+  "evidence_inspected": [
+    "01_hero_blind.png",
+    "02_multiview_sheet.png",
+    "03_clay_wire_sheet.png",
+    "04_closeup_joints.png",
+    "05_cross_section.png",
+    "06_export_reimport_compare.png",
+    "metrics.json"
+  ],
+  "parts_checked": [
+    {
+      "id": "P01",
+      "name": "cedar_plinth",
+      "status": "PASS"
+    },
+    {
+      "id": "P02",
+      "name": "slate_weight",
+      "status": "PASS"
+    },
+    {
+      "id": "P03",
+      "name": "cedar_post",
+      "status": "PASS"
+    },
+    {
+      "id": "P04",
+      "name": "cedar_arm",
+      "status": "PASS"
+    },
+    {
+      "id": "P05",
+      "name": "tenon_wedge and draw_peg",
+      "status": "PASS"
+    },
+    {
+      "id": "P06",
+      "name": "hook_ferrule and brass_hook",
+      "status": "PASS"
+    },
+    {
+      "id": "P07",
+      "name": "cord_main, cord_loop_hook and cord_loop_strip",
+      "status": "PASS"
+    },
+    {
+      "id": "P08",
+      "name": "knot_hook, knot_crown, knot_bead and knot_strip",
+      "status": "PASS"
+    },
+    {
+      "id": "P09",
+      "name": "glass_bell",
+      "status": "PASS"
+    },
+    {
+      "id": "P10",
+      "name": "glass_clapper",
+      "status": "PASS"
+    },
+    {
+      "id": "P11",
+      "name": "strip_eyelet and washi_tanzaku",
+      "status": "PASS"
+    }
+  ],
+  "joints_checked": [
+    {
+      "id": "J01",
+      "pair": "cedar_plinth <-> ground",
+      "intent": "grounding",
+      "status": "PASS",
+      "note": "Bounding box starts at z=0.000 and the underside view shows a flat bottom."
+    },
+    {
+      "id": "J02",
+      "pair": "cedar_post <-> cedar_plinth",
+      "intent": "mortise",
+      "status": "PASS",
+      "note": "Post starts at z=0.0095, 14.5 mm deep in the 24 mm plinth. No gap is visible in Macro 1."
+    },
+    {
+      "id": "J03",
+      "pair": "cedar_post <-> cedar_arm",
+      "intent": "wedged and pegged through tenon",
+      "status": "PASS",
+      "note": "Post top z=0.419 passes the arm top at 0.4175, the wedge reaches 0.420, and the peg stands 0.8 mm proud on both faces of the arm."
+    },
+    {
+      "id": "J04",
+      "pair": "slate_weight <-> cedar_plinth",
+      "intent": "inlay",
+      "status": "PASS",
+      "note": "Stone is set 10 mm deep and 1.6 mm proud, with no visible gap or z-fighting. The section does not show a real pocket, see F01."
+    },
+    {
+      "id": "J05",
+      "pair": "brass_hook <-> hook_ferrule / cedar_arm",
+      "intent": "screw-in fastener",
+      "status": "PASS",
+      "note": "Hook shank runs through the ferrule to z=0.409, 9 mm inside the arm."
+    },
+    {
+      "id": "J06",
+      "pair": "cord_loop_hook <-> brass_hook",
+      "intent": "hanging loop",
+      "status": "PASS",
+      "note": "The loop passes over the low point of the hook and closes at knot_hook in Macro 2."
+    },
+    {
+      "id": "J07",
+      "pair": "cord_main / knot_crown <-> glass_bell crown",
+      "intent": "knot bearing under a real hole",
+      "status": "PASS",
+      "note": "The bell mesh has a real through-hole (1098 vertices and 2196 triangles give Euler characteristic 0). The knot top at z=0.3512 sits directly under the crown and carries the bell."
+    },
+    {
+      "id": "J08",
+      "pair": "cord_main / knot_bead <-> glass_clapper",
+      "intent": "threaded bead on stopper knot",
+      "status": "PASS",
+      "note": "The clapper also has a real bore. Knot top z=0.2945 supports the clapper bottom at z=0.2941."
+    },
+    {
+      "id": "J09",
+      "pair": "cord_loop_strip <-> strip_eyelet",
+      "intent": "threaded loop",
+      "status": "PASS",
+      "note": "In Macro 4 the front strand enters the open eyelet ring and the back strand shows behind the strip."
+    },
+    {
+      "id": "J10",
+      "pair": "strip_eyelet <-> washi_tanzaku",
+      "intent": "grommet",
+      "status": "PASS",
+      "note": "The 2.4 mm thick eyelet sits around a real hole in the strip."
+    }
+  ],
+  "structural_review": {
+    "fastening": "PASS - Wedged and pegged tenon, screw-in hook with ferrule, tied knots and a brass eyelet. No joint is merely surface-glued.",
+    "load_path": "PASS - Strip, clapper and bell hang from knots on one cord that runs to the hook, arm, pegged tenon, post and plinth. Both ends of every cord were traced.",
+    "stability": "PASS - Centre of mass 9.5 mm off centre at z=0.148 m, reported margin 0.0706 m.",
+    "material_grain_direction": "PASS - Grain follows the length of the post and arm, and ring lines on the plinth top continue onto its end face."
+  },
+  "severity_counts": {
+    "S0": 0,
+    "S1": 0,
+    "S2": 0,
+    "S3": 5
+  },
+  "findings": [
+    {
+      "id": "F01",
+      "severity": "S3",
+      "location": "slate_weight in cedar_plinth: both section panels, Macro 1 and hero",
+      "observed": "The cut area of the stone is still dark instead of orange, and in the second panel it is broken up by orange wedges. The plinth still has 56 vertices and 108 triangles, which fits a plain bevelled block without a pocket, so the stone most likely overlaps solid wood. From outside it is a flat grey disc that looks a little like a rubber pad.",
+      "impact": "No gap or z-fighting is visible, so this does not block acceptance, but the evidence does not prove the inlay described in the metadata.",
+      "fix_instruction": "Cut a real pocket about 10 mm deep with a 0.3-0.5 mm shadow gap, give the stone some natural surface variation, and re-render the section."
+    },
+    {
+      "id": "F02",
+      "severity": "S3",
+      "location": "cedar_plinth top and end face in Macro 1 and hero; cedar_arm side in hero; cedar_post edge in Macro 1; plinth in the Back view",
+      "observed": "The plinth is still ribbed strongly enough to resemble corrugated board. Dark brown patches with ragged, hard borders remain on the arm, the post edge and the back of the plinth.",
+      "impact": "The parts read as wood, but the surface looks procedural at close range.",
+      "fix_instruction": "Reduce the normal strength on the plinth by about half, use finer ring spacing, and turn the hard dark threshold into a gradient."
+    },
+    {
+      "id": "F03",
+      "severity": "S3",
+      "location": "glass_bell: hero compared with 06_export_reimport_compare.png, and the names in meta.json",
+      "observed": "FBX and LOD1 show a pale aqua bell, while the hero and GLB show almost colourless glass. The bell is plain, although the name calls it an Edo furin, a style known for painted glass.",
+      "impact": "Shape and openings match in every export, so parity is not broken, but the main subject has the weakest contrast and its colour depends on the file format.",
+      "fix_instruction": "Match tint and opacity between formats and strengthen the aqua slightly. Add a simple painted motif, or remove Edo from the name."
+    },
+    {
+      "id": "F04",
+      "severity": "S3",
+      "location": "brass_hook in Macro 2 and strip_eyelet in Macro 4",
+      "observed": "The bend of the hook and the rim of the eyelet show short straight segments and broken highlights at macro range. The hook went from 428 to 316 triangles and the eyelet from 192 to 160 since round 1.",
+      "impact": "The parts are only about 14 mm and 8 mm wide, so the facets are not noticeable at normal viewing distance.",
+      "fix_instruction": "Optional: if triangles become free, add a few rings to the bend of the hook. The model is at 4992 of 5000 triangles."
+    },
+    {
+      "id": "F05",
+      "severity": "S3",
+      "location": "LOD1 in metrics.json",
+      "observed": "LOD1 has 4266 triangles, about 85 percent of the 4992 in LOD0. Its openings and supports are intact.",
+      "impact": "LOD1 is visually safe but saves little rendering cost.",
+      "fix_instruction": "Reduce the cord loops, hook, eyelet and knots further in LOD1 while keeping the bell opening and the cord path."
+    }
+  ],
+  "summary": "PASS: both S2 findings from round 1 are fixed - the glass bell now has a smooth dome outline, and the two exposed knots are wrapped cord with a crossing strand and a short tail. The joinery, the cord path from hook to tanzaku and all three exports are sound; five optional S3 notes remain."
+}

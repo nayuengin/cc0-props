@@ -1,0 +1,755 @@
+{
+  "prop_id": "lounge-armchair-linen",
+  "budget_tier": "furniture",
+  "budget_range_tris": [
+    600,
+    8000
+  ],
+  "triangles": 7888,
+  "polygons": 4284,
+  "vertices": 4000,
+  "invalid_vertices": 0,
+  "degenerate_faces": 0,
+  "zero_length_edges": 0,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "loose_vertices": 0,
+  "missing_material_faces": 0,
+  "uv_layers_min": 2,
+  "bbox_min_m": [
+    -0.35,
+    -0.37954,
+    0.0
+  ],
+  "bbox_max_m": [
+    0.35,
+    0.37954,
+    0.77985
+  ],
+  "dimensions_m": [
+    0.7,
+    0.75907,
+    0.77985
+  ],
+  "center_of_mass_m": [
+    0.0,
+    0.05683,
+    0.36978
+  ],
+  "stability_margin_m": 0.27695,
+  "wall_mounted": false,
+  "grounded_ok": true,
+  "centered_ok": true,
+  "stable_ok": true,
+  "within_budget": true,
+  "hard_gate_pass": true,
+  "hard_gate_errors": [],
+  "parts": [
+    {
+      "name": "front_leg_L",
+      "triangles": 252,
+      "vertices": 128,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_lounge-armchair-linen"
+      ],
+      "bbox_min_m": [
+        -0.325,
+        -0.3399,
+        0.0
+      ],
+      "bbox_max_m": [
+        -0.287,
+        -0.2746,
+        0.5625
+      ]
+    },
+    {
+      "name": "rear_post_L",
+      "triangles": 356,
+      "vertices": 180,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_lounge-armchair-linen"
+      ],
+      "bbox_min_m": [
+        -0.324,
+        0.2117,
+        0.0
+      ],
+      "bbox_max_m": [
+        -0.288,
+        0.3795,
+        0.7319
+      ]
+    },
+    {
+      "name": "side_rail_L",
+      "triangles": 140,
+      "vertices": 72,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_lounge-armchair-linen"
+      ],
+      "bbox_min_m": [
+        -0.318,
+        -0.3222,
+        0.15
+      ],
+      "bbox_max_m": [
+        -0.294,
+        0.2678,
+        0.2679
+      ]
+    },
+    {
+      "name": "armrest_L",
+      "triangles": 508,
+      "vertices": 256,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_lounge-armchair-linen"
+      ],
+      "bbox_min_m": [
+        -0.35,
+        -0.3795,
+        0.4812
+      ],
+      "bbox_max_m": [
+        -0.277,
+        0.2982,
+        0.5613
+      ]
+    },
+    {
+      "name": "tenon_wedge_L",
+      "triangles": 44,
+      "vertices": 24,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_lounge-armchair-linen"
+      ],
+      "bbox_min_m": [
+        -0.3155,
+        -0.2919,
+        0.5499
+      ],
+      "bbox_max_m": [
+        -0.2965,
+        -0.2893,
+        0.5629
+      ]
+    },
+    {
+      "name": "front_rail_bolt_L",
+      "triangles": 140,
+      "vertices": 72,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_lounge-armchair-linen"
+      ],
+      "bbox_min_m": [
+        -0.3274,
+        -0.3172,
+        0.2367
+      ],
+      "bbox_max_m": [
+        -0.3124,
+        -0.3026,
+        0.2517
+      ]
+    },
+    {
+      "name": "rear_rail_bolt_L",
+      "triangles": 140,
+      "vertices": 72,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_lounge-armchair-linen"
+      ],
+      "bbox_min_m": [
+        -0.3263,
+        0.2463,
+        0.1675
+      ],
+      "bbox_max_m": [
+        -0.3113,
+        0.2609,
+        0.1825
+      ]
+    },
+    {
+      "name": "front_leg_R",
+      "triangles": 252,
+      "vertices": 128,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_lounge-armchair-linen"
+      ],
+      "bbox_min_m": [
+        0.287,
+        -0.3399,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.325,
+        -0.2746,
+        0.5625
+      ]
+    },
+    {
+      "name": "rear_post_R",
+      "triangles": 356,
+      "vertices": 180,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_lounge-armchair-linen"
+      ],
+      "bbox_min_m": [
+        0.288,
+        0.2117,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.324,
+        0.3795,
+        0.7319
+      ]
+    },
+    {
+      "name": "side_rail_R",
+      "triangles": 140,
+      "vertices": 72,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_lounge-armchair-linen"
+      ],
+      "bbox_min_m": [
+        0.294,
+        -0.3222,
+        0.15
+      ],
+      "bbox_max_m": [
+        0.318,
+        0.2678,
+        0.2679
+      ]
+    },
+    {
+      "name": "armrest_R",
+      "triangles": 508,
+      "vertices": 256,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_lounge-armchair-linen"
+      ],
+      "bbox_min_m": [
+        0.277,
+        -0.3795,
+        0.4812
+      ],
+      "bbox_max_m": [
+        0.35,
+        0.2982,
+        0.5613
+      ]
+    },
+    {
+      "name": "tenon_wedge_R",
+      "triangles": 44,
+      "vertices": 24,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_lounge-armchair-linen"
+      ],
+      "bbox_min_m": [
+        0.2965,
+        -0.2919,
+        0.5499
+      ],
+      "bbox_max_m": [
+        0.3155,
+        -0.2893,
+        0.5629
+      ]
+    },
+    {
+      "name": "front_rail_bolt_R",
+      "triangles": 140,
+      "vertices": 72,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_lounge-armchair-linen"
+      ],
+      "bbox_min_m": [
+        0.3124,
+        -0.3172,
+        0.2367
+      ],
+      "bbox_max_m": [
+        0.3274,
+        -0.3026,
+        0.2517
+      ]
+    },
+    {
+      "name": "rear_rail_bolt_R",
+      "triangles": 140,
+      "vertices": 72,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_lounge-armchair-linen"
+      ],
+      "bbox_min_m": [
+        0.3113,
+        0.2463,
+        0.1675
+      ],
+      "bbox_max_m": [
+        0.3263,
+        0.2609,
+        0.1825
+      ]
+    },
+    {
+      "name": "front_rail",
+      "triangles": 260,
+      "vertices": 132,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_lounge-armchair-linen"
+      ],
+      "bbox_min_m": [
+        -0.298,
+        -0.3249,
+        0.2117
+      ],
+      "bbox_max_m": [
+        0.298,
+        -0.2965,
+        0.2628
+      ]
+    },
+    {
+      "name": "rear_rail",
+      "triangles": 140,
+      "vertices": 72,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_lounge-armchair-linen"
+      ],
+      "bbox_min_m": [
+        -0.298,
+        0.237,
+        0.1508
+      ],
+      "bbox_max_m": [
+        0.298,
+        0.2701,
+        0.1993
+      ]
+    },
+    {
+      "name": "crest_rail",
+      "triangles": 164,
+      "vertices": 84,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_lounge-armchair-linen"
+      ],
+      "bbox_min_m": [
+        -0.3,
+        0.3438,
+        0.6537
+      ],
+      "bbox_max_m": [
+        0.3,
+        0.3763,
+        0.7196
+      ]
+    },
+    {
+      "name": "back_slat_0",
+      "triangles": 44,
+      "vertices": 24,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_lounge-armchair-linen"
+      ],
+      "bbox_min_m": [
+        -0.3,
+        0.2168,
+        0.264
+      ],
+      "bbox_max_m": [
+        0.3,
+        0.2419,
+        0.3109
+      ]
+    },
+    {
+      "name": "back_slat_1",
+      "triangles": 44,
+      "vertices": 24,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_lounge-armchair-linen"
+      ],
+      "bbox_min_m": [
+        -0.3,
+        0.2601,
+        0.3972
+      ],
+      "bbox_max_m": [
+        0.3,
+        0.2851,
+        0.4441
+      ]
+    },
+    {
+      "name": "back_slat_2",
+      "triangles": 44,
+      "vertices": 24,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_lounge-armchair-linen"
+      ],
+      "bbox_min_m": [
+        -0.3,
+        0.3033,
+        0.5303
+      ],
+      "bbox_max_m": [
+        0.3,
+        0.3284,
+        0.5772
+      ]
+    },
+    {
+      "name": "seat_slat_0",
+      "triangles": 28,
+      "vertices": 16,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_lounge-armchair-linen"
+      ],
+      "bbox_min_m": [
+        -0.304,
+        -0.2704,
+        0.2377
+      ],
+      "bbox_max_m": [
+        0.304,
+        -0.2198,
+        0.257
+      ]
+    },
+    {
+      "name": "seat_slat_1",
+      "triangles": 28,
+      "vertices": 16,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_lounge-armchair-linen"
+      ],
+      "bbox_min_m": [
+        -0.304,
+        -0.192,
+        0.2281
+      ],
+      "bbox_max_m": [
+        0.304,
+        -0.1414,
+        0.2473
+      ]
+    },
+    {
+      "name": "seat_slat_2",
+      "triangles": 28,
+      "vertices": 16,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_lounge-armchair-linen"
+      ],
+      "bbox_min_m": [
+        -0.304,
+        -0.1136,
+        0.2184
+      ],
+      "bbox_max_m": [
+        0.304,
+        -0.063,
+        0.2377
+      ]
+    },
+    {
+      "name": "seat_slat_3",
+      "triangles": 28,
+      "vertices": 16,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_lounge-armchair-linen"
+      ],
+      "bbox_min_m": [
+        -0.304,
+        -0.0352,
+        0.2088
+      ],
+      "bbox_max_m": [
+        0.304,
+        0.0154,
+        0.2281
+      ]
+    },
+    {
+      "name": "seat_slat_4",
+      "triangles": 28,
+      "vertices": 16,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_lounge-armchair-linen"
+      ],
+      "bbox_min_m": [
+        -0.304,
+        0.0432,
+        0.1992
+      ],
+      "bbox_max_m": [
+        0.304,
+        0.0938,
+        0.2184
+      ]
+    },
+    {
+      "name": "seat_slat_5",
+      "triangles": 28,
+      "vertices": 16,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_lounge-armchair-linen"
+      ],
+      "bbox_min_m": [
+        -0.304,
+        0.1216,
+        0.1896
+      ],
+      "bbox_max_m": [
+        0.304,
+        0.1722,
+        0.2088
+      ]
+    },
+    {
+      "name": "seat_cushion",
+      "triangles": 1932,
+      "vertices": 968,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_lounge-armchair-linen"
+      ],
+      "bbox_min_m": [
+        -0.2803,
+        -0.3385,
+        0.2016
+      ],
+      "bbox_max_m": [
+        0.2803,
+        0.2259,
+        0.3909
+      ]
+    },
+    {
+      "name": "back_cushion",
+      "triangles": 1932,
+      "vertices": 968,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_lounge-armchair-linen"
+      ],
+      "bbox_min_m": [
+        -0.2803,
+        0.1328,
+        0.3214
+      ],
+      "bbox_max_m": [
+        0.2803,
+        0.3692,
+        0.7798
+      ]
+    }
+  ],
+  "built_at_utc": "2026-12-24T18:31:35.216765+00:00",
+  "blender_version": "4.5.13 LTS",
+  "texture_resolution": 2048,
+  "has_lod1": true,
+  "lod1_triangles": 5480,
+  "collider_triangles": 24,
+  "collider_mode": "boxes",
+  "has_glass": false,
+  "has_emission": false,
+  "files": {
+    "fbx": {
+      "name": "lounge-armchair-linen.fbx",
+      "bytes": 714028,
+      "sha256": "a6b94c8da7ec7ef831578a9eb2d1f1466ac5ea2ade234e7c35ab5148c16aed75"
+    },
+    "glb": {
+      "name": "lounge-armchair-linen.glb",
+      "bytes": 8486508,
+      "sha256": "44c86ebb2c45c2821f8d00ed07ff5bc390c3798772bd4b208239b186e020107a"
+    },
+    "collider": {
+      "name": "lounge-armchair-linen_collider.fbx",
+      "bytes": 13468,
+      "sha256": "4ab3c78f939fc3ff32d19640e7d3ad44fc971823c5e5eaed24810038783b78b0"
+    },
+    "lod1": {
+      "name": "lounge-armchair-linen_lod1.fbx",
+      "bytes": 555900,
+      "sha256": "46ad1eed8464dc5e8b7d6fb8faf632844c0d42ec833392426b9fbf5a2c75b7e7"
+    }
+  },
+  "textures": {
+    "albedo": {
+      "name": "albedo.png",
+      "bytes": 2839692
+    },
+    "roughness": {
+      "name": "roughness.png",
+      "bytes": 1074017
+    },
+    "metallic": {
+      "name": "metallic.png",
+      "bytes": 14635
+    },
+    "normal": {
+      "name": "normal.png",
+      "bytes": 1445683
+    },
+    "ao": {
+      "name": "ao.png",
+      "bytes": 1265716
+    },
+    "metallic_smoothness": {
+      "name": "metallic_smoothness.png",
+      "bytes": 1596758
+    }
+  },
+  "reimport": {
+    "fbx": {
+      "ok": true,
+      "file": "lounge-armchair-linen.fbx",
+      "file_bytes": 714028,
+      "mesh_objects": 1,
+      "vertices": 4000,
+      "triangles": 7888,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_lounge-armchair-linen"
+      ],
+      "bbox_min_m": [
+        -0.35,
+        -0.37954,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.35,
+        0.37954,
+        0.77985
+      ],
+      "dimensions_m": [
+        0.7,
+        0.75907,
+        0.77985
+      ]
+    },
+    "lod1": {
+      "ok": true,
+      "file": "lounge-armchair-linen_lod1.fbx",
+      "file_bytes": 555900,
+      "mesh_objects": 1,
+      "vertices": 2788,
+      "triangles": 5480,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_lounge-armchair-linen"
+      ],
+      "bbox_min_m": [
+        -0.35,
+        -0.37962,
+        -2e-05
+      ],
+      "bbox_max_m": [
+        0.35,
+        0.37954,
+        0.77985
+      ],
+      "dimensions_m": [
+        0.7,
+        0.75916,
+        0.77986
+      ]
+    },
+    "glb": {
+      "ok": true,
+      "file": "lounge-armchair-linen.glb",
+      "file_bytes": 8486508,
+      "mesh_objects": 1,
+      "vertices": 6949,
+      "triangles": 7888,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_lounge-armchair-linen"
+      ],
+      "bbox_min_m": [
+        -0.35,
+        -0.37954,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.35,
+        0.37954,
+        0.77985
+      ],
+      "dimensions_m": [
+        0.7,
+        0.75907,
+        0.77985
+      ]
+    }
+  }
+}

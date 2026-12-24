@@ -1,0 +1,53 @@
+{
+  "id": "jerrycan-steel-olive",
+  "name_ja": "スチール製20Lジェリカン（オリーブ）",
+  "name_en": "Olive Steel 20L Jerrycan",
+  "category": "vehicle-props",
+  "budget_tier": "medium",
+  "tags": [
+    "ジェリカン",
+    "携行缶",
+    "燃料缶",
+    "アウトドア",
+    "ミリタリー",
+    "jerrycan",
+    "fuel can",
+    "steel",
+    "olive drab",
+    "offroad"
+  ],
+  "description_ja": "オリーブドラブに塗装した、容量20リットルのスチール製ジェリカンです。左右の胴板を合わせた巻き締めフランジ、両面のX字リブ、補強板に溶接した3本のパイプハンドル、ロックピン付きのカムレバー式キャップを備えています。",
+  "description_en": "A 20-litre steel jerrycan in olive-drab paint with a rolled centre seam, pressed X ribs on both wide faces, three tubular carry handles welded to shoulder gussets, and a hinged cam-lever cap secured by a locking pin.",
+  "license": "CC0-1.0",
+  "triangles": 4990,
+  "lod1_triangles": 4092,
+  "collider_triangles": 72,
+  "dimensions_m": [
+    0.35,
+    0.17,
+    0.46958
+  ],
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "has_glass": false,
+  "has_emission": false,
+  "formats": [
+    "fbx",
+    "glb",
+    "collider",
+    "lod1",
+    "unitypackage"
+  ],
+  "pbr_maps": [
+    "albedo",
+    "ao",
+    "metallic",
+    "metallic_smoothness",
+    "normal",
+    "roughness"
+  ],
+  "script_path": "scripts/props/vehicle-props/jerrycan-steel-olive.py",
+  "hard_gate_pass": true,
+  "unity_verified": true,
+  "unity_version": "2022.3.22f1"
+}

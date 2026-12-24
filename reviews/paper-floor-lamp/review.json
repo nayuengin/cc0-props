@@ -1,0 +1,189 @@
+{
+  "prop_id": "paper-floor-lamp",
+  "round": 2,
+  "reviewed_at": "2026-12-25T00:00:00Z",
+  "reviewer_model": "claude-opus-5-6 (effort:max, independent)",
+  "verdict": "PASS",
+  "blind_identification": "Japanese andon-style floor lamp: a tall square wooden lattice frame around a glowing cylindrical paper shade, standing on a dark square plinth, with a power cord and plug at the back. Its use as a soft room light was clear at once.",
+  "evidence_inspected": [
+    "01_hero_blind.png",
+    "02_multiview_sheet.png",
+    "03_clay_wire_sheet.png",
+    "04_closeup_joints.png",
+    "05_cross_section.png",
+    "06_export_reimport_compare.png",
+    "metrics.json"
+  ],
+  "parts_checked": [
+    {
+      "id": "P01",
+      "name": "Plinth and four pads",
+      "status": "PASS"
+    },
+    {
+      "id": "P02",
+      "name": "Corner stiles x4",
+      "status": "PASS"
+    },
+    {
+      "id": "P03",
+      "name": "Top and bottom ring rails x8",
+      "status": "PASS"
+    },
+    {
+      "id": "P04",
+      "name": "Lattice crossbars x32 and uprights x8",
+      "status": "PASS"
+    },
+    {
+      "id": "P05",
+      "name": "Washi shade (open tube)",
+      "status": "PASS"
+    },
+    {
+      "id": "P06",
+      "name": "Shade carriers x2 and top pins x4",
+      "status": "PASS"
+    },
+    {
+      "id": "P07",
+      "name": "Post, flange, socket and bulb",
+      "status": "PASS"
+    },
+    {
+      "id": "P08",
+      "name": "Flex, grommet, boots, switch and plug",
+      "status": "PASS"
+    },
+    {
+      "id": "P09",
+      "name": "Wood surface quality at close range (round 1 F01)",
+      "status": "PASS"
+    },
+    {
+      "id": "P10",
+      "name": "FBX, LOD1 and GLB re-imports",
+      "status": "PASS"
+    }
+  ],
+  "joints_checked": [
+    {
+      "id": "J01",
+      "pair": "Pads <-> Floor",
+      "intent": "grounding",
+      "status": "PASS",
+      "note": "Pads sit at z = 0 and hold the plinth 7 mm clear of the floor. Macro 1 shows their contact shadows."
+    },
+    {
+      "id": "J02",
+      "pair": "Stiles <-> Plinth",
+      "intent": "mortise",
+      "status": "PASS",
+      "note": "Each stile runs 12.5 mm below the top of the plinth. Macro 3 shows no gap at the foot."
+    },
+    {
+      "id": "J03",
+      "pair": "Face rails <-> Side rails <-> Stiles",
+      "intent": "cogged lap",
+      "status": "PASS",
+      "note": "The crossing rails overlap by 14 mm in height. The stile passes through both and stands 12 mm above the top ring."
+    },
+    {
+      "id": "J04",
+      "pair": "Crossbars <-> Stiles",
+      "intent": "mortise",
+      "status": "PASS",
+      "note": "Each end is housed 4 mm into the stile."
+    },
+    {
+      "id": "J05",
+      "pair": "Uprights <-> Ring rails",
+      "intent": "mortise",
+      "status": "PASS",
+      "note": "Each end is housed 6 mm into the rail."
+    },
+    {
+      "id": "J06",
+      "pair": "Shade <-> Carriers and pins",
+      "intent": "seating",
+      "status": "PASS",
+      "note": "The shade foot is let 0.5 mm and 2.5 mm into the two carriers, which are housed 4 mm into the bottom rails. Four pins run 5 mm into the top rails and pass through the shade wall."
+    },
+    {
+      "id": "J07",
+      "pair": "Post <-> Plinth and flange",
+      "intent": "mortise",
+      "status": "PASS",
+      "note": "The post enters the plinth by 18 mm, and the brass flange is seated 0.8 mm into its top."
+    },
+    {
+      "id": "J08",
+      "pair": "Flex <-> Socket, post bore and grommet",
+      "intent": "cord routing",
+      "status": "PASS",
+      "note": "The section shows the cord running inside the post and plinth. It leaves through a brass grommet with a strain-relief boot."
+    },
+    {
+      "id": "J09",
+      "pair": "Flex <-> Switch and plug",
+      "intent": "cord termination",
+      "status": "PASS",
+      "note": "Boots cover the cord at both switch entries and at the plug. No cord end is loose."
+    }
+  ],
+  "structural_review": {
+    "fastening": "PASS - Every frame member is housed into its neighbour; no load-bearing joint relies on surface contact alone.",
+    "load_path": "PASS - Shade to carriers to bottom ring to stiles to plinth to pads to floor.",
+    "stability": "PASS - The metrics give a 136.8 mm margin. Measured to the outer edge of the four pads, which are what touches the floor, it is about 123 mm. With the centre of mass at 557 mm, the lamp tolerates a tilt of about 12 degrees.",
+    "material_grain_direction": "PASS - Grain lines follow the length of each stile, rail and bar, and the rail ends and plinth side show end grain."
+  },
+  "severity_counts": {
+    "S0": 0,
+    "S1": 0,
+    "S2": 0,
+    "S3": 5
+  },
+  "findings": [
+    {
+      "id": "F01",
+      "severity": "S3",
+      "location": "Plinth top and sides, 04_closeup_joints.png Macro 3",
+      "observed": "Round 1 F01 is resolved: the cedar shows clear grain and the stepped patches on the plinth are gone. On the plinth, the new grain lines have nearly the same spacing and contrast everywhere.",
+      "impact": "At close range the plinth looks slightly like corduroy, although it still reads as dark wood.",
+      "fix_instruction": "Optional: vary the spacing, width and contrast of the grain lines, and add one or two wider figure bands on the plinth top."
+    },
+    {
+      "id": "F02",
+      "severity": "S3",
+      "location": "Washi shade, 03_clay_wire_sheet.png clay panel",
+      "observed": "The horizontal ribs of the shade exist only in the texture. The clay view shows a plain cylinder (round 1 F02, unchanged).",
+      "impact": "The shade loses some of its paper-over-rib character under raking light.",
+      "fix_instruction": "Optional: strengthen the rib lines in the normal map."
+    },
+    {
+      "id": "F03",
+      "severity": "S3",
+      "location": "Shade rim, 04_closeup_joints.png Macro 2; switch body and grommet, Macro 4",
+      "observed": "The outlines show short straight segments at close range (round 1 F03 for the rim, unchanged).",
+      "impact": "Slight faceting is visible when looking down into the shade or closely at the switch. The rim looks round in the hero view.",
+      "fix_instruction": "Optional: add radial segments to the shade rim first. The model already uses 4,966 of 5,000 triangles, so recover them from hidden faces."
+    },
+    {
+      "id": "F04",
+      "severity": "S3",
+      "location": "Power cord, 04_closeup_joints.png Macro 4",
+      "observed": "The cord bends sharply just after the grommet and again, more mildly, between the switch and the plug (round 1 F04, unchanged).",
+      "impact": "The cloth-covered cord looks slightly stiff at those bends.",
+      "fix_instruction": "Optional: add one or two rings at each tight bend."
+    },
+    {
+      "id": "F05",
+      "severity": "S3",
+      "location": "05_cross_section.png, top_ring_joinery panel",
+      "observed": "The section still fills the shade opening with a solid disc (round 1 F05, unchanged). The top view and Macro 2 both show an open tube, so this is a capping error in the diagnostic image and not a model fault.",
+      "impact": "The thickness of the shade wall cannot be read from this panel.",
+      "fix_instruction": "Make the section cap respect inner loops, then re-render this panel."
+    }
+  ],
+  "summary": "The round 1 S2 defect is fixed: the cedar and the plinth now show clear grain and end grain at close range, with no stepped patches. Structure, cord routing and all three exports hold up, and only five optional S3 items remain."
+}

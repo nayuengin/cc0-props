@@ -1,0 +1,955 @@
+{
+  "prop_id": "oak-cafe-chair-walnut",
+  "budget_tier": "furniture",
+  "budget_range_tris": [
+    600,
+    8000
+  ],
+  "triangles": 7980,
+  "polygons": 4803,
+  "vertices": 4248,
+  "invalid_vertices": 0,
+  "degenerate_faces": 0,
+  "zero_length_edges": 0,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "loose_vertices": 0,
+  "missing_material_faces": 0,
+  "uv_layers_min": 2,
+  "bbox_min_m": [
+    -0.22993,
+    -0.24941,
+    0.0
+  ],
+  "bbox_max_m": [
+    0.22993,
+    0.24941,
+    0.81991
+  ],
+  "dimensions_m": [
+    0.45986,
+    0.49882,
+    0.81991
+  ],
+  "center_of_mass_m": [
+    0.0,
+    0.01411,
+    0.41102
+  ],
+  "stability_margin_m": 0.21516,
+  "wall_mounted": false,
+  "grounded_ok": true,
+  "centered_ok": true,
+  "stable_ok": true,
+  "within_budget": true,
+  "hard_gate_pass": true,
+  "hard_gate_errors": [],
+  "parts": [
+    {
+      "name": "front_leg",
+      "triangles": 116,
+      "vertices": 60,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_oak-cafe-chair-walnut"
+      ],
+      "bbox_min_m": [
+        0.19,
+        -0.2494,
+        0.003
+      ],
+      "bbox_max_m": [
+        0.2299,
+        -0.2055,
+        0.4265
+      ]
+    },
+    {
+      "name": "rear_post",
+      "triangles": 332,
+      "vertices": 168,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_oak-cafe-chair-walnut"
+      ],
+      "bbox_min_m": [
+        0.164,
+        0.1615,
+        0.003
+      ],
+      "bbox_max_m": [
+        0.2019,
+        0.2494,
+        0.804
+      ]
+    },
+    {
+      "name": "side_apron",
+      "triangles": 204,
+      "vertices": 104,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_oak-cafe-chair-walnut"
+      ],
+      "bbox_min_m": [
+        0.1687,
+        -0.219,
+        0.363
+      ],
+      "bbox_max_m": [
+        0.2213,
+        0.1789,
+        0.425
+      ]
+    },
+    {
+      "name": "side_stretcher",
+      "triangles": 92,
+      "vertices": 48,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_oak-cafe-chair-walnut"
+      ],
+      "bbox_min_m": [
+        0.1756,
+        -0.2474,
+        0.157
+      ],
+      "bbox_max_m": [
+        0.2219,
+        0.2091,
+        0.187
+      ]
+    },
+    {
+      "name": "seat_cleat",
+      "triangles": 28,
+      "vertices": 16,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_oak-cafe-chair-walnut"
+      ],
+      "bbox_min_m": [
+        0.1609,
+        -0.1551,
+        0.397
+      ],
+      "bbox_max_m": [
+        0.1958,
+        0.116,
+        0.411
+      ]
+    },
+    {
+      "name": "corner_block",
+      "triangles": 20,
+      "vertices": 12,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_oak-cafe-chair-walnut"
+      ],
+      "bbox_min_m": [
+        0.14,
+        -0.2165,
+        0.37
+      ],
+      "bbox_max_m": [
+        0.2019,
+        -0.1545,
+        0.4055
+      ]
+    },
+    {
+      "name": "corner_block.001",
+      "triangles": 20,
+      "vertices": 12,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_oak-cafe-chair-walnut"
+      ],
+      "bbox_min_m": [
+        0.115,
+        0.1155,
+        0.37
+      ],
+      "bbox_max_m": [
+        0.1748,
+        0.1775,
+        0.4055
+      ]
+    },
+    {
+      "name": "floor_glide",
+      "triangles": 56,
+      "vertices": 30,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_oak-cafe-chair-walnut"
+      ],
+      "bbox_min_m": [
+        0.2089,
+        -0.2452,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.2261,
+        -0.2289,
+        0.006
+      ]
+    },
+    {
+      "name": "floor_glide.001",
+      "triangles": 56,
+      "vertices": 30,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_oak-cafe-chair-walnut"
+      ],
+      "bbox_min_m": [
+        0.1814,
+        0.2298,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.1986,
+        0.2461,
+        0.006
+      ]
+    },
+    {
+      "name": "front_leg.001",
+      "triangles": 116,
+      "vertices": 60,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_oak-cafe-chair-walnut"
+      ],
+      "bbox_min_m": [
+        -0.2299,
+        -0.2494,
+        0.003
+      ],
+      "bbox_max_m": [
+        -0.19,
+        -0.2055,
+        0.4265
+      ]
+    },
+    {
+      "name": "rear_post.001",
+      "triangles": 332,
+      "vertices": 168,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_oak-cafe-chair-walnut"
+      ],
+      "bbox_min_m": [
+        -0.2019,
+        0.1615,
+        0.003
+      ],
+      "bbox_max_m": [
+        -0.164,
+        0.2494,
+        0.804
+      ]
+    },
+    {
+      "name": "side_apron.001",
+      "triangles": 204,
+      "vertices": 104,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_oak-cafe-chair-walnut"
+      ],
+      "bbox_min_m": [
+        -0.2213,
+        -0.219,
+        0.363
+      ],
+      "bbox_max_m": [
+        -0.1687,
+        0.1789,
+        0.425
+      ]
+    },
+    {
+      "name": "side_stretcher.001",
+      "triangles": 92,
+      "vertices": 48,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_oak-cafe-chair-walnut"
+      ],
+      "bbox_min_m": [
+        -0.2219,
+        -0.2474,
+        0.157
+      ],
+      "bbox_max_m": [
+        -0.1756,
+        0.2091,
+        0.187
+      ]
+    },
+    {
+      "name": "seat_cleat.001",
+      "triangles": 28,
+      "vertices": 16,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_oak-cafe-chair-walnut"
+      ],
+      "bbox_min_m": [
+        -0.1958,
+        -0.1551,
+        0.397
+      ],
+      "bbox_max_m": [
+        -0.1609,
+        0.116,
+        0.411
+      ]
+    },
+    {
+      "name": "corner_block.002",
+      "triangles": 20,
+      "vertices": 12,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_oak-cafe-chair-walnut"
+      ],
+      "bbox_min_m": [
+        -0.2019,
+        -0.2165,
+        0.37
+      ],
+      "bbox_max_m": [
+        -0.14,
+        -0.1545,
+        0.4055
+      ]
+    },
+    {
+      "name": "corner_block.003",
+      "triangles": 20,
+      "vertices": 12,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_oak-cafe-chair-walnut"
+      ],
+      "bbox_min_m": [
+        -0.1748,
+        0.1155,
+        0.37
+      ],
+      "bbox_max_m": [
+        -0.115,
+        0.1775,
+        0.4055
+      ]
+    },
+    {
+      "name": "floor_glide.002",
+      "triangles": 56,
+      "vertices": 30,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_oak-cafe-chair-walnut"
+      ],
+      "bbox_min_m": [
+        -0.2261,
+        -0.2452,
+        0.0
+      ],
+      "bbox_max_m": [
+        -0.2089,
+        -0.2289,
+        0.006
+      ]
+    },
+    {
+      "name": "floor_glide.003",
+      "triangles": 56,
+      "vertices": 30,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_oak-cafe-chair-walnut"
+      ],
+      "bbox_min_m": [
+        -0.1986,
+        0.2298,
+        0.0
+      ],
+      "bbox_max_m": [
+        -0.1814,
+        0.2461,
+        0.006
+      ]
+    },
+    {
+      "name": "front_apron",
+      "triangles": 204,
+      "vertices": 104,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_oak-cafe-chair-walnut"
+      ],
+      "bbox_min_m": [
+        -0.21,
+        -0.2365,
+        0.363
+      ],
+      "bbox_max_m": [
+        0.21,
+        -0.2145,
+        0.425
+      ]
+    },
+    {
+      "name": "rear_apron",
+      "triangles": 204,
+      "vertices": 104,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_oak-cafe-chair-walnut"
+      ],
+      "bbox_min_m": [
+        -0.184,
+        0.1755,
+        0.363
+      ],
+      "bbox_max_m": [
+        0.184,
+        0.1975,
+        0.425
+      ]
+    },
+    {
+      "name": "seat_cleat.002",
+      "triangles": 28,
+      "vertices": 16,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_oak-cafe-chair-walnut"
+      ],
+      "bbox_min_m": [
+        -0.14,
+        -0.2155,
+        0.397
+      ],
+      "bbox_max_m": [
+        0.14,
+        -0.2025,
+        0.411
+      ]
+    },
+    {
+      "name": "seat_cleat.003",
+      "triangles": 28,
+      "vertices": 16,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_oak-cafe-chair-walnut"
+      ],
+      "bbox_min_m": [
+        -0.115,
+        0.1635,
+        0.397
+      ],
+      "bbox_max_m": [
+        0.115,
+        0.1765,
+        0.411
+      ]
+    },
+    {
+      "name": "cross_stretcher",
+      "triangles": 92,
+      "vertices": 48,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_oak-cafe-chair-walnut"
+      ],
+      "bbox_min_m": [
+        -0.2098,
+        -0.0285,
+        0.159
+      ],
+      "bbox_max_m": [
+        0.2098,
+        -0.0105,
+        0.185
+      ]
+    },
+    {
+      "name": "crest",
+      "triangles": 596,
+      "vertices": 300,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_oak-cafe-chair-walnut"
+      ],
+      "bbox_min_m": [
+        -0.2147,
+        0.193,
+        0.7385
+      ],
+      "bbox_max_m": [
+        0.2147,
+        0.2449,
+        0.8199
+      ]
+    },
+    {
+      "name": "brass_slat_head",
+      "triangles": 124,
+      "vertices": 64,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_oak-cafe-chair-walnut"
+      ],
+      "bbox_min_m": [
+        0.1788,
+        0.1976,
+        0.7543
+      ],
+      "bbox_max_m": [
+        0.1893,
+        0.2026,
+        0.7652
+      ]
+    },
+    {
+      "name": "brass_slat_head.001",
+      "triangles": 124,
+      "vertices": 64,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_oak-cafe-chair-walnut"
+      ],
+      "bbox_min_m": [
+        0.1788,
+        0.2016,
+        0.784
+      ],
+      "bbox_max_m": [
+        0.1893,
+        0.2066,
+        0.7949
+      ]
+    },
+    {
+      "name": "brass_slat_head.002",
+      "triangles": 124,
+      "vertices": 64,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_oak-cafe-chair-walnut"
+      ],
+      "bbox_min_m": [
+        -0.1893,
+        0.1976,
+        0.7543
+      ],
+      "bbox_max_m": [
+        -0.1788,
+        0.2026,
+        0.7652
+      ]
+    },
+    {
+      "name": "brass_slat_head.003",
+      "triangles": 124,
+      "vertices": 64,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_oak-cafe-chair-walnut"
+      ],
+      "bbox_min_m": [
+        -0.1893,
+        0.2016,
+        0.784
+      ],
+      "bbox_max_m": [
+        -0.1788,
+        0.2066,
+        0.7949
+      ]
+    },
+    {
+      "name": "slat_mid",
+      "triangles": 596,
+      "vertices": 300,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_oak-cafe-chair-walnut"
+      ],
+      "bbox_min_m": [
+        -0.2088,
+        0.1818,
+        0.6613
+      ],
+      "bbox_max_m": [
+        0.2088,
+        0.2265,
+        0.7041
+      ]
+    },
+    {
+      "name": "brass_slat_head.004",
+      "triangles": 124,
+      "vertices": 64,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_oak-cafe-chair-walnut"
+      ],
+      "bbox_min_m": [
+        0.1772,
+        0.1856,
+        0.6769
+      ],
+      "bbox_max_m": [
+        0.1877,
+        0.1905,
+        0.6879
+      ]
+    },
+    {
+      "name": "brass_slat_head.005",
+      "triangles": 124,
+      "vertices": 64,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_oak-cafe-chair-walnut"
+      ],
+      "bbox_min_m": [
+        -0.1877,
+        0.1856,
+        0.6769
+      ],
+      "bbox_max_m": [
+        -0.1772,
+        0.1905,
+        0.6879
+      ]
+    },
+    {
+      "name": "slat_low",
+      "triangles": 596,
+      "vertices": 300,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_oak-cafe-chair-walnut"
+      ],
+      "bbox_min_m": [
+        -0.2047,
+        0.1723,
+        0.5873
+      ],
+      "bbox_max_m": [
+        0.2047,
+        0.2148,
+        0.6301
+      ]
+    },
+    {
+      "name": "brass_slat_head.006",
+      "triangles": 124,
+      "vertices": 64,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_oak-cafe-chair-walnut"
+      ],
+      "bbox_min_m": [
+        0.176,
+        0.175,
+        0.6028
+      ],
+      "bbox_max_m": [
+        0.1865,
+        0.1799,
+        0.6138
+      ]
+    },
+    {
+      "name": "brass_slat_head.007",
+      "triangles": 124,
+      "vertices": 64,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_oak-cafe-chair-walnut"
+      ],
+      "bbox_min_m": [
+        -0.1865,
+        0.175,
+        0.6028
+      ],
+      "bbox_max_m": [
+        -0.176,
+        0.1799,
+        0.6138
+      ]
+    },
+    {
+      "name": "seat_cushion",
+      "triangles": 1198,
+      "vertices": 601,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_oak-cafe-chair-walnut"
+      ],
+      "bbox_min_m": [
+        -0.1963,
+        -0.2138,
+        0.4105
+      ],
+      "bbox_max_m": [
+        0.1963,
+        0.1748,
+        0.4665
+      ]
+    },
+    {
+      "name": "seat_welt",
+      "triangles": 576,
+      "vertices": 288,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_oak-cafe-chair-walnut"
+      ],
+      "bbox_min_m": [
+        -0.1985,
+        -0.216,
+        0.4359
+      ],
+      "bbox_max_m": [
+        0.1985,
+        0.177,
+        0.4411
+      ]
+    },
+    {
+      "name": "dust_cover",
+      "triangles": 92,
+      "vertices": 48,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_oak-cafe-chair-walnut"
+      ],
+      "bbox_min_m": [
+        -0.1764,
+        -0.194,
+        0.4085
+      ],
+      "bbox_max_m": [
+        0.1764,
+        0.155,
+        0.4115
+      ]
+    },
+    {
+      "name": "saddle_stitches",
+      "triangles": 930,
+      "vertices": 651,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_oak-cafe-chair-walnut"
+      ],
+      "bbox_min_m": [
+        -0.1869,
+        -0.2047,
+        0.4419
+      ],
+      "bbox_max_m": [
+        0.1872,
+        0.1657,
+        0.4432
+      ]
+    }
+  ],
+  "built_at_utc": "2026-12-24T17:58:43.361405+00:00",
+  "blender_version": "4.5.13 LTS",
+  "texture_resolution": 2048,
+  "has_lod1": true,
+  "lod1_triangles": 6270,
+  "collider_triangles": 12,
+  "collider_mode": "boxes",
+  "has_glass": false,
+  "has_emission": false,
+  "files": {
+    "fbx": {
+      "name": "oak-cafe-chair-walnut.fbx",
+      "bytes": 752748,
+      "sha256": "49619c54a01fdcb309ba32c3b2dd647fe447e672227a1dbb42c77c3f169bfd81"
+    },
+    "glb": {
+      "name": "oak-cafe-chair-walnut.glb",
+      "bytes": 8243316,
+      "sha256": "b6ce940ada9a24d7c385e198b63408f7910c396ce9cb4c6678ad2e23f803dff9"
+    },
+    "collider": {
+      "name": "oak-cafe-chair-walnut_collider.fbx",
+      "bytes": 11580,
+      "sha256": "95e68aeb10f236d3b1b47640874256d20c7aecf563b94471dab05c547864c4ab"
+    },
+    "lod1": {
+      "name": "oak-cafe-chair-walnut_lod1.fbx",
+      "bytes": 654204,
+      "sha256": "ae17939045608a561550897eec9a7a50ce43fe028c49d8b9abe0a2cd8a3e6326"
+    }
+  },
+  "textures": {
+    "albedo": {
+      "name": "albedo.png",
+      "bytes": 2497186
+    },
+    "roughness": {
+      "name": "roughness.png",
+      "bytes": 1249017
+    },
+    "metallic": {
+      "name": "metallic.png",
+      "bytes": 25047
+    },
+    "normal": {
+      "name": "normal.png",
+      "bytes": 1334179
+    },
+    "ao": {
+      "name": "ao.png",
+      "bytes": 1255878
+    },
+    "metallic_smoothness": {
+      "name": "metallic_smoothness.png",
+      "bytes": 1808917
+    }
+  },
+  "reimport": {
+    "fbx": {
+      "ok": true,
+      "file": "oak-cafe-chair-walnut.fbx",
+      "file_bytes": 752748,
+      "mesh_objects": 1,
+      "vertices": 4248,
+      "triangles": 7980,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_oak-cafe-chair-walnut"
+      ],
+      "bbox_min_m": [
+        -0.22993,
+        -0.24941,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.22993,
+        0.24941,
+        0.81991
+      ],
+      "dimensions_m": [
+        0.45986,
+        0.49882,
+        0.81991
+      ]
+    },
+    "lod1": {
+      "ok": true,
+      "file": "oak-cafe-chair-walnut_lod1.fbx",
+      "file_bytes": 654204,
+      "mesh_objects": 1,
+      "vertices": 3393,
+      "triangles": 6270,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_oak-cafe-chair-walnut"
+      ],
+      "bbox_min_m": [
+        -0.22993,
+        -0.24941,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.22993,
+        0.24941,
+        0.81991
+      ],
+      "dimensions_m": [
+        0.45986,
+        0.49882,
+        0.81991
+      ]
+    },
+    "glb": {
+      "ok": true,
+      "file": "oak-cafe-chair-walnut.glb",
+      "file_bytes": 8243316,
+      "mesh_objects": 1,
+      "vertices": 7394,
+      "triangles": 7980,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_oak-cafe-chair-walnut"
+      ],
+      "bbox_min_m": [
+        -0.22993,
+        -0.24941,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.22993,
+        0.24941,
+        0.81991
+      ],
+      "dimensions_m": [
+        0.45986,
+        0.49882,
+        0.81991
+      ]
+    }
+  }
+}

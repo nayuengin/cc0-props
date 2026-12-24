@@ -1,0 +1,1355 @@
+{
+  "prop_id": "nordic-dining-table",
+  "budget_tier": "furniture",
+  "budget_range_tris": [
+    600,
+    8000
+  ],
+  "triangles": 7808,
+  "polygons": 4588,
+  "vertices": 4024,
+  "invalid_vertices": 0,
+  "degenerate_faces": 0,
+  "zero_length_edges": 0,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "loose_vertices": 0,
+  "missing_material_faces": 0,
+  "uv_layers_min": 2,
+  "bbox_min_m": [
+    -0.75,
+    -0.425,
+    0.0
+  ],
+  "bbox_max_m": [
+    0.75,
+    0.425,
+    0.74
+  ],
+  "dimensions_m": [
+    1.5,
+    0.85,
+    0.74
+  ],
+  "center_of_mass_m": [
+    -0.0,
+    1e-05,
+    0.66989
+  ],
+  "stability_margin_m": 0.38645,
+  "wall_mounted": false,
+  "grounded_ok": true,
+  "centered_ok": true,
+  "stable_ok": true,
+  "within_budget": true,
+  "hard_gate_pass": true,
+  "hard_gate_errors": [],
+  "parts": [
+    {
+      "name": "tabletop",
+      "triangles": 596,
+      "vertices": 300,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_nordic-dining-table"
+      ],
+      "bbox_min_m": [
+        -0.75,
+        -0.425,
+        0.712
+      ],
+      "bbox_max_m": [
+        0.75,
+        0.425,
+        0.74
+      ]
+    },
+    {
+      "name": "rail_long_a",
+      "triangles": 32,
+      "vertices": 18,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_nordic-dining-table"
+      ],
+      "bbox_min_m": [
+        -0.6534,
+        -0.33,
+        0.634
+      ],
+      "bbox_max_m": [
+        0.6534,
+        -0.306,
+        0.712
+      ]
+    },
+    {
+      "name": "rail_short_a",
+      "triangles": 32,
+      "vertices": 18,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_nordic-dining-table"
+      ],
+      "bbox_min_m": [
+        -0.655,
+        -0.3284,
+        0.634
+      ],
+      "bbox_max_m": [
+        -0.631,
+        0.3284,
+        0.712
+      ]
+    },
+    {
+      "name": "rail_long_b",
+      "triangles": 32,
+      "vertices": 18,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_nordic-dining-table"
+      ],
+      "bbox_min_m": [
+        -0.6534,
+        0.306,
+        0.634
+      ],
+      "bbox_max_m": [
+        0.6534,
+        0.33,
+        0.712
+      ]
+    },
+    {
+      "name": "rail_short_b",
+      "triangles": 32,
+      "vertices": 18,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_nordic-dining-table"
+      ],
+      "bbox_min_m": [
+        0.631,
+        -0.3284,
+        0.634
+      ],
+      "bbox_max_m": [
+        0.655,
+        0.3284,
+        0.712
+      ]
+    },
+    {
+      "name": "centre_rail",
+      "triangles": 132,
+      "vertices": 72,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_nordic-dining-table"
+      ],
+      "bbox_min_m": [
+        -0.017,
+        -0.32,
+        0.678
+      ],
+      "bbox_max_m": [
+        0.017,
+        0.32,
+        0.712
+      ]
+    },
+    {
+      "name": "button_0",
+      "triangles": 44,
+      "vertices": 24,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_nordic-dining-table"
+      ],
+      "bbox_min_m": [
+        -0.318,
+        -0.312,
+        0.696
+      ],
+      "bbox_max_m": [
+        -0.282,
+        -0.282,
+        0.712
+      ]
+    },
+    {
+      "name": "button_screw_0",
+      "triangles": 72,
+      "vertices": 38,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_nordic-dining-table"
+      ],
+      "bbox_min_m": [
+        -0.3047,
+        -0.2987,
+        0.6937
+      ],
+      "bbox_max_m": [
+        -0.2953,
+        -0.2893,
+        0.72
+      ]
+    },
+    {
+      "name": "button_1",
+      "triangles": 44,
+      "vertices": 24,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_nordic-dining-table"
+      ],
+      "bbox_min_m": [
+        -0.318,
+        0.282,
+        0.696
+      ],
+      "bbox_max_m": [
+        -0.282,
+        0.312,
+        0.712
+      ]
+    },
+    {
+      "name": "button_screw_1",
+      "triangles": 72,
+      "vertices": 38,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_nordic-dining-table"
+      ],
+      "bbox_min_m": [
+        -0.3047,
+        0.2893,
+        0.6937
+      ],
+      "bbox_max_m": [
+        -0.2953,
+        0.2987,
+        0.72
+      ]
+    },
+    {
+      "name": "button_2",
+      "triangles": 44,
+      "vertices": 24,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_nordic-dining-table"
+      ],
+      "bbox_min_m": [
+        0.282,
+        -0.312,
+        0.696
+      ],
+      "bbox_max_m": [
+        0.318,
+        -0.282,
+        0.712
+      ]
+    },
+    {
+      "name": "button_screw_2",
+      "triangles": 72,
+      "vertices": 38,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_nordic-dining-table"
+      ],
+      "bbox_min_m": [
+        0.2953,
+        -0.2987,
+        0.6937
+      ],
+      "bbox_max_m": [
+        0.3047,
+        -0.2893,
+        0.72
+      ]
+    },
+    {
+      "name": "button_3",
+      "triangles": 44,
+      "vertices": 24,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_nordic-dining-table"
+      ],
+      "bbox_min_m": [
+        0.282,
+        0.282,
+        0.696
+      ],
+      "bbox_max_m": [
+        0.318,
+        0.312,
+        0.712
+      ]
+    },
+    {
+      "name": "button_screw_3",
+      "triangles": 72,
+      "vertices": 38,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_nordic-dining-table"
+      ],
+      "bbox_min_m": [
+        0.2953,
+        0.2893,
+        0.6937
+      ],
+      "bbox_max_m": [
+        0.3047,
+        0.2987,
+        0.72
+      ]
+    },
+    {
+      "name": "button_4",
+      "triangles": 44,
+      "vertices": 24,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_nordic-dining-table"
+      ],
+      "bbox_min_m": [
+        -0.637,
+        -0.018,
+        0.696
+      ],
+      "bbox_max_m": [
+        -0.607,
+        0.018,
+        0.712
+      ]
+    },
+    {
+      "name": "button_screw_4",
+      "triangles": 72,
+      "vertices": 38,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_nordic-dining-table"
+      ],
+      "bbox_min_m": [
+        -0.6237,
+        -0.0047,
+        0.6937
+      ],
+      "bbox_max_m": [
+        -0.6143,
+        0.0047,
+        0.72
+      ]
+    },
+    {
+      "name": "button_5",
+      "triangles": 44,
+      "vertices": 24,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_nordic-dining-table"
+      ],
+      "bbox_min_m": [
+        0.607,
+        -0.018,
+        0.696
+      ],
+      "bbox_max_m": [
+        0.637,
+        0.018,
+        0.712
+      ]
+    },
+    {
+      "name": "button_screw_5",
+      "triangles": 72,
+      "vertices": 38,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_nordic-dining-table"
+      ],
+      "bbox_min_m": [
+        0.6143,
+        -0.0047,
+        0.6937
+      ],
+      "bbox_max_m": [
+        0.6237,
+        0.0047,
+        0.72
+      ]
+    },
+    {
+      "name": "leg_rb",
+      "triangles": 476,
+      "vertices": 240,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_nordic-dining-table"
+      ],
+      "bbox_min_m": [
+        0.5782,
+        0.2662,
+        0.045
+      ],
+      "bbox_max_m": [
+        0.7098,
+        0.3825,
+        0.712
+      ]
+    },
+    {
+      "name": "ferrule_rb",
+      "triangles": 252,
+      "vertices": 128,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_nordic-dining-table"
+      ],
+      "bbox_min_m": [
+        0.6669,
+        0.3455,
+        0.0215
+      ],
+      "bbox_max_m": [
+        0.7133,
+        0.3859,
+        0.06
+      ]
+    },
+    {
+      "name": "foot_pad_rb",
+      "triangles": 276,
+      "vertices": 140,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_nordic-dining-table"
+      ],
+      "bbox_min_m": [
+        0.6752,
+        0.3505,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.7112,
+        0.3865,
+        0.0094
+      ]
+    },
+    {
+      "name": "foot_stem_rb",
+      "triangles": 156,
+      "vertices": 80,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_nordic-dining-table"
+      ],
+      "bbox_min_m": [
+        0.6872,
+        0.3628,
+        0.008
+      ],
+      "bbox_max_m": [
+        0.6992,
+        0.3742,
+        0.052
+      ]
+    },
+    {
+      "name": "foot_nut_rb",
+      "triangles": 48,
+      "vertices": 26,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_nordic-dining-table"
+      ],
+      "bbox_min_m": [
+        0.6844,
+        0.3608,
+        0.0165
+      ],
+      "bbox_max_m": [
+        0.702,
+        0.3761,
+        0.0215
+      ]
+    },
+    {
+      "name": "brace_rb",
+      "triangles": 92,
+      "vertices": 48,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_nordic-dining-table"
+      ],
+      "bbox_min_m": [
+        0.548,
+        0.223,
+        0.645
+      ],
+      "bbox_max_m": [
+        0.631,
+        0.306,
+        0.701
+      ]
+    },
+    {
+      "name": "leg_bolt_rb0",
+      "triangles": 60,
+      "vertices": 32,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_nordic-dining-table"
+      ],
+      "bbox_min_m": [
+        0.5921,
+        0.2671,
+        0.6508
+      ],
+      "bbox_max_m": [
+        0.6243,
+        0.2993,
+        0.6652
+      ]
+    },
+    {
+      "name": "leg_bolt_rb1",
+      "triangles": 60,
+      "vertices": 32,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_nordic-dining-table"
+      ],
+      "bbox_min_m": [
+        0.5921,
+        0.2671,
+        0.6808
+      ],
+      "bbox_max_m": [
+        0.6243,
+        0.2993,
+        0.6952
+      ]
+    },
+    {
+      "name": "brace_screw_rb0",
+      "triangles": 72,
+      "vertices": 38,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_nordic-dining-table"
+      ],
+      "bbox_min_m": [
+        0.5558,
+        0.3007,
+        0.6683
+      ],
+      "bbox_max_m": [
+        0.5652,
+        0.319,
+        0.6777
+      ]
+    },
+    {
+      "name": "brace_screw_rb1",
+      "triangles": 72,
+      "vertices": 38,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_nordic-dining-table"
+      ],
+      "bbox_min_m": [
+        0.6257,
+        0.2308,
+        0.6683
+      ],
+      "bbox_max_m": [
+        0.644,
+        0.2402,
+        0.6777
+      ]
+    },
+    {
+      "name": "leg_lb",
+      "triangles": 476,
+      "vertices": 240,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_nordic-dining-table"
+      ],
+      "bbox_min_m": [
+        -0.7098,
+        0.2662,
+        0.045
+      ],
+      "bbox_max_m": [
+        -0.5782,
+        0.3825,
+        0.712
+      ]
+    },
+    {
+      "name": "ferrule_lb",
+      "triangles": 252,
+      "vertices": 128,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_nordic-dining-table"
+      ],
+      "bbox_min_m": [
+        -0.7133,
+        0.3455,
+        0.0215
+      ],
+      "bbox_max_m": [
+        -0.6669,
+        0.3859,
+        0.06
+      ]
+    },
+    {
+      "name": "foot_pad_lb",
+      "triangles": 276,
+      "vertices": 140,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_nordic-dining-table"
+      ],
+      "bbox_min_m": [
+        -0.7112,
+        0.3505,
+        0.0
+      ],
+      "bbox_max_m": [
+        -0.6752,
+        0.3865,
+        0.0094
+      ]
+    },
+    {
+      "name": "foot_stem_lb",
+      "triangles": 156,
+      "vertices": 80,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_nordic-dining-table"
+      ],
+      "bbox_min_m": [
+        -0.6992,
+        0.3628,
+        0.008
+      ],
+      "bbox_max_m": [
+        -0.6872,
+        0.3742,
+        0.052
+      ]
+    },
+    {
+      "name": "foot_nut_lb",
+      "triangles": 48,
+      "vertices": 26,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_nordic-dining-table"
+      ],
+      "bbox_min_m": [
+        -0.702,
+        0.3608,
+        0.0165
+      ],
+      "bbox_max_m": [
+        -0.6844,
+        0.3761,
+        0.0215
+      ]
+    },
+    {
+      "name": "brace_lb",
+      "triangles": 92,
+      "vertices": 48,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_nordic-dining-table"
+      ],
+      "bbox_min_m": [
+        -0.631,
+        0.223,
+        0.645
+      ],
+      "bbox_max_m": [
+        -0.548,
+        0.306,
+        0.701
+      ]
+    },
+    {
+      "name": "leg_bolt_lb0",
+      "triangles": 60,
+      "vertices": 32,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_nordic-dining-table"
+      ],
+      "bbox_min_m": [
+        -0.6243,
+        0.2671,
+        0.6508
+      ],
+      "bbox_max_m": [
+        -0.5921,
+        0.2993,
+        0.6652
+      ]
+    },
+    {
+      "name": "leg_bolt_lb1",
+      "triangles": 60,
+      "vertices": 32,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_nordic-dining-table"
+      ],
+      "bbox_min_m": [
+        -0.6243,
+        0.2671,
+        0.6808
+      ],
+      "bbox_max_m": [
+        -0.5921,
+        0.2993,
+        0.6952
+      ]
+    },
+    {
+      "name": "brace_screw_lb0",
+      "triangles": 72,
+      "vertices": 38,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_nordic-dining-table"
+      ],
+      "bbox_min_m": [
+        -0.5652,
+        0.3007,
+        0.6683
+      ],
+      "bbox_max_m": [
+        -0.5558,
+        0.319,
+        0.6777
+      ]
+    },
+    {
+      "name": "brace_screw_lb1",
+      "triangles": 72,
+      "vertices": 38,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_nordic-dining-table"
+      ],
+      "bbox_min_m": [
+        -0.644,
+        0.2308,
+        0.6683
+      ],
+      "bbox_max_m": [
+        -0.6257,
+        0.2402,
+        0.6777
+      ]
+    },
+    {
+      "name": "leg_lf",
+      "triangles": 476,
+      "vertices": 240,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_nordic-dining-table"
+      ],
+      "bbox_min_m": [
+        -0.7098,
+        -0.3825,
+        0.045
+      ],
+      "bbox_max_m": [
+        -0.5782,
+        -0.2662,
+        0.712
+      ]
+    },
+    {
+      "name": "ferrule_lf",
+      "triangles": 252,
+      "vertices": 128,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_nordic-dining-table"
+      ],
+      "bbox_min_m": [
+        -0.7133,
+        -0.3859,
+        0.0215
+      ],
+      "bbox_max_m": [
+        -0.6669,
+        -0.3455,
+        0.06
+      ]
+    },
+    {
+      "name": "foot_pad_lf",
+      "triangles": 276,
+      "vertices": 140,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_nordic-dining-table"
+      ],
+      "bbox_min_m": [
+        -0.7112,
+        -0.3865,
+        0.0
+      ],
+      "bbox_max_m": [
+        -0.6752,
+        -0.3505,
+        0.0094
+      ]
+    },
+    {
+      "name": "foot_stem_lf",
+      "triangles": 156,
+      "vertices": 80,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_nordic-dining-table"
+      ],
+      "bbox_min_m": [
+        -0.6992,
+        -0.3742,
+        0.008
+      ],
+      "bbox_max_m": [
+        -0.6872,
+        -0.3628,
+        0.052
+      ]
+    },
+    {
+      "name": "foot_nut_lf",
+      "triangles": 48,
+      "vertices": 26,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_nordic-dining-table"
+      ],
+      "bbox_min_m": [
+        -0.702,
+        -0.3761,
+        0.0165
+      ],
+      "bbox_max_m": [
+        -0.6844,
+        -0.3608,
+        0.0215
+      ]
+    },
+    {
+      "name": "brace_lf",
+      "triangles": 92,
+      "vertices": 48,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_nordic-dining-table"
+      ],
+      "bbox_min_m": [
+        -0.631,
+        -0.306,
+        0.645
+      ],
+      "bbox_max_m": [
+        -0.548,
+        -0.223,
+        0.701
+      ]
+    },
+    {
+      "name": "leg_bolt_lf0",
+      "triangles": 60,
+      "vertices": 32,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_nordic-dining-table"
+      ],
+      "bbox_min_m": [
+        -0.6243,
+        -0.2993,
+        0.6508
+      ],
+      "bbox_max_m": [
+        -0.5921,
+        -0.2671,
+        0.6652
+      ]
+    },
+    {
+      "name": "leg_bolt_lf1",
+      "triangles": 60,
+      "vertices": 32,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_nordic-dining-table"
+      ],
+      "bbox_min_m": [
+        -0.6243,
+        -0.2993,
+        0.6808
+      ],
+      "bbox_max_m": [
+        -0.5921,
+        -0.2671,
+        0.6952
+      ]
+    },
+    {
+      "name": "brace_screw_lf0",
+      "triangles": 72,
+      "vertices": 38,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_nordic-dining-table"
+      ],
+      "bbox_min_m": [
+        -0.5652,
+        -0.319,
+        0.6683
+      ],
+      "bbox_max_m": [
+        -0.5558,
+        -0.3007,
+        0.6777
+      ]
+    },
+    {
+      "name": "brace_screw_lf1",
+      "triangles": 72,
+      "vertices": 38,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_nordic-dining-table"
+      ],
+      "bbox_min_m": [
+        -0.644,
+        -0.2402,
+        0.6683
+      ],
+      "bbox_max_m": [
+        -0.6257,
+        -0.2308,
+        0.6777
+      ]
+    },
+    {
+      "name": "leg_rf",
+      "triangles": 476,
+      "vertices": 240,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_nordic-dining-table"
+      ],
+      "bbox_min_m": [
+        0.5782,
+        -0.3825,
+        0.045
+      ],
+      "bbox_max_m": [
+        0.7098,
+        -0.2662,
+        0.712
+      ]
+    },
+    {
+      "name": "ferrule_rf",
+      "triangles": 252,
+      "vertices": 128,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_nordic-dining-table"
+      ],
+      "bbox_min_m": [
+        0.6669,
+        -0.3859,
+        0.0215
+      ],
+      "bbox_max_m": [
+        0.7133,
+        -0.3455,
+        0.06
+      ]
+    },
+    {
+      "name": "foot_pad_rf",
+      "triangles": 276,
+      "vertices": 140,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_nordic-dining-table"
+      ],
+      "bbox_min_m": [
+        0.6752,
+        -0.3865,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.7112,
+        -0.3505,
+        0.0094
+      ]
+    },
+    {
+      "name": "foot_stem_rf",
+      "triangles": 156,
+      "vertices": 80,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_nordic-dining-table"
+      ],
+      "bbox_min_m": [
+        0.6872,
+        -0.3742,
+        0.008
+      ],
+      "bbox_max_m": [
+        0.6992,
+        -0.3628,
+        0.052
+      ]
+    },
+    {
+      "name": "foot_nut_rf",
+      "triangles": 48,
+      "vertices": 26,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_nordic-dining-table"
+      ],
+      "bbox_min_m": [
+        0.6844,
+        -0.3761,
+        0.0165
+      ],
+      "bbox_max_m": [
+        0.702,
+        -0.3608,
+        0.0215
+      ]
+    },
+    {
+      "name": "brace_rf",
+      "triangles": 92,
+      "vertices": 48,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_nordic-dining-table"
+      ],
+      "bbox_min_m": [
+        0.548,
+        -0.306,
+        0.645
+      ],
+      "bbox_max_m": [
+        0.631,
+        -0.223,
+        0.701
+      ]
+    },
+    {
+      "name": "leg_bolt_rf0",
+      "triangles": 60,
+      "vertices": 32,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_nordic-dining-table"
+      ],
+      "bbox_min_m": [
+        0.5921,
+        -0.2993,
+        0.6508
+      ],
+      "bbox_max_m": [
+        0.6243,
+        -0.2671,
+        0.6652
+      ]
+    },
+    {
+      "name": "leg_bolt_rf1",
+      "triangles": 60,
+      "vertices": 32,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_nordic-dining-table"
+      ],
+      "bbox_min_m": [
+        0.5921,
+        -0.2993,
+        0.6808
+      ],
+      "bbox_max_m": [
+        0.6243,
+        -0.2671,
+        0.6952
+      ]
+    },
+    {
+      "name": "brace_screw_rf0",
+      "triangles": 72,
+      "vertices": 38,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_nordic-dining-table"
+      ],
+      "bbox_min_m": [
+        0.5558,
+        -0.319,
+        0.6683
+      ],
+      "bbox_max_m": [
+        0.5652,
+        -0.3007,
+        0.6777
+      ]
+    },
+    {
+      "name": "brace_screw_rf1",
+      "triangles": 72,
+      "vertices": 38,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_nordic-dining-table"
+      ],
+      "bbox_min_m": [
+        0.6257,
+        -0.2402,
+        0.6683
+      ],
+      "bbox_max_m": [
+        0.644,
+        -0.2308,
+        0.6777
+      ]
+    }
+  ],
+  "built_at_utc": "2026-12-24T17:48:08.480223+00:00",
+  "blender_version": "4.5.13 LTS",
+  "texture_resolution": 2048,
+  "has_lod1": true,
+  "lod1_triangles": 5778,
+  "collider_triangles": 12,
+  "collider_mode": "boxes",
+  "has_glass": false,
+  "has_emission": false,
+  "files": {
+    "fbx": {
+      "name": "nordic-dining-table.fbx",
+      "bytes": 722700,
+      "sha256": "82716d84f3fb0a9719e441451c06f53932627c222800da8c13d30066161bc491"
+    },
+    "glb": {
+      "name": "nordic-dining-table.glb",
+      "bytes": 10201880,
+      "sha256": "62de6773d76d1c46ce65a9151069af26e1230d3ee6c049579b2fd93f2d736baf"
+    },
+    "collider": {
+      "name": "nordic-dining-table_collider.fbx",
+      "bytes": 11564,
+      "sha256": "ff7e9e016094383ddbc7b6232ea14731e92fee6fd60e3a605c03c901245c1df0"
+    },
+    "lod1": {
+      "name": "nordic-dining-table_lod1.fbx",
+      "bytes": 558572,
+      "sha256": "59381b4637ba281bc892477438ccb274438d7823c6b6661cce2da8c79bbb0bd0"
+    }
+  },
+  "textures": {
+    "albedo": {
+      "name": "albedo.png",
+      "bytes": 3014136
+    },
+    "roughness": {
+      "name": "roughness.png",
+      "bytes": 1713564
+    },
+    "metallic": {
+      "name": "metallic.png",
+      "bytes": 136634
+    },
+    "normal": {
+      "name": "normal.png",
+      "bytes": 2101210
+    },
+    "ao": {
+      "name": "ao.png",
+      "bytes": 1224534
+    },
+    "metallic_smoothness": {
+      "name": "metallic_smoothness.png",
+      "bytes": 2656309
+    }
+  },
+  "reimport": {
+    "fbx": {
+      "ok": true,
+      "file": "nordic-dining-table.fbx",
+      "file_bytes": 722700,
+      "mesh_objects": 1,
+      "vertices": 4024,
+      "triangles": 7808,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_nordic-dining-table"
+      ],
+      "bbox_min_m": [
+        -0.75,
+        -0.425,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.75,
+        0.425,
+        0.74
+      ],
+      "dimensions_m": [
+        1.5,
+        0.85,
+        0.74
+      ]
+    },
+    "lod1": {
+      "ok": true,
+      "file": "nordic-dining-table_lod1.fbx",
+      "file_bytes": 558572,
+      "mesh_objects": 1,
+      "vertices": 2973,
+      "triangles": 5778,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_nordic-dining-table"
+      ],
+      "bbox_min_m": [
+        -0.75,
+        -0.425,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.75,
+        0.425,
+        0.74002
+      ],
+      "dimensions_m": [
+        1.5,
+        0.85,
+        0.74002
+      ]
+    },
+    "glb": {
+      "ok": true,
+      "file": "nordic-dining-table.glb",
+      "file_bytes": 10201880,
+      "mesh_objects": 1,
+      "vertices": 8104,
+      "triangles": 7808,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_nordic-dining-table"
+      ],
+      "bbox_min_m": [
+        -0.75,
+        -0.425,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.75,
+        0.425,
+        0.74
+      ],
+      "dimensions_m": [
+        1.5,
+        0.85,
+        0.74
+      ]
+    }
+  }
+}

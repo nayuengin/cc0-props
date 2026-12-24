@@ -1,0 +1,415 @@
+{
+  "prop_id": "oak-cutting-board-walnut",
+  "budget_tier": "small",
+  "budget_range_tris": [
+    150,
+    2000
+  ],
+  "triangles": 1986,
+  "polygons": 1156,
+  "vertices": 1015,
+  "invalid_vertices": 0,
+  "degenerate_faces": 0,
+  "zero_length_edges": 0,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "loose_vertices": 0,
+  "missing_material_faces": 0,
+  "uv_layers_min": 2,
+  "bbox_min_m": [
+    -0.19,
+    -0.13,
+    0.0
+  ],
+  "bbox_max_m": [
+    0.19,
+    0.13,
+    0.0561
+  ],
+  "dimensions_m": [
+    0.38,
+    0.26,
+    0.0561
+  ],
+  "center_of_mass_m": [
+    0.00282,
+    -0.0001,
+    0.02291
+  ],
+  "stability_margin_m": 0.10308,
+  "wall_mounted": false,
+  "grounded_ok": true,
+  "centered_ok": true,
+  "stable_ok": true,
+  "within_budget": true,
+  "hard_gate_pass": true,
+  "hard_gate_errors": [],
+  "parts": [
+    {
+      "name": "Board",
+      "triangles": 772,
+      "vertices": 388,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_oak-cutting-board-walnut"
+      ],
+      "bbox_min_m": [
+        -0.19,
+        -0.13,
+        0.003
+      ],
+      "bbox_max_m": [
+        0.19,
+        0.13,
+        0.038
+      ]
+    },
+    {
+      "name": "Foot_1",
+      "triangles": 36,
+      "vertices": 20,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_oak-cutting-board-walnut"
+      ],
+      "bbox_min_m": [
+        0.1454,
+        0.0859,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.1646,
+        0.1041,
+        0.006
+      ]
+    },
+    {
+      "name": "Foot_2",
+      "triangles": 36,
+      "vertices": 20,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_oak-cutting-board-walnut"
+      ],
+      "bbox_min_m": [
+        -0.1646,
+        0.0859,
+        0.0
+      ],
+      "bbox_max_m": [
+        -0.1454,
+        0.1041,
+        0.006
+      ]
+    },
+    {
+      "name": "Foot_3",
+      "triangles": 36,
+      "vertices": 20,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_oak-cutting-board-walnut"
+      ],
+      "bbox_min_m": [
+        -0.1646,
+        -0.1041,
+        0.0
+      ],
+      "bbox_max_m": [
+        -0.1454,
+        -0.0859,
+        0.006
+      ]
+    },
+    {
+      "name": "Foot_4",
+      "triangles": 36,
+      "vertices": 20,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_oak-cutting-board-walnut"
+      ],
+      "bbox_min_m": [
+        0.1454,
+        -0.1041,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.1646,
+        -0.0859,
+        0.006
+      ]
+    },
+    {
+      "name": "BladeAndTang",
+      "triangles": 290,
+      "vertices": 147,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_oak-cutting-board-walnut"
+      ],
+      "bbox_min_m": [
+        -0.1456,
+        -0.0476,
+        0.0378
+      ],
+      "bbox_max_m": [
+        0.1432,
+        0.0474,
+        0.0501
+      ]
+    },
+    {
+      "name": "Bolster",
+      "triangles": 156,
+      "vertices": 80,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_oak-cutting-board-walnut"
+      ],
+      "bbox_min_m": [
+        0.0124,
+        -0.0103,
+        0.038
+      ],
+      "bbox_max_m": [
+        0.0414,
+        0.019,
+        0.0518
+      ]
+    },
+    {
+      "name": "Handle",
+      "triangles": 348,
+      "vertices": 176,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_oak-cutting-board-walnut"
+      ],
+      "bbox_min_m": [
+        0.0316,
+        -0.0474,
+        0.0379
+      ],
+      "bbox_max_m": [
+        0.143,
+        0.0132,
+        0.0558
+      ]
+    },
+    {
+      "name": "Rivet_1",
+      "triangles": 92,
+      "vertices": 48,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_oak-cutting-board-walnut"
+      ],
+      "bbox_min_m": [
+        0.0518,
+        -0.0072,
+        0.0377
+      ],
+      "bbox_max_m": [
+        0.0584,
+        -0.001,
+        0.0534
+      ]
+    },
+    {
+      "name": "Rivet_2",
+      "triangles": 92,
+      "vertices": 48,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_oak-cutting-board-walnut"
+      ],
+      "bbox_min_m": [
+        0.0783,
+        -0.016,
+        0.0378
+      ],
+      "bbox_max_m": [
+        0.085,
+        -0.0098,
+        0.0554
+      ]
+    },
+    {
+      "name": "Rivet_3",
+      "triangles": 92,
+      "vertices": 48,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_oak-cutting-board-walnut"
+      ],
+      "bbox_min_m": [
+        0.1046,
+        -0.026,
+        0.0391
+      ],
+      "bbox_max_m": [
+        0.1112,
+        -0.0198,
+        0.0561
+      ]
+    }
+  ],
+  "built_at_utc": "2026-12-24T19:43:25.772667+00:00",
+  "blender_version": "4.5.13 LTS",
+  "texture_resolution": 2048,
+  "has_lod1": true,
+  "lod1_triangles": 1614,
+  "collider_triangles": 72,
+  "collider_mode": "convex",
+  "has_glass": false,
+  "has_emission": false,
+  "files": {
+    "fbx": {
+      "name": "oak-cutting-board-walnut.fbx",
+      "bytes": 202460,
+      "sha256": "ead2c76057a42048d90ba8de12add4f2d398afb2d8c3e9226cc83fea16bd913f"
+    },
+    "glb": {
+      "name": "oak-cutting-board-walnut.glb",
+      "bytes": 5049424,
+      "sha256": "b01a8c07d8f245a0033cfbdc18669c5a44e8d2dcc3ee9406c5492e07d4f1f8ea"
+    },
+    "collider": {
+      "name": "oak-cutting-board-walnut_collider.fbx",
+      "bytes": 13468,
+      "sha256": "778ac152151e9136160ea80044796712578db48c7b18ad215d0ce8dad947e049"
+    },
+    "lod1": {
+      "name": "oak-cutting-board-walnut_lod1.fbx",
+      "bytes": 179276,
+      "sha256": "edd3d304a1f4ad4ecaff429192b0dbadbaff956753a870b9d407c61ba6b60e20"
+    }
+  },
+  "textures": {
+    "albedo": {
+      "name": "albedo.png",
+      "bytes": 1981923
+    },
+    "roughness": {
+      "name": "roughness.png",
+      "bytes": 845056
+    },
+    "metallic": {
+      "name": "metallic.png",
+      "bytes": 18414
+    },
+    "normal": {
+      "name": "normal.png",
+      "bytes": 649921
+    },
+    "ao": {
+      "name": "ao.png",
+      "bytes": 442868
+    },
+    "metallic_smoothness": {
+      "name": "metallic_smoothness.png",
+      "bytes": 1162572
+    }
+  },
+  "reimport": {
+    "fbx": {
+      "ok": true,
+      "file": "oak-cutting-board-walnut.fbx",
+      "file_bytes": 202460,
+      "mesh_objects": 1,
+      "vertices": 1015,
+      "triangles": 1986,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_oak-cutting-board-walnut"
+      ],
+      "bbox_min_m": [
+        -0.19,
+        -0.13,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.19,
+        0.13,
+        0.0561
+      ],
+      "dimensions_m": [
+        0.38,
+        0.26,
+        0.0561
+      ]
+    },
+    "lod1": {
+      "ok": true,
+      "file": "oak-cutting-board-walnut_lod1.fbx",
+      "file_bytes": 179276,
+      "mesh_objects": 1,
+      "vertices": 829,
+      "triangles": 1614,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_oak-cutting-board-walnut"
+      ],
+      "bbox_min_m": [
+        -0.19,
+        -0.13,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.19,
+        0.13,
+        0.0561
+      ],
+      "dimensions_m": [
+        0.38,
+        0.26,
+        0.0561
+      ]
+    },
+    "glb": {
+      "ok": true,
+      "file": "oak-cutting-board-walnut.glb",
+      "file_bytes": 5049424,
+      "mesh_objects": 1,
+      "vertices": 1847,
+      "triangles": 1986,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_oak-cutting-board-walnut"
+      ],
+      "bbox_min_m": [
+        -0.19,
+        -0.13,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.19,
+        0.13,
+        0.0561
+      ],
+      "dimensions_m": [
+        0.38,
+        0.26,
+        0.0561
+      ]
+    }
+  }
+}

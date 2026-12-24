@@ -1,0 +1,982 @@
+{
+  "prop_id": "industrial-pendant-light-copper",
+  "budget_tier": "medium",
+  "budget_range_tris": [
+    400,
+    5000
+  ],
+  "triangles": 4998,
+  "polygons": 2762,
+  "vertices": 2567,
+  "invalid_vertices": 0,
+  "degenerate_faces": 0,
+  "zero_length_edges": 0,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "loose_vertices": 0,
+  "missing_material_faces": 0,
+  "uv_layers_min": 2,
+  "bbox_min_m": [
+    -0.16979,
+    -0.16979,
+    0.0
+  ],
+  "bbox_max_m": [
+    0.16979,
+    0.16979,
+    0.572
+  ],
+  "dimensions_m": [
+    0.33958,
+    0.33958,
+    0.572
+  ],
+  "center_of_mass_m": [
+    -0.0,
+    -0.0,
+    0.16431
+  ],
+  "stability_margin_m": 0.16914,
+  "wall_mounted": false,
+  "grounded_ok": true,
+  "centered_ok": true,
+  "stable_ok": true,
+  "within_budget": true,
+  "hard_gate_pass": true,
+  "hard_gate_errors": [],
+  "parts": [
+    {
+      "name": "shade",
+      "triangles": 1512,
+      "vertices": 756,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_industrial-pendant-light-copper"
+      ],
+      "bbox_min_m": [
+        -0.1698,
+        -0.1698,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.1698,
+        0.1698,
+        0.19
+      ]
+    },
+    {
+      "name": "collar_flange",
+      "triangles": 300,
+      "vertices": 150,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_industrial-pendant-light-copper"
+      ],
+      "bbox_min_m": [
+        -0.0368,
+        -0.0366,
+        0.18
+      ],
+      "bbox_max_m": [
+        0.0368,
+        0.0366,
+        0.1957
+      ]
+    },
+    {
+      "name": "vented_collar",
+      "triangles": 300,
+      "vertices": 150,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_industrial-pendant-light-copper"
+      ],
+      "bbox_min_m": [
+        -0.0297,
+        -0.0295,
+        0.1935
+      ],
+      "bbox_max_m": [
+        0.0297,
+        0.0295,
+        0.2225
+      ]
+    },
+    {
+      "name": "collar_dome",
+      "triangles": 258,
+      "vertices": 131,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_industrial-pendant-light-copper"
+      ],
+      "bbox_min_m": [
+        -0.03,
+        -0.0298,
+        0.2215
+      ],
+      "bbox_max_m": [
+        0.03,
+        0.0298,
+        0.253
+      ]
+    },
+    {
+      "name": "lamp_socket",
+      "triangles": 108,
+      "vertices": 56,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_industrial-pendant-light-copper"
+      ],
+      "bbox_min_m": [
+        -0.0185,
+        -0.018,
+        0.148
+      ],
+      "bbox_max_m": [
+        0.0185,
+        0.018,
+        0.2275
+      ]
+    },
+    {
+      "name": "bulb_screw_base",
+      "triangles": 52,
+      "vertices": 28,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_industrial-pendant-light-copper"
+      ],
+      "bbox_min_m": [
+        -0.013,
+        -0.0127,
+        0.143
+      ],
+      "bbox_max_m": [
+        0.013,
+        0.0127,
+        0.166
+      ]
+    },
+    {
+      "name": "filament_stem",
+      "triangles": 60,
+      "vertices": 32,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_industrial-pendant-light-copper"
+      ],
+      "bbox_min_m": [
+        -0.0095,
+        -0.0095,
+        0.1165
+      ],
+      "bbox_max_m": [
+        0.0095,
+        0.0095,
+        0.15
+      ]
+    },
+    {
+      "name": "braided_cord",
+      "triangles": 44,
+      "vertices": 24,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_industrial-pendant-light-copper"
+      ],
+      "bbox_min_m": [
+        -0.0042,
+        -0.0042,
+        0.22
+      ],
+      "bbox_max_m": [
+        0.0042,
+        0.0042,
+        0.555
+      ]
+    },
+    {
+      "name": "strain_relief",
+      "triangles": 196,
+      "vertices": 100,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_industrial-pendant-light-copper"
+      ],
+      "bbox_min_m": [
+        -0.013,
+        -0.013,
+        0.48
+      ],
+      "bbox_max_m": [
+        0.013,
+        0.013,
+        0.5085
+      ]
+    },
+    {
+      "name": "canopy_step",
+      "triangles": 316,
+      "vertices": 160,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_industrial-pendant-light-copper"
+      ],
+      "bbox_min_m": [
+        -0.0385,
+        -0.0385,
+        0.506
+      ],
+      "bbox_max_m": [
+        0.0385,
+        0.0385,
+        0.53
+      ]
+    },
+    {
+      "name": "canopy_cup",
+      "triangles": 318,
+      "vertices": 161,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_industrial-pendant-light-copper"
+      ],
+      "bbox_min_m": [
+        -0.0555,
+        -0.0555,
+        0.5208
+      ],
+      "bbox_max_m": [
+        0.0555,
+        0.0555,
+        0.56
+      ]
+    },
+    {
+      "name": "canopy_mounting_plate",
+      "triangles": 52,
+      "vertices": 28,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_industrial-pendant-light-copper"
+      ],
+      "bbox_min_m": [
+        -0.0545,
+        -0.0531,
+        0.554
+      ],
+      "bbox_max_m": [
+        0.0545,
+        0.0531,
+        0.5568
+      ]
+    },
+    {
+      "name": "plate_screw_-1",
+      "triangles": 78,
+      "vertices": 41,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_industrial-pendant-light-copper"
+      ],
+      "bbox_min_m": [
+        -0.0506,
+        -0.0047,
+        0.528
+      ],
+      "bbox_max_m": [
+        -0.0414,
+        0.0047,
+        0.572
+      ]
+    },
+    {
+      "name": "plate_screw_1",
+      "triangles": 78,
+      "vertices": 41,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_industrial-pendant-light-copper"
+      ],
+      "bbox_min_m": [
+        0.0414,
+        -0.0047,
+        0.528
+      ],
+      "bbox_max_m": [
+        0.0506,
+        0.0047,
+        0.572
+      ]
+    },
+    {
+      "name": "filament_0",
+      "triangles": 12,
+      "vertices": 8,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_industrial-pendant-light-copper"
+      ],
+      "bbox_min_m": [
+        0.0069,
+        -0.0011,
+        0.0598
+      ],
+      "bbox_max_m": [
+        0.0132,
+        0.0099,
+        0.1182
+      ]
+    },
+    {
+      "name": "filament_1",
+      "triangles": 12,
+      "vertices": 8,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_industrial-pendant-light-copper"
+      ],
+      "bbox_min_m": [
+        0.0014,
+        0.0065,
+        0.0598
+      ],
+      "bbox_max_m": [
+        0.0132,
+        0.0099,
+        0.1182
+      ]
+    },
+    {
+      "name": "filament_2",
+      "triangles": 12,
+      "vertices": 8,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_industrial-pendant-light-copper"
+      ],
+      "bbox_min_m": [
+        -0.0057,
+        0.0065,
+        0.0599
+      ],
+      "bbox_max_m": [
+        0.0036,
+        0.0154,
+        0.1181
+      ]
+    },
+    {
+      "name": "filament_3",
+      "triangles": 12,
+      "vertices": 8,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_industrial-pendant-light-copper"
+      ],
+      "bbox_min_m": [
+        -0.0076,
+        0.0036,
+        0.0598
+      ],
+      "bbox_max_m": [
+        -0.0035,
+        0.0154,
+        0.1182
+      ]
+    },
+    {
+      "name": "filament_4",
+      "triangles": 12,
+      "vertices": 8,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_industrial-pendant-light-copper"
+      ],
+      "bbox_min_m": [
+        -0.0161,
+        -0.0011,
+        0.0598
+      ],
+      "bbox_max_m": [
+        -0.0054,
+        0.0058,
+        0.1182
+      ]
+    },
+    {
+      "name": "filament_5",
+      "triangles": 12,
+      "vertices": 8,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_industrial-pendant-light-copper"
+      ],
+      "bbox_min_m": [
+        -0.0161,
+        -0.0058,
+        0.0598
+      ],
+      "bbox_max_m": [
+        -0.0054,
+        0.0011,
+        0.1182
+      ]
+    },
+    {
+      "name": "filament_6",
+      "triangles": 12,
+      "vertices": 8,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_industrial-pendant-light-copper"
+      ],
+      "bbox_min_m": [
+        -0.0076,
+        -0.0154,
+        0.0598
+      ],
+      "bbox_max_m": [
+        -0.0035,
+        -0.0036,
+        0.1182
+      ]
+    },
+    {
+      "name": "filament_7",
+      "triangles": 12,
+      "vertices": 8,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_industrial-pendant-light-copper"
+      ],
+      "bbox_min_m": [
+        -0.0057,
+        -0.0154,
+        0.0599
+      ],
+      "bbox_max_m": [
+        0.0036,
+        -0.0065,
+        0.1181
+      ]
+    },
+    {
+      "name": "filament_8",
+      "triangles": 12,
+      "vertices": 8,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_industrial-pendant-light-copper"
+      ],
+      "bbox_min_m": [
+        0.0014,
+        -0.0099,
+        0.0598
+      ],
+      "bbox_max_m": [
+        0.0132,
+        -0.0065,
+        0.1182
+      ]
+    },
+    {
+      "name": "filament_9",
+      "triangles": 12,
+      "vertices": 8,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_industrial-pendant-light-copper"
+      ],
+      "bbox_min_m": [
+        0.0069,
+        -0.0099,
+        0.0598
+      ],
+      "bbox_max_m": [
+        0.0132,
+        0.0011,
+        0.1182
+      ]
+    },
+    {
+      "name": "guard_standoff_0",
+      "triangles": 32,
+      "vertices": 18,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_industrial-pendant-light-copper"
+      ],
+      "bbox_min_m": [
+        0.1221,
+        0.0679,
+        0.0104
+      ],
+      "bbox_max_m": [
+        0.1382,
+        0.0823,
+        0.0251
+      ]
+    },
+    {
+      "name": "guard_rib_0",
+      "triangles": 46,
+      "vertices": 25,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_industrial-pendant-light-copper"
+      ],
+      "bbox_min_m": [
+        0.0203,
+        0.011,
+        0.0043
+      ],
+      "bbox_max_m": [
+        0.1306,
+        0.0762,
+        0.0185
+      ]
+    },
+    {
+      "name": "guard_standoff_1",
+      "triangles": 32,
+      "vertices": 18,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_industrial-pendant-light-copper"
+      ],
+      "bbox_min_m": [
+        -0.0054,
+        0.1425,
+        0.0104
+      ],
+      "bbox_max_m": [
+        0.0054,
+        0.1583,
+        0.0251
+      ]
+    },
+    {
+      "name": "guard_rib_1",
+      "triangles": 46,
+      "vertices": 25,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_industrial-pendant-light-copper"
+      ],
+      "bbox_min_m": [
+        -0.0018,
+        0.0245,
+        0.0043
+      ],
+      "bbox_max_m": [
+        0.0015,
+        0.1503,
+        0.0185
+      ]
+    },
+    {
+      "name": "guard_standoff_2",
+      "triangles": 32,
+      "vertices": 18,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_industrial-pendant-light-copper"
+      ],
+      "bbox_min_m": [
+        -0.1382,
+        0.0679,
+        0.0104
+      ],
+      "bbox_max_m": [
+        -0.1221,
+        0.0823,
+        0.0251
+      ]
+    },
+    {
+      "name": "guard_rib_2",
+      "triangles": 46,
+      "vertices": 25,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_industrial-pendant-light-copper"
+      ],
+      "bbox_min_m": [
+        -0.1304,
+        0.0107,
+        0.0043
+      ],
+      "bbox_max_m": [
+        -0.0205,
+        0.0762,
+        0.0185
+      ]
+    },
+    {
+      "name": "guard_standoff_3",
+      "triangles": 32,
+      "vertices": 18,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_industrial-pendant-light-copper"
+      ],
+      "bbox_min_m": [
+        -0.1382,
+        -0.0823,
+        0.0104
+      ],
+      "bbox_max_m": [
+        -0.1221,
+        -0.0679,
+        0.0251
+      ]
+    },
+    {
+      "name": "guard_rib_3",
+      "triangles": 46,
+      "vertices": 25,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_industrial-pendant-light-copper"
+      ],
+      "bbox_min_m": [
+        -0.1306,
+        -0.0762,
+        0.0043
+      ],
+      "bbox_max_m": [
+        -0.0203,
+        -0.011,
+        0.0185
+      ]
+    },
+    {
+      "name": "guard_standoff_4",
+      "triangles": 32,
+      "vertices": 18,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_industrial-pendant-light-copper"
+      ],
+      "bbox_min_m": [
+        -0.0054,
+        -0.1583,
+        0.0104
+      ],
+      "bbox_max_m": [
+        0.0054,
+        -0.1425,
+        0.0251
+      ]
+    },
+    {
+      "name": "guard_rib_4",
+      "triangles": 46,
+      "vertices": 25,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_industrial-pendant-light-copper"
+      ],
+      "bbox_min_m": [
+        -0.0015,
+        -0.1503,
+        0.0043
+      ],
+      "bbox_max_m": [
+        0.0018,
+        -0.0245,
+        0.0185
+      ]
+    },
+    {
+      "name": "guard_standoff_5",
+      "triangles": 32,
+      "vertices": 18,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_industrial-pendant-light-copper"
+      ],
+      "bbox_min_m": [
+        0.1221,
+        -0.0823,
+        0.0104
+      ],
+      "bbox_max_m": [
+        0.1382,
+        -0.0679,
+        0.0251
+      ]
+    },
+    {
+      "name": "guard_rib_5",
+      "triangles": 46,
+      "vertices": 25,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_industrial-pendant-light-copper"
+      ],
+      "bbox_min_m": [
+        0.0205,
+        -0.0762,
+        0.0043
+      ],
+      "bbox_max_m": [
+        0.1304,
+        -0.0107,
+        0.0185
+      ]
+    },
+    {
+      "name": "guard_hub_ring",
+      "triangles": 140,
+      "vertices": 70,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_industrial-pendant-light-copper"
+      ],
+      "bbox_min_m": [
+        -0.0258,
+        -0.0252,
+        0.0043
+      ],
+      "bbox_max_m": [
+        0.0258,
+        0.0252,
+        0.0077
+      ]
+    },
+    {
+      "name": "guard_mid_ring",
+      "triangles": 240,
+      "vertices": 120,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_industrial-pendant-light-copper"
+      ],
+      "bbox_min_m": [
+        -0.0868,
+        -0.0868,
+        0.0069
+      ],
+      "bbox_max_m": [
+        0.0868,
+        0.0868,
+        0.0103
+      ]
+    },
+    {
+      "name": "bulb_glass",
+      "triangles": 358,
+      "vertices": 181,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "pendant_bulb_glass"
+      ],
+      "bbox_min_m": [
+        -0.03,
+        -0.0295,
+        0.035
+      ],
+      "bbox_max_m": [
+        0.03,
+        0.0295,
+        0.15
+      ]
+    }
+  ],
+  "built_at_utc": "2026-12-24T19:21:58.993536+00:00",
+  "blender_version": "4.5.13 LTS",
+  "texture_resolution": 2048,
+  "has_lod1": true,
+  "lod1_triangles": 4326,
+  "collider_triangles": 72,
+  "collider_mode": "convex",
+  "has_glass": true,
+  "has_emission": true,
+  "files": {
+    "fbx": {
+      "name": "industrial-pendant-light-copper.fbx",
+      "bytes": 468236,
+      "sha256": "54468fd5c33e7c81b9d30d6f56048aa65825f866246e79749d605fae55e4cbf1"
+    },
+    "glb": {
+      "name": "industrial-pendant-light-copper.glb",
+      "bytes": 5513064,
+      "sha256": "868f2fbad9d72a9af62c949bd80b4db01e0b8468c4d6db78bbe96933ca049f23"
+    },
+    "collider": {
+      "name": "industrial-pendant-light-copper_collider.fbx",
+      "bytes": 13276,
+      "sha256": "7b3a7659e45f75b73046ea56fe1035d7bbc93d0f78b600e7d9345f8970b04ece"
+    },
+    "lod1": {
+      "name": "industrial-pendant-light-copper_lod1.fbx",
+      "bytes": 440412,
+      "sha256": "d6ac023a549b8cc6a57498f82ded8fe12bbf57cb11a0631a6eacbbdc31bc789b"
+    }
+  },
+  "textures": {
+    "albedo": {
+      "name": "albedo.png",
+      "bytes": 1563929
+    },
+    "roughness": {
+      "name": "roughness.png",
+      "bytes": 444199
+    },
+    "metallic": {
+      "name": "metallic.png",
+      "bytes": 125194
+    },
+    "normal": {
+      "name": "normal.png",
+      "bytes": 797106
+    },
+    "ao": {
+      "name": "ao.png",
+      "bytes": 1235246
+    },
+    "emission": {
+      "name": "emission.png",
+      "bytes": 46566
+    },
+    "metallic_smoothness": {
+      "name": "metallic_smoothness.png",
+      "bytes": 757798
+    }
+  },
+  "reimport": {
+    "fbx": {
+      "ok": true,
+      "file": "industrial-pendant-light-copper.fbx",
+      "file_bytes": 468236,
+      "mesh_objects": 2,
+      "vertices": 2567,
+      "triangles": 4998,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_industrial-pendant-light-copper",
+        "pendant_bulb_glass"
+      ],
+      "bbox_min_m": [
+        -0.16979,
+        -0.16979,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.16979,
+        0.16979,
+        0.572
+      ],
+      "dimensions_m": [
+        0.33958,
+        0.33958,
+        0.572
+      ]
+    },
+    "lod1": {
+      "ok": true,
+      "file": "industrial-pendant-light-copper_lod1.fbx",
+      "file_bytes": 440412,
+      "mesh_objects": 2,
+      "vertices": 2229,
+      "triangles": 4326,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_industrial-pendant-light-copper",
+        "pendant_bulb_glass"
+      ],
+      "bbox_min_m": [
+        -0.16979,
+        -0.16979,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.16979,
+        0.16979,
+        0.572
+      ],
+      "dimensions_m": [
+        0.33958,
+        0.33958,
+        0.572
+      ]
+    },
+    "glb": {
+      "ok": true,
+      "file": "industrial-pendant-light-copper.glb",
+      "file_bytes": 5513064,
+      "mesh_objects": 2,
+      "vertices": 5354,
+      "triangles": 4998,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_industrial-pendant-light-copper",
+        "pendant_bulb_glass"
+      ],
+      "bbox_min_m": [
+        -0.16979,
+        -0.16979,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.16979,
+        0.16979,
+        0.572
+      ],
+      "dimensions_m": [
+        0.33958,
+        0.33958,
+        0.572
+      ]
+    }
+  }
+}

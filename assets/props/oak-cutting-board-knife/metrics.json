@@ -1,0 +1,415 @@
+{
+  "prop_id": "oak-cutting-board-knife",
+  "budget_tier": "small",
+  "budget_range_tris": [
+    150,
+    2000
+  ],
+  "triangles": 1986,
+  "polygons": 1156,
+  "vertices": 1015,
+  "invalid_vertices": 0,
+  "degenerate_faces": 0,
+  "zero_length_edges": 0,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "loose_vertices": 0,
+  "missing_material_faces": 0,
+  "uv_layers_min": 2,
+  "bbox_min_m": [
+    -0.19,
+    -0.13,
+    0.0
+  ],
+  "bbox_max_m": [
+    0.19,
+    0.13,
+    0.0561
+  ],
+  "dimensions_m": [
+    0.38,
+    0.26,
+    0.0561
+  ],
+  "center_of_mass_m": [
+    0.00282,
+    -0.0001,
+    0.02291
+  ],
+  "stability_margin_m": 0.10308,
+  "wall_mounted": false,
+  "grounded_ok": true,
+  "centered_ok": true,
+  "stable_ok": true,
+  "within_budget": true,
+  "hard_gate_pass": true,
+  "hard_gate_errors": [],
+  "parts": [
+    {
+      "name": "Board",
+      "triangles": 772,
+      "vertices": 388,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_oak-cutting-board-knife"
+      ],
+      "bbox_min_m": [
+        -0.19,
+        -0.13,
+        0.003
+      ],
+      "bbox_max_m": [
+        0.19,
+        0.13,
+        0.038
+      ]
+    },
+    {
+      "name": "Foot_1",
+      "triangles": 36,
+      "vertices": 20,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_oak-cutting-board-knife"
+      ],
+      "bbox_min_m": [
+        0.1454,
+        0.0859,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.1646,
+        0.1041,
+        0.006
+      ]
+    },
+    {
+      "name": "Foot_2",
+      "triangles": 36,
+      "vertices": 20,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_oak-cutting-board-knife"
+      ],
+      "bbox_min_m": [
+        -0.1646,
+        0.0859,
+        0.0
+      ],
+      "bbox_max_m": [
+        -0.1454,
+        0.1041,
+        0.006
+      ]
+    },
+    {
+      "name": "Foot_3",
+      "triangles": 36,
+      "vertices": 20,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_oak-cutting-board-knife"
+      ],
+      "bbox_min_m": [
+        -0.1646,
+        -0.1041,
+        0.0
+      ],
+      "bbox_max_m": [
+        -0.1454,
+        -0.0859,
+        0.006
+      ]
+    },
+    {
+      "name": "Foot_4",
+      "triangles": 36,
+      "vertices": 20,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_oak-cutting-board-knife"
+      ],
+      "bbox_min_m": [
+        0.1454,
+        -0.1041,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.1646,
+        -0.0859,
+        0.006
+      ]
+    },
+    {
+      "name": "BladeAndTang",
+      "triangles": 290,
+      "vertices": 147,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_oak-cutting-board-knife"
+      ],
+      "bbox_min_m": [
+        -0.1456,
+        -0.0476,
+        0.0378
+      ],
+      "bbox_max_m": [
+        0.1432,
+        0.0474,
+        0.0501
+      ]
+    },
+    {
+      "name": "Bolster",
+      "triangles": 156,
+      "vertices": 80,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_oak-cutting-board-knife"
+      ],
+      "bbox_min_m": [
+        0.0124,
+        -0.0103,
+        0.038
+      ],
+      "bbox_max_m": [
+        0.0414,
+        0.019,
+        0.0518
+      ]
+    },
+    {
+      "name": "Handle",
+      "triangles": 348,
+      "vertices": 176,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_oak-cutting-board-knife"
+      ],
+      "bbox_min_m": [
+        0.0316,
+        -0.0474,
+        0.0379
+      ],
+      "bbox_max_m": [
+        0.143,
+        0.0132,
+        0.0558
+      ]
+    },
+    {
+      "name": "Rivet_1",
+      "triangles": 92,
+      "vertices": 48,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_oak-cutting-board-knife"
+      ],
+      "bbox_min_m": [
+        0.0518,
+        -0.0072,
+        0.0377
+      ],
+      "bbox_max_m": [
+        0.0584,
+        -0.001,
+        0.0534
+      ]
+    },
+    {
+      "name": "Rivet_2",
+      "triangles": 92,
+      "vertices": 48,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_oak-cutting-board-knife"
+      ],
+      "bbox_min_m": [
+        0.0783,
+        -0.016,
+        0.0378
+      ],
+      "bbox_max_m": [
+        0.085,
+        -0.0098,
+        0.0554
+      ]
+    },
+    {
+      "name": "Rivet_3",
+      "triangles": 92,
+      "vertices": 48,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_oak-cutting-board-knife"
+      ],
+      "bbox_min_m": [
+        0.1046,
+        -0.026,
+        0.0391
+      ],
+      "bbox_max_m": [
+        0.1112,
+        -0.0198,
+        0.0561
+      ]
+    }
+  ],
+  "built_at_utc": "2026-12-24T18:15:19.293498+00:00",
+  "blender_version": "4.5.13 LTS",
+  "texture_resolution": 2048,
+  "has_lod1": true,
+  "lod1_triangles": 1614,
+  "collider_triangles": 72,
+  "collider_mode": "convex",
+  "has_glass": false,
+  "has_emission": false,
+  "files": {
+    "fbx": {
+      "name": "oak-cutting-board-knife.fbx",
+      "bytes": 202444,
+      "sha256": "981f178c51560f864c2229f925e8a0999edfdebc4e197cfa80a3523736b2b4e1"
+    },
+    "glb": {
+      "name": "oak-cutting-board-knife.glb",
+      "bytes": 7848856,
+      "sha256": "f5379382f2c24856f9036e275a5c5e2ff0458f268b504192e4fa51fa5e4f5ff4"
+    },
+    "collider": {
+      "name": "oak-cutting-board-knife_collider.fbx",
+      "bytes": 13468,
+      "sha256": "40378c9b21bbcb5e74cf379db9d39e4e06ee4b9bfa573881d5a34b8cba53164a"
+    },
+    "lod1": {
+      "name": "oak-cutting-board-knife_lod1.fbx",
+      "bytes": 179260,
+      "sha256": "928ac8a527158ce05bc4750121541fd37e4a7ed365a35ea02f685f3be6997775"
+    }
+  },
+  "textures": {
+    "albedo": {
+      "name": "albedo.png",
+      "bytes": 3667146
+    },
+    "roughness": {
+      "name": "roughness.png",
+      "bytes": 1076468
+    },
+    "metallic": {
+      "name": "metallic.png",
+      "bytes": 18414
+    },
+    "normal": {
+      "name": "normal.png",
+      "bytes": 1381836
+    },
+    "ao": {
+      "name": "ao.png",
+      "bytes": 444267
+    },
+    "metallic_smoothness": {
+      "name": "metallic_smoothness.png",
+      "bytes": 1506412
+    }
+  },
+  "reimport": {
+    "fbx": {
+      "ok": true,
+      "file": "oak-cutting-board-knife.fbx",
+      "file_bytes": 202444,
+      "mesh_objects": 1,
+      "vertices": 1015,
+      "triangles": 1986,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_oak-cutting-board-knife"
+      ],
+      "bbox_min_m": [
+        -0.19,
+        -0.13,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.19,
+        0.13,
+        0.0561
+      ],
+      "dimensions_m": [
+        0.38,
+        0.26,
+        0.0561
+      ]
+    },
+    "lod1": {
+      "ok": true,
+      "file": "oak-cutting-board-knife_lod1.fbx",
+      "file_bytes": 179260,
+      "mesh_objects": 1,
+      "vertices": 829,
+      "triangles": 1614,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_oak-cutting-board-knife"
+      ],
+      "bbox_min_m": [
+        -0.19,
+        -0.13,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.19,
+        0.13,
+        0.0561
+      ],
+      "dimensions_m": [
+        0.38,
+        0.26,
+        0.0561
+      ]
+    },
+    "glb": {
+      "ok": true,
+      "file": "oak-cutting-board-knife.glb",
+      "file_bytes": 7848856,
+      "mesh_objects": 1,
+      "vertices": 1847,
+      "triangles": 1986,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_oak-cutting-board-knife"
+      ],
+      "bbox_min_m": [
+        -0.19,
+        -0.13,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.19,
+        0.13,
+        0.0561
+      ],
+      "dimensions_m": [
+        0.38,
+        0.26,
+        0.0561
+      ]
+    }
+  }
+}

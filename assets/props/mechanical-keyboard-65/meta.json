@@ -1,0 +1,61 @@
+{
+  "id": "mechanical-keyboard-65",
+  "name_ja": "アルミ削り出し65%メカニカルキーボード",
+  "name_en": "Aluminum 65% Mechanical Keyboard",
+  "category": "electronics",
+  "budget_tier": "medium",
+  "tags": [
+    "キーボード",
+    "メカニカルキーボード",
+    "65%",
+    "アルミ削り出し",
+    "レトロ",
+    "真鍮ノブ",
+    "デスク",
+    "PC周辺機器",
+    "ゲーミング",
+    "keyboard",
+    "mechanical keyboard",
+    "65 percent",
+    "aluminum",
+    "retro",
+    "brass knob",
+    "desk",
+    "computer",
+    "gaming"
+  ],
+  "description_ja": "ダークグレーのアルマイト仕上げを施した、アルミ削り出しケースの65%メカニカルキーボード。オフホワイトのキーキャップに朱色のEscとEnterを合わせ、右上には真鍮のローレットノブを配置。真鍮のバーフットで6度の傾斜をつけ、背面のUSB-C端子には短い編組ケーブルを接続しています。",
+  "description_en": "Compact 65% mechanical keyboard with a machined, dark-gray anodized aluminum case. Sculpted off-white keycaps with vermilion Esc and Enter accents, a knurled brass volume knob, a brass bar foot that sets a 6-degree typing angle, and a recessed rear USB-C port with a short braided cable ending in a brass aviator connector.",
+  "license": "CC0-1.0",
+  "triangles": 4996,
+  "lod1_triangles": 3952,
+  "collider_triangles": 72,
+  "dimensions_m": [
+    0.32,
+    0.118,
+    0.03602
+  ],
+  "texture_resolution": 2048,
+  "has_lod1": true,
+  "has_glass": false,
+  "has_emission": false,
+  "formats": [
+    "fbx",
+    "glb",
+    "collider",
+    "lod1",
+    "unitypackage"
+  ],
+  "pbr_maps": [
+    "albedo",
+    "ao",
+    "metallic",
+    "metallic_smoothness",
+    "normal",
+    "roughness"
+  ],
+  "script_path": "scripts/props/electronics/mechanical-keyboard-65.py",
+  "hard_gate_pass": true,
+  "unity_verified": true,
+  "unity_version": "2022.3.22f1"
+}

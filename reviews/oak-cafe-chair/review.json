@@ -1,0 +1,238 @@
+{
+  "prop_id": "oak-cafe-chair",
+  "round": 3,
+  "reviewed_at": "2026-12-25T00:00:00Z",
+  "reviewer_model": "claude-opus-5-6 (effort:max, independent)",
+  "verdict": "PASS",
+  "blind_identification": "A light oak side chair for a cafe or dining room: shallow dished plank seat, curved crest rail on two raked back posts with three spindles, four tapered, splayed legs and an H-stretcher. The purpose (seating one adult) was clear at once. The dark line seen at the right end of the crest rail in round 2 is gone, the seat looks closed on its aprons, and the whole chair is in frame. The hero was opened before metrics.json and meta.json, but the task brief named the prop and included the round 2 review, so recognition was not fully blind.",
+  "evidence_inspected": [
+    "01_hero_blind.png",
+    "02_multiview_sheet.png",
+    "03_clay_wire_sheet.png",
+    "04_closeup_joints.png",
+    "05_cross_section.png",
+    "06_export_reimport_compare.png",
+    "metrics.json"
+  ],
+  "parts_checked": [
+    {
+      "id": "P01",
+      "name": "Seat",
+      "status": "PASS"
+    },
+    {
+      "id": "P02",
+      "name": "Front legs (FrontLeg_L, FrontLeg_R)",
+      "status": "PASS"
+    },
+    {
+      "id": "P03",
+      "name": "Back posts (BackPost_L, BackPost_R)",
+      "status": "PASS"
+    },
+    {
+      "id": "P04",
+      "name": "Front apron (FrontApron)",
+      "status": "PASS"
+    },
+    {
+      "id": "P05",
+      "name": "Side aprons (SideApron_L, SideApron_R)",
+      "status": "PASS"
+    },
+    {
+      "id": "P06",
+      "name": "Back apron (BackApron)",
+      "status": "PASS"
+    },
+    {
+      "id": "P07",
+      "name": "Side rungs (SideRung_L, SideRung_R)",
+      "status": "PASS"
+    },
+    {
+      "id": "P08",
+      "name": "Cross rung (CrossRung)",
+      "status": "PASS"
+    },
+    {
+      "id": "P09",
+      "name": "Crest rail (CrestRail)",
+      "status": "PASS"
+    },
+    {
+      "id": "P10",
+      "name": "Spindles (Spindle_L, Spindle_C, Spindle_R)",
+      "status": "PASS"
+    },
+    {
+      "id": "P11",
+      "name": "Brass corner braces with screws, washers and hanger bolts (4 sets)",
+      "status": "PASS"
+    },
+    {
+      "id": "P12",
+      "name": "Floor glides (Glides_L, Glides_R, two glides each)",
+      "status": "PASS"
+    },
+    {
+      "id": "P13",
+      "name": "LOD1 mesh (whole chair)",
+      "status": "PASS"
+    }
+  ],
+  "joints_checked": [
+    {
+      "id": "J01",
+      "pair": "Glides <-> floor and leg ends",
+      "intent": "grounding",
+      "status": "PASS",
+      "note": "Glide bottoms at z 0.000 m, leg ends at 0.003 m, glide tops at 0.008 m: 3 mm exposed and 5 mm seated in the leg. Macro 1 shows floor contact."
+    },
+    {
+      "id": "J02",
+      "pair": "Front legs <-> Seat",
+      "intent": "mortise",
+      "status": "PASS",
+      "note": "Leg tops reach z 0.440 m, 17 mm above the seat underside. No gap in the hero or Front view. Not sectioned."
+    },
+    {
+      "id": "J03",
+      "pair": "FrontApron <-> Front legs",
+      "intent": "mortise",
+      "status": "PASS",
+      "note": "About 16 mm deep by bounding boxes. No gap in the hero or Front view. Not sectioned."
+    },
+    {
+      "id": "J04",
+      "pair": "Side aprons <-> Front legs and Back posts",
+      "intent": "mortise",
+      "status": "PASS",
+      "note": "About 18 mm into the front legs and 17 mm into the back posts by bounding boxes. Macro 4 shows two aprons running cleanly into one leg."
+    },
+    {
+      "id": "J05",
+      "pair": "BackApron <-> Back posts",
+      "intent": "mortise",
+      "status": "PASS",
+      "note": "About 14.5 mm into each post by bounding boxes. No gap in the Back view. Not sectioned this round."
+    },
+    {
+      "id": "J06",
+      "pair": "Seat <-> BackApron",
+      "intent": "load bearing",
+      "status": "PASS",
+      "note": "The apron top now sits 4.5 mm inside the seat (1.5 mm in round 2). The X=3 mm section and the Back view show the joint closed."
+    },
+    {
+      "id": "J07",
+      "pair": "Seat <-> Side aprons",
+      "intent": "load bearing",
+      "status": "PASS",
+      "note": "Same 4.5 mm overlap by bounding boxes. The Y=+120 mm section shows both side aprons closed against the seat."
+    },
+    {
+      "id": "J08",
+      "pair": "Seat <-> Back posts",
+      "intent": "housing",
+      "status": "PASS",
+      "note": "The seat is notched around the posts. Macro 2 shows a tight joint on top, with the post continuing below the seat. Not sectioned this round."
+    },
+    {
+      "id": "J09",
+      "pair": "Spindles <-> Seat",
+      "intent": "socket",
+      "status": "PASS",
+      "note": "Spindle ends reach z 0.436 m: up to 19 mm below the seat's top edge and 13 mm above its underside. Clean entry in Macro 2."
+    },
+    {
+      "id": "J10",
+      "pair": "Spindles <-> Crest rail",
+      "intent": "socket",
+      "status": "PASS",
+      "note": "Spindle tops reach z 0.7884 m, about 41 mm above the lowest point of the crest. The X=3 mm section shows the centre spindle inside the rail. The dark patch there matches the area where the two solids overlap, and a similar dark strip shows where the front apron overlaps the seat, so it is not counted as a cavity."
+    },
+    {
+      "id": "J11",
+      "pair": "Back posts <-> Crest rail",
+      "intent": "mortise",
+      "status": "PASS",
+      "note": "Post tops reach z 0.788 m, about 41 mm above the lowest point of the crest. No gap in Macro 3. Not sectioned."
+    },
+    {
+      "id": "J12",
+      "pair": "Side rungs <-> Front legs and Back posts",
+      "intent": "socket",
+      "status": "PASS",
+      "note": "Both ends of each rung run into the legs and posts, with no gap or overshoot visible in any view."
+    },
+    {
+      "id": "J13",
+      "pair": "CrossRung <-> Side rungs",
+      "intent": "socket",
+      "status": "PASS",
+      "note": "The cross rung ends at x 0.1929 m, on the centre line of the side rungs (0.1816 to 0.2042 m)."
+    },
+    {
+      "id": "J14",
+      "pair": "Corner braces <-> Aprons and legs",
+      "intent": "fastener",
+      "status": "PASS",
+      "note": "Two slotted screws enter the aprons, and a hanger bolt with a washer enters the inner corner of the leg (Macro 4). Bounding boxes show the same layout at all four corners."
+    },
+    {
+      "id": "J15",
+      "pair": "LOD1: Seat <-> Aprons <-> Front legs",
+      "intent": "load bearing",
+      "status": "PASS",
+      "note": "The dark band from round 2 is gone. In the comparison panel the seat sits closed on the front apron and the right side apron, and the front leg tops look the same as in the FBX and GLB panels. The panel is small, see F03."
+    }
+  ],
+  "structural_review": {
+    "fastening": "PASS - The aprons, rungs, spindles, posts and front legs are all seated in their mating part, and each corner has a brass brace with two apron screws and a hanger bolt into the leg. No fastener joins the seat to the aprons; it is held by the front leg tenons and the notches around the back posts.",
+    "load_path": "PASS - The seat rests on all four aprons and on the front leg tenons, and the aprons carry into the legs and posts. LOD1 shows the same closed contact in the comparison panel.",
+    "stability": "PASS - The centre of mass (0.000, 0.019, 0.417 m) lies inside the four-glide footprint with a stability margin of 0.210 m, and min_z is 0.000 m.",
+    "material_grain_direction": "PASS - Grain follows the length of the legs, posts, spindles, aprons, rungs and crest, and runs front to back on the seat."
+  },
+  "severity_counts": {
+    "S0": 0,
+    "S1": 0,
+    "S2": 0,
+    "S3": 4
+  },
+  "findings": [
+    {
+      "id": "F01",
+      "severity": "S3",
+      "location": "Oak texture at close range (Macro 1, Macro 2, Macro 3)",
+      "observed": "No pores can be made out, and the growth lines on the seat have slightly mechanical zigzag edges. This is unchanged from round 2 (F03 there).",
+      "impact": "The surface reads as wood at every distance, but less clearly as oak at close range.",
+      "fix_instruction": "Add short, fine pores along the grain with matching normal and roughness detail, and soften the zigzag edges."
+    },
+    {
+      "id": "F02",
+      "severity": "S3",
+      "location": "CrestRail: rounded right end (Macro 3)",
+      "observed": "The growth lines ripple and bunch together as they wrap over the rounded end, where a real crest rail would show end grain.",
+      "impact": "It is noticeable mainly at close range and reads as wood figure rather than as a texture error, so it does not block acceptance.",
+      "fix_instruction": "Map the end faces of the crest to an end-grain patch, or calm the waves in the grain over the last 20 to 30 mm."
+    },
+    {
+      "id": "F03",
+      "severity": "S3",
+      "location": "Evidence coverage (06_export_reimport_compare.png, 03_clay_wire_sheet.png)",
+      "observed": "The framing is fixed and the Y=+120 mm section was added, but the LOD1 close-ups requested in round 2 are not among the six evidence sheets. LOD1 appears only in one panel about 440 px wide. The normals panel shows one camera angle, so the back apron and the corner braces do not appear in it.",
+      "impact": "The round 2 gap was visible in this same panel and is now gone, so the fix is confirmed at that scale. A gap thinner than one pixel, roughly 3 mm, could still be missed.",
+      "fix_instruction": "Add LOD1 close-ups of the front left corner, the right side apron and the back apron, each beside the same view of LOD0, and add a normals view from below and behind."
+    },
+    {
+      "id": "F04",
+      "severity": "S3",
+      "location": "meta.json, description_ja",
+      "observed": "The Japanese text (後脚を欠き込んで) says that the back legs are notched. The English text says that the seat is notched around the back posts, which is what the model shows.",
+      "impact": "Japanese readers get the joint the wrong way round. The model itself is not affected.",
+      "fix_instruction": "Change 後脚を欠き込んで to 後脚に合わせて欠き込んで."
+    }
+  ],
+  "summary": "Both blocking findings from round 2 are resolved: the LOD1 seat now sits closed on its aprons and front legs (round 2 F01), and the jagged lamination stripe on the crest is gone (round 2 F02). No S0, S1 or S2 defect was found in the rest of the model, so the chair passes with four optional S3 items."
+}

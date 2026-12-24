@@ -1,0 +1,57 @@
+{
+  "id": "oak-cutting-board-knife",
+  "name_ja": "エンドグレインまな板と三徳包丁セット",
+  "name_en": "Oak Cutting Board & Chef Knife",
+  "category": "kitchen",
+  "budget_tier": "small",
+  "tags": [
+    "まな板",
+    "包丁",
+    "三徳包丁",
+    "寄木",
+    "オーク",
+    "キッチン",
+    "調理器具",
+    "cutting board",
+    "chopping board",
+    "end grain",
+    "oak",
+    "santoku",
+    "chef knife",
+    "kitchen"
+  ],
+  "description_ja": "木口を上に向けて寄木にした厚いオークのまな板と、鍛造の三徳包丁のセットです。外周の溝、両側面の手掛け、4つのゴム足まで形状で作り、包丁はフルタングの柄を真鍮リベット3本で留めています。",
+  "description_en": "Thick end-grain oak chopping board with a routed juice groove, finger recesses on both short sides and four rubber feet, plus a forged full-tang santoku whose walnut handle is fixed with three brass rivets.",
+  "license": "CC0-1.0",
+  "triangles": 1986,
+  "lod1_triangles": 1614,
+  "collider_triangles": 72,
+  "dimensions_m": [
+    0.38,
+    0.26,
+    0.0561
+  ],
+  "texture_resolution": 2048,
+  "has_lod1": true,
+  "has_glass": false,
+  "has_emission": false,
+  "formats": [
+    "fbx",
+    "glb",
+    "collider",
+    "lod1",
+    "unitypackage"
+  ],
+  "pbr_maps": [
+    "albedo",
+    "ao",
+    "metallic",
+    "metallic_smoothness",
+    "normal",
+    "roughness"
+  ],
+  "script_path": "scripts/props/kitchen/oak-cutting-board-knife.py",
+  "hard_gate_pass": true,
+  "unity_verified": true,
+  "unity_version": "2022.3.22f1"
+}

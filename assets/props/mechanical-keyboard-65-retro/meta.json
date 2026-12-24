@@ -1,0 +1,63 @@
+{
+  "id": "mechanical-keyboard-65-retro",
+  "name_ja": "レトロ配色65%メカニカルキーボード",
+  "name_en": "Retro Beige 65% Mechanical Keyboard",
+  "category": "electronics",
+  "budget_tier": "medium",
+  "tags": [
+    "キーボード",
+    "メカニカルキーボード",
+    "65%",
+    "レトロ",
+    "レトロPC",
+    "1980年代",
+    "ベージュ",
+    "ツートンカラー",
+    "デスク",
+    "PC周辺機器",
+    "keyboard",
+    "mechanical keyboard",
+    "65 percent",
+    "retro",
+    "80s",
+    "vintage computer",
+    "beige",
+    "two-tone",
+    "desk",
+    "computer"
+  ],
+  "description_ja": "1980年代のコンピューターを思わせる配色の65%メカニカルキーボード。細かなシボを施したパテベージュのマットなケースに、温かみのあるオフホワイトの文字キーと、青みがかったストーングレーの修飾キーを並べました。EscとEnterはテラコッタに近い朱色で際立たせています。ローレットノブとバーフット、ケーブルのコネクターはヘアライン仕上げのダークグレーで揃え、背面のUSB-C端子には、らせん状の溝が入った短いケーブルを接続しています。",
+  "description_en": "Compact 65% mechanical keyboard in a 1980s classic-computing color scheme. A matte putty-beige case with a fine molded grain carries warm off-white character keys, cool stone-gray modifiers, and bold terracotta-vermilion Esc and Enter accents. The knurled volume knob, bar foot, and cable connectors are brushed dark gray, and a short spiral-ribbed cable plugs into the recessed rear USB-C port.",
+  "license": "CC0-1.0",
+  "triangles": 4996,
+  "lod1_triangles": 3952,
+  "collider_triangles": 72,
+  "dimensions_m": [
+    0.32,
+    0.118,
+    0.03602
+  ],
+  "texture_resolution": 2048,
+  "has_lod1": true,
+  "has_glass": false,
+  "has_emission": false,
+  "formats": [
+    "fbx",
+    "glb",
+    "collider",
+    "lod1",
+    "unitypackage"
+  ],
+  "pbr_maps": [
+    "albedo",
+    "ao",
+    "metallic",
+    "metallic_smoothness",
+    "normal",
+    "roughness"
+  ],
+  "script_path": "scripts/props/electronics/mechanical-keyboard-65-retro.py",
+  "hard_gate_pass": true,
+  "unity_verified": true,
+  "unity_version": "2022.3.22f1"
+}

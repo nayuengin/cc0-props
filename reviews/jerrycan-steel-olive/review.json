@@ -1,0 +1,186 @@
+{
+  "prop_id": "jerrycan-steel-olive",
+  "round": 1,
+  "reviewed_at": "2026-12-25T00:00:00Z",
+  "reviewer_model": "claude-opus-5-6 (effort:max, independent)",
+  "verdict": "PASS",
+  "blind_identification": "A military-style olive steel fuel can (jerrycan) with three carry handles, pressed X ribs, a centre seam and a clamped spout cap on the sloped shoulder.",
+  "evidence_inspected": [
+    "01_hero_blind.png",
+    "02_multiview_sheet.png",
+    "03_clay_wire_sheet.png",
+    "04_closeup_joints.png",
+    "05_cross_section.png",
+    "06_export_reimport_compare.png",
+    "metrics.json"
+  ],
+  "parts_checked": [
+    {
+      "id": "P01",
+      "name": "pressed_body",
+      "status": "PASS"
+    },
+    {
+      "id": "P02",
+      "name": "seam_flange",
+      "status": "PASS"
+    },
+    {
+      "id": "P03",
+      "name": "carry_handle_0, carry_handle_1 and carry_handle_2",
+      "status": "PASS"
+    },
+    {
+      "id": "P04",
+      "name": "shoulder_gussets (pads and webs)",
+      "status": "PASS"
+    },
+    {
+      "id": "P05",
+      "name": "spout_neck",
+      "status": "PASS"
+    },
+    {
+      "id": "P06",
+      "name": "cap_gasket",
+      "status": "PASS"
+    },
+    {
+      "id": "P07",
+      "name": "spout_cap",
+      "status": "PASS"
+    },
+    {
+      "id": "P08",
+      "name": "cap_yoke_and_lugs",
+      "status": "PASS"
+    },
+    {
+      "id": "P09",
+      "name": "cam_lever",
+      "status": "PASS"
+    },
+    {
+      "id": "P10",
+      "name": "latch_hardware (pins and ring)",
+      "status": "PASS"
+    },
+    {
+      "id": "P11",
+      "name": "LOD1, FBX and GLB re-imports",
+      "status": "PASS"
+    }
+  ],
+  "joints_checked": [
+    {
+      "id": "J01",
+      "pair": "pressed_body <-> ground",
+      "intent": "grounding",
+      "status": "PASS",
+      "note": "The can stands at z=0 on two base rails beside a central channel. The seam ends 6 mm above the ground."
+    },
+    {
+      "id": "J02",
+      "pair": "pressed_body <-> seam_flange",
+      "intent": "rolled seam",
+      "status": "PASS",
+      "note": "The seam stands 5.5 mm proud and follows the outline. It meets the handle pads and cap lugs without a visible gap."
+    },
+    {
+      "id": "J03",
+      "pair": "shoulder_gussets <-> pressed_body",
+      "intent": "welded pad",
+      "status": "PASS",
+      "note": "The pads run 8 mm into the top of the can."
+    },
+    {
+      "id": "J04",
+      "pair": "carry handles <-> shoulder_gussets",
+      "intent": "welded tube on pad",
+      "status": "PASS",
+      "note": "Both ends of all three tubes pass through the pads and continue below the can top."
+    },
+    {
+      "id": "J05",
+      "pair": "gusset webs <-> carry handles and pressed_body",
+      "intent": "bracing",
+      "status": "PASS",
+      "note": "Each visible web is joined to its tube. The toe runs past the pad and, judged from the Macro 2 perspective, meets the can top."
+    },
+    {
+      "id": "J06",
+      "pair": "spout_neck <-> pressed_body",
+      "intent": "neck ring",
+      "status": "PASS",
+      "note": "A raised ring is visible around the neck base in Macro 1."
+    },
+    {
+      "id": "J07",
+      "pair": "spout_neck <-> cap_gasket <-> spout_cap",
+      "intent": "seal",
+      "status": "PASS",
+      "note": "The three parts overlap along the spout axis, so the cap is seated on the neck."
+    },
+    {
+      "id": "J08",
+      "pair": "cap_yoke_and_lugs <-> upper hinge pin",
+      "intent": "hinge",
+      "status": "PASS",
+      "note": "The pin passes through both upper lugs and the yoke."
+    },
+    {
+      "id": "J09",
+      "pair": "cam_lever <-> lower lugs and locking pin",
+      "intent": "cam latch",
+      "status": "PASS",
+      "note": "The steel pin spans the lower lugs, and its ring is attached at the pin end."
+    }
+  ],
+  "structural_review": {
+    "fastening": "PASS - Handles, lugs, yoke and lever are all seated or pinned.",
+    "load_path": "PASS - Lifting load runs from each tube through pads and webs into the can at both ends.",
+    "stability": "PASS - Stability margin is 0.069 m.",
+    "material_grain_direction": "N/A - Painted steel."
+  },
+  "severity_counts": {
+    "S0": 0,
+    "S1": 0,
+    "S2": 0,
+    "S3": 4
+  },
+  "findings": [
+    {
+      "id": "F01",
+      "severity": "S3",
+      "location": "05 cross-section, both panels",
+      "observed": "The handle-foot section shows the body filled solid from side to side, while the seam section shows a dark interior inside a thin rim. The two disagree, so wall thickness and a fuel cavity could not be confirmed.",
+      "impact": "Nothing inside is visible with the cap locked, so the asset is not affected in its current form.",
+      "fix_instruction": "No change needed for this version. If an open-cap variant is planned, model the wall and the neck bore, and correct the section fill so both cuts agree."
+    },
+    {
+      "id": "F02",
+      "severity": "S3",
+      "location": "Handle feet, pads, webs and cap lugs (04 Macro 1 and Macro 2)",
+      "observed": "Parts described as welded meet in plain intersections with no weld bead, and the triangular webs have sharp, unbevelled edges.",
+      "impact": "The joints look sound but slightly too clean for welded steel.",
+      "fix_instruction": "Optional: add a small weld bead at the tube feet, in geometry or in the normal map, and bevel the webs. The prop is at 4990 of 5000 triangles."
+    },
+    {
+      "id": "F03",
+      "severity": "S3",
+      "location": "Spout neck ring and cap outline (04 Macro 1)",
+      "observed": "Slight straight segments are visible along the curves at macro distance.",
+      "impact": "Not noticeable in the hero view.",
+      "fix_instruction": "Optional: add a few segments to the neck ring if triangles can be freed elsewhere."
+    },
+    {
+      "id": "F04",
+      "severity": "S3",
+      "location": "Painted surfaces overall (01, 04)",
+      "observed": "The paint is uniformly clean, with no stamped markings and no wear at the handles, latch or base rails.",
+      "impact": "It reads as a new can, which is valid, but the large olive surfaces are plain.",
+      "fix_instruction": "Optional: add embossed capacity markings and light bare-metal wear only where hands, the latch and the ground touch the can."
+    }
+  ],
+  "summary": "The can is recognised at once, its handles, seam, cap clamp and base are soundly built, and FBX, LOD1 and GLB match. No S0, S1 or S2 defects were found, so it passes with four optional S3 notes."
+}

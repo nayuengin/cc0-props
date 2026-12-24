@@ -1,0 +1,59 @@
+{
+  "id": "iron-bound-treasure-chest",
+  "name_ja": "鍛鉄バンド付き木製宝箱",
+  "name_en": "Iron-Bound Oak Treasure Chest",
+  "category": "fantasy",
+  "budget_tier": "furniture",
+  "tags": [
+    "宝箱",
+    "木箱",
+    "鍛鉄",
+    "オーク材",
+    "南京錠",
+    "ファンタジー",
+    "ダンジョン",
+    "収納",
+    "treasure chest",
+    "oak",
+    "wrought iron",
+    "padlock",
+    "fantasy",
+    "dungeon",
+    "loot",
+    "storage"
+  ],
+  "description_ja": "厚いオーク板を組んだ胴に、細長い板を弧状に並べたかまぼこ形の蓋を載せ、鍛鉄の帯と丸鋲で締めた宝箱です。胴と蓋は実際に中空で、正面に鍵穴付きの座金と掛け金と錠前、両側面に鉄輪の取っ手、背面に帯蝶番を備えています。",
+  "description_en": "A thick-walled oak chest with a staved barrel-vault lid, bound in forged iron straps and domed rivets. Body and lid are genuinely hollow; the front carries a keyhole escutcheon, hinged hasp and padlock, the sides have drop-ring handles in riveted loops, and the rear has strap hinges.",
+  "license": "CC0-1.0",
+  "triangles": 7978,
+  "lod1_triangles": 5510,
+  "collider_triangles": 72,
+  "dimensions_m": [
+    0.719,
+    0.4412,
+    0.4806
+  ],
+  "texture_resolution": 2048,
+  "has_lod1": true,
+  "has_glass": false,
+  "has_emission": false,
+  "formats": [
+    "fbx",
+    "glb",
+    "collider",
+    "lod1",
+    "unitypackage"
+  ],
+  "pbr_maps": [
+    "albedo",
+    "ao",
+    "metallic",
+    "metallic_smoothness",
+    "normal",
+    "roughness"
+  ],
+  "script_path": "scripts/props/fantasy/iron-bound-treasure-chest.py",
+  "hard_gate_pass": true,
+  "unity_verified": true,
+  "unity_version": "2022.3.22f1"
+}

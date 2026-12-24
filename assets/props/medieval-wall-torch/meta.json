@@ -1,0 +1,61 @@
+{
+  "id": "medieval-wall-torch",
+  "name_ja": "鍛鉄ウォールトーチ（壁掛け松明）",
+  "name_en": "Forged Iron Medieval Wall Torch",
+  "category": "fantasy",
+  "budget_tier": "small",
+  "tags": [
+    "松明",
+    "たいまつ",
+    "ウォールトーチ",
+    "壁掛け",
+    "中世",
+    "ダンジョン",
+    "城",
+    "照明",
+    "鍛鉄",
+    "torch",
+    "wall torch",
+    "sconce",
+    "medieval",
+    "dungeon",
+    "castle",
+    "light",
+    "wrought iron"
+  ],
+  "description_ja": "菱形の鍛鉄プレートを4本の角頭ボルトで壁に留めた、中世風の壁掛け松明です。リベット留めの2つのリング金具が、焦げたオーク材の柄を斜め前へ傾けて支えています。先端の火受けかごには松脂を染み込ませた布を巻き、その上に暖かく光る炎を立体で造形しました。",
+  "description_en": "A medieval wall torch: a pointed diamond backplate of forged iron held by four square-headed bolts, twin riveted ring brackets gripping a charred oak shaft that leans out from the wall, and an iron ember basket packed with pitch-soaked cloth under a sculpted, warmly glowing flame.",
+  "license": "CC0-1.0",
+  "triangles": 1992,
+  "lod1_triangles": 1488,
+  "collider_triangles": 72,
+  "dimensions_m": [
+    0.16,
+    0.243,
+    0.56
+  ],
+  "texture_resolution": 2048,
+  "has_lod1": true,
+  "has_glass": false,
+  "has_emission": true,
+  "formats": [
+    "fbx",
+    "glb",
+    "collider",
+    "lod1",
+    "unitypackage"
+  ],
+  "pbr_maps": [
+    "albedo",
+    "ao",
+    "emission",
+    "metallic",
+    "metallic_smoothness",
+    "normal",
+    "roughness"
+  ],
+  "script_path": "scripts/props/fantasy/medieval-wall-torch.py",
+  "hard_gate_pass": true,
+  "unity_verified": true,
+  "unity_version": "2022.3.22f1"
+}

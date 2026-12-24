@@ -1,0 +1,53 @@
+{
+  "id": "jerrycan-steel-red",
+  "name_ja": "スチール製ジェリカン（レッド）",
+  "name_en": "Red Steel Fuel Jerrycan",
+  "category": "vehicle-props",
+  "budget_tier": "medium",
+  "tags": [
+    "ジェリカン",
+    "携行缶",
+    "燃料缶",
+    "ガレージ",
+    "レッド",
+    "jerrycan",
+    "fuel can",
+    "steel",
+    "red enamel",
+    "garage"
+  ],
+  "description_ja": "深みのあるクリムゾンレッドのエナメルで塗装した、スチール製の燃料用ジェリカンです。塗面には細かなゆず肌があり、両面のX字リブの稜線と巻き締めフランジでは、小さな塗膜の欠けから暗い下塗りと鋼の地肌がのぞきます。カムレバーとロックピンは亜鉛めっきのブラシ仕上げで、キャップと口金の間にゴムパッキンを挟んでいます。",
+  "description_en": "A steel fuel jerrycan in deep crimson enamel with a fine orange-peel surface. Small chips along the pressed X ribs and the rolled centre seam reveal dark primer and bare steel. The cam lever and locking pin are brushed zinc, and a rubber gasket seats the cap on the spout.",
+  "license": "CC0-1.0",
+  "triangles": 4990,
+  "lod1_triangles": 4092,
+  "collider_triangles": 72,
+  "dimensions_m": [
+    0.35,
+    0.17,
+    0.46958
+  ],
+  "texture_resolution": 2048,
+  "has_lod1": true,
+  "has_glass": false,
+  "has_emission": false,
+  "formats": [
+    "fbx",
+    "glb",
+    "collider",
+    "lod1",
+    "unitypackage"
+  ],
+  "pbr_maps": [
+    "albedo",
+    "ao",
+    "metallic",
+    "metallic_smoothness",
+    "normal",
+    "roughness"
+  ],
+  "script_path": "scripts/props/vehicle-props/jerrycan-steel-red.py",
+  "hard_gate_pass": true,
+  "unity_verified": true,
+  "unity_version": "2022.3.22f1"
+}

@@ -1,0 +1,1115 @@
+{
+  "prop_id": "nordic-dining-table-walnut",
+  "budget_tier": "furniture",
+  "budget_range_tris": [
+    600,
+    8000
+  ],
+  "triangles": 7488,
+  "polygons": 4268,
+  "vertices": 3840,
+  "invalid_vertices": 0,
+  "degenerate_faces": 0,
+  "zero_length_edges": 0,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "loose_vertices": 0,
+  "missing_material_faces": 0,
+  "uv_layers_min": 2,
+  "bbox_min_m": [
+    -0.75,
+    -0.425,
+    0.0
+  ],
+  "bbox_max_m": [
+    0.75,
+    0.425,
+    0.74
+  ],
+  "dimensions_m": [
+    1.5,
+    0.85,
+    0.74
+  ],
+  "center_of_mass_m": [
+    -0.0,
+    1e-05,
+    0.66786
+  ],
+  "stability_margin_m": 0.38798,
+  "wall_mounted": false,
+  "grounded_ok": true,
+  "centered_ok": true,
+  "stable_ok": true,
+  "within_budget": true,
+  "hard_gate_pass": true,
+  "hard_gate_errors": [],
+  "parts": [
+    {
+      "name": "tabletop",
+      "triangles": 596,
+      "vertices": 300,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_nordic-dining-table-walnut"
+      ],
+      "bbox_min_m": [
+        -0.75,
+        -0.425,
+        0.712
+      ],
+      "bbox_max_m": [
+        0.75,
+        0.425,
+        0.74
+      ]
+    },
+    {
+      "name": "rail_long_a",
+      "triangles": 32,
+      "vertices": 18,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_nordic-dining-table-walnut"
+      ],
+      "bbox_min_m": [
+        -0.6534,
+        -0.33,
+        0.634
+      ],
+      "bbox_max_m": [
+        0.6534,
+        -0.306,
+        0.712
+      ]
+    },
+    {
+      "name": "rail_short_a",
+      "triangles": 32,
+      "vertices": 18,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_nordic-dining-table-walnut"
+      ],
+      "bbox_min_m": [
+        -0.655,
+        -0.3284,
+        0.634
+      ],
+      "bbox_max_m": [
+        -0.631,
+        0.3284,
+        0.712
+      ]
+    },
+    {
+      "name": "rail_long_b",
+      "triangles": 32,
+      "vertices": 18,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_nordic-dining-table-walnut"
+      ],
+      "bbox_min_m": [
+        -0.6534,
+        0.306,
+        0.634
+      ],
+      "bbox_max_m": [
+        0.6534,
+        0.33,
+        0.712
+      ]
+    },
+    {
+      "name": "rail_short_b",
+      "triangles": 32,
+      "vertices": 18,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_nordic-dining-table-walnut"
+      ],
+      "bbox_min_m": [
+        0.631,
+        -0.3284,
+        0.634
+      ],
+      "bbox_max_m": [
+        0.655,
+        0.3284,
+        0.712
+      ]
+    },
+    {
+      "name": "centre_rail",
+      "triangles": 132,
+      "vertices": 72,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_nordic-dining-table-walnut"
+      ],
+      "bbox_min_m": [
+        -0.017,
+        -0.32,
+        0.678
+      ],
+      "bbox_max_m": [
+        0.017,
+        0.32,
+        0.712
+      ]
+    },
+    {
+      "name": "button_0",
+      "triangles": 44,
+      "vertices": 24,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_nordic-dining-table-walnut"
+      ],
+      "bbox_min_m": [
+        -0.318,
+        -0.312,
+        0.696
+      ],
+      "bbox_max_m": [
+        -0.282,
+        -0.282,
+        0.712
+      ]
+    },
+    {
+      "name": "button_screw_0",
+      "triangles": 72,
+      "vertices": 38,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_nordic-dining-table-walnut"
+      ],
+      "bbox_min_m": [
+        -0.3047,
+        -0.2987,
+        0.6937
+      ],
+      "bbox_max_m": [
+        -0.2953,
+        -0.2893,
+        0.72
+      ]
+    },
+    {
+      "name": "button_1",
+      "triangles": 44,
+      "vertices": 24,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_nordic-dining-table-walnut"
+      ],
+      "bbox_min_m": [
+        -0.318,
+        0.282,
+        0.696
+      ],
+      "bbox_max_m": [
+        -0.282,
+        0.312,
+        0.712
+      ]
+    },
+    {
+      "name": "button_screw_1",
+      "triangles": 72,
+      "vertices": 38,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_nordic-dining-table-walnut"
+      ],
+      "bbox_min_m": [
+        -0.3047,
+        0.2893,
+        0.6937
+      ],
+      "bbox_max_m": [
+        -0.2953,
+        0.2987,
+        0.72
+      ]
+    },
+    {
+      "name": "button_2",
+      "triangles": 44,
+      "vertices": 24,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_nordic-dining-table-walnut"
+      ],
+      "bbox_min_m": [
+        0.282,
+        -0.312,
+        0.696
+      ],
+      "bbox_max_m": [
+        0.318,
+        -0.282,
+        0.712
+      ]
+    },
+    {
+      "name": "button_screw_2",
+      "triangles": 72,
+      "vertices": 38,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_nordic-dining-table-walnut"
+      ],
+      "bbox_min_m": [
+        0.2953,
+        -0.2987,
+        0.6937
+      ],
+      "bbox_max_m": [
+        0.3047,
+        -0.2893,
+        0.72
+      ]
+    },
+    {
+      "name": "button_3",
+      "triangles": 44,
+      "vertices": 24,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_nordic-dining-table-walnut"
+      ],
+      "bbox_min_m": [
+        0.282,
+        0.282,
+        0.696
+      ],
+      "bbox_max_m": [
+        0.318,
+        0.312,
+        0.712
+      ]
+    },
+    {
+      "name": "button_screw_3",
+      "triangles": 72,
+      "vertices": 38,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_nordic-dining-table-walnut"
+      ],
+      "bbox_min_m": [
+        0.2953,
+        0.2893,
+        0.6937
+      ],
+      "bbox_max_m": [
+        0.3047,
+        0.2987,
+        0.72
+      ]
+    },
+    {
+      "name": "button_4",
+      "triangles": 44,
+      "vertices": 24,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_nordic-dining-table-walnut"
+      ],
+      "bbox_min_m": [
+        -0.637,
+        -0.018,
+        0.696
+      ],
+      "bbox_max_m": [
+        -0.607,
+        0.018,
+        0.712
+      ]
+    },
+    {
+      "name": "button_screw_4",
+      "triangles": 72,
+      "vertices": 38,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_nordic-dining-table-walnut"
+      ],
+      "bbox_min_m": [
+        -0.6237,
+        -0.0047,
+        0.6937
+      ],
+      "bbox_max_m": [
+        -0.6143,
+        0.0047,
+        0.72
+      ]
+    },
+    {
+      "name": "button_5",
+      "triangles": 44,
+      "vertices": 24,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_nordic-dining-table-walnut"
+      ],
+      "bbox_min_m": [
+        0.607,
+        -0.018,
+        0.696
+      ],
+      "bbox_max_m": [
+        0.637,
+        0.018,
+        0.712
+      ]
+    },
+    {
+      "name": "button_screw_5",
+      "triangles": 72,
+      "vertices": 38,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_nordic-dining-table-walnut"
+      ],
+      "bbox_min_m": [
+        0.6143,
+        -0.0047,
+        0.6937
+      ],
+      "bbox_max_m": [
+        0.6237,
+        0.0047,
+        0.72
+      ]
+    },
+    {
+      "name": "leg_rb",
+      "triangles": 556,
+      "vertices": 280,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_nordic-dining-table-walnut"
+      ],
+      "bbox_min_m": [
+        0.5782,
+        0.2662,
+        0.004
+      ],
+      "bbox_max_m": [
+        0.7122,
+        0.3847,
+        0.712
+      ]
+    },
+    {
+      "name": "ferrule_rb",
+      "triangles": 572,
+      "vertices": 288,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_nordic-dining-table-walnut"
+      ],
+      "bbox_min_m": [
+        0.6699,
+        0.3481,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.7155,
+        0.388,
+        0.04
+      ]
+    },
+    {
+      "name": "brace_rb",
+      "triangles": 92,
+      "vertices": 48,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_nordic-dining-table-walnut"
+      ],
+      "bbox_min_m": [
+        0.548,
+        0.223,
+        0.645
+      ],
+      "bbox_max_m": [
+        0.631,
+        0.306,
+        0.701
+      ]
+    },
+    {
+      "name": "leg_bolt_rb0",
+      "triangles": 60,
+      "vertices": 32,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_nordic-dining-table-walnut"
+      ],
+      "bbox_min_m": [
+        0.5921,
+        0.2671,
+        0.6508
+      ],
+      "bbox_max_m": [
+        0.6243,
+        0.2993,
+        0.6652
+      ]
+    },
+    {
+      "name": "leg_bolt_rb1",
+      "triangles": 60,
+      "vertices": 32,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_nordic-dining-table-walnut"
+      ],
+      "bbox_min_m": [
+        0.5921,
+        0.2671,
+        0.6808
+      ],
+      "bbox_max_m": [
+        0.6243,
+        0.2993,
+        0.6952
+      ]
+    },
+    {
+      "name": "brace_screw_rb0",
+      "triangles": 72,
+      "vertices": 38,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_nordic-dining-table-walnut"
+      ],
+      "bbox_min_m": [
+        0.5558,
+        0.3007,
+        0.6683
+      ],
+      "bbox_max_m": [
+        0.5652,
+        0.319,
+        0.6777
+      ]
+    },
+    {
+      "name": "brace_screw_rb1",
+      "triangles": 72,
+      "vertices": 38,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_nordic-dining-table-walnut"
+      ],
+      "bbox_min_m": [
+        0.6257,
+        0.2308,
+        0.6683
+      ],
+      "bbox_max_m": [
+        0.644,
+        0.2402,
+        0.6777
+      ]
+    },
+    {
+      "name": "leg_lb",
+      "triangles": 556,
+      "vertices": 280,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_nordic-dining-table-walnut"
+      ],
+      "bbox_min_m": [
+        -0.7122,
+        0.2662,
+        0.004
+      ],
+      "bbox_max_m": [
+        -0.5782,
+        0.3847,
+        0.712
+      ]
+    },
+    {
+      "name": "ferrule_lb",
+      "triangles": 572,
+      "vertices": 288,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_nordic-dining-table-walnut"
+      ],
+      "bbox_min_m": [
+        -0.7155,
+        0.3481,
+        0.0
+      ],
+      "bbox_max_m": [
+        -0.6699,
+        0.388,
+        0.04
+      ]
+    },
+    {
+      "name": "brace_lb",
+      "triangles": 92,
+      "vertices": 48,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_nordic-dining-table-walnut"
+      ],
+      "bbox_min_m": [
+        -0.631,
+        0.223,
+        0.645
+      ],
+      "bbox_max_m": [
+        -0.548,
+        0.306,
+        0.701
+      ]
+    },
+    {
+      "name": "leg_bolt_lb0",
+      "triangles": 60,
+      "vertices": 32,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_nordic-dining-table-walnut"
+      ],
+      "bbox_min_m": [
+        -0.6243,
+        0.2671,
+        0.6508
+      ],
+      "bbox_max_m": [
+        -0.5921,
+        0.2993,
+        0.6652
+      ]
+    },
+    {
+      "name": "leg_bolt_lb1",
+      "triangles": 60,
+      "vertices": 32,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_nordic-dining-table-walnut"
+      ],
+      "bbox_min_m": [
+        -0.6243,
+        0.2671,
+        0.6808
+      ],
+      "bbox_max_m": [
+        -0.5921,
+        0.2993,
+        0.6952
+      ]
+    },
+    {
+      "name": "brace_screw_lb0",
+      "triangles": 72,
+      "vertices": 38,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_nordic-dining-table-walnut"
+      ],
+      "bbox_min_m": [
+        -0.5652,
+        0.3007,
+        0.6683
+      ],
+      "bbox_max_m": [
+        -0.5558,
+        0.319,
+        0.6777
+      ]
+    },
+    {
+      "name": "brace_screw_lb1",
+      "triangles": 72,
+      "vertices": 38,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_nordic-dining-table-walnut"
+      ],
+      "bbox_min_m": [
+        -0.644,
+        0.2308,
+        0.6683
+      ],
+      "bbox_max_m": [
+        -0.6257,
+        0.2402,
+        0.6777
+      ]
+    },
+    {
+      "name": "leg_lf",
+      "triangles": 556,
+      "vertices": 280,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_nordic-dining-table-walnut"
+      ],
+      "bbox_min_m": [
+        -0.7122,
+        -0.3847,
+        0.004
+      ],
+      "bbox_max_m": [
+        -0.5782,
+        -0.2662,
+        0.712
+      ]
+    },
+    {
+      "name": "ferrule_lf",
+      "triangles": 572,
+      "vertices": 288,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_nordic-dining-table-walnut"
+      ],
+      "bbox_min_m": [
+        -0.7155,
+        -0.388,
+        0.0
+      ],
+      "bbox_max_m": [
+        -0.6699,
+        -0.3481,
+        0.04
+      ]
+    },
+    {
+      "name": "brace_lf",
+      "triangles": 92,
+      "vertices": 48,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_nordic-dining-table-walnut"
+      ],
+      "bbox_min_m": [
+        -0.631,
+        -0.306,
+        0.645
+      ],
+      "bbox_max_m": [
+        -0.548,
+        -0.223,
+        0.701
+      ]
+    },
+    {
+      "name": "leg_bolt_lf0",
+      "triangles": 60,
+      "vertices": 32,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_nordic-dining-table-walnut"
+      ],
+      "bbox_min_m": [
+        -0.6243,
+        -0.2993,
+        0.6508
+      ],
+      "bbox_max_m": [
+        -0.5921,
+        -0.2671,
+        0.6652
+      ]
+    },
+    {
+      "name": "leg_bolt_lf1",
+      "triangles": 60,
+      "vertices": 32,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_nordic-dining-table-walnut"
+      ],
+      "bbox_min_m": [
+        -0.6243,
+        -0.2993,
+        0.6808
+      ],
+      "bbox_max_m": [
+        -0.5921,
+        -0.2671,
+        0.6952
+      ]
+    },
+    {
+      "name": "brace_screw_lf0",
+      "triangles": 72,
+      "vertices": 38,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_nordic-dining-table-walnut"
+      ],
+      "bbox_min_m": [
+        -0.5652,
+        -0.319,
+        0.6683
+      ],
+      "bbox_max_m": [
+        -0.5558,
+        -0.3007,
+        0.6777
+      ]
+    },
+    {
+      "name": "brace_screw_lf1",
+      "triangles": 72,
+      "vertices": 38,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_nordic-dining-table-walnut"
+      ],
+      "bbox_min_m": [
+        -0.644,
+        -0.2402,
+        0.6683
+      ],
+      "bbox_max_m": [
+        -0.6257,
+        -0.2308,
+        0.6777
+      ]
+    },
+    {
+      "name": "leg_rf",
+      "triangles": 556,
+      "vertices": 280,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_nordic-dining-table-walnut"
+      ],
+      "bbox_min_m": [
+        0.5782,
+        -0.3847,
+        0.004
+      ],
+      "bbox_max_m": [
+        0.7122,
+        -0.2662,
+        0.712
+      ]
+    },
+    {
+      "name": "ferrule_rf",
+      "triangles": 572,
+      "vertices": 288,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_nordic-dining-table-walnut"
+      ],
+      "bbox_min_m": [
+        0.6699,
+        -0.388,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.7155,
+        -0.3481,
+        0.04
+      ]
+    },
+    {
+      "name": "brace_rf",
+      "triangles": 92,
+      "vertices": 48,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_nordic-dining-table-walnut"
+      ],
+      "bbox_min_m": [
+        0.548,
+        -0.306,
+        0.645
+      ],
+      "bbox_max_m": [
+        0.631,
+        -0.223,
+        0.701
+      ]
+    },
+    {
+      "name": "leg_bolt_rf0",
+      "triangles": 60,
+      "vertices": 32,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_nordic-dining-table-walnut"
+      ],
+      "bbox_min_m": [
+        0.5921,
+        -0.2993,
+        0.6508
+      ],
+      "bbox_max_m": [
+        0.6243,
+        -0.2671,
+        0.6652
+      ]
+    },
+    {
+      "name": "leg_bolt_rf1",
+      "triangles": 60,
+      "vertices": 32,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_nordic-dining-table-walnut"
+      ],
+      "bbox_min_m": [
+        0.5921,
+        -0.2993,
+        0.6808
+      ],
+      "bbox_max_m": [
+        0.6243,
+        -0.2671,
+        0.6952
+      ]
+    },
+    {
+      "name": "brace_screw_rf0",
+      "triangles": 72,
+      "vertices": 38,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_nordic-dining-table-walnut"
+      ],
+      "bbox_min_m": [
+        0.5558,
+        -0.319,
+        0.6683
+      ],
+      "bbox_max_m": [
+        0.5652,
+        -0.3007,
+        0.6777
+      ]
+    },
+    {
+      "name": "brace_screw_rf1",
+      "triangles": 72,
+      "vertices": 38,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_nordic-dining-table-walnut"
+      ],
+      "bbox_min_m": [
+        0.6257,
+        -0.2402,
+        0.6683
+      ],
+      "bbox_max_m": [
+        0.644,
+        -0.2308,
+        0.6777
+      ]
+    }
+  ],
+  "built_at_utc": "2026-12-24T19:31:04.432778+00:00",
+  "blender_version": "4.5.13 LTS",
+  "texture_resolution": 2048,
+  "has_lod1": true,
+  "lod1_triangles": 4786,
+  "collider_triangles": 12,
+  "collider_mode": "boxes",
+  "has_glass": false,
+  "has_emission": false,
+  "files": {
+    "fbx": {
+      "name": "nordic-dining-table-walnut.fbx",
+      "bytes": 722524,
+      "sha256": "327f37636e4daa5cdbda042637cfa363c6dfed53985cc1284d144a2f0e1e876c"
+    },
+    "glb": {
+      "name": "nordic-dining-table-walnut.glb",
+      "bytes": 10352884,
+      "sha256": "f84ef90e07fafad2dd48465f48aac89d2806f8d0640e1b56200351167f252b48"
+    },
+    "collider": {
+      "name": "nordic-dining-table-walnut_collider.fbx",
+      "bytes": 11580,
+      "sha256": "6368cc5b37c386e38c3b8f8b0120ee0291522d27e1e189eb38b630ba1e505781"
+    },
+    "lod1": {
+      "name": "nordic-dining-table-walnut_lod1.fbx",
+      "bytes": 518412,
+      "sha256": "4b4b295da6456f8f2c802d73dcd066155d8a248e79b2f428ef349a9f2a9f7ee1"
+    }
+  },
+  "textures": {
+    "albedo": {
+      "name": "albedo.png",
+      "bytes": 2961500
+    },
+    "roughness": {
+      "name": "roughness.png",
+      "bytes": 1287384
+    },
+    "metallic": {
+      "name": "metallic.png",
+      "bytes": 57009
+    },
+    "normal": {
+      "name": "normal.png",
+      "bytes": 2735348
+    },
+    "ao": {
+      "name": "ao.png",
+      "bytes": 1353640
+    },
+    "metallic_smoothness": {
+      "name": "metallic_smoothness.png",
+      "bytes": 1804330
+    }
+  },
+  "reimport": {
+    "fbx": {
+      "ok": true,
+      "file": "nordic-dining-table-walnut.fbx",
+      "file_bytes": 722524,
+      "mesh_objects": 1,
+      "vertices": 3840,
+      "triangles": 7488,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_nordic-dining-table-walnut"
+      ],
+      "bbox_min_m": [
+        -0.75,
+        -0.425,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.75,
+        0.425,
+        0.74
+      ],
+      "dimensions_m": [
+        1.5,
+        0.85,
+        0.74
+      ]
+    },
+    "lod1": {
+      "ok": true,
+      "file": "nordic-dining-table-walnut_lod1.fbx",
+      "file_bytes": 518412,
+      "mesh_objects": 1,
+      "vertices": 2461,
+      "triangles": 4786,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_nordic-dining-table-walnut"
+      ],
+      "bbox_min_m": [
+        -0.75,
+        -0.425,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.75,
+        0.425,
+        0.74002
+      ],
+      "dimensions_m": [
+        1.5,
+        0.85,
+        0.74002
+      ]
+    },
+    "glb": {
+      "ok": true,
+      "file": "nordic-dining-table-walnut.glb",
+      "file_bytes": 10352884,
+      "mesh_objects": 1,
+      "vertices": 8252,
+      "triangles": 7488,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_nordic-dining-table-walnut"
+      ],
+      "bbox_min_m": [
+        -0.75,
+        -0.425,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.75,
+        0.425,
+        0.74
+      ],
+      "dimensions_m": [
+        1.5,
+        0.85,
+        0.74
+      ]
+    }
+  }
+}

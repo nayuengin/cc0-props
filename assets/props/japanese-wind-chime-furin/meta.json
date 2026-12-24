@@ -1,0 +1,58 @@
+{
+  "id": "japanese-wind-chime-furin",
+  "name_ja": "木製スタンド付き江戸風鈴",
+  "name_en": "Glass Edo Wind Chime on Wood Stand",
+  "category": "seasonal",
+  "budget_tier": "medium",
+  "tags": [
+    "風鈴",
+    "夏",
+    "ガラス",
+    "和風",
+    "縁側",
+    "短冊",
+    "夏祭り",
+    "卓上",
+    "wind chime",
+    "furin",
+    "glass bell",
+    "summer",
+    "japanese",
+    "tanzaku",
+    "tabletop"
+  ],
+  "description_ja": "杉のL字スタンドに吊るした、卓上サイズのガラス風鈴です。淡い水色の吹きガラスには実際の厚みがあり、絹紐は真鍮のフックから鈴の頂部を通って、ガラス玉の舌、空色の和紙の短冊までつながっています。台座には石の重りをはめ込みました。縁側や窓辺、夏祭りの飾りに使えます。",
+  "description_en": "A tabletop glass wind chime hung from a mortised cedar L-arm stand. The pale aqua blown-glass bell has real wall thickness, and a silk cord runs from the brass hook through the crown to a glass bead clapper and a sky-blue washi tanzaku. An inlaid stone weight steadies the square plinth.",
+  "license": "CC0-1.0",
+  "triangles": 4992,
+  "lod1_triangles": 4266,
+  "collider_triangles": 72,
+  "dimensions_m": [
+    0.16,
+    0.16,
+    0.42
+  ],
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "has_glass": true,
+  "has_emission": false,
+  "formats": [
+    "fbx",
+    "glb",
+    "collider",
+    "lod1",
+    "unitypackage"
+  ],
+  "pbr_maps": [
+    "albedo",
+    "ao",
+    "metallic",
+    "metallic_smoothness",
+    "normal",
+    "roughness"
+  ],
+  "script_path": "scripts/props/seasonal/japanese-wind-chime-furin.py",
+  "hard_gate_pass": true,
+  "unity_verified": true,
+  "unity_version": "2022.3.22f1"
+}

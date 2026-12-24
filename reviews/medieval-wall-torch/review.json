@@ -1,0 +1,196 @@
+{
+  "prop_id": "medieval-wall-torch",
+  "round": 3,
+  "reviewed_at": "2026-12-25T00:00:00Z",
+  "reviewer_model": "claude-opus-5-6 (effort:max, independent)",
+  "verdict": "PASS",
+  "blind_identification": "A wall-mounted medieval torch: an orange and yellow flame in an iron claw basket on a leaning dark wooden shaft, held by two ring brackets on a pointed diamond-shaped iron backplate with square bolts. Its purpose as a castle or dungeon light was clear at once, and the backplate looked like dark, worn iron. The request had already given the prop name and the round 2 findings, so this was not a fully blind test.",
+  "evidence_inspected": [
+    "01_hero_blind.png",
+    "02_multiview_sheet.png",
+    "03_clay_wire_sheet.png",
+    "04_closeup_joints.png",
+    "05_cross_section.png",
+    "06_export_reimport_compare.png",
+    "metrics.json"
+  ],
+  "parts_checked": [
+    {
+      "id": "P01",
+      "name": "torch_backplate",
+      "status": "PASS"
+    },
+    {
+      "id": "P02",
+      "name": "torch_wall_head_anchor_0 to 3 (wall bolts)",
+      "status": "PASS"
+    },
+    {
+      "id": "P03",
+      "name": "Bracket feet and peened rivet heads",
+      "status": "PASS"
+    },
+    {
+      "id": "P04",
+      "name": "Bracket arms",
+      "status": "PASS"
+    },
+    {
+      "id": "P05",
+      "name": "Bracket rings",
+      "status": "PASS"
+    },
+    {
+      "id": "P06",
+      "name": "torch_oak_shaft",
+      "status": "PASS"
+    },
+    {
+      "id": "P07",
+      "name": "torch_butt_ferrule",
+      "status": "PASS"
+    },
+    {
+      "id": "P08",
+      "name": "torch_ember_cup",
+      "status": "PASS"
+    },
+    {
+      "id": "P09",
+      "name": "torch_basket_claw_0 to 4 (no close-up; judged from 01, 02 and metrics)",
+      "status": "PASS"
+    },
+    {
+      "id": "P10",
+      "name": "torch_pitch_cloth (no close-up; judged from 01, 02 and 05)",
+      "status": "PASS"
+    },
+    {
+      "id": "P11",
+      "name": "torch_flame_core, torch_flame_lick_0 and torch_flame_lick_1",
+      "status": "PASS"
+    },
+    {
+      "id": "P12",
+      "name": "Forged-iron material (all iron parts)",
+      "status": "PASS"
+    },
+    {
+      "id": "P13",
+      "name": "FBX, LOD1 and GLB re-imports",
+      "status": "PASS"
+    }
+  ],
+  "joints_checked": [
+    {
+      "id": "J01",
+      "pair": "torch_backplate <-> wall bolts",
+      "intent": "fastener",
+      "status": "PASS",
+      "note": "The bolt heads seat 3 mm into the plate. With the dark spots gone, all four bolts can also be made out on the LOD1 plate in 06, though each is only a few pixels wide."
+    },
+    {
+      "id": "J02",
+      "pair": "Bracket feet <-> torch_backplate",
+      "intent": "fastener",
+      "status": "PASS",
+      "note": "Each foot overlaps the plate by 1.5 mm and has two rivets."
+    },
+    {
+      "id": "J03",
+      "pair": "Bracket arms <-> bracket feet",
+      "intent": "weld",
+      "status": "PASS",
+      "note": "The arm ends seat 2.5 mm into the feet."
+    },
+    {
+      "id": "J04",
+      "pair": "Bracket arms <-> bracket rings",
+      "intent": "weld",
+      "status": "PASS",
+      "note": "The arms overlap the rings by about 5.5 mm on both brackets, and Macros 3 and 4 show no gap."
+    },
+    {
+      "id": "J05",
+      "pair": "Bracket rings <-> torch_oak_shaft",
+      "intent": "clamp",
+      "status": "PASS",
+      "note": "The rings appear on both sides of the shaft in the section. Their mesh counts (70 vertices, 140 triangles) match a closed ring with a real through-hole."
+    },
+    {
+      "id": "J06",
+      "pair": "torch_oak_shaft <-> torch_ember_cup",
+      "intent": "socket",
+      "status": "PASS",
+      "note": "The section shows the shaft running well into the cup socket. It also shows an enclosed space under the cloth, which cannot be seen from outside."
+    },
+    {
+      "id": "J07",
+      "pair": "torch_butt_ferrule <-> torch_oak_shaft",
+      "intent": "ferrule",
+      "status": "PASS",
+      "note": "The ferrule covers the lower end of the shaft by about 29 mm."
+    },
+    {
+      "id": "J08",
+      "pair": "Basket claws <-> torch_ember_cup",
+      "intent": "weld",
+      "status": "PASS",
+      "note": "The claws are rooted on the cup wall in 01 and 02, and none float. No macro shows the roots."
+    },
+    {
+      "id": "J09",
+      "pair": "torch_pitch_cloth <-> torch_ember_cup, torch_flame_core <-> torch_pitch_cloth",
+      "intent": "seating",
+      "status": "PASS",
+      "note": "The cloth fills the cup rim in the section, and the flame root sinks about 33 mm into the cloth."
+    }
+  ],
+  "structural_review": {
+    "fastening": "PASS - Bolts, rivets, arms and closed rings all overlap the parts they hold.",
+    "load_path": "PASS - Flame, cup and shaft -> two rings -> arms -> riveted feet -> backplate -> wall bolts is continuous. If the shaft slipped, the wider cup socket would stop on the upper ring.",
+    "stability": "PASS - Wall-mounted, so floor stability does not apply; the lowest point is the backplate tip at z = 0.",
+    "material_grain_direction": "PASS - The shaft grain runs lengthwise."
+  },
+  "severity_counts": {
+    "S0": 0,
+    "S1": 0,
+    "S2": 0,
+    "S3": 4
+  },
+  "findings": [
+    {
+      "id": "F01",
+      "severity": "S3",
+      "location": "Bracket rings and torch_butt_ferrule (04 Macros 1, 3 and 4)",
+      "observed": "The round 2 S2 is resolved: the dark spots are gone, and the plate, arms and feet show irregular dents with a lit side and a shaded side. The rings and ferrule, however, are an even mid-grey with few dents and no clear highlight.",
+      "impact": "Up close they look smoother than the hand-forged plate, a little like painted metal. They still read clearly as metal next to the wood.",
+      "fix_instruction": "Optional: carry smaller dents and some roughness variation onto the rings and ferrule."
+    },
+    {
+      "id": "F02",
+      "severity": "S3",
+      "location": "torch_pitch_cloth and the basket (01, 02 Front)",
+      "observed": "Unchanged from round 2: the wraps are a brown close to that of the shaft, and no close-up shows the basket.",
+      "impact": "At a distance the cloth can be mistaken for wood, and the claw roots could only be judged from the wider views and the metrics.",
+      "fix_instruction": "Optional: make the cloth darker and glossier with a few frayed ends, and add a close-up of the basket."
+    },
+    {
+      "id": "F03",
+      "severity": "S3",
+      "location": "torch_flame_lick_0 and torch_flame_lick_1 (01, 02 Left and Right, 06)",
+      "observed": "The licks still have a hard dark-orange edge where they cross the yellow core.",
+      "impact": "They look slightly like separate petals, although the flame as a whole reads well.",
+      "fix_instruction": "Optional: fade the colour of the licks into the core along that edge."
+    },
+    {
+      "id": "F04",
+      "severity": "S3",
+      "location": "torch_backplate outline (02 Back, 04 Macro 2) and rivet heads (04 Macros 3 and 4)",
+      "observed": "Little changed from round 2: each concave side of the plate is made of a few straight segments with clear corners, and the rivet heads are slightly lumpy.",
+      "impact": "Slightly crude at close range, but it passes as chisel-cut iron and the silhouette stays strong.",
+      "fix_instruction": "Optional: add two or three points to each side of the plate, and even out the rivet heads."
+    }
+  ],
+  "summary": "The round 2 S2 is resolved: the iron now shows irregular dents that catch the light instead of flat dark spots, and all four wall bolts can be made out in LOD1. Joints, load path, normals and exports are sound, and the four remaining findings are optional polish."
+}

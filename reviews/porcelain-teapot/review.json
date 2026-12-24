@@ -1,0 +1,168 @@
+{
+  "prop_id": "porcelain-teapot",
+  "round": 3,
+  "reviewed_at": "2026-12-25T00:00:00Z",
+  "reviewer_model": "claude-opus-5-6 (effort:max, independent)",
+  "verdict": "PASS",
+  "blind_identification": "White glazed porcelain teapot of the Japanese dobin type, with an arched bamboo handle bound with brass wire, a lid with a ball knob and steam hole, and a side spout. Recognised at once as a pot for brewing and pouring tea.",
+  "evidence_inspected": [
+    "01_hero_blind.png",
+    "02_multiview_sheet.png",
+    "03_clay_wire_sheet.png",
+    "04_closeup_joints.png",
+    "05_cross_section.png",
+    "06_export_reimport_compare.png",
+    "metrics.json"
+  ],
+  "parts_checked": [
+    {
+      "id": "P01",
+      "name": "Body (bowl and lid gallery rim)",
+      "status": "PASS"
+    },
+    {
+      "id": "P02",
+      "name": "FootRing",
+      "status": "PASS"
+    },
+    {
+      "id": "P03",
+      "name": "Spout",
+      "status": "PASS"
+    },
+    {
+      "id": "P04",
+      "name": "Lid (with steam hole)",
+      "status": "PASS"
+    },
+    {
+      "id": "P05",
+      "name": "LidKnob",
+      "status": "PASS"
+    },
+    {
+      "id": "P06",
+      "name": "BambooHandle",
+      "status": "PASS"
+    },
+    {
+      "id": "P07",
+      "name": "Lug_-1 and WireWrap_-1 (side away from the spout)",
+      "status": "PASS"
+    },
+    {
+      "id": "P08",
+      "name": "Lug_+1 and WireWrap_+1 (spout side)",
+      "status": "PASS"
+    },
+    {
+      "id": "P09",
+      "name": "FBX, LOD1 and GLB exports",
+      "status": "PASS"
+    }
+  ],
+  "joints_checked": [
+    {
+      "id": "J01",
+      "pair": "FootRing <-> Floor",
+      "intent": "grounding",
+      "status": "PASS",
+      "note": "min_z is 0.00 mm, and Macro 4 shows continuous contact."
+    },
+    {
+      "id": "J02",
+      "pair": "FootRing <-> Body",
+      "intent": "fused ceramic",
+      "status": "PASS",
+      "note": "The parts overlap by 1.6 mm, and the line between glaze and bare ring is clean in Macro 4."
+    },
+    {
+      "id": "J03",
+      "pair": "Spout <-> Body",
+      "intent": "hollow fused joint",
+      "status": "PASS",
+      "note": "The section shows an open channel from the body cavity to the tip, and the outer blend is smooth in Macro 1."
+    },
+    {
+      "id": "J04",
+      "pair": "Lid <-> Body gallery",
+      "intent": "drop-in seat",
+      "status": "PASS",
+      "note": "The lid flange reaches 9.3 mm below the rim, and Macro 2 shows a regular seating gap."
+    },
+    {
+      "id": "J05",
+      "pair": "LidKnob <-> Lid",
+      "intent": "fused ceramic",
+      "status": "PASS",
+      "note": "The foot of the knob is sunk 1.3 mm into the lid crown."
+    },
+    {
+      "id": "J06",
+      "pair": "Lugs <-> Body shoulder",
+      "intent": "luted ceramic",
+      "status": "PASS",
+      "note": "Both lugs flow into the shoulder with a concave fillet (Macros 2 and 3)."
+    },
+    {
+      "id": "J07",
+      "pair": "BambooHandle <-> Lug_-1",
+      "intent": "socket",
+      "status": "PASS",
+      "note": "The lug runs 10 mm into the bamboo, and the cuff below the wire is closed (Macro 3)."
+    },
+    {
+      "id": "J08",
+      "pair": "BambooHandle <-> Lug_+1 (spout side)",
+      "intent": "socket",
+      "status": "PASS",
+      "note": "Round 2 F01 (S1) is resolved. Macro 3 now shows this joint in full: the lug runs 10 mm into the bamboo and the cuff below the wire is closed. No white shows through the bamboo in 01, in the front and back views of 02, or in the FBX, LOD1 and GLB panels of 06. The handle now reaches about 5.4 mm outward from the lug centre, up from 5.0 mm in round 2."
+    },
+    {
+      "id": "J09",
+      "pair": "WireWraps <-> Handle ends",
+      "intent": "binding",
+      "status": "PASS",
+      "note": "Both wraps are round wire with several turns seated on the bamboo. The tail of each wrap is turned up and lies against the bamboo, so no wire ends in mid-air."
+    }
+  ],
+  "structural_review": {
+    "fastening": "PASS - The bamboo encloses both lugs and is bound with brass wire. Lugs, spout, foot ring and knob are fused ceramic.",
+    "load_path": "PASS - The section shows a continuous path from the handle through the lugs, shoulder and body wall to the foot ring.",
+    "stability": "PASS - The centre of mass is 56.4 mm high, with a 28.0 mm stability margin.",
+    "material_grain_direction": "PASS - The bamboo streaks run along the handle."
+  },
+  "severity_counts": {
+    "S0": 0,
+    "S1": 0,
+    "S2": 0,
+    "S3": 3
+  },
+  "findings": [
+    {
+      "id": "F01",
+      "severity": "S3",
+      "location": "LidKnob: Macros 2 and 3",
+      "observed": "Unchanged from round 2 F02. The knob still has 252 triangles, and its outline shows visible corners at macro range.",
+      "impact": "The knob looks round in the hero and side views, but it is the part a hand reaches for.",
+      "fix_instruction": "Optional: add about 80 triangles to the knob and take them from the underside of the lid, which is hidden in use. Only 28 triangles are free under the 5000 cap."
+    },
+    {
+      "id": "F02",
+      "severity": "S3",
+      "location": "BambooHandle: 01 hero, front and back views in 02, cuffs in Macros 2 and 3",
+      "observed": "The nodes still show as small pointed ticks on the outline, and the arch between them has slight corners. The cut lower edge of the cuffs also shows straight sides at macro range.",
+      "impact": "Minor at normal distance, where the handle reads as bent bamboo.",
+      "fix_instruction": "Optional: round the crest of each node, and space the rings of the arch evenly between nodes."
+    },
+    {
+      "id": "F03",
+      "severity": "S3",
+      "location": "Steam hole and lid gap: Macro 2",
+      "observed": "Unchanged from round 2 F04. The hole is real, but its lit inner wall makes it look like a small grey bead from this angle. A faint reddish tint shows at its lower edge and along the lid gap.",
+      "impact": "Slightly confusing at close range only.",
+      "fix_instruction": "Optional: darken the inside of the hole in the albedo or AO map, and widen the texture margin so that neighbouring colours do not bleed into the white glaze."
+    }
+  ],
+  "summary": "Passed: the S1 defect from round 2 is fixed, and the spout-side lug no longer breaks through the bamboo in any view or export. The three remaining findings are optional close-range polish (S3), and no regressions were found."
+}

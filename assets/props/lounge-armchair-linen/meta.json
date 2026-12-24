@@ -1,0 +1,59 @@
+{
+  "id": "lounge-armchair-linen",
+  "name_ja": "リネン木枠ラウンジアームチェア",
+  "name_en": "Linen Wood-Frame Lounge Chair",
+  "category": "furniture",
+  "budget_tier": "furniture",
+  "tags": [
+    "アームチェア",
+    "ラウンジチェア",
+    "椅子",
+    "北欧",
+    "オーク",
+    "リネン",
+    "クッション",
+    "家具",
+    "armchair",
+    "lounge chair",
+    "scandinavian",
+    "oak",
+    "linen",
+    "cushion",
+    "seating",
+    "furniture"
+  ],
+  "description_ja": "座面を低く抑えた北欧スタイルのラウンジアームチェアです。後方へゆるやかに下がるオーク材の肘掛けは、前脚の通しほぞをウォールナットのくさびで締め、後脚には隠しほぞで組んでいます。すのこ状の座面と背の横桟が、玉縁仕上げの厚いオートミール色のリネンクッションを支えます。",
+  "description_en": "Low-slung Scandinavian lounge armchair in satin oak. The sculpted, sloping armrests are held by walnut-wedged through-tenons at the front legs and blind tenons at the rear posts, while a slatted seat deck and back rails carry thick, welted cushions in warm oatmeal linen.",
+  "license": "CC0-1.0",
+  "triangles": 7888,
+  "lod1_triangles": 5480,
+  "collider_triangles": 24,
+  "dimensions_m": [
+    0.7,
+    0.75907,
+    0.77985
+  ],
+  "texture_resolution": 2048,
+  "has_lod1": true,
+  "has_glass": false,
+  "has_emission": false,
+  "formats": [
+    "fbx",
+    "glb",
+    "collider",
+    "lod1",
+    "unitypackage"
+  ],
+  "pbr_maps": [
+    "albedo",
+    "ao",
+    "metallic",
+    "metallic_smoothness",
+    "normal",
+    "roughness"
+  ],
+  "script_path": "scripts/props/furniture/lounge-armchair-linen.py",
+  "hard_gate_pass": true,
+  "unity_verified": true,
+  "unity_version": "2022.3.22f1"
+}

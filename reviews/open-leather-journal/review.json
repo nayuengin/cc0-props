@@ -1,0 +1,201 @@
+{
+  "prop_id": "open-leather-journal",
+  "round": 2,
+  "reviewed_at": "2026-12-25T00:00:00Z",
+  "reviewer_model": "claude-opus-5-6 (effort:max, independent)",
+  "verdict": "PASS",
+  "blind_identification": "An open journal with a brown stitched leather cover and cream pages, a red cord bookmark across the left page and a black-and-gold fountain pen on the right page. Its use for writing was clear at once, and leather, paper, cord and metal could be told apart.",
+  "evidence_inspected": [
+    "01_hero_blind.png",
+    "02_multiview_sheet.png",
+    "03_clay_wire_sheet.png",
+    "04_closeup_joints.png",
+    "05_cross_section.png",
+    "06_export_reimport_compare.png",
+    "metrics.json"
+  ],
+  "parts_checked": [
+    {
+      "id": "P01",
+      "name": "cover (leather grain and two hinge grooves now visible)",
+      "status": "PASS"
+    },
+    {
+      "id": "P02",
+      "name": "Perimeter stitching (rounded twisted thread with needle holes)",
+      "status": "PASS"
+    },
+    {
+      "id": "P03",
+      "name": "gutter_thread_1 to gutter_thread_4",
+      "status": "PASS"
+    },
+    {
+      "id": "P04",
+      "name": "pages_left and pages_right (fine leaf lines on the edges)",
+      "status": "PASS"
+    },
+    {
+      "id": "P05",
+      "name": "loose_leaf (join not shown up close, F02)",
+      "status": "PASS"
+    },
+    {
+      "id": "P06",
+      "name": "bookmark_cord (smooth curve, braided surface, knotted tail)",
+      "status": "PASS"
+    },
+    {
+      "id": "P07",
+      "name": "pen_body, pen_cap_band and pen_barrel_ring (slight corners remain, F03)",
+      "status": "PASS"
+    },
+    {
+      "id": "P08",
+      "name": "pen_nib, pen_feed and pen_nib_slit (breather hole added)",
+      "status": "PASS"
+    },
+    {
+      "id": "P09",
+      "name": "pen_clip and pen_finial",
+      "status": "PASS"
+    },
+    {
+      "id": "P10",
+      "name": "Normals view, all visible exterior faces (no red)",
+      "status": "PASS"
+    },
+    {
+      "id": "P11",
+      "name": "FBX, LOD1 and GLB re-imports (shape, bounds and material match)",
+      "status": "PASS"
+    }
+  ],
+  "joints_checked": [
+    {
+      "id": "J01",
+      "pair": "cover <-> ground",
+      "intent": "grounding",
+      "status": "PASS",
+      "note": "The cover lies flat at z=0 and Macro 4 shows continuous contact at the corner."
+    },
+    {
+      "id": "J02",
+      "pair": "pages_left and pages_right <-> cover",
+      "intent": "seat",
+      "status": "PASS",
+      "note": "The page blocks start at z=0.0030 against a cover top at z=0.0032, so they sit 0.2 mm into the cover. Both sections show no gap."
+    },
+    {
+      "id": "J03",
+      "pair": "gutter threads <-> page fold",
+      "intent": "sewn binding",
+      "status": "PASS",
+      "note": "Macro 3 shows the thread lying on the floor of the fold with both ends dipping into the paper. The Top view shows all four segments."
+    },
+    {
+      "id": "J04",
+      "pair": "loose_leaf <-> pages_left",
+      "intent": "lifted leaf",
+      "status": "PASS",
+      "note": "The leaf merges into the page with no step or gap visible in the hero, Top or section views. No macro of the join was supplied (F02)."
+    },
+    {
+      "id": "J05",
+      "pair": "bookmark_cord head end <-> gutter",
+      "intent": "anchor",
+      "status": "PASS",
+      "note": "The Top and Back views show the cord leaving the head of the gutter near cover level, which is plausible for a marker fixed to the spine."
+    },
+    {
+      "id": "J06",
+      "pair": "bookmark_cord tail end <-> page edge, cover and ground",
+      "intent": "drape",
+      "status": "PASS",
+      "note": "The cord drops over the page edge and the cover and ends in a knotted tail lying on the floor at z=0.0003."
+    },
+    {
+      "id": "J07",
+      "pair": "perimeter stitching <-> cover",
+      "intent": "seat",
+      "status": "PASS",
+      "note": "The thread sits in the leather between dark needle holes and follows the rounded corner in Macro 4."
+    },
+    {
+      "id": "J08",
+      "pair": "pen <-> pages_right",
+      "intent": "rest contact",
+      "status": "PASS",
+      "note": "Both sections show the pen resting on the page, and Macro 2 shows a contact shadow with no gap."
+    },
+    {
+      "id": "J09",
+      "pair": "pen_nib and pen_feed <-> grip section",
+      "intent": "socket",
+      "status": "PASS",
+      "note": "The nib leaves the grip through the flared lip in Macro 1, with no gap around it."
+    },
+    {
+      "id": "J10",
+      "pair": "pen_clip <-> cap and pen_finial",
+      "intent": "clip root",
+      "status": "PASS",
+      "note": "The clip runs up the cap and meets the finial in the hero and Top views."
+    }
+  ],
+  "structural_review": {
+    "fastening": "PASS - The gutter thread now shows as a sewn binding, the page blocks sit 0.2 mm into the cover, and the nib sits inside the grip.",
+    "load_path": "PASS - The pen rests on the page, the page blocks rest on the cover and the cover lies flat on the ground.",
+    "stability": "PASS - The 310 x 214 mm cover is the base and the stability margin is 107 mm.",
+    "material_grain_direction": "N/A - There is no structural wood."
+  },
+  "severity_counts": {
+    "S0": 0,
+    "S1": 0,
+    "S2": 0,
+    "S3": 5
+  },
+  "findings": [
+    {
+      "id": "F01",
+      "severity": "S3",
+      "location": "Ruled lines on the pages (04 Macro 1, 2 and 3)",
+      "observed": "The faint ruled lines change direction in small corners where the page bends, because the curve is made of few segments. The page shading itself is smooth.",
+      "impact": "Noticeable only at very close range, where the lines look slightly bent instead of flowing with the page.",
+      "fix_instruction": "Fade the lines out before the first bend, or move a few triangles from the cord to the page curve near the gutter."
+    },
+    {
+      "id": "F02",
+      "severity": "S3",
+      "location": "loose_leaf on the left page (02 Left and Back, metrics.json)",
+      "observed": "The lifted leaf now starts about 88 mm from the gutter and merges into the page there; in round 1 it ran all the way to the gutter. No seam is visible in the supplied views, but no macro shows the join. From the left, the gap under the leaf is a near-black slot along the whole fore-edge.",
+      "impact": "It reads as a naturally lifted leaf from normal angles. The join is unconfirmed at close range, and the slot looks darker than a gap between cream pages should.",
+      "fix_instruction": "Supply a macro of the join with ruled lines crossing it, and lighten the baked AO on the underside of the leaf and on the page below it."
+    },
+    {
+      "id": "F03",
+      "severity": "S3",
+      "location": "Pen barrel ring, grip lip and cap lip, and the rounded cover corner (04 Macro 1, 2 and 4)",
+      "observed": "The curves are much smoother than in round 1, but slight corners can still be found on these outlines.",
+      "impact": "Visible only at macro distance on small parts.",
+      "fix_instruction": "If triangles can be freed, add segments to the grip lip and cap lip first."
+    },
+    {
+      "id": "F04",
+      "severity": "S3",
+      "location": "Page block corner over the stitching (04 Macro 4)",
+      "observed": "The square page corner reaches the stitch row where the cover corner is rounded, and its tip touches one stitch.",
+      "impact": "The corner looks slightly crowded. It does not read as a structural fault.",
+      "fix_instruction": "Move the stitch line about 1 mm outward at the corners, or trim the page block by about 1 mm."
+    },
+    {
+      "id": "F05",
+      "severity": "S3",
+      "location": "LOD1 (06 centre panel, metrics.json)",
+      "observed": "LOD1 keeps 1650 of 1994 triangles, a reduction of about 17 percent. It now matches LOD0, including the nib, gold rings and stitches, and the triangle count is unchanged after re-import.",
+      "impact": "Nothing is broken, but LOD1 saves little at distance.",
+      "fix_instruction": "Aim for about 1000 to 1200 triangles by simplifying the cord, the gutter thread and the pen barrel, while keeping the nib, rings and page curve."
+    }
+  ],
+  "summary": "All seven S1 and S2 findings from round 1 are resolved: LOD1 is clean, the gutter thread lies visibly on the fold, and the stitches, page edges, pen, cord and cover hold up at close range. No S0, S1 or S2 defect was found in the six evidence images, and the five remaining items are optional polish."
+}

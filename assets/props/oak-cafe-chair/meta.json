@@ -1,0 +1,60 @@
+{
+  "id": "oak-cafe-chair",
+  "name_ja": "オーク材カフェチェア",
+  "name_en": "Oak Cafe Chair",
+  "category": "furniture",
+  "budget_tier": "furniture",
+  "tags": [
+    "椅子",
+    "チェア",
+    "カフェ",
+    "ビストロ",
+    "オーク",
+    "木製",
+    "家具",
+    "ダイニング",
+    "喫茶店",
+    "chair",
+    "cafe",
+    "bistro",
+    "oak",
+    "wood",
+    "furniture",
+    "dining",
+    "seat"
+  ],
+  "description_ja": "座ぐりを施した無垢オークの座面に、曲げ木の笠木と3本の背棒を組んだカフェチェア。座面は後脚を欠き込んで幕板に載せ、幕板とH型の貫はほぞで脚に差し込み、座裏の四隅を真鍮の隅金具で補強しています。",
+  "description_en": "Cafe chair with a saddle-dished solid oak seat, a steam-bent oak crest rail and three back spindles. The seat is notched around the back posts and rests on all four aprons. Aprons and the H-stretcher are tenoned into the legs, with brass corner braces under the seat.",
+  "license": "CC0-1.0",
+  "triangles": 7706,
+  "lod1_triangles": 3992,
+  "collider_triangles": 72,
+  "dimensions_m": [
+    0.46138,
+    0.48855,
+    0.82
+  ],
+  "texture_resolution": 2048,
+  "has_lod1": true,
+  "has_glass": false,
+  "has_emission": false,
+  "formats": [
+    "fbx",
+    "glb",
+    "collider",
+    "lod1",
+    "unitypackage"
+  ],
+  "pbr_maps": [
+    "albedo",
+    "ao",
+    "metallic",
+    "metallic_smoothness",
+    "normal",
+    "roughness"
+  ],
+  "script_path": "scripts/props/furniture/oak-cafe-chair.py",
+  "hard_gate_pass": true,
+  "unity_verified": true,
+  "unity_version": "2022.3.22f1"
+}

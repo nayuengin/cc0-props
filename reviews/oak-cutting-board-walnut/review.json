@@ -1,0 +1,157 @@
+{
+  "prop_id": "oak-cutting-board-walnut",
+  "round": 1,
+  "reviewed_at": "2026-12-25T00:00:00Z",
+  "reviewer_model": "claude-opus-5-6 (effort:max, independent)",
+  "verdict": "PASS",
+  "blind_identification": "A thick dark walnut cutting board with a juice groove and a finger recess in the side, carrying a kitchen knife with a light riveted wooden handle. Object and purpose were obvious without metadata.",
+  "evidence_inspected": [
+    "01_hero_blind.png",
+    "02_multiview_sheet.png",
+    "03_clay_wire_sheet.png",
+    "04_closeup_joints.png",
+    "05_cross_section.png",
+    "06_export_reimport_compare.png",
+    "metrics.json"
+  ],
+  "parts_checked": [
+    {
+      "id": "P01",
+      "name": "Board",
+      "status": "PASS"
+    },
+    {
+      "id": "P02",
+      "name": "Board: juice groove",
+      "status": "PASS"
+    },
+    {
+      "id": "P03",
+      "name": "Board: finger recesses on both short sides",
+      "status": "PASS"
+    },
+    {
+      "id": "P04",
+      "name": "Foot_1 to Foot_4",
+      "status": "PASS"
+    },
+    {
+      "id": "P05",
+      "name": "BladeAndTang",
+      "status": "PASS"
+    },
+    {
+      "id": "P06",
+      "name": "Bolster",
+      "status": "PASS"
+    },
+    {
+      "id": "P07",
+      "name": "Handle",
+      "status": "PASS"
+    },
+    {
+      "id": "P08",
+      "name": "Rivet_1 to Rivet_3",
+      "status": "PASS"
+    }
+  ],
+  "joints_checked": [
+    {
+      "id": "J01",
+      "pair": "Feet <-> Ground",
+      "intent": "grounding",
+      "status": "PASS",
+      "note": "All four feet reach z=0.0. The board underside stands 3 mm clear, which matches the soft shadow under its edge in Macro 3."
+    },
+    {
+      "id": "J02",
+      "pair": "Feet <-> Board",
+      "intent": "embedded",
+      "status": "PASS",
+      "note": "Each foot is set 3 mm into the underside (z 0.003-0.006)."
+    },
+    {
+      "id": "J03",
+      "pair": "Blade tip <-> Board top",
+      "intent": "resting contact",
+      "status": "PASS",
+      "note": "Lowest blade point is z 0.0378 against a board top of 0.038, and the shadow closes at the tip in Macro 4."
+    },
+    {
+      "id": "J04",
+      "pair": "Handle, Bolster and rivet heads <-> Board top",
+      "intent": "resting contact",
+      "status": "PASS",
+      "note": "Handle, bolster and two rivet heads bottom out at z 0.0377-0.0380. The butt lifts a few millimetres, which suits the curved handle, so the knife is supported at both ends."
+    },
+    {
+      "id": "J05",
+      "pair": "Tang <-> Handle",
+      "intent": "full tang",
+      "status": "PASS",
+      "note": "The tang runs the full handle length (x to 0.1432) and shows as a dark line along the handle edge in Macro 1."
+    },
+    {
+      "id": "J06",
+      "pair": "Bolster <-> Blade and Handle",
+      "intent": "embedded",
+      "status": "PASS",
+      "note": "The bolster closes against both the blade and the handle with no visible gap in Macro 1."
+    },
+    {
+      "id": "J07",
+      "pair": "Rivets <-> Handle and Tang",
+      "intent": "fastener",
+      "status": "PASS",
+      "note": "The three rivets span the full handle thickness, with heads slightly proud of the surface."
+    }
+  ],
+  "structural_review": {
+    "fastening": "PASS - Full tang with three through-rivets, and feet set 3 mm into the board.",
+    "load_path": "PASS - Knife rests on the board, and the solid board stands on four feet. The groove and finger recesses do not meet in section.",
+    "stability": "PASS - Grounded at z=0 with a 103.1 mm stability margin.",
+    "material_grain_direction": "PASS - Long grain follows the board length, growth-ring arcs appear on the short ends, and the recess shows end grain on its back wall and long grain on its floor."
+  },
+  "severity_counts": {
+    "S0": 0,
+    "S1": 0,
+    "S2": 0,
+    "S3": 4
+  },
+  "findings": [
+    {
+      "id": "F01",
+      "severity": "S3",
+      "location": "Juice groove, long sides: 02 Top and 04 Macro 2",
+      "observed": "Where the groove runs parallel to the grain it fades to a faint line, while the short-side runs read clearly. The handle_tang_rivet section shows real notches on both long sides.",
+      "impact": "From above, the groove can look as if it runs only along the short sides.",
+      "fix_instruction": "Darken the groove floor slightly or tighten its edge radius so the long runs catch a highlight."
+    },
+    {
+      "id": "F02",
+      "severity": "S3",
+      "location": "Bolster, 04 Macro 1",
+      "observed": "The front of the bolster narrows to an arrowhead-like point on the blade face.",
+      "impact": "It reads as a simplified wedge rather than a forged bolster.",
+      "fix_instruction": "End the bolster in a straight or gently curved front edge with a 1-2 mm radius."
+    },
+    {
+      "id": "F03",
+      "severity": "S3",
+      "location": "Blade spine near the tip and handle butt, 04 Macros 3 and 4",
+      "observed": "Both curves show slight straight segments at macro distance.",
+      "impact": "Not noticeable in the hero or multiview images.",
+      "fix_instruction": "Add 3-4 points along the spine curve and one ring at the butt, funded by the rivets (276 tris for three)."
+    },
+    {
+      "id": "F04",
+      "severity": "S3",
+      "location": "prop_id and meta.json",
+      "observed": "The ID starts with 'oak', but the asset and its listing are walnut and maple with no oak.",
+      "impact": "It could mislead anyone browsing or searching by ID.",
+      "fix_instruction": "Rename the ID if IDs can still change; otherwise leave it, since the listing text is correct."
+    }
+  ],
+  "summary": "PASS with no S0, S1 or S2: the groove, finger recesses, feet, full tang and rivets are real geometry, the knife rests in contact with the board, and FBX, LOD1 and GLB match. Four optional S3 items cover groove contrast, bolster shape, minor curve segments and the 'oak' ID."
+}

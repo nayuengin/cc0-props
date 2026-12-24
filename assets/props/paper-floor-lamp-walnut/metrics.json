@@ -1,0 +1,1799 @@
+{
+  "prop_id": "paper-floor-lamp-walnut",
+  "budget_tier": "medium",
+  "budget_range_tris": [
+    400,
+    5000
+  ],
+  "triangles": 4966,
+  "polygons": 2885,
+  "vertices": 2639,
+  "invalid_vertices": 0,
+  "degenerate_faces": 0,
+  "zero_length_edges": 0,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "loose_vertices": 0,
+  "missing_material_faces": 0,
+  "uv_layers_min": 2,
+  "bbox_min_m": [
+    -0.14,
+    -0.1815,
+    0.0
+  ],
+  "bbox_max_m": [
+    0.14,
+    0.1815,
+    1.18
+  ],
+  "dimensions_m": [
+    0.28,
+    0.363,
+    1.18
+  ],
+  "center_of_mass_m": [
+    -0.00011,
+    -0.03957,
+    0.55725
+  ],
+  "stability_margin_m": 0.13681,
+  "wall_mounted": false,
+  "grounded_ok": true,
+  "centered_ok": true,
+  "stable_ok": true,
+  "within_budget": true,
+  "hard_gate_pass": true,
+  "hard_gate_errors": [],
+  "parts": [
+    {
+      "name": "Plinth",
+      "triangles": 394,
+      "vertices": 197,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_paper-floor-lamp-walnut"
+      ],
+      "bbox_min_m": [
+        -0.14,
+        -0.1815,
+        0.007
+      ],
+      "bbox_max_m": [
+        0.14,
+        0.0985,
+        0.048
+      ]
+    },
+    {
+      "name": "Pad_0",
+      "triangles": 56,
+      "vertices": 30,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_paper-floor-lamp-walnut"
+      ],
+      "bbox_min_m": [
+        -0.1255,
+        -0.1663,
+        0.0
+      ],
+      "bbox_max_m": [
+        -0.0985,
+        -0.1407,
+        0.01
+      ]
+    },
+    {
+      "name": "Pad_1",
+      "triangles": 56,
+      "vertices": 30,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_paper-floor-lamp-walnut"
+      ],
+      "bbox_min_m": [
+        0.0985,
+        -0.1663,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.1255,
+        -0.1407,
+        0.01
+      ]
+    },
+    {
+      "name": "Pad_2",
+      "triangles": 56,
+      "vertices": 30,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_paper-floor-lamp-walnut"
+      ],
+      "bbox_min_m": [
+        0.0985,
+        0.0577,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.1255,
+        0.0833,
+        0.01
+      ]
+    },
+    {
+      "name": "Pad_3",
+      "triangles": 56,
+      "vertices": 30,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_paper-floor-lamp-walnut"
+      ],
+      "bbox_min_m": [
+        -0.1255,
+        0.0577,
+        0.0
+      ],
+      "bbox_max_m": [
+        -0.0985,
+        0.0833,
+        0.01
+      ]
+    },
+    {
+      "name": "Stile_0",
+      "triangles": 120,
+      "vertices": 64,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_paper-floor-lamp-walnut"
+      ],
+      "bbox_min_m": [
+        -0.12,
+        -0.1615,
+        0.0355
+      ],
+      "bbox_max_m": [
+        -0.104,
+        -0.1455,
+        1.18
+      ]
+    },
+    {
+      "name": "Stile_1",
+      "triangles": 120,
+      "vertices": 64,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_paper-floor-lamp-walnut"
+      ],
+      "bbox_min_m": [
+        0.104,
+        -0.1615,
+        0.0355
+      ],
+      "bbox_max_m": [
+        0.12,
+        -0.1455,
+        1.18
+      ]
+    },
+    {
+      "name": "Stile_2",
+      "triangles": 120,
+      "vertices": 64,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_paper-floor-lamp-walnut"
+      ],
+      "bbox_min_m": [
+        0.104,
+        0.0625,
+        0.0355
+      ],
+      "bbox_max_m": [
+        0.12,
+        0.0785,
+        1.18
+      ]
+    },
+    {
+      "name": "Stile_3",
+      "triangles": 120,
+      "vertices": 64,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_paper-floor-lamp-walnut"
+      ],
+      "bbox_min_m": [
+        -0.12,
+        0.0625,
+        0.0355
+      ],
+      "bbox_max_m": [
+        -0.104,
+        0.0785,
+        1.18
+      ]
+    },
+    {
+      "name": "SideRail_0_-1",
+      "triangles": 44,
+      "vertices": 24,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_paper-floor-lamp-walnut"
+      ],
+      "bbox_min_m": [
+        -0.122,
+        -0.1755,
+        0.092
+      ],
+      "bbox_max_m": [
+        -0.102,
+        0.0925,
+        0.114
+      ]
+    },
+    {
+      "name": "FaceRail_0_-1",
+      "triangles": 44,
+      "vertices": 24,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_paper-floor-lamp-walnut"
+      ],
+      "bbox_min_m": [
+        -0.134,
+        -0.1635,
+        0.1
+      ],
+      "bbox_max_m": [
+        0.134,
+        -0.1435,
+        0.122
+      ]
+    },
+    {
+      "name": "SideRail_0_1",
+      "triangles": 44,
+      "vertices": 24,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_paper-floor-lamp-walnut"
+      ],
+      "bbox_min_m": [
+        0.102,
+        -0.1755,
+        0.092
+      ],
+      "bbox_max_m": [
+        0.122,
+        0.0925,
+        0.114
+      ]
+    },
+    {
+      "name": "FaceRail_0_1",
+      "triangles": 44,
+      "vertices": 24,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_paper-floor-lamp-walnut"
+      ],
+      "bbox_min_m": [
+        -0.134,
+        0.0605,
+        0.1
+      ],
+      "bbox_max_m": [
+        0.134,
+        0.0805,
+        0.122
+      ]
+    },
+    {
+      "name": "SideRail_1_-1",
+      "triangles": 44,
+      "vertices": 24,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_paper-floor-lamp-walnut"
+      ],
+      "bbox_min_m": [
+        -0.122,
+        -0.1755,
+        1.138
+      ],
+      "bbox_max_m": [
+        -0.102,
+        0.0925,
+        1.16
+      ]
+    },
+    {
+      "name": "FaceRail_1_-1",
+      "triangles": 44,
+      "vertices": 24,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_paper-floor-lamp-walnut"
+      ],
+      "bbox_min_m": [
+        -0.134,
+        -0.1635,
+        1.146
+      ],
+      "bbox_max_m": [
+        0.134,
+        -0.1435,
+        1.168
+      ]
+    },
+    {
+      "name": "SideRail_1_1",
+      "triangles": 44,
+      "vertices": 24,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_paper-floor-lamp-walnut"
+      ],
+      "bbox_min_m": [
+        0.102,
+        -0.1755,
+        1.138
+      ],
+      "bbox_max_m": [
+        0.122,
+        0.0925,
+        1.16
+      ]
+    },
+    {
+      "name": "FaceRail_1_1",
+      "triangles": 44,
+      "vertices": 24,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_paper-floor-lamp-walnut"
+      ],
+      "bbox_min_m": [
+        -0.134,
+        0.0605,
+        1.146
+      ],
+      "bbox_max_m": [
+        0.134,
+        0.0805,
+        1.168
+      ]
+    },
+    {
+      "name": "Crossbar_0_0_0.315",
+      "triangles": 20,
+      "vertices": 12,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_paper-floor-lamp-walnut"
+      ],
+      "bbox_min_m": [
+        -0.108,
+        -0.159,
+        0.311
+      ],
+      "bbox_max_m": [
+        0.108,
+        -0.15,
+        0.319
+      ]
+    },
+    {
+      "name": "Crossbar_0_0_0.337",
+      "triangles": 20,
+      "vertices": 12,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_paper-floor-lamp-walnut"
+      ],
+      "bbox_min_m": [
+        -0.108,
+        -0.159,
+        0.333
+      ],
+      "bbox_max_m": [
+        0.108,
+        -0.15,
+        0.341
+      ]
+    },
+    {
+      "name": "Crossbar_0_1_0.519",
+      "triangles": 20,
+      "vertices": 12,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_paper-floor-lamp-walnut"
+      ],
+      "bbox_min_m": [
+        -0.108,
+        -0.159,
+        0.515
+      ],
+      "bbox_max_m": [
+        0.108,
+        -0.15,
+        0.523
+      ]
+    },
+    {
+      "name": "Crossbar_0_1_0.541",
+      "triangles": 20,
+      "vertices": 12,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_paper-floor-lamp-walnut"
+      ],
+      "bbox_min_m": [
+        -0.108,
+        -0.159,
+        0.537
+      ],
+      "bbox_max_m": [
+        0.108,
+        -0.15,
+        0.545
+      ]
+    },
+    {
+      "name": "Crossbar_0_2_0.723",
+      "triangles": 20,
+      "vertices": 12,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_paper-floor-lamp-walnut"
+      ],
+      "bbox_min_m": [
+        -0.108,
+        -0.159,
+        0.719
+      ],
+      "bbox_max_m": [
+        0.108,
+        -0.15,
+        0.727
+      ]
+    },
+    {
+      "name": "Crossbar_0_2_0.745",
+      "triangles": 20,
+      "vertices": 12,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_paper-floor-lamp-walnut"
+      ],
+      "bbox_min_m": [
+        -0.108,
+        -0.159,
+        0.741
+      ],
+      "bbox_max_m": [
+        0.108,
+        -0.15,
+        0.749
+      ]
+    },
+    {
+      "name": "Crossbar_0_3_0.927",
+      "triangles": 20,
+      "vertices": 12,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_paper-floor-lamp-walnut"
+      ],
+      "bbox_min_m": [
+        -0.108,
+        -0.159,
+        0.923
+      ],
+      "bbox_max_m": [
+        0.108,
+        -0.15,
+        0.931
+      ]
+    },
+    {
+      "name": "Crossbar_0_3_0.949",
+      "triangles": 20,
+      "vertices": 12,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_paper-floor-lamp-walnut"
+      ],
+      "bbox_min_m": [
+        -0.108,
+        -0.159,
+        0.945
+      ],
+      "bbox_max_m": [
+        0.108,
+        -0.15,
+        0.953
+      ]
+    },
+    {
+      "name": "Upright_0_-0.036",
+      "triangles": 20,
+      "vertices": 12,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_paper-floor-lamp-walnut"
+      ],
+      "bbox_min_m": [
+        -0.0385,
+        -0.1575,
+        0.116
+      ],
+      "bbox_max_m": [
+        -0.0335,
+        -0.152,
+        1.152
+      ]
+    },
+    {
+      "name": "Upright_0_0.036",
+      "triangles": 20,
+      "vertices": 12,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_paper-floor-lamp-walnut"
+      ],
+      "bbox_min_m": [
+        0.0335,
+        -0.1575,
+        0.116
+      ],
+      "bbox_max_m": [
+        0.0385,
+        -0.152,
+        1.152
+      ]
+    },
+    {
+      "name": "Crossbar_1_0_0.315",
+      "triangles": 20,
+      "vertices": 12,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_paper-floor-lamp-walnut"
+      ],
+      "bbox_min_m": [
+        0.1085,
+        -0.1495,
+        0.311
+      ],
+      "bbox_max_m": [
+        0.1175,
+        0.0665,
+        0.319
+      ]
+    },
+    {
+      "name": "Crossbar_1_0_0.337",
+      "triangles": 20,
+      "vertices": 12,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_paper-floor-lamp-walnut"
+      ],
+      "bbox_min_m": [
+        0.1085,
+        -0.1495,
+        0.333
+      ],
+      "bbox_max_m": [
+        0.1175,
+        0.0665,
+        0.341
+      ]
+    },
+    {
+      "name": "Crossbar_1_1_0.519",
+      "triangles": 20,
+      "vertices": 12,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_paper-floor-lamp-walnut"
+      ],
+      "bbox_min_m": [
+        0.1085,
+        -0.1495,
+        0.515
+      ],
+      "bbox_max_m": [
+        0.1175,
+        0.0665,
+        0.523
+      ]
+    },
+    {
+      "name": "Crossbar_1_1_0.541",
+      "triangles": 20,
+      "vertices": 12,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_paper-floor-lamp-walnut"
+      ],
+      "bbox_min_m": [
+        0.1085,
+        -0.1495,
+        0.537
+      ],
+      "bbox_max_m": [
+        0.1175,
+        0.0665,
+        0.545
+      ]
+    },
+    {
+      "name": "Crossbar_1_2_0.723",
+      "triangles": 20,
+      "vertices": 12,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_paper-floor-lamp-walnut"
+      ],
+      "bbox_min_m": [
+        0.1085,
+        -0.1495,
+        0.719
+      ],
+      "bbox_max_m": [
+        0.1175,
+        0.0665,
+        0.727
+      ]
+    },
+    {
+      "name": "Crossbar_1_2_0.745",
+      "triangles": 20,
+      "vertices": 12,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_paper-floor-lamp-walnut"
+      ],
+      "bbox_min_m": [
+        0.1085,
+        -0.1495,
+        0.741
+      ],
+      "bbox_max_m": [
+        0.1175,
+        0.0665,
+        0.749
+      ]
+    },
+    {
+      "name": "Crossbar_1_3_0.927",
+      "triangles": 20,
+      "vertices": 12,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_paper-floor-lamp-walnut"
+      ],
+      "bbox_min_m": [
+        0.1085,
+        -0.1495,
+        0.923
+      ],
+      "bbox_max_m": [
+        0.1175,
+        0.0665,
+        0.931
+      ]
+    },
+    {
+      "name": "Crossbar_1_3_0.949",
+      "triangles": 20,
+      "vertices": 12,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_paper-floor-lamp-walnut"
+      ],
+      "bbox_min_m": [
+        0.1085,
+        -0.1495,
+        0.945
+      ],
+      "bbox_max_m": [
+        0.1175,
+        0.0665,
+        0.953
+      ]
+    },
+    {
+      "name": "Upright_1_-0.036",
+      "triangles": 20,
+      "vertices": 12,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_paper-floor-lamp-walnut"
+      ],
+      "bbox_min_m": [
+        0.1105,
+        -0.08,
+        0.108
+      ],
+      "bbox_max_m": [
+        0.116,
+        -0.075,
+        1.144
+      ]
+    },
+    {
+      "name": "Upright_1_0.036",
+      "triangles": 20,
+      "vertices": 12,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_paper-floor-lamp-walnut"
+      ],
+      "bbox_min_m": [
+        0.1105,
+        -0.008,
+        0.108
+      ],
+      "bbox_max_m": [
+        0.116,
+        -0.003,
+        1.144
+      ]
+    },
+    {
+      "name": "Crossbar_2_0_0.315",
+      "triangles": 20,
+      "vertices": 12,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_paper-floor-lamp-walnut"
+      ],
+      "bbox_min_m": [
+        -0.108,
+        0.067,
+        0.311
+      ],
+      "bbox_max_m": [
+        0.108,
+        0.076,
+        0.319
+      ]
+    },
+    {
+      "name": "Crossbar_2_0_0.337",
+      "triangles": 20,
+      "vertices": 12,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_paper-floor-lamp-walnut"
+      ],
+      "bbox_min_m": [
+        -0.108,
+        0.067,
+        0.333
+      ],
+      "bbox_max_m": [
+        0.108,
+        0.076,
+        0.341
+      ]
+    },
+    {
+      "name": "Crossbar_2_1_0.519",
+      "triangles": 20,
+      "vertices": 12,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_paper-floor-lamp-walnut"
+      ],
+      "bbox_min_m": [
+        -0.108,
+        0.067,
+        0.515
+      ],
+      "bbox_max_m": [
+        0.108,
+        0.076,
+        0.523
+      ]
+    },
+    {
+      "name": "Crossbar_2_1_0.541",
+      "triangles": 20,
+      "vertices": 12,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_paper-floor-lamp-walnut"
+      ],
+      "bbox_min_m": [
+        -0.108,
+        0.067,
+        0.537
+      ],
+      "bbox_max_m": [
+        0.108,
+        0.076,
+        0.545
+      ]
+    },
+    {
+      "name": "Crossbar_2_2_0.723",
+      "triangles": 20,
+      "vertices": 12,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_paper-floor-lamp-walnut"
+      ],
+      "bbox_min_m": [
+        -0.108,
+        0.067,
+        0.719
+      ],
+      "bbox_max_m": [
+        0.108,
+        0.076,
+        0.727
+      ]
+    },
+    {
+      "name": "Crossbar_2_2_0.745",
+      "triangles": 20,
+      "vertices": 12,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_paper-floor-lamp-walnut"
+      ],
+      "bbox_min_m": [
+        -0.108,
+        0.067,
+        0.741
+      ],
+      "bbox_max_m": [
+        0.108,
+        0.076,
+        0.749
+      ]
+    },
+    {
+      "name": "Crossbar_2_3_0.927",
+      "triangles": 20,
+      "vertices": 12,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_paper-floor-lamp-walnut"
+      ],
+      "bbox_min_m": [
+        -0.108,
+        0.067,
+        0.923
+      ],
+      "bbox_max_m": [
+        0.108,
+        0.076,
+        0.931
+      ]
+    },
+    {
+      "name": "Crossbar_2_3_0.949",
+      "triangles": 20,
+      "vertices": 12,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_paper-floor-lamp-walnut"
+      ],
+      "bbox_min_m": [
+        -0.108,
+        0.067,
+        0.945
+      ],
+      "bbox_max_m": [
+        0.108,
+        0.076,
+        0.953
+      ]
+    },
+    {
+      "name": "Upright_2_-0.036",
+      "triangles": 20,
+      "vertices": 12,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_paper-floor-lamp-walnut"
+      ],
+      "bbox_min_m": [
+        0.0335,
+        0.069,
+        0.116
+      ],
+      "bbox_max_m": [
+        0.0385,
+        0.0745,
+        1.152
+      ]
+    },
+    {
+      "name": "Upright_2_0.036",
+      "triangles": 20,
+      "vertices": 12,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_paper-floor-lamp-walnut"
+      ],
+      "bbox_min_m": [
+        -0.0385,
+        0.069,
+        0.116
+      ],
+      "bbox_max_m": [
+        -0.0335,
+        0.0745,
+        1.152
+      ]
+    },
+    {
+      "name": "Crossbar_3_0_0.315",
+      "triangles": 20,
+      "vertices": 12,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_paper-floor-lamp-walnut"
+      ],
+      "bbox_min_m": [
+        -0.1175,
+        -0.1495,
+        0.311
+      ],
+      "bbox_max_m": [
+        -0.1085,
+        0.0665,
+        0.319
+      ]
+    },
+    {
+      "name": "Crossbar_3_0_0.337",
+      "triangles": 20,
+      "vertices": 12,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_paper-floor-lamp-walnut"
+      ],
+      "bbox_min_m": [
+        -0.1175,
+        -0.1495,
+        0.333
+      ],
+      "bbox_max_m": [
+        -0.1085,
+        0.0665,
+        0.341
+      ]
+    },
+    {
+      "name": "Crossbar_3_1_0.519",
+      "triangles": 20,
+      "vertices": 12,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_paper-floor-lamp-walnut"
+      ],
+      "bbox_min_m": [
+        -0.1175,
+        -0.1495,
+        0.515
+      ],
+      "bbox_max_m": [
+        -0.1085,
+        0.0665,
+        0.523
+      ]
+    },
+    {
+      "name": "Crossbar_3_1_0.541",
+      "triangles": 20,
+      "vertices": 12,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_paper-floor-lamp-walnut"
+      ],
+      "bbox_min_m": [
+        -0.1175,
+        -0.1495,
+        0.537
+      ],
+      "bbox_max_m": [
+        -0.1085,
+        0.0665,
+        0.545
+      ]
+    },
+    {
+      "name": "Crossbar_3_2_0.723",
+      "triangles": 20,
+      "vertices": 12,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_paper-floor-lamp-walnut"
+      ],
+      "bbox_min_m": [
+        -0.1175,
+        -0.1495,
+        0.719
+      ],
+      "bbox_max_m": [
+        -0.1085,
+        0.0665,
+        0.727
+      ]
+    },
+    {
+      "name": "Crossbar_3_2_0.745",
+      "triangles": 20,
+      "vertices": 12,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_paper-floor-lamp-walnut"
+      ],
+      "bbox_min_m": [
+        -0.1175,
+        -0.1495,
+        0.741
+      ],
+      "bbox_max_m": [
+        -0.1085,
+        0.0665,
+        0.749
+      ]
+    },
+    {
+      "name": "Crossbar_3_3_0.927",
+      "triangles": 20,
+      "vertices": 12,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_paper-floor-lamp-walnut"
+      ],
+      "bbox_min_m": [
+        -0.1175,
+        -0.1495,
+        0.923
+      ],
+      "bbox_max_m": [
+        -0.1085,
+        0.0665,
+        0.931
+      ]
+    },
+    {
+      "name": "Crossbar_3_3_0.949",
+      "triangles": 20,
+      "vertices": 12,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_paper-floor-lamp-walnut"
+      ],
+      "bbox_min_m": [
+        -0.1175,
+        -0.1495,
+        0.945
+      ],
+      "bbox_max_m": [
+        -0.1085,
+        0.0665,
+        0.953
+      ]
+    },
+    {
+      "name": "Upright_3_-0.036",
+      "triangles": 20,
+      "vertices": 12,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_paper-floor-lamp-walnut"
+      ],
+      "bbox_min_m": [
+        -0.116,
+        -0.008,
+        0.108
+      ],
+      "bbox_max_m": [
+        -0.1105,
+        -0.003,
+        1.144
+      ]
+    },
+    {
+      "name": "Upright_3_0.036",
+      "triangles": 20,
+      "vertices": 12,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_paper-floor-lamp-walnut"
+      ],
+      "bbox_min_m": [
+        -0.116,
+        -0.08,
+        0.108
+      ],
+      "bbox_max_m": [
+        -0.1105,
+        -0.075,
+        1.144
+      ]
+    },
+    {
+      "name": "WashiShade",
+      "triangles": 512,
+      "vertices": 256,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_paper-floor-lamp-walnut"
+      ],
+      "bbox_min_m": [
+        -0.095,
+        -0.1365,
+        0.1085
+      ],
+      "bbox_max_m": [
+        0.095,
+        0.0535,
+        1.152
+      ]
+    },
+    {
+      "name": "Carrier_X",
+      "triangles": 20,
+      "vertices": 12,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_paper-floor-lamp-walnut"
+      ],
+      "bbox_min_m": [
+        -0.106,
+        -0.0515,
+        0.099
+      ],
+      "bbox_max_m": [
+        0.106,
+        -0.0315,
+        0.109
+      ]
+    },
+    {
+      "name": "Carrier_Y",
+      "triangles": 20,
+      "vertices": 12,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_paper-floor-lamp-walnut"
+      ],
+      "bbox_min_m": [
+        -0.01,
+        -0.1475,
+        0.101
+      ],
+      "bbox_max_m": [
+        0.01,
+        0.0645,
+        0.111
+      ]
+    },
+    {
+      "name": "ShadePin_0",
+      "triangles": 20,
+      "vertices": 12,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_paper-floor-lamp-walnut"
+      ],
+      "bbox_min_m": [
+        -0.002,
+        -0.1485,
+        1.1473
+      ],
+      "bbox_max_m": [
+        0.002,
+        -0.133,
+        1.1507
+      ]
+    },
+    {
+      "name": "ShadePin_1",
+      "triangles": 20,
+      "vertices": 12,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_paper-floor-lamp-walnut"
+      ],
+      "bbox_min_m": [
+        0.0915,
+        -0.0435,
+        1.1473
+      ],
+      "bbox_max_m": [
+        0.107,
+        -0.0395,
+        1.1507
+      ]
+    },
+    {
+      "name": "ShadePin_2",
+      "triangles": 20,
+      "vertices": 12,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_paper-floor-lamp-walnut"
+      ],
+      "bbox_min_m": [
+        -0.002,
+        0.05,
+        1.1473
+      ],
+      "bbox_max_m": [
+        0.002,
+        0.0655,
+        1.1507
+      ]
+    },
+    {
+      "name": "ShadePin_3",
+      "triangles": 20,
+      "vertices": 12,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_paper-floor-lamp-walnut"
+      ],
+      "bbox_min_m": [
+        -0.107,
+        -0.0435,
+        1.1473
+      ],
+      "bbox_max_m": [
+        -0.0915,
+        -0.0395,
+        1.1507
+      ]
+    },
+    {
+      "name": "Post",
+      "triangles": 80,
+      "vertices": 40,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_paper-floor-lamp-walnut"
+      ],
+      "bbox_min_m": [
+        -0.0075,
+        -0.0486,
+        0.03
+      ],
+      "bbox_max_m": [
+        0.0075,
+        -0.0344,
+        0.664
+      ]
+    },
+    {
+      "name": "PostFlange",
+      "triangles": 160,
+      "vertices": 80,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_paper-floor-lamp-walnut"
+      ],
+      "bbox_min_m": [
+        -0.024,
+        -0.0655,
+        0.0472
+      ],
+      "bbox_max_m": [
+        0.024,
+        -0.0175,
+        0.06
+      ]
+    },
+    {
+      "name": "Socket",
+      "triangles": 280,
+      "vertices": 140,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_paper-floor-lamp-walnut"
+      ],
+      "bbox_min_m": [
+        -0.0208,
+        -0.0618,
+        0.654
+      ],
+      "bbox_max_m": [
+        0.0208,
+        -0.0212,
+        0.718
+      ]
+    },
+    {
+      "name": "Bulb",
+      "triangles": 192,
+      "vertices": 98,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_paper-floor-lamp-walnut"
+      ],
+      "bbox_min_m": [
+        -0.03,
+        -0.0707,
+        0.6915
+      ],
+      "bbox_max_m": [
+        0.03,
+        -0.0123,
+        0.808
+      ]
+    },
+    {
+      "name": "Flex_Lamp",
+      "triangles": 444,
+      "vertices": 224,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_paper-floor-lamp-walnut"
+      ],
+      "bbox_min_m": [
+        -0.1396,
+        -0.0447,
+        0.0002
+      ],
+      "bbox_max_m": [
+        0.0032,
+        0.1656,
+        0.692
+      ]
+    },
+    {
+      "name": "Flex_Plug",
+      "triangles": 172,
+      "vertices": 88,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_paper-floor-lamp-walnut"
+      ],
+      "bbox_min_m": [
+        -0.03,
+        0.1593,
+        0.0001
+      ],
+      "bbox_max_m": [
+        0.096,
+        0.1709,
+        0.0132
+      ]
+    },
+    {
+      "name": "Grommet",
+      "triangles": 144,
+      "vertices": 72,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_paper-floor-lamp-walnut"
+      ],
+      "bbox_min_m": [
+        -0.0096,
+        0.0955,
+        0.0126
+      ],
+      "bbox_max_m": [
+        0.0096,
+        0.1009,
+        0.0318
+      ]
+    },
+    {
+      "name": "GrommetBoot",
+      "triangles": 44,
+      "vertices": 24,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_paper-floor-lamp-walnut"
+      ],
+      "bbox_min_m": [
+        -0.0047,
+        0.0895,
+        0.0175
+      ],
+      "bbox_max_m": [
+        0.0047,
+        0.1125,
+        0.0269
+      ]
+    },
+    {
+      "name": "SwitchBody",
+      "triangles": 156,
+      "vertices": 80,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_paper-floor-lamp-walnut"
+      ],
+      "bbox_min_m": [
+        -0.081,
+        0.1435,
+        0.0
+      ],
+      "bbox_max_m": [
+        -0.019,
+        0.1815,
+        0.0165
+      ]
+    },
+    {
+      "name": "SwitchButton",
+      "triangles": 124,
+      "vertices": 64,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_paper-floor-lamp-walnut"
+      ],
+      "bbox_min_m": [
+        -0.0612,
+        0.1513,
+        0.015
+      ],
+      "bbox_max_m": [
+        -0.0388,
+        0.1737,
+        0.021
+      ]
+    },
+    {
+      "name": "PlugBody",
+      "triangles": 116,
+      "vertices": 60,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_paper-floor-lamp-walnut"
+      ],
+      "bbox_min_m": [
+        0.09,
+        0.15,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.1195,
+        0.175,
+        0.02
+      ]
+    },
+    {
+      "name": "PlugBoot",
+      "triangles": 44,
+      "vertices": 24,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_paper-floor-lamp-walnut"
+      ],
+      "bbox_min_m": [
+        0.079,
+        0.1569,
+        0.0044
+      ],
+      "bbox_max_m": [
+        0.094,
+        0.1681,
+        0.0156
+      ]
+    },
+    {
+      "name": "SwitchBoot_-1",
+      "triangles": 44,
+      "vertices": 24,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_paper-floor-lamp-walnut"
+      ],
+      "bbox_min_m": [
+        -0.0915,
+        0.1567,
+        0.0017
+      ],
+      "bbox_max_m": [
+        -0.077,
+        0.1683,
+        0.0133
+      ]
+    },
+    {
+      "name": "PlugBlade_-1",
+      "triangles": 20,
+      "vertices": 12,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_paper-floor-lamp-walnut"
+      ],
+      "bbox_min_m": [
+        0.116,
+        0.1554,
+        0.0069
+      ],
+      "bbox_max_m": [
+        0.137,
+        0.1569,
+        0.0132
+      ]
+    },
+    {
+      "name": "SwitchBoot_1",
+      "triangles": 44,
+      "vertices": 24,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_paper-floor-lamp-walnut"
+      ],
+      "bbox_min_m": [
+        -0.023,
+        0.1567,
+        0.0017
+      ],
+      "bbox_max_m": [
+        -0.0085,
+        0.1683,
+        0.0133
+      ]
+    },
+    {
+      "name": "PlugBlade_1",
+      "triangles": 20,
+      "vertices": 12,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_paper-floor-lamp-walnut"
+      ],
+      "bbox_min_m": [
+        0.116,
+        0.1681,
+        0.0069
+      ],
+      "bbox_max_m": [
+        0.137,
+        0.1696,
+        0.0132
+      ]
+    }
+  ],
+  "built_at_utc": "2026-12-24T19:44:46.015057+00:00",
+  "blender_version": "4.5.13 LTS",
+  "texture_resolution": 2048,
+  "has_lod1": true,
+  "lod1_triangles": 3690,
+  "collider_triangles": 72,
+  "collider_mode": "convex",
+  "has_glass": false,
+  "has_emission": true,
+  "files": {
+    "fbx": {
+      "name": "paper-floor-lamp-walnut.fbx",
+      "bytes": 414604,
+      "sha256": "20c739172b178fc3ee4ea7aea8e25df43ba931fef46c6682cfce026cc697a402"
+    },
+    "glb": {
+      "name": "paper-floor-lamp-walnut.glb",
+      "bytes": 11757116,
+      "sha256": "691ff8731591f5d3cfbf3e5be36b9bd0ce78e34fcd276065d9f2c8d5bb66f3a7"
+    },
+    "collider": {
+      "name": "paper-floor-lamp-walnut_collider.fbx",
+      "bytes": 13772,
+      "sha256": "0e98adea1ca7766f80d1b355a098dd17bf255ed45edb153fc955b6a84fe6e681"
+    },
+    "lod1": {
+      "name": "paper-floor-lamp-walnut_lod1.fbx",
+      "bytes": 356428,
+      "sha256": "e3377a302b2cefd412d4dd8e2de9c6d1eb6d7c923beac0badfda4babc4735f87"
+    }
+  },
+  "textures": {
+    "albedo": {
+      "name": "albedo.png",
+      "bytes": 3321332
+    },
+    "roughness": {
+      "name": "roughness.png",
+      "bytes": 929756
+    },
+    "metallic": {
+      "name": "metallic.png",
+      "bytes": 15640
+    },
+    "normal": {
+      "name": "normal.png",
+      "bytes": 1881866
+    },
+    "ao": {
+      "name": "ao.png",
+      "bytes": 1934971
+    },
+    "emission": {
+      "name": "emission.png",
+      "bytes": 1895165
+    },
+    "metallic_smoothness": {
+      "name": "metallic_smoothness.png",
+      "bytes": 1342352
+    }
+  },
+  "reimport": {
+    "fbx": {
+      "ok": true,
+      "file": "paper-floor-lamp-walnut.fbx",
+      "file_bytes": 414604,
+      "mesh_objects": 1,
+      "vertices": 2639,
+      "triangles": 4966,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_paper-floor-lamp-walnut"
+      ],
+      "bbox_min_m": [
+        -0.14,
+        -0.1815,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.14,
+        0.1815,
+        1.18
+      ],
+      "dimensions_m": [
+        0.28,
+        0.363,
+        1.18
+      ]
+    },
+    "lod1": {
+      "ok": true,
+      "file": "paper-floor-lamp-walnut_lod1.fbx",
+      "file_bytes": 356428,
+      "mesh_objects": 1,
+      "vertices": 2001,
+      "triangles": 3690,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_paper-floor-lamp-walnut"
+      ],
+      "bbox_min_m": [
+        -0.14,
+        -0.1815,
+        -0.00018
+      ],
+      "bbox_max_m": [
+        0.14,
+        0.1815,
+        1.18
+      ],
+      "dimensions_m": [
+        0.28,
+        0.363,
+        1.18018
+      ]
+    },
+    "glb": {
+      "ok": true,
+      "file": "paper-floor-lamp-walnut.glb",
+      "file_bytes": 11757116,
+      "mesh_objects": 1,
+      "vertices": 6308,
+      "triangles": 4966,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_paper-floor-lamp-walnut"
+      ],
+      "bbox_min_m": [
+        -0.14,
+        -0.1815,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.14,
+        0.1815,
+        1.18
+      ],
+      "dimensions_m": [
+        0.28,
+        0.363,
+        1.18
+      ]
+    }
+  }
+}

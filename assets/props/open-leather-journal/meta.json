@@ -1,0 +1,58 @@
+{
+  "id": "open-leather-journal",
+  "name_ja": "開いた革装ノートと万年筆",
+  "name_en": "Open Leather Journal & Fountain Pen",
+  "category": "books-stationery",
+  "budget_tier": "small",
+  "tags": [
+    "ノート",
+    "手帳",
+    "革",
+    "万年筆",
+    "日記",
+    "書斎",
+    "文房具",
+    "しおり",
+    "journal",
+    "notebook",
+    "leather",
+    "fountain pen",
+    "diary",
+    "stationery",
+    "desk"
+  ],
+  "description_ja": "縁をステッチで仕上げたサドルレザーの革装ノートを開き、右ページに黒い樹脂と真鍮の万年筆を置いたセット。綴じ目へ沈み込むページの曲面、層になった小口、編みひものしおりまで造形している。",
+  "description_en": "An open journal in stitched saddle leather with a dark resin and brass fountain pen lying on the right page. Curved page stacks dip into the sewn gutter, the edges show layered leaves, and a braided cord marks the place.",
+  "license": "CC0-1.0",
+  "triangles": 1994,
+  "lod1_triangles": 1650,
+  "collider_triangles": 72,
+  "dimensions_m": [
+    0.31,
+    0.22588,
+    0.04204
+  ],
+  "texture_resolution": 2048,
+  "has_lod1": true,
+  "has_glass": false,
+  "has_emission": false,
+  "formats": [
+    "fbx",
+    "glb",
+    "collider",
+    "lod1",
+    "unitypackage"
+  ],
+  "pbr_maps": [
+    "albedo",
+    "ao",
+    "metallic",
+    "metallic_smoothness",
+    "normal",
+    "roughness"
+  ],
+  "script_path": "scripts/props/books-stationery/open-leather-journal.py",
+  "hard_gate_pass": true,
+  "unity_verified": true,
+  "unity_version": "2022.3.22f1"
+}
