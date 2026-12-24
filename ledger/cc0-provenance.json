@@ -1,0 +1,7 @@
+{
+  "$schema": "./cc0-provenance.schema.json",
+  "license": "CC0-1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "policy": "Every asset in this library is either 100% original procedural 3D geometry & procedural Cycles-baked PBR textures authored specifically for this CC0 Public Domain release, or derived strictly from verified CC0 1.0 sources documented below. No third-party copyrighted designs, trademarks, or non-CC0 textures are included.",
+  "entries": []
+}

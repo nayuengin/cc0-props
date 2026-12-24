@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# Node / Web
+node_modules/
+site/dist/
+site/.astro/
+site/.vite/
+dist/
+
+# Temporary / local working artifacts
+*.blend1
+*.blend2
+*.tmp
+.DS_Store
+Thumbs.db
+reviews/*/evidence_raw/
