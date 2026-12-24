@@ -1,0 +1,56 @@
+{
+  "id": "adjustable-wrench",
+  "name_ja": "モンキーレンチ",
+  "name_en": "Adjustable Crescent Wrench",
+  "category": "tools",
+  "budget_tier": "small",
+  "tags": [
+    "モンキーレンチ",
+    "モンキースパナ",
+    "レンチ",
+    "工具",
+    "ハンドツール",
+    "整備",
+    "ガレージ",
+    "adjustable wrench",
+    "crescent wrench",
+    "spanner",
+    "hand tool",
+    "workshop",
+    "garage"
+  ],
+  "description_ja": "全長250mmの鍛造モンキーレンチ。両面を彫り込んだI型断面の柄、涙滴形の吊り穴、キー溝を滑るラック付きの可動あご、ピンで留めたローレット付きウォームまで立体で作り込んでいます。あごは20mm開いた状態で、平らな面に寝かせて置けます。",
+  "description_en": "A 250 mm forged adjustable wrench. The I-beam handle is recessed on both faces and ends in a teardrop hanging hole; the movable jaw rides a toothed rack in a real keyhole channel, driven by a knurled worm on a slotted pin. Posed 20 mm open and lying flat.",
+  "license": "CC0-1.0",
+  "triangles": 1996,
+  "lod1_triangles": 1336,
+  "collider_triangles": 72,
+  "dimensions_m": [
+    0.24992,
+    0.06815,
+    0.01779
+  ],
+  "texture_resolution": 2048,
+  "has_lod1": true,
+  "has_glass": false,
+  "has_emission": false,
+  "formats": [
+    "fbx",
+    "glb",
+    "collider",
+    "lod1",
+    "unitypackage"
+  ],
+  "pbr_maps": [
+    "albedo",
+    "ao",
+    "metallic",
+    "metallic_smoothness",
+    "normal",
+    "roughness"
+  ],
+  "script_path": "scripts/props/tools/adjustable-wrench.py",
+  "hard_gate_pass": true,
+  "unity_verified": true,
+  "unity_version": "2022.3.22f1"
+}

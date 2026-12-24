@@ -1,0 +1,57 @@
+{
+  "id": "hardcover-book-stack",
+  "name_ja": "洋書ハードカバー3冊スタック",
+  "name_en": "Hardcover Book Stack (3 Volumes)",
+  "category": "books-stationery",
+  "budget_tier": "small",
+  "tags": [
+    "本",
+    "洋書",
+    "ハードカバー",
+    "積み本",
+    "書斎",
+    "しおり",
+    "金箔",
+    "book",
+    "hardcover",
+    "book stack",
+    "antique",
+    "library",
+    "study",
+    "ribbon bookmark"
+  ],
+  "description_ja": "深緑・臙脂・紺のハードカバー洋書を、向きを少しずつずらして3冊積んだプロップ。丸背には背バンドと金箔の線が入り、表紙より奥まった小口と、一番上の本から垂れるしおり紐も造形している。",
+  "description_en": "Three hardcover volumes in forest green, burgundy and navy, stacked at loose angles. Rounded spines carry raised bands edged with gold foil, the page blocks sit back from the boards, and a ribbon marker drapes out of the top book.",
+  "license": "CC0-1.0",
+  "triangles": 1948,
+  "lod1_triangles": 1822,
+  "collider_triangles": 72,
+  "dimensions_m": [
+    0.2399,
+    0.17913,
+    0.115
+  ],
+  "texture_resolution": 2048,
+  "has_lod1": true,
+  "has_glass": false,
+  "has_emission": false,
+  "formats": [
+    "fbx",
+    "glb",
+    "collider",
+    "lod1",
+    "unitypackage"
+  ],
+  "pbr_maps": [
+    "albedo",
+    "ao",
+    "metallic",
+    "metallic_smoothness",
+    "normal",
+    "roughness"
+  ],
+  "script_path": "scripts/props/books-stationery/hardcover-book-stack.py",
+  "hard_gate_pass": true,
+  "unity_verified": true,
+  "unity_version": "2022.3.22f1"
+}

@@ -1,0 +1,173 @@
+{
+  "prop_id": "crystal-pedestal-brazier",
+  "round": 2,
+  "reviewed_at": "2026-12-25T00:00:00Z",
+  "reviewer_model": "claude-opus-5-6 (effort:max, independent)",
+  "verdict": "PASS",
+  "blind_identification": "A fantasy stone pedestal: stepped octagonal plinth, fluted shaft with glowing cyan runes, and a flared capital carrying a cluster of glowing cyan crystals held by four thin iron claws. It reads as a magic light source or altar stand for a temple or dungeon.",
+  "evidence_inspected": [
+    "01_hero_blind.png",
+    "02_multiview_sheet.png",
+    "03_clay_wire_sheet.png",
+    "04_closeup_joints.png",
+    "05_cross_section.png",
+    "06_export_reimport_compare.png",
+    "metrics.json"
+  ],
+  "parts_checked": [
+    {
+      "id": "P01",
+      "name": "Pedestal_Base",
+      "status": "PASS"
+    },
+    {
+      "id": "P02",
+      "name": "Pedestal_Shaft",
+      "status": "PASS"
+    },
+    {
+      "id": "P03",
+      "name": "Pedestal_Rune_Inlay",
+      "status": "PASS"
+    },
+    {
+      "id": "P04",
+      "name": "Pedestal_Capital",
+      "status": "PASS"
+    },
+    {
+      "id": "P05",
+      "name": "Pedestal_Matrix",
+      "status": "PASS"
+    },
+    {
+      "id": "P06",
+      "name": "Pedestal_Crystal_Main",
+      "status": "PASS"
+    },
+    {
+      "id": "P07",
+      "name": "Pedestal_Crystal_0 to Pedestal_Crystal_7",
+      "status": "PASS"
+    },
+    {
+      "id": "P08",
+      "name": "Pedestal_Claw_0 to Pedestal_Claw_3",
+      "status": "PASS"
+    },
+    {
+      "id": "P09",
+      "name": "Pedestal_Claw_Plate_0 to Pedestal_Claw_Plate_3",
+      "status": "PASS"
+    },
+    {
+      "id": "P10",
+      "name": "Pedestal_Claw_Bolts",
+      "status": "PASS"
+    }
+  ],
+  "joints_checked": [
+    {
+      "id": "J01",
+      "pair": "Pedestal_Base <-> ground",
+      "intent": "grounding",
+      "status": "PASS",
+      "note": "Flat underside at z=0.000; continuous contact line in Macro 1."
+    },
+    {
+      "id": "J02",
+      "pair": "Pedestal_Shaft <-> Pedestal_Base",
+      "intent": "tenon seat",
+      "status": "PASS",
+      "note": "12 mm overlap (shaft foot 0.195, base top 0.207)."
+    },
+    {
+      "id": "J03",
+      "pair": "Pedestal_Capital <-> Pedestal_Shaft",
+      "intent": "tenon seat",
+      "status": "PASS",
+      "note": "12 mm overlap (capital underside 0.618, shaft top 0.630)."
+    },
+    {
+      "id": "J04",
+      "pair": "Pedestal_Rune_Inlay <-> shaft channels",
+      "intent": "inlay in cut channels",
+      "status": "PASS",
+      "note": "The wireframe shows the rune outlines cut into the shaft, so they are not painted. The strokes now also read clearly in the three-quarter hero view, which resolves round 1 F02."
+    },
+    {
+      "id": "J05",
+      "pair": "Pedestal_Matrix <-> Pedestal_Capital socket",
+      "intent": "seated in recess",
+      "status": "PASS",
+      "note": "Matrix reaches 19.5 mm below the slab top; the socket wall is visible beside it in Macro 3."
+    },
+    {
+      "id": "J06",
+      "pair": "Crystals <-> Pedestal_Matrix",
+      "intent": "rooted in matrix rock",
+      "status": "PASS",
+      "note": "All crystal roots start between z=0.721 and 0.731, inside the matrix. The dark area under the main crystal in 05-left matches this overlap, so I read it as a section-fill artefact."
+    },
+    {
+      "id": "J07",
+      "pair": "Claws <-> plates <-> Pedestal_Capital",
+      "intent": "forged foot on bolted plate",
+      "status": "PASS",
+      "note": "Claws pass through the plates and 4 mm into the slab; plates are set 1.9 mm into the slab."
+    },
+    {
+      "id": "J08",
+      "pair": "Pedestal_Claw_Bolts <-> Pedestal_Capital",
+      "intent": "fastener",
+      "status": "PASS",
+      "note": "Bolts reach 18.4 mm below the slab top; two square heads per plate are visible in Macro 3."
+    },
+    {
+      "id": "J09",
+      "pair": "Claw tips <-> Pedestal_Crystal_Main",
+      "intent": "light retaining contact",
+      "status": "PASS",
+      "note": "The tips are slimmer than in round 1 and meet the crystal in Macro 4, one of them over an edge. The matrix carries the weight of the crystal."
+    }
+  ],
+  "structural_review": {
+    "fastening": "PASS - Claw plates are bolted into the slab, and the stone stages are seated into each other.",
+    "load_path": "PASS - Crystals to matrix, capital, shaft, base and ground is continuous in both sections.",
+    "stability": "PASS - Centre of mass is centred with a 229 mm margin.",
+    "material_grain_direction": "N/A - No wood parts."
+  },
+  "severity_counts": {
+    "S0": 0,
+    "S1": 0,
+    "S2": 0,
+    "S3": 3
+  },
+  "findings": [
+    {
+      "id": "F01",
+      "severity": "S3",
+      "location": "Stone surfaces - 04 Macro 1, Macro 2 and Macro 3",
+      "observed": "The stone is still a smooth, nearly uniform grey-brown with faint mottling. No mineral grain is visible, although both descriptions say granite. Unchanged since round 1 (F03).",
+      "impact": "It reads as stone and is clearly distinct from the iron and crystal, but it covers most of the prop and looks plain at close range.",
+      "fix_instruction": "Optional: add fine light and dark speckle to albedo and roughness, or drop the word granite from the descriptions."
+    },
+    {
+      "id": "F02",
+      "severity": "S3",
+      "location": "Pedestal_Claw_0 to Pedestal_Claw_3, upper bend - 04 Macro 4",
+      "observed": "The curve of each claw is made of short straight runs with visible corners.",
+      "impact": "It looks smooth in the hero view. Up close it is slightly low-poly, though on forged iron it can pass as hammer work.",
+      "fix_instruction": "Optional: add one more ring per claw at the tightest part of the bend. That costs about 64 triangles in total, and 102 are free under the 5000 limit."
+    },
+    {
+      "id": "F03",
+      "severity": "S3",
+      "location": "LOD1 - 06 and metrics.json",
+      "observed": "LOD1 has 3864 tris against 4898, a saving of 21 percent. Shape, claws, runes and materials match.",
+      "impact": "It is a valid LOD but brings little performance benefit at distance.",
+      "fix_instruction": "Optional: aim for about 50 percent by simplifying the flutes and plinth mouldings first, keeping claws, runes and crystal outlines."
+    }
+  ],
+  "summary": "PASS: the stair-stepped crystal edge lines that caused the round 1 rejection are gone, and the lines are now straight and sharp in both the hero view and Macro 4. Joints, grounding, normals and exports hold up, and the three remaining points are optional polish."
+}

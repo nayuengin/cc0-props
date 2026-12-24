@@ -1,0 +1,1155 @@
+{
+  "prop_id": "chabudai-low-table",
+  "budget_tier": "furniture",
+  "budget_range_tris": [
+    600,
+    8000
+  ],
+  "triangles": 7964,
+  "polygons": 4472,
+  "vertices": 4076,
+  "invalid_vertices": 0,
+  "degenerate_faces": 0,
+  "zero_length_edges": 0,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "loose_vertices": 0,
+  "missing_material_faces": 0,
+  "uv_layers_min": 2,
+  "bbox_min_m": [
+    -0.425,
+    -0.425,
+    0.0
+  ],
+  "bbox_max_m": [
+    0.425,
+    0.425,
+    0.33
+  ],
+  "dimensions_m": [
+    0.85,
+    0.85,
+    0.33
+  ],
+  "center_of_mass_m": [
+    -0.0,
+    0.0,
+    0.29371
+  ],
+  "stability_margin_m": 0.24359,
+  "wall_mounted": false,
+  "grounded_ok": true,
+  "centered_ok": true,
+  "stable_ok": true,
+  "within_budget": true,
+  "hard_gate_pass": true,
+  "hard_gate_errors": [],
+  "parts": [
+    {
+      "name": "walnut_tabletop",
+      "triangles": 1444,
+      "vertices": 724,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_chabudai-low-table"
+      ],
+      "bbox_min_m": [
+        -0.425,
+        -0.425,
+        0.304
+      ],
+      "bbox_max_m": [
+        0.425,
+        0.425,
+        0.33
+      ]
+    },
+    {
+      "name": "under_apron_ring",
+      "triangles": 896,
+      "vertices": 448,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_chabudai-low-table"
+      ],
+      "bbox_min_m": [
+        -0.345,
+        -0.345,
+        0.268
+      ],
+      "bbox_max_m": [
+        0.345,
+        0.345,
+        0.309
+      ]
+    },
+    {
+      "name": "batten_left",
+      "triangles": 44,
+      "vertices": 24,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_chabudai-low-table"
+      ],
+      "bbox_min_m": [
+        -0.073,
+        -0.3262,
+        0.29
+      ],
+      "bbox_max_m": [
+        -0.037,
+        0.3262,
+        0.308
+      ]
+    },
+    {
+      "name": "batten_right",
+      "triangles": 44,
+      "vertices": 24,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_chabudai-low-table"
+      ],
+      "bbox_min_m": [
+        0.037,
+        -0.3262,
+        0.29
+      ],
+      "bbox_max_m": [
+        0.073,
+        0.3262,
+        0.308
+      ]
+    },
+    {
+      "name": "leg_rear_right",
+      "triangles": 428,
+      "vertices": 216,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_chabudai-low-table"
+      ],
+      "bbox_min_m": [
+        0.184,
+        0.184,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.2515,
+        0.2515,
+        0.273
+      ]
+    },
+    {
+      "name": "knuckle_cheek_rear_right_a",
+      "triangles": 132,
+      "vertices": 68,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_chabudai-low-table"
+      ],
+      "bbox_min_m": [
+        0.198,
+        0.1662,
+        0.23
+      ],
+      "bbox_max_m": [
+        0.2539,
+        0.222,
+        0.308
+      ]
+    },
+    {
+      "name": "knuckle_cheek_rear_right_b",
+      "triangles": 132,
+      "vertices": 68,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_chabudai-low-table"
+      ],
+      "bbox_min_m": [
+        0.1662,
+        0.198,
+        0.23
+      ],
+      "bbox_max_m": [
+        0.222,
+        0.2539,
+        0.308
+      ]
+    },
+    {
+      "name": "knuckle_pin_rear_right",
+      "triangles": 320,
+      "vertices": 162,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_chabudai-low-table"
+      ],
+      "bbox_min_m": [
+        0.1756,
+        0.1756,
+        0.2465
+      ],
+      "bbox_max_m": [
+        0.2345,
+        0.2345,
+        0.2655
+      ]
+    },
+    {
+      "name": "hinge_plate_rear_right",
+      "triangles": 28,
+      "vertices": 16,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_chabudai-low-table"
+      ],
+      "bbox_min_m": [
+        0.206,
+        0.206,
+        0.132
+      ],
+      "bbox_max_m": [
+        0.225,
+        0.225,
+        0.1683
+      ]
+    },
+    {
+      "name": "hinge_screw_rear_right_low",
+      "triangles": 38,
+      "vertices": 21,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_chabudai-low-table"
+      ],
+      "bbox_min_m": [
+        0.2149,
+        0.2149,
+        0.1351
+      ],
+      "bbox_max_m": [
+        0.2238,
+        0.2238,
+        0.1404
+      ]
+    },
+    {
+      "name": "hinge_screw_rear_right_high",
+      "triangles": 38,
+      "vertices": 21,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_chabudai-low-table"
+      ],
+      "bbox_min_m": [
+        0.2108,
+        0.2108,
+        0.1595
+      ],
+      "bbox_max_m": [
+        0.2197,
+        0.2197,
+        0.1647
+      ]
+    },
+    {
+      "name": "hinge_lug_rear_right",
+      "triangles": 28,
+      "vertices": 16,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_chabudai-low-table"
+      ],
+      "bbox_min_m": [
+        0.1995,
+        0.1995,
+        0.1435
+      ],
+      "bbox_max_m": [
+        0.2209,
+        0.2209,
+        0.1565
+      ]
+    },
+    {
+      "name": "lock_strut_rear_right",
+      "triangles": 84,
+      "vertices": 44,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_chabudai-low-table"
+      ],
+      "bbox_min_m": [
+        0.1203,
+        0.1203,
+        0.1416
+      ],
+      "bbox_max_m": [
+        0.2152,
+        0.2152,
+        0.3043
+      ]
+    },
+    {
+      "name": "strut_pin_rear_right",
+      "triangles": 96,
+      "vertices": 50,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_chabudai-low-table"
+      ],
+      "bbox_min_m": [
+        0.1965,
+        0.1965,
+        0.1452
+      ],
+      "bbox_max_m": [
+        0.2136,
+        0.2136,
+        0.1548
+      ]
+    },
+    {
+      "name": "strut_keeper_rear_right",
+      "triangles": 60,
+      "vertices": 32,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_chabudai-low-table"
+      ],
+      "bbox_min_m": [
+        0.0965,
+        0.0965,
+        0.279
+      ],
+      "bbox_max_m": [
+        0.1672,
+        0.1672,
+        0.308
+      ]
+    },
+    {
+      "name": "leg_rear_left",
+      "triangles": 428,
+      "vertices": 216,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_chabudai-low-table"
+      ],
+      "bbox_min_m": [
+        -0.2515,
+        0.184,
+        0.0
+      ],
+      "bbox_max_m": [
+        -0.184,
+        0.2515,
+        0.273
+      ]
+    },
+    {
+      "name": "knuckle_cheek_rear_left_a",
+      "triangles": 132,
+      "vertices": 68,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_chabudai-low-table"
+      ],
+      "bbox_min_m": [
+        -0.222,
+        0.198,
+        0.23
+      ],
+      "bbox_max_m": [
+        -0.1662,
+        0.2539,
+        0.308
+      ]
+    },
+    {
+      "name": "knuckle_cheek_rear_left_b",
+      "triangles": 132,
+      "vertices": 68,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_chabudai-low-table"
+      ],
+      "bbox_min_m": [
+        -0.2539,
+        0.1662,
+        0.23
+      ],
+      "bbox_max_m": [
+        -0.198,
+        0.222,
+        0.308
+      ]
+    },
+    {
+      "name": "knuckle_pin_rear_left",
+      "triangles": 320,
+      "vertices": 162,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_chabudai-low-table"
+      ],
+      "bbox_min_m": [
+        -0.2345,
+        0.1756,
+        0.2465
+      ],
+      "bbox_max_m": [
+        -0.1756,
+        0.2345,
+        0.2655
+      ]
+    },
+    {
+      "name": "hinge_plate_rear_left",
+      "triangles": 28,
+      "vertices": 16,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_chabudai-low-table"
+      ],
+      "bbox_min_m": [
+        -0.225,
+        0.206,
+        0.132
+      ],
+      "bbox_max_m": [
+        -0.206,
+        0.225,
+        0.1683
+      ]
+    },
+    {
+      "name": "hinge_screw_rear_left_low",
+      "triangles": 38,
+      "vertices": 21,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_chabudai-low-table"
+      ],
+      "bbox_min_m": [
+        -0.2238,
+        0.2149,
+        0.1351
+      ],
+      "bbox_max_m": [
+        -0.2149,
+        0.2238,
+        0.1404
+      ]
+    },
+    {
+      "name": "hinge_screw_rear_left_high",
+      "triangles": 38,
+      "vertices": 21,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_chabudai-low-table"
+      ],
+      "bbox_min_m": [
+        -0.2197,
+        0.2108,
+        0.1594
+      ],
+      "bbox_max_m": [
+        -0.2108,
+        0.2197,
+        0.1647
+      ]
+    },
+    {
+      "name": "hinge_lug_rear_left",
+      "triangles": 28,
+      "vertices": 16,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_chabudai-low-table"
+      ],
+      "bbox_min_m": [
+        -0.2209,
+        0.1995,
+        0.1435
+      ],
+      "bbox_max_m": [
+        -0.1995,
+        0.2209,
+        0.1565
+      ]
+    },
+    {
+      "name": "lock_strut_rear_left",
+      "triangles": 84,
+      "vertices": 44,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_chabudai-low-table"
+      ],
+      "bbox_min_m": [
+        -0.2152,
+        0.1203,
+        0.1416
+      ],
+      "bbox_max_m": [
+        -0.1203,
+        0.2152,
+        0.3043
+      ]
+    },
+    {
+      "name": "strut_pin_rear_left",
+      "triangles": 96,
+      "vertices": 50,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_chabudai-low-table"
+      ],
+      "bbox_min_m": [
+        -0.2136,
+        0.1965,
+        0.1452
+      ],
+      "bbox_max_m": [
+        -0.1965,
+        0.2136,
+        0.1548
+      ]
+    },
+    {
+      "name": "strut_keeper_rear_left",
+      "triangles": 60,
+      "vertices": 32,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_chabudai-low-table"
+      ],
+      "bbox_min_m": [
+        -0.1672,
+        0.0965,
+        0.279
+      ],
+      "bbox_max_m": [
+        -0.0965,
+        0.1672,
+        0.308
+      ]
+    },
+    {
+      "name": "leg_front_left",
+      "triangles": 428,
+      "vertices": 216,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_chabudai-low-table"
+      ],
+      "bbox_min_m": [
+        -0.2515,
+        -0.2515,
+        0.0
+      ],
+      "bbox_max_m": [
+        -0.184,
+        -0.184,
+        0.273
+      ]
+    },
+    {
+      "name": "knuckle_cheek_front_left_a",
+      "triangles": 132,
+      "vertices": 68,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_chabudai-low-table"
+      ],
+      "bbox_min_m": [
+        -0.2539,
+        -0.222,
+        0.23
+      ],
+      "bbox_max_m": [
+        -0.198,
+        -0.1662,
+        0.308
+      ]
+    },
+    {
+      "name": "knuckle_cheek_front_left_b",
+      "triangles": 132,
+      "vertices": 68,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_chabudai-low-table"
+      ],
+      "bbox_min_m": [
+        -0.222,
+        -0.2539,
+        0.23
+      ],
+      "bbox_max_m": [
+        -0.1662,
+        -0.198,
+        0.308
+      ]
+    },
+    {
+      "name": "knuckle_pin_front_left",
+      "triangles": 320,
+      "vertices": 162,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_chabudai-low-table"
+      ],
+      "bbox_min_m": [
+        -0.2345,
+        -0.2345,
+        0.2465
+      ],
+      "bbox_max_m": [
+        -0.1756,
+        -0.1756,
+        0.2655
+      ]
+    },
+    {
+      "name": "hinge_plate_front_left",
+      "triangles": 28,
+      "vertices": 16,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_chabudai-low-table"
+      ],
+      "bbox_min_m": [
+        -0.225,
+        -0.225,
+        0.132
+      ],
+      "bbox_max_m": [
+        -0.206,
+        -0.206,
+        0.1683
+      ]
+    },
+    {
+      "name": "hinge_screw_front_left_low",
+      "triangles": 38,
+      "vertices": 21,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_chabudai-low-table"
+      ],
+      "bbox_min_m": [
+        -0.2238,
+        -0.2238,
+        0.1351
+      ],
+      "bbox_max_m": [
+        -0.2149,
+        -0.2149,
+        0.1404
+      ]
+    },
+    {
+      "name": "hinge_screw_front_left_high",
+      "triangles": 38,
+      "vertices": 21,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_chabudai-low-table"
+      ],
+      "bbox_min_m": [
+        -0.2197,
+        -0.2197,
+        0.1595
+      ],
+      "bbox_max_m": [
+        -0.2108,
+        -0.2108,
+        0.1647
+      ]
+    },
+    {
+      "name": "hinge_lug_front_left",
+      "triangles": 28,
+      "vertices": 16,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_chabudai-low-table"
+      ],
+      "bbox_min_m": [
+        -0.2209,
+        -0.2209,
+        0.1435
+      ],
+      "bbox_max_m": [
+        -0.1995,
+        -0.1995,
+        0.1565
+      ]
+    },
+    {
+      "name": "lock_strut_front_left",
+      "triangles": 84,
+      "vertices": 44,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_chabudai-low-table"
+      ],
+      "bbox_min_m": [
+        -0.2152,
+        -0.2152,
+        0.1416
+      ],
+      "bbox_max_m": [
+        -0.1203,
+        -0.1203,
+        0.3043
+      ]
+    },
+    {
+      "name": "strut_pin_front_left",
+      "triangles": 96,
+      "vertices": 50,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_chabudai-low-table"
+      ],
+      "bbox_min_m": [
+        -0.2136,
+        -0.2136,
+        0.1452
+      ],
+      "bbox_max_m": [
+        -0.1965,
+        -0.1965,
+        0.1548
+      ]
+    },
+    {
+      "name": "strut_keeper_front_left",
+      "triangles": 60,
+      "vertices": 32,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_chabudai-low-table"
+      ],
+      "bbox_min_m": [
+        -0.1672,
+        -0.1672,
+        0.279
+      ],
+      "bbox_max_m": [
+        -0.0965,
+        -0.0965,
+        0.308
+      ]
+    },
+    {
+      "name": "leg_front_right",
+      "triangles": 428,
+      "vertices": 216,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_chabudai-low-table"
+      ],
+      "bbox_min_m": [
+        0.184,
+        -0.2515,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.2515,
+        -0.184,
+        0.273
+      ]
+    },
+    {
+      "name": "knuckle_cheek_front_right_a",
+      "triangles": 132,
+      "vertices": 68,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_chabudai-low-table"
+      ],
+      "bbox_min_m": [
+        0.1662,
+        -0.2539,
+        0.23
+      ],
+      "bbox_max_m": [
+        0.222,
+        -0.198,
+        0.308
+      ]
+    },
+    {
+      "name": "knuckle_cheek_front_right_b",
+      "triangles": 132,
+      "vertices": 68,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_chabudai-low-table"
+      ],
+      "bbox_min_m": [
+        0.198,
+        -0.222,
+        0.23
+      ],
+      "bbox_max_m": [
+        0.2539,
+        -0.1662,
+        0.308
+      ]
+    },
+    {
+      "name": "knuckle_pin_front_right",
+      "triangles": 320,
+      "vertices": 162,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_chabudai-low-table"
+      ],
+      "bbox_min_m": [
+        0.1756,
+        -0.2345,
+        0.2465
+      ],
+      "bbox_max_m": [
+        0.2345,
+        -0.1756,
+        0.2655
+      ]
+    },
+    {
+      "name": "hinge_plate_front_right",
+      "triangles": 28,
+      "vertices": 16,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_chabudai-low-table"
+      ],
+      "bbox_min_m": [
+        0.206,
+        -0.225,
+        0.132
+      ],
+      "bbox_max_m": [
+        0.225,
+        -0.206,
+        0.1683
+      ]
+    },
+    {
+      "name": "hinge_screw_front_right_low",
+      "triangles": 38,
+      "vertices": 21,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_chabudai-low-table"
+      ],
+      "bbox_min_m": [
+        0.2149,
+        -0.2238,
+        0.1351
+      ],
+      "bbox_max_m": [
+        0.2238,
+        -0.2149,
+        0.1404
+      ]
+    },
+    {
+      "name": "hinge_screw_front_right_high",
+      "triangles": 38,
+      "vertices": 21,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_chabudai-low-table"
+      ],
+      "bbox_min_m": [
+        0.2108,
+        -0.2197,
+        0.1594
+      ],
+      "bbox_max_m": [
+        0.2197,
+        -0.2108,
+        0.1647
+      ]
+    },
+    {
+      "name": "hinge_lug_front_right",
+      "triangles": 28,
+      "vertices": 16,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_chabudai-low-table"
+      ],
+      "bbox_min_m": [
+        0.1995,
+        -0.2209,
+        0.1435
+      ],
+      "bbox_max_m": [
+        0.2209,
+        -0.1995,
+        0.1565
+      ]
+    },
+    {
+      "name": "lock_strut_front_right",
+      "triangles": 84,
+      "vertices": 44,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_chabudai-low-table"
+      ],
+      "bbox_min_m": [
+        0.1203,
+        -0.2152,
+        0.1416
+      ],
+      "bbox_max_m": [
+        0.2152,
+        -0.1203,
+        0.3043
+      ]
+    },
+    {
+      "name": "strut_pin_front_right",
+      "triangles": 96,
+      "vertices": 50,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_chabudai-low-table"
+      ],
+      "bbox_min_m": [
+        0.1965,
+        -0.2136,
+        0.1452
+      ],
+      "bbox_max_m": [
+        0.2136,
+        -0.1965,
+        0.1548
+      ]
+    },
+    {
+      "name": "strut_keeper_front_right",
+      "triangles": 60,
+      "vertices": 32,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_chabudai-low-table"
+      ],
+      "bbox_min_m": [
+        0.0965,
+        -0.1672,
+        0.279
+      ],
+      "bbox_max_m": [
+        0.1672,
+        -0.0965,
+        0.308
+      ]
+    }
+  ],
+  "built_at_utc": "2026-12-24T19:48:41.947856+00:00",
+  "blender_version": "4.5.13 LTS",
+  "texture_resolution": 2048,
+  "has_lod1": true,
+  "lod1_triangles": 5894,
+  "collider_triangles": 24,
+  "collider_mode": "boxes",
+  "has_glass": false,
+  "has_emission": false,
+  "files": {
+    "fbx": {
+      "name": "chabudai-low-table.fbx",
+      "bytes": 728988,
+      "sha256": "6a85e8cbee6842fd7b2991795601aa9cbaf29816ec1e1df6f303ce5cb53edf82"
+    },
+    "glb": {
+      "name": "chabudai-low-table.glb",
+      "bytes": 9965232,
+      "sha256": "d5de679f7d1958ccf517f5e7196dc39f5290a7e56ab4e190ffe33479e90d725f"
+    },
+    "collider": {
+      "name": "chabudai-low-table_collider.fbx",
+      "bytes": 13468,
+      "sha256": "352dff461b0e1b10d59645417af46a49c3aebefb5f8bdabbf31fd5c3a66bcb9a"
+    },
+    "lod1": {
+      "name": "chabudai-low-table_lod1.fbx",
+      "bytes": 605164,
+      "sha256": "eca583ecc407ed3c2185b60ce230e1a46f05f3286128d7d0b0416f53d721dc49"
+    }
+  },
+  "textures": {
+    "albedo": {
+      "name": "albedo.png",
+      "bytes": 3346696
+    },
+    "roughness": {
+      "name": "roughness.png",
+      "bytes": 1885578
+    },
+    "metallic": {
+      "name": "metallic.png",
+      "bytes": 44106
+    },
+    "normal": {
+      "name": "normal.png",
+      "bytes": 1650323
+    },
+    "ao": {
+      "name": "ao.png",
+      "bytes": 1078976
+    },
+    "metallic_smoothness": {
+      "name": "metallic_smoothness.png",
+      "bytes": 2736523
+    }
+  },
+  "reimport": {
+    "fbx": {
+      "ok": true,
+      "file": "chabudai-low-table.fbx",
+      "file_bytes": 728988,
+      "mesh_objects": 1,
+      "vertices": 4076,
+      "triangles": 7964,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_chabudai-low-table"
+      ],
+      "bbox_min_m": [
+        -0.425,
+        -0.425,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.425,
+        0.425,
+        0.33
+      ],
+      "dimensions_m": [
+        0.85,
+        0.85,
+        0.33
+      ]
+    },
+    "lod1": {
+      "ok": true,
+      "file": "chabudai-low-table_lod1.fbx",
+      "file_bytes": 605164,
+      "mesh_objects": 1,
+      "vertices": 3025,
+      "triangles": 5894,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_chabudai-low-table"
+      ],
+      "bbox_min_m": [
+        -0.42497,
+        -0.42497,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.42497,
+        0.42497,
+        0.33
+      ],
+      "dimensions_m": [
+        0.84994,
+        0.84994,
+        0.33
+      ]
+    },
+    "glb": {
+      "ok": true,
+      "file": "chabudai-low-table.glb",
+      "file_bytes": 9965232,
+      "mesh_objects": 1,
+      "vertices": 7400,
+      "triangles": 7964,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_chabudai-low-table"
+      ],
+      "bbox_min_m": [
+        -0.425,
+        -0.425,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.425,
+        0.425,
+        0.33
+      ],
+      "dimensions_m": [
+        0.85,
+        0.85,
+        0.33
+      ]
+    }
+  }
+}

@@ -1,0 +1,129 @@
+{
+  "prop_id": "cast-iron-skillet",
+  "round": 3,
+  "reviewed_at": "2026-12-25T00:00:00Z",
+  "reviewer_model": "claude-opus-5-6 (effort:max, independent)",
+  "verdict": "PASS",
+  "blind_identification": "Black cast-iron frying pan with a sloped wall, a pour spout on the near rim, a long handle with a teardrop hanging hole and a small loop handle at the back. Object and use are clear at once.",
+  "evidence_inspected": [
+    "01_hero_blind.png",
+    "02_multiview_sheet.png",
+    "03_clay_wire_sheet.png",
+    "04_closeup_joints.png",
+    "05_cross_section.png",
+    "06_export_reimport_compare.png",
+    "metrics.json"
+  ],
+  "parts_checked": [
+    {
+      "id": "P01",
+      "name": "Pan wall and rim",
+      "status": "PASS"
+    },
+    {
+      "id": "P02",
+      "name": "Cooking surface (pan floor)",
+      "status": "PASS"
+    },
+    {
+      "id": "P03",
+      "name": "Pour spouts x2",
+      "status": "PASS"
+    },
+    {
+      "id": "P04",
+      "name": "Heat ring",
+      "status": "PASS"
+    },
+    {
+      "id": "P05",
+      "name": "SkilletHandle with teardrop hole",
+      "status": "PASS"
+    },
+    {
+      "id": "P06",
+      "name": "SkilletHelperLoop",
+      "status": "PASS"
+    },
+    {
+      "id": "P07",
+      "name": "FBX, LOD1 and GLB exports",
+      "status": "PASS"
+    }
+  ],
+  "joints_checked": [
+    {
+      "id": "J01",
+      "pair": "Heat ring <-> Ground",
+      "intent": "grounding",
+      "status": "PASS",
+      "note": "min_z is 0.00 mm, and Macro 4 shows a clean contact line."
+    },
+    {
+      "id": "J02",
+      "pair": "Main handle <-> Pan wall",
+      "intent": "one-piece casting",
+      "status": "PASS",
+      "note": "The handle-axis section shows continuous metal from handle to wall, with nothing protruding into the pan. The root flares into the wall in Macro 1."
+    },
+    {
+      "id": "J03",
+      "pair": "Helper loop, both ends <-> Pan wall",
+      "intent": "one-piece casting",
+      "status": "PASS",
+      "note": "Macro 3 shows both ends running into the wall below the rim."
+    },
+    {
+      "id": "J04",
+      "pair": "Teardrop hanging hole <-> Main handle",
+      "intent": "through-opening",
+      "status": "PASS",
+      "note": "The background is visible through the hole in Macro 2, and the hole stays open in all three exports."
+    },
+    {
+      "id": "J05",
+      "pair": "Pour spouts <-> Rim",
+      "intent": "formed lip",
+      "status": "PASS",
+      "note": "The rim dips at the spout in the front and back views, and both spouts push out by about 5 mm in the top view."
+    },
+    {
+      "id": "J06",
+      "pair": "Pan floor <-> Pan wall",
+      "intent": "one-piece casting",
+      "status": "PASS",
+      "note": "Round 2 F01 (S2) is resolved. The floor edge is a smooth curve in 01, in the top view of 02 and in all three panels of 06, and the straight edge and hard corner of the round 2 hero are gone. Section view 05 still shows a curved bright band on the floor. I attribute it to the cut mesh, because neither the uncut model nor the exports show it."
+    }
+  ],
+  "structural_review": {
+    "fastening": "PASS - Handle and helper loop are cast into the pan wall, so no fasteners are needed.",
+    "load_path": "PASS - Handle and loop loads run into a wall roughly 5 mm thick and down to the heat ring.",
+    "stability": "PASS - The centre of mass is 21.5 mm high, with an 88.9 mm stability margin.",
+    "material_grain_direction": "N/A - Cast iron has no directional grain."
+  },
+  "severity_counts": {
+    "S0": 0,
+    "S1": 0,
+    "S2": 0,
+    "S3": 2
+  },
+  "findings": [
+    {
+      "id": "F01",
+      "severity": "S3",
+      "location": "Baked textures on the inner wall, floor and rim: Macros 1 and 3",
+      "observed": "The maps are only 512 px, while the porcelain teapot and the dango tray use 2048 px. At macro range the casting bumps look soft and run into streaks on the inner wall, the rim highlight is slightly wavy, and the handle and outer wall are almost smooth. The saved round 2 macros show the same softness, so this is not a regression.",
+      "impact": "Up close the inner wall looks brushed instead of sand-cast. At normal distance the pan reads clearly as cast iron.",
+      "fix_instruction": "Optional: rebake at 1024 or 2048 px, even out the texture scale between wall and floor, and add a light casting grain to the handle and outer wall."
+    },
+    {
+      "id": "F02",
+      "severity": "S3",
+      "location": "Helper loop and handle root: Macros 1 and 3",
+      "observed": "Unchanged from round 2 F02. The tight bend of the loop and the flare of the handle root show short straight segments, and a small crease remains where the inner edge of the loop meets the wall.",
+      "impact": "Visible only at very close range. Both outlines read as smooth in the hero and top views.",
+      "fix_instruction": "Optional: move a few segments from the long front curve of the loop to its two bends, and smooth the crease."
+    }
+  ],
+  "summary": "Passed: the S2 defect from round 2 is fixed, and the cooking surface now has a smooth round edge in the hero view, the top view and all three exports. The two remaining findings are optional close-range polish (S3), and no regressions were found."
+}

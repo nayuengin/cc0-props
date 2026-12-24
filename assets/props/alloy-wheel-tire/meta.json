@@ -1,0 +1,55 @@
+{
+  "id": "alloy-wheel-tire",
+  "name_ja": "5本スポークアルミホイール付きタイヤ",
+  "name_en": "5-Spoke Alloy Wheel & Radial Tire",
+  "category": "vehicle-props",
+  "budget_tier": "medium",
+  "tags": [
+    "タイヤ",
+    "アルミホイール",
+    "ツインスポーク",
+    "自動車部品",
+    "ガレージ",
+    "整備工場",
+    "tire",
+    "alloy wheel",
+    "twin spoke",
+    "car part",
+    "garage",
+    "workshop"
+  ],
+  "description_ja": "5組のツインスポークをもつアルミホイールに、ラジアルタイヤを組み付けた自動車用ホイールです。タイヤの縦溝とショルダーブロックは立体で作り、接地面はわずかにつぶれて地面に沿います。ホイール中央には一段くぼんだキャップ、ボルト穴の奥には5個のナット、リムの内側には真鍮のエアバルブが付いています。ガレージや整備工場、カー用品店の小物に使えます。",
+  "description_en": "A car wheel with five pairs of cast alloy spokes and a mounted radial tire. The tread grooves and shoulder blocks are modeled in relief, and the contact patch is slightly flattened where it meets the ground. Details include a recessed center cap, five lug nuts set deep in their bolt pockets and a brass valve stem. Made for garages, workshops and auto parts stores.",
+  "license": "CC0-1.0",
+  "triangles": 4998,
+  "lod1_triangles": 3502,
+  "collider_triangles": 72,
+  "dimensions_m": [
+    0.644,
+    0.23,
+    0.6385
+  ],
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "has_glass": false,
+  "has_emission": false,
+  "formats": [
+    "fbx",
+    "glb",
+    "collider",
+    "lod1",
+    "unitypackage"
+  ],
+  "pbr_maps": [
+    "albedo",
+    "ao",
+    "metallic",
+    "metallic_smoothness",
+    "normal",
+    "roughness"
+  ],
+  "script_path": "scripts/props/vehicle-props/alloy-wheel-tire.py",
+  "hard_gate_pass": true,
+  "unity_verified": true,
+  "unity_version": "2022.3.22f1"
+}

@@ -1,0 +1,275 @@
+{
+  "prop_id": "claw-hammer-hickory",
+  "budget_tier": "small",
+  "budget_range_tris": [
+    150,
+    2000
+  ],
+  "triangles": 1938,
+  "polygons": 1052,
+  "vertices": 975,
+  "invalid_vertices": 0,
+  "degenerate_faces": 0,
+  "zero_length_edges": 0,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "loose_vertices": 0,
+  "missing_material_faces": 0,
+  "uv_layers_min": 2,
+  "bbox_min_m": [
+    -0.16512,
+    -0.06757,
+    0.0
+  ],
+  "bbox_max_m": [
+    0.16512,
+    0.06757,
+    0.03541
+  ],
+  "dimensions_m": [
+    0.33023,
+    0.13513,
+    0.03541
+  ],
+  "center_of_mass_m": [
+    -0.04651,
+    -0.01181,
+    0.01627
+  ],
+  "stability_margin_m": 0.04018,
+  "wall_mounted": false,
+  "grounded_ok": true,
+  "centered_ok": true,
+  "stable_ok": true,
+  "within_budget": true,
+  "hard_gate_pass": true,
+  "hard_gate_errors": [],
+  "parts": [
+    {
+      "name": "forged_head",
+      "triangles": 774,
+      "vertices": 387,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_claw-hammer-hickory"
+      ],
+      "bbox_min_m": [
+        -0.165,
+        -0.0676,
+        0.0
+      ],
+      "bbox_max_m": [
+        -0.1303,
+        0.0676,
+        0.0354
+      ]
+    },
+    {
+      "name": "hickory_handle",
+      "triangles": 1076,
+      "vertices": 540,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_claw-hammer-hickory"
+      ],
+      "bbox_min_m": [
+        -0.1645,
+        -0.0302,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.1651,
+        0.0052,
+        0.0287
+      ]
+    },
+    {
+      "name": "wooden_wedge",
+      "triangles": 44,
+      "vertices": 24,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_claw-hammer-hickory"
+      ],
+      "bbox_min_m": [
+        -0.1647,
+        -0.0249,
+        0.0163
+      ],
+      "bbox_max_m": [
+        -0.1507,
+        -0.0033,
+        0.0186
+      ]
+    },
+    {
+      "name": "steel_wedge",
+      "triangles": 44,
+      "vertices": 24,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_claw-hammer-hickory"
+      ],
+      "bbox_min_m": [
+        -0.1651,
+        -0.0183,
+        0.0116
+      ],
+      "bbox_max_m": [
+        -0.151,
+        -0.0099,
+        0.0232
+      ]
+    }
+  ],
+  "built_at_utc": "2026-12-24T18:08:57.975290+00:00",
+  "blender_version": "4.5.13 LTS",
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "lod1_triangles": 1326,
+  "collider_triangles": 72,
+  "collider_mode": "convex",
+  "has_glass": false,
+  "has_emission": false,
+  "files": {
+    "fbx": {
+      "name": "claw-hammer-hickory.fbx",
+      "bytes": 207324,
+      "sha256": "d57e0b8085e08546480f87cf7cab98c66e82c909247da687b9705408c9640ed3"
+    },
+    "glb": {
+      "name": "claw-hammer-hickory.glb",
+      "bytes": 1735716,
+      "sha256": "89f877eae94d69c18873ba5a706e02037f53d80fa72971cecaa7b0ee8ec4bd69"
+    },
+    "collider": {
+      "name": "claw-hammer-hickory_collider.fbx",
+      "bytes": 13324,
+      "sha256": "40132ac4f3892d2c7e884eab500c4eb757c875f5b30e70f5c5367f2de28d36b6"
+    },
+    "lod1": {
+      "name": "claw-hammer-hickory_lod1.fbx",
+      "bytes": 162700,
+      "sha256": "32467574307ff5aee530502bf0a5862b704c6d0aa4398cf2f3a0dd74a6292d86"
+    }
+  },
+  "textures": {
+    "albedo": {
+      "name": "albedo.png",
+      "bytes": 373835
+    },
+    "roughness": {
+      "name": "roughness.png",
+      "bytes": 246613
+    },
+    "metallic": {
+      "name": "metallic.png",
+      "bytes": 11198
+    },
+    "normal": {
+      "name": "normal.png",
+      "bytes": 602694
+    },
+    "ao": {
+      "name": "ao.png",
+      "bytes": 128116
+    },
+    "metallic_smoothness": {
+      "name": "metallic_smoothness.png",
+      "bytes": 349839
+    }
+  },
+  "reimport": {
+    "fbx": {
+      "ok": true,
+      "file": "claw-hammer-hickory.fbx",
+      "file_bytes": 207324,
+      "mesh_objects": 1,
+      "vertices": 975,
+      "triangles": 1938,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_claw-hammer-hickory"
+      ],
+      "bbox_min_m": [
+        -0.16512,
+        -0.06757,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.16512,
+        0.06757,
+        0.03541
+      ],
+      "dimensions_m": [
+        0.33023,
+        0.13513,
+        0.03541
+      ]
+    },
+    "lod1": {
+      "ok": true,
+      "file": "claw-hammer-hickory_lod1.fbx",
+      "file_bytes": 162700,
+      "mesh_objects": 1,
+      "vertices": 669,
+      "triangles": 1326,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_claw-hammer-hickory"
+      ],
+      "bbox_min_m": [
+        -0.16512,
+        -0.06757,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.16511,
+        0.06748,
+        0.0353
+      ],
+      "dimensions_m": [
+        0.33023,
+        0.13505,
+        0.0353
+      ]
+    },
+    "glb": {
+      "ok": true,
+      "file": "claw-hammer-hickory.glb",
+      "file_bytes": 1735716,
+      "mesh_objects": 1,
+      "vertices": 1688,
+      "triangles": 1938,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_claw-hammer-hickory"
+      ],
+      "bbox_min_m": [
+        -0.16512,
+        -0.06757,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.16512,
+        0.06757,
+        0.03541
+      ],
+      "dimensions_m": [
+        0.33023,
+        0.13513,
+        0.03541
+      ]
+    }
+  }
+}

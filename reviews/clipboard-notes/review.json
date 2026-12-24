@@ -1,0 +1,173 @@
+{
+  "prop_id": "clipboard-notes",
+  "round": 2,
+  "reviewed_at": "2026-12-25T00:00:00Z",
+  "reviewer_model": "claude-opus-5-6 (effort:max, independent)",
+  "verdict": "PASS",
+  "blind_identification": "A light wooden clipboard lying flat, with a sprung metal lever clip holding a small stack of printed paper whose front corner curls up. Used for carrying and writing on documents. Identified immediately.",
+  "evidence_inspected": [
+    "01_hero_blind.png",
+    "02_multiview_sheet.png",
+    "03_clay_wire_sheet.png",
+    "04_closeup_joints.png",
+    "05_cross_section.png",
+    "06_export_reimport_compare.png",
+    "metrics.json"
+  ],
+  "parts_checked": [
+    {
+      "id": "P01",
+      "name": "clipboard_board",
+      "status": "PASS"
+    },
+    {
+      "id": "P02",
+      "name": "clipboard_base_plate",
+      "status": "PASS"
+    },
+    {
+      "id": "P03",
+      "name": "clipboard_clip_plate (lever, jaw lip, spring window)",
+      "status": "PASS"
+    },
+    {
+      "id": "P04",
+      "name": "clipboard_lug_l / clipboard_lug_r",
+      "status": "PASS"
+    },
+    {
+      "id": "P05",
+      "name": "clipboard_cheek_l / clipboard_cheek_r",
+      "status": "PASS"
+    },
+    {
+      "id": "P06",
+      "name": "clipboard_hinge_pin with clipboard_pin_head_l / clipboard_pin_head_r",
+      "status": "PASS"
+    },
+    {
+      "id": "P07",
+      "name": "clipboard_spring",
+      "status": "PASS"
+    },
+    {
+      "id": "P08",
+      "name": "clipboard_rivet_head_l / _r with clipboard_rivet_shank_l / _r",
+      "status": "PASS"
+    },
+    {
+      "id": "P09",
+      "name": "clipboard_sheet_0 (lower sheets)",
+      "status": "PASS"
+    },
+    {
+      "id": "P10",
+      "name": "clipboard_sheet_top (printed, curled corner)",
+      "status": "PASS"
+    }
+  ],
+  "joints_checked": [
+    {
+      "id": "J01",
+      "pair": "clipboard_board <-> floor",
+      "intent": "grounding",
+      "status": "PASS",
+      "note": "Board underside is at z 0.000 m and lies flat."
+    },
+    {
+      "id": "J02",
+      "pair": "clipboard_base_plate <-> clipboard_board",
+      "intent": "seating",
+      "status": "PASS",
+      "note": "Plate spans z 0.0047 to 0.0062 m, so it is set 0.3 mm into the board top at 0.005 m."
+    },
+    {
+      "id": "J03",
+      "pair": "clipboard_rivet_head/shank <-> base plate and board",
+      "intent": "fastener",
+      "status": "PASS",
+      "note": "Shanks reach z 0.0014 m, 3.6 mm into the 5 mm board. The dark square at the left rivet in 05-right lies where shank and board overlap, so I read it as a section-fill artefact."
+    },
+    {
+      "id": "J04",
+      "pair": "clipboard_lug_l/r <-> clipboard_base_plate",
+      "intent": "seating",
+      "status": "PASS",
+      "note": "Lug feet start at z 0.0052 m, 1.0 mm below the plate top. No gap visible in Macro 2 or Macro 3."
+    },
+    {
+      "id": "J05",
+      "pair": "clipboard_hinge_pin <-> lugs and cheeks",
+      "intent": "hinge",
+      "status": "PASS",
+      "note": "Pin spans x +/-0.0525 m through the cheeks (0.0484 to 0.0496) and lugs (0.0508 to 0.0522), and is capped by the pin heads."
+    },
+    {
+      "id": "J06",
+      "pair": "clipboard_spring <-> hinge pin, lever and base plate",
+      "intent": "spring bearing, both ends traced",
+      "status": "PASS",
+      "note": "Macro 1 shows the coil around the pin and the upper arm running under the lever. The lower arm is not visible in any image; metrics place the spring's lowest point at 0.0059 m, 0.3 mm below the plate top."
+    },
+    {
+      "id": "J07",
+      "pair": "clipboard_clip_plate jaw <-> clipboard_sheet_top",
+      "intent": "clamping contact",
+      "status": "PASS",
+      "note": "Jaw lowest point is 0.0066 m and the flat part of the top sheet starts at 0.0064 m. Macro 3 shows the lip resting on the paper along its full width."
+    },
+    {
+      "id": "J08",
+      "pair": "clipboard_sheet_0 <-> clipboard_board",
+      "intent": "resting contact",
+      "status": "PASS",
+      "note": "Stack underside is 0.0049 m on a board top of 0.005 m. The sheets now stop 3.2 mm short of the base plate, so the small overlap noted in round 1 is gone."
+    },
+    {
+      "id": "J09",
+      "pair": "clipboard_sheet_top <-> clipboard_sheet_0",
+      "intent": "resting contact",
+      "status": "PASS",
+      "note": "Both meet at z 0.0064 m. Only the curled corner lifts off, with a natural shadow beneath it in Macro 4."
+    }
+  ],
+  "structural_review": {
+    "fastening": "PASS - Two rivets hold the base plate, with shanks 3.6 mm deep in the board. The missing tails on the back are optional polish (F02).",
+    "load_path": "PASS - Lever tab to cheeks, hinge pin, lugs, base plate, rivets and board is continuous. The spring pushes the lever up behind the pivot, which closes the jaw on the paper.",
+    "stability": "PASS - Flat on the floor, centre of mass 5.1 mm high and near the origin, stability margin 0.114 m.",
+    "material_grain_direction": "PASS - Grain follows the board length on both faces, and ply lines run parallel to the faces around the edge in Macro 4."
+  },
+  "severity_counts": {
+    "S0": 0,
+    "S1": 0,
+    "S2": 0,
+    "S3": 3
+  },
+  "findings": [
+    {
+      "id": "F01",
+      "severity": "S3",
+      "location": "clipboard_board, top-face margins; 04 Macro 2 and Macro 4",
+      "observed": "The ply edge is now crisp, but the grain on the top face is still drawn as soft, evenly spaced raised bands, roughly 3 mm apart.",
+      "impact": "The board reads as plywood at hand-held distance. At macro range the top looks ribbed and slightly blurred next to the sharp edge.",
+      "fix_instruction": "Optional: lower the normal strength on the top face and add finer grain lines between the bands."
+    },
+    {
+      "id": "F02",
+      "severity": "S3",
+      "location": "clipboard_board underside; 02 Underside 3/4",
+      "observed": "The back is completely plain. The rivet shanks stop inside the board at z 0.0014 m, unchanged from round 1.",
+      "impact": "A rivet needs a formed tail to hold, so the back looks unfinished when the clipboard is picked up.",
+      "fix_instruction": "Optional: add two small brass rivet tails, flush or slightly recessed so that the board still sits at z=0."
+    },
+    {
+      "id": "F03",
+      "severity": "S3",
+      "location": "Pin heads and lug arcs; 04 Macro 2 and Macro 3",
+      "observed": "The lug arc has a visible polygon outline, and the pin head shows flat facets in its reflection.",
+      "impact": "Noticeable only at macro range.",
+      "fix_instruction": "Optional: the prop is at 1988 of 2000 triangles, so take any extra segments from the 516-triangle spring."
+    }
+  ],
+  "summary": "PASS: both round 1 S2 defects are fixed, with cream sheet edges free of black strips and clean ply lines around the board edge. The clip mechanism, seating, grounding, normals and exports are sound, and the three remaining points are optional polish."
+}

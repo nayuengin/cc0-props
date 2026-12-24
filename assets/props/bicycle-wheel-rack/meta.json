@@ -1,0 +1,55 @@
+{
+  "id": "bicycle-wheel-rack",
+  "name_ja": "スチールU字駐輪ラック",
+  "name_en": "Tubular Steel Bicycle Rack",
+  "category": "vehicle-props",
+  "budget_tier": "small",
+  "tags": [
+    "駐輪ラック",
+    "自転車スタンド",
+    "U字ラック",
+    "街路設備",
+    "鋼管",
+    "亜鉛めっき",
+    "bicycle rack",
+    "bike stand",
+    "street furniture",
+    "galvanized steel",
+    "steel pipe",
+    "urban"
+  ],
+  "description_ja": "太さ50mmの鋼管を1本曲げで仕上げた、逆U字型の駐輪ラックです。両脚は角を面取りしたベースプレートに溶接し、低い位置の横棒でつないで補強しています。プレートは片側4本、計8本の座金付き六角アンカーボルトで固定した形です。駅前や店先の駐輪スペース、歩道、公園などに置けます。",
+  "description_en": "An inverted-U bicycle stand bent from a single run of 50 mm galvanized steel pipe. Both legs are welded to chamfered base plates and braced by a low crossbar, and each plate is held down by four washered hex anchor bolts. Suits station forecourts, shopfronts, sidewalks and parks.",
+  "license": "CC0-1.0",
+  "triangles": 1976,
+  "lod1_triangles": 1606,
+  "collider_triangles": 24,
+  "dimensions_m": [
+    0.78,
+    0.16,
+    0.81937
+  ],
+  "texture_resolution": 512,
+  "has_lod1": true,
+  "has_glass": false,
+  "has_emission": false,
+  "formats": [
+    "fbx",
+    "glb",
+    "collider",
+    "lod1",
+    "unitypackage"
+  ],
+  "pbr_maps": [
+    "albedo",
+    "ao",
+    "metallic",
+    "metallic_smoothness",
+    "normal",
+    "roughness"
+  ],
+  "script_path": "scripts/props/vehicle-props/bicycle-wheel-rack.py",
+  "hard_gate_pass": true,
+  "unity_verified": true,
+  "unity_version": "2022.3.22f1"
+}

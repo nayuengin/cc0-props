@@ -1,0 +1,201 @@
+{
+  "prop_id": "chabudai-low-table",
+  "round": 3,
+  "reviewed_at": "2026-12-25T00:00:00Z",
+  "reviewer_model": "claude-opus-5-6 (effort:max, independent)",
+  "verdict": "PASS",
+  "blind_identification": "A round, low Japanese dining table (chabudai) in dark brown wood with four outward-bowed legs. Diagonal struts with small brass fittings behind the legs suggest that the legs fold. Object and purpose were clear at once.",
+  "evidence_inspected": [
+    "01_hero_blind.png",
+    "02_multiview_sheet.png",
+    "03_clay_wire_sheet.png",
+    "04_closeup_joints.png",
+    "05_cross_section.png",
+    "06_export_reimport_compare.png",
+    "metrics.json"
+  ],
+  "parts_checked": [
+    {
+      "id": "P01",
+      "name": "walnut_tabletop",
+      "status": "PASS"
+    },
+    {
+      "id": "P02",
+      "name": "under_apron_ring",
+      "status": "PASS"
+    },
+    {
+      "id": "P03",
+      "name": "batten_left / batten_right",
+      "status": "PASS"
+    },
+    {
+      "id": "P04",
+      "name": "bowed legs x4",
+      "status": "PASS"
+    },
+    {
+      "id": "P05",
+      "name": "knuckle cheeks x8",
+      "status": "PASS"
+    },
+    {
+      "id": "P06",
+      "name": "brass knuckle pins x4",
+      "status": "PASS"
+    },
+    {
+      "id": "P07",
+      "name": "hinge plates x4 and hinge screws x8",
+      "status": "PASS"
+    },
+    {
+      "id": "P08",
+      "name": "hinge lugs x4",
+      "status": "PASS"
+    },
+    {
+      "id": "P09",
+      "name": "lock struts x4",
+      "status": "PASS"
+    },
+    {
+      "id": "P10",
+      "name": "strut pins x4",
+      "status": "PASS"
+    },
+    {
+      "id": "P11",
+      "name": "strut keepers x4",
+      "status": "PASS"
+    }
+  ],
+  "joints_checked": [
+    {
+      "id": "J01",
+      "pair": "walnut_tabletop <-> under_apron_ring",
+      "intent": "housing",
+      "status": "PASS",
+      "note": "Ring top z=0.309 vs tabletop underside z=0.304: 5 mm seated."
+    },
+    {
+      "id": "J02",
+      "pair": "walnut_tabletop <-> battens",
+      "intent": "housing",
+      "status": "PASS",
+      "note": "Batten top z=0.308 vs underside z=0.304: 4 mm seated. The thin dark sliver between them in 05-left lies inside this overlap, so I read it as a section-fill artefact, not a gap."
+    },
+    {
+      "id": "J03",
+      "pair": "battens <-> under_apron_ring",
+      "intent": "housing",
+      "status": "PASS",
+      "note": "The outer corners of the batten ends reach about 0.334 m from centre, inside the ring's 0.345 m outer radius. The ring's inner radius is not in the metrics, but 05-left shows the batten running up to the ring."
+    },
+    {
+      "id": "J04",
+      "pair": "walnut_tabletop <-> knuckle cheeks",
+      "intent": "housing",
+      "status": "PASS",
+      "note": "Cheek top z=0.308: 4 mm seated."
+    },
+    {
+      "id": "J05",
+      "pair": "knuckle cheeks <-> leg tongue (knuckle pin)",
+      "intent": "fastener",
+      "status": "PASS",
+      "note": "Macro 2 shows the brass pin collar seated on the cheek face, and rotation clearance is visible at the leg shoulder."
+    },
+    {
+      "id": "J06",
+      "pair": "leg <-> hinge plate",
+      "intent": "fastener",
+      "status": "PASS",
+      "note": "Macro 3 shows two slotted screws in the plate, which is let into the leg with only a thin edge showing."
+    },
+    {
+      "id": "J07",
+      "pair": "hinge lug <-> lock strut (strut pin)",
+      "intent": "fastener",
+      "status": "PASS",
+      "note": "Round 2 F01 resolved. In the round 2 Macro 3 a short brass line crossed the lower edge of the strut foot; from the same camera in round 3 that edge is plain wood. The lug's bounding box still puts a square corner about 8.4 mm from the pin axis, equal to the foot radius, so its overall size looks unchanged and the corner appears to have been cut back. Only one hinge is shown close up; the other three have mirrored bounding boxes and the same triangle counts."
+    },
+    {
+      "id": "J08",
+      "pair": "lock strut <-> strut keeper",
+      "intent": "mortise",
+      "status": "PASS",
+      "note": "The strut head enters a real open mortise in Macro 4 and reaches z=0.3043, touching the tabletop underside at z=0.304."
+    },
+    {
+      "id": "J09",
+      "pair": "strut keeper <-> walnut_tabletop",
+      "intent": "housing",
+      "status": "PASS",
+      "note": "Keeper top z=0.308: 4 mm seated."
+    },
+    {
+      "id": "J10",
+      "pair": "leg feet <-> floor",
+      "intent": "grounding",
+      "status": "PASS",
+      "note": "All four legs have z min 0.0, and Macro 1 shows flat feet with contact shadows and smooth leg outlines."
+    }
+  ],
+  "structural_review": {
+    "fastening": "PASS - Cheeks, keepers, apron and battens are housed 4-5 mm into the top. Legs and struts are pinned, and the hinge plates are screwed to the legs with two screws each.",
+    "load_path": "PASS - Top to housed cheeks to brass pin to leg to floor, with a diagonal strut from mid-leg to a keeper under the top.",
+    "stability": "PASS - Stability margin 0.2436 m, centre of mass on the axis at z=0.294 m, all four legs reach z=0.",
+    "material_grain_direction": "PASS - Grain runs along the legs and struts and around the apron ring, and the battens cross the tabletop grain."
+  },
+  "severity_counts": {
+    "S0": 0,
+    "S1": 0,
+    "S2": 0,
+    "S3": 5
+  },
+  "findings": [
+    {
+      "id": "F01",
+      "severity": "S3",
+      "location": "Underside of the top and apron ring; 04 Macro 2 and Macro 4",
+      "observed": "The grain is embossed as raised ridges a few millimetres apart, strongest on the apron ring and the underside of the top. Unchanged since round 2 (F02). There is still no close-up of the upper face, so I could not check the relief there.",
+      "impact": "Up close under the table it looks brushed or rough-sawn, not like finished walnut. It still reads clearly as wood, so it does not block acceptance.",
+      "fix_instruction": "Optional: reduce the wood normal strength by about half and add one macro of the tabletop surface."
+    },
+    {
+      "id": "F02",
+      "severity": "S3",
+      "location": "walnut_tabletop; 01 hero and 02 Top view",
+      "observed": "The top shows broad, faint tone changes but no board joints, while both descriptions still call it edge-glued. Unchanged since round 2 (F03).",
+      "impact": "The listing describes a feature the viewer cannot make out.",
+      "fix_instruction": "Optional: add thin glue lines between 5-7 boards, or remove the edge-glued wording from both descriptions."
+    },
+    {
+      "id": "F03",
+      "severity": "S3",
+      "location": "Knuckle pin collar and strut pin head; 04 Macro 2 and Macro 3",
+      "observed": "The collar outline shows about 16 straight sides, and the strut pin head is also visibly polygonal. Unchanged since round 2 (F04).",
+      "impact": "Only noticeable at very close range under the table.",
+      "fix_instruction": "Optional: use more sides and fewer rings on the knuckle pins. For example, 24 sides with 6 rings needs 288 triangles against 320 now."
+    },
+    {
+      "id": "F04",
+      "severity": "S3",
+      "location": "LOD1; 06 and metrics.json",
+      "observed": "LOD1 has 5894 tris against 7964, a saving of 26 percent, the same as in round 2 (F05). Shape, supports and materials match.",
+      "impact": "It is a valid LOD, but the performance benefit at distance is small.",
+      "fix_instruction": "Optional: aim for about 50 percent by simplifying pins, screws and rim rows first while keeping legs and struts intact."
+    },
+    {
+      "id": "F05",
+      "severity": "S3",
+      "location": "Legs; 04 Macro 3",
+      "observed": "The boundaries between light and dark grain on the leg are stepped like saw teeth instead of tapering off smoothly.",
+      "impact": "Only noticeable with the camera very close to a leg. In the hero and multiview images the grain looks natural.",
+      "fix_instruction": "Optional: soften the colour transition in the wood grain, or add finer noise along its edges."
+    }
+  ],
+  "summary": "PASS: the only round 2 blocker is fixed, because the brass line that crossed the strut foot no longer appears from the same camera. I found no S0, S1 or S2 issue in the structure, normals, UVs or exports, and the five remaining S3 items are optional polish."
+}

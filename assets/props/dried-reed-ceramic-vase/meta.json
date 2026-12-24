@@ -1,0 +1,55 @@
+{
+  "id": "dried-reed-ceramic-vase",
+  "name_ja": "マット陶器フラワーベースとドライ枝",
+  "name_en": "Sculpted Ceramic Vase with Botanical Stems",
+  "category": "plants",
+  "budget_tier": "medium",
+  "tags": [
+    "花瓶",
+    "フラワーベース",
+    "ドライフラワー",
+    "ユーカリ",
+    "陶器",
+    "インテリア",
+    "vase",
+    "stoneware",
+    "amphora",
+    "dried stems",
+    "eucalyptus",
+    "decor"
+  ],
+  "description_ja": "砂色のマットな炻器で作った双耳のアンフォラ型フラワーベースです。口縁から底まで実際の肉厚があり、高台は素焼きのまま残しています。ドライユーカリ4本と実付きの枝3本を、内底から口縁にもたせて左右非対称に生けました。",
+  "description_en": "Twin-handled amphora vase in matte sand stoneware with real wall thickness from lip to floor and an unglazed foot ring. Four dried eucalyptus stems and three seed-pod stems stand on the inner floor, lean on the lip and fan out asymmetrically.",
+  "license": "CC0-1.0",
+  "triangles": 4896,
+  "lod1_triangles": 3378,
+  "collider_triangles": 72,
+  "dimensions_m": [
+    0.22134,
+    0.20151,
+    0.51986
+  ],
+  "texture_resolution": 2048,
+  "has_lod1": true,
+  "has_glass": false,
+  "has_emission": false,
+  "formats": [
+    "fbx",
+    "glb",
+    "collider",
+    "lod1",
+    "unitypackage"
+  ],
+  "pbr_maps": [
+    "albedo",
+    "ao",
+    "metallic",
+    "metallic_smoothness",
+    "normal",
+    "roughness"
+  ],
+  "script_path": "scripts/props/plants/dried-reed-ceramic-vase.py",
+  "hard_gate_pass": true,
+  "unity_verified": true,
+  "unity_version": "2022.3.22f1"
+}

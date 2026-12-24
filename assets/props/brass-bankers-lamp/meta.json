@@ -1,0 +1,60 @@
+{
+  "id": "brass-bankers-lamp",
+  "name_ja": "真鍮バンカーズランプ",
+  "name_en": "Brass Bankers Lamp",
+  "category": "lighting",
+  "budget_tier": "medium",
+  "tags": [
+    "バンカーズランプ",
+    "デスクランプ",
+    "卓上照明",
+    "真鍮",
+    "ガラスシェード",
+    "書斎",
+    "図書館",
+    "レトロ",
+    "bankers lamp",
+    "desk lamp",
+    "brass",
+    "emerald glass",
+    "library",
+    "study",
+    "vintage",
+    "lighting"
+  ],
+  "description_ja": "段付きの真鍮台座からグースネックのアームが伸び、エメラルドグリーンのガラスシェードを支える、書斎や図書館の定番デスクランプです。ローレット付きのつまみねじ、どんぐり形の引き手が付いたボールチェーン、束ねた布巻きコードとプラグまで、すべて立体で作り込んでいます。",
+  "description_en": "Classic library desk lamp: a stepped aged-brass base and gooseneck arm carry an emerald glass shade. The knurled thumbscrews, beaded pull chain with acorn finial, and coiled fabric cord with plug are all modelled as real geometry.",
+  "license": "CC0-1.0",
+  "triangles": 4998,
+  "lod1_triangles": 4152,
+  "collider_triangles": 72,
+  "dimensions_m": [
+    0.27,
+    0.18925,
+    0.38
+  ],
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "has_glass": true,
+  "has_emission": true,
+  "formats": [
+    "fbx",
+    "glb",
+    "collider",
+    "lod1",
+    "unitypackage"
+  ],
+  "pbr_maps": [
+    "albedo",
+    "ao",
+    "emission",
+    "metallic",
+    "metallic_smoothness",
+    "normal",
+    "roughness"
+  ],
+  "script_path": "scripts/props/lighting/brass-bankers-lamp.py",
+  "hard_gate_pass": true,
+  "unity_verified": true,
+  "unity_version": "2022.3.22f1"
+}

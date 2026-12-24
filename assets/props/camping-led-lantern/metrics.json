@@ -1,0 +1,622 @@
+{
+  "prop_id": "camping-led-lantern",
+  "budget_tier": "small",
+  "budget_range_tris": [
+    150,
+    2000
+  ],
+  "triangles": 1998,
+  "polygons": 1244,
+  "vertices": 1025,
+  "invalid_vertices": 0,
+  "degenerate_faces": 0,
+  "zero_length_edges": 0,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "loose_vertices": 0,
+  "missing_material_faces": 0,
+  "uv_layers_min": 2,
+  "bbox_min_m": [
+    -0.065,
+    -0.065,
+    0.0
+  ],
+  "bbox_max_m": [
+    0.065,
+    0.065,
+    0.23
+  ],
+  "dimensions_m": [
+    0.13,
+    0.13,
+    0.23
+  ],
+  "center_of_mass_m": [
+    0.00029,
+    -0.00078,
+    0.09324
+  ],
+  "stability_margin_m": 0.05938,
+  "wall_mounted": false,
+  "grounded_ok": true,
+  "centered_ok": true,
+  "stable_ok": true,
+  "within_budget": true,
+  "hard_gate_pass": true,
+  "hard_gate_errors": [],
+  "parts": [
+    {
+      "name": "rubber_base_ring",
+      "triangles": 190,
+      "vertices": 97,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_camping-led-lantern"
+      ],
+      "bbox_min_m": [
+        -0.065,
+        -0.065,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.065,
+        0.065,
+        0.0528
+      ]
+    },
+    {
+      "name": "body_collar",
+      "triangles": 190,
+      "vertices": 97,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_camping-led-lantern"
+      ],
+      "bbox_min_m": [
+        -0.055,
+        -0.055,
+        0.02
+      ],
+      "bbox_max_m": [
+        0.055,
+        0.055,
+        0.064
+      ]
+    },
+    {
+      "name": "usb_port_boss",
+      "triangles": 60,
+      "vertices": 32,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_camping-led-lantern"
+      ],
+      "bbox_min_m": [
+        0.0321,
+        -0.0451,
+        0.0395
+      ],
+      "bbox_max_m": [
+        0.0489,
+        -0.0279,
+        0.0485
+      ]
+    },
+    {
+      "name": "usb_tongue",
+      "triangles": 12,
+      "vertices": 8,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_camping-led-lantern"
+      ],
+      "bbox_min_m": [
+        0.0384,
+        -0.0411,
+        0.0436
+      ],
+      "bbox_max_m": [
+        0.0452,
+        -0.0342,
+        0.0445
+      ]
+    },
+    {
+      "name": "usb_flap",
+      "triangles": 20,
+      "vertices": 12,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_camping-led-lantern"
+      ],
+      "bbox_min_m": [
+        0.0383,
+        -0.0462,
+        0.0323
+      ],
+      "bbox_max_m": [
+        0.0503,
+        -0.0336,
+        0.0417
+      ]
+    },
+    {
+      "name": "usb_flap_plug",
+      "triangles": 12,
+      "vertices": 8,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_camping-led-lantern"
+      ],
+      "bbox_min_m": [
+        0.0422,
+        -0.0455,
+        0.0347
+      ],
+      "bbox_max_m": [
+        0.0499,
+        -0.0374,
+        0.0385
+      ]
+    },
+    {
+      "name": "dimmer_knob",
+      "triangles": 116,
+      "vertices": 60,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_camping-led-lantern"
+      ],
+      "bbox_min_m": [
+        -0.0113,
+        -0.0642,
+        0.0308
+      ],
+      "bbox_max_m": [
+        0.0113,
+        -0.051,
+        0.0522
+      ]
+    },
+    {
+      "name": "knob_mark",
+      "triangles": 12,
+      "vertices": 8,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_camping-led-lantern"
+      ],
+      "bbox_min_m": [
+        -0.0007,
+        -0.0647,
+        0.044
+      ],
+      "bbox_max_m": [
+        0.0007,
+        -0.0636,
+        0.049
+      ]
+    },
+    {
+      "name": "vented_cap",
+      "triangles": 550,
+      "vertices": 263,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_camping-led-lantern"
+      ],
+      "bbox_min_m": [
+        -0.0564,
+        -0.0564,
+        0.149
+      ],
+      "bbox_max_m": [
+        0.0564,
+        0.0564,
+        0.1896
+      ]
+    },
+    {
+      "name": "hinge_pin",
+      "triangles": 44,
+      "vertices": 24,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_camping-led-lantern"
+      ],
+      "bbox_min_m": [
+        -0.0602,
+        -0.0045,
+        0.151
+      ],
+      "bbox_max_m": [
+        0.0602,
+        0.0045,
+        0.16
+      ]
+    },
+    {
+      "name": "led_mount_lower",
+      "triangles": 20,
+      "vertices": 12,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_camping-led-lantern"
+      ],
+      "bbox_min_m": [
+        -0.0113,
+        -0.0118,
+        0.061
+      ],
+      "bbox_max_m": [
+        0.0113,
+        0.0118,
+        0.069
+      ]
+    },
+    {
+      "name": "led_mount_upper",
+      "triangles": 20,
+      "vertices": 12,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_camping-led-lantern"
+      ],
+      "bbox_min_m": [
+        -0.0113,
+        -0.0118,
+        0.143
+      ],
+      "bbox_max_m": [
+        0.0113,
+        0.0118,
+        0.1505
+      ]
+    },
+    {
+      "name": "led_filament_0",
+      "triangles": 28,
+      "vertices": 16,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_camping-led-lantern"
+      ],
+      "bbox_min_m": [
+        0.0066,
+        0.0023,
+        0.0665
+      ],
+      "bbox_max_m": [
+        0.0094,
+        0.0051,
+        0.1455
+      ]
+    },
+    {
+      "name": "led_filament_1",
+      "triangles": 28,
+      "vertices": 16,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_camping-led-lantern"
+      ],
+      "bbox_min_m": [
+        -0.0051,
+        0.0066,
+        0.0665
+      ],
+      "bbox_max_m": [
+        -0.0023,
+        0.0094,
+        0.1455
+      ]
+    },
+    {
+      "name": "led_filament_2",
+      "triangles": 28,
+      "vertices": 16,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_camping-led-lantern"
+      ],
+      "bbox_min_m": [
+        -0.0094,
+        -0.0051,
+        0.0665
+      ],
+      "bbox_max_m": [
+        -0.0066,
+        -0.0023,
+        0.1455
+      ]
+    },
+    {
+      "name": "led_filament_3",
+      "triangles": 28,
+      "vertices": 16,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_camping-led-lantern"
+      ],
+      "bbox_min_m": [
+        0.0023,
+        -0.0094,
+        0.0665
+      ],
+      "bbox_max_m": [
+        0.0051,
+        -0.0066,
+        0.1455
+      ]
+    },
+    {
+      "name": "guard_pillar_0",
+      "triangles": 20,
+      "vertices": 12,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_camping-led-lantern"
+      ],
+      "bbox_min_m": [
+        -0.0032,
+        0.0437,
+        0.059
+      ],
+      "bbox_max_m": [
+        0.0032,
+        0.0493,
+        0.156
+      ]
+    },
+    {
+      "name": "guard_pillar_1",
+      "triangles": 20,
+      "vertices": 12,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_camping-led-lantern"
+      ],
+      "bbox_min_m": [
+        -0.0435,
+        -0.026,
+        0.059
+      ],
+      "bbox_max_m": [
+        -0.0371,
+        -0.0205,
+        0.156
+      ]
+    },
+    {
+      "name": "guard_pillar_2",
+      "triangles": 20,
+      "vertices": 12,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_camping-led-lantern"
+      ],
+      "bbox_min_m": [
+        0.0371,
+        -0.026,
+        0.059
+      ],
+      "bbox_max_m": [
+        0.0435,
+        -0.0205,
+        0.156
+      ]
+    },
+    {
+      "name": "wire_bail",
+      "triangles": 460,
+      "vertices": 232,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_camping-led-lantern"
+      ],
+      "bbox_min_m": [
+        -0.0649,
+        -0.0021,
+        0.1534
+      ],
+      "bbox_max_m": [
+        0.0649,
+        0.0021,
+        0.23
+      ]
+    },
+    {
+      "name": "clear_cylinder",
+      "triangles": 120,
+      "vertices": 60,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "lantern_polycarbonate"
+      ],
+      "bbox_min_m": [
+        -0.038,
+        -0.038,
+        0.061
+      ],
+      "bbox_max_m": [
+        0.038,
+        0.038,
+        0.1505
+      ]
+    }
+  ],
+  "built_at_utc": "2026-12-24T19:04:11.135352+00:00",
+  "blender_version": "4.5.13 LTS",
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "lod1_triangles": 1664,
+  "collider_triangles": 72,
+  "collider_mode": "convex",
+  "has_glass": true,
+  "has_emission": true,
+  "files": {
+    "fbx": {
+      "name": "camping-led-lantern.fbx",
+      "bytes": 199628,
+      "sha256": "8954623c9d0e5a7d51e2f90bc6ffb5e482881918ba627aa1fd551c86da907204"
+    },
+    "glb": {
+      "name": "camping-led-lantern.glb",
+      "bytes": 2444160,
+      "sha256": "960eb6e980bf72602d79d318c96a8d7196206a066e35e279a5eee5d5c0bddb21"
+    },
+    "collider": {
+      "name": "camping-led-lantern_collider.fbx",
+      "bytes": 13372,
+      "sha256": "24a5e977fda995e91f373d758636b9948554aa6b007b7ecd992704149498fd84"
+    },
+    "lod1": {
+      "name": "camping-led-lantern_lod1.fbx",
+      "bytes": 187484,
+      "sha256": "0aa3704a5dec36a31d0ba7074906a200c35ca51e7987027aa0f51e2e0b0b8e3c"
+    }
+  },
+  "textures": {
+    "albedo": {
+      "name": "albedo.png",
+      "bytes": 597295
+    },
+    "roughness": {
+      "name": "roughness.png",
+      "bytes": 328115
+    },
+    "metallic": {
+      "name": "metallic.png",
+      "bytes": 29278
+    },
+    "normal": {
+      "name": "normal.png",
+      "bytes": 589455
+    },
+    "ao": {
+      "name": "ao.png",
+      "bytes": 344868
+    },
+    "emission": {
+      "name": "emission.png",
+      "bytes": 65511
+    },
+    "metallic_smoothness": {
+      "name": "metallic_smoothness.png",
+      "bytes": 507547
+    }
+  },
+  "reimport": {
+    "fbx": {
+      "ok": true,
+      "file": "camping-led-lantern.fbx",
+      "file_bytes": 199628,
+      "mesh_objects": 2,
+      "vertices": 1025,
+      "triangles": 1998,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_camping-led-lantern",
+        "lantern_polycarbonate"
+      ],
+      "bbox_min_m": [
+        -0.065,
+        -0.065,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.065,
+        0.065,
+        0.23
+      ],
+      "dimensions_m": [
+        0.13,
+        0.13,
+        0.23
+      ]
+    },
+    "lod1": {
+      "ok": true,
+      "file": "camping-led-lantern_lod1.fbx",
+      "file_bytes": 187484,
+      "mesh_objects": 2,
+      "vertices": 858,
+      "triangles": 1664,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_camping-led-lantern",
+        "lantern_polycarbonate"
+      ],
+      "bbox_min_m": [
+        -0.065,
+        -0.065,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.065,
+        0.065,
+        0.23
+      ],
+      "dimensions_m": [
+        0.13,
+        0.13,
+        0.23
+      ]
+    },
+    "glb": {
+      "ok": true,
+      "file": "camping-led-lantern.glb",
+      "file_bytes": 2444160,
+      "mesh_objects": 2,
+      "vertices": 2268,
+      "triangles": 1998,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_camping-led-lantern",
+        "lantern_polycarbonate"
+      ],
+      "bbox_min_m": [
+        -0.065,
+        -0.065,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.065,
+        0.065,
+        0.23
+      ],
+      "dimensions_m": [
+        0.13,
+        0.13,
+        0.23
+      ]
+    }
+  }
+}

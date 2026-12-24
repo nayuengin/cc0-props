@@ -1,0 +1,55 @@
+{
+  "id": "claw-hammer-hickory",
+  "name_ja": "ヒッコリー柄クローハンマー",
+  "name_en": "Hickory Handle Claw Hammer",
+  "category": "tools",
+  "budget_tier": "small",
+  "tags": [
+    "ハンマー",
+    "金槌",
+    "釘抜き",
+    "大工道具",
+    "工具",
+    "木柄",
+    "hammer",
+    "claw hammer",
+    "hickory",
+    "carpentry",
+    "hand tool",
+    "workshop"
+  ],
+  "description_ja": "横に寝かせて置いた大工用クローハンマーです。中細りのヒッコリー柄が鍛造ヘッドの穴を貫通し、上端に木と鋼のくさびが見えます。八角の打撃部と、二股に割れた湾曲した釘抜き爪は磨き仕上げで、打撃部・爪先・柄尻の3点で接地します。",
+  "description_en": "Carpenter's claw hammer lying on its side. The waisted hickory handle runs right through the eye of the forged head and shows its wooden and steel wedges at the top. The octagonal poll and the split, curved nail-pulling claws are ground bright; poll, claw tip and butt all touch the ground.",
+  "license": "CC0-1.0",
+  "triangles": 1938,
+  "lod1_triangles": 1326,
+  "collider_triangles": 72,
+  "dimensions_m": [
+    0.33023,
+    0.13513,
+    0.03541
+  ],
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "has_glass": false,
+  "has_emission": false,
+  "formats": [
+    "fbx",
+    "glb",
+    "collider",
+    "lod1",
+    "unitypackage"
+  ],
+  "pbr_maps": [
+    "albedo",
+    "ao",
+    "metallic",
+    "metallic_smoothness",
+    "normal",
+    "roughness"
+  ],
+  "script_path": "scripts/props/tools/claw-hammer-hickory.py",
+  "hard_gate_pass": true,
+  "unity_verified": true,
+  "unity_version": "2022.3.22f1"
+}

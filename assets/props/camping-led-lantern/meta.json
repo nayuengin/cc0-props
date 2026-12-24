@@ -1,0 +1,58 @@
+{
+  "id": "camping-led-lantern",
+  "name_ja": "アウトドアLEDキャンプランタン",
+  "name_en": "Matte Olive Camping LED Lantern",
+  "category": "lighting",
+  "budget_tier": "small",
+  "tags": [
+    "照明",
+    "ランタン",
+    "キャンプ",
+    "アウトドア",
+    "LED",
+    "オリーブ",
+    "充電式",
+    "lighting",
+    "lantern",
+    "camping",
+    "outdoor",
+    "led lantern",
+    "olive",
+    "rechargeable"
+  ],
+  "description_ja": "つや消しオリーブの本体に、衝撃を受け止めるゴムの台座リングを履かせたLEDランタンです。透明な筒の中でフィラメント型のLEDが暖かく光り、3本のスチール支柱が通気口付きの天蓋を支えます。正面には真鍮の調光つまみ、その横にゴム蓋付きのUSB-C端子があり、上部のワイヤーハンドルで持ち運べます。",
+  "description_en": "A matte olive LED camping lantern on a shock-absorbing rubber base ring. Warm filament-style LEDs glow inside a clear cylinder, guarded by three steel pillars that carry a vented domed cap. The body has a scalloped brass dimmer knob and a recessed USB-C port with a rubber flap, and a steel wire bail hinges on side bosses.",
+  "license": "CC0-1.0",
+  "triangles": 1998,
+  "lod1_triangles": 1664,
+  "collider_triangles": 72,
+  "dimensions_m": [
+    0.13,
+    0.13,
+    0.23
+  ],
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "has_glass": true,
+  "has_emission": true,
+  "formats": [
+    "fbx",
+    "glb",
+    "collider",
+    "lod1",
+    "unitypackage"
+  ],
+  "pbr_maps": [
+    "albedo",
+    "ao",
+    "emission",
+    "metallic",
+    "metallic_smoothness",
+    "normal",
+    "roughness"
+  ],
+  "script_path": "scripts/props/lighting/camping-led-lantern.py",
+  "hard_gate_pass": true,
+  "unity_verified": true,
+  "unity_version": "2022.3.22f1"
+}

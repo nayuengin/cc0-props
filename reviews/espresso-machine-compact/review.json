@@ -1,0 +1,250 @@
+{
+  "prop_id": "espresso-machine-compact",
+  "round": 2,
+  "reviewed_at": "2026-12-25T00:00:00Z",
+  "reviewer_model": "claude-opus-5-6 (effort:max, independent)",
+  "verdict": "PASS",
+  "blind_identification": "A compact home espresso machine in satin stainless steel: a pressure gauge, three indicator lamps and three toggles on a black fascia, a wooden-handled portafilter with two spouts above a slotted drip tray, a steam wand on the right and a cup rail on top.",
+  "evidence_inspected": [
+    "01_hero_blind.png",
+    "02_multiview_sheet.png",
+    "03_clay_wire_sheet.png",
+    "04_closeup_joints.png",
+    "05_cross_section.png",
+    "06_export_reimport_compare.png",
+    "metrics.json"
+  ],
+  "parts_checked": [
+    {
+      "id": "P01",
+      "name": "column_and_head",
+      "status": "PASS"
+    },
+    {
+      "id": "P02",
+      "name": "base_housing",
+      "status": "PASS"
+    },
+    {
+      "id": "P03",
+      "name": "drip_tray_grate",
+      "status": "PASS"
+    },
+    {
+      "id": "P04",
+      "name": "feet (4)",
+      "status": "PASS"
+    },
+    {
+      "id": "P05",
+      "name": "control_fascia, lamps and toggles",
+      "status": "PASS"
+    },
+    {
+      "id": "P06",
+      "name": "pressure gauge: bezel, dial, ticks, needle and lens",
+      "status": "PASS"
+    },
+    {
+      "id": "P07",
+      "name": "group_head and portafilter_basket",
+      "status": "PASS"
+    },
+    {
+      "id": "P08",
+      "name": "spout_boss, bayonet lugs and spouts",
+      "status": "PASS"
+    },
+    {
+      "id": "P09",
+      "name": "handle_neck and walnut_handle",
+      "status": "PASS"
+    },
+    {
+      "id": "P10",
+      "name": "steam wand: socket, ball, tube, grip and nozzle",
+      "status": "PASS"
+    },
+    {
+      "id": "P11",
+      "name": "cup_rail, posts and cup_warmer_ribs",
+      "status": "PASS"
+    },
+    {
+      "id": "P12",
+      "name": "power_inlet and inlet_pins",
+      "status": "PASS"
+    },
+    {
+      "id": "P13",
+      "name": "rear_louvres",
+      "status": "PASS"
+    },
+    {
+      "id": "P14",
+      "name": "FBX and GLB re-imports",
+      "status": "PASS"
+    },
+    {
+      "id": "P15",
+      "name": "LOD1 re-import",
+      "status": "PASS"
+    }
+  ],
+  "joints_checked": [
+    {
+      "id": "J01",
+      "pair": "feet <-> base_housing",
+      "intent": "grounding",
+      "status": "PASS",
+      "note": "The feet stand at z=0 and meet the base with no visible gap in Macros 1 and 2 or in the underside view. They are merged into the base part, so the overlap depth cannot be read from the metrics."
+    },
+    {
+      "id": "J02",
+      "pair": "base_housing <-> column_and_head",
+      "intent": "seated joint",
+      "status": "PASS",
+      "note": "The column starts at z=0.048 and the base top is at z=0.054, a 6 mm overlap. The black strip in the section lies in that overlap and is not a gap."
+    },
+    {
+      "id": "J03",
+      "pair": "base_housing <-> drip_tray_grate",
+      "intent": "seated in recess",
+      "status": "PASS",
+      "note": "The underside of the grate is 2 mm below the base top, and both sections show open slots above a real cavity. Scaled from the section, the grate is a few millimetres wider than the cavity, so it rests on the rim."
+    },
+    {
+      "id": "J04",
+      "pair": "column_and_head <-> group_head",
+      "intent": "seated joint",
+      "status": "PASS",
+      "note": "The section shows the top of the group head running into the head. The black strip lies inside the head outline, so it marks overlapping solids and not a gap."
+    },
+    {
+      "id": "J05",
+      "pair": "group_head <-> portafilter_basket",
+      "intent": "bayonet lock",
+      "status": "PASS",
+      "note": "5.5 mm overlap in height, with a bayonet lug visible in Macro 3."
+    },
+    {
+      "id": "J06",
+      "pair": "portafilter_basket <-> handle_neck <-> walnut_handle",
+      "intent": "socket and ferrule",
+      "status": "PASS",
+      "note": "The neck enters the basket by 5.6 mm and the handle by 7.7 mm, with a metal collar at the wood."
+    },
+    {
+      "id": "J07",
+      "pair": "portafilter_basket <-> spout_boss <-> spouts",
+      "intent": "boss",
+      "status": "PASS",
+      "note": "The boss overlaps the basket by 2 mm and both spouts grow out of it."
+    },
+    {
+      "id": "J08",
+      "pair": "column_and_head <-> wand_socket <-> wand_ball",
+      "intent": "ball joint",
+      "status": "PASS",
+      "note": "The socket runs 4 mm into the side panel. The ball overlaps the socket by only 0.6 mm, but no gap is visible in any view."
+    },
+    {
+      "id": "J09",
+      "pair": "wand_ball <-> wand_tube <-> wand_nozzle",
+      "intent": "tube traced at both ends",
+      "status": "PASS",
+      "note": "The tube starts inside the ball, passes through the grip and overlaps the nozzle by 6.5 mm in height."
+    },
+    {
+      "id": "J10",
+      "pair": "column_and_head <-> rail posts <-> cup_rail",
+      "intent": "post mounting",
+      "status": "PASS",
+      "note": "The posts run 3 mm into the top and 1.2 mm into the rail, which is a closed loop."
+    },
+    {
+      "id": "J11",
+      "pair": "column_and_head <-> control_fascia",
+      "intent": "inset panel",
+      "status": "PASS",
+      "note": "The fascia is set 4 mm into the head and stands 3 mm proud of it."
+    },
+    {
+      "id": "J12",
+      "pair": "control_fascia <-> gauge, toggles and lamps",
+      "intent": "panel-mounted controls",
+      "status": "PASS",
+      "note": "Behind the front face of the fascia, the gauge runs 4 mm deep, the toggles 3 mm and the lamps 2 mm."
+    },
+    {
+      "id": "J13",
+      "pair": "column_and_head <-> power_inlet and rear_louvres",
+      "intent": "inset fittings",
+      "status": "PASS",
+      "note": "Both are set about 3.5 mm into the back panel."
+    }
+  ],
+  "structural_review": {
+    "fastening": "PASS - Every joint checked overlaps or is seated. The wand ball is the shallowest at 0.6 mm.",
+    "load_path": "PASS - Group head and portafilter load runs through the head and column into the base and four feet.",
+    "stability": "PASS - The machine stands at z=0 with a stability margin of 0.0976 m.",
+    "material_grain_direction": "PASS - The walnut grain runs along the length of the handle."
+  },
+  "severity_counts": {
+    "S0": 0,
+    "S1": 0,
+    "S2": 0,
+    "S3": 6
+  },
+  "findings": [
+    {
+      "id": "F01",
+      "severity": "S3",
+      "location": "walnut_handle (04 Macro 3)",
+      "observed": "Remainder of round 1 F02. The grain now runs lengthwise, the dark patch is gone and the outline is smooth, but the grain lines break into small stair-steps at macro distance.",
+      "impact": "The wood looks slightly pixelated when held very close. It does not show in the hero or orthographic views.",
+      "fix_instruction": "Optional: raise the texel density of the handle, or align its UV island with the texture rows, then re-bake."
+    },
+    {
+      "id": "F02",
+      "severity": "S3",
+      "location": "Steel side panels and column front (02 Right and Left, 04 Macros 1 and 3)",
+      "observed": "Small faint pits are scattered evenly over the steel, and no brushing direction is visible in any view, although the descriptions say brushed or hairline stainless steel.",
+      "impact": "Up close the steel looks slightly pitted and does not quite match its listing. At normal distance it still reads clearly as satin stainless steel.",
+      "fix_instruction": "Optional: replace the pits with fine directional brushing in the roughness and normal maps, or describe the finish as satin."
+    },
+    {
+      "id": "F03",
+      "severity": "S3",
+      "location": "LOD1 (06 middle panel, metrics.json)",
+      "observed": "LOD1 has 4346 triangles against 4988 in LOD0, a reduction of only 13%.",
+      "impact": "LOD1 looks right but saves little rendering cost.",
+      "fix_instruction": "Optional: simplify small parts such as gauge ticks, lamp bezels, toggle nuts and inlet pins, and leave the cup rail, group head and panel normals as they are."
+    },
+    {
+      "id": "F04",
+      "severity": "S3",
+      "location": "rear_louvres (02 Back)",
+      "observed": "Unchanged from round 1 F04: four raised slats with no visible openings between them.",
+      "impact": "They suggest ventilation without providing it, but only the back is affected.",
+      "fix_instruction": "Optional: cut shallow real slots under the slats."
+    },
+    {
+      "id": "F05",
+      "severity": "S3",
+      "location": "Indicator lamps, toggle tips and gauge bezel (04 Macro 4)",
+      "observed": "Unchanged from round 1 F06: the lit lenses look like flat pastel discs and their bezels are visibly polygonal. The toggle tips and the gauge bezel edge also show facets at this distance.",
+      "impact": "Minor loss of realism on small parts at macro distance. The lamps and gauge look round in the hero view.",
+      "fix_instruction": "Optional: use deeper lens colours with slightly weaker emission so the dome shading shows, and add a few segments to the bezels."
+    },
+    {
+      "id": "F06",
+      "severity": "S3",
+      "location": "Portafilter spouts (05 right panel)",
+      "observed": "Follow-up to round 1 F05. The lowest few millimetres of both spouts appear grey instead of cut orange, which would fit a short bore, but no view looks up into the outlets, so this is unconfirmed.",
+      "impact": "If the outlets are closed, it would show only when looking up from tray level.",
+      "fix_instruction": "Optional: add a close-up from below. If the ends are closed, cut a real bore at least 3 mm deep in each spout."
+    }
+  ],
+  "summary": "All three round 1 S2 defects are resolved: the side panels shade evenly in clay and PBR, the walnut handle has clear lengthwise grain and a smooth outline, and LOD1 matches LOD0 from the same camera. No S0, S1 or S2 defects were found, and the six S3 items are optional polish."
+}

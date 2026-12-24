@@ -1,0 +1,315 @@
+{
+  "prop_id": "bicycle-wheel-rack",
+  "budget_tier": "small",
+  "budget_range_tris": [
+    150,
+    2000
+  ],
+  "triangles": 1976,
+  "polygons": 1212,
+  "vertices": 1028,
+  "invalid_vertices": 0,
+  "degenerate_faces": 0,
+  "zero_length_edges": 0,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "loose_vertices": 0,
+  "missing_material_faces": 0,
+  "uv_layers_min": 2,
+  "bbox_min_m": [
+    -0.39,
+    -0.08,
+    0.0
+  ],
+  "bbox_max_m": [
+    0.39,
+    0.08,
+    0.81937
+  ],
+  "dimensions_m": [
+    0.78,
+    0.16,
+    0.81937
+  ],
+  "center_of_mass_m": [
+    0.0,
+    0.0,
+    0.33637
+  ],
+  "stability_margin_m": 0.08,
+  "wall_mounted": false,
+  "grounded_ok": true,
+  "centered_ok": true,
+  "stable_ok": true,
+  "within_budget": true,
+  "hard_gate_pass": true,
+  "hard_gate_errors": [],
+  "parts": [
+    {
+      "name": "pipe_arch",
+      "triangles": 1116,
+      "vertices": 560,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_bicycle-wheel-rack"
+      ],
+      "bbox_min_m": [
+        -0.3536,
+        -0.0345,
+        0.005
+      ],
+      "bbox_max_m": [
+        0.3536,
+        0.0345,
+        0.8194
+      ]
+    },
+    {
+      "name": "crossbar",
+      "triangles": 212,
+      "vertices": 108,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_bicycle-wheel-rack"
+      ],
+      "bbox_min_m": [
+        -0.3175,
+        -0.0239,
+        0.2215
+      ],
+      "bbox_max_m": [
+        0.3175,
+        0.0239,
+        0.2785
+      ]
+    },
+    {
+      "name": "base_plate_l",
+      "triangles": 44,
+      "vertices": 24,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_bicycle-wheel-rack"
+      ],
+      "bbox_min_m": [
+        -0.39,
+        -0.08,
+        0.0
+      ],
+      "bbox_max_m": [
+        -0.25,
+        0.08,
+        0.012
+      ]
+    },
+    {
+      "name": "base_plate_r",
+      "triangles": 44,
+      "vertices": 24,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_bicycle-wheel-rack"
+      ],
+      "bbox_min_m": [
+        0.25,
+        -0.08,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.39,
+        0.08,
+        0.012
+      ]
+    },
+    {
+      "name": "anchors_l",
+      "triangles": 280,
+      "vertices": 156,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_bicycle-wheel-rack"
+      ],
+      "bbox_min_m": [
+        -0.3808,
+        -0.0713,
+        0.003
+      ],
+      "bbox_max_m": [
+        -0.2593,
+        0.0712,
+        0.023
+      ]
+    },
+    {
+      "name": "anchors_r",
+      "triangles": 280,
+      "vertices": 156,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_bicycle-wheel-rack"
+      ],
+      "bbox_min_m": [
+        0.259,
+        -0.0714,
+        0.003
+      ],
+      "bbox_max_m": [
+        0.3811,
+        0.0711,
+        0.023
+      ]
+    }
+  ],
+  "built_at_utc": "2026-12-24T19:10:48.404515+00:00",
+  "blender_version": "4.5.13 LTS",
+  "texture_resolution": 512,
+  "has_lod1": true,
+  "lod1_triangles": 1606,
+  "collider_triangles": 24,
+  "collider_mode": "boxes",
+  "has_glass": false,
+  "has_emission": false,
+  "files": {
+    "fbx": {
+      "name": "bicycle-wheel-rack.fbx",
+      "bytes": 211564,
+      "sha256": "513c2bf399c6afa4460e24bcf056f38f91d1f28c747206e8c03f84ea40bf8f39"
+    },
+    "glb": {
+      "name": "bicycle-wheel-rack.glb",
+      "bytes": 491868,
+      "sha256": "6ca981ae32659e9faff52406e24be3230ca2ba86d018a2fa401b6d8e33b9e080"
+    },
+    "collider": {
+      "name": "bicycle-wheel-rack_collider.fbx",
+      "bytes": 13452,
+      "sha256": "dd8ab3603281f98a655d13fefa4407e9ab0d4cd67f9f876cbef05fdb2ba776dd"
+    },
+    "lod1": {
+      "name": "bicycle-wheel-rack_lod1.fbx",
+      "bytes": 194204,
+      "sha256": "8ed93fe89f1e931ca2b4c42d359dd9db4544bd650b65d590156fc73f8147992d"
+    }
+  },
+  "textures": {
+    "albedo": {
+      "name": "albedo.png",
+      "bytes": 107390
+    },
+    "roughness": {
+      "name": "roughness.png",
+      "bytes": 68340
+    },
+    "metallic": {
+      "name": "metallic.png",
+      "bytes": 3907
+    },
+    "normal": {
+      "name": "normal.png",
+      "bytes": 70384
+    },
+    "ao": {
+      "name": "ao.png",
+      "bytes": 51427
+    },
+    "metallic_smoothness": {
+      "name": "metallic_smoothness.png",
+      "bytes": 108248
+    }
+  },
+  "reimport": {
+    "fbx": {
+      "ok": true,
+      "file": "bicycle-wheel-rack.fbx",
+      "file_bytes": 211564,
+      "mesh_objects": 1,
+      "vertices": 1028,
+      "triangles": 1976,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_bicycle-wheel-rack"
+      ],
+      "bbox_min_m": [
+        -0.39,
+        -0.08,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.39,
+        0.08,
+        0.81937
+      ],
+      "dimensions_m": [
+        0.78,
+        0.16,
+        0.81937
+      ]
+    },
+    "lod1": {
+      "ok": true,
+      "file": "bicycle-wheel-rack_lod1.fbx",
+      "file_bytes": 194204,
+      "mesh_objects": 1,
+      "vertices": 843,
+      "triangles": 1606,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_bicycle-wheel-rack"
+      ],
+      "bbox_min_m": [
+        -0.39,
+        -0.08,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.39,
+        0.08,
+        0.81902
+      ],
+      "dimensions_m": [
+        0.78,
+        0.16,
+        0.81902
+      ]
+    },
+    "glb": {
+      "ok": true,
+      "file": "bicycle-wheel-rack.glb",
+      "file_bytes": 491868,
+      "mesh_objects": 1,
+      "vertices": 2038,
+      "triangles": 1976,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_bicycle-wheel-rack"
+      ],
+      "bbox_min_m": [
+        -0.39,
+        -0.08,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.39,
+        0.08,
+        0.81937
+      ],
+      "dimensions_m": [
+        0.78,
+        0.16,
+        0.81937
+      ]
+    }
+  }
+}

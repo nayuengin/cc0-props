@@ -1,0 +1,802 @@
+{
+  "prop_id": "espresso-machine-compact",
+  "budget_tier": "medium",
+  "budget_range_tris": [
+    400,
+    5000
+  ],
+  "triangles": 4988,
+  "polygons": 3015,
+  "vertices": 2646,
+  "invalid_vertices": 0,
+  "degenerate_faces": 0,
+  "zero_length_edges": 0,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "loose_vertices": 0,
+  "missing_material_faces": 0,
+  "uv_layers_min": 2,
+  "bbox_min_m": [
+    -0.12,
+    -0.13985,
+    0.0
+  ],
+  "bbox_max_m": [
+    0.12,
+    0.13985,
+    0.34
+  ],
+  "dimensions_m": [
+    0.24,
+    0.2797,
+    0.34
+  ],
+  "center_of_mass_m": [
+    -0.0106,
+    0.02073,
+    0.14783
+  ],
+  "stability_margin_m": 0.0976,
+  "wall_mounted": false,
+  "grounded_ok": true,
+  "centered_ok": true,
+  "stable_ok": true,
+  "within_budget": true,
+  "hard_gate_pass": true,
+  "hard_gate_errors": [],
+  "parts": [
+    {
+      "name": "base_housing",
+      "triangles": 476,
+      "vertices": 248,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_espresso-machine-compact"
+      ],
+      "bbox_min_m": [
+        -0.12,
+        -0.0982,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.096,
+        0.1398,
+        0.054
+      ]
+    },
+    {
+      "name": "column_and_head",
+      "triangles": 296,
+      "vertices": 150,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_espresso-machine-compact"
+      ],
+      "bbox_min_m": [
+        -0.1165,
+        -0.0702,
+        0.048
+      ],
+      "bbox_max_m": [
+        0.0925,
+        0.1363,
+        0.306
+      ]
+    },
+    {
+      "name": "drip_tray_grate",
+      "triangles": 304,
+      "vertices": 176,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_espresso-machine-compact"
+      ],
+      "bbox_min_m": [
+        -0.106,
+        -0.0922,
+        0.052
+      ],
+      "bbox_max_m": [
+        0.082,
+        0.0378,
+        0.0578
+      ]
+    },
+    {
+      "name": "control_fascia",
+      "triangles": 68,
+      "vertices": 36,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_espresso-machine-compact"
+      ],
+      "bbox_min_m": [
+        -0.109,
+        -0.0732,
+        0.2185
+      ],
+      "bbox_max_m": [
+        0.085,
+        -0.0662,
+        0.2835
+      ]
+    },
+    {
+      "name": "gauge_ticks",
+      "triangles": 84,
+      "vertices": 56,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_espresso-machine-compact"
+      ],
+      "bbox_min_m": [
+        -0.0963,
+        -0.0747,
+        0.2377
+      ],
+      "bbox_max_m": [
+        -0.0597,
+        -0.0739,
+        0.2693
+      ]
+    },
+    {
+      "name": "gauge_needle",
+      "triangles": 12,
+      "vertices": 8,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_espresso-machine-compact"
+      ],
+      "bbox_min_m": [
+        -0.0796,
+        -0.0759,
+        0.2475
+      ],
+      "bbox_max_m": [
+        -0.0735,
+        -0.0753,
+        0.2641
+      ]
+    },
+    {
+      "name": "pressure_gauge",
+      "triangles": 332,
+      "vertices": 170,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_espresso-machine-compact"
+      ],
+      "bbox_min_m": [
+        -0.1035,
+        -0.0817,
+        0.2256
+      ],
+      "bbox_max_m": [
+        -0.0525,
+        -0.0692,
+        0.2764
+      ]
+    },
+    {
+      "name": "toggle_switches",
+      "triangles": 348,
+      "vertices": 192,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_espresso-machine-compact"
+      ],
+      "bbox_min_m": [
+        -0.0288,
+        -0.094,
+        0.2296
+      ],
+      "bbox_max_m": [
+        0.0608,
+        -0.0702,
+        0.2494
+      ]
+    },
+    {
+      "name": "indicator_lamps",
+      "triangles": 336,
+      "vertices": 180,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_espresso-machine-compact"
+      ],
+      "bbox_min_m": [
+        -0.0272,
+        -0.0794,
+        0.2645
+      ],
+      "bbox_max_m": [
+        0.0592,
+        -0.0712,
+        0.2765
+      ]
+    },
+    {
+      "name": "group_head",
+      "triangles": 300,
+      "vertices": 152,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_espresso-machine-compact"
+      ],
+      "bbox_min_m": [
+        -0.0535,
+        -0.0594,
+        0.178
+      ],
+      "bbox_max_m": [
+        0.0295,
+        0.0231,
+        0.2125
+      ]
+    },
+    {
+      "name": "portafilter_basket",
+      "triangles": 240,
+      "vertices": 122,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_espresso-machine-compact"
+      ],
+      "bbox_min_m": [
+        -0.0465,
+        -0.0525,
+        0.1475
+      ],
+      "bbox_max_m": [
+        0.0225,
+        0.0162,
+        0.1835
+      ]
+    },
+    {
+      "name": "spout_boss",
+      "triangles": 72,
+      "vertices": 38,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_espresso-machine-compact"
+      ],
+      "bbox_min_m": [
+        -0.0225,
+        -0.0287,
+        0.137
+      ],
+      "bbox_max_m": [
+        -0.0015,
+        -0.0077,
+        0.1495
+      ]
+    },
+    {
+      "name": "bayonet_and_spouts",
+      "triangles": 304,
+      "vertices": 160,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_espresso-machine-compact"
+      ],
+      "bbox_min_m": [
+        -0.053,
+        -0.0252,
+        0.1215
+      ],
+      "bbox_max_m": [
+        0.029,
+        -0.0112,
+        0.179
+      ]
+    },
+    {
+      "name": "handle_neck",
+      "triangles": 140,
+      "vertices": 72,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_espresso-machine-compact"
+      ],
+      "bbox_min_m": [
+        -0.0225,
+        -0.0768,
+        0.155
+      ],
+      "bbox_max_m": [
+        -0.0015,
+        -0.0469,
+        0.1777
+      ]
+    },
+    {
+      "name": "walnut_handle",
+      "triangles": 440,
+      "vertices": 222,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_espresso-machine-compact"
+      ],
+      "bbox_min_m": [
+        -0.0262,
+        -0.1398,
+        0.1443
+      ],
+      "bbox_max_m": [
+        0.0022,
+        -0.0691,
+        0.1755
+      ]
+    },
+    {
+      "name": "wand_socket",
+      "triangles": 108,
+      "vertices": 56,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_espresso-machine-compact"
+      ],
+      "bbox_min_m": [
+        0.0885,
+        -0.0455,
+        0.2245
+      ],
+      "bbox_max_m": [
+        0.1005,
+        -0.0228,
+        0.2475
+      ]
+    },
+    {
+      "name": "wand_ball",
+      "triangles": 120,
+      "vertices": 62,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_espresso-machine-compact"
+      ],
+      "bbox_min_m": [
+        0.0999,
+        -0.0412,
+        0.2289
+      ],
+      "bbox_max_m": [
+        0.1112,
+        -0.0271,
+        0.2431
+      ]
+    },
+    {
+      "name": "wand_tube",
+      "triangles": 92,
+      "vertices": 48,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_espresso-machine-compact"
+      ],
+      "bbox_min_m": [
+        0.0999,
+        -0.084,
+        0.0843
+      ],
+      "bbox_max_m": [
+        0.1164,
+        -0.03,
+        0.2371
+      ]
+    },
+    {
+      "name": "wand_grip",
+      "triangles": 92,
+      "vertices": 48,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_espresso-machine-compact"
+      ],
+      "bbox_min_m": [
+        0.1041,
+        -0.066,
+        0.1319
+      ],
+      "bbox_max_m": [
+        0.12,
+        -0.0367,
+        0.1868
+      ]
+    },
+    {
+      "name": "wand_nozzle",
+      "triangles": 92,
+      "vertices": 48,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_espresso-machine-compact"
+      ],
+      "bbox_min_m": [
+        0.1022,
+        -0.0892,
+        0.0727
+      ],
+      "bbox_max_m": [
+        0.1144,
+        -0.0744,
+        0.0908
+      ]
+    },
+    {
+      "name": "cup_rail",
+      "triangles": 280,
+      "vertices": 140,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_espresso-machine-compact"
+      ],
+      "bbox_min_m": [
+        -0.1078,
+        -0.044,
+        0.3328
+      ],
+      "bbox_max_m": [
+        0.0838,
+        0.1157,
+        0.34
+      ]
+    },
+    {
+      "name": "rail_post_00",
+      "triangles": 48,
+      "vertices": 26,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_espresso-machine-compact"
+      ],
+      "bbox_min_m": [
+        -0.1106,
+        -0.0128,
+        0.303
+      ],
+      "bbox_max_m": [
+        -0.0974,
+        0.0004,
+        0.334
+      ]
+    },
+    {
+      "name": "rail_post_01",
+      "triangles": 48,
+      "vertices": 26,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_espresso-machine-compact"
+      ],
+      "bbox_min_m": [
+        -0.1106,
+        0.0712,
+        0.303
+      ],
+      "bbox_max_m": [
+        -0.0974,
+        0.0844,
+        0.334
+      ]
+    },
+    {
+      "name": "rail_post_10",
+      "triangles": 48,
+      "vertices": 26,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_espresso-machine-compact"
+      ],
+      "bbox_min_m": [
+        0.0734,
+        -0.0128,
+        0.303
+      ],
+      "bbox_max_m": [
+        0.0866,
+        0.0004,
+        0.334
+      ]
+    },
+    {
+      "name": "rail_post_11",
+      "triangles": 48,
+      "vertices": 26,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_espresso-machine-compact"
+      ],
+      "bbox_min_m": [
+        0.0734,
+        0.0712,
+        0.303
+      ],
+      "bbox_max_m": [
+        0.0866,
+        0.0844,
+        0.334
+      ]
+    },
+    {
+      "name": "cup_warmer_ribs",
+      "triangles": 60,
+      "vertices": 40,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_espresso-machine-compact"
+      ],
+      "bbox_min_m": [
+        -0.082,
+        -0.0227,
+        0.3048
+      ],
+      "bbox_max_m": [
+        0.058,
+        0.0943,
+        0.308
+      ]
+    },
+    {
+      "name": "power_inlet",
+      "triangles": 60,
+      "vertices": 32,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_espresso-machine-compact"
+      ],
+      "bbox_min_m": [
+        0.028,
+        0.1328,
+        0.072
+      ],
+      "bbox_max_m": [
+        0.06,
+        0.1398,
+        0.098
+      ]
+    },
+    {
+      "name": "inlet_pins",
+      "triangles": 36,
+      "vertices": 24,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_espresso-machine-compact"
+      ],
+      "bbox_min_m": [
+        0.036,
+        0.1362,
+        0.0795
+      ],
+      "bbox_max_m": [
+        0.052,
+        0.139,
+        0.0915
+      ]
+    },
+    {
+      "name": "rear_louvres",
+      "triangles": 48,
+      "vertices": 32,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_espresso-machine-compact"
+      ],
+      "bbox_min_m": [
+        -0.067,
+        0.1329,
+        0.2364
+      ],
+      "bbox_max_m": [
+        0.043,
+        0.1392,
+        0.2746
+      ]
+    },
+    {
+      "name": "gauge_lens",
+      "triangles": 56,
+      "vertices": 30,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "espresso_gauge_glass"
+      ],
+      "bbox_min_m": [
+        -0.0986,
+        -0.0792,
+        0.2309
+      ],
+      "bbox_max_m": [
+        -0.0574,
+        -0.078,
+        0.2711
+      ]
+    }
+  ],
+  "built_at_utc": "2026-12-24T18:19:46.649210+00:00",
+  "blender_version": "4.5.13 LTS",
+  "texture_resolution": 2048,
+  "has_lod1": true,
+  "lod1_triangles": 4346,
+  "collider_triangles": 72,
+  "collider_mode": "convex",
+  "has_glass": true,
+  "has_emission": true,
+  "files": {
+    "fbx": {
+      "name": "espresso-machine-compact.fbx",
+      "bytes": 467260,
+      "sha256": "d9a3e0d4d8dfb6fbc8bdd055bb3890fd87fb7abcc88e2d1e5f5012d9170623e3"
+    },
+    "glb": {
+      "name": "espresso-machine-compact.glb",
+      "bytes": 6557256,
+      "sha256": "7df5bce7efad455c70f9dd80b5b3115e5c8332f154bb7f4aeed39b26b7a7c119"
+    },
+    "collider": {
+      "name": "espresso-machine-compact_collider.fbx",
+      "bytes": 13308,
+      "sha256": "f2c2108d2032a2a80d59795a13517761c2a19633ecb7b785333a4711c980b66a"
+    },
+    "lod1": {
+      "name": "espresso-machine-compact_lod1.fbx",
+      "bytes": 449804,
+      "sha256": "3abb275ef52657e608754a52716ba5e60f2f6f2f20a1be3c636dc5fd26a9c521"
+    }
+  },
+  "textures": {
+    "albedo": {
+      "name": "albedo.png",
+      "bytes": 1760567
+    },
+    "roughness": {
+      "name": "roughness.png",
+      "bytes": 1048586
+    },
+    "metallic": {
+      "name": "metallic.png",
+      "bytes": 98600
+    },
+    "normal": {
+      "name": "normal.png",
+      "bytes": 1127453
+    },
+    "ao": {
+      "name": "ao.png",
+      "bytes": 983251
+    },
+    "emission": {
+      "name": "emission.png",
+      "bytes": 25753
+    },
+    "metallic_smoothness": {
+      "name": "metallic_smoothness.png",
+      "bytes": 1653245
+    }
+  },
+  "reimport": {
+    "fbx": {
+      "ok": true,
+      "file": "espresso-machine-compact.fbx",
+      "file_bytes": 467260,
+      "mesh_objects": 2,
+      "vertices": 2646,
+      "triangles": 4988,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_espresso-machine-compact",
+        "espresso_gauge_glass"
+      ],
+      "bbox_min_m": [
+        -0.12,
+        -0.13985,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.12,
+        0.13985,
+        0.34
+      ],
+      "dimensions_m": [
+        0.24,
+        0.2797,
+        0.34
+      ]
+    },
+    "lod1": {
+      "ok": true,
+      "file": "espresso-machine-compact_lod1.fbx",
+      "file_bytes": 449804,
+      "mesh_objects": 2,
+      "vertices": 2325,
+      "triangles": 4346,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_espresso-machine-compact",
+        "espresso_gauge_glass"
+      ],
+      "bbox_min_m": [
+        -0.11977,
+        -0.13985,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.12,
+        0.13985,
+        0.34
+      ],
+      "dimensions_m": [
+        0.23976,
+        0.2797,
+        0.34
+      ]
+    },
+    "glb": {
+      "ok": true,
+      "file": "espresso-machine-compact.glb",
+      "file_bytes": 6557256,
+      "mesh_objects": 2,
+      "vertices": 5636,
+      "triangles": 4988,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_espresso-machine-compact",
+        "espresso_gauge_glass"
+      ],
+      "bbox_min_m": [
+        -0.12,
+        -0.13985,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.12,
+        0.13985,
+        0.34
+      ],
+      "dimensions_m": [
+        0.24,
+        0.2797,
+        0.34
+      ]
+    }
+  }
+}

@@ -1,0 +1,742 @@
+{
+  "prop_id": "brass-bankers-lamp",
+  "budget_tier": "medium",
+  "budget_range_tris": [
+    400,
+    5000
+  ],
+  "triangles": 4998,
+  "polygons": 2962,
+  "vertices": 2579,
+  "invalid_vertices": 0,
+  "degenerate_faces": 0,
+  "zero_length_edges": 0,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "loose_vertices": 0,
+  "missing_material_faces": 0,
+  "uv_layers_min": 2,
+  "bbox_min_m": [
+    -0.135,
+    -0.09463,
+    0.0
+  ],
+  "bbox_max_m": [
+    0.135,
+    0.09463,
+    0.38
+  ],
+  "dimensions_m": [
+    0.27,
+    0.18925,
+    0.38
+  ],
+  "center_of_mass_m": [
+    0.00663,
+    -0.02489,
+    0.21606
+  ],
+  "stability_margin_m": 0.05824,
+  "wall_mounted": false,
+  "grounded_ok": true,
+  "centered_ok": true,
+  "stable_ok": true,
+  "within_budget": true,
+  "hard_gate_pass": true,
+  "hard_gate_errors": [],
+  "parts": [
+    {
+      "name": "felt_pad",
+      "triangles": 116,
+      "vertices": 60,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_brass-bankers-lamp"
+      ],
+      "bbox_min_m": [
+        -0.0834,
+        -0.0816,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.0834,
+        0.0224,
+        0.005
+      ]
+    },
+    {
+      "name": "stepped_base",
+      "triangles": 636,
+      "vertices": 320,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_brass-bankers-lamp"
+      ],
+      "bbox_min_m": [
+        -0.0879,
+        -0.0861,
+        0.0025
+      ],
+      "bbox_max_m": [
+        0.0879,
+        0.0269,
+        0.0352
+      ]
+    },
+    {
+      "name": "arm_collar",
+      "triangles": 156,
+      "vertices": 80,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_brass-bankers-lamp"
+      ],
+      "bbox_min_m": [
+        -0.0165,
+        -0.0301,
+        0.03
+      ],
+      "bbox_max_m": [
+        0.0165,
+        0.0029,
+        0.0545
+      ]
+    },
+    {
+      "name": "gooseneck_arm",
+      "triangles": 456,
+      "vertices": 230,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_brass-bankers-lamp"
+      ],
+      "bbox_min_m": [
+        -0.0061,
+        -0.0256,
+        0.03
+      ],
+      "bbox_max_m": [
+        0.0061,
+        0.0526,
+        0.2889
+      ]
+    },
+    {
+      "name": "yoke_hub",
+      "triangles": 108,
+      "vertices": 56,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_brass-bankers-lamp"
+      ],
+      "bbox_min_m": [
+        -0.0084,
+        -0.0381,
+        0.2735
+      ],
+      "bbox_max_m": [
+        0.0084,
+        -0.0212,
+        0.2945
+      ]
+    },
+    {
+      "name": "shade_yoke",
+      "triangles": 220,
+      "vertices": 112,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_brass-bankers-lamp"
+      ],
+      "bbox_min_m": [
+        -0.1162,
+        -0.0341,
+        0.2828
+      ],
+      "bbox_max_m": [
+        0.1162,
+        -0.0251,
+        0.3295
+      ]
+    },
+    {
+      "name": "socket_nipple",
+      "triangles": 36,
+      "vertices": 20,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_brass-bankers-lamp"
+      ],
+      "bbox_min_m": [
+        0.098,
+        -0.0341,
+        0.3176
+      ],
+      "bbox_max_m": [
+        0.115,
+        -0.0252,
+        0.3264
+      ]
+    },
+    {
+      "name": "lamp_socket",
+      "triangles": 276,
+      "vertices": 140,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_brass-bankers-lamp"
+      ],
+      "bbox_min_m": [
+        0.0555,
+        -0.0452,
+        0.3064
+      ],
+      "bbox_max_m": [
+        0.1005,
+        -0.014,
+        0.3376
+      ]
+    },
+    {
+      "name": "edison_bulb",
+      "triangles": 214,
+      "vertices": 109,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_brass-bankers-lamp"
+      ],
+      "bbox_min_m": [
+        -0.042,
+        -0.0491,
+        0.3025
+      ],
+      "bbox_max_m": [
+        0.06,
+        -0.0101,
+        0.3415
+      ]
+    },
+    {
+      "name": "cord_grommet",
+      "triangles": 92,
+      "vertices": 48,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_brass-bankers-lamp"
+      ],
+      "bbox_min_m": [
+        -0.005,
+        0.0234,
+        0.0058
+      ],
+      "bbox_max_m": [
+        0.005,
+        0.0379,
+        0.0158
+      ]
+    },
+    {
+      "name": "braided_cord",
+      "triangles": 766,
+      "vertices": 385,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_brass-bankers-lamp"
+      ],
+      "bbox_min_m": [
+        -0.0026,
+        0.0184,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.1118,
+        0.0946,
+        0.0144
+      ]
+    },
+    {
+      "name": "chain_spout",
+      "triangles": 44,
+      "vertices": 24,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_brass-bankers-lamp"
+      ],
+      "bbox_min_m": [
+        0.0715,
+        -0.0534,
+        0.3097
+      ],
+      "bbox_max_m": [
+        0.0805,
+        -0.0388,
+        0.3214
+      ]
+    },
+    {
+      "name": "chain_balls",
+      "triangles": 280,
+      "vertices": 168,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_brass-bankers-lamp"
+      ],
+      "bbox_min_m": [
+        0.074,
+        -0.0587,
+        0.2408
+      ],
+      "bbox_max_m": [
+        0.078,
+        -0.0503,
+        0.316
+      ]
+    },
+    {
+      "name": "chain_wire",
+      "triangles": 28,
+      "vertices": 16,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_brass-bankers-lamp"
+      ],
+      "bbox_min_m": [
+        0.0754,
+        -0.0574,
+        0.243
+      ],
+      "bbox_max_m": [
+        0.0766,
+        -0.0518,
+        0.3143
+      ]
+    },
+    {
+      "name": "acorn_finial",
+      "triangles": 158,
+      "vertices": 81,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_brass-bankers-lamp"
+      ],
+      "bbox_min_m": [
+        0.0696,
+        -0.0632,
+        0.218
+      ],
+      "bbox_max_m": [
+        0.0824,
+        -0.0504,
+        0.2427
+      ]
+    },
+    {
+      "name": "plug_body",
+      "triangles": 92,
+      "vertices": 48,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_brass-bankers-lamp"
+      ],
+      "bbox_min_m": [
+        0.098,
+        -0.0099,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.121,
+        0.0269,
+        0.013
+      ]
+    },
+    {
+      "name": "plug_blade_l",
+      "triangles": 20,
+      "vertices": 12,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_brass-bankers-lamp"
+      ],
+      "bbox_min_m": [
+        0.1024,
+        -0.0256,
+        0.0033
+      ],
+      "bbox_max_m": [
+        0.1039,
+        -0.0049,
+        0.0097
+      ]
+    },
+    {
+      "name": "plug_blade_r",
+      "triangles": 20,
+      "vertices": 12,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_brass-bankers-lamp"
+      ],
+      "bbox_min_m": [
+        0.1151,
+        -0.0256,
+        0.0033
+      ],
+      "bbox_max_m": [
+        0.1166,
+        -0.0049,
+        0.0097
+      ]
+    },
+    {
+      "name": "hub_screw_stud",
+      "triangles": 20,
+      "vertices": 12,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_brass-bankers-lamp"
+      ],
+      "bbox_min_m": [
+        -0.0025,
+        -0.04,
+        0.2815
+      ],
+      "bbox_max_m": [
+        0.0025,
+        -0.03,
+        0.2865
+      ]
+    },
+    {
+      "name": "hub_screw_head",
+      "triangles": 140,
+      "vertices": 72,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_brass-bankers-lamp"
+      ],
+      "bbox_min_m": [
+        -0.0068,
+        -0.0496,
+        0.2772
+      ],
+      "bbox_max_m": [
+        0.0068,
+        -0.0377,
+        0.2908
+      ]
+    },
+    {
+      "name": "left_washer",
+      "triangles": 52,
+      "vertices": 28,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_brass-bankers-lamp"
+      ],
+      "bbox_min_m": [
+        -0.1205,
+        -0.0376,
+        0.3141
+      ],
+      "bbox_max_m": [
+        -0.1187,
+        -0.0217,
+        0.3299
+      ]
+    },
+    {
+      "name": "left_screw_stud",
+      "triangles": 20,
+      "vertices": 12,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_brass-bankers-lamp"
+      ],
+      "bbox_min_m": [
+        -0.1224,
+        -0.0321,
+        0.3195
+      ],
+      "bbox_max_m": [
+        -0.1124,
+        -0.0271,
+        0.3245
+      ]
+    },
+    {
+      "name": "left_screw_head",
+      "triangles": 140,
+      "vertices": 72,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_brass-bankers-lamp"
+      ],
+      "bbox_min_m": [
+        -0.135,
+        -0.0364,
+        0.3152
+      ],
+      "bbox_max_m": [
+        -0.1201,
+        -0.0229,
+        0.3288
+      ]
+    },
+    {
+      "name": "right_washer",
+      "triangles": 52,
+      "vertices": 28,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_brass-bankers-lamp"
+      ],
+      "bbox_min_m": [
+        0.1187,
+        -0.0376,
+        0.3141
+      ],
+      "bbox_max_m": [
+        0.1205,
+        -0.0217,
+        0.3299
+      ]
+    },
+    {
+      "name": "right_screw_stud",
+      "triangles": 20,
+      "vertices": 12,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_brass-bankers-lamp"
+      ],
+      "bbox_min_m": [
+        0.1124,
+        -0.0321,
+        0.3195
+      ],
+      "bbox_max_m": [
+        0.1224,
+        -0.0271,
+        0.3245
+      ]
+    },
+    {
+      "name": "right_screw_head",
+      "triangles": 140,
+      "vertices": 72,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_brass-bankers-lamp"
+      ],
+      "bbox_min_m": [
+        0.1201,
+        -0.0364,
+        0.3152
+      ],
+      "bbox_max_m": [
+        0.135,
+        -0.0229,
+        0.3288
+      ]
+    },
+    {
+      "name": "emerald_glass_shade",
+      "triangles": 696,
+      "vertices": 350,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "bankers_emerald_glass"
+      ],
+      "bbox_min_m": [
+        -0.119,
+        -0.0946,
+        0.297
+      ],
+      "bbox_max_m": [
+        0.119,
+        0.0304,
+        0.38
+      ]
+    }
+  ],
+  "built_at_utc": "2026-12-24T19:28:28.224615+00:00",
+  "blender_version": "4.5.13 LTS",
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "lod1_triangles": 4152,
+  "collider_triangles": 72,
+  "collider_mode": "convex",
+  "has_glass": true,
+  "has_emission": true,
+  "files": {
+    "fbx": {
+      "name": "brass-bankers-lamp.fbx",
+      "bytes": 524860,
+      "sha256": "e1ef0dc246ecc1be22d3fa890b664a11f0c2811b7243e012448f70a86b78dd4f"
+    },
+    "glb": {
+      "name": "brass-bankers-lamp.glb",
+      "bytes": 2485012,
+      "sha256": "7cc647afa01acd2ab56c7f7d74a9804f6988a27c95db2340fde54454d7b27ef5"
+    },
+    "collider": {
+      "name": "brass-bankers-lamp_collider.fbx",
+      "bytes": 13260,
+      "sha256": "e86d83acd4592a7e699cb0322030588b51005326d7cb9a039f66a6de1d06461d"
+    },
+    "lod1": {
+      "name": "brass-bankers-lamp_lod1.fbx",
+      "bytes": 467612,
+      "sha256": "41e930bfc91d944ad02cc069905dbc8182c8c86321778d8c3a4151ef54853c16"
+    }
+  },
+  "textures": {
+    "albedo": {
+      "name": "albedo.png",
+      "bytes": 557709
+    },
+    "roughness": {
+      "name": "roughness.png",
+      "bytes": 276897
+    },
+    "metallic": {
+      "name": "metallic.png",
+      "bytes": 42462
+    },
+    "normal": {
+      "name": "normal.png",
+      "bytes": 481735
+    },
+    "ao": {
+      "name": "ao.png",
+      "bytes": 433129
+    },
+    "emission": {
+      "name": "emission.png",
+      "bytes": 11419
+    },
+    "metallic_smoothness": {
+      "name": "metallic_smoothness.png",
+      "bytes": 462320
+    }
+  },
+  "reimport": {
+    "fbx": {
+      "ok": true,
+      "file": "brass-bankers-lamp.fbx",
+      "file_bytes": 524860,
+      "mesh_objects": 2,
+      "vertices": 2579,
+      "triangles": 4998,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_brass-bankers-lamp",
+        "bankers_emerald_glass"
+      ],
+      "bbox_min_m": [
+        -0.135,
+        -0.09463,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.135,
+        0.09463,
+        0.38
+      ],
+      "dimensions_m": [
+        0.27,
+        0.18925,
+        0.38
+      ]
+    },
+    "lod1": {
+      "ok": true,
+      "file": "brass-bankers-lamp_lod1.fbx",
+      "file_bytes": 467612,
+      "mesh_objects": 2,
+      "vertices": 2156,
+      "triangles": 4152,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_brass-bankers-lamp",
+        "bankers_emerald_glass"
+      ],
+      "bbox_min_m": [
+        -0.135,
+        -0.0943,
+        -5e-05
+      ],
+      "bbox_max_m": [
+        0.135,
+        0.09463,
+        0.38002
+      ],
+      "dimensions_m": [
+        0.27,
+        0.18892,
+        0.38006
+      ]
+    },
+    "glb": {
+      "ok": true,
+      "file": "brass-bankers-lamp.glb",
+      "file_bytes": 2485012,
+      "mesh_objects": 2,
+      "vertices": 5638,
+      "triangles": 4998,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_brass-bankers-lamp",
+        "bankers_emerald_glass"
+      ],
+      "bbox_min_m": [
+        -0.135,
+        -0.09463,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.135,
+        0.09463,
+        0.38
+      ],
+      "dimensions_m": [
+        0.27,
+        0.18925,
+        0.38
+      ]
+    }
+  }
+}

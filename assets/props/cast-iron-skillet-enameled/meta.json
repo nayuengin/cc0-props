@@ -1,0 +1,58 @@
+{
+  "id": "cast-iron-skillet-enameled",
+  "name_ja": "ホーロー鋳鉄スキレット（レッド）",
+  "name_en": "Enameled Cast-Iron Skillet (Crimson)",
+  "category": "kitchen",
+  "budget_tier": "small",
+  "tags": [
+    "スキレット",
+    "フライパン",
+    "ホーロー",
+    "鋳鉄",
+    "調理器具",
+    "キッチン",
+    "赤",
+    "skillet",
+    "frying pan",
+    "enamel",
+    "cast iron",
+    "cookware",
+    "kitchen",
+    "red",
+    "crimson"
+  ],
+  "description_ja": "フランスの伝統的なホーロー鍋を思わせる、深い赤で仕上げた直径26cmの鋳鉄スキレット。外側と持ち手を覆うつややかなガラス質の表面には、下地の鋳肌がかすかに表れています。調理面はつや消しのサンドクリーム色で、縁はホーローを掛けず、油をなじませた黒い鋳鉄のまま残しました。左右に注ぎ口があり、しずく形の吊り穴が開いた持ち手の反対側には補助ハンドルが付いています。",
+  "description_en": "A 26 cm cast-iron skillet in the deep crimson vitreous enamel of traditional French cookware. The casting grain shows faintly through the glossy coat on the outside and both handles. The cooking surface is matte sand-cream enamel, and the rim is left as bare, seasoned black iron. It has two pour spouts, a teardrop hanging hole and a helper loop opposite the main handle.",
+  "license": "CC0-1.0",
+  "triangles": 1996,
+  "lod1_triangles": 1334,
+  "collider_triangles": 72,
+  "dimensions_m": [
+    0.39942,
+    0.27,
+    0.055
+  ],
+  "texture_resolution": 2048,
+  "has_lod1": true,
+  "has_glass": false,
+  "has_emission": false,
+  "formats": [
+    "fbx",
+    "glb",
+    "collider",
+    "lod1",
+    "unitypackage"
+  ],
+  "pbr_maps": [
+    "albedo",
+    "ao",
+    "metallic",
+    "metallic_smoothness",
+    "normal",
+    "roughness"
+  ],
+  "script_path": "scripts/props/kitchen/cast-iron-skillet-enameled.py",
+  "hard_gate_pass": true,
+  "unity_verified": true,
+  "unity_version": "2022.3.22f1"
+}

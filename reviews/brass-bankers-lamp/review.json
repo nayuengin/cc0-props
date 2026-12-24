@@ -1,0 +1,223 @@
+{
+  "prop_id": "brass-bankers-lamp",
+  "round": 2,
+  "reviewed_at": "2026-12-25T00:00:00Z",
+  "reviewer_model": "claude-opus-5-6 (effort:max, independent)",
+  "verdict": "PASS",
+  "blind_identification": "A brass banker's / library desk lamp: stepped oval base, S-curved stem, half-cylinder emerald green glass shade with a fluted pivot screw at its end, a lit bulb visible through the glass, a bead pull chain with a finial, and a coiled brown cord with a two-blade plug. Object and use were clear at once, and the green shade now identifies the lamp type immediately.",
+  "evidence_inspected": [
+    "01_hero_blind.png",
+    "02_multiview_sheet.png",
+    "03_clay_wire_sheet.png",
+    "04_closeup_joints.png",
+    "05_cross_section.png",
+    "06_export_reimport_compare.png",
+    "metrics.json"
+  ],
+  "parts_checked": [
+    {
+      "id": "P01",
+      "name": "felt_pad",
+      "status": "PASS"
+    },
+    {
+      "id": "P02",
+      "name": "stepped_base (R1 F02 resolved: no obvious corners at the tight ends)",
+      "status": "PASS"
+    },
+    {
+      "id": "P03",
+      "name": "arm_collar",
+      "status": "PASS"
+    },
+    {
+      "id": "P04",
+      "name": "gooseneck_arm (R1 F02 resolved: upper bend is a smooth curve in the Right and Left views)",
+      "status": "PASS"
+    },
+    {
+      "id": "P05",
+      "name": "yoke_hub",
+      "status": "PASS"
+    },
+    {
+      "id": "P06",
+      "name": "hub_screw_stud + hub_screw_head (R1 F03 resolved: regular flutes)",
+      "status": "PASS"
+    },
+    {
+      "id": "P07",
+      "name": "shade_yoke",
+      "status": "PASS"
+    },
+    {
+      "id": "P08",
+      "name": "left/right washer + screw_stud + screw_head (R1 F03 resolved: regular flutes with a clean chamfered cap)",
+      "status": "PASS"
+    },
+    {
+      "id": "P09",
+      "name": "emerald_glass_shade (R1 F01 resolved: reads as emerald in the hero, FBX, LOD1 and GLB renders)",
+      "status": "PASS"
+    },
+    {
+      "id": "P10",
+      "name": "socket_nipple + lamp_socket",
+      "status": "PASS"
+    },
+    {
+      "id": "P11",
+      "name": "edison_bulb (optional polish in F01)",
+      "status": "PASS"
+    },
+    {
+      "id": "P12",
+      "name": "chain_spout + chain_balls + chain_wire + acorn_finial",
+      "status": "PASS"
+    },
+    {
+      "id": "P13",
+      "name": "cord_grommet + braided_cord (optional polish in F02)",
+      "status": "PASS"
+    },
+    {
+      "id": "P14",
+      "name": "plug_body + plug_blade_l + plug_blade_r",
+      "status": "PASS"
+    }
+  ],
+  "joints_checked": [
+    {
+      "id": "J01",
+      "pair": "felt_pad <-> ground",
+      "intent": "grounding",
+      "status": "PASS",
+      "note": "Pad underside at z=0.000 with a continuous contact line in Macro 1. Cord and plug also start at z=0.000."
+    },
+    {
+      "id": "J02",
+      "pair": "stepped_base <-> felt_pad",
+      "intent": "seated pad",
+      "status": "PASS",
+      "note": "2.5 mm bbox overlap (base underside 0.0025, pad top 0.005). A thin dark line under the rear half of the base in the left section is at the limit of image resolution; no gap is visible in Macro 1 or Macro 4."
+    },
+    {
+      "id": "J03",
+      "pair": "gooseneck_arm <-> stepped_base / arm_collar",
+      "intent": "socketed stem with collar",
+      "status": "PASS",
+      "note": "Arm foot at z=0.030 is 5.2 mm below the deck top (0.0352), and the collar surrounds it up to z=0.0545."
+    },
+    {
+      "id": "J04",
+      "pair": "gooseneck_arm <-> yoke_hub",
+      "intent": "stem seated in hub",
+      "status": "PASS",
+      "note": "4.4 mm bbox overlap in Y; continuous in the left section and in Macro 3."
+    },
+    {
+      "id": "J05",
+      "pair": "shade_yoke <-> yoke_hub + hub_screw",
+      "intent": "strap clamped by thumbscrew",
+      "status": "PASS",
+      "note": "Strap passes through the hub body and the screw stud enters the hub by 8.1 mm."
+    },
+    {
+      "id": "J06",
+      "pair": "emerald_glass_shade <-> yoke via side studs and washers",
+      "intent": "pivot fastener through glass",
+      "status": "PASS",
+      "note": "On both sides the stud (|x| 0.1124-0.1224) crosses the glass end wall (outer face 0.119) into the yoke arm (outer face 0.1162). Washers bear on the outer glass face."
+    },
+    {
+      "id": "J07",
+      "pair": "lamp_socket <-> socket_nipple <-> shade_yoke",
+      "intent": "threaded nipple mount",
+      "status": "PASS",
+      "note": "Nipple overlaps the socket by 2.5 mm and runs to the right yoke arm; continuous in Macro 3 and the right section."
+    },
+    {
+      "id": "J08",
+      "pair": "edison_bulb <-> lamp_socket",
+      "intent": "bulb in socket",
+      "status": "PASS",
+      "note": "4.5 mm bbox overlap; no gap at the socket mouth in Macro 3."
+    },
+    {
+      "id": "J09",
+      "pair": "pull chain <-> chain_spout and acorn_finial",
+      "intent": "both chain ends traced",
+      "status": "PASS",
+      "note": "Top bead sits in the spout and the last bead enters the acorn by 1.9 mm. The chain clears the yoke strap by about 16 mm in Y."
+    },
+    {
+      "id": "J10",
+      "pair": "braided_cord <-> cord_grommet <-> stepped_base",
+      "intent": "cord entry with grommet",
+      "status": "PASS",
+      "note": "Cord runs 8.5 mm into the base through the brass grommet, which is seated 3.5 mm into the base."
+    },
+    {
+      "id": "J11",
+      "pair": "braided_cord <-> plug_body <-> plug blades",
+      "intent": "strain relief and blade seating",
+      "status": "PASS",
+      "note": "Cord ends in the moulded strain relief in Macro 4; both blades are embedded by 5 mm."
+    }
+  ],
+  "structural_review": {
+    "fastening": "PASS - Every joint has a modelled fastener, collar or seat, and no load-bearing part is only surface-glued.",
+    "load_path": "PASS - Glass and socket to yoke, hub, gooseneck, collar, base and felt pad is continuous across the two sections.",
+    "stability": "PASS - Centre of mass is inside the base footprint with a 58.2 mm margin.",
+    "material_grain_direction": "N/A - No wood parts."
+  },
+  "severity_counts": {
+    "S0": 0,
+    "S1": 0,
+    "S2": 0,
+    "S3": 5
+  },
+  "findings": [
+    {
+      "id": "F01",
+      "severity": "S3",
+      "location": "edison_bulb - Macro 3, 01 hero and 02 views",
+      "observed": "The lit bulb is one flat cream tone with no gradient or filament, and its lower outline in Macro 3 shows straight segments. Through the green shade it appears as a flat pale shape. Carried over from R1 F07.",
+      "impact": "It still reads as a lit bulb, but looks like a cut-out at close range.",
+      "fix_instruction": "Optional: add a gradient to the emission map, brightest at the middle and softer toward the neck, and move rings from the neck to the shoulder. Only 2 triangles are free under the 5000 limit, so keep the change triangle-neutral."
+    },
+    {
+      "id": "F02",
+      "severity": "S3",
+      "location": "braided_cord - Macro 4",
+      "observed": "The cord is a smooth matte brown with faint mottling and no visible weave, although meta.json calls it fabric. The coil outline shows corners, clearest at its right end. Carried over from R1 F05.",
+      "impact": "The cord reads as rubber rather than woven fabric at close range. It looks correct at hero distance.",
+      "fix_instruction": "Optional: add a fine braid to the cord's normal and albedo maps, and shift cord rings from the straight leads into the loops."
+    },
+    {
+      "id": "F03",
+      "severity": "S3",
+      "location": "yoke_hub to lamp_socket - Macro 3",
+      "observed": "There is still no route for the supply wire from the hub to the socket: the yoke is a flat strap and no wire is modelled. Carried over from R1 F04.",
+      "impact": "A careful viewer will notice that the bulb has no power feed. No visible cord end is left loose.",
+      "fix_instruction": "Optional: run a thin wire along the yoke from the hub to the socket nipple with a ferrule at each end, using triangles saved on the cord or shade."
+    },
+    {
+      "id": "F04",
+      "severity": "S3",
+      "location": "LOD1 - 06 re-import",
+      "observed": "LOD1 keeps 4152 of 4998 triangles, a saving of 17 percent, and the top deck of the base has a smeared highlight that the FBX and GLB renders do not show. Carried over from R1 F06.",
+      "impact": "Small performance gain and a slight shading change at the switch. Shape, supports and materials all match.",
+      "fix_instruction": "Optional: reduce the chain, cord and shade further in LOD1 and preserve the base step edges."
+    },
+    {
+      "id": "F05",
+      "severity": "S3",
+      "location": "right_washer in Macro 2; lamp_socket end cap, chain beads and acorn cap in Macro 3",
+      "observed": "These small turned parts still have polygonal outlines. metrics.json gives 28 vertices per washer and 168 vertices for the whole bead chain.",
+      "impact": "Noticeable only at macro range; each part still reads correctly.",
+      "fix_instruction": "Optional: if triangles are freed elsewhere, spend them on the washers first, because they sit beside the thumbscrews where the eye goes."
+    }
+  ],
+  "summary": "PASS: all three R1 S2 findings are resolved - the shade reads as emerald and matches across FBX, LOD1 and GLB, the gooseneck is a smooth curve, and the thumbscrews have clean, regular flutes. No new S0-S2 defect was found; five optional S3 items remain, mainly the flat bulb, the missing cord weave and the small LOD1 saving."
+}

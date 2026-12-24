@@ -1,0 +1,55 @@
+{
+  "id": "christmas-gift-boxes",
+  "name_ja": "リボン付きクリスマスギフトボックス3点セット",
+  "name_en": "Wrapped Christmas Gift Boxes Trio",
+  "category": "seasonal",
+  "budget_tier": "medium",
+  "tags": [
+    "クリスマス",
+    "ギフトボックス",
+    "プレゼント",
+    "リボン",
+    "冬",
+    "飾り",
+    "christmas",
+    "gift box",
+    "present",
+    "ribbon bow",
+    "holiday",
+    "winter"
+  ],
+  "description_ja": "深紅、深い松葉色、あたたかなクリームゴールドのマットな包装紙で包んだ、大きさの異なるギフトボックス3点セットです。箱より少し張り出したかぶせ蓋に、厚みのあるサテンリボンを十字に掛けました。輪を重ねたリボン飾りも、V字に切り込んだリボンの端も立体で作っています。ツリーの足元や窓辺、テーブルの飾りにどうぞ。",
+  "description_en": "Three gift boxes in graduated sizes, wrapped in matte crimson, forest-pine green and warm cream-gold paper. Each has an overhanging lid, flat satin ribbon crossed over all four sides, and a sculpted multi-loop bow with V-notched tails. Made for the foot of the tree, window ledges and holiday tables.",
+  "license": "CC0-1.0",
+  "triangles": 4980,
+  "lod1_triangles": 3614,
+  "collider_triangles": 72,
+  "dimensions_m": [
+    0.45935,
+    0.37928,
+    0.31532
+  ],
+  "texture_resolution": 2048,
+  "has_lod1": true,
+  "has_glass": false,
+  "has_emission": false,
+  "formats": [
+    "fbx",
+    "glb",
+    "collider",
+    "lod1",
+    "unitypackage"
+  ],
+  "pbr_maps": [
+    "albedo",
+    "ao",
+    "metallic",
+    "metallic_smoothness",
+    "normal",
+    "roughness"
+  ],
+  "script_path": "scripts/props/seasonal/christmas-gift-boxes.py",
+  "hard_gate_pass": true,
+  "unity_verified": true,
+  "unity_version": "2022.3.22f1"
+}

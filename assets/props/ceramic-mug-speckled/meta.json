@@ -1,0 +1,61 @@
+{
+  "id": "ceramic-mug-speckled",
+  "name_ja": "貫入・斑点ストーンウェアマグカップ",
+  "name_en": "Speckled Stoneware Mug",
+  "category": "kitchen",
+  "budget_tier": "small",
+  "tags": [
+    "マグカップ",
+    "コップ",
+    "陶器",
+    "食器",
+    "ストーンウェア",
+    "カフェ",
+    "キッチン",
+    "貫入",
+    "斑点",
+    "mug",
+    "cup",
+    "ceramic",
+    "stoneware",
+    "pottery",
+    "speckled",
+    "crackle glaze",
+    "coffee",
+    "tableware"
+  ],
+  "description_ja": "温かみのあるクリーム色で、鉄粉の斑点と淡い貫入が入ったストーンウェアのマグカップです。厚み5mmの器壁、丸みのある飲み口、無釉の高台、器壁になじむ楕円断面の取っ手まで、立体として造形しています。",
+  "description_en": "Hand-thrown stoneware mug in warm cream glaze with iron speckles and faint crazing. Modeled with a real 5 mm wall, rounded drinking lip, unglazed foot ring, and a pulled oval handle blended into the body.",
+  "license": "CC0-1.0",
+  "triangles": 1992,
+  "lod1_triangles": 1334,
+  "collider_triangles": 72,
+  "dimensions_m": [
+    0.12018,
+    0.08781,
+    0.095
+  ],
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "has_glass": false,
+  "has_emission": false,
+  "formats": [
+    "fbx",
+    "glb",
+    "collider",
+    "lod1",
+    "unitypackage"
+  ],
+  "pbr_maps": [
+    "albedo",
+    "ao",
+    "metallic",
+    "metallic_smoothness",
+    "normal",
+    "roughness"
+  ],
+  "script_path": "scripts/props/kitchen/ceramic-mug-speckled.py",
+  "hard_gate_pass": true,
+  "unity_verified": true,
+  "unity_version": "2022.3.22f1"
+}

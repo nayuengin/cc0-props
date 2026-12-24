@@ -1,0 +1,247 @@
+{
+  "prop_id": "desk-fan-retro",
+  "round": 3,
+  "reviewed_at": "2026-12-25T00:00:00Z",
+  "reviewer_model": "claude-opus-5-6 (effort:max, independent)",
+  "verdict": "PASS",
+  "blind_identification": "A retro desk fan: chrome wire guard, four brass-coloured blades, sage-green motor housing with black vent slots, a leaning neck, and a round base with one red and three cream push buttons. The purpose was clear at once.",
+  "evidence_inspected": [
+    "01_hero_blind.png",
+    "02_multiview_sheet.png",
+    "03_clay_wire_sheet.png",
+    "04_closeup_joints.png",
+    "05_cross_section.png",
+    "06_export_reimport_compare.png",
+    "metrics.json"
+  ],
+  "parts_checked": [
+    {
+      "id": "P01",
+      "name": "cast_base_rubber_foot",
+      "status": "PASS"
+    },
+    {
+      "id": "P02",
+      "name": "neck_column",
+      "status": "PASS"
+    },
+    {
+      "id": "P03",
+      "name": "pivot_knuckle, pivot_ears, thumb_screw and pivot_nut",
+      "status": "PASS"
+    },
+    {
+      "id": "P04",
+      "name": "button_deck and speed buttons",
+      "status": "PASS"
+    },
+    {
+      "id": "P05",
+      "name": "mains_inlet",
+      "status": "PASS"
+    },
+    {
+      "id": "P06",
+      "name": "motor_housing",
+      "status": "PASS"
+    },
+    {
+      "id": "P07",
+      "name": "oscillation_knob",
+      "status": "PASS"
+    },
+    {
+      "id": "P08",
+      "name": "fan_rotor (blades and hub)",
+      "status": "PASS"
+    },
+    {
+      "id": "P09",
+      "name": "motor_shaft",
+      "status": "PASS"
+    },
+    {
+      "id": "P10",
+      "name": "front spokes and front rings",
+      "status": "PASS"
+    },
+    {
+      "id": "P11",
+      "name": "rear spokes and rear_ring",
+      "status": "PASS"
+    },
+    {
+      "id": "P12",
+      "name": "guard_rim",
+      "status": "PASS"
+    },
+    {
+      "id": "P13",
+      "name": "guard_mount_plate and guard_mount_bolts",
+      "status": "PASS"
+    },
+    {
+      "id": "P14",
+      "name": "medallion_plate and medallion_badge",
+      "status": "PASS"
+    },
+    {
+      "id": "P15",
+      "name": "FBX, LOD1 and GLB re-imports",
+      "status": "PASS"
+    }
+  ],
+  "joints_checked": [
+    {
+      "id": "J01",
+      "pair": "cast_base_rubber_foot <-> ground",
+      "intent": "grounding",
+      "status": "PASS",
+      "note": "The lowest point is z = 0, and Macro 4 shows a continuous contact line."
+    },
+    {
+      "id": "J02",
+      "pair": "cast_base_rubber_foot <-> neck_column",
+      "intent": "socket",
+      "status": "PASS",
+      "note": "The neck starts at z = 36 mm inside a base that reaches z = 60 mm: 24 mm seated."
+    },
+    {
+      "id": "J03",
+      "pair": "neck_column <-> pivot_knuckle",
+      "intent": "seated joint",
+      "status": "PASS",
+      "note": "The neck top at z = 175.3 mm runs well into the knuckle, which spans z = 159.5 to 184.5 mm."
+    },
+    {
+      "id": "J04",
+      "pair": "pivot_knuckle <-> pivot_ears <-> thumb_screw and pivot_nut",
+      "intent": "clamped tilt pivot",
+      "status": "PASS",
+      "note": "The ears hold the knuckle from both sides, and the screw and nut each seat 1.5 mm into the ears."
+    },
+    {
+      "id": "J05",
+      "pair": "pivot_ears <-> motor_housing",
+      "intent": "seated joint",
+      "status": "PASS",
+      "note": "The ears reach z = 201.5 mm, about 17 mm above the lowest point of the housing, and the second section panel shows them entering it."
+    },
+    {
+      "id": "J06",
+      "pair": "motor_housing <-> guard_mount_plate <-> guard_mount_bolts",
+      "intent": "fastener",
+      "status": "PASS",
+      "note": "The plate sits against the front of the housing with four hex bolt heads. No gap is visible in Macro 3."
+    },
+    {
+      "id": "J07",
+      "pair": "rear spokes <-> guard_mount_plate",
+      "intent": "socket",
+      "status": "PASS",
+      "note": "The rear spokes end about 7 mm inside the edge of the plate, and no bare ends are exposed in Macro 3."
+    },
+    {
+      "id": "J08",
+      "pair": "front spokes <-> medallion_plate",
+      "intent": "socket",
+      "status": "PASS",
+      "note": "The front spokes end about 7 to 8 mm inside the edge of the plate."
+    },
+    {
+      "id": "J09",
+      "pair": "front and rear spokes <-> guard_rim",
+      "intent": "welded wire",
+      "status": "PASS",
+      "note": "The outer ends of the spokes reach the rim, and no free ends are visible."
+    },
+    {
+      "id": "J10",
+      "pair": "motor_housing <-> motor_shaft <-> fan_rotor hub",
+      "intent": "shaft",
+      "status": "PASS",
+      "note": "The shaft overlaps both the housing and the hub, and the first section panel confirms it."
+    },
+    {
+      "id": "J11",
+      "pair": "fan_rotor hub <-> blades",
+      "intent": "blade root",
+      "status": "PASS",
+      "note": "The blade roots enter the hub in Macros 1 and 3."
+    },
+    {
+      "id": "J12",
+      "pair": "fan_rotor <-> guard wires",
+      "intent": "running clearance",
+      "status": "PASS",
+      "note": "No blade touches a front or rear wire in the Right, Left and Top views."
+    },
+    {
+      "id": "J13",
+      "pair": "button_deck <-> speed buttons",
+      "intent": "seated buttons",
+      "status": "PASS",
+      "note": "The buttons start below the deck surface, with real gaps between them."
+    },
+    {
+      "id": "J14",
+      "pair": "cast_base_rubber_foot <-> button_deck",
+      "intent": "seated block",
+      "status": "PASS",
+      "note": "The deck sinks into the base, and no gap is visible along its lower edge in Macro 4."
+    },
+    {
+      "id": "J15",
+      "pair": "cast_base_rubber_foot <-> mains_inlet",
+      "intent": "seated block",
+      "status": "PASS",
+      "note": "The inlet runs about 12 mm into the rear of the base."
+    },
+    {
+      "id": "J16",
+      "pair": "motor_housing <-> oscillation_knob",
+      "intent": "stem seating",
+      "status": "PASS",
+      "note": "The first section panel shows the knob stem entering the top of the housing."
+    }
+  ],
+  "structural_review": {
+    "fastening": "PASS - The guard bolts to the housing through a mounting plate, and the tilt pivot has a thumb screw and nut.",
+    "load_path": "PASS - Guard and medallion -> rear spokes -> mounting plate -> housing -> pivot -> neck -> base is continuous.",
+    "stability": "PASS - Stability margin is 65.4 mm with the centre of mass at z = 175 mm.",
+    "material_grain_direction": "N/A - Metal, enamel, rubber and plastic only."
+  },
+  "severity_counts": {
+    "S0": 0,
+    "S1": 0,
+    "S2": 0,
+    "S3": 3
+  },
+  "findings": [
+    {
+      "id": "F01",
+      "severity": "S3",
+      "location": "Lower outline of motor_housing, blade edges and rear_ring (04 Macros 1 and 2), flare of the base (04 Macro 4)",
+      "observed": "Straight segments are still visible up close, most clearly along the underside of the housing in Macro 2. In Macro 4 the flare of the base is two straight slopes that meet at a visible corner.",
+      "impact": "Slightly low-poly at very close range; in the hero and the wide views the housing and blades look round.",
+      "fix_instruction": "Optional: move triangles from hidden faces to the housing profile, the blade edges and the base flare."
+    },
+    {
+      "id": "F02",
+      "severity": "S3",
+      "location": "mains_inlet (02 Back and Right)",
+      "observed": "The inlet is still a small black block with no visible pins or cord.",
+      "impact": "It is hard to recognise as a power socket, but it is small and at the rear.",
+      "fix_instruction": "Optional: add visible pins in a recess, or a short cord with a strain relief."
+    },
+    {
+      "id": "F03",
+      "severity": "S3",
+      "location": "LOD1 (06, metrics.json)",
+      "observed": "LOD1 has 4316 triangles against 4992, a saving of about 14%. It matches LOD0 visually, and its vertex and triangle counts fit the same topology, so no spoke or ring is missing.",
+      "impact": "Switching to LOD1 gives little performance benefit.",
+      "fix_instruction": "Optional: reduce hidden and small parts further in LOD1 while keeping the guard intact."
+    }
+  ],
+  "summary": "Both blocking defects from round 2 are fixed: the blades are smooth, even brass with no speckle in 02, 04 and 06, and the left side of the housing now shows five equal vent slots, which also read as real recesses in the untextured clay view. The guard, pivot and shaft joints are seated and the three exports match, so only three optional S3 points remain."
+}

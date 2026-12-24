@@ -1,0 +1,207 @@
+{
+  "prop_id": "industrial-bookshelf",
+  "round": 3,
+  "reviewed_at": "2026-12-25T00:00:00Z",
+  "reviewer_model": "claude-opus-5-6 (effort:max, independent)",
+  "verdict": "PASS",
+  "blind_identification": "A four-tier open bookshelf or display rack: black square-tube steel frame, thick wooden shelves, a rear X-brace joined by a central ring, triangular corner plates, and small adjustable feet. The object and its purpose were clear from the hero image alone.",
+  "evidence_inspected": [
+    "01_hero_blind.png",
+    "02_multiview_sheet.png",
+    "03_clay_wire_sheet.png",
+    "04_closeup_joints.png",
+    "05_cross_section.png",
+    "06_export_reimport_compare.png",
+    "metrics.json"
+  ],
+  "parts_checked": [
+    {
+      "id": "P01",
+      "name": "Square-tube uprights x4 (30 mm, hollow, closed top)",
+      "status": "PASS"
+    },
+    {
+      "id": "P02",
+      "name": "Angle-iron shelf rails x16",
+      "status": "PASS"
+    },
+    {
+      "id": "P03",
+      "name": "Oak shelf boards x4: grain lines and pore dashes now show on the top face and front edge, round 2 F01 resolved",
+      "status": "PASS"
+    },
+    {
+      "id": "P04",
+      "name": "Corner gussets x4",
+      "status": "PASS"
+    },
+    {
+      "id": "P05",
+      "name": "Brace rods x4 with flattened eyes",
+      "status": "PASS"
+    },
+    {
+      "id": "P06",
+      "name": "Brace ring: smooth outline and a real opening",
+      "status": "PASS"
+    },
+    {
+      "id": "P07",
+      "name": "Ring nuts x4, pin bolts and nuts x4, rivets x8",
+      "status": "PASS"
+    },
+    {
+      "id": "P08",
+      "name": "Gusset weld beads x8 and rail tack welds x28",
+      "status": "PASS"
+    },
+    {
+      "id": "P09",
+      "name": "Levelling feet x4: no black patch on the one foot shown up close, round 2 F02 resolved",
+      "status": "PASS"
+    },
+    {
+      "id": "P10",
+      "name": "Normals and UV0 checker: no red faces or severe stretch in the one view provided",
+      "status": "PASS"
+    },
+    {
+      "id": "P11",
+      "name": "FBX, LOD1 and GLB re-imports: shape, openings, supports and materials match",
+      "status": "PASS"
+    }
+  ],
+  "joints_checked": [
+    {
+      "id": "J01",
+      "pair": "foot_pad x4 <-> floor",
+      "intent": "grounding",
+      "status": "PASS",
+      "note": "All four pads reach z=0.0, and Macro 4 shows a contact shadow."
+    },
+    {
+      "id": "J02",
+      "pair": "foot_pad <-> foot_flange",
+      "intent": "seating",
+      "status": "PASS",
+      "note": "The flange starts 0.4 mm below the top of the pad, so there is no gap."
+    },
+    {
+      "id": "J03",
+      "pair": "foot_stud <-> foot_flange",
+      "intent": "seating",
+      "status": "PASS",
+      "note": "The stud starts 1.4 mm below the top of the flange."
+    },
+    {
+      "id": "J04",
+      "pair": "foot_stud <-> foot_plug and upright",
+      "intent": "fastener",
+      "status": "PASS",
+      "note": "The stud runs 9.5 mm into the plug inside the tube, with a nut against the underside. The section view shows a hollow tube but is too small to measure wall thickness."
+    },
+    {
+      "id": "J05",
+      "pair": "shelf rails <-> uprights",
+      "intent": "weld",
+      "status": "PASS",
+      "note": "Rail ends enter the uprights by 1 mm and have tack welds. The gussets hold the rear corners at the top and bottom shelves."
+    },
+    {
+      "id": "J06",
+      "pair": "oak_board <-> angle rails",
+      "intent": "seating",
+      "status": "PASS",
+      "note": "Each board sits 11 mm deep inside the tray, with rails on all four sides."
+    },
+    {
+      "id": "J07",
+      "pair": "oak_board notches <-> uprights",
+      "intent": "notch",
+      "status": "PASS",
+      "note": "Boards extend 21 mm past the inner side faces of the uprights and are notched around them. No clipping or open gap is visible in Macro 1."
+    },
+    {
+      "id": "J08",
+      "pair": "gusset <-> upright",
+      "intent": "weld",
+      "status": "PASS",
+      "note": "Each gusset enters the upright by 1 mm and has a weld bead on both faces."
+    },
+    {
+      "id": "J09",
+      "pair": "gusset <-> rear rail",
+      "intent": "fastener",
+      "status": "PASS",
+      "note": "Two rivets per gusset pass through the plate and 2.8 mm into the rail."
+    },
+    {
+      "id": "J10",
+      "pair": "brace rod eye <-> gusset",
+      "intent": "fastener",
+      "status": "PASS",
+      "note": "A bolt passes through the eye and the plate, with a nut on the front side. A possible hidden overlap at the plate edge is noted in F04."
+    },
+    {
+      "id": "J11",
+      "pair": "brace rod <-> brace_ring",
+      "intent": "fastener",
+      "status": "PASS",
+      "note": "Each rod passes through the ring wall and is held by a nut inside the opening. Both ends of all four rods are accounted for."
+    },
+    {
+      "id": "J12",
+      "pair": "brace rods <-> middle rear rails",
+      "intent": "clearance",
+      "status": "PASS",
+      "note": "The rods clear the rear face of the rails by 2 mm."
+    }
+  ],
+  "structural_review": {
+    "fastening": "PASS - Rails and gussets are welded, and the gussets are also riveted to the rear rails. The brace rods are bolted at one end and nutted at the other. No part is only surface-glued.",
+    "load_path": "PASS - Load runs from the boards into the four-sided angle trays, then through the uprights, plugs, studs, flanges and pads to the floor without a break.",
+    "stability": "PASS - The footprint is 0.90 x 0.34 m, the centre of mass has a 0.167 m margin, and the rear X-brace resists sideways racking.",
+    "material_grain_direction": "PASS - The grain runs along the 0.88 m length of each board, on both the top face and the front edge."
+  },
+  "severity_counts": {
+    "S0": 0,
+    "S1": 0,
+    "S2": 0,
+    "S3": 4
+  },
+  "findings": [
+    {
+      "id": "F01",
+      "severity": "S3",
+      "location": "Oak boards, front edge (04_closeup_joints.png, Macro 1)",
+      "observed": "The pore dashes on the front edge are soft and rather large, roughly 5 to 8 mm long and 1.5 to 2 mm thick by my estimate. Those on the top face look finer, although that face is seen at a shallow angle.",
+      "impact": "The edge now clearly reads as wood, and the softness shows only at macro distance.",
+      "fix_instruction": "Optional: the next time the textures are baked, make the edge dashes thinner and shorter to match the top face."
+    },
+    {
+      "id": "F02",
+      "severity": "S3",
+      "location": "foot_pad and foot_flange outlines (04_closeup_joints.png, Macro 4)",
+      "observed": "Unchanged from round 2 F03: the round pad and flange still have 16 sides each, and the polygonal outline is visible in the close-up.",
+      "impact": "This is noticeable only very close to a 30 mm foot at floor level.",
+      "fix_instruction": "Optional: raise foot_pad from 16 to 20 sides, which adds 160 triangles in total and fits within the 176 spare. Raising foot_flange as well would add another 128 and exceed the 8,000 limit unless triangles are saved elsewhere."
+    },
+    {
+      "id": "F03",
+      "severity": "S3",
+      "location": "Steel frame (04_closeup_joints.png, Macros 1 to 4)",
+      "observed": "Largely unchanged from round 2 F04: the dark steel is an even matte tone with faint mottling and almost no edge wear.",
+      "impact": "It reads clearly as painted steel beside the oak and the bright fasteners, but looks plain up close.",
+      "fix_instruction": "Optional: add light wear along the edges of the tubes, gussets and ring."
+    },
+    {
+      "id": "F04",
+      "severity": "S3",
+      "location": "brace_rod x4, where each rod crosses the diagonal edge of its gusset (04_closeup_joints.png, Macro 2, and metrics.json)",
+      "observed": "Each rod's bounding box reaches forward to y=0.157 m, while the rear face of the gusset is at y=0.159 m. In Macro 2 the flattened eye is already turning round before the rod leaves the plate, so the rod probably sinks slightly into the plate there, by 2 mm at most. This is inferred from the bounding boxes; no view shows it directly.",
+      "impact": "Any overlap sits between the rod and the plate and is not visible in the evidence. The bolted joint still carries the load.",
+      "fix_instruction": "Optional: lengthen the flattened neck so that the rod becomes round only after it clears the plate edge."
+    }
+  ],
+  "summary": "PASS: both round 2 S2 findings are fixed, because Macro 1 now shows separate grain lines and pore dashes on the top face and front edge of the board, and the black patch is gone from the foot in Macro 4. The structure, joints, grounding and exports still pass, and the four remaining S3 items are optional polish."
+}

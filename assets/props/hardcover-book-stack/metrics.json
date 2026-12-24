@@ -1,0 +1,895 @@
+{
+  "prop_id": "hardcover-book-stack",
+  "budget_tier": "small",
+  "budget_range_tris": [
+    150,
+    2000
+  ],
+  "triangles": 1948,
+  "polygons": 1214,
+  "vertices": 1040,
+  "invalid_vertices": 0,
+  "degenerate_faces": 0,
+  "zero_length_edges": 0,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "loose_vertices": 0,
+  "missing_material_faces": 0,
+  "uv_layers_min": 2,
+  "bbox_min_m": [
+    -0.11995,
+    -0.08956,
+    0.0
+  ],
+  "bbox_max_m": [
+    0.11995,
+    0.08956,
+    0.115
+  ],
+  "dimensions_m": [
+    0.2399,
+    0.17913,
+    0.115
+  ],
+  "center_of_mass_m": [
+    -0.00177,
+    -0.0165,
+    0.05628
+  ],
+  "stability_margin_m": 0.05872,
+  "wall_mounted": false,
+  "grounded_ok": true,
+  "centered_ok": true,
+  "stable_ok": true,
+  "within_budget": true,
+  "hard_gate_pass": true,
+  "hard_gate_errors": [],
+  "parts": [
+    {
+      "name": "green_boards_and_pages",
+      "triangles": 140,
+      "vertices": 72,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_hardcover-book-stack"
+      ],
+      "bbox_min_m": [
+        -0.12,
+        -0.0865,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.1196,
+        0.0864,
+        0.043
+      ]
+    },
+    {
+      "name": "green_spine",
+      "triangles": 76,
+      "vertices": 40,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_hardcover-book-stack"
+      ],
+      "bbox_min_m": [
+        -0.1119,
+        -0.0884,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.12,
+        -0.0619,
+        0.043
+      ]
+    },
+    {
+      "name": "green_foil_0",
+      "triangles": 28,
+      "vertices": 16,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_hardcover-book-stack"
+      ],
+      "bbox_min_m": [
+        -0.0774,
+        -0.0867,
+        0.0
+      ],
+      "bbox_max_m": [
+        -0.0686,
+        -0.0788,
+        0.043
+      ]
+    },
+    {
+      "name": "green_band_0",
+      "triangles": 60,
+      "vertices": 32,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_hardcover-book-stack"
+      ],
+      "bbox_min_m": [
+        -0.076,
+        -0.0879,
+        0.0002
+      ],
+      "bbox_max_m": [
+        -0.07,
+        -0.0787,
+        0.0428
+      ]
+    },
+    {
+      "name": "green_foil_1",
+      "triangles": 28,
+      "vertices": 16,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_hardcover-book-stack"
+      ],
+      "bbox_min_m": [
+        -0.0388,
+        -0.0847,
+        0.0
+      ],
+      "bbox_max_m": [
+        -0.03,
+        -0.0768,
+        0.043
+      ]
+    },
+    {
+      "name": "green_band_1",
+      "triangles": 60,
+      "vertices": 32,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_hardcover-book-stack"
+      ],
+      "bbox_min_m": [
+        -0.0374,
+        -0.0859,
+        0.0002
+      ],
+      "bbox_max_m": [
+        -0.0314,
+        -0.0766,
+        0.0428
+      ]
+    },
+    {
+      "name": "green_foil_2",
+      "triangles": 28,
+      "vertices": 16,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_hardcover-book-stack"
+      ],
+      "bbox_min_m": [
+        -0.0002,
+        -0.0826,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.0086,
+        -0.0748,
+        0.043
+      ]
+    },
+    {
+      "name": "green_band_2",
+      "triangles": 60,
+      "vertices": 32,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_hardcover-book-stack"
+      ],
+      "bbox_min_m": [
+        0.0012,
+        -0.0839,
+        0.0002
+      ],
+      "bbox_max_m": [
+        0.0072,
+        -0.0746,
+        0.0428
+      ]
+    },
+    {
+      "name": "green_foil_3",
+      "triangles": 28,
+      "vertices": 16,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_hardcover-book-stack"
+      ],
+      "bbox_min_m": [
+        0.0384,
+        -0.0806,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.0472,
+        -0.0727,
+        0.043
+      ]
+    },
+    {
+      "name": "green_band_3",
+      "triangles": 60,
+      "vertices": 32,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_hardcover-book-stack"
+      ],
+      "bbox_min_m": [
+        0.0398,
+        -0.0819,
+        0.0002
+      ],
+      "bbox_max_m": [
+        0.0458,
+        -0.0726,
+        0.0428
+      ]
+    },
+    {
+      "name": "green_foil_4",
+      "triangles": 28,
+      "vertices": 16,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_hardcover-book-stack"
+      ],
+      "bbox_min_m": [
+        0.0771,
+        -0.0786,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.0858,
+        -0.0707,
+        0.043
+      ]
+    },
+    {
+      "name": "green_band_4",
+      "triangles": 60,
+      "vertices": 32,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_hardcover-book-stack"
+      ],
+      "bbox_min_m": [
+        0.0784,
+        -0.0799,
+        0.0002
+      ],
+      "bbox_max_m": [
+        0.0844,
+        -0.0706,
+        0.0428
+      ]
+    },
+    {
+      "name": "burgundy_boards_and_pages",
+      "triangles": 140,
+      "vertices": 72,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_hardcover-book-stack"
+      ],
+      "bbox_min_m": [
+        -0.1165,
+        -0.0874,
+        0.0429
+      ],
+      "bbox_max_m": [
+        0.1146,
+        0.0896,
+        0.0809
+      ]
+    },
+    {
+      "name": "burgundy_spine",
+      "triangles": 76,
+      "vertices": 40,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_hardcover-book-stack"
+      ],
+      "bbox_min_m": [
+        -0.118,
+        -0.0896,
+        0.0429
+      ],
+      "bbox_max_m": [
+        0.0952,
+        -0.0463,
+        0.0809
+      ]
+    },
+    {
+      "name": "burgundy_foil_0",
+      "triangles": 28,
+      "vertices": 16,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_hardcover-book-stack"
+      ],
+      "bbox_min_m": [
+        -0.0801,
+        -0.0665,
+        0.0429
+      ],
+      "bbox_max_m": [
+        -0.0708,
+        -0.0586,
+        0.0809
+      ]
+    },
+    {
+      "name": "burgundy_band_0",
+      "triangles": 60,
+      "vertices": 32,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_hardcover-book-stack"
+      ],
+      "bbox_min_m": [
+        -0.0786,
+        -0.0675,
+        0.0431
+      ],
+      "bbox_max_m": [
+        -0.0722,
+        -0.0586,
+        0.0807
+      ]
+    },
+    {
+      "name": "burgundy_foil_1",
+      "triangles": 28,
+      "vertices": 16,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_hardcover-book-stack"
+      ],
+      "bbox_min_m": [
+        -0.0377,
+        -0.0724,
+        0.0429
+      ],
+      "bbox_max_m": [
+        -0.0284,
+        -0.0646,
+        0.0809
+      ]
+    },
+    {
+      "name": "burgundy_band_1",
+      "triangles": 60,
+      "vertices": 32,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_hardcover-book-stack"
+      ],
+      "bbox_min_m": [
+        -0.0363,
+        -0.0735,
+        0.0431
+      ],
+      "bbox_max_m": [
+        -0.0298,
+        -0.0645,
+        0.0807
+      ]
+    },
+    {
+      "name": "burgundy_foil_2",
+      "triangles": 28,
+      "vertices": 16,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_hardcover-book-stack"
+      ],
+      "bbox_min_m": [
+        0.0047,
+        -0.0784,
+        0.0429
+      ],
+      "bbox_max_m": [
+        0.0139,
+        -0.0705,
+        0.0809
+      ]
+    },
+    {
+      "name": "burgundy_band_2",
+      "triangles": 60,
+      "vertices": 32,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_hardcover-book-stack"
+      ],
+      "bbox_min_m": [
+        0.0061,
+        -0.0794,
+        0.0431
+      ],
+      "bbox_max_m": [
+        0.0126,
+        -0.0705,
+        0.0807
+      ]
+    },
+    {
+      "name": "burgundy_foil_3",
+      "triangles": 28,
+      "vertices": 16,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_hardcover-book-stack"
+      ],
+      "bbox_min_m": [
+        0.0471,
+        -0.0843,
+        0.0429
+      ],
+      "bbox_max_m": [
+        0.0563,
+        -0.0765,
+        0.0809
+      ]
+    },
+    {
+      "name": "burgundy_band_3",
+      "triangles": 60,
+      "vertices": 32,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_hardcover-book-stack"
+      ],
+      "bbox_min_m": [
+        0.0485,
+        -0.0854,
+        0.0431
+      ],
+      "bbox_max_m": [
+        0.055,
+        -0.0764,
+        0.0807
+      ]
+    },
+    {
+      "name": "navy_boards_and_pages",
+      "triangles": 140,
+      "vertices": 72,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_hardcover-book-stack"
+      ],
+      "bbox_min_m": [
+        -0.1116,
+        -0.0797,
+        0.0808
+      ],
+      "bbox_max_m": [
+        0.0984,
+        0.0798,
+        0.1148
+      ]
+    },
+    {
+      "name": "navy_spine",
+      "triangles": 76,
+      "vertices": 40,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_hardcover-book-stack"
+      ],
+      "bbox_min_m": [
+        -0.096,
+        -0.0819,
+        0.0808
+      ],
+      "bbox_max_m": [
+        0.0996,
+        -0.0451,
+        0.1148
+      ]
+    },
+    {
+      "name": "navy_foil_0",
+      "triangles": 28,
+      "vertices": 16,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_hardcover-book-stack"
+      ],
+      "bbox_min_m": [
+        -0.0607,
+        -0.0777,
+        0.0808
+      ],
+      "bbox_max_m": [
+        -0.0516,
+        -0.0706,
+        0.1148
+      ]
+    },
+    {
+      "name": "navy_band_0",
+      "triangles": 60,
+      "vertices": 32,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_hardcover-book-stack"
+      ],
+      "bbox_min_m": [
+        -0.0593,
+        -0.0788,
+        0.081
+      ],
+      "bbox_max_m": [
+        -0.053,
+        -0.0705,
+        0.1146
+      ]
+    },
+    {
+      "name": "navy_foil_1",
+      "triangles": 28,
+      "vertices": 16,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_hardcover-book-stack"
+      ],
+      "bbox_min_m": [
+        -0.0218,
+        -0.0729,
+        0.0808
+      ],
+      "bbox_max_m": [
+        -0.0127,
+        -0.0658,
+        0.1148
+      ]
+    },
+    {
+      "name": "navy_band_1",
+      "triangles": 60,
+      "vertices": 32,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_hardcover-book-stack"
+      ],
+      "bbox_min_m": [
+        -0.0204,
+        -0.074,
+        0.081
+      ],
+      "bbox_max_m": [
+        -0.0141,
+        -0.0657,
+        0.1146
+      ]
+    },
+    {
+      "name": "navy_foil_2",
+      "triangles": 28,
+      "vertices": 16,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_hardcover-book-stack"
+      ],
+      "bbox_min_m": [
+        0.0172,
+        -0.0682,
+        0.0808
+      ],
+      "bbox_max_m": [
+        0.0262,
+        -0.061,
+        0.1148
+      ]
+    },
+    {
+      "name": "navy_band_2",
+      "triangles": 60,
+      "vertices": 32,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_hardcover-book-stack"
+      ],
+      "bbox_min_m": [
+        0.0185,
+        -0.0692,
+        0.081
+      ],
+      "bbox_max_m": [
+        0.0248,
+        -0.061,
+        0.1146
+      ]
+    },
+    {
+      "name": "navy_foil_3",
+      "triangles": 28,
+      "vertices": 16,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_hardcover-book-stack"
+      ],
+      "bbox_min_m": [
+        0.0561,
+        -0.0634,
+        0.0808
+      ],
+      "bbox_max_m": [
+        0.0652,
+        -0.0562,
+        0.1148
+      ]
+    },
+    {
+      "name": "navy_band_3",
+      "triangles": 60,
+      "vertices": 32,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_hardcover-book-stack"
+      ],
+      "bbox_min_m": [
+        0.0574,
+        -0.0645,
+        0.081
+      ],
+      "bbox_max_m": [
+        0.0637,
+        -0.0562,
+        0.1146
+      ]
+    },
+    {
+      "name": "cover_border",
+      "triangles": 32,
+      "vertices": 16,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_hardcover-book-stack"
+      ],
+      "bbox_min_m": [
+        -0.0993,
+        -0.0576,
+        0.1145
+      ],
+      "bbox_max_m": [
+        0.0861,
+        0.0676,
+        0.115
+      ]
+    },
+    {
+      "name": "cover_lozenge",
+      "triangles": 32,
+      "vertices": 16,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_hardcover-book-stack"
+      ],
+      "bbox_min_m": [
+        -0.0264,
+        -0.0079,
+        0.1145
+      ],
+      "bbox_max_m": [
+        0.0133,
+        0.0179,
+        0.115
+      ]
+    },
+    {
+      "name": "ribbon",
+      "triangles": 92,
+      "vertices": 48,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_hardcover-book-stack"
+      ],
+      "bbox_min_m": [
+        0.0758,
+        -0.0174,
+        0.0524
+      ],
+      "bbox_max_m": [
+        0.1062,
+        -0.0074,
+        0.0979
+      ]
+    }
+  ],
+  "built_at_utc": "2026-12-24T18:11:59.857221+00:00",
+  "blender_version": "4.5.13 LTS",
+  "texture_resolution": 2048,
+  "has_lod1": true,
+  "lod1_triangles": 1822,
+  "collider_triangles": 72,
+  "collider_mode": "convex",
+  "has_glass": false,
+  "has_emission": false,
+  "files": {
+    "fbx": {
+      "name": "hardcover-book-stack.fbx",
+      "bytes": 208508,
+      "sha256": "9c624da9bbacf12ee76ccb0d2ec23cca45b449ec7368c71bac5fd7472d8e5554"
+    },
+    "glb": {
+      "name": "hardcover-book-stack.glb",
+      "bytes": 9153272,
+      "sha256": "b1b43969f95f572a0171dd86ad7a4ac68fbe56b99fc76aa49f5722d9395c2561"
+    },
+    "collider": {
+      "name": "hardcover-book-stack_collider.fbx",
+      "bytes": 13788,
+      "sha256": "fbfca53e300bd86b9c5670b1a10e573e21de5a66c73c1ee4fde99d165589117a"
+    },
+    "lod1": {
+      "name": "hardcover-book-stack_lod1.fbx",
+      "bytes": 205756,
+      "sha256": "ce6020428141eee97610d1d0aa3524d490863dfaab840e4d258896af3e6b58f9"
+    }
+  },
+  "textures": {
+    "albedo": {
+      "name": "albedo.png",
+      "bytes": 2708917
+    },
+    "roughness": {
+      "name": "roughness.png",
+      "bytes": 1300584
+    },
+    "metallic": {
+      "name": "metallic.png",
+      "bytes": 29326
+    },
+    "normal": {
+      "name": "normal.png",
+      "bytes": 3170378
+    },
+    "ao": {
+      "name": "ao.png",
+      "bytes": 610660
+    },
+    "metallic_smoothness": {
+      "name": "metallic_smoothness.png",
+      "bytes": 1920449
+    }
+  },
+  "reimport": {
+    "fbx": {
+      "ok": true,
+      "file": "hardcover-book-stack.fbx",
+      "file_bytes": 208508,
+      "mesh_objects": 1,
+      "vertices": 1040,
+      "triangles": 1948,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_hardcover-book-stack"
+      ],
+      "bbox_min_m": [
+        -0.11995,
+        -0.08956,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.11995,
+        0.08956,
+        0.115
+      ],
+      "dimensions_m": [
+        0.2399,
+        0.17913,
+        0.115
+      ]
+    },
+    "lod1": {
+      "ok": true,
+      "file": "hardcover-book-stack_lod1.fbx",
+      "file_bytes": 205756,
+      "mesh_objects": 1,
+      "vertices": 977,
+      "triangles": 1822,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_hardcover-book-stack"
+      ],
+      "bbox_min_m": [
+        -0.11995,
+        -0.08956,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.11995,
+        0.08956,
+        0.115
+      ],
+      "dimensions_m": [
+        0.2399,
+        0.17913,
+        0.115
+      ]
+    },
+    "glb": {
+      "ok": true,
+      "file": "hardcover-book-stack.glb",
+      "file_bytes": 9153272,
+      "mesh_objects": 1,
+      "vertices": 2356,
+      "triangles": 1948,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_hardcover-book-stack"
+      ],
+      "bbox_min_m": [
+        -0.11995,
+        -0.08956,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.11995,
+        0.08956,
+        0.115
+      ],
+      "dimensions_m": [
+        0.2399,
+        0.17913,
+        0.115
+      ]
+    }
+  }
+}

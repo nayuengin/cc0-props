@@ -1,0 +1,53 @@
+{
+  "id": "desk-fan-retro",
+  "name_ja": "レトロ金属ガード卓上扇風機",
+  "name_en": "Retro Metal Cage Desk Fan",
+  "category": "electronics",
+  "budget_tier": "medium",
+  "tags": [
+    "扇風機",
+    "レトロ",
+    "昭和",
+    "家電",
+    "真鍮",
+    "desk fan",
+    "retro",
+    "vintage",
+    "appliance",
+    "wire cage"
+  ],
+  "description_ja": "セージグリーンの塗装と真鍮色の4枚羽根が目を引く、レトロな金属製の卓上扇風機です。同心円のリングと放射状のワイヤーで組んだガード、段違いの押しボタン、つまみねじで角度を変える首、首振り用の引きつまみまで立体で作り込んでいます。",
+  "description_en": "A vintage desk fan in sage-green enamel with four pitched brass-tinted blades, a wire guard of concentric rings and radial spokes, stepped speed buttons, a thumb-screw tilt pivot, and an oscillation pull-knob on the bullet-shaped motor housing.",
+  "license": "CC0-1.0",
+  "triangles": 4992,
+  "lod1_triangles": 4316,
+  "collider_triangles": 72,
+  "dimensions_m": [
+    0.2978,
+    0.21956,
+    0.39174
+  ],
+  "texture_resolution": 2048,
+  "has_lod1": true,
+  "has_glass": false,
+  "has_emission": false,
+  "formats": [
+    "fbx",
+    "glb",
+    "collider",
+    "lod1",
+    "unitypackage"
+  ],
+  "pbr_maps": [
+    "albedo",
+    "ao",
+    "metallic",
+    "metallic_smoothness",
+    "normal",
+    "roughness"
+  ],
+  "script_path": "scripts/props/electronics/desk-fan-retro.py",
+  "hard_gate_pass": true,
+  "unity_verified": true,
+  "unity_version": "2022.3.22f1"
+}

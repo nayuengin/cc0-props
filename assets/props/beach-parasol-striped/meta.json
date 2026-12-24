@@ -1,0 +1,59 @@
+{
+  "id": "beach-parasol-striped",
+  "name_ja": "ストライプ・ウッドビーチパラソル（台座付き）",
+  "name_en": "Striped Canvas Patio & Beach Parasol",
+  "category": "seasonal",
+  "budget_tier": "furniture",
+  "tags": [
+    "パラソル",
+    "ビーチ",
+    "日よけ",
+    "夏",
+    "海",
+    "テラス",
+    "カフェ",
+    "ストライプ",
+    "parasol",
+    "umbrella",
+    "beach",
+    "patio",
+    "summer",
+    "striped",
+    "canvas",
+    "outdoor"
+  ],
+  "description_ja": "クリームとテラコッタの縞模様が映える、高さ2.22 mの木製パラソルです。裾が波形になった8枚はぎの帆布を、8本の親骨と受け骨で支えています。ろくろ挽きのアッシュ材の支柱は真鍮のスリーブで継ぎ、石の台座に蝶ねじで固定しました。砂浜やテラス、カフェの席にそのまま置けます。",
+  "description_en": "A 2.22 m wooden parasol with an eight-panel canvas canopy in cream and terracotta stripes and a scalloped valance. Eight ribs and stretchers fan out from a sliding wooden runner, a brass sleeve joins the two-piece turned ash pole, and a thumbscrew collar clamps it into a heavy cast-stone base.",
+  "license": "CC0-1.0",
+  "triangles": 7984,
+  "lod1_triangles": 6406,
+  "collider_triangles": 36,
+  "dimensions_m": [
+    1.85,
+    1.85,
+    2.22
+  ],
+  "texture_resolution": 2048,
+  "has_lod1": true,
+  "has_glass": false,
+  "has_emission": false,
+  "formats": [
+    "fbx",
+    "glb",
+    "collider",
+    "lod1",
+    "unitypackage"
+  ],
+  "pbr_maps": [
+    "albedo",
+    "ao",
+    "metallic",
+    "metallic_smoothness",
+    "normal",
+    "roughness"
+  ],
+  "script_path": "scripts/props/seasonal/beach-parasol-striped.py",
+  "hard_gate_pass": true,
+  "unity_verified": true,
+  "unity_version": "2022.3.22f1"
+}

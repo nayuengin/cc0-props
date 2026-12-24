@@ -1,0 +1,63 @@
+{
+  "id": "industrial-bookshelf",
+  "name_ja": "アイアンフレーム4段本棚",
+  "name_en": "Industrial Steel Bookshelf",
+  "category": "furniture",
+  "budget_tier": "furniture",
+  "tags": [
+    "本棚",
+    "棚",
+    "シェルフ",
+    "ラック",
+    "オープンラック",
+    "収納",
+    "家具",
+    "アイアン",
+    "オーク",
+    "インダストリアル",
+    "bookshelf",
+    "bookcase",
+    "shelf",
+    "rack",
+    "storage",
+    "furniture",
+    "iron",
+    "steel",
+    "oak",
+    "industrial"
+  ],
+  "description_ja": "角パイプを溶接した黒い鉄フレームに、面取りした厚いオークの棚板4枚をはめ込んだ、インダストリアルな本棚です。棚板はL字アングルの受け枠に載っており、背面のX字ブレースが横揺れを抑えます。脚先には、ねじで高さを調整できるゴム足が付いています。",
+  "description_en": "This four-tier industrial bookcase has thick, chamfered oak boards set into welded angle-iron trays between dark square-tube uprights. A rear X-brace of steel rods is bolted to corner gusset plates and keeps the frame from racking. Threaded rubber feet level the bookcase on uneven floors.",
+  "license": "CC0-1.0",
+  "triangles": 7824,
+  "lod1_triangles": 5266,
+  "collider_triangles": 48,
+  "dimensions_m": [
+    0.9,
+    0.34,
+    1.56
+  ],
+  "texture_resolution": 2048,
+  "has_lod1": true,
+  "has_glass": false,
+  "has_emission": false,
+  "formats": [
+    "fbx",
+    "glb",
+    "collider",
+    "lod1",
+    "unitypackage"
+  ],
+  "pbr_maps": [
+    "albedo",
+    "ao",
+    "metallic",
+    "metallic_smoothness",
+    "normal",
+    "roughness"
+  ],
+  "script_path": "scripts/props/furniture/industrial-bookshelf.py",
+  "hard_gate_pass": true,
+  "unity_verified": true,
+  "unity_version": "2022.3.22f1"
+}

@@ -1,0 +1,59 @@
+{
+  "id": "espresso-machine-compact-cream",
+  "name_ja": "コンパクトエスプレッソマシン（クリーム）",
+  "name_en": "Compact Espresso Machine (Cream)",
+  "category": "electronics",
+  "budget_tier": "medium",
+  "tags": [
+    "エスプレッソマシン",
+    "コーヒー",
+    "キッチン家電",
+    "カフェ",
+    "クリーム",
+    "レトロ",
+    "ウォールナット",
+    "espresso machine",
+    "coffee",
+    "kitchen appliance",
+    "cafe",
+    "cream",
+    "retro",
+    "enamel",
+    "walnut"
+  ],
+  "description_ja": "つやのあるクリーム色の粉体塗装で仕上げた、イタリアのカフェを思わせるレトロな卓上エスプレッソマシンです。グループヘッド、スチームワンド、ドリップトレイの格子は、鏡面に磨いたステンレス製です。つや消しの黒いトグルスイッチが全体を引き締め、2口のポルタフィルターの持ち手とワンドの握りには、オイルで仕上げた深い色のウォールナットを使いました。天面には、カップを温めるためのレールを巡らせています。",
+  "description_en": "A countertop espresso machine in the spirit of a vintage Italian café, powder-coated in glossy warm cream. The group head, steam wand and drip-tray grille are mirror-polished stainless steel, with three matte black toggles beside an ivory pressure gauge. The dual-spout portafilter handle and the wand grip are oiled walnut, and a polished cup-warming rail runs around the top.",
+  "license": "CC0-1.0",
+  "triangles": 4998,
+  "lod1_triangles": 4342,
+  "collider_triangles": 72,
+  "dimensions_m": [
+    0.24,
+    0.27981,
+    0.34
+  ],
+  "texture_resolution": 2048,
+  "has_lod1": true,
+  "has_glass": true,
+  "has_emission": true,
+  "formats": [
+    "fbx",
+    "glb",
+    "collider",
+    "lod1",
+    "unitypackage"
+  ],
+  "pbr_maps": [
+    "albedo",
+    "ao",
+    "emission",
+    "metallic",
+    "metallic_smoothness",
+    "normal",
+    "roughness"
+  ],
+  "script_path": "scripts/props/electronics/espresso-machine-compact-cream.py",
+  "hard_gate_pass": true,
+  "unity_verified": true,
+  "unity_version": "2022.3.22f1"
+}

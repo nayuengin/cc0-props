@@ -1,0 +1,130 @@
+{
+  "prop_id": "adjustable-wrench",
+  "round": 2,
+  "reviewed_at": "2026-12-25T00:00:00Z",
+  "reviewer_model": "claude-opus-5-6 (effort:max, independent)",
+  "verdict": "PASS",
+  "blind_identification": "Chrome adjustable (crescent) wrench lying flat with its jaws partly open, with a dark recessed handle panel marked 250, a hanging hole and an adjusting worm in the head window. Object and use were clear at once.",
+  "evidence_inspected": [
+    "01_hero_blind.png",
+    "02_multiview_sheet.png",
+    "03_clay_wire_sheet.png",
+    "04_closeup_joints.png",
+    "05_cross_section.png",
+    "06_export_reimport_compare.png",
+    "metrics.json"
+  ],
+  "parts_checked": [
+    {
+      "id": "P01",
+      "name": "Handle with recesses on both faces and a hanging hole",
+      "status": "PASS"
+    },
+    {
+      "id": "P02",
+      "name": "Head with fixed jaw, worm window and keyhole channel",
+      "status": "PASS"
+    },
+    {
+      "id": "P03",
+      "name": "Movable jaw with rack",
+      "status": "PASS"
+    },
+    {
+      "id": "P04",
+      "name": "Adjusting worm",
+      "status": "PASS"
+    },
+    {
+      "id": "P05",
+      "name": "Worm pin",
+      "status": "PASS"
+    },
+    {
+      "id": "P06",
+      "name": "Chrome surface",
+      "status": "PASS"
+    },
+    {
+      "id": "P07",
+      "name": "FBX, LOD1 and GLB re-imports",
+      "status": "PASS"
+    }
+  ],
+  "joints_checked": [
+    {
+      "id": "J01",
+      "pair": "Body <-> Floor",
+      "intent": "grounding",
+      "status": "PASS",
+      "note": "min z = 0.000 m and the wrench lies flat. Macro 4 shows the handle end resting on the floor."
+    },
+    {
+      "id": "J02",
+      "pair": "Movable jaw rack <-> Body channel",
+      "intent": "sliding fit",
+      "status": "PASS",
+      "note": "The rack sits in a real keyhole channel with visible clearance (Macro 3), and it can be seen through the throat slot beside the jaw (Macro 2)."
+    },
+    {
+      "id": "J03",
+      "pair": "Movable jaw <-> Throat face",
+      "intent": "sliding contact",
+      "status": "PASS",
+      "note": "Macro 2 and 3 show a close, even contact line."
+    },
+    {
+      "id": "J04",
+      "pair": "Worm <-> Pin <-> Body",
+      "intent": "fastener",
+      "status": "PASS",
+      "note": "The slotted pin head is seated in the side wall next to the rack channel (Macro 3). The section is too small to trace the far end of the pin (F03)."
+    },
+    {
+      "id": "J05",
+      "pair": "Worm <-> Rack",
+      "intent": "drive engagement",
+      "status": "PASS",
+      "note": "The thread now slants like a helix and has a knurled crest, and the stepped edge of the rack shows beside the threads (Macro 1)."
+    }
+  ],
+  "structural_review": {
+    "fastening": "PASS - The pin holds the worm, and the rack in its keyhole channel holds the jaw.",
+    "load_path": "PASS - Jaw load passes through the rack and channel into a solid head and an I-section handle.",
+    "stability": "PASS - Stability margin is 26.8 mm and the wrench lies flat.",
+    "material_grain_direction": "N/A - Metal only."
+  },
+  "severity_counts": {
+    "S0": 0,
+    "S1": 0,
+    "S2": 0,
+    "S3": 3
+  },
+  "findings": [
+    {
+      "id": "F01",
+      "severity": "S3",
+      "location": "Rack end and its channel (Macro 3), outline of the handle end (Macro 4)",
+      "observed": "The exposed rack end has roughly eight to ten sides, estimated from the image, and the channel around it is just as coarse. The rounded handle end also shows short straight segments.",
+      "impact": "These curves look angular when the tool is held close to the eye, but they are too small to notice at hero distance.",
+      "fix_instruction": "Optional: raise the curved side of the rack and its channel to about 14 sides, and simplify hidden faces to pay for it (1996 of 2000 triangles are used)."
+    },
+    {
+      "id": "F02",
+      "severity": "S3",
+      "location": "Worm thread flanks (Macro 1)",
+      "observed": "A row of small dark dashes runs across each thread flank, away from the knurled crest.",
+      "impact": "It looks like stray texture at very close range.",
+      "fix_instruction": "Optional: limit the knurl pattern to the crest of the thread."
+    },
+    {
+      "id": "F03",
+      "severity": "S3",
+      "location": "05_cross_section.png, both panels",
+      "observed": "The midplane section still covers the hanging hole with a darker cap, although the top and underside views show it open. The handle and worm areas are too small in the frame to measure.",
+      "impact": "The web thickness, the worm and rack fit, and the far end of the pin cannot be checked in section.",
+      "fix_instruction": "Make the section cap respect inner loops, and frame the handle and the worm area more closely."
+    }
+  ],
+  "summary": "PASS: the jaw bevel is now even, the worm reads as a knurled helix that meets the rack, and the left view is free of speckle, so all three S2 findings from round 1 are resolved. What remains is optional: coarse curves on the rack and handle ends, stray dashes on the worm, and section views that are framed too widely."
+}

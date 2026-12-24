@@ -1,0 +1,235 @@
+{
+  "prop_id": "ceramic-mug-speckled",
+  "budget_tier": "small",
+  "budget_range_tris": [
+    150,
+    2000
+  ],
+  "triangles": 1992,
+  "polygons": 1040,
+  "vertices": 1000,
+  "invalid_vertices": 0,
+  "degenerate_faces": 0,
+  "zero_length_edges": 0,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "loose_vertices": 0,
+  "missing_material_faces": 0,
+  "uv_layers_min": 2,
+  "bbox_min_m": [
+    -0.06009,
+    -0.04391,
+    0.0
+  ],
+  "bbox_max_m": [
+    0.06009,
+    0.04391,
+    0.095
+  ],
+  "dimensions_m": [
+    0.12018,
+    0.08781,
+    0.095
+  ],
+  "center_of_mass_m": [
+    -0.01172,
+    -0.0,
+    0.04516
+  ],
+  "stability_margin_m": 0.02783,
+  "wall_mounted": false,
+  "grounded_ok": true,
+  "centered_ok": true,
+  "stable_ok": true,
+  "within_budget": true,
+  "hard_gate_pass": true,
+  "hard_gate_errors": [],
+  "parts": [
+    {
+      "name": "Mug_Body",
+      "triangles": 1296,
+      "vertices": 650,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_ceramic-mug-speckled"
+      ],
+      "bbox_min_m": [
+        -0.0601,
+        -0.0439,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.0277,
+        0.0439,
+        0.095
+      ]
+    },
+    {
+      "name": "Mug_Handle",
+      "triangles": 696,
+      "vertices": 350,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_ceramic-mug-speckled"
+      ],
+      "bbox_min_m": [
+        0.0222,
+        -0.0118,
+        0.0136
+      ],
+      "bbox_max_m": [
+        0.0601,
+        0.0118,
+        0.0841
+      ]
+    }
+  ],
+  "built_at_utc": "2026-12-24T17:46:56.948479+00:00",
+  "blender_version": "4.5.13 LTS",
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "lod1_triangles": 1334,
+  "collider_triangles": 72,
+  "collider_mode": "convex",
+  "has_glass": false,
+  "has_emission": false,
+  "files": {
+    "fbx": {
+      "name": "ceramic-mug-speckled.fbx",
+      "bytes": 170380,
+      "sha256": "9028e1330c65d4a946f95f6a29f40375ebd439865e76c7a306ee0efd48dc8233"
+    },
+    "glb": {
+      "name": "ceramic-mug-speckled.glb",
+      "bytes": 2241716,
+      "sha256": "5b9e7b0c05efc0e32b9a4d2facb37758d39d5992e71b3ef35665eec95acdefdc"
+    },
+    "collider": {
+      "name": "ceramic-mug-speckled_collider.fbx",
+      "bytes": 13212,
+      "sha256": "fb8998bf1e30cf4b773b3d87efe59c2d3c27dc108ebd89722b416c9f7f478e76"
+    },
+    "lod1": {
+      "name": "ceramic-mug-speckled_lod1.fbx",
+      "bytes": 149836,
+      "sha256": "70459a8062f78991b693430b345bd0d7b3811ada5353497449df8bffa26bef63"
+    }
+  },
+  "textures": {
+    "albedo": {
+      "name": "albedo.png",
+      "bytes": 779107
+    },
+    "roughness": {
+      "name": "roughness.png",
+      "bytes": 58515
+    },
+    "metallic": {
+      "name": "metallic.png",
+      "bytes": 1097
+    },
+    "normal": {
+      "name": "normal.png",
+      "bytes": 719783
+    },
+    "ao": {
+      "name": "ao.png",
+      "bytes": 312570
+    },
+    "metallic_smoothness": {
+      "name": "metallic_smoothness.png",
+      "bytes": 82845
+    }
+  },
+  "reimport": {
+    "fbx": {
+      "ok": true,
+      "file": "ceramic-mug-speckled.fbx",
+      "file_bytes": 170380,
+      "mesh_objects": 1,
+      "vertices": 1000,
+      "triangles": 1992,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_ceramic-mug-speckled"
+      ],
+      "bbox_min_m": [
+        -0.06009,
+        -0.04391,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.06009,
+        0.04391,
+        0.095
+      ],
+      "dimensions_m": [
+        0.12018,
+        0.08781,
+        0.095
+      ]
+    },
+    "lod1": {
+      "ok": true,
+      "file": "ceramic-mug-speckled_lod1.fbx",
+      "file_bytes": 149836,
+      "mesh_objects": 1,
+      "vertices": 671,
+      "triangles": 1334,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_ceramic-mug-speckled"
+      ],
+      "bbox_min_m": [
+        -0.06009,
+        -0.04391,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.06009,
+        0.04391,
+        0.09502
+      ],
+      "dimensions_m": [
+        0.12018,
+        0.08781,
+        0.09502
+      ]
+    },
+    "glb": {
+      "ok": true,
+      "file": "ceramic-mug-speckled.glb",
+      "file_bytes": 2241716,
+      "mesh_objects": 1,
+      "vertices": 1362,
+      "triangles": 1992,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_ceramic-mug-speckled"
+      ],
+      "bbox_min_m": [
+        -0.06009,
+        -0.04391,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.06009,
+        0.04391,
+        0.095
+      ],
+      "dimensions_m": [
+        0.12018,
+        0.08781,
+        0.095
+      ]
+    }
+  }
+}

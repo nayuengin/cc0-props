@@ -1,0 +1,355 @@
+{
+  "prop_id": "alloy-wheel-tire",
+  "budget_tier": "medium",
+  "budget_range_tris": [
+    400,
+    5000
+  ],
+  "triangles": 4998,
+  "polygons": 3058,
+  "vertices": 2525,
+  "invalid_vertices": 0,
+  "degenerate_faces": 0,
+  "zero_length_edges": 0,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "loose_vertices": 0,
+  "missing_material_faces": 0,
+  "uv_layers_min": 2,
+  "bbox_min_m": [
+    -0.322,
+    -0.115,
+    0.0
+  ],
+  "bbox_max_m": [
+    0.322,
+    0.115,
+    0.6385
+  ],
+  "dimensions_m": [
+    0.644,
+    0.23,
+    0.6385
+  ],
+  "center_of_mass_m": [
+    8e-05,
+    -0.00696,
+    0.31694
+  ],
+  "stability_margin_m": 0.06217,
+  "wall_mounted": false,
+  "grounded_ok": true,
+  "centered_ok": true,
+  "stable_ok": true,
+  "within_budget": true,
+  "hard_gate_pass": true,
+  "hard_gate_errors": [],
+  "parts": [
+    {
+      "name": "tire_casing",
+      "triangles": 2272,
+      "vertices": 1136,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_alloy-wheel-tire"
+      ],
+      "bbox_min_m": [
+        -0.322,
+        -0.115,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.322,
+        0.115,
+        0.6385
+      ]
+    },
+    {
+      "name": "rim",
+      "triangles": 840,
+      "vertices": 420,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_alloy-wheel-tire"
+      ],
+      "bbox_min_m": [
+        -0.2362,
+        -0.11,
+        0.0803
+      ],
+      "bbox_max_m": [
+        0.2362,
+        0.1085,
+        0.5527
+      ]
+    },
+    {
+      "name": "twin_spokes",
+      "triangles": 680,
+      "vertices": 360,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_alloy-wheel-tire"
+      ],
+      "bbox_min_m": [
+        -0.2216,
+        -0.1,
+        0.1118
+      ],
+      "bbox_max_m": [
+        0.2216,
+        -0.0255,
+        0.5388
+      ]
+    },
+    {
+      "name": "hub",
+      "triangles": 728,
+      "vertices": 354,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_alloy-wheel-tire"
+      ],
+      "bbox_min_m": [
+        -0.077,
+        -0.068,
+        0.2399
+      ],
+      "bbox_max_m": [
+        0.077,
+        -0.024,
+        0.3931
+      ]
+    },
+    {
+      "name": "center_cap",
+      "triangles": 166,
+      "vertices": 85,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_alloy-wheel-tire"
+      ],
+      "bbox_min_m": [
+        -0.0352,
+        -0.0664,
+        0.2813
+      ],
+      "bbox_max_m": [
+        0.0352,
+        -0.06,
+        0.3517
+      ]
+    },
+    {
+      "name": "lug_nuts",
+      "triangles": 160,
+      "vertices": 90,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_alloy-wheel-tire"
+      ],
+      "bbox_min_m": [
+        -0.0625,
+        -0.0605,
+        0.2527
+      ],
+      "bbox_max_m": [
+        0.0625,
+        -0.0415,
+        0.3699
+      ]
+    },
+    {
+      "name": "valve_grommet",
+      "triangles": 56,
+      "vertices": 30,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_alloy-wheel-tire"
+      ],
+      "bbox_min_m": [
+        0.1137,
+        -0.0833,
+        0.4751
+      ],
+      "bbox_max_m": [
+        0.1331,
+        -0.066,
+        0.4966
+      ]
+    },
+    {
+      "name": "valve_stem",
+      "triangles": 96,
+      "vertices": 50,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_alloy-wheel-tire"
+      ],
+      "bbox_min_m": [
+        0.1027,
+        -0.0913,
+        0.4595
+      ],
+      "bbox_max_m": [
+        0.1231,
+        -0.0742,
+        0.4842
+      ]
+    }
+  ],
+  "built_at_utc": "2026-12-24T19:09:00.005896+00:00",
+  "blender_version": "4.5.13 LTS",
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "lod1_triangles": 3502,
+  "collider_triangles": 72,
+  "collider_mode": "convex",
+  "has_glass": false,
+  "has_emission": false,
+  "files": {
+    "fbx": {
+      "name": "alloy-wheel-tire.fbx",
+      "bytes": 579996,
+      "sha256": "7b8f7bb7caa59f43c179f0b1e083e963b29a7aebb8a35e25822a1731adeb28c7"
+    },
+    "glb": {
+      "name": "alloy-wheel-tire.glb",
+      "bytes": 1920704,
+      "sha256": "8cd4f2611ada3bbd9cd6b478740f64c3b4a40350b5a01cf5d8daa6702169850d"
+    },
+    "collider": {
+      "name": "alloy-wheel-tire_collider.fbx",
+      "bytes": 13244,
+      "sha256": "13210fbe28daa35c9f00d8b49136d0520aa4a6cbebfc4a249bb593b54640d129"
+    },
+    "lod1": {
+      "name": "alloy-wheel-tire_lod1.fbx",
+      "bytes": 477292,
+      "sha256": "d712fcc4187ecfc4b487947106daf0bf84f6d163cef81a4877f292d42e2c315c"
+    }
+  },
+  "textures": {
+    "albedo": {
+      "name": "albedo.png",
+      "bytes": 468578
+    },
+    "roughness": {
+      "name": "roughness.png",
+      "bytes": 191665
+    },
+    "metallic": {
+      "name": "metallic.png",
+      "bytes": 32347
+    },
+    "normal": {
+      "name": "normal.png",
+      "bytes": 279846
+    },
+    "ao": {
+      "name": "ao.png",
+      "bytes": 328105
+    },
+    "metallic_smoothness": {
+      "name": "metallic_smoothness.png",
+      "bytes": 311614
+    }
+  },
+  "reimport": {
+    "fbx": {
+      "ok": true,
+      "file": "alloy-wheel-tire.fbx",
+      "file_bytes": 579996,
+      "mesh_objects": 1,
+      "vertices": 2525,
+      "triangles": 4998,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_alloy-wheel-tire"
+      ],
+      "bbox_min_m": [
+        -0.322,
+        -0.115,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.322,
+        0.115,
+        0.6385
+      ],
+      "dimensions_m": [
+        0.644,
+        0.23,
+        0.6385
+      ]
+    },
+    "lod1": {
+      "ok": true,
+      "file": "alloy-wheel-tire_lod1.fbx",
+      "file_bytes": 477292,
+      "mesh_objects": 1,
+      "vertices": 1777,
+      "triangles": 3502,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_alloy-wheel-tire"
+      ],
+      "bbox_min_m": [
+        -0.322,
+        -0.11512,
+        -0.00018
+      ],
+      "bbox_max_m": [
+        0.322,
+        0.11505,
+        0.63822
+      ],
+      "dimensions_m": [
+        0.644,
+        0.23017,
+        0.6384
+      ]
+    },
+    "glb": {
+      "ok": true,
+      "file": "alloy-wheel-tire.glb",
+      "file_bytes": 1920704,
+      "mesh_objects": 1,
+      "vertices": 6135,
+      "triangles": 4998,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_alloy-wheel-tire"
+      ],
+      "bbox_min_m": [
+        -0.322,
+        -0.115,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.322,
+        0.115,
+        0.6385
+      ],
+      "dimensions_m": [
+        0.644,
+        0.23,
+        0.6385
+      ]
+    }
+  }
+}

@@ -1,0 +1,535 @@
+{
+  "prop_id": "clipboard-notes",
+  "budget_tier": "small",
+  "budget_range_tris": [
+    150,
+    2000
+  ],
+  "triangles": 1988,
+  "polygons": 1252,
+  "vertices": 1026,
+  "invalid_vertices": 0,
+  "degenerate_faces": 0,
+  "zero_length_edges": 0,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "loose_vertices": 0,
+  "missing_material_faces": 0,
+  "uv_layers_min": 2,
+  "bbox_min_m": [
+    -0.115,
+    -0.16,
+    0.0
+  ],
+  "bbox_max_m": [
+    0.115,
+    0.16,
+    0.032
+  ],
+  "dimensions_m": [
+    0.23,
+    0.32,
+    0.032
+  ],
+  "center_of_mass_m": [
+    0.00063,
+    0.00173,
+    0.00508
+  ],
+  "stability_margin_m": 0.11437,
+  "wall_mounted": false,
+  "grounded_ok": true,
+  "centered_ok": true,
+  "stable_ok": true,
+  "within_budget": true,
+  "hard_gate_pass": true,
+  "hard_gate_errors": [],
+  "parts": [
+    {
+      "name": "clipboard_board",
+      "triangles": 284,
+      "vertices": 144,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_clipboard-notes"
+      ],
+      "bbox_min_m": [
+        -0.115,
+        -0.16,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.115,
+        0.16,
+        0.005
+      ]
+    },
+    {
+      "name": "clipboard_base_plate",
+      "triangles": 116,
+      "vertices": 60,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_clipboard-notes"
+      ],
+      "bbox_min_m": [
+        -0.075,
+        0.1235,
+        0.0047
+      ],
+      "bbox_max_m": [
+        0.075,
+        0.157,
+        0.0062
+      ]
+    },
+    {
+      "name": "clipboard_hinge_pin",
+      "triangles": 36,
+      "vertices": 20,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_clipboard-notes"
+      ],
+      "bbox_min_m": [
+        -0.0525,
+        0.1278,
+        0.0106
+      ],
+      "bbox_max_m": [
+        0.0525,
+        0.1338,
+        0.0163
+      ]
+    },
+    {
+      "name": "clipboard_spring",
+      "triangles": 516,
+      "vertices": 260,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_clipboard-notes"
+      ],
+      "bbox_min_m": [
+        -0.0075,
+        0.1254,
+        0.0059
+      ],
+      "bbox_max_m": [
+        0.0075,
+        0.1419,
+        0.0244
+      ]
+    },
+    {
+      "name": "clipboard_clip_plate",
+      "triangles": 256,
+      "vertices": 128,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_clipboard-notes"
+      ],
+      "bbox_min_m": [
+        -0.05,
+        0.1059,
+        0.0066
+      ],
+      "bbox_max_m": [
+        0.05,
+        0.158,
+        0.032
+      ]
+    },
+    {
+      "name": "clipboard_lug_l",
+      "triangles": 48,
+      "vertices": 26,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_clipboard-notes"
+      ],
+      "bbox_min_m": [
+        -0.0522,
+        0.124,
+        0.0052
+      ],
+      "bbox_max_m": [
+        -0.0508,
+        0.1383,
+        0.0191
+      ]
+    },
+    {
+      "name": "clipboard_cheek_l",
+      "triangles": 24,
+      "vertices": 14,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_clipboard-notes"
+      ],
+      "bbox_min_m": [
+        -0.0496,
+        0.1231,
+        0.0085
+      ],
+      "bbox_max_m": [
+        -0.0484,
+        0.1357,
+        0.022
+      ]
+    },
+    {
+      "name": "clipboard_pin_head_l",
+      "triangles": 76,
+      "vertices": 40,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_clipboard-notes"
+      ],
+      "bbox_min_m": [
+        -0.0537,
+        0.1268,
+        0.0095
+      ],
+      "bbox_max_m": [
+        -0.052,
+        0.1348,
+        0.0175
+      ]
+    },
+    {
+      "name": "clipboard_rivet_head_l",
+      "triangles": 116,
+      "vertices": 60,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_clipboard-notes"
+      ],
+      "bbox_min_m": [
+        -0.0683,
+        0.1354,
+        0.006
+      ],
+      "bbox_max_m": [
+        -0.0591,
+        0.1446,
+        0.0078
+      ]
+    },
+    {
+      "name": "clipboard_rivet_shank_l",
+      "triangles": 20,
+      "vertices": 12,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_clipboard-notes"
+      ],
+      "bbox_min_m": [
+        -0.0659,
+        0.1381,
+        0.0014
+      ],
+      "bbox_max_m": [
+        -0.0615,
+        0.1419,
+        0.0066
+      ]
+    },
+    {
+      "name": "clipboard_lug_r",
+      "triangles": 48,
+      "vertices": 26,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_clipboard-notes"
+      ],
+      "bbox_min_m": [
+        0.0508,
+        0.124,
+        0.0052
+      ],
+      "bbox_max_m": [
+        0.0522,
+        0.1383,
+        0.0191
+      ]
+    },
+    {
+      "name": "clipboard_cheek_r",
+      "triangles": 24,
+      "vertices": 14,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_clipboard-notes"
+      ],
+      "bbox_min_m": [
+        0.0484,
+        0.1231,
+        0.0085
+      ],
+      "bbox_max_m": [
+        0.0496,
+        0.1357,
+        0.022
+      ]
+    },
+    {
+      "name": "clipboard_pin_head_r",
+      "triangles": 76,
+      "vertices": 40,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_clipboard-notes"
+      ],
+      "bbox_min_m": [
+        0.052,
+        0.1268,
+        0.0095
+      ],
+      "bbox_max_m": [
+        0.0537,
+        0.1348,
+        0.0175
+      ]
+    },
+    {
+      "name": "clipboard_rivet_head_r",
+      "triangles": 116,
+      "vertices": 60,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_clipboard-notes"
+      ],
+      "bbox_min_m": [
+        0.0591,
+        0.1354,
+        0.006
+      ],
+      "bbox_max_m": [
+        0.0683,
+        0.1446,
+        0.0078
+      ]
+    },
+    {
+      "name": "clipboard_rivet_shank_r",
+      "triangles": 20,
+      "vertices": 12,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_clipboard-notes"
+      ],
+      "bbox_min_m": [
+        0.0615,
+        0.1381,
+        0.0014
+      ],
+      "bbox_max_m": [
+        0.0659,
+        0.1419,
+        0.0066
+      ]
+    },
+    {
+      "name": "clipboard_sheet_0",
+      "triangles": 72,
+      "vertices": 38,
+      "uv_layers": 2,
+      "smooth_ratio": 0.0,
+      "materials": [
+        "M_clipboard-notes"
+      ],
+      "bbox_min_m": [
+        -0.0945,
+        -0.1521,
+        0.0049
+      ],
+      "bbox_max_m": [
+        0.1053,
+        0.1203,
+        0.0064
+      ]
+    },
+    {
+      "name": "clipboard_sheet_top",
+      "triangles": 140,
+      "vertices": 72,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_clipboard-notes"
+      ],
+      "bbox_min_m": [
+        -0.0972,
+        -0.1437,
+        0.0064
+      ],
+      "bbox_max_m": [
+        0.0951,
+        0.1222,
+        0.0124
+      ]
+    }
+  ],
+  "built_at_utc": "2026-12-24T19:12:50.021598+00:00",
+  "blender_version": "4.5.13 LTS",
+  "texture_resolution": 2048,
+  "has_lod1": true,
+  "lod1_triangles": 1398,
+  "collider_triangles": 72,
+  "collider_mode": "convex",
+  "has_glass": false,
+  "has_emission": false,
+  "files": {
+    "fbx": {
+      "name": "clipboard-notes.fbx",
+      "bytes": 209548,
+      "sha256": "37174d966d242a5e9f8115e4f52cbb726a083081d9909e80f5bffa61fbd32efa"
+    },
+    "glb": {
+      "name": "clipboard-notes.glb",
+      "bytes": 6821720,
+      "sha256": "f5f9459361a2bae9153e4792de8647acac60921b786882855cb6007f7a866238"
+    },
+    "collider": {
+      "name": "clipboard-notes_collider.fbx",
+      "bytes": 13260,
+      "sha256": "94001d3cb8b79722801b758f20567eed25295af2420f7c5cbab87250d4f74053"
+    },
+    "lod1": {
+      "name": "clipboard-notes_lod1.fbx",
+      "bytes": 177004,
+      "sha256": "4abd54f701d5db86e66f653d3c560d4c6fecfd872fd2c038eb9372cac9e8be8c"
+    }
+  },
+  "textures": {
+    "albedo": {
+      "name": "albedo.png",
+      "bytes": 2213622
+    },
+    "roughness": {
+      "name": "roughness.png",
+      "bytes": 683672
+    },
+    "metallic": {
+      "name": "metallic.png",
+      "bytes": 15864
+    },
+    "normal": {
+      "name": "normal.png",
+      "bytes": 2488306
+    },
+    "ao": {
+      "name": "ao.png",
+      "bytes": 536706
+    },
+    "metallic_smoothness": {
+      "name": "metallic_smoothness.png",
+      "bytes": 1000777
+    }
+  },
+  "reimport": {
+    "fbx": {
+      "ok": true,
+      "file": "clipboard-notes.fbx",
+      "file_bytes": 209548,
+      "mesh_objects": 1,
+      "vertices": 1026,
+      "triangles": 1988,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_clipboard-notes"
+      ],
+      "bbox_min_m": [
+        -0.115,
+        -0.16,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.115,
+        0.16,
+        0.032
+      ],
+      "dimensions_m": [
+        0.23,
+        0.32,
+        0.032
+      ]
+    },
+    "lod1": {
+      "ok": true,
+      "file": "clipboard-notes_lod1.fbx",
+      "file_bytes": 177004,
+      "mesh_objects": 1,
+      "vertices": 731,
+      "triangles": 1398,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_clipboard-notes"
+      ],
+      "bbox_min_m": [
+        -0.115,
+        -0.16,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.115,
+        0.15988,
+        0.032
+      ],
+      "dimensions_m": [
+        0.23,
+        0.31988,
+        0.032
+      ]
+    },
+    "glb": {
+      "ok": true,
+      "file": "clipboard-notes.glb",
+      "file_bytes": 6821720,
+      "mesh_objects": 1,
+      "vertices": 2123,
+      "triangles": 1988,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_clipboard-notes"
+      ],
+      "bbox_min_m": [
+        -0.115,
+        -0.16,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.115,
+        0.16,
+        0.032
+      ],
+      "dimensions_m": [
+        0.23,
+        0.32,
+        0.032
+      ]
+    }
+  }
+}

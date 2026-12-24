@@ -1,0 +1,55 @@
+{
+  "id": "cast-iron-skillet",
+  "name_ja": "シーズニング鋳鉄スキレット",
+  "name_en": "Seasoned Cast-Iron Skillet",
+  "category": "kitchen",
+  "budget_tier": "small",
+  "tags": [
+    "スキレット",
+    "フライパン",
+    "鋳鉄",
+    "調理器具",
+    "キッチン",
+    "キャンプ",
+    "skillet",
+    "frying pan",
+    "cast iron",
+    "cookware",
+    "kitchen",
+    "camping"
+  ],
+  "description_ja": "油がよくなじんだ直径26cmの鋳鉄スキレット。厚みのある傾斜した側面に左右の注ぎ口を設け、底には輪状の脚が付いています。しずく形の吊り穴がある太い持ち手と、反対側の補助ハンドルは、どちらも本体と一体の鋳物として作っています。",
+  "description_en": "A well-seasoned 26 cm cast-iron skillet with thick sloped walls, a heat ring under the base and two pinched pour spouts. The heavy main handle with its teardrop hanging hole and the helper loop opposite are both cast into the pan wall.",
+  "license": "CC0-1.0",
+  "triangles": 1996,
+  "lod1_triangles": 1334,
+  "collider_triangles": 72,
+  "dimensions_m": [
+    0.39942,
+    0.27,
+    0.055
+  ],
+  "texture_resolution": 512,
+  "has_lod1": true,
+  "has_glass": false,
+  "has_emission": false,
+  "formats": [
+    "fbx",
+    "glb",
+    "collider",
+    "lod1",
+    "unitypackage"
+  ],
+  "pbr_maps": [
+    "albedo",
+    "ao",
+    "metallic",
+    "metallic_smoothness",
+    "normal",
+    "roughness"
+  ],
+  "script_path": "scripts/props/kitchen/cast-iron-skillet.py",
+  "hard_gate_pass": true,
+  "unity_verified": true,
+  "unity_version": "2022.3.22f1"
+}

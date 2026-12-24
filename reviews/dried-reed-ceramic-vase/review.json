@@ -1,0 +1,139 @@
+{
+  "prop_id": "dried-reed-ceramic-vase",
+  "round": 2,
+  "reviewed_at": "2026-12-25T00:00:00Z",
+  "reviewer_model": "claude-opus-5-6 (effort:max, independent)",
+  "verdict": "PASS",
+  "blind_identification": "A sand-coloured ceramic vase with two loop handles, a narrow neck and a bare reddish foot. It holds thin dry stems with grey-green leaves that look like eucalyptus, and stems with small red-brown seed pods. It reads at once as dried-branch home decor. No reeds are visible.",
+  "evidence_inspected": [
+    "01_hero_blind.png",
+    "02_multiview_sheet.png",
+    "03_clay_wire_sheet.png",
+    "04_closeup_joints.png",
+    "05_cross_section.png",
+    "06_export_reimport_compare.png",
+    "metrics.json"
+  ],
+  "parts_checked": [
+    {
+      "id": "P01",
+      "name": "vase_body",
+      "status": "PASS"
+    },
+    {
+      "id": "P02",
+      "name": "handle_right",
+      "status": "PASS"
+    },
+    {
+      "id": "P03",
+      "name": "handle_left",
+      "status": "PASS"
+    },
+    {
+      "id": "P04",
+      "name": "stems (7)",
+      "status": "PASS"
+    },
+    {
+      "id": "P05",
+      "name": "leaves (14)",
+      "status": "PASS"
+    },
+    {
+      "id": "P06",
+      "name": "seed_pods (8)",
+      "status": "PASS"
+    }
+  ],
+  "joints_checked": [
+    {
+      "id": "J01",
+      "pair": "vase foot ring <-> ground",
+      "intent": "grounding",
+      "status": "PASS",
+      "note": "The lowest point is z 0.0 mm and the contact line in Macro 1 is even."
+    },
+    {
+      "id": "J02",
+      "pair": "handle upper ends <-> neck",
+      "intent": "luting",
+      "status": "PASS",
+      "note": "Both ends run smoothly into the neck in Macros 2 and 3. The blunt cut end and dark ring from round 1 are gone."
+    },
+    {
+      "id": "J03",
+      "pair": "handle lower ends <-> shoulder",
+      "intent": "luting",
+      "status": "PASS",
+      "note": "The end spreads into a pad on the shoulder in Macro 2 and merges with the wall in the Y=0 section. The handle part is now 25 mm wide in Y, much wider than the tube itself."
+    },
+    {
+      "id": "J04",
+      "pair": "stems <-> vase inner floor",
+      "intent": "resting contact",
+      "status": "PASS",
+      "note": "Stems reach the floor (lowest point z 12.7 mm) in both sections. They cross near the vase axis at mid-height. The section is too small to show whether any of them overlap there, and the spot is hidden inside the vase."
+    },
+    {
+      "id": "J05",
+      "pair": "stems <-> lip",
+      "intent": "leaning contact",
+      "status": "PASS",
+      "note": "The outer stems lean on the inner edge of the lip in Macro 3."
+    },
+    {
+      "id": "J06",
+      "pair": "leaves <-> stems",
+      "intent": "attachment",
+      "status": "PASS",
+      "note": "Leaf bases touch their stems in Macro 4, and no leaf floats in the hero or side views."
+    },
+    {
+      "id": "J07",
+      "pair": "seed_pods <-> stems",
+      "intent": "attachment",
+      "status": "PASS",
+      "note": "Pods sit on stem tips or sides in Macros 3 and 4."
+    }
+  ],
+  "structural_review": {
+    "fastening": "PASS - Both handle ends overlap the vase wall in the Y=0 section and spread into pads, so they read as luted clay.",
+    "load_path": "PASS - The vase is hollow with a real wall and floor. The stems stand on the inner floor and lean on the lip. The wall is thicker at the belly than at the neck, which cannot be seen from outside.",
+    "stability": "PASS - Centre of mass at 148.9 mm height with a 42.7 mm stability margin, acceptable for a 520 mm arrangement.",
+    "material_grain_direction": "N/A - Ceramic body. Stem streaks run lengthwise and leaf veins branch from the midrib."
+  },
+  "severity_counts": {
+    "S0": 0,
+    "S1": 0,
+    "S2": 0,
+    "S3": 3
+  },
+  "findings": [
+    {
+      "id": "F01",
+      "severity": "S3",
+      "location": "handle arcs in Macro 2; seed_pods and stems in Macro 3; leaves and seed_pods in Macro 4",
+      "observed": "This is what remains of round 1 F01 and F04. At macro range the handle outline still shows slight corners about every 8 mm, the pods (60 triangles each) have angular outlines, the leaf edges are short straight segments, and the stems look flat-sided with small kinks. In the hero and side views the vase and handles read as smooth curves, and only the pods still look slightly angular.",
+      "impact": "Someone holding the vase very close can notice low-poly edges. Shape and purpose stay clear at normal distance, so this does not block acceptance.",
+      "fix_instruction": "Optional: remove some inner-wall rings below the neck, where they cannot be seen, and spend those triangles on rounder pods (about 8 sides) and a few more handle segments. The prop is at 4896 of 5000 triangles, so this has to be a trade."
+    },
+    {
+      "id": "F02",
+      "severity": "S3",
+      "location": "prop id compared with the visible content and meta.json",
+      "observed": "The id says dried-reed, but the prop still contains no reeds. The descriptions in meta.json correctly say eucalyptus and seed-pod stems.",
+      "impact": "Anyone looking for reeds by id gets a different plant. Geometry is not affected.",
+      "fix_instruction": "Add one or two reed plumes, or change the id if the library allows it."
+    },
+    {
+      "id": "F03",
+      "severity": "S3",
+      "location": "vase_body surface; Macros 1 and 2 and all beauty views",
+      "observed": "The glaze is still an almost even beige with only faint mottling. No speckle or throwing rings are visible.",
+      "impact": "It reads as matte ceramic but looks plain at close range.",
+      "fix_instruction": "Add fine speckle and very faint horizontal throwing rings to the albedo and normal maps."
+    }
+  ],
+  "summary": "PASS: all four S2 findings from round 1 are fixed - the body and handles read as smooth curves, the handle ends blend into the wall, the glaze line follows the foot ring cleanly, and the pods and leaves now have tips, curved outlines and veins. The vase is truly hollow, stands flat and matches in FBX, LOD1 and GLB; three optional S3 notes remain."
+}

@@ -1,0 +1,315 @@
+{
+  "prop_id": "dried-reed-ceramic-vase",
+  "budget_tier": "medium",
+  "budget_range_tris": [
+    400,
+    5000
+  ],
+  "triangles": 4896,
+  "polygons": 2691,
+  "vertices": 2512,
+  "invalid_vertices": 0,
+  "degenerate_faces": 0,
+  "zero_length_edges": 0,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "loose_vertices": 0,
+  "missing_material_faces": 0,
+  "uv_layers_min": 2,
+  "bbox_min_m": [
+    -0.11067,
+    -0.10076,
+    0.0
+  ],
+  "bbox_max_m": [
+    0.11067,
+    0.10076,
+    0.51986
+  ],
+  "dimensions_m": [
+    0.22134,
+    0.20151,
+    0.51986
+  ],
+  "center_of_mass_m": [
+    0.00255,
+    0.0018,
+    0.14886
+  ],
+  "stability_margin_m": 0.04273,
+  "wall_mounted": false,
+  "grounded_ok": true,
+  "centered_ok": true,
+  "stable_ok": true,
+  "within_budget": true,
+  "hard_gate_pass": true,
+  "hard_gate_errors": [],
+  "parts": [
+    {
+      "name": "vase_body",
+      "triangles": 2276,
+      "vertices": 1140,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_dried-reed-ceramic-vase"
+      ],
+      "bbox_min_m": [
+        -0.0677,
+        -0.0686,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.0728,
+        0.0719,
+        0.2642
+      ]
+    },
+    {
+      "name": "handle_right",
+      "triangles": 496,
+      "vertices": 250,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_dried-reed-ceramic-vase"
+      ],
+      "bbox_min_m": [
+        0.0294,
+        -0.0108,
+        0.1477
+      ],
+      "bbox_max_m": [
+        0.0876,
+        0.0141,
+        0.2493
+      ]
+    },
+    {
+      "name": "handle_left",
+      "triangles": 496,
+      "vertices": 250,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_dried-reed-ceramic-vase"
+      ],
+      "bbox_min_m": [
+        -0.0825,
+        -0.0108,
+        0.1477
+      ],
+      "bbox_max_m": [
+        -0.0242,
+        0.0141,
+        0.2493
+      ]
+    },
+    {
+      "name": "stems",
+      "triangles": 308,
+      "vertices": 168,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_dried-reed-ceramic-vase"
+      ],
+      "bbox_min_m": [
+        -0.0883,
+        -0.086,
+        0.0127
+      ],
+      "bbox_max_m": [
+        0.0968,
+        0.0913,
+        0.493
+      ]
+    },
+    {
+      "name": "leaves",
+      "triangles": 840,
+      "vertices": 448,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_dried-reed-ceramic-vase"
+      ],
+      "bbox_min_m": [
+        -0.1107,
+        -0.0657,
+        0.315
+      ],
+      "bbox_max_m": [
+        0.0731,
+        0.0521,
+        0.5199
+      ]
+    },
+    {
+      "name": "seed_pods",
+      "triangles": 480,
+      "vertices": 256,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_dried-reed-ceramic-vase"
+      ],
+      "bbox_min_m": [
+        -0.0225,
+        -0.1008,
+        0.3099
+      ],
+      "bbox_max_m": [
+        0.1107,
+        0.1008,
+        0.4388
+      ]
+    }
+  ],
+  "built_at_utc": "2026-12-24T19:14:53.922242+00:00",
+  "blender_version": "4.5.13 LTS",
+  "texture_resolution": 2048,
+  "has_lod1": true,
+  "lod1_triangles": 3378,
+  "collider_triangles": 72,
+  "collider_mode": "convex",
+  "has_glass": false,
+  "has_emission": false,
+  "files": {
+    "fbx": {
+      "name": "dried-reed-ceramic-vase.fbx",
+      "bytes": 485612,
+      "sha256": "845de7dd67428ee6e83e978f063532e4f6325ee45a0812b3d872ea97e94a9a6f"
+    },
+    "glb": {
+      "name": "dried-reed-ceramic-vase.glb",
+      "bytes": 5982212,
+      "sha256": "5e56d7f2b894e5a0108263e6571afc1fbbd6f651558c4c268f4d0b0edfb029be"
+    },
+    "collider": {
+      "name": "dried-reed-ceramic-vase_collider.fbx",
+      "bytes": 13388,
+      "sha256": "d97614affb18fb35429b59f990393618dfff4fd616df90cddfa814d880c12f75"
+    },
+    "lod1": {
+      "name": "dried-reed-ceramic-vase_lod1.fbx",
+      "bytes": 416620,
+      "sha256": "4a6ceac799364bd8d078885af9ba32d7fc7e24e43c299857d04ca7fe3956db92"
+    }
+  },
+  "textures": {
+    "albedo": {
+      "name": "albedo.png",
+      "bytes": 1761267
+    },
+    "roughness": {
+      "name": "roughness.png",
+      "bytes": 669017
+    },
+    "metallic": {
+      "name": "metallic.png",
+      "bytes": 4145
+    },
+    "normal": {
+      "name": "normal.png",
+      "bytes": 1231147
+    },
+    "ao": {
+      "name": "ao.png",
+      "bytes": 1014558
+    },
+    "metallic_smoothness": {
+      "name": "metallic_smoothness.png",
+      "bytes": 975827
+    }
+  },
+  "reimport": {
+    "fbx": {
+      "ok": true,
+      "file": "dried-reed-ceramic-vase.fbx",
+      "file_bytes": 485612,
+      "mesh_objects": 1,
+      "vertices": 2512,
+      "triangles": 4896,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_dried-reed-ceramic-vase"
+      ],
+      "bbox_min_m": [
+        -0.11067,
+        -0.10076,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.11067,
+        0.10076,
+        0.51986
+      ],
+      "dimensions_m": [
+        0.22134,
+        0.20151,
+        0.51986
+      ]
+    },
+    "lod1": {
+      "ok": true,
+      "file": "dried-reed-ceramic-vase_lod1.fbx",
+      "file_bytes": 416620,
+      "mesh_objects": 1,
+      "vertices": 1753,
+      "triangles": 3378,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_dried-reed-ceramic-vase"
+      ],
+      "bbox_min_m": [
+        -0.11072,
+        -0.10076,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.11067,
+        0.10076,
+        0.51991
+      ],
+      "dimensions_m": [
+        0.22139,
+        0.20151,
+        0.51991
+      ]
+    },
+    "glb": {
+      "ok": true,
+      "file": "dried-reed-ceramic-vase.glb",
+      "file_bytes": 5982212,
+      "mesh_objects": 1,
+      "vertices": 4480,
+      "triangles": 4896,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_dried-reed-ceramic-vase"
+      ],
+      "bbox_min_m": [
+        -0.11067,
+        -0.10076,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.11067,
+        0.10076,
+        0.51986
+      ],
+      "dimensions_m": [
+        0.22134,
+        0.20151,
+        0.51986
+      ]
+    }
+  }
+}

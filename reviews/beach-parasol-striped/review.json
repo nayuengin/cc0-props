@@ -1,0 +1,231 @@
+{
+  "prop_id": "beach-parasol-striped",
+  "round": 2,
+  "reviewed_at": "2026-12-25T00:00:00Z",
+  "reviewer_model": "claude-opus-5-6 (effort:max, independent)",
+  "verdict": "PASS",
+  "blind_identification": "A free-standing striped parasol for a beach, terrace or cafe: terracotta and cream canopy with a scalloped valance, dark wooden finial, slim pale pole with a brass coupler, and a brass collar on a round stone base. Recognised at once. The ribs and runner are hidden from this angle.",
+  "evidence_inspected": [
+    "01_hero_blind.png",
+    "02_multiview_sheet.png",
+    "03_clay_wire_sheet.png",
+    "04_closeup_joints.png",
+    "05_cross_section.png",
+    "06_export_reimport_compare.png",
+    "metrics.json"
+  ],
+  "parts_checked": [
+    {
+      "id": "P01",
+      "name": "stone_base",
+      "status": "PASS"
+    },
+    {
+      "id": "P02",
+      "name": "base_collar with flange_bolt_0-3",
+      "status": "PASS"
+    },
+    {
+      "id": "P03",
+      "name": "collar_boss, thumbscrew_shaft and thumbscrew_wing",
+      "status": "PASS"
+    },
+    {
+      "id": "P04",
+      "name": "pole_lower and pole_upper",
+      "status": "PASS"
+    },
+    {
+      "id": "P05",
+      "name": "coupler_sleeve and coupler_pin",
+      "status": "PASS"
+    },
+    {
+      "id": "P06",
+      "name": "runner_hub",
+      "status": "PASS"
+    },
+    {
+      "id": "P07",
+      "name": "runner_wire",
+      "status": "PASS"
+    },
+    {
+      "id": "P08",
+      "name": "runner_stop_pin",
+      "status": "PASS"
+    },
+    {
+      "id": "P09",
+      "name": "stretcher_0-7 with hinge_pin_0-7",
+      "status": "PASS"
+    },
+    {
+      "id": "P10",
+      "name": "rib_0-7 with rib_pocket_0-7",
+      "status": "PASS"
+    },
+    {
+      "id": "P11",
+      "name": "crown_hub",
+      "status": "PASS"
+    },
+    {
+      "id": "P12",
+      "name": "canvas_gore_0-7",
+      "status": "PASS"
+    },
+    {
+      "id": "P13",
+      "name": "finial",
+      "status": "PASS"
+    }
+  ],
+  "joints_checked": [
+    {
+      "id": "J01",
+      "pair": "stone_base <-> ground",
+      "intent": "grounding",
+      "status": "PASS",
+      "note": "The bounding box starts at z=0.000 and all four elevations show the full disc on the floor line. Macro 1 does not show the contact edge (F04)."
+    },
+    {
+      "id": "J02",
+      "pair": "base_collar flange <-> stone_base",
+      "intent": "fastener",
+      "status": "PASS",
+      "note": "The flange sits flat on the base in Macro 1. The bolts reach z=0.0697, about 14 mm below the base top at z=0.084."
+    },
+    {
+      "id": "J03",
+      "pair": "pole_lower <-> stone_base / base_collar",
+      "intent": "socket",
+      "status": "PASS",
+      "note": "The pole starts at z=0.030, 54 mm inside the base, and the collar sleeves it up to z=0.2225."
+    },
+    {
+      "id": "J04",
+      "pair": "thumbscrew_shaft <-> collar_boss / pole_lower",
+      "intent": "fastener",
+      "status": "PASS",
+      "note": "The shaft runs through the boss to y=-0.018, about 7 mm past the 25 mm pole radius, so it clamps the pole."
+    },
+    {
+      "id": "J05",
+      "pair": "pole_lower <-> pole_upper via coupler_sleeve",
+      "intent": "sleeve",
+      "status": "PASS",
+      "note": "The pole halves overlap over z 1.140-1.180, and the sleeve covers z 1.108-1.252."
+    },
+    {
+      "id": "J06",
+      "pair": "coupler_pin <-> coupler_sleeve / poles",
+      "intent": "cross pin",
+      "status": "PASS",
+      "note": "The pin runs through the whole joint at z=1.16. Its ends are almost level with the sleeve, so it is hard to read as a pin (F02)."
+    },
+    {
+      "id": "J07",
+      "pair": "runner_stop_pin <-> runner_hub",
+      "intent": "bearing pin",
+      "status": "PASS",
+      "note": "The pin top at z=1.4652 meets the hub bottom at z=1.465. Both ends are visible in Macro 3."
+    },
+    {
+      "id": "J08",
+      "pair": "stretcher_0-7 <-> runner_hub",
+      "intent": "slotted pivot",
+      "status": "PASS",
+      "note": "The runner now has real radial slots. The stretchers start at radius 30.8 mm in a 48.1 mm hub, so they sit about 17 mm deep, and Macro 3 shows the slot walls on both sides."
+    },
+    {
+      "id": "J09",
+      "pair": "runner_wire <-> stretcher_0-7",
+      "intent": "retaining ring",
+      "status": "PASS",
+      "note": "The brass wire is half sunk into the hub blocks and passes through the stretcher ends near their centre line."
+    },
+    {
+      "id": "J10",
+      "pair": "stretcher_0-7 <-> rib_0-7 via hinge_pin_0-7",
+      "intent": "hinge",
+      "status": "PASS",
+      "note": "The pin at radius 0.474-0.480 lies on the stretcher centre line, and the section shows the stretcher reaching the rib. No macro was supplied (F04)."
+    },
+    {
+      "id": "J11",
+      "pair": "rib_0-7 <-> crown_hub",
+      "intent": "mortise",
+      "status": "PASS",
+      "note": "The rib starts at radius 0.021, well inside the 0.0495 hub radius."
+    },
+    {
+      "id": "J12",
+      "pair": "rib_0-7 tip <-> rib_pocket_0-7 / canopy corner",
+      "intent": "pocket",
+      "status": "PASS",
+      "note": "The rib tip at radius 0.894 lies inside the pocket range of 0.851-0.920."
+    },
+    {
+      "id": "J13",
+      "pair": "canvas_gore_0-7 <-> neighbouring gores",
+      "intent": "sewn seam",
+      "status": "PASS",
+      "note": "The canopy is now eight closed panels. No gap or light leak shows along the seams in Macro 3, Macro 4 or the Top view."
+    },
+    {
+      "id": "J14",
+      "pair": "finial <-> pole_upper / canopy apex",
+      "intent": "cap over spigot",
+      "status": "PASS",
+      "note": "The pole top at z=2.121 runs about 22 mm into the finial, and the skirt sits tight on the canopy in Macro 4."
+    }
+  ],
+  "structural_review": {
+    "fastening": "PASS - Bolted flange, thumbscrew, sleeve with cross pin, stop pin, hinge pins and slotted runner with a retaining wire are all modelled.",
+    "load_path": "PASS - Canopy to pockets and ribs, to crown hub and stretchers, to runner, stop pin, pole, collar and base. The path is continuous in both section panels.",
+    "stability": "PASS - Grounded at z=0 with the centre of mass on the pole axis and a 0.249 m margin on a 0.25 m radius base.",
+    "material_grain_direction": "PASS - Grain runs along the pole and stretchers and vertically on the runner. On the finial it is only a blotchy pattern (F01)."
+  },
+  "severity_counts": {
+    "S0": 0,
+    "S1": 0,
+    "S2": 0,
+    "S3": 4
+  },
+  "findings": [
+    {
+      "id": "F01",
+      "severity": "S3",
+      "location": "finial - 04 Macro 4",
+      "observed": "The finial went from 1016 to 668 triangles, and the outline of its bud is now a chain of straight chords with corners of roughly 15-25 degrees. The surface is blotchy and bumpy, and a vertical texture seam shows on the visible side.",
+      "impact": "Up close it looks more like rough clay than turned wood. It sits above the canopy at 2.1-2.2 m, where nobody stands next to it, and it reads as smooth in the hero, so this does not block acceptance.",
+      "fix_instruction": "Add three or four rings to the bud, run the grain vertically, lower the normal strength and move the UV seam to the back. The model is at 7984 of 8000 triangles, so take the cost from pole_lower (596)."
+    },
+    {
+      "id": "F02",
+      "severity": "S3",
+      "location": "coupler_sleeve and coupler_pin - 04 Macro 2",
+      "observed": "The new cross pin ends almost level with the sleeve surface, so only a small dark crescent shows and it looks like a nick in the metal. The sleeve itself is still an evenly lit yellow cylinder that reads close to painted plastic.",
+      "impact": "Weak detail at about 1.2 m height, where people can look at it closely.",
+      "fix_instruction": "Let the pin stand 1.5-2 mm proud on both sides with a small domed head, and add slight roughness variation or a shallow groove ring to the sleeve."
+    },
+    {
+      "id": "F03",
+      "severity": "S3",
+      "location": "Valance scallops in 04 Macro 3 and stone_base rim in 04 Macro 1",
+      "observed": "Each scallop is still made of about five or six straight segments. The base still has 320 vertices, and faint chords show on its far rim.",
+      "impact": "A slight low-poly look at close range. Both curves read as smooth in the hero and elevation views.",
+      "fix_instruction": "If triangles can be freed, use about eight segments per scallop and 48 sides on the base rim."
+    },
+    {
+      "id": "F04",
+      "severity": "S3",
+      "location": "Evidence framing - 04_closeup_joints.png and 05_cross_section.png",
+      "observed": "Macro 1 is titled ground contact but shows neither the base touching the floor nor its front edge. No macro covers a rib hinge pin, a rib pocket or the crown hub, and both sections frame the full 2.2 m height.",
+      "impact": "These joints were accepted from metrics and small-scale views, not from close visual proof. Canopy thickness could not be measured.",
+      "fix_instruction": "Aim one macro at the base rim on the floor and one at a rib with its hinge pin and pocket, and crop one section to the runner and crown."
+    }
+  ],
+  "summary": "PASS: both round 1 S2 findings are fixed - stripe edges are clean on the top and the underside of the canopy, and the stretchers sit in real runner slots held by a brass wire ring. The four remaining S3 notes are optional, the most visible being the coarse finial and a coupler pin that looks like a nick."
+}

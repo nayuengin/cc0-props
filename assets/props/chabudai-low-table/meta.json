@@ -1,0 +1,56 @@
+{
+  "id": "chabudai-low-table",
+  "name_ja": "丸型ウォールナットちゃぶ台",
+  "name_en": "Round Walnut Chabudai Low Table",
+  "category": "japanese",
+  "budget_tier": "furniture",
+  "tags": [
+    "ちゃぶ台",
+    "座卓",
+    "丸テーブル",
+    "ウォールナット",
+    "折りたたみ脚",
+    "和室",
+    "昭和",
+    "chabudai",
+    "low table",
+    "round table",
+    "walnut",
+    "folding legs",
+    "japanese"
+  ],
+  "description_ja": "直径85cm、高さ33cmの丸いちゃぶ台です。ウォールナットの板を矧ぎ合わせた天板は縁をなだらかに丸め、裏側を輪形の幕板と二本の桟で支えています。外側へゆるく弧を描く四本の脚は、真鍮のピンを通した木の継ぎ手を軸に内側へ畳む構造で、斜めの支え棒で固定します。モデルは脚を開いた状態です。",
+  "description_en": "A round chabudai, 85 cm across and 33 cm high. The edge-glued walnut top has a soft bullnose rim and is carried by a circular apron and two battens. Four bowed, tapered legs pivot on brass pins in wooden knuckle blocks and are held open by diagonal lock struts. Modelled with the legs open.",
+  "license": "CC0-1.0",
+  "triangles": 7964,
+  "lod1_triangles": 5894,
+  "collider_triangles": 24,
+  "dimensions_m": [
+    0.85,
+    0.85,
+    0.33
+  ],
+  "texture_resolution": 2048,
+  "has_lod1": true,
+  "has_glass": false,
+  "has_emission": false,
+  "formats": [
+    "fbx",
+    "glb",
+    "collider",
+    "lod1",
+    "unitypackage"
+  ],
+  "pbr_maps": [
+    "albedo",
+    "ao",
+    "metallic",
+    "metallic_smoothness",
+    "normal",
+    "roughness"
+  ],
+  "script_path": "scripts/props/japanese/chabudai-low-table.py",
+  "hard_gate_pass": true,
+  "unity_verified": true,
+  "unity_version": "2022.3.22f1"
+}

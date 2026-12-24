@@ -1,0 +1,1235 @@
+{
+  "prop_id": "desk-fan-retro",
+  "budget_tier": "medium",
+  "budget_range_tris": [
+    400,
+    5000
+  ],
+  "triangles": 4992,
+  "polygons": 2959,
+  "vertices": 2610,
+  "invalid_vertices": 0,
+  "degenerate_faces": 0,
+  "zero_length_edges": 0,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "loose_vertices": 0,
+  "missing_material_faces": 0,
+  "uv_layers_min": 2,
+  "bbox_min_m": [
+    -0.1489,
+    -0.10978,
+    0.0
+  ],
+  "bbox_max_m": [
+    0.1489,
+    0.10978,
+    0.39174
+  ],
+  "dimensions_m": [
+    0.2978,
+    0.21956,
+    0.39174
+  ],
+  "center_of_mass_m": [
+    0.00015,
+    -0.02065,
+    0.17498
+  ],
+  "stability_margin_m": 0.0654,
+  "wall_mounted": false,
+  "grounded_ok": true,
+  "centered_ok": true,
+  "stable_ok": true,
+  "within_budget": true,
+  "hard_gate_pass": true,
+  "hard_gate_errors": [],
+  "parts": [
+    {
+      "name": "cast_base_rubber_foot",
+      "triangles": 716,
+      "vertices": 360,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_desk-fan-retro"
+      ],
+      "bbox_min_m": [
+        -0.088,
+        -0.0904,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.088,
+        0.0856,
+        0.06
+      ]
+    },
+    {
+      "name": "neck_column",
+      "triangles": 116,
+      "vertices": 60,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_desk-fan-retro"
+      ],
+      "bbox_min_m": [
+        -0.019,
+        -0.0193,
+        0.036
+      ],
+      "bbox_max_m": [
+        0.019,
+        0.0443,
+        0.1753
+      ]
+    },
+    {
+      "name": "pivot_knuckle",
+      "triangles": 60,
+      "vertices": 32,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_desk-fan-retro"
+      ],
+      "bbox_min_m": [
+        -0.0135,
+        0.0211,
+        0.1595
+      ],
+      "bbox_max_m": [
+        0.0135,
+        0.0461,
+        0.1845
+      ]
+    },
+    {
+      "name": "pivot_nut",
+      "triangles": 32,
+      "vertices": 18,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_desk-fan-retro"
+      ],
+      "bbox_min_m": [
+        -0.0258,
+        0.0272,
+        0.1646
+      ],
+      "bbox_max_m": [
+        -0.0165,
+        0.04,
+        0.1794
+      ]
+    },
+    {
+      "name": "thumb_screw",
+      "triangles": 120,
+      "vertices": 64,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_desk-fan-retro"
+      ],
+      "bbox_min_m": [
+        0.0165,
+        0.0216,
+        0.16
+      ],
+      "bbox_max_m": [
+        0.0305,
+        0.0456,
+        0.184
+      ]
+    },
+    {
+      "name": "button_deck",
+      "triangles": 92,
+      "vertices": 48,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_desk-fan-retro"
+      ],
+      "bbox_min_m": [
+        -0.043,
+        -0.0755,
+        0.0168
+      ],
+      "bbox_max_m": [
+        0.043,
+        -0.0428,
+        0.0426
+      ]
+    },
+    {
+      "name": "speed_button_0",
+      "triangles": 20,
+      "vertices": 12,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_desk-fan-retro"
+      ],
+      "bbox_min_m": [
+        -0.0379,
+        -0.0727,
+        0.0315
+      ],
+      "bbox_max_m": [
+        -0.0215,
+        -0.0516,
+        0.0452
+      ]
+    },
+    {
+      "name": "speed_button_1",
+      "triangles": 20,
+      "vertices": 12,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_desk-fan-retro"
+      ],
+      "bbox_min_m": [
+        -0.0181,
+        -0.0732,
+        0.0315
+      ],
+      "bbox_max_m": [
+        -0.0017,
+        -0.0516,
+        0.0466
+      ]
+    },
+    {
+      "name": "speed_button_2",
+      "triangles": 20,
+      "vertices": 12,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_desk-fan-retro"
+      ],
+      "bbox_min_m": [
+        0.0017,
+        -0.0737,
+        0.0315
+      ],
+      "bbox_max_m": [
+        0.0181,
+        -0.0516,
+        0.048
+      ]
+    },
+    {
+      "name": "speed_button_3",
+      "triangles": 20,
+      "vertices": 12,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_desk-fan-retro"
+      ],
+      "bbox_min_m": [
+        0.0215,
+        -0.0742,
+        0.0315
+      ],
+      "bbox_max_m": [
+        0.0379,
+        -0.0516,
+        0.0494
+      ]
+    },
+    {
+      "name": "mains_inlet",
+      "triangles": 28,
+      "vertices": 16,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_desk-fan-retro"
+      ],
+      "bbox_min_m": [
+        -0.011,
+        0.0736,
+        0.008
+      ],
+      "bbox_max_m": [
+        0.011,
+        0.0884,
+        0.02
+      ]
+    },
+    {
+      "name": "motor_housing",
+      "triangles": 698,
+      "vertices": 351,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_desk-fan-retro"
+      ],
+      "bbox_min_m": [
+        -0.047,
+        -0.0158,
+        0.1846
+      ],
+      "bbox_max_m": [
+        0.047,
+        0.1098,
+        0.2846
+      ]
+    },
+    {
+      "name": "oscillation_knob",
+      "triangles": 100,
+      "vertices": 52,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_desk-fan-retro"
+      ],
+      "bbox_min_m": [
+        -0.0092,
+        0.0553,
+        0.2666
+      ],
+      "bbox_max_m": [
+        0.0092,
+        0.0726,
+        0.2933
+      ]
+    },
+    {
+      "name": "pivot_ears",
+      "triangles": 96,
+      "vertices": 52,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_desk-fan-retro"
+      ],
+      "bbox_min_m": [
+        -0.018,
+        0.0212,
+        0.1596
+      ],
+      "bbox_max_m": [
+        0.018,
+        0.0499,
+        0.2015
+      ]
+    },
+    {
+      "name": "fan_rotor",
+      "triangles": 620,
+      "vertices": 320,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_desk-fan-retro"
+      ],
+      "bbox_min_m": [
+        -0.1165,
+        -0.0772,
+        0.1297
+      ],
+      "bbox_max_m": [
+        0.1165,
+        -0.0187,
+        0.3605
+      ]
+    },
+    {
+      "name": "motor_shaft",
+      "triangles": 20,
+      "vertices": 12,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_desk-fan-retro"
+      ],
+      "bbox_min_m": [
+        -0.0043,
+        -0.039,
+        0.2336
+      ],
+      "bbox_max_m": [
+        0.0043,
+        -0.0079,
+        0.2476
+      ]
+    },
+    {
+      "name": "front_spoke_00",
+      "triangles": 32,
+      "vertices": 18,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_desk-fan-retro"
+      ],
+      "bbox_min_m": [
+        0.0032,
+        -0.1005,
+        0.2713
+      ],
+      "bbox_max_m": [
+        0.0299,
+        -0.0244,
+        0.3861
+      ]
+    },
+    {
+      "name": "front_spoke_01",
+      "triangles": 32,
+      "vertices": 18,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_desk-fan-retro"
+      ],
+      "bbox_min_m": [
+        0.0107,
+        -0.1009,
+        0.2677
+      ],
+      "bbox_max_m": [
+        0.0821,
+        -0.0274,
+        0.3647
+      ]
+    },
+    {
+      "name": "front_spoke_02",
+      "triangles": 32,
+      "vertices": 18,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_desk-fan-retro"
+      ],
+      "bbox_min_m": [
+        0.0165,
+        -0.1017,
+        0.2617
+      ],
+      "bbox_max_m": [
+        0.1218,
+        -0.0329,
+        0.3249
+      ]
+    },
+    {
+      "name": "front_spoke_03",
+      "triangles": 32,
+      "vertices": 18,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_desk-fan-retro"
+      ],
+      "bbox_min_m": [
+        0.0198,
+        -0.1027,
+        0.2542
+      ],
+      "bbox_max_m": [
+        0.1434,
+        -0.0402,
+        0.2728
+      ]
+    },
+    {
+      "name": "front_spoke_04",
+      "triangles": 32,
+      "vertices": 18,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_desk-fan-retro"
+      ],
+      "bbox_min_m": [
+        0.0198,
+        -0.1038,
+        0.2141
+      ],
+      "bbox_max_m": [
+        0.1437,
+        -0.048,
+        0.2486
+      ]
+    },
+    {
+      "name": "front_spoke_05",
+      "triangles": 32,
+      "vertices": 18,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_desk-fan-retro"
+      ],
+      "bbox_min_m": [
+        0.0162,
+        -0.1049,
+        0.1624
+      ],
+      "bbox_max_m": [
+        0.1221,
+        -0.0553,
+        0.2411
+      ]
+    },
+    {
+      "name": "front_spoke_06",
+      "triangles": 32,
+      "vertices": 18,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_desk-fan-retro"
+      ],
+      "bbox_min_m": [
+        0.0101,
+        -0.1057,
+        0.123
+      ],
+      "bbox_max_m": [
+        0.0819,
+        -0.0609,
+        0.2352
+      ]
+    },
+    {
+      "name": "front_spoke_07",
+      "triangles": 32,
+      "vertices": 18,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_desk-fan-retro"
+      ],
+      "bbox_min_m": [
+        0.0025,
+        -0.1062,
+        0.1018
+      ],
+      "bbox_max_m": [
+        0.0293,
+        -0.0639,
+        0.2319
+      ]
+    },
+    {
+      "name": "front_spoke_08",
+      "triangles": 32,
+      "vertices": 18,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_desk-fan-retro"
+      ],
+      "bbox_min_m": [
+        -0.0299,
+        -0.1062,
+        0.1015
+      ],
+      "bbox_max_m": [
+        -0.0032,
+        -0.064,
+        0.232
+      ]
+    },
+    {
+      "name": "front_spoke_09",
+      "triangles": 32,
+      "vertices": 18,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_desk-fan-retro"
+      ],
+      "bbox_min_m": [
+        -0.0821,
+        -0.1058,
+        0.1229
+      ],
+      "bbox_max_m": [
+        -0.0107,
+        -0.061,
+        0.2356
+      ]
+    },
+    {
+      "name": "front_spoke_10",
+      "triangles": 32,
+      "vertices": 18,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_desk-fan-retro"
+      ],
+      "bbox_min_m": [
+        -0.1218,
+        -0.1051,
+        0.1627
+      ],
+      "bbox_max_m": [
+        -0.0165,
+        -0.0555,
+        0.2416
+      ]
+    },
+    {
+      "name": "front_spoke_11",
+      "triangles": 32,
+      "vertices": 18,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_desk-fan-retro"
+      ],
+      "bbox_min_m": [
+        -0.1434,
+        -0.1041,
+        0.2148
+      ],
+      "bbox_max_m": [
+        -0.0198,
+        -0.0482,
+        0.2492
+      ]
+    },
+    {
+      "name": "front_spoke_12",
+      "triangles": 32,
+      "vertices": 18,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_desk-fan-retro"
+      ],
+      "bbox_min_m": [
+        -0.1437,
+        -0.1029,
+        0.2547
+      ],
+      "bbox_max_m": [
+        -0.0198,
+        -0.0404,
+        0.2732
+      ]
+    },
+    {
+      "name": "front_spoke_13",
+      "triangles": 32,
+      "vertices": 18,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_desk-fan-retro"
+      ],
+      "bbox_min_m": [
+        -0.1221,
+        -0.1019,
+        0.262
+      ],
+      "bbox_max_m": [
+        -0.0162,
+        -0.0331,
+        0.3249
+      ]
+    },
+    {
+      "name": "front_spoke_14",
+      "triangles": 32,
+      "vertices": 18,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_desk-fan-retro"
+      ],
+      "bbox_min_m": [
+        -0.0819,
+        -0.1011,
+        0.2678
+      ],
+      "bbox_max_m": [
+        -0.0101,
+        -0.0275,
+        0.3643
+      ]
+    },
+    {
+      "name": "front_spoke_15",
+      "triangles": 32,
+      "vertices": 18,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_desk-fan-retro"
+      ],
+      "bbox_min_m": [
+        -0.0293,
+        -0.1006,
+        0.2711
+      ],
+      "bbox_max_m": [
+        -0.0025,
+        -0.0245,
+        0.3858
+      ]
+    },
+    {
+      "name": "rear_spoke_00",
+      "triangles": 20,
+      "vertices": 12,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_desk-fan-retro"
+      ],
+      "bbox_min_m": [
+        0.0089,
+        -0.0268,
+        0.2747
+      ],
+      "bbox_max_m": [
+        0.0391,
+        -0.0067,
+        0.3834
+      ]
+    },
+    {
+      "name": "rear_spoke_01",
+      "triangles": 20,
+      "vertices": 12,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_desk-fan-retro"
+      ],
+      "bbox_min_m": [
+        0.0259,
+        -0.032,
+        0.2644
+      ],
+      "bbox_max_m": [
+        0.1039,
+        -0.0083,
+        0.3463
+      ]
+    },
+    {
+      "name": "rear_spoke_02",
+      "triangles": 20,
+      "vertices": 12,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_desk-fan-retro"
+      ],
+      "bbox_min_m": [
+        0.0359,
+        -0.041,
+        0.2474
+      ],
+      "bbox_max_m": [
+        0.1409,
+        -0.0106,
+        0.2817
+      ]
+    },
+    {
+      "name": "rear_spoke_03",
+      "triangles": 20,
+      "vertices": 12,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_desk-fan-retro"
+      ],
+      "bbox_min_m": [
+        0.0358,
+        -0.0515,
+        0.2049
+      ],
+      "bbox_max_m": [
+        0.1413,
+        -0.0133,
+        0.2305
+      ]
+    },
+    {
+      "name": "rear_spoke_04",
+      "triangles": 20,
+      "vertices": 12,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_desk-fan-retro"
+      ],
+      "bbox_min_m": [
+        0.0255,
+        -0.0605,
+        0.1407
+      ],
+      "bbox_max_m": [
+        0.1038,
+        -0.0157,
+        0.2137
+      ]
+    },
+    {
+      "name": "rear_spoke_05",
+      "triangles": 20,
+      "vertices": 12,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_desk-fan-retro"
+      ],
+      "bbox_min_m": [
+        0.0083,
+        -0.0658,
+        0.1039
+      ],
+      "bbox_max_m": [
+        0.0385,
+        -0.0171,
+        0.2038
+      ]
+    },
+    {
+      "name": "rear_spoke_06",
+      "triangles": 20,
+      "vertices": 12,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_desk-fan-retro"
+      ],
+      "bbox_min_m": [
+        -0.0391,
+        -0.0658,
+        0.1036
+      ],
+      "bbox_max_m": [
+        -0.0089,
+        -0.0171,
+        0.2037
+      ]
+    },
+    {
+      "name": "rear_spoke_07",
+      "triangles": 20,
+      "vertices": 12,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_desk-fan-retro"
+      ],
+      "bbox_min_m": [
+        -0.1039,
+        -0.0607,
+        0.1407
+      ],
+      "bbox_max_m": [
+        -0.0259,
+        -0.0158,
+        0.214
+      ]
+    },
+    {
+      "name": "rear_spoke_08",
+      "triangles": 20,
+      "vertices": 12,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_desk-fan-retro"
+      ],
+      "bbox_min_m": [
+        -0.1409,
+        -0.0517,
+        0.2053
+      ],
+      "bbox_max_m": [
+        -0.0359,
+        -0.0135,
+        0.231
+      ]
+    },
+    {
+      "name": "rear_spoke_09",
+      "triangles": 20,
+      "vertices": 12,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_desk-fan-retro"
+      ],
+      "bbox_min_m": [
+        -0.1413,
+        -0.0412,
+        0.2479
+      ],
+      "bbox_max_m": [
+        -0.0358,
+        -0.0108,
+        0.2824
+      ]
+    },
+    {
+      "name": "rear_spoke_10",
+      "triangles": 20,
+      "vertices": 12,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_desk-fan-retro"
+      ],
+      "bbox_min_m": [
+        -0.1038,
+        -0.0322,
+        0.2649
+      ],
+      "bbox_max_m": [
+        -0.0255,
+        -0.0084,
+        0.3466
+      ]
+    },
+    {
+      "name": "rear_spoke_11",
+      "triangles": 20,
+      "vertices": 12,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_desk-fan-retro"
+      ],
+      "bbox_min_m": [
+        -0.0385,
+        -0.0269,
+        0.2748
+      ],
+      "bbox_max_m": [
+        -0.0083,
+        -0.0067,
+        0.3832
+      ]
+    },
+    {
+      "name": "front_ring_inner",
+      "triangles": 288,
+      "vertices": 144,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_desk-fan-retro"
+      ],
+      "bbox_min_m": [
+        -0.0613,
+        -0.1039,
+        0.19
+      ],
+      "bbox_max_m": [
+        0.0613,
+        -0.0848,
+        0.3114
+      ]
+    },
+    {
+      "name": "front_ring_outer",
+      "triangles": 192,
+      "vertices": 96,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_desk-fan-retro"
+      ],
+      "bbox_min_m": [
+        -0.0993,
+        -0.0938,
+        0.1502
+      ],
+      "bbox_max_m": [
+        0.0993,
+        -0.0641,
+        0.3469
+      ]
+    },
+    {
+      "name": "rear_ring",
+      "triangles": 216,
+      "vertices": 108,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_desk-fan-retro"
+      ],
+      "bbox_min_m": [
+        -0.0863,
+        -0.0333,
+        0.1549
+      ],
+      "bbox_max_m": [
+        0.0863,
+        -0.0073,
+        0.3258
+      ]
+    },
+    {
+      "name": "guard_rim",
+      "triangles": 288,
+      "vertices": 144,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_desk-fan-retro"
+      ],
+      "bbox_min_m": [
+        -0.1489,
+        -0.0704,
+        0.0956
+      ],
+      "bbox_max_m": [
+        0.1489,
+        -0.02,
+        0.3917
+      ]
+    },
+    {
+      "name": "guard_mount_plate",
+      "triangles": 164,
+      "vertices": 84,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_desk-fan-retro"
+      ],
+      "bbox_min_m": [
+        -0.0444,
+        -0.0226,
+        0.1944
+      ],
+      "bbox_max_m": [
+        0.0444,
+        -0.0024,
+        0.2826
+      ]
+    },
+    {
+      "name": "guard_mount_bolts",
+      "triangles": 80,
+      "vertices": 48,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_desk-fan-retro"
+      ],
+      "bbox_min_m": [
+        -0.0273,
+        -0.0233,
+        0.213
+      ],
+      "bbox_max_m": [
+        0.0273,
+        -0.012,
+        0.2664
+      ]
+    },
+    {
+      "name": "medallion_plate",
+      "triangles": 140,
+      "vertices": 72,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_desk-fan-retro"
+      ],
+      "bbox_min_m": [
+        -0.0278,
+        -0.1094,
+        0.2235
+      ],
+      "bbox_max_m": [
+        0.0278,
+        -0.0938,
+        0.2786
+      ]
+    },
+    {
+      "name": "medallion_badge",
+      "triangles": 94,
+      "vertices": 49,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_desk-fan-retro"
+      ],
+      "bbox_min_m": [
+        -0.0185,
+        -0.1098,
+        0.2336
+      ],
+      "bbox_max_m": [
+        0.0185,
+        -0.101,
+        0.2702
+      ]
+    }
+  ],
+  "built_at_utc": "2026-12-24T19:05:30.809976+00:00",
+  "blender_version": "4.5.13 LTS",
+  "texture_resolution": 2048,
+  "has_lod1": true,
+  "lod1_triangles": 4316,
+  "collider_triangles": 72,
+  "collider_mode": "convex",
+  "has_glass": false,
+  "has_emission": false,
+  "files": {
+    "fbx": {
+      "name": "desk-fan-retro.fbx",
+      "bytes": 550108,
+      "sha256": "3ee57bbfd7fe9a16ad6afa9d08101ee0860bae9587eb9c84a973fe0cb98e7e19"
+    },
+    "glb": {
+      "name": "desk-fan-retro.glb",
+      "bytes": 5402072,
+      "sha256": "4e15b002d47e982f3c1d3966c41fe5784f6a7e2c4eb2976698e5a3ebbd3ff3fc"
+    },
+    "collider": {
+      "name": "desk-fan-retro_collider.fbx",
+      "bytes": 13308,
+      "sha256": "b310a7e428a6034c77a9d20b074777946519ca9e02ab75558880c5f004c1c895"
+    },
+    "lod1": {
+      "name": "desk-fan-retro_lod1.fbx",
+      "bytes": 511388,
+      "sha256": "33567f21079fe5adb836489749cf31fa4faeafb3be7a12a6e9781dca797c83d9"
+    }
+  },
+  "textures": {
+    "albedo": {
+      "name": "albedo.png",
+      "bytes": 1032956
+    },
+    "roughness": {
+      "name": "roughness.png",
+      "bytes": 638697
+    },
+    "metallic": {
+      "name": "metallic.png",
+      "bytes": 192002
+    },
+    "normal": {
+      "name": "normal.png",
+      "bytes": 613313
+    },
+    "ao": {
+      "name": "ao.png",
+      "bytes": 1491946
+    },
+    "metallic_smoothness": {
+      "name": "metallic_smoothness.png",
+      "bytes": 1131818
+    }
+  },
+  "reimport": {
+    "fbx": {
+      "ok": true,
+      "file": "desk-fan-retro.fbx",
+      "file_bytes": 550108,
+      "mesh_objects": 1,
+      "vertices": 2610,
+      "triangles": 4992,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_desk-fan-retro"
+      ],
+      "bbox_min_m": [
+        -0.1489,
+        -0.10978,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.1489,
+        0.10978,
+        0.39174
+      ],
+      "dimensions_m": [
+        0.2978,
+        0.21956,
+        0.39174
+      ]
+    },
+    "lod1": {
+      "ok": true,
+      "file": "desk-fan-retro_lod1.fbx",
+      "file_bytes": 511388,
+      "mesh_objects": 1,
+      "vertices": 2272,
+      "triangles": 4316,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_desk-fan-retro"
+      ],
+      "bbox_min_m": [
+        -0.1489,
+        -0.10978,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.1489,
+        0.10978,
+        0.39174
+      ],
+      "dimensions_m": [
+        0.2978,
+        0.21956,
+        0.39174
+      ]
+    },
+    "glb": {
+      "ok": true,
+      "file": "desk-fan-retro.glb",
+      "file_bytes": 5402072,
+      "mesh_objects": 1,
+      "vertices": 5572,
+      "triangles": 4992,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_desk-fan-retro"
+      ],
+      "bbox_min_m": [
+        -0.1489,
+        -0.10978,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.1489,
+        0.10978,
+        0.39174
+      ],
+      "dimensions_m": [
+        0.2978,
+        0.21956,
+        0.39174
+      ]
+    }
+  }
+}

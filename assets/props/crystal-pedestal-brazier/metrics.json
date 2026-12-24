@@ -1,0 +1,659 @@
+{
+  "prop_id": "crystal-pedestal-brazier",
+  "budget_tier": "medium",
+  "budget_range_tris": [
+    400,
+    5000
+  ],
+  "triangles": 4898,
+  "polygons": 3178,
+  "vertices": 2515,
+  "invalid_vertices": 0,
+  "degenerate_faces": 0,
+  "zero_length_edges": 0,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "loose_vertices": 0,
+  "missing_material_faces": 0,
+  "uv_layers_min": 2,
+  "bbox_min_m": [
+    -0.23,
+    -0.23,
+    0.0
+  ],
+  "bbox_max_m": [
+    0.23,
+    0.23,
+    1.05
+  ],
+  "dimensions_m": [
+    0.46,
+    0.46,
+    1.05
+  ],
+  "center_of_mass_m": [
+    -0.00038,
+    0.00061,
+    0.43936
+  ],
+  "stability_margin_m": 0.2293,
+  "wall_mounted": false,
+  "grounded_ok": true,
+  "centered_ok": true,
+  "stable_ok": true,
+  "within_budget": true,
+  "hard_gate_pass": true,
+  "hard_gate_errors": [],
+  "parts": [
+    {
+      "name": "Pedestal_Base",
+      "triangles": 900,
+      "vertices": 452,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_crystal-pedestal-brazier"
+      ],
+      "bbox_min_m": [
+        -0.23,
+        -0.23,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.23,
+        0.23,
+        0.207
+      ]
+    },
+    {
+      "name": "Pedestal_Shaft",
+      "triangles": 1452,
+      "vertices": 728,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_crystal-pedestal-brazier"
+      ],
+      "bbox_min_m": [
+        -0.1222,
+        -0.1222,
+        0.195
+      ],
+      "bbox_max_m": [
+        0.1222,
+        0.1222,
+        0.63
+      ]
+    },
+    {
+      "name": "Pedestal_Rune_Inlay",
+      "triangles": 48,
+      "vertices": 32,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_crystal-pedestal-brazier"
+      ],
+      "bbox_min_m": [
+        -0.1147,
+        -0.1147,
+        0.2722
+      ],
+      "bbox_max_m": [
+        0.1147,
+        0.1147,
+        0.5523
+      ]
+    },
+    {
+      "name": "Pedestal_Capital",
+      "triangles": 774,
+      "vertices": 389,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_crystal-pedestal-brazier"
+      ],
+      "bbox_min_m": [
+        -0.1925,
+        -0.1925,
+        0.618
+      ],
+      "bbox_max_m": [
+        0.1925,
+        0.1925,
+        0.74
+      ]
+    },
+    {
+      "name": "Pedestal_Matrix",
+      "triangles": 84,
+      "vertices": 44,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_crystal-pedestal-brazier"
+      ],
+      "bbox_min_m": [
+        -0.0897,
+        -0.0881,
+        0.7205
+      ],
+      "bbox_max_m": [
+        0.0913,
+        0.0948,
+        0.7683
+      ]
+    },
+    {
+      "name": "Pedestal_Crystal_Main",
+      "triangles": 80,
+      "vertices": 42,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_crystal-pedestal-brazier"
+      ],
+      "bbox_min_m": [
+        -0.0615,
+        -0.0534,
+        0.7213
+      ],
+      "bbox_max_m": [
+        0.04,
+        0.0439,
+        1.05
+      ]
+    },
+    {
+      "name": "Pedestal_Crystal_0",
+      "triangles": 80,
+      "vertices": 42,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_crystal-pedestal-brazier"
+      ],
+      "bbox_min_m": [
+        0.0226,
+        -0.022,
+        0.7288
+      ],
+      "bbox_max_m": [
+        0.1267,
+        0.0347,
+        0.9234
+      ]
+    },
+    {
+      "name": "Pedestal_Crystal_1",
+      "triangles": 80,
+      "vertices": 42,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_crystal-pedestal-brazier"
+      ],
+      "bbox_min_m": [
+        -0.0383,
+        0.0211,
+        0.7303
+      ],
+      "bbox_max_m": [
+        0.0205,
+        0.1209,
+        0.948
+      ]
+    },
+    {
+      "name": "Pedestal_Crystal_2",
+      "triangles": 80,
+      "vertices": 42,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_crystal-pedestal-brazier"
+      ],
+      "bbox_min_m": [
+        -0.1222,
+        -0.0322,
+        0.7271
+      ],
+      "bbox_max_m": [
+        -0.0254,
+        0.0217,
+        0.8867
+      ]
+    },
+    {
+      "name": "Pedestal_Crystal_3",
+      "triangles": 80,
+      "vertices": 42,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_crystal-pedestal-brazier"
+      ],
+      "bbox_min_m": [
+        -0.0377,
+        -0.1166,
+        0.7271
+      ],
+      "bbox_max_m": [
+        0.0138,
+        -0.027,
+        0.8531
+      ]
+    },
+    {
+      "name": "Pedestal_Crystal_4",
+      "triangles": 22,
+      "vertices": 13,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_crystal-pedestal-brazier"
+      ],
+      "bbox_min_m": [
+        0.0337,
+        0.0383,
+        0.7301
+      ],
+      "bbox_max_m": [
+        0.0817,
+        0.091,
+        0.8015
+      ]
+    },
+    {
+      "name": "Pedestal_Crystal_5",
+      "triangles": 22,
+      "vertices": 13,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_crystal-pedestal-brazier"
+      ],
+      "bbox_min_m": [
+        -0.0715,
+        0.0422,
+        0.7308
+      ],
+      "bbox_max_m": [
+        -0.0313,
+        0.0876,
+        0.7907
+      ]
+    },
+    {
+      "name": "Pedestal_Crystal_6",
+      "triangles": 22,
+      "vertices": 13,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_crystal-pedestal-brazier"
+      ],
+      "bbox_min_m": [
+        -0.0909,
+        -0.0859,
+        0.7304
+      ],
+      "bbox_max_m": [
+        -0.0386,
+        -0.0324,
+        0.8123
+      ]
+    },
+    {
+      "name": "Pedestal_Crystal_7",
+      "triangles": 22,
+      "vertices": 13,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_crystal-pedestal-brazier"
+      ],
+      "bbox_min_m": [
+        0.0386,
+        -0.0789,
+        0.7302
+      ],
+      "bbox_max_m": [
+        0.0858,
+        -0.0336,
+        0.796
+      ]
+    },
+    {
+      "name": "Pedestal_Claw_0",
+      "triangles": 172,
+      "vertices": 88,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_crystal-pedestal-brazier"
+      ],
+      "bbox_min_m": [
+        0.0227,
+        0.0227,
+        0.736
+      ],
+      "bbox_max_m": [
+        0.1172,
+        0.1172,
+        0.9321
+      ]
+    },
+    {
+      "name": "Pedestal_Claw_Plate_0",
+      "triangles": 44,
+      "vertices": 24,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_crystal-pedestal-brazier"
+      ],
+      "bbox_min_m": [
+        0.0686,
+        0.0686,
+        0.7381
+      ],
+      "bbox_max_m": [
+        0.1322,
+        0.1322,
+        0.7471
+      ]
+    },
+    {
+      "name": "Pedestal_Claw_1",
+      "triangles": 172,
+      "vertices": 88,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_crystal-pedestal-brazier"
+      ],
+      "bbox_min_m": [
+        -0.118,
+        0.0323,
+        0.736
+      ],
+      "bbox_max_m": [
+        -0.0323,
+        0.118,
+        0.9323
+      ]
+    },
+    {
+      "name": "Pedestal_Claw_Plate_1",
+      "triangles": 44,
+      "vertices": 24,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_crystal-pedestal-brazier"
+      ],
+      "bbox_min_m": [
+        -0.1322,
+        0.0686,
+        0.7381
+      ],
+      "bbox_max_m": [
+        -0.0686,
+        0.1322,
+        0.7471
+      ]
+    },
+    {
+      "name": "Pedestal_Claw_2",
+      "triangles": 172,
+      "vertices": 88,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_crystal-pedestal-brazier"
+      ],
+      "bbox_min_m": [
+        -0.1185,
+        -0.1185,
+        0.736
+      ],
+      "bbox_max_m": [
+        -0.0392,
+        -0.0392,
+        0.9324
+      ]
+    },
+    {
+      "name": "Pedestal_Claw_Plate_2",
+      "triangles": 44,
+      "vertices": 24,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_crystal-pedestal-brazier"
+      ],
+      "bbox_min_m": [
+        -0.1322,
+        -0.1322,
+        0.7381
+      ],
+      "bbox_max_m": [
+        -0.0686,
+        -0.0686,
+        0.7471
+      ]
+    },
+    {
+      "name": "Pedestal_Claw_3",
+      "triangles": 172,
+      "vertices": 88,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_crystal-pedestal-brazier"
+      ],
+      "bbox_min_m": [
+        0.0232,
+        -0.1173,
+        0.736
+      ],
+      "bbox_max_m": [
+        0.1173,
+        -0.0232,
+        0.9321
+      ]
+    },
+    {
+      "name": "Pedestal_Claw_Plate_3",
+      "triangles": 44,
+      "vertices": 24,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_crystal-pedestal-brazier"
+      ],
+      "bbox_min_m": [
+        0.0686,
+        -0.1322,
+        0.7381
+      ],
+      "bbox_max_m": [
+        0.1322,
+        -0.0686,
+        0.7471
+      ]
+    },
+    {
+      "name": "Pedestal_Claw_Bolts",
+      "triangles": 288,
+      "vertices": 160,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_crystal-pedestal-brazier"
+      ],
+      "bbox_min_m": [
+        -0.1247,
+        -0.1259,
+        0.7216
+      ],
+      "bbox_max_m": [
+        0.1256,
+        0.1258,
+        0.7536
+      ]
+    }
+  ],
+  "built_at_utc": "2026-12-24T19:13:49.279258+00:00",
+  "blender_version": "4.5.13 LTS",
+  "texture_resolution": 2048,
+  "has_lod1": true,
+  "lod1_triangles": 3864,
+  "collider_triangles": 72,
+  "collider_mode": "convex",
+  "has_glass": false,
+  "has_emission": true,
+  "files": {
+    "fbx": {
+      "name": "crystal-pedestal-brazier.fbx",
+      "bytes": 529660,
+      "sha256": "ba764784d0a888b3bee6a4c43ce5af89de779c17a43f44eff5bfbfce30d11572"
+    },
+    "glb": {
+      "name": "crystal-pedestal-brazier.glb",
+      "bytes": 4531376,
+      "sha256": "d93d162e440cde0bb089d2f60d602554f1df1f2752fdcff51ddb486d309a3436"
+    },
+    "collider": {
+      "name": "crystal-pedestal-brazier_collider.fbx",
+      "bytes": 13340,
+      "sha256": "628c5174cd5ecde7c8a3dd30c4ddad30bef2601a55fa1a8752dba356160d64f4"
+    },
+    "lod1": {
+      "name": "crystal-pedestal-brazier_lod1.fbx",
+      "bytes": 456908,
+      "sha256": "da39e40e9610fb945565db48d0305ea46beb099c966d790acd5af3a27cbb1e64"
+    }
+  },
+  "textures": {
+    "albedo": {
+      "name": "albedo.png",
+      "bytes": 877376
+    },
+    "roughness": {
+      "name": "roughness.png",
+      "bytes": 216726
+    },
+    "metallic": {
+      "name": "metallic.png",
+      "bytes": 41785
+    },
+    "normal": {
+      "name": "normal.png",
+      "bytes": 1415993
+    },
+    "ao": {
+      "name": "ao.png",
+      "bytes": 717281
+    },
+    "emission": {
+      "name": "emission.png",
+      "bytes": 156425
+    },
+    "metallic_smoothness": {
+      "name": "metallic_smoothness.png",
+      "bytes": 321560
+    }
+  },
+  "reimport": {
+    "fbx": {
+      "ok": true,
+      "file": "crystal-pedestal-brazier.fbx",
+      "file_bytes": 529660,
+      "mesh_objects": 1,
+      "vertices": 2515,
+      "triangles": 4898,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_crystal-pedestal-brazier"
+      ],
+      "bbox_min_m": [
+        -0.23,
+        -0.23,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.23,
+        0.23,
+        1.05
+      ],
+      "dimensions_m": [
+        0.46,
+        0.46,
+        1.05
+      ]
+    },
+    "lod1": {
+      "ok": true,
+      "file": "crystal-pedestal-brazier_lod1.fbx",
+      "file_bytes": 456908,
+      "mesh_objects": 1,
+      "vertices": 1998,
+      "triangles": 3864,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_crystal-pedestal-brazier"
+      ],
+      "bbox_min_m": [
+        -0.23,
+        -0.23,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.23,
+        0.23,
+        1.05
+      ],
+      "dimensions_m": [
+        0.46,
+        0.46,
+        1.05
+      ]
+    },
+    "glb": {
+      "ok": true,
+      "file": "crystal-pedestal-brazier.glb",
+      "file_bytes": 4531376,
+      "mesh_objects": 1,
+      "vertices": 5952,
+      "triangles": 4898,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_crystal-pedestal-brazier"
+      ],
+      "bbox_min_m": [
+        -0.23,
+        -0.23,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.23,
+        0.23,
+        1.05
+      ],
+      "dimensions_m": [
+        0.46,
+        0.46,
+        1.05
+      ]
+    }
+  }
+}

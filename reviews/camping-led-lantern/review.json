@@ -1,0 +1,210 @@
+{
+  "prop_id": "camping-led-lantern",
+  "round": 3,
+  "reviewed_at": "2026-12-25T00:00:00Z",
+  "reviewer_model": "claude-opus-5-6 (effort:max, independent)",
+  "verdict": "PASS",
+  "blind_identification": "A compact LED camping lantern: olive metal body and domed, vented cap, black rubber base, clear chimney with steel guard rods around glowing vertical light tubes, a brass knob, a charging port with an open rubber cover, and a wire carry handle. Object and use were clear at first glance.",
+  "evidence_inspected": [
+    "01_hero_blind.png",
+    "02_multiview_sheet.png",
+    "03_clay_wire_sheet.png",
+    "04_closeup_joints.png",
+    "05_cross_section.png",
+    "06_export_reimport_compare.png",
+    "metrics.json"
+  ],
+  "parts_checked": [
+    {
+      "id": "P01",
+      "name": "rubber_base_ring",
+      "status": "PASS"
+    },
+    {
+      "id": "P02",
+      "name": "body_collar",
+      "status": "PASS"
+    },
+    {
+      "id": "P03",
+      "name": "usb_port_boss and usb_tongue",
+      "status": "PASS"
+    },
+    {
+      "id": "P04",
+      "name": "usb_flap and usb_flap_plug",
+      "status": "PASS"
+    },
+    {
+      "id": "P05",
+      "name": "dimmer_knob and knob_mark",
+      "status": "PASS"
+    },
+    {
+      "id": "P06",
+      "name": "vented_cap",
+      "status": "PASS"
+    },
+    {
+      "id": "P07",
+      "name": "hinge_pin",
+      "status": "PASS"
+    },
+    {
+      "id": "P08",
+      "name": "led_mount_lower and led_mount_upper",
+      "status": "PASS"
+    },
+    {
+      "id": "P09",
+      "name": "led_filament_0 to led_filament_3",
+      "status": "PASS"
+    },
+    {
+      "id": "P10",
+      "name": "guard_pillar_0 to guard_pillar_2",
+      "status": "PASS"
+    },
+    {
+      "id": "P11",
+      "name": "wire_bail",
+      "status": "PASS"
+    },
+    {
+      "id": "P12",
+      "name": "clear_cylinder",
+      "status": "PASS"
+    },
+    {
+      "id": "P13",
+      "name": "FBX, LOD1 and GLB re-imports",
+      "status": "PASS"
+    }
+  ],
+  "joints_checked": [
+    {
+      "id": "J01",
+      "pair": "rubber_base_ring <-> ground",
+      "intent": "grounding",
+      "status": "PASS",
+      "note": "Flat underside at z=0; stability margin 59.4 mm."
+    },
+    {
+      "id": "J02",
+      "pair": "body_collar <-> rubber_base_ring",
+      "intent": "seating",
+      "status": "PASS",
+      "note": "Body starts at z=20 mm, just below the shoulder surface it meets, and the base rises inside it to z=52.8 mm. The dark roof-shaped line in the section follows this overlap; I do not read it as a gap."
+    },
+    {
+      "id": "J03",
+      "pair": "guard pillars <-> body_collar and vented_cap",
+      "intent": "mortise",
+      "status": "PASS",
+      "note": "Pillars run z 59-156 mm: 5 mm into the body and 7 mm into the cap."
+    },
+    {
+      "id": "J04",
+      "pair": "clear_cylinder <-> body_collar and vented_cap",
+      "intent": "seating",
+      "status": "PASS",
+      "note": "Cylinder runs z 61-150.5 mm: 3 mm seated in the body and 1.5 mm in the cap."
+    },
+    {
+      "id": "J05",
+      "pair": "LED rods <-> LED mounts",
+      "intent": "socket",
+      "status": "PASS",
+      "note": "Rods run z 66.5-145.5 mm: 2.5 mm into each mount."
+    },
+    {
+      "id": "J06",
+      "pair": "LED mounts <-> body_collar and vented_cap",
+      "intent": "seating",
+      "status": "PASS",
+      "note": "Lower mount sits 3 mm into the body, upper mount 1.5 mm into the cap."
+    },
+    {
+      "id": "J07",
+      "pair": "wire_bail <-> hinge_pin ends",
+      "intent": "pivot",
+      "status": "PASS",
+      "note": "Both ends traced: each turns inward at the centre height of the pin (z=155.5 mm) and enters the brass pin end (Macro 3 for one end, second section panel for both)."
+    },
+    {
+      "id": "J08",
+      "pair": "hinge_pin <-> vented_cap",
+      "intent": "fastener",
+      "status": "PASS",
+      "note": "One continuous rod from x=-60.2 to x=60.2 mm through the cap, so the handle load goes straight into the cap."
+    },
+    {
+      "id": "J09",
+      "pair": "dimmer_knob <-> body_collar",
+      "intent": "shaft seating",
+      "status": "PASS",
+      "note": "Knob reaches y=-51 mm against a body wall at y=-55 mm: about 4 mm seated on the centre line."
+    },
+    {
+      "id": "J10",
+      "pair": "usb_port_boss <-> body_collar",
+      "intent": "seating",
+      "status": "PASS",
+      "note": "Boss sits about 5 mm inside the body wall (estimated from its bounding box). The opening is a real recess with a tongue inside."
+    },
+    {
+      "id": "J11",
+      "pair": "usb_flap <-> usb_port_boss",
+      "intent": "flap hinge",
+      "status": "PASS",
+      "note": "Top of the flap overlaps the lower edge of the boss by 2.2 mm, so it hangs from the port."
+    }
+  ],
+  "structural_review": {
+    "fastening": "PASS - Every load-bearing part overlaps its host by 1.5 mm or more; nothing is floating.",
+    "load_path": "PASS - Handle to through-pin to cap to three pillars to body to base is continuous.",
+    "stability": "PASS - Centre of mass at z=93 mm over the middle of the base, 59.4 mm margin.",
+    "material_grain_direction": "N/A - No wood or other directional material."
+  },
+  "severity_counts": {
+    "S0": 0,
+    "S1": 0,
+    "S2": 0,
+    "S3": 4
+  },
+  "findings": [
+    {
+      "id": "F01",
+      "severity": "S3",
+      "location": "rubber_base_ring and body_collar edges (Macro 1, Macro 2), vented_cap lower edge and dome (Macro 3)",
+      "observed": "Round 2 F01 (S2) is fixed. Base and body now have 97 vertices each, and the edge spacing in Macro 1 fits 32 segments on both, so the seam between them is an even curve. At 32 segments the base outline is at most about 0.3 mm off a true circle, against 0.8 mm with the earlier 20. The dome reads as a curve in all four side views. Short straight segments can still be made out in the macros.",
+      "impact": "Only noticeable at macro distance; the hero, side and top views look round.",
+      "fix_instruction": "Optional: if the prop ever moves to a larger triangle budget, raise the base, body and cap to 40 or more segments."
+    },
+    {
+      "id": "F02",
+      "severity": "S3",
+      "location": "dimmer_knob (Macro 1, Macro 2)",
+      "observed": "The rim still has about a dozen coarse V-shaped points. The English description now says scalloped instead of knurled, so text and model agree.",
+      "impact": "The knob looks slightly low-poly up close.",
+      "fix_instruction": "Optional: round the notches, or add fine ridges in the normal map."
+    },
+    {
+      "id": "F03",
+      "severity": "S3",
+      "location": "05_cross_section.png, cap interior in both panels",
+      "observed": "Both panels still draw crumpled orange triangles across the cap cavity, as in round 2. The other evidence speaks against real geometry there: the mesh has no open or non-manifold edges, the cap's 263 vertices and 550 triangles fit one cavity with eight openings, and light passes straight through opposite vents in the side views.",
+      "impact": "This is an evidence problem, not a model defect: the section alone cannot be used to judge the cap cavity.",
+      "fix_instruction": "Optional: fill the cut face with the cavity treated as a hole, or shift the section plane slightly, and render both panels again."
+    },
+    {
+      "id": "F04",
+      "severity": "S3",
+      "location": "LOD1 (06, metrics.json)",
+      "observed": "LOD1 has 1664 triangles against 1998, a saving of about 17%. It matches LOD0 visually, and its vertex and triangle counts fit the same topology, so no part is lost and no vent is closed.",
+      "impact": "Switching to LOD1 gives little performance benefit.",
+      "fix_instruction": "Optional: reduce the handle (460 triangles in LOD0) and the small parts further in LOD1."
+    }
+  ],
+  "summary": "The one blocking defect from round 2 is fixed: base and body now share an even, finer outline, and the dome reads as a curve in all four side views. Every joint is seated, no inverted normals are visible, and FBX, LOD1 and GLB match, so only four optional S3 points remain."
+}

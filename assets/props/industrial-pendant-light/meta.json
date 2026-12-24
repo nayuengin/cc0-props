@@ -1,0 +1,58 @@
+{
+  "id": "industrial-pendant-light",
+  "name_ja": "ホーロー・インダストリアルペンダントライト",
+  "name_en": "Enamel Industrial Pendant Light",
+  "category": "lighting",
+  "budget_tier": "medium",
+  "tags": [
+    "照明",
+    "ペンダントライト",
+    "天井照明",
+    "ホーロー",
+    "インダストリアル",
+    "真鍮",
+    "フィラメント電球",
+    "lighting",
+    "pendant light",
+    "ceiling lamp",
+    "enamel",
+    "industrial",
+    "brass",
+    "filament bulb"
+  ],
+  "description_ja": "深緑のホーローをかけた鋼板シェードに、通気スリット入りの真鍮カラーを合わせた工業風のペンダントライトです。シェードの内側はつや消しの白で、縁の六角ボルトに留めた6本リブのワイヤーガードが、暖色のフィラメント電球を守ります。布巻きコードは、段付きの天井カップまでまっすぐ伸びています。",
+  "description_en": "An industrial pendant light with a flared deep-green enamel dome, a matte white interior and a slotted brass neck collar. A six-rib wire guard is bolted to the rim around a warm filament bulb, and a braided fabric cord runs through a strain relief into a stepped ceiling canopy.",
+  "license": "CC0-1.0",
+  "triangles": 4998,
+  "lod1_triangles": 4326,
+  "collider_triangles": 72,
+  "dimensions_m": [
+    0.33958,
+    0.33958,
+    0.572
+  ],
+  "texture_resolution": 2048,
+  "has_lod1": true,
+  "has_glass": true,
+  "has_emission": true,
+  "formats": [
+    "fbx",
+    "glb",
+    "collider",
+    "lod1",
+    "unitypackage"
+  ],
+  "pbr_maps": [
+    "albedo",
+    "ao",
+    "emission",
+    "metallic",
+    "metallic_smoothness",
+    "normal",
+    "roughness"
+  ],
+  "script_path": "scripts/props/lighting/industrial-pendant-light.py",
+  "hard_gate_pass": true,
+  "unity_verified": true,
+  "unity_version": "2022.3.22f1"
+}

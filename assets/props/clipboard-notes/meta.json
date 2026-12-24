@@ -1,0 +1,53 @@
+{
+  "id": "clipboard-notes",
+  "name_ja": "木製クリップボードと書類束",
+  "name_en": "Wood Clipboard with Document Stack",
+  "category": "books-stationery",
+  "budget_tier": "small",
+  "tags": [
+    "クリップボード",
+    "書類",
+    "文房具",
+    "オフィス",
+    "紙",
+    "clipboard",
+    "document",
+    "stationery",
+    "office",
+    "paper"
+  ],
+  "description_ja": "角を丸めた樺合板の板に、ばね式のスチールクリップを真鍮リベット2本で留めたクリップボードです。クリップの窓からコイルばねが見え、少しずつずらして重ねたクリーム色の書類5枚を挟んでいます。",
+  "description_en": "A round-cornered birch-plywood clipboard with a spring-hinged brushed-steel clip held by two brass rivets. The coil spring shows through a window in the lever, and the jaw grips five lightly fanned cream sheets.",
+  "license": "CC0-1.0",
+  "triangles": 1988,
+  "lod1_triangles": 1398,
+  "collider_triangles": 72,
+  "dimensions_m": [
+    0.23,
+    0.32,
+    0.032
+  ],
+  "texture_resolution": 2048,
+  "has_lod1": true,
+  "has_glass": false,
+  "has_emission": false,
+  "formats": [
+    "fbx",
+    "glb",
+    "collider",
+    "lod1",
+    "unitypackage"
+  ],
+  "pbr_maps": [
+    "albedo",
+    "ao",
+    "metallic",
+    "metallic_smoothness",
+    "normal",
+    "roughness"
+  ],
+  "script_path": "scripts/props/books-stationery/clipboard-notes.py",
+  "hard_gate_pass": true,
+  "unity_verified": true,
+  "unity_version": "2022.3.22f1"
+}

@@ -1,0 +1,215 @@
+{
+  "prop_id": "adjustable-wrench",
+  "budget_tier": "small",
+  "budget_range_tris": [
+    150,
+    2000
+  ],
+  "triangles": 1996,
+  "polygons": 1365,
+  "vertices": 1000,
+  "invalid_vertices": 0,
+  "degenerate_faces": 0,
+  "zero_length_edges": 0,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "loose_vertices": 0,
+  "missing_material_faces": 0,
+  "uv_layers_min": 2,
+  "bbox_min_m": [
+    -0.12496,
+    -0.03407,
+    0.0
+  ],
+  "bbox_max_m": [
+    0.12496,
+    0.03407,
+    0.01779
+  ],
+  "dimensions_m": [
+    0.24992,
+    0.06815,
+    0.01779
+  ],
+  "center_of_mass_m": [
+    0.02204,
+    0.00036,
+    0.00803
+  ],
+  "stability_margin_m": 0.02677,
+  "wall_mounted": false,
+  "grounded_ok": true,
+  "centered_ok": true,
+  "stable_ok": true,
+  "within_budget": true,
+  "hard_gate_pass": true,
+  "hard_gate_errors": [],
+  "parts": [
+    {
+      "name": "adjustable_wrench",
+      "triangles": 1996,
+      "vertices": 1000,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_adjustable-wrench"
+      ],
+      "bbox_min_m": [
+        -0.125,
+        -0.0341,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.125,
+        0.0341,
+        0.0178
+      ]
+    }
+  ],
+  "built_at_utc": "2026-12-24T18:12:45.603324+00:00",
+  "blender_version": "4.5.13 LTS",
+  "texture_resolution": 2048,
+  "has_lod1": true,
+  "lod1_triangles": 1336,
+  "collider_triangles": 72,
+  "collider_mode": "convex",
+  "has_glass": false,
+  "has_emission": false,
+  "files": {
+    "fbx": {
+      "name": "adjustable-wrench.fbx",
+      "bytes": 249804,
+      "sha256": "a3c7c77dc257360274738848f80a0a48558153d21bd0172956d29ae28282ed71"
+    },
+    "glb": {
+      "name": "adjustable-wrench.glb",
+      "bytes": 3420628,
+      "sha256": "1bfa94a71329be56a872e204f1bfe6ce11b49f9efd6df87f38ca40f4d1d87c94"
+    },
+    "collider": {
+      "name": "adjustable-wrench_collider.fbx",
+      "bytes": 13532,
+      "sha256": "dffa5e8585e1fb59809a073f074aff493d87e99c051169d8ff5a1ade24332310"
+    },
+    "lod1": {
+      "name": "adjustable-wrench_lod1.fbx",
+      "bytes": 202716,
+      "sha256": "f5a233595985045ebbf922e6dfd136496b457ba729966c26b5d6fbab995688d0"
+    }
+  },
+  "textures": {
+    "albedo": {
+      "name": "albedo.png",
+      "bytes": 520404
+    },
+    "roughness": {
+      "name": "roughness.png",
+      "bytes": 403364
+    },
+    "metallic": {
+      "name": "metallic.png",
+      "bytes": 60993
+    },
+    "normal": {
+      "name": "normal.png",
+      "bytes": 738322
+    },
+    "ao": {
+      "name": "ao.png",
+      "bytes": 803616
+    },
+    "metallic_smoothness": {
+      "name": "metallic_smoothness.png",
+      "bytes": 627438
+    }
+  },
+  "reimport": {
+    "fbx": {
+      "ok": true,
+      "file": "adjustable-wrench.fbx",
+      "file_bytes": 249804,
+      "mesh_objects": 1,
+      "vertices": 1000,
+      "triangles": 1996,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_adjustable-wrench"
+      ],
+      "bbox_min_m": [
+        -0.12496,
+        -0.03407,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.12496,
+        0.03407,
+        0.01779
+      ],
+      "dimensions_m": [
+        0.24992,
+        0.06815,
+        0.01779
+      ]
+    },
+    "lod1": {
+      "ok": true,
+      "file": "adjustable-wrench_lod1.fbx",
+      "file_bytes": 202716,
+      "mesh_objects": 1,
+      "vertices": 670,
+      "triangles": 1336,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_adjustable-wrench"
+      ],
+      "bbox_min_m": [
+        -0.12496,
+        -0.03412,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.12489,
+        0.03407,
+        0.01779
+      ],
+      "dimensions_m": [
+        0.24984,
+        0.0682,
+        0.01779
+      ]
+    },
+    "glb": {
+      "ok": true,
+      "file": "adjustable-wrench.glb",
+      "file_bytes": 3420628,
+      "mesh_objects": 1,
+      "vertices": 2071,
+      "triangles": 1996,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_adjustable-wrench"
+      ],
+      "bbox_min_m": [
+        -0.12496,
+        -0.03407,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.12496,
+        0.03407,
+        0.01779
+      ],
+      "dimensions_m": [
+        0.24992,
+        0.06815,
+        0.01779
+      ]
+    }
+  }
+}

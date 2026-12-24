@@ -1,0 +1,172 @@
+{
+  "prop_id": "hardcover-book-stack",
+  "round": 2,
+  "reviewed_at": "2026-12-25T00:00:00Z",
+  "reviewer_model": "claude-opus-5-6 (effort:max, independent)",
+  "verdict": "PASS",
+  "blind_identification": "Three old hardcover books, green, burgundy and navy, stacked at loose angles, with gold lines on the spines, a gold frame on the top cover and a yellow ribbon bookmark. Recognised at once as a stack of books for a desk or shelf.",
+  "evidence_inspected": [
+    "01_hero_blind.png",
+    "02_multiview_sheet.png",
+    "03_clay_wire_sheet.png",
+    "04_closeup_joints.png",
+    "05_cross_section.png",
+    "06_export_reimport_compare.png",
+    "metrics.json"
+  ],
+  "parts_checked": [
+    {
+      "id": "P01",
+      "name": "green_spine, burgundy_spine and navy_spine",
+      "status": "PASS"
+    },
+    {
+      "id": "P02",
+      "name": "Boards of all three books",
+      "status": "PASS"
+    },
+    {
+      "id": "P03",
+      "name": "Page blocks of all three books",
+      "status": "PASS"
+    },
+    {
+      "id": "P04",
+      "name": "Raised spine bands (13)",
+      "status": "PASS"
+    },
+    {
+      "id": "P05",
+      "name": "Gold foil on the spines (13 pieces)",
+      "status": "PASS"
+    },
+    {
+      "id": "P06",
+      "name": "cover_border and cover_lozenge",
+      "status": "PASS"
+    },
+    {
+      "id": "P07",
+      "name": "ribbon",
+      "status": "PASS"
+    },
+    {
+      "id": "P08",
+      "name": "FBX, LOD1 and GLB exports",
+      "status": "PASS"
+    }
+  ],
+  "joints_checked": [
+    {
+      "id": "J01",
+      "pair": "Green book <-> Ground",
+      "intent": "grounding",
+      "status": "PASS",
+      "note": "The lower board and the spine both start at z = 0.0 mm."
+    },
+    {
+      "id": "J02",
+      "pair": "Green book <-> Burgundy book",
+      "intent": "resting contact",
+      "status": "PASS",
+      "note": "The surfaces are at 43.0 mm and 42.9 mm: 0.1 mm lap, no gap."
+    },
+    {
+      "id": "J03",
+      "pair": "Burgundy book <-> Navy book",
+      "intent": "resting contact",
+      "status": "PASS",
+      "note": "The surfaces are at 80.9 mm and 80.8 mm: 0.1 mm lap, no gap."
+    },
+    {
+      "id": "J04",
+      "pair": "Boards <-> Page blocks",
+      "intent": "binding",
+      "status": "PASS",
+      "note": "Boards and pages form one closed mesh per book, and the boards overhang the pages on the three open sides."
+    },
+    {
+      "id": "J05",
+      "pair": "Spines <-> Boards and page blocks",
+      "intent": "hinge",
+      "status": "PASS",
+      "note": "Each spine shell wraps the rounded back of its book in the section. The lower outside corner is still untidy (F03)."
+    },
+    {
+      "id": "J06",
+      "pair": "ribbon <-> Navy pages",
+      "intent": "insertion",
+      "status": "PASS",
+      "note": "Upper end traced: the ribbon continues about 20 mm into the page block."
+    },
+    {
+      "id": "J07",
+      "pair": "ribbon <-> Burgundy upper board edge",
+      "intent": "drape",
+      "status": "PASS",
+      "note": "Round-1 F01 (S1) is resolved: in Macro 2 the ribbon folds over the board edge and no red line crosses it."
+    },
+    {
+      "id": "J08",
+      "pair": "ribbon free end",
+      "intent": "loose end",
+      "status": "PASS",
+      "note": "Lower end traced: it hangs in front of the burgundy pages and ends at z = 52.4 mm, as a loose ribbon should."
+    }
+  ],
+  "structural_review": {
+    "fastening": "PASS - Boards, pages and spine shell connect in every book, and nothing floats.",
+    "load_path": "PASS - Each book lies flat on the one below, down to the ground.",
+    "stability": "PASS - The centre of mass is at z = 56.3 mm, with a 58.7 mm margin.",
+    "material_grain_direction": "PASS - The page lines run parallel to the boards on every visible edge."
+  },
+  "severity_counts": {
+    "S0": 0,
+    "S1": 0,
+    "S2": 0,
+    "S3": 5
+  },
+  "findings": [
+    {
+      "id": "F01",
+      "severity": "S3",
+      "location": "LOD1 (metrics.json)",
+      "observed": "LOD1 has 1822 triangles against 1948 in LOD0 (6.5 % fewer), and the file is only 1.3 % smaller.",
+      "impact": "It matches LOD0 in shape but saves almost nothing at distance.",
+      "fix_instruction": "Leave out the raised spine bands in LOD1 (780 triangles in LOD0) and keep the gold lines."
+    },
+    {
+      "id": "F02",
+      "severity": "S3",
+      "location": "Green and burgundy covers (Macro 1, Macro 4)",
+      "observed": "The green and burgundy covers now read as grained leather and the navy cover as woven cloth, so round-1 F03 is resolved. Up close, the leather grain consists of dark, high-contrast blotches with slightly blocky edges, larger than real leather grain.",
+      "impact": "At very close range the grain looks partly printed.",
+      "fix_instruction": "Make the pattern about half as large, lower its colour contrast, and let the normal and roughness maps carry more of the grain."
+    },
+    {
+      "id": "F03",
+      "severity": "S3",
+      "location": "Lower corner between spine and board of the green book (Macro 4)",
+      "observed": "The small step between the pointed corner of the spine and the lower board is still there. This repeats round-1 F05.",
+      "impact": "It looks like a modelling leftover instead of a book hinge.",
+      "fix_instruction": "Run the board up to the inside of the spine, or bridge the groove with a strip of cover material."
+    },
+    {
+      "id": "F04",
+      "severity": "S3",
+      "location": "Page edges (Macro 3)",
+      "observed": "Thin, uneven leaf lines are now visible on every page edge, so round-1 F02 is resolved. Some smooth bands a few millimetres wide remain between them.",
+      "impact": "In those bands the paper looks slightly like planed wood at macro distance.",
+      "fix_instruction": "Fill the smooth bands with more thin lines of uneven tone."
+    },
+    {
+      "id": "F05",
+      "severity": "S3",
+      "location": "Gold lines on the spines (Macro 1, Macro 4)",
+      "observed": "The lines now reach the hinges and sit nearly flush, which resolves round-1 F06. They follow the curved spine in a few straight pieces, so each line has visible kinks.",
+      "impact": "Only noticeable at macro distance.",
+      "fix_instruction": "Add two or three segments to the curve of the spine and the foil. Only 52 triangles are free under the 2000 cap, so take the rest from the raised bands."
+    }
+  ],
+  "summary": "Passed: the ribbon folds cleanly over the board edge, the page edges show leaf lines, and the covers read as leather and cloth, so all round-1 S1 and S2 findings are resolved. Five minor points remain, mainly an LOD1 that saves only 6.5 % of the triangles."
+}

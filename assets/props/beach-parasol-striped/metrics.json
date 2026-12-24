@@ -1,0 +1,1355 @@
+{
+  "prop_id": "beach-parasol-striped",
+  "budget_tier": "furniture",
+  "budget_range_tris": [
+    600,
+    8000
+  ],
+  "triangles": 7984,
+  "polygons": 4702,
+  "vertices": 4100,
+  "invalid_vertices": 0,
+  "degenerate_faces": 0,
+  "zero_length_edges": 0,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "loose_vertices": 0,
+  "missing_material_faces": 0,
+  "uv_layers_min": 2,
+  "bbox_min_m": [
+    -0.925,
+    -0.925,
+    0.0
+  ],
+  "bbox_max_m": [
+    0.925,
+    0.925,
+    2.22
+  ],
+  "dimensions_m": [
+    1.85,
+    1.85,
+    2.22
+  ],
+  "center_of_mass_m": [
+    -0.0,
+    -3e-05,
+    1.68755
+  ],
+  "stability_margin_m": 0.2492,
+  "wall_mounted": false,
+  "grounded_ok": true,
+  "centered_ok": true,
+  "stable_ok": true,
+  "within_budget": true,
+  "hard_gate_pass": true,
+  "hard_gate_errors": [],
+  "parts": [
+    {
+      "name": "stone_base",
+      "triangles": 636,
+      "vertices": 320,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_beach-parasol-striped"
+      ],
+      "bbox_min_m": [
+        -0.25,
+        -0.25,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.25,
+        0.25,
+        0.084
+      ]
+    },
+    {
+      "name": "base_collar",
+      "triangles": 660,
+      "vertices": 330,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_beach-parasol-striped"
+      ],
+      "bbox_min_m": [
+        -0.06,
+        -0.0597,
+        0.078
+      ],
+      "bbox_max_m": [
+        0.06,
+        0.0597,
+        0.2225
+      ]
+    },
+    {
+      "name": "pole_lower",
+      "triangles": 596,
+      "vertices": 300,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_beach-parasol-striped"
+      ],
+      "bbox_min_m": [
+        -0.025,
+        -0.0249,
+        0.03
+      ],
+      "bbox_max_m": [
+        0.025,
+        0.0249,
+        1.18
+      ]
+    },
+    {
+      "name": "pole_upper",
+      "triangles": 356,
+      "vertices": 180,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_beach-parasol-striped"
+      ],
+      "bbox_min_m": [
+        -0.02,
+        -0.0199,
+        1.14
+      ],
+      "bbox_max_m": [
+        0.02,
+        0.0199,
+        2.121
+      ]
+    },
+    {
+      "name": "coupler_sleeve",
+      "triangles": 480,
+      "vertices": 240,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_beach-parasol-striped"
+      ],
+      "bbox_min_m": [
+        -0.0265,
+        -0.0264,
+        1.108
+      ],
+      "bbox_max_m": [
+        0.0265,
+        0.0264,
+        1.252
+      ]
+    },
+    {
+      "name": "coupler_pin",
+      "triangles": 28,
+      "vertices": 16,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_beach-parasol-striped"
+      ],
+      "bbox_min_m": [
+        -0.0032,
+        -0.0252,
+        1.1568
+      ],
+      "bbox_max_m": [
+        0.0032,
+        0.0252,
+        1.1632
+      ]
+    },
+    {
+      "name": "runner_hub",
+      "triangles": 640,
+      "vertices": 320,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_beach-parasol-striped"
+      ],
+      "bbox_min_m": [
+        -0.0481,
+        -0.0481,
+        1.465
+      ],
+      "bbox_max_m": [
+        0.0481,
+        0.0481,
+        1.55
+      ]
+    },
+    {
+      "name": "runner_wire",
+      "triangles": 256,
+      "vertices": 128,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_beach-parasol-striped"
+      ],
+      "bbox_min_m": [
+        -0.0494,
+        -0.0494,
+        1.5162
+      ],
+      "bbox_max_m": [
+        0.0494,
+        0.0494,
+        1.5192
+      ]
+    },
+    {
+      "name": "runner_stop_pin",
+      "triangles": 92,
+      "vertices": 48,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_beach-parasol-striped"
+      ],
+      "bbox_min_m": [
+        -0.037,
+        -0.0035,
+        1.4582
+      ],
+      "bbox_max_m": [
+        0.037,
+        0.0035,
+        1.4652
+      ]
+    },
+    {
+      "name": "crown_hub",
+      "triangles": 296,
+      "vertices": 150,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_beach-parasol-striped"
+      ],
+      "bbox_min_m": [
+        -0.0495,
+        -0.0492,
+        2.035
+      ],
+      "bbox_max_m": [
+        0.0495,
+        0.0492,
+        2.104
+      ]
+    },
+    {
+      "name": "finial",
+      "triangles": 668,
+      "vertices": 336,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_beach-parasol-striped"
+      ],
+      "bbox_min_m": [
+        -0.054,
+        -0.054,
+        2.0993
+      ],
+      "bbox_max_m": [
+        0.054,
+        0.054,
+        2.22
+      ]
+    },
+    {
+      "name": "collar_boss",
+      "triangles": 92,
+      "vertices": 48,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_beach-parasol-striped"
+      ],
+      "bbox_min_m": [
+        -0.01,
+        -0.039,
+        0.14
+      ],
+      "bbox_max_m": [
+        0.01,
+        -0.024,
+        0.16
+      ]
+    },
+    {
+      "name": "thumbscrew_shaft",
+      "triangles": 68,
+      "vertices": 36,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_beach-parasol-striped"
+      ],
+      "bbox_min_m": [
+        -0.005,
+        -0.07,
+        0.145
+      ],
+      "bbox_max_m": [
+        0.005,
+        -0.018,
+        0.155
+      ]
+    },
+    {
+      "name": "thumbscrew_wing",
+      "triangles": 124,
+      "vertices": 64,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_beach-parasol-striped"
+      ],
+      "bbox_min_m": [
+        -0.0228,
+        -0.0677,
+        0.1383
+      ],
+      "bbox_max_m": [
+        0.0228,
+        -0.0522,
+        0.1617
+      ]
+    },
+    {
+      "name": "canvas_gore_0",
+      "triangles": 200,
+      "vertices": 102,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_beach-parasol-striped"
+      ],
+      "bbox_min_m": [
+        0.0192,
+        0.0,
+        1.588
+      ],
+      "bbox_max_m": [
+        0.925,
+        0.6541,
+        2.11
+      ]
+    },
+    {
+      "name": "canvas_gore_1",
+      "triangles": 200,
+      "vertices": 102,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_beach-parasol-striped"
+      ],
+      "bbox_min_m": [
+        0.0,
+        0.0192,
+        1.588
+      ],
+      "bbox_max_m": [
+        0.6541,
+        0.925,
+        2.11
+      ]
+    },
+    {
+      "name": "canvas_gore_2",
+      "triangles": 200,
+      "vertices": 102,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_beach-parasol-striped"
+      ],
+      "bbox_min_m": [
+        -0.6541,
+        0.0192,
+        1.588
+      ],
+      "bbox_max_m": [
+        0.0,
+        0.925,
+        2.11
+      ]
+    },
+    {
+      "name": "canvas_gore_3",
+      "triangles": 200,
+      "vertices": 102,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_beach-parasol-striped"
+      ],
+      "bbox_min_m": [
+        -0.925,
+        0.0,
+        1.588
+      ],
+      "bbox_max_m": [
+        -0.0192,
+        0.6541,
+        2.11
+      ]
+    },
+    {
+      "name": "canvas_gore_4",
+      "triangles": 200,
+      "vertices": 102,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_beach-parasol-striped"
+      ],
+      "bbox_min_m": [
+        -0.925,
+        -0.6541,
+        1.588
+      ],
+      "bbox_max_m": [
+        -0.0192,
+        0.0,
+        2.11
+      ]
+    },
+    {
+      "name": "canvas_gore_5",
+      "triangles": 200,
+      "vertices": 102,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_beach-parasol-striped"
+      ],
+      "bbox_min_m": [
+        -0.6541,
+        -0.925,
+        1.588
+      ],
+      "bbox_max_m": [
+        -0.0,
+        -0.0192,
+        2.11
+      ]
+    },
+    {
+      "name": "canvas_gore_6",
+      "triangles": 200,
+      "vertices": 102,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_beach-parasol-striped"
+      ],
+      "bbox_min_m": [
+        -0.0,
+        -0.925,
+        1.588
+      ],
+      "bbox_max_m": [
+        0.6541,
+        -0.0192,
+        2.11
+      ]
+    },
+    {
+      "name": "canvas_gore_7",
+      "triangles": 200,
+      "vertices": 102,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_beach-parasol-striped"
+      ],
+      "bbox_min_m": [
+        0.0192,
+        -0.6541,
+        1.588
+      ],
+      "bbox_max_m": [
+        0.925,
+        0.0,
+        2.11
+      ]
+    },
+    {
+      "name": "flange_bolt_0",
+      "triangles": 60,
+      "vertices": 32,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_beach-parasol-striped"
+      ],
+      "bbox_min_m": [
+        0.0253,
+        0.0262,
+        0.0697
+      ],
+      "bbox_max_m": [
+        0.0383,
+        0.0374,
+        0.0939
+      ]
+    },
+    {
+      "name": "flange_bolt_1",
+      "triangles": 60,
+      "vertices": 32,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_beach-parasol-striped"
+      ],
+      "bbox_min_m": [
+        -0.0383,
+        0.0262,
+        0.0697
+      ],
+      "bbox_max_m": [
+        -0.0253,
+        0.0374,
+        0.0939
+      ]
+    },
+    {
+      "name": "flange_bolt_2",
+      "triangles": 60,
+      "vertices": 32,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_beach-parasol-striped"
+      ],
+      "bbox_min_m": [
+        -0.0383,
+        -0.0374,
+        0.0697
+      ],
+      "bbox_max_m": [
+        -0.0253,
+        -0.0262,
+        0.0939
+      ]
+    },
+    {
+      "name": "flange_bolt_3",
+      "triangles": 60,
+      "vertices": 32,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_beach-parasol-striped"
+      ],
+      "bbox_min_m": [
+        0.0253,
+        -0.0374,
+        0.0697
+      ],
+      "bbox_max_m": [
+        0.0383,
+        -0.0262,
+        0.0939
+      ]
+    },
+    {
+      "name": "rib_0",
+      "triangles": 60,
+      "vertices": 32,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_beach-parasol-striped"
+      ],
+      "bbox_min_m": [
+        0.0212,
+        -0.007,
+        1.7025
+      ],
+      "bbox_max_m": [
+        0.8938,
+        0.007,
+        2.1077
+      ]
+    },
+    {
+      "name": "rib_pocket_0",
+      "triangles": 28,
+      "vertices": 16,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_beach-parasol-striped"
+      ],
+      "bbox_min_m": [
+        0.8508,
+        -0.0105,
+        1.6811
+      ],
+      "bbox_max_m": [
+        0.9196,
+        0.0105,
+        1.7363
+      ]
+    },
+    {
+      "name": "stretcher_0",
+      "triangles": 28,
+      "vertices": 16,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_beach-parasol-striped"
+      ],
+      "bbox_min_m": [
+        0.0308,
+        -0.0055,
+        1.5002
+      ],
+      "bbox_max_m": [
+        0.4864,
+        0.0055,
+        1.9374
+      ]
+    },
+    {
+      "name": "hinge_pin_0",
+      "triangles": 28,
+      "vertices": 16,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_beach-parasol-striped"
+      ],
+      "bbox_min_m": [
+        0.4743,
+        -0.0105,
+        1.9252
+      ],
+      "bbox_max_m": [
+        0.4803,
+        0.0105,
+        1.9312
+      ]
+    },
+    {
+      "name": "rib_1",
+      "triangles": 60,
+      "vertices": 32,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_beach-parasol-striped"
+      ],
+      "bbox_min_m": [
+        0.0106,
+        0.0106,
+        1.7025
+      ],
+      "bbox_max_m": [
+        0.6359,
+        0.6359,
+        2.1077
+      ]
+    },
+    {
+      "name": "rib_pocket_1",
+      "triangles": 28,
+      "vertices": 16,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_beach-parasol-striped"
+      ],
+      "bbox_min_m": [
+        0.5957,
+        0.5957,
+        1.6811
+      ],
+      "bbox_max_m": [
+        0.6541,
+        0.6541,
+        1.7363
+      ]
+    },
+    {
+      "name": "stretcher_1",
+      "triangles": 28,
+      "vertices": 16,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_beach-parasol-striped"
+      ],
+      "bbox_min_m": [
+        0.0189,
+        0.0189,
+        1.5002
+      ],
+      "bbox_max_m": [
+        0.3468,
+        0.3468,
+        1.9374
+      ]
+    },
+    {
+      "name": "hinge_pin_1",
+      "triangles": 28,
+      "vertices": 16,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_beach-parasol-striped"
+      ],
+      "bbox_min_m": [
+        0.3279,
+        0.3279,
+        1.9252
+      ],
+      "bbox_max_m": [
+        0.347,
+        0.347,
+        1.9312
+      ]
+    },
+    {
+      "name": "rib_2",
+      "triangles": 60,
+      "vertices": 32,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_beach-parasol-striped"
+      ],
+      "bbox_min_m": [
+        -0.007,
+        0.0212,
+        1.7025
+      ],
+      "bbox_max_m": [
+        0.007,
+        0.8938,
+        2.1077
+      ]
+    },
+    {
+      "name": "rib_pocket_2",
+      "triangles": 28,
+      "vertices": 16,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_beach-parasol-striped"
+      ],
+      "bbox_min_m": [
+        -0.0105,
+        0.8508,
+        1.6811
+      ],
+      "bbox_max_m": [
+        0.0105,
+        0.9196,
+        1.7363
+      ]
+    },
+    {
+      "name": "stretcher_2",
+      "triangles": 28,
+      "vertices": 16,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_beach-parasol-striped"
+      ],
+      "bbox_min_m": [
+        -0.0055,
+        0.0308,
+        1.5002
+      ],
+      "bbox_max_m": [
+        0.0055,
+        0.4864,
+        1.9374
+      ]
+    },
+    {
+      "name": "hinge_pin_2",
+      "triangles": 28,
+      "vertices": 16,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_beach-parasol-striped"
+      ],
+      "bbox_min_m": [
+        -0.0105,
+        0.4743,
+        1.9252
+      ],
+      "bbox_max_m": [
+        0.0105,
+        0.4803,
+        1.9312
+      ]
+    },
+    {
+      "name": "rib_3",
+      "triangles": 60,
+      "vertices": 32,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_beach-parasol-striped"
+      ],
+      "bbox_min_m": [
+        -0.6359,
+        0.0106,
+        1.7025
+      ],
+      "bbox_max_m": [
+        -0.0106,
+        0.6359,
+        2.1077
+      ]
+    },
+    {
+      "name": "rib_pocket_3",
+      "triangles": 28,
+      "vertices": 16,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_beach-parasol-striped"
+      ],
+      "bbox_min_m": [
+        -0.6541,
+        0.5957,
+        1.6811
+      ],
+      "bbox_max_m": [
+        -0.5957,
+        0.6541,
+        1.7363
+      ]
+    },
+    {
+      "name": "stretcher_3",
+      "triangles": 28,
+      "vertices": 16,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_beach-parasol-striped"
+      ],
+      "bbox_min_m": [
+        -0.3468,
+        0.0189,
+        1.5002
+      ],
+      "bbox_max_m": [
+        -0.0189,
+        0.3468,
+        1.9374
+      ]
+    },
+    {
+      "name": "hinge_pin_3",
+      "triangles": 28,
+      "vertices": 16,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_beach-parasol-striped"
+      ],
+      "bbox_min_m": [
+        -0.347,
+        0.3279,
+        1.9252
+      ],
+      "bbox_max_m": [
+        -0.3279,
+        0.347,
+        1.9312
+      ]
+    },
+    {
+      "name": "rib_4",
+      "triangles": 60,
+      "vertices": 32,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_beach-parasol-striped"
+      ],
+      "bbox_min_m": [
+        -0.8938,
+        -0.007,
+        1.7025
+      ],
+      "bbox_max_m": [
+        -0.0212,
+        0.007,
+        2.1077
+      ]
+    },
+    {
+      "name": "rib_pocket_4",
+      "triangles": 28,
+      "vertices": 16,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_beach-parasol-striped"
+      ],
+      "bbox_min_m": [
+        -0.9196,
+        -0.0105,
+        1.6811
+      ],
+      "bbox_max_m": [
+        -0.8508,
+        0.0105,
+        1.7363
+      ]
+    },
+    {
+      "name": "stretcher_4",
+      "triangles": 28,
+      "vertices": 16,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_beach-parasol-striped"
+      ],
+      "bbox_min_m": [
+        -0.4864,
+        -0.0055,
+        1.5002
+      ],
+      "bbox_max_m": [
+        -0.0308,
+        0.0055,
+        1.9374
+      ]
+    },
+    {
+      "name": "hinge_pin_4",
+      "triangles": 28,
+      "vertices": 16,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_beach-parasol-striped"
+      ],
+      "bbox_min_m": [
+        -0.4803,
+        -0.0105,
+        1.9252
+      ],
+      "bbox_max_m": [
+        -0.4743,
+        0.0105,
+        1.9312
+      ]
+    },
+    {
+      "name": "rib_5",
+      "triangles": 60,
+      "vertices": 32,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_beach-parasol-striped"
+      ],
+      "bbox_min_m": [
+        -0.6359,
+        -0.6359,
+        1.7025
+      ],
+      "bbox_max_m": [
+        -0.0106,
+        -0.0106,
+        2.1077
+      ]
+    },
+    {
+      "name": "rib_pocket_5",
+      "triangles": 28,
+      "vertices": 16,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_beach-parasol-striped"
+      ],
+      "bbox_min_m": [
+        -0.6541,
+        -0.6541,
+        1.6811
+      ],
+      "bbox_max_m": [
+        -0.5957,
+        -0.5957,
+        1.7363
+      ]
+    },
+    {
+      "name": "stretcher_5",
+      "triangles": 28,
+      "vertices": 16,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_beach-parasol-striped"
+      ],
+      "bbox_min_m": [
+        -0.3468,
+        -0.3468,
+        1.5002
+      ],
+      "bbox_max_m": [
+        -0.0189,
+        -0.0189,
+        1.9374
+      ]
+    },
+    {
+      "name": "hinge_pin_5",
+      "triangles": 28,
+      "vertices": 16,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_beach-parasol-striped"
+      ],
+      "bbox_min_m": [
+        -0.347,
+        -0.347,
+        1.9252
+      ],
+      "bbox_max_m": [
+        -0.3279,
+        -0.3279,
+        1.9312
+      ]
+    },
+    {
+      "name": "rib_6",
+      "triangles": 60,
+      "vertices": 32,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_beach-parasol-striped"
+      ],
+      "bbox_min_m": [
+        -0.007,
+        -0.8938,
+        1.7025
+      ],
+      "bbox_max_m": [
+        0.007,
+        -0.0212,
+        2.1077
+      ]
+    },
+    {
+      "name": "rib_pocket_6",
+      "triangles": 28,
+      "vertices": 16,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_beach-parasol-striped"
+      ],
+      "bbox_min_m": [
+        -0.0105,
+        -0.9196,
+        1.6811
+      ],
+      "bbox_max_m": [
+        0.0105,
+        -0.8508,
+        1.7363
+      ]
+    },
+    {
+      "name": "stretcher_6",
+      "triangles": 28,
+      "vertices": 16,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_beach-parasol-striped"
+      ],
+      "bbox_min_m": [
+        -0.0055,
+        -0.4864,
+        1.5002
+      ],
+      "bbox_max_m": [
+        0.0055,
+        -0.0308,
+        1.9374
+      ]
+    },
+    {
+      "name": "hinge_pin_6",
+      "triangles": 28,
+      "vertices": 16,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_beach-parasol-striped"
+      ],
+      "bbox_min_m": [
+        -0.0105,
+        -0.4803,
+        1.9252
+      ],
+      "bbox_max_m": [
+        0.0105,
+        -0.4743,
+        1.9312
+      ]
+    },
+    {
+      "name": "rib_7",
+      "triangles": 60,
+      "vertices": 32,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_beach-parasol-striped"
+      ],
+      "bbox_min_m": [
+        0.0106,
+        -0.6359,
+        1.7025
+      ],
+      "bbox_max_m": [
+        0.6359,
+        -0.0106,
+        2.1077
+      ]
+    },
+    {
+      "name": "rib_pocket_7",
+      "triangles": 28,
+      "vertices": 16,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_beach-parasol-striped"
+      ],
+      "bbox_min_m": [
+        0.5957,
+        -0.6541,
+        1.6811
+      ],
+      "bbox_max_m": [
+        0.6541,
+        -0.5957,
+        1.7363
+      ]
+    },
+    {
+      "name": "stretcher_7",
+      "triangles": 28,
+      "vertices": 16,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_beach-parasol-striped"
+      ],
+      "bbox_min_m": [
+        0.0189,
+        -0.3468,
+        1.5002
+      ],
+      "bbox_max_m": [
+        0.3468,
+        -0.0189,
+        1.9374
+      ]
+    },
+    {
+      "name": "hinge_pin_7",
+      "triangles": 28,
+      "vertices": 16,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_beach-parasol-striped"
+      ],
+      "bbox_min_m": [
+        0.3279,
+        -0.347,
+        1.9252
+      ],
+      "bbox_max_m": [
+        0.347,
+        -0.3279,
+        1.9312
+      ]
+    }
+  ],
+  "built_at_utc": "2026-12-24T19:10:04.551317+00:00",
+  "blender_version": "4.5.13 LTS",
+  "texture_resolution": 2048,
+  "has_lod1": true,
+  "lod1_triangles": 6406,
+  "collider_triangles": 36,
+  "collider_mode": "boxes",
+  "has_glass": false,
+  "has_emission": false,
+  "files": {
+    "fbx": {
+      "name": "beach-parasol-striped.fbx",
+      "bytes": 720908,
+      "sha256": "f2e8eb64f4f4dab096beb0dd9ac2a59b830f662957ba2bafc8fed10343f76a3f"
+    },
+    "glb": {
+      "name": "beach-parasol-striped.glb",
+      "bytes": 5139140,
+      "sha256": "88e95f0f4ed6b6e430f5bf5089cb529001f1611e6089d966a71e499b3a780392"
+    },
+    "collider": {
+      "name": "beach-parasol-striped_collider.fbx",
+      "bytes": 15340,
+      "sha256": "e7bd96ed7eac556fb3dae8c2dbe6c768eb57cf19503a9bfd5add8aead603fe04"
+    },
+    "lod1": {
+      "name": "beach-parasol-striped_lod1.fbx",
+      "bytes": 660732,
+      "sha256": "5aa0426af4c0fb8f964366e539932ee05866b0c0db7dc54f4c7765a12cf77a7b"
+    }
+  },
+  "textures": {
+    "albedo": {
+      "name": "albedo.png",
+      "bytes": 1492042
+    },
+    "roughness": {
+      "name": "roughness.png",
+      "bytes": 409441
+    },
+    "metallic": {
+      "name": "metallic.png",
+      "bytes": 35598
+    },
+    "normal": {
+      "name": "normal.png",
+      "bytes": 1246857
+    },
+    "ao": {
+      "name": "ao.png",
+      "bytes": 662375
+    },
+    "metallic_smoothness": {
+      "name": "metallic_smoothness.png",
+      "bytes": 594838
+    }
+  },
+  "reimport": {
+    "fbx": {
+      "ok": true,
+      "file": "beach-parasol-striped.fbx",
+      "file_bytes": 720908,
+      "mesh_objects": 1,
+      "vertices": 4100,
+      "triangles": 7984,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_beach-parasol-striped"
+      ],
+      "bbox_min_m": [
+        -0.925,
+        -0.925,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.925,
+        0.925,
+        2.22
+      ],
+      "dimensions_m": [
+        1.85,
+        1.85,
+        2.22
+      ]
+    },
+    "lod1": {
+      "ok": true,
+      "file": "beach-parasol-striped_lod1.fbx",
+      "file_bytes": 660732,
+      "mesh_objects": 1,
+      "vertices": 3303,
+      "triangles": 6406,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_beach-parasol-striped"
+      ],
+      "bbox_min_m": [
+        -0.925,
+        -0.925,
+        -1e-05
+      ],
+      "bbox_max_m": [
+        0.925,
+        0.925,
+        2.22003
+      ],
+      "dimensions_m": [
+        1.85,
+        1.85,
+        2.22003
+      ]
+    },
+    "glb": {
+      "ok": true,
+      "file": "beach-parasol-striped.glb",
+      "file_bytes": 5139140,
+      "mesh_objects": 1,
+      "vertices": 8488,
+      "triangles": 7984,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_beach-parasol-striped"
+      ],
+      "bbox_min_m": [
+        -0.925,
+        -0.925,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.925,
+        0.925,
+        2.22
+      ],
+      "dimensions_m": [
+        1.85,
+        1.85,
+        2.22
+      ]
+    }
+  }
+}

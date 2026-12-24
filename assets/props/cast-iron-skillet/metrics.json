@@ -1,0 +1,255 @@
+{
+  "prop_id": "cast-iron-skillet",
+  "budget_tier": "small",
+  "budget_range_tris": [
+    150,
+    2000
+  ],
+  "triangles": 1996,
+  "polygons": 1210,
+  "vertices": 1002,
+  "invalid_vertices": 0,
+  "degenerate_faces": 0,
+  "zero_length_edges": 0,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "loose_vertices": 0,
+  "missing_material_faces": 0,
+  "uv_layers_min": 2,
+  "bbox_min_m": [
+    -0.19971,
+    -0.135,
+    0.0
+  ],
+  "bbox_max_m": [
+    0.19971,
+    0.135,
+    0.055
+  ],
+  "dimensions_m": [
+    0.39942,
+    0.27,
+    0.055
+  ],
+  "center_of_mass_m": [
+    -0.03764,
+    -0.0,
+    0.02145
+  ],
+  "stability_margin_m": 0.08894,
+  "wall_mounted": false,
+  "grounded_ok": true,
+  "centered_ok": true,
+  "stable_ok": true,
+  "within_budget": true,
+  "hard_gate_pass": true,
+  "hard_gate_errors": [],
+  "parts": [
+    {
+      "name": "SkilletPan",
+      "triangles": 1164,
+      "vertices": 584,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_cast-iron-skillet"
+      ],
+      "bbox_min_m": [
+        -0.1757,
+        -0.135,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.0843,
+        0.135,
+        0.052
+      ]
+    },
+    {
+      "name": "SkilletHandle",
+      "triangles": 500,
+      "vertices": 250,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_cast-iron-skillet"
+      ],
+      "bbox_min_m": [
+        0.0692,
+        -0.028,
+        0.0318
+      ],
+      "bbox_max_m": [
+        0.1997,
+        0.028,
+        0.055
+      ]
+    },
+    {
+      "name": "SkilletHelperLoop",
+      "triangles": 332,
+      "vertices": 168,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_cast-iron-skillet"
+      ],
+      "bbox_min_m": [
+        -0.1997,
+        -0.0435,
+        0.0329
+      ],
+      "bbox_max_m": [
+        -0.1578,
+        0.0435,
+        0.0501
+      ]
+    }
+  ],
+  "built_at_utc": "2026-12-24T18:36:57.617629+00:00",
+  "blender_version": "4.5.13 LTS",
+  "texture_resolution": 512,
+  "has_lod1": true,
+  "lod1_triangles": 1334,
+  "collider_triangles": 72,
+  "collider_mode": "convex",
+  "has_glass": false,
+  "has_emission": false,
+  "files": {
+    "fbx": {
+      "name": "cast-iron-skillet.fbx",
+      "bytes": 211804,
+      "sha256": "8ae7d59d7773f46a963b7b114fad4581fdf76a6cbf63edc58e2389e12415a8fb"
+    },
+    "glb": {
+      "name": "cast-iron-skillet.glb",
+      "bytes": 683152,
+      "sha256": "d27dc6fb32437a2a0825458131b1f5d2ef768551b1fd0352e82b17a57b886887"
+    },
+    "collider": {
+      "name": "cast-iron-skillet_collider.fbx",
+      "bytes": 13420,
+      "sha256": "4b07b47e7c2b73848d5e2854f28bd15c9157a7f96a2fe797382d47267a18635c"
+    },
+    "lod1": {
+      "name": "cast-iron-skillet_lod1.fbx",
+      "bytes": 178332,
+      "sha256": "1e79c01b5275af01b18e141ff6d17051fd3373e9e7d943197adb371ea6eae240"
+    }
+  },
+  "textures": {
+    "albedo": {
+      "name": "albedo.png",
+      "bytes": 124430
+    },
+    "roughness": {
+      "name": "roughness.png",
+      "bytes": 101694
+    },
+    "metallic": {
+      "name": "metallic.png",
+      "bytes": 14850
+    },
+    "normal": {
+      "name": "normal.png",
+      "bytes": 163629
+    },
+    "ao": {
+      "name": "ao.png",
+      "bytes": 81014
+    },
+    "metallic_smoothness": {
+      "name": "metallic_smoothness.png",
+      "bytes": 164760
+    }
+  },
+  "reimport": {
+    "fbx": {
+      "ok": true,
+      "file": "cast-iron-skillet.fbx",
+      "file_bytes": 211804,
+      "mesh_objects": 1,
+      "vertices": 1002,
+      "triangles": 1996,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_cast-iron-skillet"
+      ],
+      "bbox_min_m": [
+        -0.19971,
+        -0.135,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.19971,
+        0.135,
+        0.055
+      ],
+      "dimensions_m": [
+        0.39942,
+        0.27,
+        0.055
+      ]
+    },
+    "lod1": {
+      "ok": true,
+      "file": "cast-iron-skillet_lod1.fbx",
+      "file_bytes": 178332,
+      "mesh_objects": 1,
+      "vertices": 671,
+      "triangles": 1334,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_cast-iron-skillet"
+      ],
+      "bbox_min_m": [
+        -0.19971,
+        -0.13498,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.19971,
+        0.13498,
+        0.055
+      ],
+      "dimensions_m": [
+        0.39942,
+        0.26995,
+        0.055
+      ]
+    },
+    "glb": {
+      "ok": true,
+      "file": "cast-iron-skillet.glb",
+      "file_bytes": 683152,
+      "mesh_objects": 1,
+      "vertices": 1915,
+      "triangles": 1996,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_cast-iron-skillet"
+      ],
+      "bbox_min_m": [
+        -0.19971,
+        -0.135,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.19971,
+        0.135,
+        0.055
+      ],
+      "dimensions_m": [
+        0.39942,
+        0.27,
+        0.055
+      ]
+    }
+  }
+}

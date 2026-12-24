@@ -1,0 +1,118 @@
+{
+  "prop_id": "bicycle-wheel-rack",
+  "round": 2,
+  "reviewed_at": "2026-12-25T00:00:00Z",
+  "reviewer_model": "claude-opus-5-6 (effort:max, independent)",
+  "verdict": "PASS",
+  "blind_identification": "An inverted-U bicycle parking stand in galvanised steel tube, with a low crossbar and two base plates bolted to the ground. Recognised at once as street furniture for locking up bikes, although it could also pass for a short guard rail.",
+  "evidence_inspected": [
+    "01_hero_blind.png",
+    "02_multiview_sheet.png",
+    "03_clay_wire_sheet.png",
+    "04_closeup_joints.png",
+    "05_cross_section.png",
+    "06_export_reimport_compare.png",
+    "metrics.json"
+  ],
+  "parts_checked": [
+    {
+      "id": "P01",
+      "name": "pipe_arch",
+      "status": "PASS"
+    },
+    {
+      "id": "P02",
+      "name": "crossbar",
+      "status": "PASS"
+    },
+    {
+      "id": "P03",
+      "name": "base_plate_l",
+      "status": "PASS"
+    },
+    {
+      "id": "P04",
+      "name": "base_plate_r",
+      "status": "PASS"
+    },
+    {
+      "id": "P05",
+      "name": "anchors_l",
+      "status": "PASS"
+    },
+    {
+      "id": "P06",
+      "name": "anchors_r",
+      "status": "PASS"
+    }
+  ],
+  "joints_checked": [
+    {
+      "id": "J01",
+      "pair": "base_plate_l / base_plate_r <-> ground",
+      "intent": "grounding",
+      "status": "PASS",
+      "note": "Both plates start at z=0.000, and Macro 4 shows an even contact line with no gap."
+    },
+    {
+      "id": "J02",
+      "pair": "pipe_arch <-> base plates",
+      "intent": "weld",
+      "status": "PASS",
+      "note": "The pipe ends at z=0.005, 7 mm inside the 12 mm plates, with a flared weld around each leg."
+    },
+    {
+      "id": "J03",
+      "pair": "crossbar <-> pipe_arch legs",
+      "intent": "weld",
+      "status": "PASS",
+      "note": "The bar runs about 22 mm past the inner wall of each leg and has a weld collar at both ends. The collar is still uneven up close (F01)."
+    },
+    {
+      "id": "J04",
+      "pair": "anchors <-> base plates",
+      "intent": "fastener",
+      "status": "PASS",
+      "note": "Hex heads sit on washers, and the shanks go 9 mm into the 12 mm plates. The second section panel shows two of them seated in the plate. The heads still read clearly after the cut from 92 to 70 triangles each."
+    }
+  ],
+  "structural_review": {
+    "fastening": "PASS - Each plate is held by four hex bolts with washers, and their shanks are set into the plate.",
+    "load_path": "PASS - Loads on the arch and crossbar pass through embedded, welded joints into two plates on the ground.",
+    "stability": "PASS - The centre of mass is centred, with an 80 mm margin even before counting the anchor bolts.",
+    "material_grain_direction": "N/A - All steel."
+  },
+  "severity_counts": {
+    "S0": 0,
+    "S1": 0,
+    "S2": 0,
+    "S3": 3
+  },
+  "findings": [
+    {
+      "id": "F01",
+      "severity": "S3",
+      "location": "Crossbar weld collar - 04 Macro 2",
+      "observed": "The weld collar still has a peak at the top and flat facets around its edge.",
+      "impact": "Up close it looks more like putty than a weld bead.",
+      "fix_instruction": "Make it a regular bead 5-6 mm wide that follows the curve where the bar meets the leg."
+    },
+    {
+      "id": "F02",
+      "severity": "S3",
+      "location": "Pipe just above the base weld - 04 Macro 1 and Macro 4",
+      "observed": "Soft dark vertical blotches are still visible on the pipe directly above the weld.",
+      "impact": "They look like uneven baked shading rather than dirt with a cause.",
+      "fix_instruction": "Even out the baked occlusion around the weld, or replace it with a thin, deliberate dust line at the base."
+    },
+    {
+      "id": "F03",
+      "severity": "S3",
+      "location": "Pipe section - 05 both panels",
+      "observed": "The arch and crossbar are solid in section, although the description calls the arch a steel pipe.",
+      "impact": "No visible effect, because the base plates and legs close every pipe end.",
+      "fix_instruction": "Nothing needed now. Model a 3-4 mm wall if an open end is ever shown."
+    }
+  ],
+  "summary": "PASS: the only round 1 S2 finding is fixed - each arch bend now turns in steps of about 6 degrees and reads as a smooth curve, with only faint corners in the macro. Structure, welds, anchoring, normals, grounding and all three exports hold up, and the three remaining S3 notes are optional."
+}

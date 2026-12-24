@@ -1,0 +1,179 @@
+{
+  "prop_id": "alloy-wheel-tire",
+  "round": 2,
+  "reviewed_at": "2026-12-25T00:00:00Z",
+  "reviewer_model": "claude-opus-5-6 (effort:max, independent)",
+  "verdict": "PASS",
+  "blind_identification": "A passenger-car wheel: a black low-profile tire on a silver alloy rim with five pairs of spokes, five lug nuts in deep pockets, a round centre cap and a small brass valve stem. Recognised at once as a car part for a garage, workshop or tire shop.",
+  "evidence_inspected": [
+    "01_hero_blind.png",
+    "02_multiview_sheet.png",
+    "03_clay_wire_sheet.png",
+    "04_closeup_joints.png",
+    "05_cross_section.png",
+    "06_export_reimport_compare.png",
+    "metrics.json"
+  ],
+  "parts_checked": [
+    {
+      "id": "P01",
+      "name": "tire_casing (tread, shoulder grooves and sidewall)",
+      "status": "PASS"
+    },
+    {
+      "id": "P02",
+      "name": "rim",
+      "status": "PASS"
+    },
+    {
+      "id": "P03",
+      "name": "twin_spokes",
+      "status": "PASS"
+    },
+    {
+      "id": "P04",
+      "name": "hub (nut pockets, stud holes and centre bore)",
+      "status": "PASS"
+    },
+    {
+      "id": "P05",
+      "name": "center_cap",
+      "status": "PASS"
+    },
+    {
+      "id": "P06",
+      "name": "lug_nuts",
+      "status": "PASS"
+    },
+    {
+      "id": "P07",
+      "name": "valve_grommet",
+      "status": "PASS"
+    },
+    {
+      "id": "P08",
+      "name": "valve_stem",
+      "status": "PASS"
+    }
+  ],
+  "joints_checked": [
+    {
+      "id": "J01",
+      "pair": "tire_casing <-> ground",
+      "intent": "grounding",
+      "status": "PASS",
+      "note": "The bounding box starts at z=0.000, the tread is flattened at the bottom in the Front view, and Macro 4 shows it resting on the floor without a gap."
+    },
+    {
+      "id": "J02",
+      "pair": "tire_casing bead <-> rim flange",
+      "intent": "bead seat",
+      "status": "PASS",
+      "note": "The first section shows the casing closed onto the rim on both sides of a real air cavity. No gap is visible along the flange in Macro 2."
+    },
+    {
+      "id": "J03",
+      "pair": "twin_spokes <-> rim",
+      "intent": "one-piece casting",
+      "status": "PASS",
+      "note": "The first section shows continuous metal from spoke to barrel. The spoke ends now flare where they meet the barrel, but only over a few millimetres (F02)."
+    },
+    {
+      "id": "J04",
+      "pair": "twin_spokes <-> hub",
+      "intent": "one-piece casting",
+      "status": "PASS",
+      "note": "Solid in section. The spoke faces now run almost level into the hub, and only a thin line marks the hub edge in Macro 1 (F02)."
+    },
+    {
+      "id": "J05",
+      "pair": "lug_nuts <-> hub",
+      "intent": "fastener",
+      "status": "PASS",
+      "note": "The nut faces sit 7.5 mm below the hub face. The hub is a closed mesh with 354 vertices and 728 triangles, which works out to six through-holes: the centre bore and five stud holes. The Back view shows the holes in line with the nuts. The second section panel is still an unreadable dark chamber, so it was not used."
+    },
+    {
+      "id": "J06",
+      "pair": "center_cap <-> hub bore",
+      "intent": "press fit",
+      "status": "PASS",
+      "note": "The cap closes the front of the bore with no visible gap in Macro 1, and its 35.2 mm radius matches the bore measured in the Back view (about 34 mm). The bore is now open at the back, as on a real wheel."
+    },
+    {
+      "id": "J07",
+      "pair": "valve_grommet <-> rim",
+      "intent": "snap-in grommet",
+      "status": "PASS",
+      "note": "The rubber collar is set into the barrel near the front lip. The smudge baked around it remains (F04)."
+    },
+    {
+      "id": "J08",
+      "pair": "valve_stem <-> valve_grommet",
+      "intent": "sleeve",
+      "status": "PASS",
+      "note": "The brass stem starts inside the rubber collar and ends in a cap, so neither end floats."
+    },
+    {
+      "id": "J09",
+      "pair": "shoulder grooves <-> tire_casing",
+      "intent": "moulded tread",
+      "status": "PASS",
+      "note": "The separate lug boxes from round 1 are gone. The grooves are now cut into the single casing mesh and run out into the sidewall in Macro 4."
+    }
+  ],
+  "structural_review": {
+    "fastening": "PASS - Five nuts sit in recessed pockets with real stud holes behind them.",
+    "load_path": "PASS - The first section shows solid material from the hub through spoke and barrel to the bead, sidewall and tread.",
+    "stability": "PASS - The contact patch is flat at z=0, the centre of mass is above it, and the stability margin is 62 mm.",
+    "material_grain_direction": "N/A - Cast alloy, moulded rubber, brass and steel."
+  },
+  "severity_counts": {
+    "S0": 0,
+    "S1": 0,
+    "S2": 0,
+    "S3": 5
+  },
+  "findings": [
+    {
+      "id": "F01",
+      "severity": "S3",
+      "location": "Tread ribs, sidewall step, rim lip and nut pockets - 04 Macro 1 to 4",
+      "observed": "Straight chords can still be seen at macro range, with corners of roughly 7-8 degrees on the tire and 6-7 degrees on the rim lip, compared with about 10 degrees in round 1. This fits about 48 segments on the tire (estimated from the images) and 60 on the rim (420 vertices = 60 x 7), up from 34 on both. The nut pockets and cap ring also show flat sides in Macro 1. The hero and all elevations now read as round.",
+      "impact": "A slight low-poly look at very close range only. It no longer affects the silhouette at normal viewing distance.",
+      "fix_instruction": "Optional. The model is at 4998 of 5000 triangles, so extra tire segments would have to be paid for elsewhere, for example from the 728-triangle hub."
+    },
+    {
+      "id": "F02",
+      "severity": "S3",
+      "location": "Spoke ends - 01 hero, 04 Macro 1 and Macro 2",
+      "observed": "The flare at the rim end is only a few millimetres long, so it looks like a small hook in the hero and meets the barrel along a hard line with a small dark nick in Macro 2. A thin line still marks the edge of the hub disc in Macro 1.",
+      "impact": "The wheel reads as one casting overall, but up close the joints look cut rather than moulded.",
+      "fix_instruction": "Spread the flare over the last 20-25 mm with one more loop, and blend the normals where the spokes meet the barrel and hub."
+    },
+    {
+      "id": "F03",
+      "severity": "S3",
+      "location": "LOD1 tread - 06 middle panel",
+      "observed": "LOD1 keeps the spokes, nuts, valve and every opening, but the grooves on the near shoulder collapse into pale patches and the right-hand outline is lumpy.",
+      "impact": "The switch from LOD0 to LOD1 will be noticeable on the tread, although only 30 % of the triangles are removed (4998 to 3502).",
+      "fix_instruction": "Protect the tread and shoulder vertices during decimation, and take the reduction from the tire cavity, nuts and cap first."
+    },
+    {
+      "id": "F04",
+      "severity": "S3",
+      "location": "Rim around the valve grommet - 04 Macro 2",
+      "observed": "A blurry brown and black smudge is still baked onto the rim around the base of the grommet.",
+      "impact": "It looks like a stain on otherwise clean metal at close range.",
+      "fix_instruction": "Give the rubber, brass and rim UV islands more bake margin so their colours do not bleed, and lower the baked occlusion at the grommet."
+    },
+    {
+      "id": "F05",
+      "severity": "S3",
+      "location": "Tire sidewall - 01 hero, 04 Macro 4",
+      "observed": "The outer sidewall has a raised step near the rim, but the rest of it is blank, with no fine ribs or size marking.",
+      "impact": "One of the largest surfaces in the hero view has little to look at up close.",
+      "fix_instruction": "Add one or two fine concentric ribs and a fictional, brand-free size marking in the normal map."
+    }
+  ],
+  "summary": "PASS: all four round 1 S2 findings are fixed - the wheel reads as round at normal distance, the spokes flare into rim and hub, the hub has real stud holes, and the tread grooves are cut into the casing itself. Normals, grounding and exports are sound, and the five remaining S3 notes are optional, the most useful being a cleaner LOD1 tread and longer spoke flares."
+}

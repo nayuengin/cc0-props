@@ -1,0 +1,54 @@
+{
+  "id": "espresso-machine-compact",
+  "name_ja": "ステンレス・コンパクトエスプレッソマシン",
+  "name_en": "Compact Stainless Espresso Machine",
+  "category": "electronics",
+  "budget_tier": "medium",
+  "tags": [
+    "エスプレッソマシン",
+    "コーヒー",
+    "キッチン家電",
+    "カフェ",
+    "ステンレス",
+    "espresso machine",
+    "coffee",
+    "kitchen appliance",
+    "cafe",
+    "stainless steel"
+  ],
+  "description_ja": "ヘアライン仕上げのステンレスでできた、卓上サイズのエスプレッソマシンです。ウォールナットの持ち手が付いた2口のポルタフィルター、首の動くスチームワンド、圧力計、3連のトグルスイッチと表示灯を備え、天面にはカップを温めるためのレールを巡らせています。",
+  "description_en": "A countertop espresso machine in brushed stainless steel with a locked-in dual-spout portafilter, a turned walnut handle, a ball-jointed steam wand, a recessed pressure gauge, three chrome toggles with indicator lights, and a cup-warming rail on top.",
+  "license": "CC0-1.0",
+  "triangles": 4988,
+  "lod1_triangles": 4346,
+  "collider_triangles": 72,
+  "dimensions_m": [
+    0.24,
+    0.2797,
+    0.34
+  ],
+  "texture_resolution": 2048,
+  "has_lod1": true,
+  "has_glass": true,
+  "has_emission": true,
+  "formats": [
+    "fbx",
+    "glb",
+    "collider",
+    "lod1",
+    "unitypackage"
+  ],
+  "pbr_maps": [
+    "albedo",
+    "ao",
+    "emission",
+    "metallic",
+    "metallic_smoothness",
+    "normal",
+    "roughness"
+  ],
+  "script_path": "scripts/props/electronics/espresso-machine-compact.py",
+  "hard_gate_pass": true,
+  "unity_verified": true,
+  "unity_version": "2022.3.22f1"
+}

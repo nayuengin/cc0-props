@@ -1,0 +1,125 @@
+{
+  "prop_id": "claw-hammer-hickory",
+  "round": 2,
+  "reviewed_at": "2026-12-25T00:00:00Z",
+  "reviewer_model": "claude-opus-5-6 (effort:max, independent)",
+  "verdict": "PASS",
+  "blind_identification": "A claw hammer lying on its side: light wooden handle, dark forged head, bright octagonal striking poll and two split claws curving back. Its use, driving and pulling nails, is clear at first sight.",
+  "evidence_inspected": [
+    "01_hero_blind.png",
+    "02_multiview_sheet.png",
+    "03_clay_wire_sheet.png",
+    "04_closeup_joints.png",
+    "05_cross_section.png",
+    "06_export_reimport_compare.png",
+    "metrics.json"
+  ],
+  "parts_checked": [
+    {
+      "id": "P01",
+      "name": "forged_head: cheeks, neck and poll",
+      "status": "PASS"
+    },
+    {
+      "id": "P02",
+      "name": "forged_head: split claws",
+      "status": "PASS"
+    },
+    {
+      "id": "P03",
+      "name": "hickory_handle",
+      "status": "PASS"
+    },
+    {
+      "id": "P04",
+      "name": "wooden_wedge",
+      "status": "PASS"
+    },
+    {
+      "id": "P05",
+      "name": "steel_wedge",
+      "status": "PASS"
+    },
+    {
+      "id": "P06",
+      "name": "FBX, LOD1 and GLB re-imports",
+      "status": "PASS"
+    }
+  ],
+  "joints_checked": [
+    {
+      "id": "J01",
+      "pair": "forged_head <-> hickory_handle",
+      "intent": "through-eye tenon",
+      "status": "PASS",
+      "note": "The tenon fills the eye in Macro 1 and shows as a separate oval between the cheeks in the X=-0.148 section. The head mesh (387 vertices, 774 triangles) has the count of a closed solid with one through-hole."
+    },
+    {
+      "id": "J02",
+      "pair": "hickory_handle <-> wooden_wedge",
+      "intent": "wedge",
+      "status": "PASS",
+      "note": "The wedge is 14 mm long and ends 0.2 mm proud of the tenon. The Y=-0.014 section draws it as a dark line of the wedge's size instead of a filled cap, but Macro 1 shows the slot closed at the surface."
+    },
+    {
+      "id": "J03",
+      "pair": "hickory_handle <-> steel_wedge",
+      "intent": "fastener",
+      "status": "PASS",
+      "note": "The wedge is 14 mm long, set diagonally across the wooden wedge, and stands 0.6 mm proud of the tenon."
+    },
+    {
+      "id": "J04",
+      "pair": "forged_head <-> ground",
+      "intent": "grounding",
+      "status": "PASS",
+      "note": "Head minimum z is 0.0. Poll and claws reach the same level in the Right view."
+    },
+    {
+      "id": "J05",
+      "pair": "hickory_handle butt <-> ground",
+      "intent": "grounding",
+      "status": "PASS",
+      "note": "Handle minimum z is 0.0, with a contact shadow under the butt in Macro 4."
+    }
+  ],
+  "structural_review": {
+    "fastening": "PASS - Through-eye tenon locked by a wooden and a steel wedge, all modelled as geometry.",
+    "load_path": "PASS - Striking load runs from the poll through the neck and cheeks into the tenon and handle without a break.",
+    "stability": "PASS - Rests on poll, claws and butt; stability margin is 0.040 m.",
+    "material_grain_direction": "PASS - Grain runs along the length of the handle."
+  },
+  "severity_counts": {
+    "S0": 0,
+    "S1": 0,
+    "S2": 0,
+    "S3": 3
+  },
+  "findings": [
+    {
+      "id": "F01",
+      "severity": "S3",
+      "location": "Handle surface and butt (01, 04 Macro 1 and Macro 4)",
+      "observed": "Unchanged from round 1: the growth bands are several millimetres wide with ragged edges, and on the butt they look like stacked layers.",
+      "impact": "It reads clearly as wood, but closer to coarse softwood than to hickory.",
+      "fix_instruction": "Optional: narrow the ring spacing, lower the contrast and add finer end grain on the butt and tenon."
+    },
+    {
+      "id": "F02",
+      "severity": "S3",
+      "location": "Strike face and claws (04 Macro 2 and Macro 3)",
+      "observed": "Unchanged from round 1: the strike face is completely flat, the V notch has plain walls without a nail-gripping bevel, and the claw tips are cut square.",
+      "impact": "The function is clear, but the working surfaces look simplified up close.",
+      "fix_instruction": "Optional: add a slight crown to the strike face, a small bevel along the inner edges of the notch and a sharpened bevel at the claw tips."
+    },
+    {
+      "id": "F03",
+      "severity": "S3",
+      "location": "Neck and cheek outline (04 Macro 1 and Macro 2)",
+      "observed": "Unchanged from round 1: the neck curve is made of short straight segments that show at macro distance. They are not noticeable in the hero or top view.",
+      "impact": "The head looks slightly angular when held close to the eye.",
+      "fix_instruction": "Optional: only 62 triangles are left in the 2000 budget, so remove some of the closely spaced handle rings (the handle uses 1076 triangles) and spend them on smoothing the neck."
+    }
+  ],
+  "summary": "The saw-tooth edge between neck and poll that caused the round 1 rejection is gone: the boundary is clean in Macro 1, now baked at 1024 px. Joinery, grounding, normals and all three exports hold up with no regression, and only three optional S3 notes remain."
+}
