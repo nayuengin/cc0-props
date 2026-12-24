@@ -8,8 +8,13 @@ from __future__ import annotations
 import argparse
 import json
 import math
+import site
 import sys
 from pathlib import Path
+
+_user_site = site.getusersitepackages()
+if _user_site and _user_site not in sys.path:
+    sys.path.append(_user_site)
 
 import bmesh
 import bpy
@@ -96,14 +101,15 @@ def import_and_measure(filepath: Path, label: str, tile_out: Path) -> dict:
     size = maxs - mins
     center = (mins + maxs) * 0.5
     radius = max(0.04, size.length * 0.5)
-    dist = max(0.25, radius * 3.15)
+    max_dim = max(size.x, size.y, size.z, 0.05)
+    dist = max(0.26, radius * 3.85, max_dim * 2.45)
 
     _setup_studio_world(scene, bg_rgb=(0.89, 0.88, 0.85), strength=0.72)
     _setup_studio_lights_and_floor(scene, center, radius, floor_color=(0.84, 0.83, 0.80), add_floor=True)
     cam = _make_camera(scene, "ReimpCam")
     hero_loc = center + Vector((0.72, -0.88, 0.42)).normalized() * dist
     _aim_camera(cam, hero_loc, center, lens=55.0)
-    _render_to(scene, tile_out, 440, 380, samples=28)
+    _render_to(scene, tile_out, 440, 380, samples=16)
 
     return {
         "ok": True,

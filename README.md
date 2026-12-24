@@ -2,11 +2,31 @@
 
 **CC0 1.0 Public Domain** — Free forever. Commercial use OK. No attribution required.
 
-A curated, Unity & VRChat-ready 3D props library authored procedurally in Blender 4.5 with baked PBR textures, verified real-world metric scale, bottom-center origins, LODs, colliders, and strict independent adversarial 3D quality review.
+A curated, Unity & VRChat-ready 3D props library of **63 verified models across 12 categories**, authored procedurally in Blender 4.5 with Cycles-baked PBR textures, verified real-world metric scale, bottom-center origins, Quest-friendly LOD1s, simplified colliders, and strict independent adversarial 3D quality review (`S0–S2 = 0`).
 
-- **Catalog Site**: https://nayuengin.github.io/cc0-props/
+- **Live Interactive Catalog**: https://nayuengin.github.io/cc0-props/
+- **Release Bulk Packs (ZIP)**: https://github.com/nayuengin/cc0-props/releases/tag/v1.0.0
+- **Unity 2022.3 Verification Record**: [`docs/unity-verification.md`](./docs/unity-verification.md) (**63 / 63 PASSED**)
+- **CC0 Provenance Ledger**: [`ledger/cc0-provenance.json`](./ledger/cc0-provenance.json)
 - **License**: [CC0 1.0 Universal (Public Domain Dedication)](./LICENSE)
-- **Author**: nayuengin
+- **Curator**: nayuengin
+
+## Included Categories (`v1.0.0` — 63 Verified Props)
+
+| Category | 日本語 | Props | Release Pack |
+|---|---|---:|---|
+| Furniture | 家具 | 8 | `cc0-props-furniture.zip` |
+| Lighting | 照明 | 8 | `cc0-props-lighting.zip` |
+| Kitchen & Tableware | キッチン・食器 | 8 | `cc0-props-kitchen.zip` |
+| Electronics & Appliances | 家電 | 7 | `cc0-props-electronics.zip` |
+| Tools & Workshop | 工具 | 6 | `cc0-props-tools.zip` |
+| Books & Stationery | 本・文具 | 5 | `cc0-props-books-stationery.zip` |
+| Vehicle & Street Props | 乗り物小物 | 5 | `cc0-props-vehicle-props.zip` |
+| Fantasy & RPG | ファンタジー | 4 | `cc0-props-fantasy.zip` |
+| Japanese & Traditional | 和風 | 4 | `cc0-props-japanese.zip` |
+| Seasonal & Holiday | 季節物 | 4 | `cc0-props-seasonal.zip` |
+| Plants & Greenery | 植物 | 3 | `cc0-props-plants.zip` |
+| Food & Drink | 食品 | 1 | `cc0-props-food.zip` |
 
 ## Technical Specification
 
@@ -16,17 +36,17 @@ A curated, Unity & VRChat-ready 3D props library authored procedurally in Blende
 | Units & Scale | Real-world meters (`1 unit = 1 m`), transforms applied (`scale = 1`, `rotation = 0`) |
 | Origin / Pivot | Bottom-center `(0, 0, 0)` — drag and drop directly onto floors or surfaces |
 | Coordinate System | FBX: Unity Y-up, `+Z` forward; GLB: glTF 2.0 Y-up standard |
-| Materials & PBR | Cycles-baked PBR maps (`Albedo`, `Normal` OpenGL +Y, `Roughness`, `Metallic`, `AO`, plus Unity-packed `MetallicSmoothness` and optional `Emission`) |
+| Materials & PBR | Cycles-baked procedural PBR maps (`Albedo`, `Normal` OpenGL +Y, `Roughness`, `Metallic`, `AO`, Unity-packed `MetallicSmoothness`, optional `Emission`) |
 | Polygon Budgets | Small props: `200–2,000 tris` / Medium: `1,000–5,000 tris` / Furniture: `1,500–8,000 tris` / Large: `≤ 15,000 tris` |
-| Formats | `.fbx` (+ `_lod1.fbx` & `_collider.fbx`), `.glb`, PBR `.png` textures, Unity 2022.3 `.unitypackage` (Prefab + Standard Material + Collider + LOD) |
-| Quality Gate | Independent adversarial review (`S0–S2 = 0`) including multi-angle, close-up joint, cross-section structural, and re-import inspection |
+| Formats | `.fbx` (+ `_lod1.fbx` & `_collider.fbx`), `.glb`, PBR `.png` textures, Unity 2022.3 `.unitypackage` (Prefab + Standard Material + Collider + LODGroup) |
+| Quality Gate | Independent adversarial 3D inspection (`S0 = 0, S1 = 0, S2 = 0`) covering multi-angle, macro joinery, cross-section structure, FBX/GLB re-import, and headless Unity 2022.3.22f1 verification |
 
 ## Repository Structure
 
-- `assets/props/<id>/` — Published CC0 prop deliverables (`.fbx`, `.glb`, `.unitypackage`, PBR textures, WebP previews, `meta.json`)
+- `assets/props/<id>/` — Published CC0 prop deliverables (`.fbx`, `_lod1.fbx`, `_collider.fbx`, `.glb`, `.unitypackage`, PBR textures, WebP previews, `meta.json`, `metrics.json`)
 - `scripts/props/<category>/<id>.py` — Reproducible Blender 4.5 procedural generator scripts
-- `reviews/<id>/` — Independent adversarial 3D review logs (parts, joints, structural findings, and final PASS verdicts)
+- `reviews/<id>/` — Independent adversarial 3D review records (`review.json`, `review.md`, `contact_sheet.webp`)
 - `ledger/cc0-provenance.json` — Complete CC0 provenance & license verification ledger
+- `docs/` — Unity 2022.3 import verification records (`unity-verification.json`, `unity-verification.md`)
 - `pipeline/` — Shared Blender craft, PBR baking, validation, rendering, and Unity packaging pipeline
-- `site/` — Static web catalog with instant search, multi-filter, category ZIP downloads, and Three.js 3D viewer
-- `docs/` — Unity import verification records and quality standards
+- `site/` — Static web catalog with instant search, multi-filter, category ZIP downloads, and interactive Three.js 3D viewer

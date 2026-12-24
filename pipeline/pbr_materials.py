@@ -7,8 +7,14 @@ Unity Standard Shader MetallicSmoothness RGBA.
 from __future__ import annotations
 
 import os
+import site
+import sys
 from pathlib import Path
 from typing import Sequence
+
+_user_site = site.getusersitepackages()
+if _user_site and _user_site not in sys.path:
+    sys.path.append(_user_site)
 
 import bpy
 import numpy as np
@@ -56,21 +62,9 @@ def _mix_color(nt: bpy.types.NodeTree, fac, col_a, col_b, blend_type: str = "MIX
 def _add_pointiness_ao(nt: bpy.types.NodeTree, base_col_sock, base_rough_sock,
                        wear: float = 0.15, edge_tint: tuple[float, float, float] | None = None,
                        ao_dist: float = 0.08, ao_strength: float = 0.25):
-    """Apply subtle, cause-based crevice AO and edge wear (never uniform grime)."""
+    """Apply subtle, cause-based edge wear via Pointiness (crevice AO is baked separately into ao.png to avoid double-AO darkening)."""
     col_out = base_col_sock
     rough_out = base_rough_sock
-
-    if ao_strength > 0.01:
-        ao = nt.nodes.new("ShaderNodeAmbientOcclusion")
-        ao.samples = 8
-        ao.inputs["Distance"].default_value = ao_dist
-        ramp_ao = nt.nodes.new("ShaderNodeMapRange")
-        ramp_ao.inputs["From Min"].default_value = 0.15
-        ramp_ao.inputs["From Max"].default_value = 0.95
-        ramp_ao.inputs["To Min"].default_value = 1.0 - ao_strength
-        ramp_ao.inputs["To Max"].default_value = 1.0
-        nt.links.new(ao.outputs["AO"], ramp_ao.inputs["Value"])
-        col_out = _mix_color(nt, 1.0, col_out, ramp_ao.outputs["Result"], blend_type="MULTIPLY")
 
     if wear > 0.01:
         geom = nt.nodes.new("ShaderNodeNewGeometry")
@@ -136,41 +130,62 @@ def mat_wood(
     scale_map = {"X": (1.6, 12.0, 12.0), "Y": (12.0, 1.6, 12.0), "Z": (12.0, 12.0, 1.6)}
     vec = _add_obj_coord(nt, scale=scale_map.get(grain_axis, (12.0, 12.0, 1.6)), seed=seed)
 
-    # Distorted wave rings + fine pore streaks
+    # Distorted wave rings + sharp latewood bands + crisp elongated wood pores
     wave = nt.nodes.new("ShaderNodeTexWave")
     wave.wave_type = "RINGS"
     wave.rings_direction = grain_axis if grain_axis in {"X", "Y", "Z"} else "Z"
-    wave.inputs["Scale"].default_value = 3.2
-    wave.inputs["Distortion"].default_value = 6.5
-    wave.inputs["Detail"].default_value = 5.0
-    wave.inputs["Detail Scale"].default_value = 1.8
+    wave.wave_profile = "SAW"
+    wave.inputs["Scale"].default_value = 4.2
+    wave.inputs["Distortion"].default_value = 5.5
+    wave.inputs["Detail"].default_value = 6.0
+    wave.inputs["Detail Scale"].default_value = 2.2
     nt.links.new(vec, wave.inputs["Vector"])
 
-    fine = nt.nodes.new("ShaderNodeTexNoise")
-    fine.inputs["Scale"].default_value = 32.0
-    fine.inputs["Detail"].default_value = 8.0
-    fine.inputs["Roughness"].default_value = 0.65
-    nt.links.new(vec, fine.inputs["Vector"])
+    # Sharpen latewood growth lines
+    latewood = nt.nodes.new("ShaderNodeMapRange")
+    latewood.inputs["From Min"].default_value = 0.15
+    latewood.inputs["From Max"].default_value = 0.85
+    latewood.inputs["To Min"].default_value = 0.0
+    latewood.inputs["To Max"].default_value = 1.0
+    nt.links.new(wave.outputs["Fac"], latewood.inputs["Value"])
 
-    # Combine ring grain and fine pores
+    # Fine elongated open-grain wood pores stretched strongly along grain axis
+    pore_scale = {"X": (2.5, 42.0, 42.0), "Y": (42.0, 2.5, 42.0), "Z": (42.0, 42.0, 2.5)}
+    vec_pore = _add_obj_coord(nt, scale=pore_scale.get(grain_axis, (42.0, 42.0, 2.5)), seed=seed + 11.3)
+    pores = nt.nodes.new("ShaderNodeTexNoise")
+    pores.inputs["Scale"].default_value = 12.0
+    pores.inputs["Detail"].default_value = 10.0
+    pores.inputs["Roughness"].default_value = 0.72
+    nt.links.new(vec_pore, pores.inputs["Vector"])
+
+    pore_mask = nt.nodes.new("ShaderNodeMapRange")
+    pore_mask.inputs["From Min"].default_value = 0.28
+    pore_mask.inputs["From Max"].default_value = 0.50
+    pore_mask.inputs["To Min"].default_value = 0.0
+    pore_mask.inputs["To Max"].default_value = 1.0
+    nt.links.new(pores.outputs["Fac"], pore_mask.inputs["Value"])
+
+    # Combine crisp latewood lines and dark fine pores
     mix_g = nt.nodes.new("ShaderNodeMath")
-    mix_g.operation = "MULTIPLY_ADD"
-    mix_g.inputs[1].default_value = 0.72
-    nt.links.new(wave.outputs["Fac"], mix_g.inputs[0])
-    m2 = nt.nodes.new("ShaderNodeMath")
-    m2.operation = "MULTIPLY"
-    m2.inputs[1].default_value = 0.28
-    nt.links.new(fine.outputs["Fac"], m2.inputs[0])
-    nt.links.new(m2.outputs["Value"], mix_g.inputs[2])
+    mix_g.operation = "MULTIPLY"
+    nt.links.new(latewood.outputs["Result"], mix_g.inputs[0])
+    m2 = nt.nodes.new("ShaderNodeMapRange")
+    m2.inputs["From Min"].default_value = 0.0
+    m2.inputs["From Max"].default_value = 1.0
+    m2.inputs["To Min"].default_value = 0.52
+    m2.inputs["To Max"].default_value = 1.0
+    nt.links.new(pore_mask.outputs["Result"], m2.inputs["Value"])
+    nt.links.new(m2.outputs["Result"], mix_g.inputs[1])
 
     col = _mix_color(nt, mix_g.outputs["Value"], c_dark, c_light)
 
-    r_base = {"matte": 0.68, "satin": 0.42, "lacquer": 0.16}.get(finish, 0.42)
+    r_base = {"matte": 0.68, "satin": 0.40, "lacquer": 0.16}.get(finish, 0.40)
     r_map = nt.nodes.new("ShaderNodeMapRange")
     r_map.inputs["From Min"].default_value = 0.0
     r_map.inputs["From Max"].default_value = 1.0
-    r_map.inputs["To Min"].default_value = max(0.06, r_base - 0.10)
-    r_map.inputs["To Max"].default_value = min(0.92, r_base + 0.12)
+    # Darker open pores are noticeably rougher than smooth earlywood sheen
+    r_map.inputs["To Min"].default_value = min(0.92, r_base + 0.22)
+    r_map.inputs["To Max"].default_value = max(0.06, r_base - 0.12)
     nt.links.new(mix_g.outputs["Value"], r_map.inputs["Value"])
 
     col, rough = _add_pointiness_ao(nt, col, r_map.outputs["Result"], wear=wear, edge_tint=c_edge, ao_strength=0.22)
@@ -178,11 +193,11 @@ def mat_wood(
     nt.links.new(rough, bsdf.inputs["Roughness"])
     bsdf.inputs["Metallic"].default_value = 0.0
 
-    # Grain micro-bump
+    # Fine micro-pore bump ONLY (never broad low-frequency wave ripples on planed wood panels!)
     bump = nt.nodes.new("ShaderNodeBump")
-    bump.inputs["Strength"].default_value = 0.10 if finish != "lacquer" else 0.03
-    bump.inputs["Distance"].default_value = 0.002
-    nt.links.new(mix_g.outputs["Value"], bump.inputs["Height"])
+    bump.inputs["Strength"].default_value = 0.06 if finish != "lacquer" else 0.02
+    bump.inputs["Distance"].default_value = 0.0008
+    nt.links.new(pore_mask.outputs["Result"], bump.inputs["Height"])
     nt.links.new(bump.outputs["Normal"], bsdf.inputs["Normal"])
     return mat
 
@@ -607,20 +622,26 @@ def mat_emissive(
 
 def mat_glass(
     name: str,
-    color: tuple[float, float, float] = (0.86, 0.94, 0.92),
-    roughness: float = 0.06,
-    alpha: float = 0.32,
-    ior: float = 1.48,
+    color: tuple[float, float, float] = (0.94, 0.98, 0.97),
+    roughness: float = 0.035,
+    alpha: float = 0.22,
+    ior: float = 1.50,
 ) -> bpy.types.Material:
-    """Unity/GLB-compatible clean physical glass material (kept on separate sub-objects so opaque stays 1 draw call)."""
+    """Unity/GLB-compatible crystal-clear physical glass (zero milky diffuse veil, crisp specular highlights)."""
     mat, nt, bsdf, _ = _init_mat(name)
     bsdf.inputs["Base Color"].default_value = (*color[:3], 1.0)
-    bsdf.inputs["Roughness"].default_value = roughness
+    bsdf.inputs["Roughness"].default_value = min(roughness, 0.05)
     bsdf.inputs["Metallic"].default_value = 0.0
     bsdf.inputs["IOR"].default_value = ior
-    bsdf.inputs["Alpha"].default_value = alpha
+    if "Specular IOR Level" in bsdf.inputs:
+        bsdf.inputs["Specular IOR Level"].default_value = 0.90
+    if "Coat Weight" in bsdf.inputs:
+        bsdf.inputs["Coat Weight"].default_value = 0.65
+    if "Coat Roughness" in bsdf.inputs:
+        bsdf.inputs["Coat Roughness"].default_value = 0.02
     if "Transmission Weight" in bsdf.inputs:
-        bsdf.inputs["Transmission Weight"].default_value = 0.0  # Keep clean alpha blend for Unity/glTF parity
+        bsdf.inputs["Transmission Weight"].default_value = 0.95
+    bsdf.inputs["Alpha"].default_value = min(alpha, 0.26)
     mat.blend_method = "BLEND" if hasattr(mat, "blend_method") else "OPAQUE"
     return mat
 
@@ -767,13 +788,58 @@ def bake_prop_pbr(
             o.data.materials.append(fallback)
         mats = [fallback]
 
-    # Select all opaque objects for unified atlas bake
-    bpy.ops.object.select_all(action="DESELECT")
-    for o in mesh_objs:
-        o.select_set(True)
-        if "UVMap" in o.data.uv_layers:
-            o.data.uv_layers.active = o.data.uv_layers["UVMap"]
-    bpy.context.view_layer.objects.active = mesh_objs[0]
+    # Check if any material depends on per-object Generated coords or ObjectInfo (if not, bake via 1 joined proxy for 10-30x speedup!)
+    can_merge_bake = len(mesh_objs) > 1
+    if can_merge_bake:
+        for m in mats:
+            if not (m and m.use_nodes and m.node_tree):
+                continue
+            for lk in m.node_tree.links:
+                fn = lk.from_node
+                if fn.type == "OBJECT_INFO":
+                    can_merge_bake = False
+                    break
+                if fn.type == "TEX_COORD" and lk.from_socket.name == "Generated":
+                    can_merge_bake = False
+                    break
+            if not can_merge_bake:
+                break
+
+    bake_proxy = None
+    saved_hide: list[tuple[bpy.types.Object, bool, bool]] = []
+    if can_merge_bake:
+        bpy.ops.object.select_all(action="DESELECT")
+        dups: list[bpy.types.Object] = []
+        for o in mesh_objs:
+            d = o.copy()
+            d.data = o.data.copy()
+            if "UVMap" in d.data.uv_layers:
+                d.data.uv_layers.active = d.data.uv_layers["UVMap"]
+            bpy.context.scene.collection.objects.link(d)
+            d.select_set(True)
+            dups.append(d)
+        bpy.context.view_layer.objects.active = dups[0]
+        bpy.ops.object.join()
+        bake_proxy = bpy.context.view_layer.objects.active
+        bake_proxy.name = f"__bake_proxy_{prop_id}"
+        if "UVMap" in bake_proxy.data.uv_layers:
+            bake_proxy.data.uv_layers.active = bake_proxy.data.uv_layers["UVMap"]
+        # Hide originals during bake so AO rays never double-occlude against duplicate geometry
+        for o in mesh_objs:
+            saved_hide.append((o, o.hide_render, o.hide_viewport))
+            o.hide_render = True
+            o.hide_viewport = True
+        bpy.ops.object.select_all(action="DESELECT")
+        bake_proxy.select_set(True)
+        bpy.context.view_layer.objects.active = bake_proxy
+    else:
+        # Select all opaque objects for unified atlas bake
+        bpy.ops.object.select_all(action="DESELECT")
+        for o in mesh_objs:
+            o.select_set(True)
+            if "UVMap" in o.data.uv_layers:
+                o.data.uv_layers.active = o.data.uv_layers["UVMap"]
+        bpy.context.view_layer.objects.active = mesh_objs[0]
 
     baked_paths: dict[str, Path] = {}
 
@@ -807,20 +873,30 @@ def bake_prop_pbr(
         baked_paths[key] = out_path
         return out_path
 
-    # 1. Albedo (sRGB via exact EMIT channel)
-    bake_image("albedo", "EMIT", "sRGB", samples=8, emit_channel="Base Color")
-    # 2. Roughness (Non-Color via exact EMIT channel)
-    bake_image("roughness", "EMIT", "Non-Color", samples=8, emit_channel="Roughness")
-    # 3. Metallic (Non-Color via exact EMIT channel)
-    bake_image("metallic", "EMIT", "Non-Color", samples=8, emit_channel="Metallic")
-    # 4. Normal (Tangent Space OpenGL +Y)
-    bake_image("normal", "NORMAL", "Non-Color", samples=8)
-    # 5. Ambient Occlusion (Cycles raytraced)
-    bake_image("ao", "AO", "Non-Color", samples=24)
-    # 6. Optional Emission
-    has_emit = _has_emission(mats)
-    if has_emit:
-        bake_image("emission", "EMIT", "sRGB", samples=8, emit_channel="Emission")
+    try:
+        # 1. Albedo (sRGB via exact EMIT channel)
+        bake_image("albedo", "EMIT", "sRGB", samples=4, emit_channel="Base Color")
+        # 2. Roughness (Non-Color via exact EMIT channel)
+        bake_image("roughness", "EMIT", "Non-Color", samples=4, emit_channel="Roughness")
+        # 3. Metallic (Non-Color via exact EMIT channel)
+        bake_image("metallic", "EMIT", "Non-Color", samples=4, emit_channel="Metallic")
+        # 4. Normal (Tangent Space OpenGL +Y)
+        bake_image("normal", "NORMAL", "Non-Color", samples=4)
+        # 5. Ambient Occlusion (Cycles raytraced)
+        bake_image("ao", "AO", "Non-Color", samples=16)
+        # 6. Optional Emission
+        has_emit = _has_emission(mats)
+        if has_emit:
+            bake_image("emission", "EMIT", "sRGB", samples=4, emit_channel="Emission")
+    finally:
+        for o, hr, hv in saved_hide:
+            o.hide_render = hr
+            o.hide_viewport = hv
+        if bake_proxy is not None:
+            proxy_mesh = bake_proxy.data
+            bpy.data.objects.remove(bake_proxy, do_unlink=True)
+            if proxy_mesh and proxy_mesh.users == 0:
+                bpy.data.meshes.remove(proxy_mesh)
 
     # Synthesize Unity Standard Shader MetallicSmoothness RGBA (RGB = Metallic, A = 1 - Roughness)
     met_arr = np.array(Image.open(baked_paths["metallic"]).convert("L"), dtype=np.uint8)

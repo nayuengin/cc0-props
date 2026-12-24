@@ -96,6 +96,10 @@ def recalc_normals_outward(obj: bpy.types.Object) -> None:
         return
     bm = bmesh.new()
     bm.from_mesh(obj.data)
+    # Triangulate only n-gons (>4 verts) so quads stay intact while FBX/GLB tangent space never errors
+    ngons = [f for f in bm.faces if len(f.verts) > 4]
+    if ngons:
+        bmesh.ops.triangulate(bm, faces=ngons, quad_method="BEAUTY", ngon_method="BEAUTY")
     bmesh.ops.recalc_face_normals(bm, faces=bm.faces)
     bm.to_mesh(obj.data)
     bm.free()
@@ -117,6 +121,10 @@ def clean_mesh(obj: bpy.types.Object, merge_dist: float = 1e-5) -> None:
     loose_verts = [v for v in bm.verts if not v.link_edges]
     if loose_verts:
         bmesh.ops.delete(bm, geom=loose_verts, context="VERTS")
+    # Triangulate only n-gons (>4 verts) so quads stay intact while FBX/GLB tangent space never errors
+    ngons = [f for f in bm.faces if len(f.verts) > 4]
+    if ngons:
+        bmesh.ops.triangulate(bm, faces=ngons, quad_method="BEAUTY", ngon_method="BEAUTY")
     bmesh.ops.recalc_face_normals(bm, faces=bm.faces)
     bm.to_mesh(obj.data)
     bm.free()
@@ -856,30 +864,79 @@ def count_triangles(objs: Sequence[bpy.types.Object]) -> int:
 def generate_lod1(
     src_objs: Sequence[bpy.types.Object],
     prop_id: str,
-    target_ratio: float = 0.45,
+    target_ratio: float = 0.55,
     col: bpy.types.Collection | None = None,
 ) -> list[bpy.types.Object]:
-    """Create contour-preserving LOD1 duplicates for Quest / distant viewing."""
+    """Create joint-safe, UV-seam-preserving LOD1 duplicates for Quest / distant viewing.
+
+    1) Drops tiny secondary fasteners/screws (< 32mm max dim and < 0.3% total volume) that are invisible at LOD1 distance.
+    2) Applies Planar decimation (<= 8 deg, preserving UV/Material/Sharp borders) first so joints and silhouettes never pull apart.
+    3) Only applies gentle Collapse decimation (>= 0.65) on dense meshes (>= 400 tris) while delimiting UV, Material, and Sharp seams.
+    """
+    valid_srcs = [s for s in src_objs if s.type == "MESH" and len(s.data.polygons) > 0]
+    if not valid_srcs:
+        return []
+    pmin, pmax = get_world_bbox(valid_srcs)
+    psize = pmax - pmin
+    total_vol = max(1e-6, psize.x * psize.y * psize.z)
+    prop_max_dim = max(psize.x, psize.y, psize.z, 0.05)
+
+    fastener_tokens = (
+        "screw", "bolt", "rivet", "nail", "washer", "brad", "tack",
+        "shim", "staple", "dowel", "cleat", "nut", "stud",
+    )
     lod_objs: list[bpy.types.Object] = []
-    for src in src_objs:
-        if src.type != "MESH":
+    for src in valid_srcs:
+        omin, omax = get_world_bbox([src])
+        osz = omax - omin
+        omax_dim = max(osz.x, osz.y, osz.z)
+        ovol = osz.x * osz.y * osz.z
+        lname = src.name.lower()
+        is_tiny_fastener = any(tok in lname for tok in fastener_tokens)
+        # Skip ONLY explicitly named tiny hidden fasteners on large props (>= 0.45m) at LOD1 distance
+        # Never drop visible structural parts (lugs, filler caps, knobs, wheels, hinges, keys, handles).
+        if len(valid_srcs) > 3 and prop_max_dim >= 0.45 and is_tiny_fastener and omax_dim < 0.032 and ovol < total_vol * 0.0025:
             continue
+
         dup = src.copy()
         dup.data = src.data.copy()
         dup.name = f"{src.name}_LOD1"
         dup.data.name = f"{src.data.name}_LOD1"
         link_object(dup, col)
-        # Only decimate sub-meshes with enough triangles to avoid collapsing thin legs/handles
+
         src.data.calc_loop_triangles()
-        if len(src.data.loop_triangles) >= 120:
-            mod = dup.modifiers.new("DecimateLOD1", "DECIMATE")
-            mod.decimate_type = "COLLAPSE"
-            mod.ratio = max(0.32, min(0.65, target_ratio))
-            mod.use_collapse_triangulate = False
-            mod.delimit = {"UV", "MATERIAL", "SHARP"}
+        src_tris = len(src.data.loop_triangles)
+        if src_tris >= 320:
+            # Pure UV/Material/Sharp-delimited Collapse decimation:
+            # - Never creates concave n-gons that bridge across curved rims or crust/crumb boundaries
+            # - Never uses POLYINTERP_NEAREST normal transfer (which flips normals across thin pages/slices/shells)
+            cmod = dup.modifiers.new("CollapseLOD1", "DECIMATE")
+            cmod.decimate_type = "COLLAPSE"
+            cmod.ratio = max(0.60, min(0.76, target_ratio + 0.22))
+            cmod.use_collapse_triangulate = False
+            cmod.delimit = {"UV", "MATERIAL", "SHARP", "SEAM"}
             apply_all_modifiers(dup)
             clean_mesh(dup)
+            apply_smooth_by_angle(dup, angle_deg=38.0, weighted_normal=True)
+
         lod_objs.append(dup)
+
+    # Fallback for multi-part props where every individual part was < 320 tris (e.g. 9 dango balls of 164 tris each):
+    # Ensure LOD1 genuinely reduces polygon count while keeping UV/Material/Sharp borders intact.
+    total_src_tris = count_triangles(valid_srcs)
+    if total_src_tris > 1000 and count_triangles(lod_objs) > total_src_tris * 0.88:
+        for dup in lod_objs:
+            dup.data.calc_loop_triangles()
+            if len(dup.data.loop_triangles) >= 96:
+                cmod = dup.modifiers.new("CollapseLOD1_SmallParts", "DECIMATE")
+                cmod.decimate_type = "COLLAPSE"
+                cmod.ratio = 0.70
+                cmod.use_collapse_triangulate = False
+                cmod.delimit = {"UV", "MATERIAL", "SHARP", "SEAM"}
+                apply_all_modifiers(dup)
+                clean_mesh(dup)
+                apply_smooth_by_angle(dup, angle_deg=38.0, weighted_normal=True)
+
     return lod_objs
 
 

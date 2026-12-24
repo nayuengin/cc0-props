@@ -8,12 +8,18 @@ node_modules/
 site/dist/
 site/.astro/
 site/.vite/
+site/public/assets/
+site/public/downloads/
+site/public/reviews/
+site/public/data/
 dist/
 
 # Temporary / local working artifacts
 *.blend1
 *.blend2
 *.tmp
+blender.crash.txt
+dist-zips/
 .DS_Store
 Thumbs.db
 reviews/*/evidence_raw/

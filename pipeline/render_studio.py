@@ -98,10 +98,10 @@ def _setup_studio_lights_and_floor(
         created.append(lobj)
         return lobj
 
-    # 3-point editorial museum lighting: warm key, cool fill, crisp rim
-    add_area("KeyLight", (0.95, -1.10, 1.15), energy=2.1, size=0.85, color=(1.0, 0.97, 0.92))
-    add_area("FillLight", (-1.15, -0.75, 0.70), energy=0.95, size=1.10, color=(0.90, 0.94, 1.0))
-    add_area("RimLight", (-0.35, 1.20, 0.95), energy=1.35, size=0.65, color=(1.0, 0.99, 0.97))
+    # 3-point editorial museum lighting: crisp warm key, subtle cool fill, sculptural rim
+    add_area("KeyLight", (0.95, -1.05, 1.15), energy=3.8, size=0.72, color=(1.0, 0.965, 0.91))
+    add_area("FillLight", (-1.15, -0.75, 0.68), energy=0.72, size=1.15, color=(0.88, 0.93, 1.0))
+    add_area("RimLight", (-0.35, 1.18, 0.95), energy=2.1, size=0.58, color=(1.0, 0.99, 0.96))
 
     if add_floor:
         # Subtle seamless studio floor at exact z = 0.0 (shadow catcher / neutral matte plinth)
@@ -149,23 +149,37 @@ def _aim_camera(cam: bpy.types.Object, location: Vector, target: Vector,
     cam.data.clip_end = 100.0
 
 
-def _render_to(scene: bpy.types.Scene, path: Path, width: int, height: int, samples: int = 32) -> None:
+def _render_to(scene: bpy.types.Scene, path: Path, width: int, height: int, samples: int = 24) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
     scene.render.resolution_x = width
     scene.render.resolution_y = height
     scene.render.resolution_percentage = 100
     scene.cycles.samples = samples
+    scene.cycles.use_adaptive_sampling = True
+    scene.cycles.adaptive_threshold = 0.03
+    scene.cycles.max_bounces = 4
+    scene.cycles.diffuse_bounces = 2
+    scene.cycles.glossy_bounces = 2
+    scene.cycles.transmission_bounces = 4
     scene.cycles.use_denoising = True
     try:
         scene.cycles.denoiser = "OPENIMAGEDENOISE"
+        if hasattr(scene.cycles, "denoising_use_gpu"):
+            scene.cycles.denoising_use_gpu = False
     except Exception:
         pass
-    scene.view_settings.view_transform = "AgX" if "AgX" in [i.identifier for i in scene.view_settings.bl_rna.properties["view_transform"].enum_items] else "Filmic"
-    scene.view_settings.exposure = 0.0
+    vts = [i.identifier for i in scene.view_settings.bl_rna.properties["view_transform"].enum_items]
+    scene.view_settings.view_transform = "AgX" if "AgX" in vts else "Filmic"
+    if scene.view_settings.view_transform == "AgX":
+        try:
+            scene.view_settings.look = "AgX - Medium High Contrast"
+        except Exception:
+            pass
+    scene.view_settings.exposure = 0.30
     ext = path.suffix.lower()
     if ext == ".webp":
         scene.render.image_settings.file_format = "WEBP"
-        scene.render.image_settings.quality = 86
+        scene.render.image_settings.quality = 88
     else:
         scene.render.image_settings.file_format = "PNG"
         scene.render.image_settings.color_mode = "RGB"
@@ -363,24 +377,24 @@ def render_prop_showcase_and_evidence(
     max_dim = max(size.x, size.y, size.z, 0.05)
     radius = max(0.04, size.length * 0.5)
 
-    # Choose neutral warm gallery backdrop (darkened slightly for very bright objects if needed)
-    _setup_studio_world(scene, bg_rgb=(0.89, 0.88, 0.85), strength=0.72)
-    studio_objs = _setup_studio_lights_and_floor(scene, center, radius, floor_color=(0.84, 0.83, 0.80), add_floor=True)
+    # Choose clean warm architectural alabaster studio backdrop
+    _setup_studio_world(scene, bg_rgb=(0.94, 0.93, 0.90), strength=0.65)
+    studio_objs = _setup_studio_lights_and_floor(scene, center, radius, floor_color=(0.90, 0.89, 0.86), add_floor=True)
     cam = _make_camera(scene, "StudioCam")
 
     tmp_dir = evidence_dir / "_tiles"
     tmp_dir.mkdir(parents=True, exist_ok=True)
     preview_dir.mkdir(parents=True, exist_ok=True)
 
-    # Helper for framing distance with 55mm perspective lens (vertical FOV ~ 24.6 deg)
-    dist = max(0.25, radius * 3.15)
-    ortho_sc = max_dim * 1.32
+    # Frustum-fit distance for 55mm lens (vFOV ~ 24.6 deg) with generous top/bottom gallery margin
+    dist = max(0.28, radius * 4.35, max_dim * 2.80)
+    ortho_sc = max_dim * 1.42
 
     # 1. Hero 3/4 view (Blender front is -Y, so hero sits at +X, -Y, +Z)
     hero_loc = center + Vector((0.72, -0.88, 0.42)).normalized() * dist
     _aim_camera(cam, hero_loc, center, lens=55.0)
     hero_webp = preview_dir / "hero.webp"
-    _render_to(scene, hero_webp, 960, 720, samples=48)
+    _render_to(scene, hero_webp, 960, 720, samples=32)
     hero_png = evidence_dir / "01_hero_blind.png"
     Image.open(hero_webp).convert("RGB").save(hero_png, format="PNG", optimize=True)
 
@@ -391,12 +405,11 @@ def render_prop_showcase_and_evidence(
         ("right", Vector((1.0, 0.0, 0.0)), "Right (+X)", preview_dir / "side.webp"),
         ("left", Vector((-1.0, 0.0, 0.0)), "Left (-X)", None),
         ("top", Vector((0.0, -0.02, 1.0)).normalized(), "Top (+Z)", preview_dir / "top.webp"),
-        ("low34", Vector((-0.75, -0.78, -0.18)).normalized(), "Low Underside 3/4", None),
+        ("low34", Vector((-0.65, -0.70, -0.62)).normalized(), "Underside 3/4", None),
     ]
     mv_tiles: list[tuple[Path, str]] = []
     mm_per_px = (ortho_sc * 1000.0) / 480.0
     for key, dir_v, label, site_out in views:
-        # Hide studio floor for low underside view so bottom faces & foot rings are inspectable!
         fl_obj = bpy.data.objects.get("StudioFloor")
         if fl_obj:
             fl_obj.hide_render = (key == "low34")
@@ -407,10 +420,9 @@ def render_prop_showcase_and_evidence(
             _aim_camera(cam, center + dir_v * (max_dim * 3.0), center, ortho_scale=ortho_sc)
             tile_label = f"{label} ({mm_per_px:.2f} mm/px)"
         tile_path = tmp_dir / f"mv_{key}.png"
-        _render_to(scene, tile_path, 480, 480, samples=28)
+        _render_to(scene, tile_path, 480, 480, samples=16)
         mv_tiles.append((tile_path, tile_label))
         if site_out is not None:
-            # Render clean 4:3 site preview for front/back/side/top
             if fl_obj:
                 fl_obj.hide_render = False
             if key in ("front", "back", "right"):
@@ -418,7 +430,7 @@ def render_prop_showcase_and_evidence(
                 _aim_camera(cam, cam_p, center, lens=55.0)
             else:
                 _aim_camera(cam, center + Vector((0.0, -0.25, 1.0)).normalized() * (dist * 1.05), center, lens=55.0)
-            _render_to(scene, site_out, 720, 540, samples=32)
+            _render_to(scene, site_out, 640, 480, samples=20)
 
     fl_obj = bpy.data.objects.get("StudioFloor")
     if fl_obj:
@@ -446,7 +458,7 @@ def render_prop_showcase_and_evidence(
             o.data.materials.clear()
             o.data.materials.append(ovr_mats[key])
         tp = tmp_dir / f"diag_{key}.png"
-        _render_to(scene, tp, 560, 420, samples=24)
+        _render_to(scene, tp, 520, 390, samples=14)
         diag_tiles.append((tp, label))
 
     # Restore original materials
@@ -486,11 +498,10 @@ def render_prop_showcase_and_evidence(
         c_v = t_v + Vector(offset)
         _aim_camera(cam, c_v, t_v, lens=85.0)
         tp = tmp_dir / f"cu_{idx:02d}.png"
-        _render_to(scene, tp, 560, 420, samples=36)
+        _render_to(scene, tp, 640, 480, samples=24)
         cu_tiles.append((tp, f"Macro {idx+1}: {lbl}"))
         if idx == min(1, len(targets) - 1):
-            # Also save primary craft detail closeup as site WebP
-            _render_to(scene, preview_dir / "closeup.webp", 720, 540, samples=40)
+            Image.open(tp).convert("RGB").save(preview_dir / "closeup.webp", format="WEBP", quality=88, method=4)
 
     cu_sheet = evidence_dir / "04_closeup_joints.png"
     _compose_grid(cu_tiles, cu_sheet, cols=2, header=f"{prop_id} | Macro Close-Up Inspection (Ground Contact & Joints)")
@@ -518,7 +529,7 @@ def render_prop_showcase_and_evidence(
         cut_objs = _build_bisected_copies(prop_objs, pco, pno, ovr_mats["cut_cap"])
         _aim_camera(cam, center + cam_dir * (dist * 0.92), center, lens=55.0)
         tp = tmp_dir / f"sect_{idx:02d}.png"
-        _render_to(scene, tp, 560, 480, samples=32)
+        _render_to(scene, tp, 560, 480, samples=20)
         sect_tiles.append((tp, f"Section: {lbl} (Orange = Cut Solid)"))
         for co in cut_objs:
             bpy.data.objects.remove(co, do_unlink=True)

@@ -1,0 +1,481 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="light dark" />
+    <script>
+      try {
+        var s = localStorage.getItem('cc0-color-scheme');
+        if (s === 'light' || s === 'dark') {
+          document.querySelector('meta[name="color-scheme"]').content = s;
+        }
+      } catch (_) {}
+    </script>
+    <title>CC0 PROPS — Unity & VRChat互換 CC0 3Dモデルライブラリ | nayuengin</title>
+    <meta
+      name="description"
+      content="完全CC0 1.0（クレジット不要・商用利用可）のUnity/VRChat互換3D Propsライブラリ。全点実寸スケール・底面原点・PBRテクスチャ・FBX/GLB/UnityPackage対応・全点品質検査済み。"
+    />
+    <meta property="og:title" content="CC0 PROPS — Unity & VRChat Ready CC0 3D Props Library" />
+    <meta
+      property="og:description"
+      content="CC0 1.0 Public Domain 3D Props. Free forever, commercial use OK, no attribution required. FBX, GLB, PBR maps & Unity 2022.3 verified prefabs."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="https://nayuengin.github.io/cc0-props/og.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23141311'/%3E%3Cpath d='M32 10 52 21.5v21L32 54 12 42.5v-21L32 10Z' fill='none' stroke='%23F5F3EE' stroke-width='3'/%3E%3Cpath d='M32 10v22m0 0 20-10.5M32 32 12 21.5' stroke='%23E5461F' stroke-width='3'/%3E%3C/svg%3E"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800&family=JetBrains+Mono:wght@400;500;600&family=Noto+Sans+JP:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <a class="skip-link" href="#catalog">メインカタログへスキップ</a>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="./" class="brand" aria-label="CC0 PROPS Home">
+          <span class="brand-mark" aria-hidden="true">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+              <path d="M12 2.5 20.5 7.25v9.5L12 21.5 3.5 16.75v-9.5L12 2.5Z" stroke="currentColor" stroke-width="1.8" />
+              <path d="M12 12 20.5 7.25M12 12 3.5 7.25M12 12v9.5" stroke="var(--accent)" stroke-width="1.8" />
+            </svg>
+          </span>
+          <span class="brand-word">CC0 PROPS</span>
+          <span class="brand-tag">PUBLIC DOMAIN ARCHIVE</span>
+        </a>
+
+        <nav class="header-nav" aria-label="Primary">
+          <a href="#catalog" data-i18n="navCatalog">カタログ</a>
+          <a href="#packs" data-i18n="navPacks">カテゴリパック</a>
+          <a href="#unity-guide" data-i18n="navUnity">Unity / VRChat</a>
+          <a href="#license" data-i18n="navLicense">CC0ライセンス</a>
+        </nav>
+
+        <div class="header-actions">
+          <button type="button" id="langToggle" class="icon-pill" aria-label="Toggle language">
+            <span class="mono" id="langLabel">EN</span>
+          </button>
+          <button type="button" id="themeToggle" class="icon-pill" aria-label="Toggle color scheme">
+            <svg class="icon-sun" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <circle cx="12" cy="12" r="4" />
+              <path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41m11.32-11.32 1.41-1.41" />
+            </svg>
+            <svg class="icon-moon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3a7 7 0 0 0 9.79 9.79Z" />
+            </svg>
+          </button>
+          <a
+            href="https://github.com/nayuengin/cc0-props"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="icon-pill"
+            aria-label="GitHub Repository"
+          >
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path
+                d="M12 .5C5.65.5.5 5.65.5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.55v-2.16c-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.2 1.77 1.2 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.41-2.69 5.38-5.26 5.67.42.36.78 1.06.78 2.13v3.16c0 .31.21.66.8.55A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"
+              />
+            </svg>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <!-- EDITORIAL HERO + LIVE 3D SHOWCASE STAGE -->
+      <section class="hero">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <div class="eyebrow-row">
+              <span class="badge-cc0">CC0 1.0 PUBLIC DOMAIN</span>
+              <span class="eyebrow-meta mono" id="heroArchiveCount">VERIFIED ARCHIVE</span>
+            </div>
+            <h1 class="hero-title" data-i18n="heroTitle">
+              そのまま置ける、<br />完全CC0の<br />3D Propsライブラリ。
+            </h1>
+            <p class="hero-lead" data-i18n="heroLead">
+              商用利用可・クレジット表記不要・改変再配布自由。実寸メートル設計・底面原点・PBRベイク済み・FBX / GLB / UnityPackage同梱。全点を検査し、修正が必要な不具合がないモデルだけを収録しています。
+            </p>
+
+            <div class="hero-cta-row">
+              <a href="#catalog" class="btn btn-primary" data-i18n="heroBrowse">モデルを探す</a>
+              <a href="#packs" class="btn btn-secondary" data-i18n="heroPacks">カテゴリ別ZIPを見る</a>
+            </div>
+
+            <dl class="hero-metrics" aria-label="Library statistics">
+              <div class="metric-cell">
+                <dt data-i18n="metricAssets">収録モデル</dt>
+                <dd class="mono" id="statTotalProps">--</dd>
+              </div>
+              <div class="metric-cell">
+                <dt data-i18n="metricCategories">カテゴリ</dt>
+                <dd class="mono" id="statTotalCats">--</dd>
+              </div>
+              <div class="metric-cell">
+                <dt data-i18n="metricLicense">ライセンス</dt>
+                <dd class="mono">CC0 1.0</dd>
+              </div>
+              <div class="metric-cell">
+                <dt data-i18n="metricGate">品質検査</dt>
+                <dd class="mono" id="statQaPass">--</dd>
+              </div>
+            </dl>
+          </div>
+
+          <div class="hero-stage-card">
+            <div class="stage-topbar">
+              <span class="stage-kicker mono">INTERACTIVE 3D PREVIEW</span>
+              <div class="stage-mode-group" role="group" aria-label="Hero 3D view mode">
+                <button type="button" class="stage-chip is-active" data-hero-mode="pbr" aria-pressed="true">PBR</button>
+                <button type="button" class="stage-chip" data-hero-mode="clay" aria-pressed="false">CLAY</button>
+                <button type="button" class="stage-chip" data-hero-mode="wire" aria-pressed="false">WIRE</button>
+              </div>
+            </div>
+            <div class="hero-canvas-wrap" id="heroStageWrap">
+              <img
+                id="heroFallbackImg"
+                class="hero-fallback-img"
+                src=""
+                alt="Featured CC0 3D Prop"
+                fetchpriority="high"
+                width="960"
+                height="720"
+              />
+              <canvas id="heroCanvas" class="hero-canvas" aria-label="Interactive 3D prop preview"></canvas>
+              <div class="stage-hint mono" data-i18n="dragHint">ドラッグで回転</div>
+              <button type="button" id="heroSpinBtn" class="stage-spin-btn mono">回転を止める</button>
+            </div>
+            <div class="stage-footer">
+              <div>
+                <div class="stage-prop-name" id="heroPropName">--</div>
+                <div class="stage-prop-spec mono" id="heroPropSpec">--</div>
+              </div>
+              <div class="stage-footer-actions">
+                <button type="button" id="heroNextBtn" class="btn-ghost-sm mono" title="Next featured prop">NEXT →</button>
+                <button type="button" id="heroInspectBtn" class="btn-solid-sm" data-i18n="inspectBtn">詳細・DL</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- STICKY SEARCH & FILTER COMMAND BAR + CATALOG GRID -->
+      <section id="catalog" class="catalog-section">
+        <div class="command-bar-sticky">
+          <div class="container command-bar">
+            <label class="search-field" for="searchInput">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <circle cx="11" cy="11" r="7" />
+                <path d="m20 20-3.5-3.5" />
+              </svg>
+              <input
+                type="search"
+                id="searchInput"
+                autocomplete="off"
+                placeholder="名前・タグで検索（例: 椅子, chair）"
+                data-i18n-placeholder="searchPlaceholder"
+              />
+              <kbd class="kbd-hint mono" aria-hidden="true">/</kbd>
+            </label>
+
+            <div class="filter-controls">
+              <label class="select-wrap">
+                <span class="sr-only" data-i18n="polyFilterLabel">ポリゴン上限</span>
+                <select id="polyFilter" aria-label="Polygon budget filter">
+                  <option value="all" data-i18n="polyAll">ポリゴン数</option>
+                  <option value="1000" data-i18n="poly1k">≤ 1,000 tris（超軽量）</option>
+                  <option value="2000" data-i18n="poly2k">≤ 2,000 tris（小物 / Quest向け）</option>
+                  <option value="5000" data-i18n="poly5k">≤ 5,000 tris（中型）</option>
+                  <option value="15000" data-i18n="poly15k">≤ 15,000 tris（家具・大型）</option>
+                </select>
+              </label>
+
+              <label class="select-wrap">
+                <span class="sr-only" data-i18n="formatFilterLabel">形式</span>
+                <select id="formatFilter" aria-label="Format filter">
+                  <option value="all" data-i18n="formatAll">形式</option>
+                  <option value="unitypackage">UnityPackage (.unitypackage)</option>
+                  <option value="lod1" data-i18n="formatLod1">LOD1 同梱</option>
+                  <option value="fbx">FBX</option>
+                  <option value="glb">GLB (glTF 2.0)</option>
+                  <option value="emission" data-i18n="formatEmission">発光あり (Emission)</option>
+                </select>
+              </label>
+
+              <label class="select-wrap">
+                <span class="sr-only" data-i18n="sortLabel">並び替え</span>
+                <select id="sortSelect" aria-label="Sort models">
+                  <option value="curated" data-i18n="sortCurated">おすすめ順</option>
+                  <option value="tris_asc" data-i18n="sortTrisAsc">軽い順（ポリゴン数）</option>
+                  <option value="tris_desc" data-i18n="sortTrisDesc">重い順（ポリゴン数）</option>
+                  <option value="name_asc" data-i18n="sortNameAsc">名前順 (A–Z)</option>
+                </select>
+              </label>
+
+              <div class="density-toggle" role="group" aria-label="Grid view density">
+                <button type="button" id="densityGallery" class="density-btn is-active" title="Gallery Grid" aria-label="Gallery Grid">
+                  <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
+                    <rect x="1" y="1" width="6" height="6" rx="1" />
+                    <rect x="9" y="1" width="6" height="6" rx="1" />
+                    <rect x="1" y="9" width="6" height="6" rx="1" />
+                    <rect x="9" y="9" width="6" height="6" rx="1" />
+                  </svg>
+                </button>
+                <button type="button" id="densityCompact" class="density-btn" title="Compact Spec Grid" aria-label="Compact Spec Grid">
+                  <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
+                    <rect x="1" y="1" width="3.8" height="3.8" rx="0.6" />
+                    <rect x="6.1" y="1" width="3.8" height="3.8" rx="0.6" />
+                    <rect x="11.2" y="1" width="3.8" height="3.8" rx="0.6" />
+                    <rect x="1" y="6.1" width="3.8" height="3.8" rx="0.6" />
+                    <rect x="6.1" y="6.1" width="3.8" height="3.8" rx="0.6" />
+                    <rect x="11.2" y="6.1" width="3.8" height="3.8" rx="0.6" />
+                    <rect x="1" y="11.2" width="3.8" height="3.8" rx="0.6" />
+                    <rect x="6.1" y="11.2" width="3.8" height="3.8" rx="0.6" />
+                    <rect x="11.2" y="11.2" width="3.8" height="3.8" rx="0.6" />
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="container category-strip-wrap">
+            <div class="category-strip" id="categoryStrip" role="tablist" aria-label="Categories"></div>
+          </div>
+        </div>
+
+        <div class="container catalog-body">
+          <div class="results-bar">
+            <p class="results-count mono" id="resultsCount" aria-live="polite">--</p>
+            <button type="button" id="resetFiltersBtn" class="btn-link mono" hidden data-i18n="resetFilters">条件をリセット</button>
+          </div>
+
+          <div class="prop-grid" id="propGrid"></div>
+
+          <div class="empty-state" id="emptyState" hidden>
+            <p class="empty-title" data-i18n="emptyTitle">条件に一致するモデルがありません</p>
+            <p class="empty-desc" data-i18n="emptyDesc">検索キーワードやポリゴン上限の条件を緩めてみてください。</p>
+            <button type="button" id="emptyResetBtn" class="btn btn-secondary" data-i18n="resetFilters">条件をリセット</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- TRUST & CC0 CLARITY RIBBON -->
+      <section class="trust-strip" aria-label="Core guarantees">
+        <div class="container trust-grid">
+          <div class="trust-item">
+            <span class="trust-idx mono">01</span>
+            <div>
+              <strong data-i18n="trust1Title">完全 CC0 1.0（パブリックドメイン）</strong>
+              <p data-i18n="trust1Desc">商用・非商用・VRChatワールド・ゲーム・映像まで制限なし。クレジット表記も不要。</p>
+            </div>
+          </div>
+          <div class="trust-item">
+            <span class="trust-idx mono">02</span>
+            <div>
+              <strong data-i18n="trust2Title">Unity / VRChat 即投入設計</strong>
+              <p data-i18n="trust2Desc">実寸メートル・底面中心原点・軽量LOD1・簡易コライダー・Unity 2022.3実測検証済み。</p>
+            </div>
+          </div>
+          <div class="trust-item">
+            <span class="trust-idx mono">03</span>
+            <div>
+              <strong data-i18n="trust3Title">全点 品質検査済み</strong>
+              <p data-i18n="trust3Desc">多視点・近接接合・断面構造・再インポート検査を通過し、修正が必要な不具合がない個体のみを公開。</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CATEGORY PACK DOWNLOADS -->
+      <section id="packs" class="packs-section">
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <span class="section-kicker mono">BULK DOWNLOAD PACKS</span>
+              <h2 data-i18n="packsTitle">カテゴリ別まとめパック（ZIP）</h2>
+            </div>
+            <p class="section-desc" data-i18n="packsDesc">
+              ワールド制作でカテゴリごと一括導入したいときに。各ZIPにFBX・LOD1・簡易コライダー・GLB・PBRテクスチャ・UnityPackage・CC0ライセンスを同梱しています。
+            </p>
+          </div>
+          <div class="packs-grid" id="packsGrid"></div>
+        </div>
+      </section>
+
+      <!-- UNITY & VRCHAT QUICKSTART -->
+      <section id="unity-guide" class="guide-section">
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <span class="section-kicker mono">UNITY 2022.3 & VRCHAT READY</span>
+              <h2 data-i18n="unityTitle">Unity・VRChat 導入ガイド</h2>
+            </div>
+            <p class="section-desc" data-i18n="unityDesc">
+              全モデル共通で実寸メートル（1.0 m）・底面中心原点（0,0,0）・Unity Y-Up / +Z前方で統一しています。
+            </p>
+          </div>
+          <div class="steps-grid">
+            <article class="step-card">
+              <span class="step-num mono">UNITYPACKAGE</span>
+              <h3 data-i18n="step1Title">.unitypackage をドラッグ＆ドロップ</h3>
+              <p data-i18n="step1Desc">
+                Unity 2022.3（VRChat Creator Companionプロジェクト）へ .unitypackage をインポートすると、Standard PBRマテリアル・Normal・MetallicSmoothness・AO・LODGroup・Collider設定済みのPrefabがそのまま使えます。
+              </p>
+            </article>
+            <article class="step-card">
+              <span class="step-num mono">FBX</span>
+              <h3 data-i18n="step2Title">FBX手動導入も迷わないPBR設計</h3>
+              <p data-i18n="step2Desc">
+                生FBXを使う場合も albedo.png（sRGB）、normal.png（Normal map / OpenGL +Y）、metallic_smoothness.png（sRGB OFF, A=Smoothness）、ao.png（sRGB OFF）を割り当てるだけ。lilToonやFilamentedへの差し替えも容易です。
+              </p>
+            </article>
+            <article class="step-card">
+              <span class="step-num mono">QUEST + LIGHTMAP</span>
+              <h3 data-i18n="step3Title">Quest最適化・ライトマップUV2完備</h3>
+              <p data-i18n="step3Desc">
+                UV1（Unity uv2）に重複ゼロのライトマップUVを事前展開済み。1,000 tris超のモデルには軽量LOD1と簡易コライダーメッシュ（_collider.fbx）を同梱しています。
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- CC0 LICENSE & PROVENANCE TRANSPARENCY -->
+      <section id="license" class="license-section">
+        <div class="container license-grid">
+          <div class="license-main">
+            <span class="section-kicker mono">CC0 1.0 UNIVERSAL — NO RIGHTS RESERVED</span>
+            <h2 data-i18n="licenseTitle">商用利用可・クレジット表記不要・完全CC0</h2>
+            <p data-i18n="licenseBody">
+              本ライブラリの3Dモデル・PBRテクスチャ・Prefabはすべて <strong>CC0 1.0 Universal（パブリックドメイン提供）</strong> で公開されています。個人・法人を問わず、VRChatワールド、商用ゲーム、映像制作、建築ビジュアライゼーション、教材、改変・再配布に自由にご利用いただけます。作者名（nayuengin）の記載は任意であり必須ではありません。
+            </p>
+            <div class="license-links">
+              <a href="https://creativecommons.org/publicdomain/zero/1.0/deed.ja" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+                CC0 1.0 公式解説（日本語）
+              </a>
+              <a href="data/cc0-provenance.json" target="_blank" rel="noopener noreferrer" class="btn btn-secondary mono">
+                cc0-provenance.json
+              </a>
+              <a href="data/unity-verification.json" target="_blank" rel="noopener noreferrer" class="btn btn-secondary mono">
+                unity-verification.json
+              </a>
+            </div>
+          </div>
+
+          <div class="license-checklist">
+            <h3 class="mono" data-i18n="canDoTitle">許可されていること / 保証方針</h3>
+            <ul>
+              <li data-i18n="canDo1">商用プロジェクト（販売ワールド・有料ゲーム・広告映像等）への組込</li>
+              <li data-i18n="canDo2">クレジット表記なしでの利用・公開</li>
+              <li data-i18n="canDo3">形状・テクスチャ・シェーダーの自由な改変・再配布</li>
+              <li data-i18n="canDo4">全点100%オリジナル手続き造形＋Cycles手続きベイク（外部権利物・商標模倣ゼロ）</li>
+              <li data-i18n="canDo5">※ モデル自体の商標権・特許権はCC0の対象外です。現状有姿（AS-IS）での提供となります。</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p class="mono">CC0 PROPS LIBRARY — curated by <a href="https://github.com/nayuengin" target="_blank" rel="noopener noreferrer">nayuengin</a></p>
+        <p class="mono">ALL ASSETS CC0 1.0 PUBLIC DOMAIN · BUILT FOR UNITY &amp; VRCHAT CREATORS</p>
+      </div>
+    </footer>
+
+    <!-- ACCESSIBLE LIGHT-DISMISS PROP INSPECTOR DIALOG -->
+    <dialog id="propDialog" class="prop-dialog" closedby="any" autofocus aria-labelledby="dlgTitle">
+      <div class="dialog-shell">
+        <div class="dialog-head">
+          <div class="dialog-title-group">
+            <span class="badge-cc0-sm">CC0 1.0</span>
+            <span class="mono dialog-cat" id="dlgCategory">--</span>
+            <h2 id="dlgTitle">--</h2>
+          </div>
+          <div class="dialog-head-actions">
+            <button type="button" id="dlgShareBtn" class="icon-pill share-pill" data-i18n="copyLink" title="Copy direct link">リンクをコピー</button>
+            <button type="button" id="dlgCloseBtn" class="icon-pill" aria-label="Close dialog">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M18 6 6 18M6 6l12 12" />
+              </svg>
+            </button>
+          </div>
+        </div>
+
+        <div class="dialog-body">
+          <!-- Left Visual Stage -->
+          <div class="dialog-visual">
+            <div class="visual-toolbar">
+              <div class="stage-mode-group" role="tablist" aria-label="Inspector display mode">
+                <button type="button" class="stage-chip is-active" id="tab3dBtn" role="tab" aria-selected="true">3D VIEWER</button>
+                <button type="button" class="stage-chip" id="tabGalleryBtn" role="tab" aria-selected="false">STUDIO RENDERS</button>
+              </div>
+              <div class="dlg-controls-wrap" id="dlg3dControls">
+                <div class="stage-mode-group" role="group" aria-label="Shading mode">
+                  <button type="button" class="stage-chip is-active" data-dlg-mode="pbr" aria-pressed="true">PBR</button>
+                  <button type="button" class="stage-chip" data-dlg-mode="clay" aria-pressed="false">CLAY</button>
+                  <button type="button" class="stage-chip" data-dlg-mode="wire" aria-pressed="false">WIRE</button>
+                </div>
+                <div class="stage-mode-group" role="group" aria-label="Grid and camera">
+                  <button type="button" class="stage-chip is-active" id="dlgGridBtn" aria-pressed="true">GRID</button>
+                  <button type="button" class="stage-chip" id="dlgResetCamBtn">RESET</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="dialog-stage" id="dlg3dPane">
+              <img id="dlgStill" class="hero-fallback-img" src="" alt="" width="960" height="720" />
+              <canvas id="dlgCanvas" class="dlg-canvas" aria-label="Interactive 3D prop inspector"></canvas>
+              <div class="viewer-status mono" id="dlgViewerStatus">3Dモデルを読み込み中...</div>
+            </div>
+
+            <div class="dialog-gallery-pane" id="dlgGalleryPane" hidden>
+              <div class="gallery-main-wrap">
+                <img id="dlgMainImg" src="" alt="" width="960" height="720" />
+              </div>
+              <div class="gallery-thumbs" id="dlgThumbs"></div>
+            </div>
+          </div>
+
+          <!-- Right Spec & Download Panel -->
+          <div class="dialog-sidebar">
+            <p class="dialog-desc" id="dlgDesc">--</p>
+
+            <div class="cc0-grant-box">
+              <strong>CC0 1.0 Public Domain</strong>
+              <span data-i18n="dlgCc0Grant">商用利用可・改変可・再配布可・クレジット表記不要</span>
+            </div>
+
+            <div class="download-stack" id="dlgDownloads"></div>
+
+            <div class="spec-panel">
+              <h3 class="mono" data-i18n="specHeading">TECHNICAL SPECS</h3>
+              <dl class="spec-list" id="dlgSpecs"></dl>
+            </div>
+
+            <details class="qa-details" id="dlgQaDetails">
+              <summary class="mono">
+                <span class="qa-pass-dot" aria-hidden="true"></span>
+                <span id="dlgQaSummary">ADVERSARIAL 3D REVIEW: PASS (S0–S2 = 0)</span>
+              </summary>
+              <div class="qa-details-body" id="dlgQaBody"></div>
+            </details>
+
+            <div class="dialog-tags" id="dlgTags"></div>
+          </div>
+        </div>
+      </div>
+    </dialog>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

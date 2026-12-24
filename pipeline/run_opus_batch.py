@@ -1,15 +1,10 @@
 #!/usr/bin/env python3
-"""Parallel Opus 5.6 max orchestrator for Prop Production and Strictly Isolated Adversarial Review.
-
-Runs `claude -p --model claude-opus-5-6 --effort max --dangerously-skip-permissions --no-session-persistence --output-format json`
-across concurrent workers while tracking token usage, cost, and rate-limit events.
-"""
+"""Parallel Opus 5.6 max orchestrator (memory-safe --output-format json, zero base64 stream bloat)."""
 from __future__ import annotations
 
 import argparse
 import concurrent.futures
 import json
-import os
 import subprocess
 import sys
 import time
@@ -18,14 +13,27 @@ from pathlib import Path
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
 USAGE_LOG = REPO_ROOT / ".tmp" / "opus_usage.jsonl"
+LOGS_DIR = REPO_ROOT / ".tmp" / "logs"
+EMPTY_MCP = REPO_ROOT / ".tmp" / "empty_mcp.json"
+
+SYSTEM_OVERRIDE = (
+    "REPO OVERRIDE (HIGHEST PRIORITY): You are a direct Opus 5.6 max worker orchestrated by the lead coordinator. "
+    "NEVER run agy, codex, claude, grok, orca, or yomiyasu commands in Bash. "
+    "Do NOT waste turns reading BRIEF.md, REPORT.md, or unrelated repo files. "
+    "Keep reasoning focused and actionable: author/fix/review promptly, verify accurately, and stop cleanly."
+)
 
 
 def run_single_opus(job: dict) -> dict:
-    """Execute one headless Opus 5.6 max subagent job with prompt via stdin."""
     job_id = job["id"]
+    role = job.get("role", "worker")
     prompt_text = job["prompt"]
-    timeout_sec = int(job.get("timeout_sec", 900))
-    cwd = str(REPO_ROOT)
+    timeout_sec = int(job.get("timeout_sec", 1500))
+    disallowed = job.get("disallowed_tools", "Agent,WebSearch,WebFetch,Skill")
+
+    EMPTY_MCP.parent.mkdir(parents=True, exist_ok=True)
+    if not EMPTY_MCP.exists():
+        EMPTY_MCP.write_text('{"mcpServers":{}}\n', encoding="utf-8")
 
     cmd = [
         "claude",
@@ -34,54 +42,78 @@ def run_single_opus(job: dict) -> dict:
         "--effort", "max",
         "--dangerously-skip-permissions",
         "--no-session-persistence",
+        "--strict-mcp-config",
+        "--mcp-config", str(EMPTY_MCP),
         "--output-format", "json",
+        "--append-system-prompt", SYSTEM_OVERRIDE,
     ]
-    if job.get("disallowed_tools"):
-        cmd.extend(["--disallowed-tools", job["disallowed_tools"]])
+    if disallowed:
+        cmd.extend(["--disallowed-tools", disallowed])
+
+    LOGS_DIR.mkdir(parents=True, exist_ok=True)
+    err_path = LOGS_DIR / f"{job_id}.err"
+    out_path = LOGS_DIR / f"{job_id}.out.json"
 
     t0 = time.time()
     try:
-        proc = subprocess.run(
-            cmd,
-            input=prompt_text,
-            capture_output=True,
-            text=True,
-            encoding="utf-8",
-            errors="replace",
-            cwd=cwd,
-            timeout=timeout_sec,
-        )
+        with err_path.open("w", encoding="utf-8", errors="replace") as err_fh:
+            p = subprocess.Popen(
+                cmd,
+                stdin=subprocess.PIPE,
+                stdout=subprocess.PIPE,
+                stderr=err_fh,
+                text=True,
+                encoding="utf-8",
+                errors="replace",
+                cwd=str(REPO_ROOT),
+            )
+            try:
+                stdout_raw, _ = p.communicate(input=prompt_text, timeout=timeout_sec)
+            except subprocess.TimeoutExpired:
+                # Kill entire process tree on Windows so no orphaned child processes (e.g. blender) survive
+                subprocess.run(
+                    ["taskkill", "/T", "/F", "/PID", str(p.pid)],
+                    stdout=subprocess.DEVNULL,
+                    stderr=subprocess.DEVNULL,
+                )
+                try:
+                    p.communicate(timeout=5)
+                except Exception:
+                    pass
+                raise
         elapsed = round(time.time() - t0, 1)
-        stdout = proc.stdout.strip()
-        stderr = proc.stderr.strip()
+        stdout = (stdout_raw or "").strip()
+        stderr_text = err_path.read_text(encoding="utf-8", errors="replace").strip() if err_path.is_file() else ""
+        if stdout:
+            out_path.write_text(stdout, encoding="utf-8", errors="replace")
 
         parsed = {}
         if stdout:
-            # Find last JSON line/object
             try:
                 parsed = json.loads(stdout)
             except json.JSONDecodeError:
                 for line in reversed(stdout.splitlines()):
-                    line = line.strip()
-                    if line.startswith("{") and line.endswith("}"):
+                    s = line.strip()
+                    if s.startswith("{") and s.endswith("}"):
                         try:
-                            parsed = json.loads(line)
+                            parsed = json.loads(s)
                             break
                         except json.JSONDecodeError:
                             continue
 
-        is_error = bool(parsed.get("is_error")) or proc.returncode != 0
-        result_text = parsed.get("result", stdout[-1500:])
+        is_error = bool(parsed.get("is_error")) or p.returncode != 0
+        result_text = str(parsed.get("result", stdout[-1500:]))
+        combined_err = (result_text + " " + stderr_text).lower()
         rate_limited = any(
-            k in (str(result_text) + " " + stderr).lower()
+            k in combined_err
             for k in ("rate limit", "quota", "limit reached", "overloaded", "429", "usage limit")
         )
 
         usage_record = {
             "timestamp_utc": datetime.now(timezone.utc).isoformat(),
             "job_id": job_id,
-            "role": job.get("role", "worker"),
-            "returncode": proc.returncode,
+            "role": role,
+            "returncode": p.returncode,
             "elapsed_sec": elapsed,
             "is_error": is_error,
             "rate_limited": rate_limited,
@@ -96,19 +128,19 @@ def run_single_opus(job: dict) -> dict:
 
         return {
             "id": job_id,
-            "role": job.get("role", "worker"),
+            "role": role,
             "ok": not is_error and not rate_limited,
             "rate_limited": rate_limited,
             "elapsed_sec": elapsed,
             "cost_usd": usage_record["cost_usd"],
             "num_turns": usage_record["num_turns"],
-            "result": result_text,
-            "stderr": stderr[-600:] if stderr else "",
+            "result": result_text[-2000:],
+            "stderr": stderr_text[-500:],
         }
     except subprocess.TimeoutExpired:
         return {
             "id": job_id,
-            "role": job.get("role", "worker"),
+            "role": role,
             "ok": False,
             "rate_limited": False,
             "elapsed_sec": timeout_sec,
@@ -121,7 +153,7 @@ def run_single_opus(job: dict) -> dict:
 
 def main() -> int:
     p = argparse.ArgumentParser()
-    p.add_argument("--jobs-file", required=True, help="JSON file containing list of {id, role, prompt, timeout_sec}")
+    p.add_argument("--jobs-file", required=True)
     p.add_argument("--concurrency", type=int, default=4)
     p.add_argument("--out-file", required=True)
     args = p.parse_args()
@@ -135,7 +167,8 @@ def main() -> int:
             results.append(res)
             status = "OK" if res["ok"] else ("RATE_LIMITED" if res["rate_limited"] else "FAIL")
             print(
-                f"[{status}] {res['id']} ({res['role']}) | {res['elapsed_sec']}s | turns={res['num_turns']} | ${res['cost_usd']:.2f}",
+                f"[{status}] {res['id']} ({res['role']}) | {res['elapsed_sec']}s | "
+                f"turns={res['num_turns']} | ${res['cost_usd']:.2f}",
                 flush=True,
             )
 

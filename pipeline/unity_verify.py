@@ -90,6 +90,11 @@ def main() -> int:
     p = argparse.ArgumentParser()
     p.add_argument("--props", nargs="*", default=[])
     p.add_argument("--all-passed", action="store_true")
+    p.add_argument(
+        "--incremental",
+        action="store_true",
+        help="Reuse existing valid Unity verification results whose .unitypackage is newer than FBX/textures; verify only new or stale props.",
+    )
     args = p.parse_args()
 
     if not UNITY_EXE.is_file():
@@ -107,17 +112,54 @@ def main() -> int:
         print("No props specified for Unity verification.")
         return 0
 
+    report_json = REPO_ROOT / "docs" / "unity-verification.json"
+    report_md = REPO_ROOT / "docs" / "unity-verification.md"
+    reused: dict[str, dict] = {}
+    if args.incremental and report_json.is_file():
+        prev = json.loads(report_json.read_text(encoding="utf-8-sig"))
+        prev_map = {r["propId"]: r for r in prev.get("results", []) if r.get("ok")}
+        to_run = []
+        for pid in prop_ids:
+            rec = prev_map.get(pid)
+            adir = REPO_ROOT / "assets" / "props" / pid
+            upkg = adir / f"{pid}.unitypackage"
+            fbx = adir / f"{pid}.fbx"
+            glb = adir / f"{pid}.glb"
+            tex_m = [tp.stat().st_mtime for tp in (adir / "textures").glob("*.png")] if (adir / "textures").is_dir() else []
+            newest_src = max([fbx.stat().st_mtime, glb.stat().st_mtime] + tex_m) if (fbx.is_file() and glb.is_file()) else float("inf")
+            if rec and rec.get("unityPackageExported") and upkg.is_file() and upkg.stat().st_mtime >= newest_src - 2.0:
+                reused[pid] = rec
+            else:
+                to_run.append(pid)
+        print(f"Incremental mode: reusing {len(reused)} already-fresh Unity PASS results, verifying {len(to_run)} new/stale props.")
+        prop_ids_to_run = to_run
+    else:
+        prop_ids_to_run = prop_ids
+
+    if not prop_ids_to_run:
+        merged_results = [reused[pid] for pid in prop_ids if pid in reused]
+        merged = {
+            "unityVersion": "2022.3.22f1",
+            "verifiedAtUtc": json.loads(report_json.read_text(encoding="utf-8-sig")).get("verifiedAtUtc", ""),
+            "totalProps": len(merged_results),
+            "passedProps": sum(1 for r in merged_results if r.get("ok")),
+            "results": merged_results,
+        }
+        report_json.write_text(json.dumps(merged, indent=2, ensure_ascii=False), encoding="utf-8")
+        write_markdown_report(merged, report_md)
+        print(f"All {len(merged_results)} props already fresh in Unity verification.")
+        return 0
+
     init_unity_project()
     manifest_lines = []
-    for pid in prop_ids:
+    for pid in prop_ids_to_run:
         entry = stage_prop(pid)
         manifest_lines.append("|".join(entry))
 
     manifest_path = UNITY_PROJ / "manifest.txt"
     manifest_path.write_text("\n".join(manifest_lines) + "\n", encoding="utf-8")
 
-    report_json = REPO_ROOT / "docs" / "unity-verification.json"
-    report_md = REPO_ROOT / "docs" / "unity-verification.md"
+    partial_report = UNITY_PROJ / "unity-verification-partial.json" if reused else report_json
     log_path = UNITY_PROJ / "unity_verify.log"
 
     cmd = [
@@ -128,19 +170,35 @@ def main() -> int:
         "-projectPath", str(UNITY_PROJ),
         "-executeMethod", "CC0PropVerifier.VerifyAndExportAll",
         "-manifest", str(manifest_path),
-        "-report", str(report_json),
+        "-report", str(partial_report),
         "-logFile", str(log_path),
     ]
-    print(f"Running Unity 2022.3.22f1 verification on {len(prop_ids)} props...")
+    print(f"Running Unity 2022.3.22f1 verification on {len(prop_ids_to_run)} props...")
     proc = subprocess.run(cmd, capture_output=True, text=True)
-    if not report_json.is_file():
+    if not partial_report.is_file():
         print(f"Unity failed (rc={proc.returncode}). Tail of log:", file=sys.stderr)
         if log_path.is_file():
             tail = log_path.read_text(encoding="utf-8", errors="ignore").splitlines()[-50:]
             print("\n".join(tail), file=sys.stderr)
         return 1
 
-    new_report = json.loads(report_json.read_text(encoding="utf-8"))
+    run_report = json.loads(partial_report.read_text(encoding="utf-8-sig"))
+    run_map = {r["propId"]: r for r in run_report.get("results", [])}
+    merged_results = []
+    for pid in prop_ids:
+        if pid in run_map:
+            merged_results.append(run_map[pid])
+        elif pid in reused:
+            merged_results.append(reused[pid])
+
+    new_report = {
+        "unityVersion": run_report.get("unityVersion", "2022.3.22f1"),
+        "verifiedAtUtc": run_report.get("verifiedAtUtc", ""),
+        "totalProps": len(merged_results),
+        "passedProps": sum(1 for r in merged_results if r.get("ok")),
+        "results": merged_results,
+    }
+    report_json.write_text(json.dumps(new_report, indent=2, ensure_ascii=False), encoding="utf-8")
 
     # Update each prop's meta.json with unity_verified + unitypackage format
     for r in new_report.get("results", []):

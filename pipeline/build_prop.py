@@ -12,11 +12,16 @@ import hashlib
 import importlib.util
 import json
 import math
+import site
 import subprocess
 import sys
 from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
+
+_user_site = site.getusersitepackages()
+if _user_site and _user_site not in sys.path:
+    sys.path.append(_user_site)
 
 import bmesh
 import bpy
@@ -36,6 +41,7 @@ from pipeline.craft_lib import (
     normalize_prop,
     unwrap_prop_uvs,
 )
+from pipeline.gpu_lock import acquire_gpu_slot
 from pipeline.pbr_materials import bake_prop_pbr
 from pipeline.render_studio import render_prop_showcase_and_evidence
 
@@ -163,10 +169,14 @@ def compute_detailed_metrics(objs: list[bpy.types.Object], meta: dict[str, Any])
             slots = [s.material.name if s.material else None for s in o.material_slots]
             m_miss = sum(1 for p in mesh.polygons if p.material_index >= len(slots) or slots[p.material_index] is None)
             smooth_p = sum(1 for p in mesh.polygons if p.use_smooth)
+            o_verts = len(mesh.vertices)
+            o_polys = len(mesh.polygons)
+            o_tris = len(mesh.loop_triangles)
+            o_uvs = len(mesh.uv_layers)
 
-            total_verts += len(mesh.vertices)
-            total_polys += len(mesh.polygons)
-            total_tris += len(mesh.loop_triangles)
+            total_verts += o_verts
+            total_polys += o_polys
+            total_tris += o_tris
             invalid_verts += v_inv
             degenerate_faces += d_f
             zero_edges += z_e
@@ -174,21 +184,21 @@ def compute_detailed_metrics(objs: list[bpy.types.Object], meta: dict[str, Any])
             boundary_edges += b_e
             loose_verts += l_v
             missing_mat_faces += m_miss
-            uv_layers_min = min(uv_layers_min, len(mesh.uv_layers))
-
-            ob_min, ob_max = get_world_bbox([o])
-            parts_summary.append({
-                "name": o.name,
-                "triangles": len(mesh.loop_triangles),
-                "vertices": len(mesh.vertices),
-                "uv_layers": len(mesh.uv_layers),
-                "smooth_ratio": round(smooth_p / max(1, len(mesh.polygons)), 4),
-                "materials": [s for s in slots if s],
-                "bbox_min_m": [round(float(x), 4) for x in ob_min],
-                "bbox_max_m": [round(float(x), 4) for x in ob_max],
-            })
+            uv_layers_min = min(uv_layers_min, o_uvs)
         finally:
             ev.to_mesh_clear()
+
+        ob_min, ob_max = get_world_bbox([o])
+        parts_summary.append({
+            "name": o.name,
+            "triangles": o_tris,
+            "vertices": o_verts,
+            "uv_layers": o_uvs,
+            "smooth_ratio": round(smooth_p / max(1, o_polys), 4),
+            "materials": [s for s in slots if s],
+            "bbox_min_m": [round(float(x), 4) for x in ob_min],
+            "bbox_max_m": [round(float(x), 4) for x in ob_max],
+        })
 
     com = (com_sum / com_weight) if com_weight > 1e-8 else (mins + maxs) * 0.5
     hull = _convex_hull_2d(contact_pts)
@@ -249,10 +259,53 @@ def compute_detailed_metrics(objs: list[bpy.types.Object], meta: dict[str, Any])
     }
 
 
+def make_export_merged_copy(
+    opaque_objs: list[bpy.types.Object],
+    glass_objs: list[bpy.types.Object],
+    prop_id: str,
+    suffix: str = "",
+    col: bpy.types.Collection | None = None,
+) -> list[bpy.types.Object]:
+    """Create 1-draw-call merged copies (1 opaque mesh + optional 1 glass mesh) for optimal Unity/VRChat export."""
+    out: list[bpy.types.Object] = []
+
+    def join_group(objs: list[bpy.types.Object], name: str) -> bpy.types.Object | None:
+        valid = [o for o in objs if o.type == "MESH" and len(o.data.polygons) > 0]
+        if not valid:
+            return None
+        dups = []
+        for o in valid:
+            d = o.copy()
+            d.data = o.data.copy()
+            d.hide_viewport = False
+            d.hide_render = True
+            (col or bpy.context.scene.collection).objects.link(d)
+            dups.append(d)
+        bpy.ops.object.select_all(action="DESELECT")
+        for d in dups:
+            d.select_set(True)
+        bpy.context.view_layer.objects.active = dups[0]
+        if len(dups) > 1:
+            bpy.ops.object.join()
+        merged = bpy.context.view_layer.objects.active
+        merged.name = name
+        merged.data.name = f"{name}_Mesh"
+        return merged
+
+    m_op = join_group(opaque_objs, f"{prop_id}{suffix}")
+    if m_op:
+        out.append(m_op)
+    m_gl = join_group(glass_objs, f"{prop_id}_Glass{suffix}")
+    if m_gl:
+        out.append(m_gl)
+    return out
+
+
 def export_selected_fbx(objs: list[bpy.types.Object], out_path: Path) -> None:
     out_path.parent.mkdir(parents=True, exist_ok=True)
     bpy.ops.object.select_all(action="DESELECT")
     for o in objs:
+        o.hide_viewport = False
         o.hide_set(False)
         o.select_set(True)
     bpy.context.view_layer.objects.active = objs[0]
@@ -280,6 +333,7 @@ def export_selected_glb(objs: list[bpy.types.Object], out_path: Path) -> None:
     out_path.parent.mkdir(parents=True, exist_ok=True)
     bpy.ops.object.select_all(action="DESELECT")
     for o in objs:
+        o.hide_viewport = False
         o.hide_set(False)
         o.select_set(True)
     bpy.context.view_layer.objects.active = objs[0]
@@ -349,7 +403,10 @@ def main() -> int:
 
     meta: dict[str, Any] = dict(mod.PROP_META)
     prop_id = meta["id"]
-    tex_res = int(meta.get("tex_res", 1024 if meta.get("budget_tier") != "small" else 512))
+    tier_default_res = 2048 if meta.get("budget_tier") in ("furniture", "large") else 1024
+    tex_res = int(meta.get("tex_res", tier_default_res))
+    if meta.get("budget_tier") in ("furniture", "large") and tex_res < 2048:
+        tex_res = 2048
 
     asset_dir = REPO_ROOT / "assets" / "props" / prop_id
     tex_dir = asset_dir / "textures"
@@ -377,92 +434,109 @@ def main() -> int:
     if glass_objs:
         unwrap_prop_uvs(glass_objs, island_margin=0.02)
 
-    # 4. Bake Cycles OptiX PBR maps onto unified opaque atlas
-    baked_maps = bake_prop_pbr(opaque_objs, prop_id, tex_dir, resolution=tex_res)
+    # 4. Bake Cycles OptiX PBR maps, export, render, and re-import verify (reserving 2 PC-wide slots for parent + child)
+    with acquire_gpu_slot(max_slots=1):
+        baked_maps = bake_prop_pbr(opaque_objs, prop_id, tex_dir, resolution=tex_res)
 
-    # 5. Measure authoritative LOD0 metrics
-    metrics = compute_detailed_metrics(all_objs, meta)
+        # 5. Measure authoritative LOD0 metrics
+        metrics = compute_detailed_metrics(all_objs, meta)
 
-    # 6. Generate LOD1 (for props > 1,000 tris) & Collider
-    lod_col = ensure_collection("LOD1")
-    col_col = ensure_collection("Collider")
-    lod1_objs: list[bpy.types.Object] = []
-    if metrics["triangles"] > 1000:
-        lod1_objs = generate_lod1(all_objs, prop_id, target_ratio=0.45, col=lod_col)
-        lod1_tris = count_triangles(lod1_objs)
-    else:
-        lod1_tris = 0
+        # 6. Generate LOD1 (for props > 1,000 tris) & Collider
+        lod_col = ensure_collection("LOD1")
+        col_col = ensure_collection("Collider")
+        lod1_objs: list[bpy.types.Object] = []
+        if metrics["triangles"] > 1000:
+            lod1_objs = generate_lod1(all_objs, prop_id, target_ratio=0.45, col=lod_col)
+            lod1_tris = count_triangles(lod1_objs)
+        else:
+            lod1_tris = 0
 
-    collider_objs = generate_collider(
-        all_objs,
-        prop_id,
-        mode=meta.get("collider_mode", "convex"),
-        custom_boxes=res.get("collider_boxes"),
-        col=col_col,
-    )
-    collider_tris = count_triangles(collider_objs)
+        collider_objs = generate_collider(
+            all_objs,
+            prop_id,
+            mode=meta.get("collider_mode", "convex"),
+            custom_boxes=res.get("collider_boxes"),
+            col=col_col,
+        )
+        collider_tris = count_triangles(collider_objs)
 
-    # Hide LOD1 & Collider before rendering showcase & saving main blend
-    for o in lod1_objs + collider_objs:
-        o.hide_render = True
-        o.hide_viewport = True
+        # 7. Create 1-draw-call merged copies for FBX/LOD1/GLB export (keeping individual parts intact for cross-section renders!)
+        exp_col = ensure_collection("_ExportMerged")
+        export_lod0 = make_export_merged_copy(opaque_objs, glass_objs, prop_id, suffix="", col=exp_col)
+        export_lod1 = (
+            make_export_merged_copy(
+                [o for o in lod1_objs if not any(g.name in o.name for g in glass_objs)],
+                [o for o in lod1_objs if any(g.name in o.name for g in glass_objs)],
+                prop_id,
+                suffix="_LOD1",
+                col=exp_col,
+            )
+            if lod1_objs
+            else []
+        )
 
-    # 7. Export FBX, LOD1, Collider, GLB
-    fbx_path = asset_dir / f"{prop_id}.fbx"
-    glb_path = asset_dir / f"{prop_id}.glb"
-    col_path = asset_dir / f"{prop_id}_collider.fbx"
-    lod1_path = asset_dir / f"{prop_id}_lod1.fbx"
+        fbx_path = asset_dir / f"{prop_id}.fbx"
+        glb_path = asset_dir / f"{prop_id}.glb"
+        col_path = asset_dir / f"{prop_id}_collider.fbx"
+        lod1_path = asset_dir / f"{prop_id}_lod1.fbx"
 
-    export_selected_fbx(all_objs, fbx_path)
-    export_selected_glb(all_objs, glb_path)
-    export_selected_fbx(collider_objs, col_path)
-    if lod1_objs:
-        export_selected_fbx(lod1_objs, lod1_path)
-    elif lod1_path.is_file():
-        lod1_path.unlink()
+        export_selected_fbx(export_lod0, fbx_path)
+        export_selected_glb(export_lod0, glb_path)
+        export_selected_fbx(collider_objs, col_path)
+        if export_lod1:
+            export_selected_fbx(export_lod1, lod1_path)
+        elif lod1_path.is_file():
+            lod1_path.unlink()
 
-    # Save packed editable .blend locally
-    bpy.ops.file.pack_all()
-    blend_path = blend_dir / f"{prop_id}.blend"
-    bpy.ops.wm.save_as_mainfile(filepath=str(blend_path))
+        # Clean up temporary merged export copies and hide LOD1/Collider before saving main blend
+        for o in export_lod0 + export_lod1:
+            bpy.data.objects.remove(o, do_unlink=True)
+        for o in lod1_objs + collider_objs:
+            o.hide_render = True
+            o.hide_viewport = True
 
-    # Remove LOD1/Collider objects before studio rendering so they cannot appear in renders
-    for o in lod1_objs + collider_objs:
-        bpy.data.objects.remove(o, do_unlink=True)
+        # Save packed editable .blend locally
+        bpy.ops.file.pack_all()
+        blend_path = blend_dir / f"{prop_id}.blend"
+        bpy.ops.wm.save_as_mainfile(filepath=str(blend_path))
 
-    # 8. Render Showcase WebPs + Full Adversarial Review Evidence Pack
-    render_paths = render_prop_showcase_and_evidence(
-        prop_objs=all_objs,
-        prop_id=prop_id,
-        preview_dir=preview_dir,
-        evidence_dir=evidence_dir,
-        review_contact_path=review_dir / "contact_sheet.webp",
-        closeup_targets=meta.get("closeup_targets"),
-        cross_sections=meta.get("cross_sections"),
-    )
+        # Remove LOD1/Collider objects before studio rendering so they cannot appear in renders
+        for o in lod1_objs + collider_objs:
+            bpy.data.objects.remove(o, do_unlink=True)
 
-    # 9. Fresh-process re-import verification (FBX, LOD1, GLB)
-    reimp_json = evidence_dir / "reimport_metrics.json"
-    reimp_png = evidence_dir / "06_export_reimport_compare.png"
-    reimport_data = {}
-    if not args.skip_reimport:
-        cmd = [
-            bpy.app.binary_path,
-            "--background", "--factory-startup", "--python-exit-code", "1",
-            "--python", str(REPO_ROOT / "pipeline" / "reimport_verify.py"),
-            "--",
-            "--prop-id", prop_id,
-            "--fbx", str(fbx_path),
-            "--glb", str(glb_path),
-            "--out-json", str(reimp_json),
-            "--out-png", str(reimp_png),
-        ]
-        if lod1_objs:
-            cmd.extend(["--lod1", str(lod1_path)])
-        proc = subprocess.run(cmd, capture_output=True, text=True, encoding="utf-8", errors="ignore")
-        if proc.returncode != 0:
-            raise RuntimeError(f"Re-import verification failed for {prop_id}:\n{proc.stderr[-1000:]}")
-        reimport_data = json.loads(reimp_json.read_text(encoding="utf-8"))
+        # 8. Render Showcase WebPs + Full Adversarial Review Evidence Pack
+        render_paths = render_prop_showcase_and_evidence(
+            prop_objs=all_objs,
+            prop_id=prop_id,
+            preview_dir=preview_dir,
+            evidence_dir=evidence_dir,
+            review_contact_path=review_dir / "contact_sheet.webp",
+            closeup_targets=meta.get("closeup_targets"),
+            cross_sections=meta.get("cross_sections"),
+        )
+
+        # 9. Fresh-process re-import verification (FBX, LOD1, GLB)
+        reimp_json = evidence_dir / "reimport_metrics.json"
+        reimp_png = evidence_dir / "06_export_reimport_compare.png"
+        reimport_data = {}
+        if not args.skip_reimport:
+            cmd = [
+                bpy.app.binary_path,
+                "--background", "--factory-startup", "--python-exit-code", "1",
+                "--python", str(REPO_ROOT / "pipeline" / "reimport_verify.py"),
+                "--",
+                "--prop-id", prop_id,
+                "--fbx", str(fbx_path),
+                "--glb", str(glb_path),
+                "--out-json", str(reimp_json),
+                "--out-png", str(reimp_png),
+            ]
+            if lod1_objs:
+                cmd.extend(["--lod1", str(lod1_path)])
+            proc = subprocess.run(cmd, capture_output=True, text=True, encoding="utf-8", errors="ignore")
+            if proc.returncode != 0:
+                raise RuntimeError(f"Re-import verification failed for {prop_id}:\n{proc.stderr[-1000:]}")
+            reimport_data = json.loads(reimp_json.read_text(encoding="utf-8"))
 
     # 10. Assemble complete metadata + metrics + SHA-256 hashes
     has_emission = "emission" in baked_maps

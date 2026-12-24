@@ -81,7 +81,7 @@ public static class CC0PropVerifier
         if (!string.IsNullOrEmpty(reportPath))
         {
             Directory.CreateDirectory(Path.GetDirectoryName(reportPath));
-            File.WriteAllText(reportPath, json, Encoding.UTF8);
+            File.WriteAllText(reportPath, json, new UTF8Encoding(false));
         }
 
         Debug.Log($"[CC0PropVerifier] Completed: {report.passedProps}/{report.totalProps} passed.");
