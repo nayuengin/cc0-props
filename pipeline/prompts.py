@@ -119,8 +119,9 @@ def make_author_batch_prompt(props: list[dict[str, Any]]) -> str:
 
 ## Direct Execution Loop (STRICT — ZERO custom Blender renders or `build_prop.py`!)
 - **NEVER** run `pipeline/build_prop.py` and **NEVER** write/run custom temporary Blender render, probe, or UV-simulation scripts! Our dedicated GPU builder queue handles ALL Cycles baking & rendering right after you finish.
+- **FAST DIRECT AUTHORING**: Do NOT read `BRIEF.md`, `REPORT.md`, `pipeline/*.py`, or other prop scripts — every helper signature is already inline above. Do NOT spend long thinking blocks mentally summing exact triangle counts vertex-by-vertex: write a clean, rich, well-proportioned script directly and let `drycheck_prop.py` report exact triangle count, manifoldness, grounding, and stability in 3 seconds, then tune cleanly if needed.
 - **DO NOT** skip or cut short `drycheck_prop.py` validation — verify every prop thoroughly until `hard_gate_pass == true`, `non_manifold_edges == 0`, `grounded_ok == true`, and `stable_ok == true`.
-1. Write all {len(props)} scripts directly using `Write` (do NOT read `BRIEF.md`, `REPORT.md`, `pipeline/*.py`, or other props).
+1. Write all {len(props)} scripts directly using `Write`.
 2. Run ONLY the 3-second geometry/budget/grounding/stability dry-check for EACH script via Bash:
    ```powershell
    python pipeline/run_blender_guarded.py --slots 1 -- --python pipeline/drycheck_prop.py -- --script scripts/props/<category>/<id>.py
@@ -219,6 +220,7 @@ def make_fixer_prompt(reject_items: list[dict[str, Any]], next_round: int) -> st
 
 ## Direct Fixer Contract (ZERO custom probe/simulation scripts, ZERO `build_prop.py`!)
 - **NEVER** call `pipeline/build_prop.py` and **NEVER** write/run custom temporary Blender render, probe, or UV-simulation Python scripts in `/tmp` or `.tmp`! Our dedicated GPU queue builds and renders every fixed script right after you finish.
+- **FAST DIRECT FIXING**: Do NOT read `pipeline/*.py`, `BRIEF.md`, or `REPORT.md`, and do NOT spend long thinking blocks mentally summing exact triangles or UV coordinates vertex-by-vertex. Read the prop script + only the relevant previous-round evidence PNGs once, apply clean root-cause geometric/material edits directly, and let `drycheck_prop.py` verify exact triangle count, manifoldness, grounding, and stability in 3 seconds!
 - **DO NOT** cut short verification — always run `drycheck_prop.py` after your final edits and confirm every `S0–S2` finding is genuinely fixed at root cause.
 - **NEVER** call `agy`, `codex`, `claude`, `grok`, or `yomiyasu` CLIs.
 1. For each prop, read its `scripts/props/<category>/<id>.py` AND open ONLY the specific previous-round evidence PNGs needed to see each `S0`/`S1`/`S2` defect (`reviews/<id>/evidence_raw/r{next_round - 1}/...`).

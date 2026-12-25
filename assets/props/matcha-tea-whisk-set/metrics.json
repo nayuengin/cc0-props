@@ -1,0 +1,955 @@
+{
+  "prop_id": "matcha-tea-whisk-set",
+  "budget_tier": "small",
+  "budget_range_tris": [
+    150,
+    2000
+  ],
+  "triangles": 1996,
+  "polygons": 1834,
+  "vertices": 1076,
+  "invalid_vertices": 0,
+  "degenerate_faces": 0,
+  "zero_length_edges": 0,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "loose_vertices": 0,
+  "missing_material_faces": 0,
+  "uv_layers_min": 2,
+  "bbox_min_m": [
+    -0.155,
+    -0.105,
+    0.0
+  ],
+  "bbox_max_m": [
+    0.155,
+    0.105,
+    0.141
+  ],
+  "dimensions_m": [
+    0.31,
+    0.21,
+    0.141
+  ],
+  "center_of_mass_m": [
+    -0.01091,
+    0.00665,
+    0.0251
+  ],
+  "stability_margin_m": 0.09235,
+  "wall_mounted": false,
+  "grounded_ok": true,
+  "centered_ok": true,
+  "stable_ok": true,
+  "within_budget": true,
+  "hard_gate_pass": true,
+  "hard_gate_errors": [],
+  "parts": [
+    {
+      "name": "chawan_with_matcha",
+      "triangles": 838,
+      "vertices": 423,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_matcha-tea-whisk-set"
+      ],
+      "bbox_min_m": [
+        -0.1275,
+        -0.0489,
+        0.0056
+      ],
+      "bbox_max_m": [
+        -0.0079,
+        0.0692,
+        0.0856
+      ]
+    },
+    {
+      "name": "lacquer_tray",
+      "triangles": 92,
+      "vertices": 48,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_matcha-tea-whisk-set"
+      ],
+      "bbox_min_m": [
+        -0.155,
+        -0.105,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.155,
+        0.105,
+        0.02
+      ]
+    },
+    {
+      "name": "kusenaoshi",
+      "triangles": 236,
+      "vertices": 120,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_matcha-tea-whisk-set"
+      ],
+      "bbox_min_m": [
+        0.0569,
+        0.0129,
+        0.0056
+      ],
+      "bbox_max_m": [
+        0.1071,
+        0.0631,
+        0.046
+      ]
+    },
+    {
+      "name": "chasen_core",
+      "triangles": 18,
+      "vertices": 11,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_matcha-tea-whisk-set"
+      ],
+      "bbox_min_m": [
+        0.0609,
+        0.0158,
+        0.0455
+      ],
+      "bbox_max_m": [
+        0.1031,
+        0.0602,
+        0.1065
+      ]
+    },
+    {
+      "name": "chasen_tine_00",
+      "triangles": 16,
+      "vertices": 10,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_matcha-tea-whisk-set"
+      ],
+      "bbox_min_m": [
+        0.0935,
+        0.0366,
+        0.0411
+      ],
+      "bbox_max_m": [
+        0.1077,
+        0.0395,
+        0.098
+      ]
+    },
+    {
+      "name": "chasen_tine_01",
+      "triangles": 16,
+      "vertices": 10,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_matcha-tea-whisk-set"
+      ],
+      "bbox_min_m": [
+        0.0931,
+        0.0393,
+        0.0416
+      ],
+      "bbox_max_m": [
+        0.1075,
+        0.0446,
+        0.098
+      ]
+    },
+    {
+      "name": "chasen_tine_02",
+      "triangles": 16,
+      "vertices": 10,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_matcha-tea-whisk-set"
+      ],
+      "bbox_min_m": [
+        0.0922,
+        0.0415,
+        0.0408
+      ],
+      "bbox_max_m": [
+        0.1064,
+        0.049,
+        0.098
+      ]
+    },
+    {
+      "name": "chasen_tine_03",
+      "triangles": 16,
+      "vertices": 10,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_matcha-tea-whisk-set"
+      ],
+      "bbox_min_m": [
+        0.091,
+        0.0436,
+        0.0408
+      ],
+      "bbox_max_m": [
+        0.1041,
+        0.0536,
+        0.098
+      ]
+    },
+    {
+      "name": "chasen_tine_04",
+      "triangles": 16,
+      "vertices": 10,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_matcha-tea-whisk-set"
+      ],
+      "bbox_min_m": [
+        0.0894,
+        0.0454,
+        0.0416
+      ],
+      "bbox_max_m": [
+        0.1012,
+        0.0572,
+        0.098
+      ]
+    },
+    {
+      "name": "chasen_tine_05",
+      "triangles": 16,
+      "vertices": 10,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_matcha-tea-whisk-set"
+      ],
+      "bbox_min_m": [
+        0.0876,
+        0.047,
+        0.0411
+      ],
+      "bbox_max_m": [
+        0.0976,
+        0.0601,
+        0.098
+      ]
+    },
+    {
+      "name": "chasen_tine_06",
+      "triangles": 16,
+      "vertices": 10,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_matcha-tea-whisk-set"
+      ],
+      "bbox_min_m": [
+        0.0855,
+        0.0482,
+        0.0406
+      ],
+      "bbox_max_m": [
+        0.093,
+        0.0624,
+        0.098
+      ]
+    },
+    {
+      "name": "chasen_tine_07",
+      "triangles": 16,
+      "vertices": 10,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_matcha-tea-whisk-set"
+      ],
+      "bbox_min_m": [
+        0.0833,
+        0.0491,
+        0.0414
+      ],
+      "bbox_max_m": [
+        0.0886,
+        0.0635,
+        0.098
+      ]
+    },
+    {
+      "name": "chasen_tine_08",
+      "triangles": 16,
+      "vertices": 10,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_matcha-tea-whisk-set"
+      ],
+      "bbox_min_m": [
+        0.0805,
+        0.0495,
+        0.0413
+      ],
+      "bbox_max_m": [
+        0.0834,
+        0.0637,
+        0.098
+      ]
+    },
+    {
+      "name": "chasen_tine_09",
+      "triangles": 16,
+      "vertices": 10,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_matcha-tea-whisk-set"
+      ],
+      "bbox_min_m": [
+        0.0755,
+        0.0491,
+        0.0406
+      ],
+      "bbox_max_m": [
+        0.0807,
+        0.0635,
+        0.098
+      ]
+    },
+    {
+      "name": "chasen_tine_10",
+      "triangles": 16,
+      "vertices": 10,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_matcha-tea-whisk-set"
+      ],
+      "bbox_min_m": [
+        0.071,
+        0.0482,
+        0.0412
+      ],
+      "bbox_max_m": [
+        0.0785,
+        0.0624,
+        0.098
+      ]
+    },
+    {
+      "name": "chasen_tine_11",
+      "triangles": 16,
+      "vertices": 10,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_matcha-tea-whisk-set"
+      ],
+      "bbox_min_m": [
+        0.0664,
+        0.047,
+        0.0415
+      ],
+      "bbox_max_m": [
+        0.0764,
+        0.0601,
+        0.098
+      ]
+    },
+    {
+      "name": "chasen_tine_12",
+      "triangles": 16,
+      "vertices": 10,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_matcha-tea-whisk-set"
+      ],
+      "bbox_min_m": [
+        0.0629,
+        0.0454,
+        0.0407
+      ],
+      "bbox_max_m": [
+        0.0746,
+        0.0573,
+        0.098
+      ]
+    },
+    {
+      "name": "chasen_tine_13",
+      "triangles": 16,
+      "vertices": 10,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_matcha-tea-whisk-set"
+      ],
+      "bbox_min_m": [
+        0.0598,
+        0.0436,
+        0.0409
+      ],
+      "bbox_max_m": [
+        0.073,
+        0.0535,
+        0.098
+      ]
+    },
+    {
+      "name": "chasen_tine_14",
+      "triangles": 16,
+      "vertices": 10,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_matcha-tea-whisk-set"
+      ],
+      "bbox_min_m": [
+        0.0577,
+        0.0415,
+        0.0416
+      ],
+      "bbox_max_m": [
+        0.0718,
+        0.049,
+        0.098
+      ]
+    },
+    {
+      "name": "chasen_tine_15",
+      "triangles": 16,
+      "vertices": 10,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_matcha-tea-whisk-set"
+      ],
+      "bbox_min_m": [
+        0.0565,
+        0.0393,
+        0.041
+      ],
+      "bbox_max_m": [
+        0.0709,
+        0.0446,
+        0.098
+      ]
+    },
+    {
+      "name": "chasen_tine_16",
+      "triangles": 16,
+      "vertices": 10,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_matcha-tea-whisk-set"
+      ],
+      "bbox_min_m": [
+        0.0563,
+        0.0364,
+        0.0407
+      ],
+      "bbox_max_m": [
+        0.0705,
+        0.0393,
+        0.098
+      ]
+    },
+    {
+      "name": "chasen_tine_17",
+      "triangles": 16,
+      "vertices": 10,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_matcha-tea-whisk-set"
+      ],
+      "bbox_min_m": [
+        0.0565,
+        0.0316,
+        0.0415
+      ],
+      "bbox_max_m": [
+        0.0709,
+        0.0367,
+        0.098
+      ]
+    },
+    {
+      "name": "chasen_tine_18",
+      "triangles": 16,
+      "vertices": 10,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_matcha-tea-whisk-set"
+      ],
+      "bbox_min_m": [
+        0.0577,
+        0.0269,
+        0.0413
+      ],
+      "bbox_max_m": [
+        0.0718,
+        0.0345,
+        0.098
+      ]
+    },
+    {
+      "name": "chasen_tine_19",
+      "triangles": 16,
+      "vertices": 10,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_matcha-tea-whisk-set"
+      ],
+      "bbox_min_m": [
+        0.0599,
+        0.0224,
+        0.0406
+      ],
+      "bbox_max_m": [
+        0.073,
+        0.0324,
+        0.098
+      ]
+    },
+    {
+      "name": "chasen_tine_20",
+      "triangles": 16,
+      "vertices": 10,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_matcha-tea-whisk-set"
+      ],
+      "bbox_min_m": [
+        0.0627,
+        0.0189,
+        0.0412
+      ],
+      "bbox_max_m": [
+        0.0746,
+        0.0306,
+        0.098
+      ]
+    },
+    {
+      "name": "chasen_tine_21",
+      "triangles": 16,
+      "vertices": 10,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_matcha-tea-whisk-set"
+      ],
+      "bbox_min_m": [
+        0.0665,
+        0.0158,
+        0.0415
+      ],
+      "bbox_max_m": [
+        0.0764,
+        0.029,
+        0.098
+      ]
+    },
+    {
+      "name": "chasen_tine_22",
+      "triangles": 16,
+      "vertices": 10,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_matcha-tea-whisk-set"
+      ],
+      "bbox_min_m": [
+        0.0709,
+        0.0137,
+        0.0407
+      ],
+      "bbox_max_m": [
+        0.0785,
+        0.0278,
+        0.098
+      ]
+    },
+    {
+      "name": "chasen_tine_23",
+      "triangles": 16,
+      "vertices": 10,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_matcha-tea-whisk-set"
+      ],
+      "bbox_min_m": [
+        0.0754,
+        0.0125,
+        0.041
+      ],
+      "bbox_max_m": [
+        0.0807,
+        0.0269,
+        0.098
+      ]
+    },
+    {
+      "name": "chasen_tine_24",
+      "triangles": 16,
+      "vertices": 10,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_matcha-tea-whisk-set"
+      ],
+      "bbox_min_m": [
+        0.0807,
+        0.0123,
+        0.0416
+      ],
+      "bbox_max_m": [
+        0.0836,
+        0.0265,
+        0.098
+      ]
+    },
+    {
+      "name": "chasen_tine_25",
+      "triangles": 16,
+      "vertices": 10,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_matcha-tea-whisk-set"
+      ],
+      "bbox_min_m": [
+        0.0833,
+        0.0125,
+        0.0409
+      ],
+      "bbox_max_m": [
+        0.0884,
+        0.0269,
+        0.098
+      ]
+    },
+    {
+      "name": "chasen_tine_26",
+      "triangles": 16,
+      "vertices": 10,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_matcha-tea-whisk-set"
+      ],
+      "bbox_min_m": [
+        0.0855,
+        0.0137,
+        0.0407
+      ],
+      "bbox_max_m": [
+        0.0931,
+        0.0278,
+        0.098
+      ]
+    },
+    {
+      "name": "chasen_tine_27",
+      "triangles": 16,
+      "vertices": 10,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_matcha-tea-whisk-set"
+      ],
+      "bbox_min_m": [
+        0.0876,
+        0.0159,
+        0.0415
+      ],
+      "bbox_max_m": [
+        0.0976,
+        0.029,
+        0.098
+      ]
+    },
+    {
+      "name": "chasen_tine_28",
+      "triangles": 16,
+      "vertices": 10,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_matcha-tea-whisk-set"
+      ],
+      "bbox_min_m": [
+        0.0894,
+        0.0187,
+        0.0412
+      ],
+      "bbox_max_m": [
+        0.1011,
+        0.0306,
+        0.098
+      ]
+    },
+    {
+      "name": "chasen_tine_29",
+      "triangles": 16,
+      "vertices": 10,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_matcha-tea-whisk-set"
+      ],
+      "bbox_min_m": [
+        0.091,
+        0.0226,
+        0.0406
+      ],
+      "bbox_max_m": [
+        0.1042,
+        0.0324,
+        0.098
+      ]
+    },
+    {
+      "name": "chasen_tine_30",
+      "triangles": 16,
+      "vertices": 10,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_matcha-tea-whisk-set"
+      ],
+      "bbox_min_m": [
+        0.0922,
+        0.0269,
+        0.0413
+      ],
+      "bbox_max_m": [
+        0.1063,
+        0.0345,
+        0.098
+      ]
+    },
+    {
+      "name": "chasen_tine_31",
+      "triangles": 16,
+      "vertices": 10,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_matcha-tea-whisk-set"
+      ],
+      "bbox_min_m": [
+        0.0931,
+        0.0314,
+        0.0415
+      ],
+      "bbox_max_m": [
+        0.1075,
+        0.0367,
+        0.098
+      ]
+    },
+    {
+      "name": "chasen_culm",
+      "triangles": 216,
+      "vertices": 110,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_matcha-tea-whisk-set"
+      ],
+      "bbox_min_m": [
+        0.0665,
+        0.0225,
+        0.0898
+      ],
+      "bbox_max_m": [
+        0.0975,
+        0.0535,
+        0.141
+      ]
+    },
+    {
+      "name": "chashaku",
+      "triangles": 84,
+      "vertices": 44,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_matcha-tea-whisk-set"
+      ],
+      "bbox_min_m": [
+        -0.0526,
+        -0.0796,
+        0.0057
+      ],
+      "bbox_max_m": [
+        0.118,
+        -0.0684,
+        0.0181
+      ]
+    }
+  ],
+  "built_at_utc": "2026-12-25T00:45:26.866257+00:00",
+  "blender_version": "4.5.13 LTS",
+  "texture_resolution": 2048,
+  "has_lod1": true,
+  "lod1_triangles": 1718,
+  "collider_triangles": 72,
+  "collider_mode": "convex",
+  "has_glass": false,
+  "has_emission": false,
+  "files": {
+    "fbx": {
+      "name": "matcha-tea-whisk-set.fbx",
+      "bytes": 255948,
+      "sha256": "6aba942f17ae3119a27c3634dc7acbaea9cb2ddd214b3f4dce3f33cecfe0e1f2"
+    },
+    "glb": {
+      "name": "matcha-tea-whisk-set.glb",
+      "bytes": 7478988,
+      "sha256": "c927ee5e3cc4a6d09d13a2e7ea2e777800aa6e23d0745e32035d78dfaa17393b"
+    },
+    "collider": {
+      "name": "matcha-tea-whisk-set_collider.fbx",
+      "bytes": 13548,
+      "sha256": "ad1006ccd97ce8fbc8504ab07fc24b7e46d07921568cf9f18f78e75ad0ca2c80"
+    },
+    "lod1": {
+      "name": "matcha-tea-whisk-set_lod1.fbx",
+      "bytes": 230604,
+      "sha256": "7ac578a6772d0474c53c1373fe78a8da4d18035829bcff957e5f08b8793d181e"
+    }
+  },
+  "textures": {
+    "albedo": {
+      "name": "albedo.png",
+      "bytes": 1630397
+    },
+    "roughness": {
+      "name": "roughness.png",
+      "bytes": 694492
+    },
+    "metallic": {
+      "name": "metallic.png",
+      "bytes": 4145
+    },
+    "normal": {
+      "name": "normal.png",
+      "bytes": 1892315
+    },
+    "ao": {
+      "name": "ao.png",
+      "bytes": 1703636
+    },
+    "metallic_smoothness": {
+      "name": "metallic_smoothness.png",
+      "bytes": 965150
+    }
+  },
+  "reimport": {
+    "fbx": {
+      "ok": true,
+      "file": "matcha-tea-whisk-set.fbx",
+      "file_bytes": 255948,
+      "mesh_objects": 1,
+      "vertices": 1076,
+      "triangles": 1996,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_matcha-tea-whisk-set"
+      ],
+      "bbox_min_m": [
+        -0.155,
+        -0.105,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.155,
+        0.105,
+        0.141
+      ],
+      "dimensions_m": [
+        0.31,
+        0.21,
+        0.141
+      ]
+    },
+    "lod1": {
+      "ok": true,
+      "file": "matcha-tea-whisk-set_lod1.fbx",
+      "file_bytes": 230604,
+      "mesh_objects": 1,
+      "vertices": 937,
+      "triangles": 1718,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_matcha-tea-whisk-set"
+      ],
+      "bbox_min_m": [
+        -0.155,
+        -0.105,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.155,
+        0.105,
+        0.141
+      ],
+      "dimensions_m": [
+        0.31,
+        0.21,
+        0.141
+      ]
+    },
+    "glb": {
+      "ok": true,
+      "file": "matcha-tea-whisk-set.glb",
+      "file_bytes": 7478988,
+      "mesh_objects": 1,
+      "vertices": 2175,
+      "triangles": 1996,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_matcha-tea-whisk-set"
+      ],
+      "bbox_min_m": [
+        -0.155,
+        -0.105,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.155,
+        0.105,
+        0.141
+      ],
+      "dimensions_m": [
+        0.31,
+        0.21,
+        0.141
+      ]
+    }
+  }
+}

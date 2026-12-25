@@ -1,7 +1,7 @@
 {
-  "generated_at_utc": "2026-12-24T20:40:30.250675+00:00",
+  "generated_at_utc": "2026-12-25T01:00:10.038290+00:00",
   "license": "CC0-1.0",
-  "total_props": 63,
+  "total_props": 66,
   "categories": [
     {
       "id": "furniture",
@@ -9,8 +9,8 @@
       "name_en": "Furniture",
       "order": 1,
       "count": 8,
-      "pack_zip_file": "https://github.com/nayuengin/cc0-props/releases/download/v1.0.0/cc0-props-furniture.zip",
-      "pack_zip_bytes": 231122750
+      "pack_zip_file": "https://github.com/nayuengin/cc0-props/releases/download/v1.1.0/cc0-props-furniture.zip",
+      "pack_zip_bytes": 231122672
     },
     {
       "id": "lighting",
@@ -18,8 +18,8 @@
       "name_en": "Lighting",
       "order": 2,
       "count": 8,
-      "pack_zip_file": "https://github.com/nayuengin/cc0-props/releases/download/v1.0.0/cc0-props-lighting.zip",
-      "pack_zip_bytes": 154432883
+      "pack_zip_file": "https://github.com/nayuengin/cc0-props/releases/download/v1.1.0/cc0-props-lighting.zip",
+      "pack_zip_bytes": 154432811
     },
     {
       "id": "kitchen",
@@ -27,17 +27,17 @@
       "name_en": "Kitchen & Tableware",
       "order": 3,
       "count": 8,
-      "pack_zip_file": "https://github.com/nayuengin/cc0-props/releases/download/v1.0.0/cc0-props-kitchen.zip",
-      "pack_zip_bytes": 116966354
+      "pack_zip_file": "https://github.com/nayuengin/cc0-props/releases/download/v1.1.0/cc0-props-kitchen.zip",
+      "pack_zip_bytes": 116966278
     },
     {
       "id": "food",
       "name_ja": "食品",
       "name_en": "Food & Drink",
       "order": 4,
-      "count": 1,
-      "pack_zip_file": "https://github.com/nayuengin/cc0-props/releases/download/v1.0.0/cc0-props-food.zip",
-      "pack_zip_bytes": 12440350
+      "count": 2,
+      "pack_zip_file": "https://github.com/nayuengin/cc0-props/releases/download/v1.1.0/cc0-props-food.zip",
+      "pack_zip_bytes": 27172096
     },
     {
       "id": "books-stationery",
@@ -45,8 +45,8 @@
       "name_en": "Books & Stationery",
       "order": 5,
       "count": 5,
-      "pack_zip_file": "https://github.com/nayuengin/cc0-props/releases/download/v1.0.0/cc0-props-books-stationery.zip",
-      "pack_zip_bytes": 123550843
+      "pack_zip_file": "https://github.com/nayuengin/cc0-props/releases/download/v1.1.0/cc0-props-books-stationery.zip",
+      "pack_zip_bytes": 123550799
     },
     {
       "id": "plants",
@@ -54,8 +54,8 @@
       "name_en": "Plants & Greenery",
       "order": 6,
       "count": 3,
-      "pack_zip_file": "https://github.com/nayuengin/cc0-props/releases/download/v1.0.0/cc0-props-plants.zip",
-      "pack_zip_bytes": 60201472
+      "pack_zip_file": "https://github.com/nayuengin/cc0-props/releases/download/v1.1.0/cc0-props-plants.zip",
+      "pack_zip_bytes": 60201440
     },
     {
       "id": "tools",
@@ -63,8 +63,8 @@
       "name_en": "Tools & Workshop",
       "order": 7,
       "count": 6,
-      "pack_zip_file": "https://github.com/nayuengin/cc0-props/releases/download/v1.0.0/cc0-props-tools.zip",
-      "pack_zip_bytes": 73431814
+      "pack_zip_file": "https://github.com/nayuengin/cc0-props/releases/download/v1.1.0/cc0-props-tools.zip",
+      "pack_zip_bytes": 73431752
     },
     {
       "id": "electronics",
@@ -72,8 +72,8 @@
       "name_en": "Electronics & Appliances",
       "order": 8,
       "count": 7,
-      "pack_zip_file": "https://github.com/nayuengin/cc0-props/releases/download/v1.0.0/cc0-props-electronics.zip",
-      "pack_zip_bytes": 95282679
+      "pack_zip_file": "https://github.com/nayuengin/cc0-props/releases/download/v1.1.0/cc0-props-electronics.zip",
+      "pack_zip_bytes": 95282609
     },
     {
       "id": "vehicle-props",
@@ -81,8 +81,8 @@
       "name_en": "Vehicle & Street Props",
       "order": 9,
       "count": 5,
-      "pack_zip_file": "https://github.com/nayuengin/cc0-props/releases/download/v1.0.0/cc0-props-vehicle-props.zip",
-      "pack_zip_bytes": 46687128
+      "pack_zip_file": "https://github.com/nayuengin/cc0-props/releases/download/v1.1.0/cc0-props-vehicle-props.zip",
+      "pack_zip_bytes": 46687080
     },
     {
       "id": "fantasy",
@@ -90,17 +90,17 @@
       "name_en": "Fantasy & RPG",
       "order": 10,
       "count": 4,
-      "pack_zip_file": "https://github.com/nayuengin/cc0-props/releases/download/v1.0.0/cc0-props-fantasy.zip",
-      "pack_zip_bytes": 87412316
+      "pack_zip_file": "https://github.com/nayuengin/cc0-props/releases/download/v1.1.0/cc0-props-fantasy.zip",
+      "pack_zip_bytes": 87412275
     },
     {
       "id": "japanese",
       "name_ja": "和風",
       "name_en": "Japanese & Traditional",
       "order": 11,
-      "count": 4,
-      "pack_zip_file": "https://github.com/nayuengin/cc0-props/releases/download/v1.0.0/cc0-props-japanese.zip",
-      "pack_zip_bytes": 123117864
+      "count": 6,
+      "pack_zip_file": "https://github.com/nayuengin/cc0-props/releases/download/v1.1.0/cc0-props-japanese.zip",
+      "pack_zip_bytes": 151114016
     },
     {
       "id": "seasonal",
@@ -108,8 +108,8 @@
       "name_en": "Seasonal & Holiday",
       "order": 12,
       "count": 4,
-      "pack_zip_file": "https://github.com/nayuengin/cc0-props/releases/download/v1.0.0/cc0-props-seasonal.zip",
-      "pack_zip_bytes": 59137368
+      "pack_zip_file": "https://github.com/nayuengin/cc0-props/releases/download/v1.1.0/cc0-props-seasonal.zip",
+      "pack_zip_bytes": 59137327
     }
   ],
   "props": [
@@ -215,8 +215,8 @@
         "verified_date": "2026-12-25",
         "script": "scripts/props/tools/adjustable-wrench.py"
       },
-      "bundle_zip_bytes": 9997325,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.0.0/adjustable-wrench.zip"
+      "bundle_zip_bytes": 9997316,
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.1.0/adjustable-wrench.zip"
     },
     {
       "id": "alloy-wheel-tire",
@@ -319,8 +319,115 @@
         "verified_date": "2026-12-25",
         "script": "scripts/props/vehicle-props/alloy-wheel-tire.py"
       },
-      "bundle_zip_bytes": 6744910,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.0.0/alloy-wheel-tire.zip"
+      "bundle_zip_bytes": 6744901,
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.1.0/alloy-wheel-tire.zip"
+    },
+    {
+      "id": "andon-floor-lantern",
+      "name_ja": "檜組子の和紙行灯（あんどん）",
+      "name_en": "Hinoki & Washi Andon Floor Lantern",
+      "category": "japanese",
+      "budget_tier": "medium",
+      "tags": [
+        "行灯",
+        "あんどん",
+        "和紙",
+        "檜",
+        "組子",
+        "照明",
+        "和室",
+        "andon",
+        "lantern",
+        "washi",
+        "hinoki",
+        "kumiko",
+        "lighting",
+        "japanese"
+      ],
+      "description_ja": "留め継ぎの台座に檜の柱四本をほぞ差しし、桟と組子で和紙を支えた角行灯です。上段には襷（たすき）の組子を入れ、裏張りの和紙越しに芯のあかりが暖かくにじみます。籐を巻いた曲げ木の提げ手は、上桟に差し込んで角栓で留めています。",
+      "description_en": "A square floor lantern in pale hinoki: four stiles tenoned into a mitred, spline-keyed plinth, kumiko bars with a crossed tasuki band, and washi pasted behind them so the lamp core glows through. The steam-bent handle is wrapped in rattan, socketed into the top rails and pinned with square pegs.",
+      "license": "CC0-1.0",
+      "triangles": 4646,
+      "lod1_triangles": 3206,
+      "collider_triangles": 72,
+      "dimensions_m": [
+        0.3008,
+        0.3008,
+        0.71195
+      ],
+      "texture_resolution": 1024,
+      "pbr_maps": [
+        "albedo",
+        "ao",
+        "emission",
+        "metallic",
+        "metallic_smoothness",
+        "normal",
+        "roughness"
+      ],
+      "has_lod1": true,
+      "has_glass": false,
+      "has_emission": true,
+      "unity_verified": true,
+      "formats": [
+        "collider",
+        "fbx",
+        "glb",
+        "lod1",
+        "unitypackage"
+      ],
+      "files": {
+        "fbx": {
+          "file": "andon-floor-lantern.fbx",
+          "bytes": 389340
+        },
+        "lod1": {
+          "file": "andon-floor-lantern_lod1.fbx",
+          "bytes": 346076
+        },
+        "collider": {
+          "file": "andon-floor-lantern_collider.fbx",
+          "bytes": 13340
+        },
+        "glb": {
+          "file": "andon-floor-lantern.glb",
+          "bytes": 2146564
+        },
+        "unitypackage": {
+          "file": "andon-floor-lantern.unitypackage",
+          "bytes": 2217517
+        }
+      },
+      "previews": [
+        "hero",
+        "front",
+        "back",
+        "side",
+        "top",
+        "closeup"
+      ],
+      "review": {
+        "verdict": "PASS",
+        "rounds": 1,
+        "reviewer_model": "claude-opus-5-6 (effort:max, independent)",
+        "reviewed_at": "2026-12-25T00:00:00Z",
+        "severity_counts": {
+          "S0": 0,
+          "S1": 0,
+          "S2": 0,
+          "S3": 6
+        },
+        "blind_identification": "A Japanese andon floor lantern: a square pale-wood frame with paper panels behind a thin lattice, a band of crossed bars at the top, an open top with warm light inside, a bent-wood carrying handle with a wrapped grip, and a low footed plinth. Its use is clear at first sight: a portable, internally lit lamp that stands on the floor of a Japanese-style room. The assignment text already contained the prop id, so this was not a fully blind test; the identification rests only on what the image shows.",
+        "summary": "The evidence shows a recognisable, grounded andon lantern with seated and pegged joints, no inverted faces in the normals view, and matching FBX, LOD1 and GLB re-imports; no S0, S1 or S2 defect was found. Six optional S3 items remain, mainly soft wood and washi detail, an under-defined rattan wrap and an overexposed lamp core."
+      },
+      "provenance": {
+        "origin": "Original procedural geometry & Cycles-baked procedural PBR textures",
+        "license": "CC0-1.0",
+        "verified_date": "2026-12-25",
+        "script": "scripts/props/japanese/andon-floor-lantern.py"
+      },
+      "bundle_zip_bytes": 6601563,
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.1.0/andon-floor-lantern.zip"
     },
     {
       "id": "beach-parasol-striped",
@@ -427,8 +534,8 @@
         "verified_date": "2026-12-25",
         "script": "scripts/props/seasonal/beach-parasol-striped.py"
       },
-      "bundle_zip_bytes": 15777969,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.0.0/beach-parasol-striped.zip"
+      "bundle_zip_bytes": 15777959,
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.1.0/beach-parasol-striped.zip"
     },
     {
       "id": "bicycle-wheel-rack",
@@ -531,8 +638,8 @@
         "verified_date": "2026-12-25",
         "script": "scripts/props/vehicle-props/bicycle-wheel-rack.py"
       },
-      "bundle_zip_bytes": 1912983,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.0.0/bicycle-wheel-rack.zip"
+      "bundle_zip_bytes": 1912974,
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.1.0/bicycle-wheel-rack.zip"
     },
     {
       "id": "brass-bankers-lamp",
@@ -640,8 +747,8 @@
         "verified_date": "2026-12-25",
         "script": "scripts/props/lighting/brass-bankers-lamp.py"
       },
-      "bundle_zip_bytes": 8378386,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.0.0/brass-bankers-lamp.zip"
+      "bundle_zip_bytes": 8378378,
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.1.0/brass-bankers-lamp.zip"
     },
     {
       "id": "camping-led-lantern",
@@ -747,8 +854,8 @@
         "verified_date": "2026-12-25",
         "script": "scripts/props/lighting/camping-led-lantern.py"
       },
-      "bundle_zip_bytes": 7610493,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.0.0/camping-led-lantern.zip"
+      "bundle_zip_bytes": 7610483,
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.1.0/camping-led-lantern.zip"
     },
     {
       "id": "cast-iron-skillet",
@@ -851,8 +958,8 @@
         "verified_date": "2026-12-25",
         "script": "scripts/props/kitchen/cast-iron-skillet.py"
       },
-      "bundle_zip_bytes": 2535473,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.0.0/cast-iron-skillet.zip"
+      "bundle_zip_bytes": 2535464,
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.1.0/cast-iron-skillet.zip"
     },
     {
       "id": "cast-iron-skillet-enameled",
@@ -958,8 +1065,8 @@
         "verified_date": "2026-12-25",
         "script": "scripts/props/kitchen/cast-iron-skillet-enameled.py"
       },
-      "bundle_zip_bytes": 13504131,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.0.0/cast-iron-skillet-enameled.zip"
+      "bundle_zip_bytes": 13504121,
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.1.0/cast-iron-skillet-enameled.zip"
     },
     {
       "id": "ceramic-mug-speckled",
@@ -1057,10 +1164,10 @@
           "S0": 0,
           "S1": 0,
           "S2": 0,
-          "S3": 4
+          "S3": 5
         },
-        "blind_identification": "クリーム色の釉薬に茶色い鉄粉の斑点と細かい貫入が入った、陶器のマグカップ。無釉の茶色い高台とループ状の取っ手があり、コーヒーやお茶を飲む器だと迷わず分かった。この判断はmeta.jsonを読む前に行った。ただし、依頼文に品名と前回の指摘が書かれていたため、完全なブラインド判定ではない。",
-        "summary": "前回のS2 3件（取っ手の輪郭、腰の輪郭、釉薬の解像度）はすべて解消し、構造、接合、断面、法線、書き出しにも新しい欠陥は見つからなかった。S0〜S2は0件で、残る4件は任意改善のS3だけなので、PASSとする。"
+        "blind_identification": "貫入と鉄粉の斑点が入った、クリーム色の釉薬のマグカップ。無釉の茶色い高台とループ状の取っ手があり、コーヒーやお茶を飲む器だと画像だけで迷わず分かった。この判断はmeta.jsonを読む前に行った。ただし、依頼文に小道具のidと前回のレビューが含まれていたため、厳密なブラインドではない。",
+        "summary": "R1でS2とした取っ手の輪郭、腰の輪郭、釉薬テクスチャの3件は、R1の画像と見比べて、すべて解消を確認した。S0〜S2は0件で、残るのは拡大して初めて分かる輪郭の折れなどS3の5件だけなので、PASSとする。"
       },
       "provenance": {
         "origin": "Original procedural geometry & Cycles-baked procedural PBR textures",
@@ -1068,8 +1175,8 @@
         "verified_date": "2026-12-25",
         "script": "scripts/props/kitchen/ceramic-mug-speckled.py"
       },
-      "bundle_zip_bytes": 6560097,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.0.0/ceramic-mug-speckled.zip"
+      "bundle_zip_bytes": 6560088,
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.1.0/ceramic-mug-speckled.zip"
     },
     {
       "id": "chabudai-low-table",
@@ -1173,8 +1280,112 @@
         "verified_date": "2026-12-25",
         "script": "scripts/props/japanese/chabudai-low-table.py"
       },
-      "bundle_zip_bytes": 31736000,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.0.0/chabudai-low-table.zip"
+      "bundle_zip_bytes": 31735992,
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.1.0/chabudai-low-table.zip"
+    },
+    {
+      "id": "cheese-wheel-board",
+      "name_ja": "熟成チーズホイール＆ボード",
+      "name_en": "Aged Cheese Wheel & Knife Board",
+      "category": "food",
+      "budget_tier": "small",
+      "tags": [
+        "チーズ",
+        "チーズホイール",
+        "チーズナイフ",
+        "カッティングボード",
+        "ウォールナット",
+        "食べ物",
+        "cheese",
+        "cheese wheel",
+        "cheese knife",
+        "serving board",
+        "walnut",
+        "food"
+      ],
+      "description_ja": "金色のワックスで覆った熟成チーズのホイールから、ひと切れを切り出して添えたセットです。切り口にはワックスの厚みと、気孔のあるクリーム色の生地が見えます。先が二股に分かれた穴あきのステンレスナイフは、中子を口金と木の柄に差し込んだ構造で、面取りしたウォールナットのボードに載っています。",
+      "description_en": "A golden waxed wheel of aged cheese with one wedge cut free and set beside it. The cut faces show the thickness of the wax and a creamy paste with recessed eyes. A pierced, fork-tipped stainless knife, its tang seated through a ferrule into the wooden handle, rests on a bevelled walnut board.",
+      "license": "CC0-1.0",
+      "triangles": 1996,
+      "lod1_triangles": 1596,
+      "collider_triangles": 72,
+      "dimensions_m": [
+        0.36,
+        0.25,
+        0.0744
+      ],
+      "texture_resolution": 2048,
+      "pbr_maps": [
+        "albedo",
+        "ao",
+        "metallic",
+        "metallic_smoothness",
+        "normal",
+        "roughness"
+      ],
+      "has_lod1": true,
+      "has_glass": false,
+      "has_emission": false,
+      "unity_verified": true,
+      "formats": [
+        "collider",
+        "fbx",
+        "glb",
+        "lod1",
+        "unitypackage"
+      ],
+      "files": {
+        "fbx": {
+          "file": "cheese-wheel-board.fbx",
+          "bytes": 221820
+        },
+        "lod1": {
+          "file": "cheese-wheel-board_lod1.fbx",
+          "bytes": 194444
+        },
+        "collider": {
+          "file": "cheese-wheel-board_collider.fbx",
+          "bytes": 13436
+        },
+        "glb": {
+          "file": "cheese-wheel-board.glb",
+          "bytes": 5050676
+        },
+        "unitypackage": {
+          "file": "cheese-wheel-board.unitypackage",
+          "bytes": 4549638
+        }
+      },
+      "previews": [
+        "hero",
+        "front",
+        "back",
+        "side",
+        "top",
+        "closeup"
+      ],
+      "review": {
+        "verdict": "PASS",
+        "rounds": 2,
+        "reviewer_model": "claude-opus-5-6 (effort:max, independent)",
+        "reviewed_at": "2026-12-25T00:00:00Z",
+        "severity_counts": {
+          "S0": 0,
+          "S1": 0,
+          "S2": 0,
+          "S3": 5
+        },
+        "blind_identification": "From 01_hero_blind.png alone: a yellow-waxed semi-hard cheese wheel (Gouda or Edam style) with a wedge cut out and set beside it, on a dark walnut serving board with rounded corners. A fork-tipped cheese knife with three holes in the blade, a steel ferrule and a pale wooden handle lies in front. Purpose: cutting and serving cheese. Recognition was immediate, but the task text had already given the prop name and the round 1 findings, so this round was not a fully blind test.",
+        "summary": "PASS with no S0, S1 or S2 findings: both round 1 S2 failures are fixed, because the wax shoulder and eye rims now read as smooth and the walnut board reads as flat, planed wood with fine pores. The blade mottling and mismatched eyes are also fixed, the knife joinery, seating, normals, stability and FBX/LOD1/GLB parity all hold, and the five S3 items are optional polish."
+      },
+      "provenance": {
+        "origin": "Original procedural geometry & Cycles-baked procedural PBR textures",
+        "license": "CC0-1.0",
+        "verified_date": "2026-12-25",
+        "script": "scripts/props/food/cheese-wheel-board.py"
+      },
+      "bundle_zip_bytes": 14734342,
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.1.0/cheese-wheel-board.zip"
     },
     {
       "id": "christmas-gift-boxes",
@@ -1277,8 +1488,8 @@
         "verified_date": "2026-12-25",
         "script": "scripts/props/seasonal/christmas-gift-boxes.py"
       },
-      "bundle_zip_bytes": 11167554,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.0.0/christmas-gift-boxes.zip"
+      "bundle_zip_bytes": 11167544,
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.1.0/christmas-gift-boxes.zip"
     },
     {
       "id": "claw-hammer-hickory",
@@ -1381,8 +1592,8 @@
         "verified_date": "2026-12-25",
         "script": "scripts/props/tools/claw-hammer-hickory.py"
       },
-      "bundle_zip_bytes": 5540982,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.0.0/claw-hammer-hickory.zip"
+      "bundle_zip_bytes": 5540971,
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.1.0/claw-hammer-hickory.zip"
     },
     {
       "id": "clipboard-notes",
@@ -1483,8 +1694,8 @@
         "verified_date": "2026-12-25",
         "script": "scripts/props/books-stationery/clipboard-notes.py"
       },
-      "bundle_zip_bytes": 20557244,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.0.0/clipboard-notes.zip"
+      "bundle_zip_bytes": 20557235,
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.1.0/clipboard-notes.zip"
     },
     {
       "id": "crystal-pedestal-brazier",
@@ -1597,8 +1808,8 @@
         "verified_date": "2026-12-25",
         "script": "scripts/props/fantasy/crystal-pedestal-brazier.py"
       },
-      "bundle_zip_bytes": 13347180,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.0.0/crystal-pedestal-brazier.zip"
+      "bundle_zip_bytes": 13347170,
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.1.0/crystal-pedestal-brazier.zip"
     },
     {
       "id": "desk-fan-retro",
@@ -1699,8 +1910,8 @@
         "verified_date": "2026-12-25",
         "script": "scripts/props/electronics/desk-fan-retro.py"
       },
-      "bundle_zip_bytes": 16575903,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.0.0/desk-fan-retro.zip"
+      "bundle_zip_bytes": 16575893,
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.1.0/desk-fan-retro.zip"
     },
     {
       "id": "dried-reed-ceramic-vase",
@@ -1803,8 +2014,8 @@
         "verified_date": "2026-12-25",
         "script": "scripts/props/plants/dried-reed-ceramic-vase.py"
       },
-      "bundle_zip_bytes": 18152359,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.0.0/dried-reed-ceramic-vase.zip"
+      "bundle_zip_bytes": 18152348,
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.1.0/dried-reed-ceramic-vase.zip"
     },
     {
       "id": "espresso-machine-compact",
@@ -1906,8 +2117,8 @@
         "verified_date": "2026-12-25",
         "script": "scripts/props/electronics/espresso-machine-compact.py"
       },
-      "bundle_zip_bytes": 20261166,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.0.0/espresso-machine-compact.zip"
+      "bundle_zip_bytes": 20261155,
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.1.0/espresso-machine-compact.zip"
     },
     {
       "id": "espresso-machine-compact-cream",
@@ -2014,8 +2225,8 @@
         "verified_date": "2026-12-25",
         "script": "scripts/props/electronics/espresso-machine-compact-cream.py"
       },
-      "bundle_zip_bytes": 16777923,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.0.0/espresso-machine-compact-cream.zip"
+      "bundle_zip_bytes": 16777914,
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.1.0/espresso-machine-compact-cream.zip"
     },
     {
       "id": "hardcover-book-stack",
@@ -2120,8 +2331,8 @@
         "verified_date": "2026-12-25",
         "script": "scripts/props/books-stationery/hardcover-book-stack.py"
       },
-      "bundle_zip_bytes": 27946054,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.0.0/hardcover-book-stack.zip"
+      "bundle_zip_bytes": 27946045,
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.1.0/hardcover-book-stack.zip"
     },
     {
       "id": "industrial-bookshelf",
@@ -2232,8 +2443,8 @@
         "verified_date": "2026-12-25",
         "script": "scripts/props/furniture/industrial-bookshelf.py"
       },
-      "bundle_zip_bytes": 27486834,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.0.0/industrial-bookshelf.zip"
+      "bundle_zip_bytes": 27486824,
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.1.0/industrial-bookshelf.zip"
     },
     {
       "id": "industrial-pendant-light",
@@ -2339,8 +2550,8 @@
         "verified_date": "2026-12-25",
         "script": "scripts/props/lighting/industrial-pendant-light.py"
       },
-      "bundle_zip_bytes": 22423133,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.0.0/industrial-pendant-light.zip"
+      "bundle_zip_bytes": 22423124,
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.1.0/industrial-pendant-light.zip"
     },
     {
       "id": "industrial-pendant-light-copper",
@@ -2448,8 +2659,8 @@
         "verified_date": "2026-12-25",
         "script": "scripts/props/lighting/industrial-pendant-light-copper.py"
       },
-      "bundle_zip_bytes": 16302644,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.0.0/industrial-pendant-light-copper.zip"
+      "bundle_zip_bytes": 16302634,
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.1.0/industrial-pendant-light-copper.zip"
     },
     {
       "id": "iron-bound-treasure-chest",
@@ -2556,8 +2767,8 @@
         "verified_date": "2026-12-25",
         "script": "scripts/props/fantasy/iron-bound-treasure-chest.py"
       },
-      "bundle_zip_bytes": 30097569,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.0.0/iron-bound-treasure-chest.zip"
+      "bundle_zip_bytes": 30097559,
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.1.0/iron-bound-treasure-chest.zip"
     },
     {
       "id": "jack-o-lantern-carved",
@@ -2663,8 +2874,8 @@
         "verified_date": "2026-12-25",
         "script": "scripts/props/seasonal/jack-o-lantern-carved.py"
       },
-      "bundle_zip_bytes": 23746572,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.0.0/jack-o-lantern-carved.zip"
+      "bundle_zip_bytes": 23746561,
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.1.0/jack-o-lantern-carved.zip"
     },
     {
       "id": "japanese-wind-chime-furin",
@@ -2770,8 +2981,8 @@
         "verified_date": "2026-12-25",
         "script": "scripts/props/seasonal/japanese-wind-chime-furin.py"
       },
-      "bundle_zip_bytes": 8452236,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.0.0/japanese-wind-chime-furin.zip"
+      "bundle_zip_bytes": 8452226,
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.1.0/japanese-wind-chime-furin.zip"
     },
     {
       "id": "jerrycan-steel-olive",
@@ -2872,8 +3083,8 @@
         "verified_date": "2026-12-25",
         "script": "scripts/props/vehicle-props/jerrycan-steel-olive.py"
       },
-      "bundle_zip_bytes": 7106489,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.0.0/jerrycan-steel-olive.zip"
+      "bundle_zip_bytes": 7106479,
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.1.0/jerrycan-steel-olive.zip"
     },
     {
       "id": "jerrycan-steel-red",
@@ -2974,8 +3185,8 @@
         "verified_date": "2026-12-25",
         "script": "scripts/props/vehicle-props/jerrycan-steel-red.py"
       },
-      "bundle_zip_bytes": 15433213,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.0.0/jerrycan-steel-red.zip"
+      "bundle_zip_bytes": 15433203,
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.1.0/jerrycan-steel-red.zip"
     },
     {
       "id": "lounge-armchair-linen",
@@ -3082,8 +3293,114 @@
         "verified_date": "2026-12-25",
         "script": "scripts/props/furniture/lounge-armchair-linen.py"
       },
-      "bundle_zip_bytes": 26011230,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.0.0/lounge-armchair-linen.zip"
+      "bundle_zip_bytes": 26011220,
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.1.0/lounge-armchair-linen.zip"
+    },
+    {
+      "id": "matcha-tea-whisk-set",
+      "name_ja": "黒楽茶碗と茶筅の茶道セット",
+      "name_en": "Matcha Chawan & Bamboo Whisk Set",
+      "category": "japanese",
+      "budget_tier": "small",
+      "tags": [
+        "抹茶",
+        "茶碗",
+        "茶筅",
+        "茶杓",
+        "茶道",
+        "楽焼",
+        "お盆",
+        "matcha",
+        "chawan",
+        "chasen",
+        "chashaku",
+        "tea-ceremony",
+        "raku",
+        "japanese"
+      ],
+      "description_ja": "五つのゆるやかな山をもつ黒楽茶碗に、泡立てた薄茶をたたえた茶道具のひと揃いです。茶筅は穂を下にして青磁のくせ直しにかぶせ、煤竹の茶杓を手前に添えました。隅切りの黒塗り盆は、縁だけを朱で仕上げています。",
+      "description_en": "A thin-tea setting: a hand-built black raku bowl with a softly undulating lip, unglazed foot ring and whisked usucha, a bamboo chasen resting tines-down on its celadon kusenaoshi, and a smoked-bamboo chashaku, all on a corner-cut black lacquer tray with a vermilion rim.",
+      "license": "CC0-1.0",
+      "triangles": 1996,
+      "lod1_triangles": 1718,
+      "collider_triangles": 72,
+      "dimensions_m": [
+        0.31,
+        0.21,
+        0.141
+      ],
+      "texture_resolution": 2048,
+      "pbr_maps": [
+        "albedo",
+        "ao",
+        "metallic",
+        "metallic_smoothness",
+        "normal",
+        "roughness"
+      ],
+      "has_lod1": true,
+      "has_glass": false,
+      "has_emission": false,
+      "unity_verified": true,
+      "formats": [
+        "collider",
+        "fbx",
+        "glb",
+        "lod1",
+        "unitypackage"
+      ],
+      "files": {
+        "fbx": {
+          "file": "matcha-tea-whisk-set.fbx",
+          "bytes": 255948
+        },
+        "lod1": {
+          "file": "matcha-tea-whisk-set_lod1.fbx",
+          "bytes": 230604
+        },
+        "collider": {
+          "file": "matcha-tea-whisk-set_collider.fbx",
+          "bytes": 13548
+        },
+        "glb": {
+          "file": "matcha-tea-whisk-set.glb",
+          "bytes": 7478988
+        },
+        "unitypackage": {
+          "file": "matcha-tea-whisk-set.unitypackage",
+          "bytes": 6647066
+        }
+      },
+      "previews": [
+        "hero",
+        "front",
+        "back",
+        "side",
+        "top",
+        "closeup"
+      ],
+      "review": {
+        "verdict": "PASS",
+        "rounds": 2,
+        "reviewer_model": "claude-opus-5-6 (effort:max, independent)",
+        "reviewed_at": "2026-12-25T00:00:00Z",
+        "severity_counts": {
+          "S0": 0,
+          "S1": 0,
+          "S2": 0,
+          "S3": 7
+        },
+        "blind_identification": "A Japanese matcha set: a dark raku-style tea bowl holding green tea, a bamboo whisk (chasen) with separate tines standing tines-down on a celadon stand, and a bamboo scoop (chashaku), all on a corner-cut black lacquer tray with a vermilion rim. The hero image was opened before meta.json. The review request already named the prop, so this confirms that the picture is readable at first look rather than proving an unaided guess.",
+        "summary": "PASS: all three S2 defects from round 1 are fixed, with 32 separate tines and real gaps on the whisk, an open bamboo tube with a bore of about 35 mm for the culm, and a bowl lip and tea line that read as smooth curves in close-up. No S0, S1 or S2 defect was found in the rest of the set or its exports, and the seven S3 items are optional polish."
+      },
+      "provenance": {
+        "origin": "Original procedural geometry & Cycles-baked procedural PBR textures",
+        "license": "CC0-1.0",
+        "verified_date": "2026-12-25",
+        "script": "scripts/props/japanese/matcha-tea-whisk-set.py"
+      },
+      "bundle_zip_bytes": 21399605,
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.1.0/matcha-tea-whisk-set.zip"
     },
     {
       "id": "mechanical-keyboard-65",
@@ -3192,8 +3509,8 @@
         "verified_date": "2026-12-25",
         "script": "scripts/props/electronics/mechanical-keyboard-65.py"
       },
-      "bundle_zip_bytes": 17149660,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.0.0/mechanical-keyboard-65.zip"
+      "bundle_zip_bytes": 17149650,
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.1.0/mechanical-keyboard-65.zip"
     },
     {
       "id": "mechanical-keyboard-65-retro",
@@ -3304,8 +3621,8 @@
         "verified_date": "2026-12-25",
         "script": "scripts/props/electronics/mechanical-keyboard-65-retro.py"
       },
-      "bundle_zip_bytes": 15199778,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.0.0/mechanical-keyboard-65-retro.zip"
+      "bundle_zip_bytes": 15199769,
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.1.0/mechanical-keyboard-65-retro.zip"
     },
     {
       "id": "medieval-wall-torch",
@@ -3414,8 +3731,8 @@
         "verified_date": "2026-12-25",
         "script": "scripts/props/fantasy/medieval-wall-torch.py"
       },
-      "bundle_zip_bytes": 25160111,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.0.0/medieval-wall-torch.zip"
+      "bundle_zip_bytes": 25160101,
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.1.0/medieval-wall-torch.zip"
     },
     {
       "id": "nordic-dining-table",
@@ -3525,8 +3842,8 @@
         "verified_date": "2026-12-25",
         "script": "scripts/props/furniture/nordic-dining-table.py"
       },
-      "bundle_zip_bytes": 32142776,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.0.0/nordic-dining-table.zip"
+      "bundle_zip_bytes": 32142767,
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.1.0/nordic-dining-table.zip"
     },
     {
       "id": "nordic-dining-table-walnut",
@@ -3638,8 +3955,8 @@
         "verified_date": "2026-12-25",
         "script": "scripts/props/furniture/nordic-dining-table-walnut.py"
       },
-      "bundle_zip_bytes": 31472064,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.0.0/nordic-dining-table-walnut.zip"
+      "bundle_zip_bytes": 31472056,
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.1.0/nordic-dining-table-walnut.zip"
     },
     {
       "id": "oak-cafe-chair",
@@ -3747,8 +4064,8 @@
         "verified_date": "2026-12-25",
         "script": "scripts/props/furniture/oak-cafe-chair.py"
       },
-      "bundle_zip_bytes": 28528256,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.0.0/oak-cafe-chair.zip"
+      "bundle_zip_bytes": 28528247,
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.1.0/oak-cafe-chair.zip"
     },
     {
       "id": "oak-cafe-chair-walnut",
@@ -3855,8 +4172,8 @@
         "verified_date": "2026-12-25",
         "script": "scripts/props/furniture/oak-cafe-chair-walnut.py"
       },
-      "bundle_zip_bytes": 25702520,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.0.0/oak-cafe-chair-walnut.zip"
+      "bundle_zip_bytes": 25702510,
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.1.0/oak-cafe-chair-walnut.zip"
     },
     {
       "id": "oak-cutting-board-knife",
@@ -3961,8 +4278,8 @@
         "verified_date": "2026-12-25",
         "script": "scripts/props/kitchen/oak-cutting-board-knife.py"
       },
-      "bundle_zip_bytes": 23528180,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.0.0/oak-cutting-board-knife.zip"
+      "bundle_zip_bytes": 23528171,
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.1.0/oak-cutting-board-knife.zip"
     },
     {
       "id": "oak-cutting-board-walnut",
@@ -4069,8 +4386,8 @@
         "verified_date": "2026-12-25",
         "script": "scripts/props/kitchen/oak-cutting-board-walnut.py"
       },
-      "bundle_zip_bytes": 14975435,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.0.0/oak-cutting-board-walnut.zip"
+      "bundle_zip_bytes": 14975425,
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.1.0/oak-cutting-board-walnut.zip"
     },
     {
       "id": "open-leather-journal",
@@ -4176,8 +4493,8 @@
         "verified_date": "2026-12-25",
         "script": "scripts/props/books-stationery/open-leather-journal.py"
       },
-      "bundle_zip_bytes": 38205431,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.0.0/open-leather-journal.zip"
+      "bundle_zip_bytes": 38205423,
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.1.0/open-leather-journal.zip"
     },
     {
       "id": "paper-chochin-lantern",
@@ -4284,8 +4601,8 @@
         "verified_date": "2026-12-25",
         "script": "scripts/props/japanese/paper-chochin-lantern.py"
       },
-      "bundle_zip_bytes": 29900113,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.0.0/paper-chochin-lantern.zip"
+      "bundle_zip_bytes": 29900103,
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.1.0/paper-chochin-lantern.zip"
     },
     {
       "id": "paper-floor-lamp",
@@ -4398,8 +4715,8 @@
         "verified_date": "2026-12-25",
         "script": "scripts/props/lighting/paper-floor-lamp.py"
       },
-      "bundle_zip_bytes": 25676742,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.0.0/paper-floor-lamp.zip"
+      "bundle_zip_bytes": 25676734,
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.1.0/paper-floor-lamp.zip"
     },
     {
       "id": "paper-floor-lamp-walnut",
@@ -4513,8 +4830,8 @@
         "verified_date": "2026-12-25",
         "script": "scripts/props/lighting/paper-floor-lamp-walnut.py"
       },
-      "bundle_zip_bytes": 34586570,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.0.0/paper-floor-lamp-walnut.zip"
+      "bundle_zip_bytes": 34586562,
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.1.0/paper-floor-lamp-walnut.zip"
     },
     {
       "id": "porcelain-teapot",
@@ -4621,8 +4938,8 @@
         "verified_date": "2026-12-25",
         "script": "scripts/props/kitchen/porcelain-teapot.py"
       },
-      "bundle_zip_bytes": 10813055,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.0.0/porcelain-teapot.zip"
+      "bundle_zip_bytes": 10813045,
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.1.0/porcelain-teapot.zip"
     },
     {
       "id": "pour-over-kettle",
@@ -4725,8 +5042,8 @@
         "verified_date": "2026-12-25",
         "script": "scripts/props/kitchen/pour-over-kettle.py"
       },
-      "bundle_zip_bytes": 23163357,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.0.0/pour-over-kettle.zip"
+      "bundle_zip_bytes": 23163347,
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.1.0/pour-over-kettle.zip"
     },
     {
       "id": "pour-over-kettle-copper",
@@ -4833,8 +5150,8 @@
         "verified_date": "2026-12-25",
         "script": "scripts/props/kitchen/pour-over-kettle-copper.py"
       },
-      "bundle_zip_bytes": 21903938,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.0.0/pour-over-kettle-copper.zip"
+      "bundle_zip_bytes": 21903929,
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.1.0/pour-over-kettle-copper.zip"
     },
     {
       "id": "retro-crt-monitor",
@@ -4942,8 +5259,8 @@
         "verified_date": "2026-12-25",
         "script": "scripts/props/electronics/retro-crt-monitor.py"
       },
-      "bundle_zip_bytes": 4104993,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.0.0/retro-crt-monitor.zip"
+      "bundle_zip_bytes": 4104981,
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.1.0/retro-crt-monitor.zip"
     },
     {
       "id": "spellbook-lectern",
@@ -5050,8 +5367,8 @@
         "verified_date": "2026-12-25",
         "script": "scripts/props/fantasy/spellbook-lectern.py"
       },
-      "bundle_zip_bytes": 18814535,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.0.0/spellbook-lectern.zip"
+      "bundle_zip_bytes": 18814524,
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.1.0/spellbook-lectern.zip"
     },
     {
       "id": "steel-toolbox-olive",
@@ -5161,8 +5478,8 @@
         "verified_date": "2026-12-25",
         "script": "scripts/props/tools/steel-toolbox-olive.py"
       },
-      "bundle_zip_bytes": 20107724,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.0.0/steel-toolbox-olive.zip"
+      "bundle_zip_bytes": 20107714,
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.1.0/steel-toolbox-olive.zip"
     },
     {
       "id": "steel-toolbox-red",
@@ -5268,8 +5585,8 @@
         "verified_date": "2026-12-25",
         "script": "scripts/props/tools/steel-toolbox-red.py"
       },
-      "bundle_zip_bytes": 7130790,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.0.0/steel-toolbox-red.zip"
+      "bundle_zip_bytes": 7130779,
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.1.0/steel-toolbox-red.zip"
     },
     {
       "id": "stone-toro-lantern",
@@ -5378,8 +5695,8 @@
         "verified_date": "2026-12-25",
         "script": "scripts/props/japanese/stone-toro-lantern.py"
       },
-      "bundle_zip_bytes": 39485047,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.0.0/stone-toro-lantern.zip"
+      "bundle_zip_bytes": 39485035,
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.1.0/stone-toro-lantern.zip"
     },
     {
       "id": "strawberry-shortcake-slice",
@@ -5484,8 +5801,8 @@
         "verified_date": "2026-12-25",
         "script": "scripts/props/food/strawberry-shortcake-slice.py"
       },
-      "bundle_zip_bytes": 12439967,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.0.0/strawberry-shortcake-slice.zip"
+      "bundle_zip_bytes": 12439958,
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.1.0/strawberry-shortcake-slice.zip"
     },
     {
       "id": "succulent-trio-tray",
@@ -5592,8 +5909,8 @@
         "verified_date": "2026-12-25",
         "script": "scripts/props/plants/succulent-trio-tray.py"
       },
-      "bundle_zip_bytes": 20026249,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.0.0/succulent-trio-tray.zip"
+      "bundle_zip_bytes": 20026238,
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.1.0/succulent-trio-tray.zip"
     },
     {
       "id": "tatami-zaisu-chair",
@@ -5697,8 +6014,8 @@
         "verified_date": "2026-12-25",
         "script": "scripts/props/japanese/tatami-zaisu-chair.py"
       },
-      "bundle_zip_bytes": 22003647,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.0.0/tatami-zaisu-chair.zip"
+      "bundle_zip_bytes": 22003638,
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.1.0/tatami-zaisu-chair.zip"
     },
     {
       "id": "traffic-cone-reflective",
@@ -5805,8 +6122,8 @@
         "verified_date": "2026-12-25",
         "script": "scripts/props/vehicle-props/traffic-cone-reflective.py"
       },
-      "bundle_zip_bytes": 15498476,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.0.0/traffic-cone-reflective.zip"
+      "bundle_zip_bytes": 15498466,
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.1.0/traffic-cone-reflective.zip"
     },
     {
       "id": "vintage-cassette-radio",
@@ -5917,8 +6234,8 @@
         "verified_date": "2026-12-25",
         "script": "scripts/props/electronics/vintage-cassette-radio.py"
       },
-      "bundle_zip_bytes": 5227303,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.0.0/vintage-cassette-radio.zip"
+      "bundle_zip_bytes": 5227294,
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.1.0/vintage-cassette-radio.zip"
     },
     {
       "id": "vintage-globe-brass",
@@ -6023,8 +6340,8 @@
         "verified_date": "2026-12-25",
         "script": "scripts/props/books-stationery/vintage-globe-brass.py"
       },
-      "bundle_zip_bytes": 23808057,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.0.0/vintage-globe-brass.zip"
+      "bundle_zip_bytes": 23808046,
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.1.0/vintage-globe-brass.zip"
     },
     {
       "id": "wall-sconce-brass",
@@ -6130,8 +6447,8 @@
         "verified_date": "2026-12-25",
         "script": "scripts/props/lighting/wall-sconce-brass.py"
       },
-      "bundle_zip_bytes": 19412678,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.0.0/wall-sconce-brass.zip"
+      "bundle_zip_bytes": 19412670,
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.1.0/wall-sconce-brass.zip"
     },
     {
       "id": "wall-sconce-matte-black",
@@ -6248,8 +6565,8 @@
         "verified_date": "2026-12-25",
         "script": "scripts/props/lighting/wall-sconce-matte-black.py"
       },
-      "bundle_zip_bytes": 20059243,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.0.0/wall-sconce-matte-black.zip"
+      "bundle_zip_bytes": 20059232,
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.1.0/wall-sconce-matte-black.zip"
     },
     {
       "id": "wooden-bar-stool",
@@ -6364,8 +6681,8 @@
         "verified_date": "2026-12-25",
         "script": "scripts/props/furniture/wooden-bar-stool.py"
       },
-      "bundle_zip_bytes": 30654892,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.0.0/wooden-bar-stool.zip"
+      "bundle_zip_bytes": 30654880,
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.1.0/wooden-bar-stool.zip"
     },
     {
       "id": "wooden-bar-stool-espresso",
@@ -6484,8 +6801,8 @@
         "verified_date": "2026-12-25",
         "script": "scripts/props/furniture/wooden-bar-stool-espresso.py"
       },
-      "bundle_zip_bytes": 29141136,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.0.0/wooden-bar-stool-espresso.zip"
+      "bundle_zip_bytes": 29141126,
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.1.0/wooden-bar-stool-espresso.zip"
     },
     {
       "id": "wooden-desk-organizer",
@@ -6592,8 +6909,8 @@
         "verified_date": "2026-12-25",
         "script": "scripts/props/books-stationery/wooden-desk-organizer.py"
       },
-      "bundle_zip_bytes": 13042577,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.0.0/wooden-desk-organizer.zip"
+      "bundle_zip_bytes": 13042570,
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.1.0/wooden-desk-organizer.zip"
     },
     {
       "id": "wooden-mallet-chisel",
@@ -6699,8 +7016,8 @@
         "verified_date": "2026-12-25",
         "script": "scripts/props/tools/wooden-mallet-chisel.py"
       },
-      "bundle_zip_bytes": 7796495,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.0.0/wooden-mallet-chisel.zip"
+      "bundle_zip_bytes": 7796485,
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.1.0/wooden-mallet-chisel.zip"
     },
     {
       "id": "work-sawhorse",
@@ -6811,8 +7128,8 @@
         "verified_date": "2026-12-25",
         "script": "scripts/props/tools/work-sawhorse.py"
       },
-      "bundle_zip_bytes": 22870978,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.0.0/work-sawhorse.zip"
+      "bundle_zip_bytes": 22870967,
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.1.0/work-sawhorse.zip"
     },
     {
       "id": "woven-basket-pothos",
@@ -6919,8 +7236,8 @@
         "verified_date": "2026-12-25",
         "script": "scripts/props/plants/woven-basket-pothos.py"
       },
-      "bundle_zip_bytes": 22027511,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.0.0/woven-basket-pothos.zip"
+      "bundle_zip_bytes": 22027501,
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.1.0/woven-basket-pothos.zip"
     }
   ]
 }

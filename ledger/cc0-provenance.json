@@ -1,8 +1,8 @@
 {
   "license": "CC0-1.0",
   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
-  "updated_at_utc": "2026-12-24T20:40:30.249669+00:00",
-  "total_verified_assets": 63,
+  "updated_at_utc": "2026-12-25T01:00:10.034268+00:00",
+  "total_verified_assets": 66,
   "policy": "All assets are 100% original procedural 3D geometry and procedural Cycles-baked PBR textures dedicated to CC0 1.0 Public Domain. No non-CC0 material, copyrighted designs, or trademarks are included.",
   "entries": [
     {
@@ -38,6 +38,23 @@
       "glb_sha256": "8cd4f2611ada3bbd9cd6b478740f64c3b4a40350b5a01cf5d8daa6702169850d",
       "adversarial_review_verdict": "PASS",
       "adversarial_review_rounds": 2
+    },
+    {
+      "id": "andon-floor-lantern",
+      "name_en": "Hinoki & Washi Andon Floor Lantern",
+      "category": "japanese",
+      "license": "CC0-1.0",
+      "geometry_source": "Original procedural Blender Python script (zero third-party meshes)",
+      "texture_source": "Original procedural Blender shader nodes baked in Cycles (zero external images)",
+      "source_url": "N/A (100% original procedural authoring)",
+      "license_verified_date": "2026-12-25",
+      "modifications": "Original creation dedicated to CC0 1.0 Public Domain",
+      "trademark_ip_check": "PASS (generic real-world / original design, no third-party trademarks or IP)",
+      "script_path": "scripts/props/japanese/andon-floor-lantern.py",
+      "fbx_sha256": "7be156f0b9673e2407a4b750ae65b960bbf0b23dd1394d7b4b80bbfe47e9c379",
+      "glb_sha256": "533670aeea25cd515da788793b37452a5889bbeee49e69f7a7291fd33e36916f",
+      "adversarial_review_verdict": "PASS",
+      "adversarial_review_rounds": 1
     },
     {
       "id": "beach-parasol-striped",
@@ -174,6 +191,23 @@
       "glb_sha256": "d5de679f7d1958ccf517f5e7196dc39f5290a7e56ab4e190ffe33479e90d725f",
       "adversarial_review_verdict": "PASS",
       "adversarial_review_rounds": 3
+    },
+    {
+      "id": "cheese-wheel-board",
+      "name_en": "Aged Cheese Wheel & Knife Board",
+      "category": "food",
+      "license": "CC0-1.0",
+      "geometry_source": "Original procedural Blender Python script (zero third-party meshes)",
+      "texture_source": "Original procedural Blender shader nodes baked in Cycles (zero external images)",
+      "source_url": "N/A (100% original procedural authoring)",
+      "license_verified_date": "2026-12-25",
+      "modifications": "Original creation dedicated to CC0 1.0 Public Domain",
+      "trademark_ip_check": "PASS (generic real-world / original design, no third-party trademarks or IP)",
+      "script_path": "scripts/props/food/cheese-wheel-board.py",
+      "fbx_sha256": "47d7fd6f34fde0a4b12b90f7093edd5b85b14adc0295c174cc77a5cb363417b1",
+      "glb_sha256": "d14fdfb9238e6785b62726f548ad688e199e24c30a8d963f418e162a423a6877",
+      "adversarial_review_verdict": "PASS",
+      "adversarial_review_rounds": 2
     },
     {
       "id": "christmas-gift-boxes",
@@ -480,6 +514,23 @@
       "glb_sha256": "44c86ebb2c45c2821f8d00ed07ff5bc390c3798772bd4b208239b186e020107a",
       "adversarial_review_verdict": "PASS",
       "adversarial_review_rounds": 1
+    },
+    {
+      "id": "matcha-tea-whisk-set",
+      "name_en": "Matcha Chawan & Bamboo Whisk Set",
+      "category": "japanese",
+      "license": "CC0-1.0",
+      "geometry_source": "Original procedural Blender Python script (zero third-party meshes)",
+      "texture_source": "Original procedural Blender shader nodes baked in Cycles (zero external images)",
+      "source_url": "N/A (100% original procedural authoring)",
+      "license_verified_date": "2026-12-25",
+      "modifications": "Original creation dedicated to CC0 1.0 Public Domain",
+      "trademark_ip_check": "PASS (generic real-world / original design, no third-party trademarks or IP)",
+      "script_path": "scripts/props/japanese/matcha-tea-whisk-set.py",
+      "fbx_sha256": "6aba942f17ae3119a27c3634dc7acbaea9cb2ddd214b3f4dce3f33cecfe0e1f2",
+      "glb_sha256": "c927ee5e3cc4a6d09d13a2e7ea2e777800aa6e23d0745e32035d78dfaa17393b",
+      "adversarial_review_verdict": "PASS",
+      "adversarial_review_rounds": 2
     },
     {
       "id": "mechanical-keyboard-65",

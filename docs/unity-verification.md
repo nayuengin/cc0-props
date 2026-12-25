@@ -1,13 +1,14 @@
 # Unity 2022.3 Real Import Verification Record
 
 - **Unity Version**: `2022.3.22f1`
-- **Verified At (UTC)**: `2026-12-24T20:39:58.5251740Z`
-- **Passed / Total**: `63 / 63`
+- **Verified At (UTC)**: `2026-12-25T00:59:40.5807932Z`
+- **Passed / Total**: `66 / 66`
 
 | Prop ID | Category | Tris | Dimensions (m) | Grounded (`min.y ≈ 0`) | UV0/UV2 | Normals | LOD1 | Collider | `.unitypackage` | Status |
 |---|---|---:|---|---|---|---|---|---|---|---|
 | `adjustable-wrench` | tools | 1,996 | 0.250×0.018×0.068 | PASS | Y/Y | PASS | Y | Y | 3026 KB | **PASS** |
 | `alloy-wheel-tire` | vehicle-props | 4,998 | 0.644×0.638×0.230 | PASS | Y/Y | PASS | Y | Y | 2346 KB | **PASS** |
+| `andon-floor-lantern` | japanese | 4,646 | 0.301×0.712×0.301 | PASS | Y/Y | PASS | Y | Y | 2166 KB | **PASS** |
 | `beach-parasol-striped` | seasonal | 7,984 | 1.850×2.220×1.850 | PASS | Y/Y | PASS | Y | Y | 5148 KB | **PASS** |
 | `bicycle-wheel-rack` | vehicle-props | 1,976 | 0.780×0.819×0.160 | PASS | Y/Y | PASS | Y | Y | 696 KB | **PASS** |
 | `brass-bankers-lamp` | lighting | 4,998 | 0.270×0.380×0.189 | PASS | Y/Y | PASS | Y | Y | 2819 KB | **PASS** |
@@ -16,6 +17,7 @@
 | `cast-iron-skillet-enameled` | kitchen | 1,996 | 0.399×0.055×0.270 | PASS | Y/Y | PASS | Y | Y | 4048 KB | **PASS** |
 | `ceramic-mug-speckled` | kitchen | 1,992 | 0.120×0.095×0.088 | PASS | Y/Y | PASS | Y | Y | 2111 KB | **PASS** |
 | `chabudai-low-table` | japanese | 7,964 | 0.850×0.330×0.850 | PASS | Y/Y | PASS | Y | Y | 9822 KB | **PASS** |
+| `cheese-wheel-board` | food | 1,996 | 0.360×0.074×0.250 | PASS | Y/Y | PASS | Y | Y | 4443 KB | **PASS** |
 | `christmas-gift-boxes` | seasonal | 4,980 | 0.459×0.315×0.379 | PASS | Y/Y | PASS | Y | Y | 3684 KB | **PASS** |
 | `claw-hammer-hickory` | tools | 1,938 | 0.330×0.035×0.135 | PASS | Y/Y | PASS | Y | Y | 1756 KB | **PASS** |
 | `clipboard-notes` | books-stationery | 1,988 | 0.230×0.032×0.320 | PASS | Y/Y | PASS | Y | Y | 6420 KB | **PASS** |
@@ -34,6 +36,7 @@
 | `jerrycan-steel-olive` | vehicle-props | 4,990 | 0.350×0.470×0.170 | PASS | Y/Y | PASS | Y | Y | 2354 KB | **PASS** |
 | `jerrycan-steel-red` | vehicle-props | 4,990 | 0.350×0.470×0.170 | PASS | Y/Y | PASS | Y | Y | 4889 KB | **PASS** |
 | `lounge-armchair-linen` | furniture | 7,888 | 0.700×0.780×0.759 | PASS | Y/Y | PASS | Y | Y | 8146 KB | **PASS** |
+| `matcha-tea-whisk-set` | japanese | 1,996 | 0.310×0.141×0.210 | PASS | Y/Y | PASS | Y | Y | 6491 KB | **PASS** |
 | `mechanical-keyboard-65` | electronics | 4,996 | 0.320×0.036×0.118 | PASS | Y/Y | PASS | Y | Y | 5380 KB | **PASS** |
 | `mechanical-keyboard-65-retro` | electronics | 4,996 | 0.320×0.036×0.118 | PASS | Y/Y | PASS | Y | Y | 4812 KB | **PASS** |
 | `medieval-wall-torch` | fantasy | 1,992 | 0.160×0.560×0.243 | PASS | Y/Y | PASS | Y | Y | 7756 KB | **PASS** |

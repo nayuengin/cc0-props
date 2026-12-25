@@ -2,16 +2,16 @@
 
 **CC0 1.0 Public Domain** — Free forever. Commercial use OK. No attribution required.
 
-A curated, Unity-ready 3D props library of **63 models across 12 categories**, authored procedurally in Blender 4.5 with Cycles-baked PBR textures, real-world metric scale, bottom-center origins, game-ready LOD1s, and simplified colliders.
+A curated, Unity-ready 3D props library of **66 models across 12 categories**, authored procedurally in Blender 4.5 with Cycles-baked PBR textures, real-world metric scale, bottom-center origins, game-ready LOD1s, and simplified colliders.
 
 - **Live Interactive Catalog**: https://nayuengin.github.io/cc0-props/
-- **Release Bulk Packs (ZIP)**: https://github.com/nayuengin/cc0-props/releases/tag/v1.0.0
-- **Unity 2022.3 Import Record**: [`docs/unity-verification.md`](./docs/unity-verification.md) (**63 / 63**)
+- **Release Bulk Packs (ZIP)**: https://github.com/nayuengin/cc0-props/releases/tag/v1.1.0
+- **Unity 2022.3 Import Record**: [`docs/unity-verification.md`](./docs/unity-verification.md) (**66 / 66**)
 - **CC0 Provenance Ledger**: [`ledger/cc0-provenance.json`](./ledger/cc0-provenance.json)
 - **License**: [CC0 1.0 Universal (Public Domain Dedication)](./LICENSE)
 - **Curator**: nayuengin
 
-## Included Categories (`v1.0.0` — 63 Verified Props)
+## Included Categories (`v1.1.0` — 66 Props)
 
 | Category | 日本語 | Props | Release Pack |
 |---|---|---:|---|
@@ -20,13 +20,13 @@ A curated, Unity-ready 3D props library of **63 models across 12 categories**, a
 | Kitchen & Tableware | キッチン・食器 | 8 | `cc0-props-kitchen.zip` |
 | Electronics & Appliances | 家電 | 7 | `cc0-props-electronics.zip` |
 | Tools & Workshop | 工具 | 6 | `cc0-props-tools.zip` |
+| Japanese & Traditional | 和風 | 6 | `cc0-props-japanese.zip` |
 | Books & Stationery | 本・文具 | 5 | `cc0-props-books-stationery.zip` |
 | Vehicle & Street Props | 乗り物小物 | 5 | `cc0-props-vehicle-props.zip` |
 | Fantasy & RPG | ファンタジー | 4 | `cc0-props-fantasy.zip` |
-| Japanese & Traditional | 和風 | 4 | `cc0-props-japanese.zip` |
 | Seasonal & Holiday | 季節物 | 4 | `cc0-props-seasonal.zip` |
 | Plants & Greenery | 植物 | 3 | `cc0-props-plants.zip` |
-| Food & Drink | 食品 | 1 | `cc0-props-food.zip` |
+| Food & Drink | 食品 | 2 | `cc0-props-food.zip` |
 
 ## Technical Specification
 

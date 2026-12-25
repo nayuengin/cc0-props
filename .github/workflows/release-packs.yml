@@ -37,6 +37,12 @@ jobs:
           fi
           echo "tag=${TAG}" >> "$GITHUB_OUTPUT"
 
+      - name: Free runner disk space for large release packs
+        shell: bash
+        run: |
+          sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /opt/hostedtoolcache/CodeQL || true
+          df -h
+
       - name: Build all prop ZIP bundles and category packs
         run: |
           python3 pipeline/update_ledger_and_catalog.py

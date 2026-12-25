@@ -1,8 +1,8 @@
 {
   "unityVersion": "2022.3.22f1",
-  "verifiedAtUtc": "2026-12-24T20:39:58.5251740Z",
-  "totalProps": 63,
-  "passedProps": 63,
+  "verifiedAtUtc": "2026-12-25T00:59:40.5807932Z",
+  "totalProps": 66,
+  "passedProps": 66,
   "results": [
     {
       "propId": "adjustable-wrench",
@@ -67,6 +67,38 @@
       "hasCollider": true,
       "unityPackageExported": true,
       "unityPackageBytes": 2402450
+    },
+    {
+      "propId": "andon-floor-lantern",
+      "category": "japanese",
+      "ok": true,
+      "error": "",
+      "vertexCount": 6568,
+      "triangleCount": 4646,
+      "subMeshCount": 1,
+      "hasUV0": true,
+      "hasUV2": true,
+      "hasValidNormals": true,
+      "boundsMin": [
+        -0.15039999783039093,
+        0.0,
+        -0.15039999783039093
+      ],
+      "boundsMax": [
+        0.15039999783039093,
+        0.7119500041007996,
+        0.15039999783039093
+      ],
+      "dimensionsM": [
+        0.30079999566078186,
+        0.7119500041007996,
+        0.30079999566078186
+      ],
+      "groundedOk": true,
+      "hasLod1": true,
+      "hasCollider": true,
+      "unityPackageExported": true,
+      "unityPackageBytes": 2217517
     },
     {
       "propId": "beach-parasol-striped",
@@ -323,6 +355,38 @@
       "hasCollider": true,
       "unityPackageExported": true,
       "unityPackageBytes": 10057939
+    },
+    {
+      "propId": "cheese-wheel-board",
+      "category": "food",
+      "ok": true,
+      "error": "",
+      "vertexCount": 1924,
+      "triangleCount": 1996,
+      "subMeshCount": 1,
+      "hasUV0": true,
+      "hasUV2": true,
+      "hasValidNormals": true,
+      "boundsMin": [
+        -0.18000000715255737,
+        0.0,
+        -0.125
+      ],
+      "boundsMax": [
+        0.18000000715255737,
+        0.07440000027418137,
+        0.125
+      ],
+      "dimensionsM": [
+        0.36000001430511475,
+        0.07440000027418137,
+        0.25
+      ],
+      "groundedOk": true,
+      "hasLod1": true,
+      "hasCollider": true,
+      "unityPackageExported": true,
+      "unityPackageBytes": 4549638
     },
     {
       "propId": "christmas-gift-boxes",
@@ -899,6 +963,38 @@
       "hasCollider": true,
       "unityPackageExported": true,
       "unityPackageBytes": 8341146
+    },
+    {
+      "propId": "matcha-tea-whisk-set",
+      "category": "japanese",
+      "ok": true,
+      "error": "",
+      "vertexCount": 2175,
+      "triangleCount": 1996,
+      "subMeshCount": 1,
+      "hasUV0": true,
+      "hasUV2": true,
+      "hasValidNormals": true,
+      "boundsMin": [
+        -0.1550000011920929,
+        0.0,
+        -0.10499999672174454
+      ],
+      "boundsMax": [
+        0.1550000011920929,
+        0.14100000262260437,
+        0.10499999672174454
+      ],
+      "dimensionsM": [
+        0.3100000023841858,
+        0.14100000262260437,
+        0.20999999344348907
+      ],
+      "groundedOk": true,
+      "hasLod1": true,
+      "hasCollider": true,
+      "unityPackageExported": true,
+      "unityPackageBytes": 6647066
     },
     {
       "propId": "mechanical-keyboard-65",

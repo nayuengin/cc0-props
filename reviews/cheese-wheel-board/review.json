@@ -1,0 +1,169 @@
+{
+  "prop_id": "cheese-wheel-board",
+  "round": 2,
+  "reviewed_at": "2026-12-25T00:00:00Z",
+  "reviewer_model": "claude-opus-5-6 (effort:max, independent)",
+  "verdict": "PASS",
+  "blind_identification": "From 01_hero_blind.png alone: a yellow-waxed semi-hard cheese wheel (Gouda or Edam style) with a wedge cut out and set beside it, on a dark walnut serving board with rounded corners. A fork-tipped cheese knife with three holes in the blade, a steel ferrule and a pale wooden handle lies in front. Purpose: cutting and serving cheese. Recognition was immediate, but the task text had already given the prop name and the round 1 findings, so this round was not a fully blind test.",
+  "evidence_inspected": [
+    "01_hero_blind.png",
+    "02_multiview_sheet.png",
+    "03_clay_wire_sheet.png",
+    "04_closeup_joints.png",
+    "05_cross_section.png",
+    "06_export_reimport_compare.png",
+    "metrics.json"
+  ],
+  "parts_checked": [
+    {
+      "id": "P01",
+      "name": "walnut_board",
+      "status": "PASS"
+    },
+    {
+      "id": "P02",
+      "name": "cheese_wheel",
+      "status": "PASS"
+    },
+    {
+      "id": "P03",
+      "name": "cheese_wedge",
+      "status": "PASS"
+    },
+    {
+      "id": "P04",
+      "name": "knife_blade",
+      "status": "PASS"
+    },
+    {
+      "id": "P05",
+      "name": "knife_ferrule",
+      "status": "PASS"
+    },
+    {
+      "id": "P06",
+      "name": "knife_handle",
+      "status": "PASS"
+    }
+  ],
+  "joints_checked": [
+    {
+      "id": "J01",
+      "pair": "walnut_board <-> ground",
+      "intent": "grounding",
+      "status": "PASS",
+      "note": "min_z is 0.000 and the underside is flat. Macro 4 shows a continuous contact shadow below the lower bevel."
+    },
+    {
+      "id": "J02",
+      "pair": "cheese_wheel <-> walnut_board",
+      "intent": "gravity rest",
+      "status": "PASS",
+      "note": "Wheel base at 21.6 mm against a board top at 22.0 mm: 0.4 mm seating overlap, with no visible gap or z-fighting. The footprint lies fully inside the board."
+    },
+    {
+      "id": "J03",
+      "pair": "cheese_wedge <-> walnut_board",
+      "intent": "gravity rest",
+      "status": "PASS",
+      "note": "Same 0.4 mm seating overlap. The lower wax edge meets the board without a gap in Macro 1."
+    },
+    {
+      "id": "J04",
+      "pair": "knife_blade (tang) <-> knife_handle",
+      "intent": "tang in socket",
+      "status": "PASS",
+      "note": "The tang ends at x = 52.7 mm and the handle starts at x = 19.1 mm, so about 34 mm is seated. Section 2 fills tang and handle in the same colour, so this depth comes from the metrics bounding boxes, not from a visible boundary."
+    },
+    {
+      "id": "J05",
+      "pair": "knife_handle <-> knife_ferrule",
+      "intent": "handle nose socketed in ferrule",
+      "status": "PASS",
+      "note": "11 mm of overlap (handle from 19.1 mm, ferrule to 30.1 mm). Macro 3 shows the ferrule rim standing proud of the handle with no gap."
+    },
+    {
+      "id": "J06",
+      "pair": "knife_blade <-> knife_ferrule",
+      "intent": "neck passing through collar",
+      "status": "PASS",
+      "note": "The neck enters the front of the ferrule and runs through its full 16 mm length. The ferrule's 42 vertices and 80 triangles match a capped solid, not an open tube, so the overlap inside it is hidden and no bore is modelled. Nothing of this is visible from outside."
+    },
+    {
+      "id": "J07",
+      "pair": "knife <-> walnut_board",
+      "intent": "two-point gravity rest",
+      "status": "PASS",
+      "note": "The blade and the handle both reach 21.6 mm, so the knife rests on the front of the blade and the belly of the handle. The lowest point of the ferrule is level with the board top at 22.0 mm, and Macro 3 shows no z-fighting there."
+    },
+    {
+      "id": "J08",
+      "pair": "wax rind <-> paste on the cut faces",
+      "intent": "layered food construction",
+      "status": "PASS",
+      "note": "The wax has real thickness around the paste. The faceted shoulder and the flat lower chamfer from round 1 are now rounded curves, and the eyes are smooth recesses. Small leftovers are listed in F01 and F05."
+    },
+    {
+      "id": "J09",
+      "pair": "cheese_wedge <-> wheel notch",
+      "intent": "matching cut",
+      "status": "PASS",
+      "note": "Estimated from the Top view, the notch is about 51 degrees and the wedge about 50 degrees. The bounding boxes give a radius of about 83 mm for both, and the heights are equal. The eyes now match across the cut: 2 and 2 on one pair of faces, 1 and 1 on the other."
+    }
+  ],
+  "structural_review": {
+    "fastening": "PASS - The tang runs through the ferrule and about 34 mm into the handle, and the handle nose sits 11 mm inside the ferrule. Nothing load-bearing is only surface-attached.",
+    "load_path": "PASS - Wheel, wedge and knife rest on the board by gravity, and the board sits flat on the ground. Section 1 has a soft dark patch on the cut face beside the notch apex. It has no cut edge and no paste-coloured interior, and the wheel's 381 vertices and 758 triangles match one closed shell, so I read it as shading on the section cap and not as a void.",
+    "stability": "PASS - Centre of mass is at (-9.2, 3.0, 22.4) mm with a 112 mm stability margin, grounded at z = 0.",
+    "material_grain_direction": "PASS - Long grain runs along X on the top and underside, the ends show growth-ring arcs with dot-like pores, and the handle grain follows its length. The ridged relief from round 1 is gone: the top reads as flat in the hero, Top view and Macro 3, with fine pore streaks. Tone bands still cross the right-hand bevel in the hero, but they read as end-grain colour and not as fluting."
+  },
+  "severity_counts": {
+    "S0": 0,
+    "S1": 0,
+    "S2": 0,
+    "S3": 5
+  },
+  "findings": [
+    {
+      "id": "F01",
+      "severity": "S3",
+      "location": "cheese_wedge and cheese_wheel: lower wax edge (Macro 1 wedge_paste_and_eyes)",
+      "observed": "The wedge's lower-right wax silhouette still turns in a few visible straight steps where it curves under to the board. The base of the wheel in the background of the same macro also shows short straight segments. The wireframe shows fewer segments around the lower edge than around the top shoulder. The top shoulder and the eye rims, which failed in round 1, now read as smooth.",
+      "impact": "Visible only at macro range, at the base of the cheese beside the contact shadow. The outline is smooth in the hero, Front and Left views, so the prominent silhouette is no longer affected.",
+      "fix_instruction": "Optional. The set is at 1996 of 2000 triangles, so free some in the board's corner grid first, then add segments to the wedge's lower edge before the wheel's."
+    },
+    {
+      "id": "F02",
+      "severity": "S3",
+      "location": "knife_blade hole nearest the ferrule and blade neck (Macro 3); knife_handle butt (Macro 4)",
+      "observed": "The hole outline is still a visible polygon of roughly 12 sides, and the neck narrows into the ferrule in a few straight segments. The butt looks rounded in the hero but still shows corners in its outline in Macro 4. The holes are true through-openings: the blade's 131 vertices and 270 triangles match a closed mesh with three holes.",
+      "impact": "Noticeable at close range only. At hero and Top view distance the holes read as round and the handle end reads as rounded.",
+      "fix_instruction": "Optional. Use 16 or more segments per hole, add one or two points to each side of the neck and one more ring at the butt, within the same triangle budget."
+    },
+    {
+      "id": "F03",
+      "severity": "S3",
+      "location": "knife_blade cutting edge and fork tip (02 Top view, Macro 3)",
+      "observed": "No ground bevel is visible along the belly in the Top view, and the short stretch of edge in Macro 3 has a uniform slab thickness. This evidence set again has no macro of the working edge or the fork tip, so the missing bevel is still not confirmed.",
+      "impact": "Up close the knife may read as a stamped plate instead of a sharpened tool. Its silhouette and purpose are still clear.",
+      "fix_instruction": "Add a narrow ground bevel in the normal map, which costs no triangles, and include a macro of the belly and fork tip in any later evidence set."
+    },
+    {
+      "id": "F04",
+      "severity": "S3",
+      "location": "LOD1 cheese_wedge rind (06 export comparison, middle tile)",
+      "observed": "The wedge's curved rind shows faint vertical light and dark bands in LOD1. The FBX and GLB tiles are smooth in the same place. The blade holes, eyes, contacts and overall dimensions are preserved in LOD1.",
+      "impact": "A minor shading difference that should be hard to see at the distance where LOD1 is used.",
+      "fix_instruction": "Optional. Keep a few more rind columns on the wedge when decimating, or transfer the LOD0 normals to LOD1."
+    },
+    {
+      "id": "F05",
+      "severity": "S3",
+      "location": "Cut faces of cheese_wedge and cheese_wheel (Macro 1, Macro 2)",
+      "observed": "The paste sits slightly behind the wax on each cut face. This leaves a thin raised lip of wax around the cut and small overhanging tips at the top and bottom of the wedge apex.",
+      "impact": "A single knife cut would leave wax and paste flush. The step does make the wax thickness easy to read, and it does not look wrong at hero distance.",
+      "fix_instruction": "Optional. Reduce the step until it is barely visible and let the colour boundary show the wax thickness."
+    }
+  ],
+  "summary": "PASS with no S0, S1 or S2 findings: both round 1 S2 failures are fixed, because the wax shoulder and eye rims now read as smooth and the walnut board reads as flat, planed wood with fine pores. The blade mottling and mismatched eyes are also fixed, the knife joinery, seating, normals, stability and FBX/LOD1/GLB parity all hold, and the five S3 items are optional polish."
+}

@@ -1,0 +1,245 @@
+{
+  "prop_id": "andon-floor-lantern",
+  "round": 1,
+  "reviewed_at": "2026-12-25T00:00:00Z",
+  "reviewer_model": "claude-opus-5-6 (effort:max, independent)",
+  "verdict": "PASS",
+  "blind_identification": "A Japanese andon floor lantern: a square pale-wood frame with paper panels behind a thin lattice, a band of crossed bars at the top, an open top with warm light inside, a bent-wood carrying handle with a wrapped grip, and a low footed plinth. Its use is clear at first sight: a portable, internally lit lamp that stands on the floor of a Japanese-style room. The assignment text already contained the prop id, so this was not a fully blind test; the identification rests only on what the image shows.",
+  "evidence_inspected": [
+    "01_hero_blind.png",
+    "02_multiview_sheet.png",
+    "03_clay_wire_sheet.png",
+    "04_closeup_joints.png",
+    "05_cross_section.png",
+    "06_export_reimport_compare.png",
+    "metrics.json"
+  ],
+  "parts_checked": [
+    {
+      "id": "P01",
+      "name": "Mitred plinth frame with arched cut-outs and corner feet",
+      "status": "PASS"
+    },
+    {
+      "id": "P02",
+      "name": "Walnut spline keys at the plinth corners",
+      "status": "PASS"
+    },
+    {
+      "id": "P03",
+      "name": "Base panel inside the plinth",
+      "status": "PASS"
+    },
+    {
+      "id": "P04",
+      "name": "Four corner stiles with chamfered tops",
+      "status": "PASS"
+    },
+    {
+      "id": "P05",
+      "name": "Four lower rails",
+      "status": "PASS"
+    },
+    {
+      "id": "P06",
+      "name": "Four upper rails",
+      "status": "PASS"
+    },
+    {
+      "id": "P07",
+      "name": "Kumiko grid bars",
+      "status": "PASS"
+    },
+    {
+      "id": "P08",
+      "name": "Crossed tasuki band",
+      "status": "PASS"
+    },
+    {
+      "id": "P09",
+      "name": "Four washi panels",
+      "status": "PASS"
+    },
+    {
+      "id": "P10",
+      "name": "Square walnut pegs",
+      "status": "PASS"
+    },
+    {
+      "id": "P11",
+      "name": "Bent-wood handle",
+      "status": "PASS"
+    },
+    {
+      "id": "P12",
+      "name": "Rattan grip wrap",
+      "status": "PASS"
+    },
+    {
+      "id": "P13",
+      "name": "Brass lamp seat",
+      "status": "PASS"
+    },
+    {
+      "id": "P14",
+      "name": "Emissive lamp core",
+      "status": "PASS"
+    }
+  ],
+  "joints_checked": [
+    {
+      "id": "J01",
+      "pair": "Plinth feet <-> ground",
+      "intent": "grounding",
+      "status": "PASS",
+      "note": "metrics.json gives min z = 0.0, and Macro 1 shows the foot edge meeting the studio floor, which is placed 0.2 mm lower."
+    },
+    {
+      "id": "J02",
+      "pair": "Plinth member <-> plinth member",
+      "intent": "mitre with spline keys",
+      "status": "PASS",
+      "note": "Macro 1 shows a fine mitre seam on the top and the corner edge, crossed by two walnut keys that wrap both faces. The keys stand 0.4 mm proud of the plinth, and no z-fighting is visible."
+    },
+    {
+      "id": "J03",
+      "pair": "Corner stile <-> plinth",
+      "intent": "mortise and tenon",
+      "status": "PASS",
+      "note": "The vertical members reach down to z = 0.015, while the plinth top is at about z = 0.044 (scaled from the front view). The stiles are therefore seated roughly 29 mm deep."
+    },
+    {
+      "id": "J04",
+      "pair": "Lower rail <-> corner stile",
+      "intent": "pegged tenon",
+      "status": "PASS",
+      "note": "Macro 1 shows both rails running into the stile without a gap, with a raised square peg on each stile face."
+    },
+    {
+      "id": "J05",
+      "pair": "Upper rail <-> corner stile",
+      "intent": "pegged tenon",
+      "status": "PASS",
+      "note": "The hero, front and side views show a peg at each visible top corner. The stiles continue 14 mm above the rails."
+    },
+    {
+      "id": "J06",
+      "pair": "Bent handle, both ends <-> upper rails",
+      "intent": "pegged socket",
+      "status": "PASS",
+      "note": "The handle bottom is at z = 0.540 and the rail top at z = 0.560, so each end is seated 20 mm deep. The right-hand section shows both ends inside the rails, and the left and right views show a peg at each end."
+    },
+    {
+      "id": "J07",
+      "pair": "Kumiko grid <-> stiles and rails",
+      "intent": "housed bar ends",
+      "status": "PASS",
+      "note": "In Macros 1 and 2, every visible bar end meets the frame without a gap. No z-fighting is visible where bars cross."
+    },
+    {
+      "id": "J08",
+      "pair": "Tasuki diagonals <-> grid corners",
+      "intent": "lapped crossing and corner seating",
+      "status": "PASS",
+      "note": "Macro 2 shows the visible ends meeting their corners, and one bar reads as passing over the other at each crossing."
+    },
+    {
+      "id": "J09",
+      "pair": "Washi panels <-> kumiko and frame",
+      "intent": "pasted sheet",
+      "status": "PASS",
+      "note": "The four sheets are closed boxes with real thickness (32 vertices, 48 triangles in total). The section shows them directly behind the bars."
+    },
+    {
+      "id": "J10",
+      "pair": "Base panel <-> plinth",
+      "intent": "housed panel",
+      "status": "PASS",
+      "note": "Both sections show the panel reaching the plinth on each side, and the underside view shows no opening around it."
+    },
+    {
+      "id": "J11",
+      "pair": "Brass lamp seat <-> base panel",
+      "intent": "seated flange",
+      "status": "PASS",
+      "note": "Both sections show the flange resting on the panel with no visible gap."
+    },
+    {
+      "id": "J12",
+      "pair": "Lamp core <-> brass lamp seat",
+      "intent": "socket",
+      "status": "PASS",
+      "note": "The lamp bottom is at z = 0.084 and the brass top at z = 0.090, a 6 mm insertion. No cord is modelled, so there is no loose wire end to trace."
+    },
+    {
+      "id": "J13",
+      "pair": "Rattan wrap <-> handle crown",
+      "intent": "wrapped sleeve",
+      "status": "PASS",
+      "note": "The wrap rises about 1.7 mm above the bare handle at the crown, and no z-fighting is visible."
+    }
+  ],
+  "structural_review": {
+    "fastening": "PASS - Spline keys, square pegs at the rail joints and pegged handle sockets are all visible as real parts. No load-bearing joint relies on surface contact alone.",
+    "load_path": "PASS - Lifting load runs from the handle through the pegged sockets, upper rails and stiles to the plinth. Standing load runs from the stiles through the plinth to the four corner feet.",
+    "stability": "PASS - The centre of mass is centred at z = 0.264 m, with a 0.150 m support margin on a 0.301 m square footprint.",
+    "material_grain_direction": "PASS - Macros 1 and 3 show the grain following the length of the plinth members, rails, stiles and handle."
+  },
+  "severity_counts": {
+    "S0": 0,
+    "S1": 0,
+    "S2": 0,
+    "S3": 6
+  },
+  "findings": [
+    {
+      "id": "F01",
+      "severity": "S3",
+      "location": "Wood in Macro 1 and Macro 3; washi in Macro 2",
+      "observed": "The wood grain is soft, and some streaks end in blocky steps. The washi shows only faint mottling, with no distinct fibres. A single 1024 px atlas covers the whole prop.",
+      "impact": "Up close, the two main materials look smoother than real hinoki and handmade paper. Both still read correctly and the grain direction is clear, so this does not block acceptance.",
+      "fix_instruction": "Raise the atlas to 2048 px, or enlarge the UV islands of the plinth, rails and handle. Add fine grain lines to the wood albedo and normal maps, and a few long fibres to the washi albedo and emission maps."
+    },
+    {
+      "id": "F02",
+      "severity": "S3",
+      "location": "Rattan grip wrap at the handle crown (hero, front view, clay view)",
+      "observed": "The wrap reads as a brown sleeve, with only faint striping at one end in the hero. In the clay view it cannot be told apart from the bare handle, and no macro covers it.",
+      "impact": "The grip is recognised by colour alone, so the winding is not convincing up close.",
+      "fix_instruction": "Deepen the grooves between strands to about 0.8 mm, vary the strand colour slightly and model a tucked tail at each end. Add a macro of the wrap to the evidence."
+    },
+    {
+      "id": "F03",
+      "severity": "S3",
+      "location": "Lamp core in Macro 4, and the brass seat below it",
+      "observed": "The lamp core is clipped to flat white with no visible form shading. The brass seat cannot be made out in any textured view.",
+      "impact": "Seen from above, the core looks like a flat cut-out and the metal part goes unnoticed.",
+      "fix_instruction": "Lower the core emission and add a falloff toward its edges and base, so that the tube shape and the brass collar become visible. Add a steeper macro looking down at the seat."
+    },
+    {
+      "id": "F04",
+      "severity": "S3",
+      "location": "05_cross_section.png, right panel, both handle sockets; a smaller mark at the lamp neck",
+      "observed": "Dark unfilled patches appear where the handle, rail and peg meet. They are consistent with overlapping closed solids rather than a cut mortise.",
+      "impact": "The seating depth is sound and nothing shows on the outside, but the section does not show a clean tenon in its pocket.",
+      "fix_instruction": "Cut a 20 mm deep mortise into each upper rail with about 0.2 mm clearance, plus a matching peg hole, so that the section caps cleanly."
+    },
+    {
+      "id": "F05",
+      "severity": "S3",
+      "location": "LOD1 in metrics.json and 06_export_reimport_compare.png",
+      "observed": "LOD1 keeps 3206 of the 4646 triangles, or 69%.",
+      "impact": "The silhouette, openings and supports are preserved, but the performance saving is small.",
+      "fix_instruction": "Remove the chamfers on the lattice bars and pegs in LOD1 and aim for about 50% of the full triangle count. Keep the open top and both handle sockets."
+    },
+    {
+      "id": "F06",
+      "severity": "S3",
+      "location": "Arched cut-outs of the plinth feet in Macro 1",
+      "observed": "Each curve reads as a short run of straight segments at macro range.",
+      "impact": "The faceting is slight and only noticeable up close, near the floor.",
+      "fix_instruction": "Add two or three segments per curve. 354 triangles remain in the budget."
+    }
+  ],
+  "summary": "The evidence shows a recognisable, grounded andon lantern with seated and pegged joints, no inverted faces in the normals view, and matching FBX, LOD1 and GLB re-imports; no S0, S1 or S2 defect was found. Six optional S3 items remain, mainly soft wood and washi detail, an under-defined rattan wrap and an overexposed lamp core."
+}

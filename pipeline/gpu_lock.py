@@ -17,6 +17,10 @@ class ProcessCountError(RuntimeError):
     """Raised when live PC-wide Blender/Angelo process count cannot be reliably queried."""
 
 
+class SlotWaitTimeoutError(TimeoutError):
+    """Raised when PC-wide Blender/Angelo slots do not become available within wait_timeout_sec."""
+
+
 def count_pc_blender_angelo(exclude_pid: int | None = None, timeout_sec: float = 10.0) -> int:
     """Count running blender.exe and angelo.exe processes across the entire PC.
 
@@ -67,17 +71,23 @@ def wait_for_pc_blender_slots(
     exclude_self: bool = False,
     poll_sec: float = 3.0,
     max_consecutive_failures: int = 20,
-) -> None:
+    wait_timeout_sec: float | None = None,
+    count_fn=None,
+) -> float:
     """Wait politely until PC-wide blender.exe + angelo.exe count leaves `slots_needed` free slots.
 
     Fail-closed: probe failures NEVER count as free slots; holds launch and retries until a
     valid count is obtained, or raises ProcessCountError if failures persist.
+    Raises SlotWaitTimeoutError if wait_timeout_sec elapses before slots become free.
+    Returns total seconds spent waiting.
     """
     my_pid = os.getpid() if exclude_self else None
+    counter = count_fn if count_fn is not None else count_pc_blender_angelo
     consecutive_failures = 0
+    t0 = time.monotonic()
     while True:
         try:
-            running = count_pc_blender_angelo(exclude_pid=my_pid)
+            running = counter(exclude_pid=my_pid)
             consecutive_failures = 0
         except ProcessCountError as exc:
             consecutive_failures += 1
@@ -91,12 +101,24 @@ def wait_for_pc_blender_slots(
                 raise ProcessCountError(
                     f"Aborted launch after {consecutive_failures} consecutive process-count probe failures: {exc}"
                 ) from exc
+            if wait_timeout_sec is not None and (time.monotonic() - t0) >= wait_timeout_sec:
+                raise SlotWaitTimeoutError(
+                    f"Timed out after {time.monotonic() - t0:.1f}s waiting for PC Blender/Angelo probe & {slots_needed} free slots"
+                ) from exc
             time.sleep(poll_sec)
             continue
 
         if running + slots_needed <= max_pc_total:
-            return
-        time.sleep(poll_sec)
+            return time.monotonic() - t0
+
+        elapsed = time.monotonic() - t0
+        if wait_timeout_sec is not None and elapsed >= wait_timeout_sec:
+            raise SlotWaitTimeoutError(
+                f"Timed out after {elapsed:.1f}s waiting for {slots_needed} free PC Blender/Angelo slots "
+                f"(last observed running={running}, cap={max_pc_total})"
+            )
+        sleep_s = poll_sec if wait_timeout_sec is None else min(poll_sec, max(0.05, wait_timeout_sec - elapsed))
+        time.sleep(sleep_s)
 
 
 @contextlib.contextmanager

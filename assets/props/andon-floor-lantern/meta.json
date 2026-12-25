@@ -1,0 +1,58 @@
+{
+  "id": "andon-floor-lantern",
+  "name_ja": "檜組子の和紙行灯（あんどん）",
+  "name_en": "Hinoki & Washi Andon Floor Lantern",
+  "category": "japanese",
+  "budget_tier": "medium",
+  "tags": [
+    "行灯",
+    "あんどん",
+    "和紙",
+    "檜",
+    "組子",
+    "照明",
+    "和室",
+    "andon",
+    "lantern",
+    "washi",
+    "hinoki",
+    "kumiko",
+    "lighting",
+    "japanese"
+  ],
+  "description_ja": "留め継ぎの台座に檜の柱四本をほぞ差しし、桟と組子で和紙を支えた角行灯です。上段には襷（たすき）の組子を入れ、裏張りの和紙越しに芯のあかりが暖かくにじみます。籐を巻いた曲げ木の提げ手は、上桟に差し込んで角栓で留めています。",
+  "description_en": "A square floor lantern in pale hinoki: four stiles tenoned into a mitred, spline-keyed plinth, kumiko bars with a crossed tasuki band, and washi pasted behind them so the lamp core glows through. The steam-bent handle is wrapped in rattan, socketed into the top rails and pinned with square pegs.",
+  "license": "CC0-1.0",
+  "triangles": 4646,
+  "lod1_triangles": 3206,
+  "collider_triangles": 72,
+  "dimensions_m": [
+    0.3008,
+    0.3008,
+    0.71195
+  ],
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "has_glass": false,
+  "has_emission": true,
+  "formats": [
+    "fbx",
+    "glb",
+    "collider",
+    "lod1",
+    "unitypackage"
+  ],
+  "pbr_maps": [
+    "albedo",
+    "ao",
+    "emission",
+    "metallic",
+    "metallic_smoothness",
+    "normal",
+    "roughness"
+  ],
+  "script_path": "scripts/props/japanese/andon-floor-lantern.py",
+  "hard_gate_pass": true,
+  "unity_verified": true,
+  "unity_version": "2022.3.22f1"
+}

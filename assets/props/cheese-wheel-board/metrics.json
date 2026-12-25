@@ -1,0 +1,315 @@
+{
+  "prop_id": "cheese-wheel-board",
+  "budget_tier": "small",
+  "budget_range_tris": [
+    150,
+    2000
+  ],
+  "triangles": 1996,
+  "polygons": 1336,
+  "vertices": 1004,
+  "invalid_vertices": 0,
+  "degenerate_faces": 0,
+  "zero_length_edges": 0,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "loose_vertices": 0,
+  "missing_material_faces": 0,
+  "uv_layers_min": 2,
+  "bbox_min_m": [
+    -0.18,
+    -0.125,
+    0.0
+  ],
+  "bbox_max_m": [
+    0.18,
+    0.125,
+    0.0744
+  ],
+  "dimensions_m": [
+    0.36,
+    0.25,
+    0.0744
+  ],
+  "center_of_mass_m": [
+    -0.00924,
+    0.00295,
+    0.02241
+  ],
+  "stability_margin_m": 0.11205,
+  "wall_mounted": false,
+  "grounded_ok": true,
+  "centered_ok": true,
+  "stable_ok": true,
+  "within_budget": true,
+  "hard_gate_pass": true,
+  "hard_gate_errors": [],
+  "parts": [
+    {
+      "name": "walnut_board",
+      "triangles": 276,
+      "vertices": 140,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_cheese-wheel-board"
+      ],
+      "bbox_min_m": [
+        -0.18,
+        -0.125,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.18,
+        0.125,
+        0.022
+      ]
+    },
+    {
+      "name": "cheese_wheel",
+      "triangles": 758,
+      "vertices": 381,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_cheese-wheel-board"
+      ],
+      "bbox_min_m": [
+        -0.1486,
+        -0.053,
+        0.0216
+      ],
+      "bbox_max_m": [
+        0.0173,
+        0.1123,
+        0.0744
+      ]
+    },
+    {
+      "name": "cheese_wedge",
+      "triangles": 446,
+      "vertices": 225,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_cheese-wheel-board"
+      ],
+      "bbox_min_m": [
+        0.036,
+        -0.0359,
+        0.0216
+      ],
+      "bbox_max_m": [
+        0.1189,
+        0.0321,
+        0.0744
+      ]
+    },
+    {
+      "name": "knife_blade",
+      "triangles": 270,
+      "vertices": 131,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_cheese-wheel-board"
+      ],
+      "bbox_min_m": [
+        -0.1107,
+        -0.1022,
+        0.0216
+      ],
+      "bbox_max_m": [
+        0.0527,
+        -0.0581,
+        0.0296
+      ]
+    },
+    {
+      "name": "knife_ferrule",
+      "triangles": 80,
+      "vertices": 42,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_cheese-wheel-board"
+      ],
+      "bbox_min_m": [
+        0.0141,
+        -0.099,
+        0.022
+      ],
+      "bbox_max_m": [
+        0.0301,
+        -0.0841,
+        0.0335
+      ]
+    },
+    {
+      "name": "knife_handle",
+      "triangles": 166,
+      "vertices": 85,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_cheese-wheel-board"
+      ],
+      "bbox_min_m": [
+        0.0191,
+        -0.108,
+        0.0216
+      ],
+      "bbox_max_m": [
+        0.1317,
+        -0.0848,
+        0.0392
+      ]
+    }
+  ],
+  "built_at_utc": "2026-12-25T00:49:29.665580+00:00",
+  "blender_version": "4.5.13 LTS",
+  "texture_resolution": 2048,
+  "has_lod1": true,
+  "lod1_triangles": 1596,
+  "collider_triangles": 72,
+  "collider_mode": "convex",
+  "has_glass": false,
+  "has_emission": false,
+  "files": {
+    "fbx": {
+      "name": "cheese-wheel-board.fbx",
+      "bytes": 221820,
+      "sha256": "47d7fd6f34fde0a4b12b90f7093edd5b85b14adc0295c174cc77a5cb363417b1"
+    },
+    "glb": {
+      "name": "cheese-wheel-board.glb",
+      "bytes": 5050676,
+      "sha256": "d14fdfb9238e6785b62726f548ad688e199e24c30a8d963f418e162a423a6877"
+    },
+    "collider": {
+      "name": "cheese-wheel-board_collider.fbx",
+      "bytes": 13436,
+      "sha256": "b491955e2a899a1ed1e3dc70bd730d97ab88c295351b4cd52215ca49190d158d"
+    },
+    "lod1": {
+      "name": "cheese-wheel-board_lod1.fbx",
+      "bytes": 194444,
+      "sha256": "a769dc27616d08d96a74230d9bed1061f9d6ab8c00e94c99e2503fc5c88d6b8f"
+    }
+  },
+  "textures": {
+    "albedo": {
+      "name": "albedo.png",
+      "bytes": 1927796
+    },
+    "roughness": {
+      "name": "roughness.png",
+      "bytes": 645444
+    },
+    "metallic": {
+      "name": "metallic.png",
+      "bytes": 15615
+    },
+    "normal": {
+      "name": "normal.png",
+      "bytes": 485002
+    },
+    "ao": {
+      "name": "ao.png",
+      "bytes": 860828
+    },
+    "metallic_smoothness": {
+      "name": "metallic_smoothness.png",
+      "bytes": 893229
+    }
+  },
+  "reimport": {
+    "fbx": {
+      "ok": true,
+      "file": "cheese-wheel-board.fbx",
+      "file_bytes": 221820,
+      "mesh_objects": 1,
+      "vertices": 1004,
+      "triangles": 1996,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_cheese-wheel-board"
+      ],
+      "bbox_min_m": [
+        -0.18,
+        -0.125,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.18,
+        0.125,
+        0.0744
+      ],
+      "dimensions_m": [
+        0.36,
+        0.25,
+        0.0744
+      ]
+    },
+    "lod1": {
+      "ok": true,
+      "file": "cheese-wheel-board_lod1.fbx",
+      "file_bytes": 194444,
+      "mesh_objects": 1,
+      "vertices": 804,
+      "triangles": 1596,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_cheese-wheel-board"
+      ],
+      "bbox_min_m": [
+        -0.18,
+        -0.125,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.18,
+        0.125,
+        0.0744
+      ],
+      "dimensions_m": [
+        0.36,
+        0.25,
+        0.0744
+      ]
+    },
+    "glb": {
+      "ok": true,
+      "file": "cheese-wheel-board.glb",
+      "file_bytes": 5050676,
+      "mesh_objects": 1,
+      "vertices": 1924,
+      "triangles": 1996,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_cheese-wheel-board"
+      ],
+      "bbox_min_m": [
+        -0.18,
+        -0.125,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.18,
+        0.125,
+        0.0744
+      ],
+      "dimensions_m": [
+        0.36,
+        0.25,
+        0.0744
+      ]
+    }
+  }
+}

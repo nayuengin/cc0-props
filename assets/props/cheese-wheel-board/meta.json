@@ -1,0 +1,55 @@
+{
+  "id": "cheese-wheel-board",
+  "name_ja": "熟成チーズホイール＆ボード",
+  "name_en": "Aged Cheese Wheel & Knife Board",
+  "category": "food",
+  "budget_tier": "small",
+  "tags": [
+    "チーズ",
+    "チーズホイール",
+    "チーズナイフ",
+    "カッティングボード",
+    "ウォールナット",
+    "食べ物",
+    "cheese",
+    "cheese wheel",
+    "cheese knife",
+    "serving board",
+    "walnut",
+    "food"
+  ],
+  "description_ja": "金色のワックスで覆った熟成チーズのホイールから、ひと切れを切り出して添えたセットです。切り口にはワックスの厚みと、気孔のあるクリーム色の生地が見えます。先が二股に分かれた穴あきのステンレスナイフは、中子を口金と木の柄に差し込んだ構造で、面取りしたウォールナットのボードに載っています。",
+  "description_en": "A golden waxed wheel of aged cheese with one wedge cut free and set beside it. The cut faces show the thickness of the wax and a creamy paste with recessed eyes. A pierced, fork-tipped stainless knife, its tang seated through a ferrule into the wooden handle, rests on a bevelled walnut board.",
+  "license": "CC0-1.0",
+  "triangles": 1996,
+  "lod1_triangles": 1596,
+  "collider_triangles": 72,
+  "dimensions_m": [
+    0.36,
+    0.25,
+    0.0744
+  ],
+  "texture_resolution": 2048,
+  "has_lod1": true,
+  "has_glass": false,
+  "has_emission": false,
+  "formats": [
+    "fbx",
+    "glb",
+    "collider",
+    "lod1",
+    "unitypackage"
+  ],
+  "pbr_maps": [
+    "albedo",
+    "ao",
+    "metallic",
+    "metallic_smoothness",
+    "normal",
+    "roughness"
+  ],
+  "script_path": "scripts/props/food/cheese-wheel-board.py",
+  "hard_gate_pass": true,
+  "unity_verified": true,
+  "unity_version": "2022.3.22f1"
+}

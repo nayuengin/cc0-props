@@ -1,0 +1,57 @@
+{
+  "id": "matcha-tea-whisk-set",
+  "name_ja": "黒楽茶碗と茶筅の茶道セット",
+  "name_en": "Matcha Chawan & Bamboo Whisk Set",
+  "category": "japanese",
+  "budget_tier": "small",
+  "tags": [
+    "抹茶",
+    "茶碗",
+    "茶筅",
+    "茶杓",
+    "茶道",
+    "楽焼",
+    "お盆",
+    "matcha",
+    "chawan",
+    "chasen",
+    "chashaku",
+    "tea-ceremony",
+    "raku",
+    "japanese"
+  ],
+  "description_ja": "五つのゆるやかな山をもつ黒楽茶碗に、泡立てた薄茶をたたえた茶道具のひと揃いです。茶筅は穂を下にして青磁のくせ直しにかぶせ、煤竹の茶杓を手前に添えました。隅切りの黒塗り盆は、縁だけを朱で仕上げています。",
+  "description_en": "A thin-tea setting: a hand-built black raku bowl with a softly undulating lip, unglazed foot ring and whisked usucha, a bamboo chasen resting tines-down on its celadon kusenaoshi, and a smoked-bamboo chashaku, all on a corner-cut black lacquer tray with a vermilion rim.",
+  "license": "CC0-1.0",
+  "triangles": 1996,
+  "lod1_triangles": 1718,
+  "collider_triangles": 72,
+  "dimensions_m": [
+    0.31,
+    0.21,
+    0.141
+  ],
+  "texture_resolution": 2048,
+  "has_lod1": true,
+  "has_glass": false,
+  "has_emission": false,
+  "formats": [
+    "fbx",
+    "glb",
+    "collider",
+    "lod1",
+    "unitypackage"
+  ],
+  "pbr_maps": [
+    "albedo",
+    "ao",
+    "metallic",
+    "metallic_smoothness",
+    "normal",
+    "roughness"
+  ],
+  "script_path": "scripts/props/japanese/matcha-tea-whisk-set.py",
+  "hard_gate_pass": true,
+  "unity_verified": true,
+  "unity_version": "2022.3.22f1"
+}
