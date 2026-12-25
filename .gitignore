@@ -12,6 +12,7 @@ site/public/assets/
 site/public/downloads/
 site/public/reviews/
 site/public/data/
+site/public/og/
 dist/
 
 # Temporary / local working artifacts

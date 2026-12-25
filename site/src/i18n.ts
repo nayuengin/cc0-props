@@ -2,10 +2,12 @@ export type Lang = 'ja' | 'en';
 
 export const DICT: Record<Lang, Record<string, string>> = {
   ja: {
+    pageTitle: 'CC0 PROPS — 完全CC0 3Dモデルライブラリ（商用利用可・クレジット不要・Unity対応） | nayuengin',
     navCatalog: 'カタログ',
     navPacks: 'カテゴリパック',
     navUnity: 'Unity 導入',
     navLicense: 'CC0ライセンス',
+    navFaq: 'FAQ',
     heroTitle: 'そのまま置ける、\n完全CC0の\n3D Propsライブラリ。',
     heroLead:
       '商用利用可・クレジット表記不要・改変再配布自由。実寸メートル設計・底面原点・PBRベイク済み・FBX / GLB / UnityPackage同梱。Unityや各種3Dゲーム・映像制作にそのまま配置できます。',
@@ -17,6 +19,10 @@ export const DICT: Record<Lang, Record<string, string>> = {
     metricFormats: '対応形式',
     dragHint: 'ドラッグで回転',
     inspectBtn: '詳細・DL',
+    catalogKicker: 'BROWSE ALL CC0 3D MODELS',
+    catalogTitle: 'CC0 3Dモデル カタログ',
+    catalogDesc:
+      '全66点・12カテゴリの商用利用可・クレジット不要3D小道具モデル。ポリゴン数や同梱形式で絞り込み、ブラウザ上で3D形状を確認してそのままダウンロードできます。',
     trust1Title: '完全 CC0 1.0（パブリックドメイン）',
     trust1Desc: '商用・非商用・ゲーム開発・映像制作・3Dシーンまで制限なし。クレジット表記も不要。',
     trust2Title: 'Unity・3D制作 即投入設計',
@@ -24,6 +30,9 @@ export const DICT: Record<Lang, Record<string, string>> = {
     trust3Title: 'PBRベイク済み・標準フォーマット',
     trust3Desc: 'FBX・GLB・UnityPackage・各種PBRマップを収録し、主要3Dエンジンへそのまま組み込めます。',
     searchPlaceholder: '名前・タグで検索（例: 椅子, chair）',
+    polyFilterLabel: 'ポリゴン上限',
+    formatFilterLabel: '形式',
+    sortLabel: '並び替え',
     polyAll: 'ポリゴン数',
     poly1k: '≤ 1,000 tris（超軽量）',
     poly2k: '≤ 2,000 tris（小物 / モバイル向け）',
@@ -62,6 +71,26 @@ export const DICT: Record<Lang, Record<string, string>> = {
     canDo3: '形状・テクスチャ・シェーダーの自由な改変・再配布',
     canDo4: '全点100%オリジナル手続き造形＋Cycles手続きベイク（外部権利物・商標模倣ゼロ）',
     canDo5: '※ モデル自体の商標権・特許権はCC0の対象外です。現状有姿（AS-IS）での提供となります。',
+    faqTitle: 'よくある質問（FAQ）',
+    faqDesc: 'CC0 1.0ライセンスの範囲、商用利用・クレジット表記、同梱フォーマット、3Dエンジン互換性についての回答です。',
+    faq1Q: '商用利用やクレジット表記は必要ですか？',
+    faq1A:
+      '全モデルの3Dメッシュ・PBRテクスチャ・Unity Prefabは CC0 1.0 Universal（パブリックドメイン提供）で公開しています。個人・法人を問わず、商用ゲーム・映像制作・建築ビジュアライゼーション・各種3Dアプリに無料で利用でき、クレジット表記（著作権表示や作者名の記載）は一切不要です。形状やテクスチャの改変・再配布も自由に行えます。',
+    faq2Q: '各モデルにはどのファイル形式・テクスチャが同梱されていますか？',
+    faq2A:
+      '1モデルあたり、標準メッシュ（.fbx）・輪郭保持の軽量LOD1（_lod1.fbx）・簡易当たり判定メッシュ（_collider.fbx）・glTF 2.0バイナリ（.glb）・Cyclesベイク済みPBRテクスチャ一式（albedo.png、normal.png [OpenGL +Y]、roughness.png、metallic.png、ao.png、Unity用 metallic_smoothness.png、発光対応品のみ emission.png）・設定済みPrefab入りの Unity 2022.3 .unitypackage・CC0ライセンス文書を同梱しています。',
+    faq3Q: 'スケール・原点（ピボット）・座標軸はどう設計されていますか？',
+    faq3A:
+      '全点共通で実寸メートル設計（1 unit = 1.0 m）、トランスフォーム適用済み（Scale = 1, Rotation = 0）、底面中心原点（0, 0, 0）に統一しています。FBXは Unity 標準の Y-up / +Z前方、GLBは glTF 2.0 標準の Y-up 準拠のため、床や机のサーフェスへ配置するだけで浮きや沈み込みなく接地します。',
+    faq4Q: 'Unity（Built-in / URP / HDRP）以外のゲームエンジンや3DCGソフトでも使えますか？',
+    faq4A:
+      'はい。Unity 2022.3以降では .unitypackage をインポートするだけで Standard マテリアル・LODGroup・Collider 設定済みの Prefab を利用でき、URP / HDRP へのマテリアル変換にも対応します。Unreal Engine 5、Godot Engine 4、Blender、Three.js / WebGL など主要3D環境では、標準の .glb または .fbx と PBR PNG テクスチャをそのまま読み込めます。',
+    faq5Q: '外部アセットの混入や商標・著作権リスクはありませんか？',
+    faq5A:
+      '外部配布メッシュ・写真素材・サードパーティの商標ロゴや固有デザインを一切使用せず、全66点を Blender 4.5 の手続き型ジオメトリ生成スクリプトと Cycles 手続き型シェーダーベイクのみで100%オリジナル制作しています。各モデルの生成スクリプトパスと SHA-256 ハッシュを記録した来歴台帳（data/cc0-provenance.json）を公開しています。',
+    faq6Q: 'カテゴリ単位での一括ダウンロードやAI・プログラムからのカタログ参照は可能ですか？',
+    faq6A:
+      'はい。全12カテゴリごとの一括ZIPパック（cc0-props-<category>.zip）および個別モデルの全同梱ZIPを GitHub Release から無料で取得できます。また、機械可読カタログ（data/catalog.json）、来歴台帳（data/cc0-provenance.json）、AI検索・LLM向け仕様要約（llms.txt / llms-full.txt）を同一ドメイン上で公開しています。',
     dlgCc0Grant: '商用利用可・改変可・再配布可・クレジット表記不要',
     specHeading: 'TECHNICAL SPECS',
     allCategory: 'すべて',
@@ -73,6 +102,7 @@ export const DICT: Record<Lang, Record<string, string>> = {
     itemsUnit: '点',
     copied: 'コピー済み',
     copyLink: 'リンクをコピー',
+    openPage: '個別ページ ↗',
     gridCellPrefix: '1マス',
     spinPause: '回転を止める',
     spinPlay: '回転させる',
@@ -88,12 +118,20 @@ export const DICT: Record<Lang, Record<string, string>> = {
     specUnityFbx: 'FBX 標準対応',
     specPbr: 'PBRマップ',
     specLic: 'ライセンス',
+    viewHero: '斜め全体レンダー',
+    viewFront: '正面レンダー',
+    viewBack: '背面レンダー',
+    viewSide: '側面レンダー',
+    viewTop: '上面レンダー',
+    viewCloseup: 'ディテール接写レンダー',
   },
   en: {
+    pageTitle: 'CC0 PROPS — Free CC0 1.0 3D Props Library (Commercial OK · No Credit Needed) | nayuengin',
     navCatalog: 'Catalog',
     navPacks: 'Category Packs',
     navUnity: 'Unity Setup',
     navLicense: 'CC0 License',
+    navFaq: 'FAQ',
     heroTitle: 'Drop-In Ready,\n100% CC0\n3D Props Library.',
     heroLead:
       'Commercial use OK, zero attribution required. Real-world metric scale, bottom-center pivots, Cycles-baked PBR maps, FBX / GLB / UnityPackage prefabs ready for Unity, indie games, and 3D scenes.',
@@ -105,6 +143,10 @@ export const DICT: Record<Lang, Record<string, string>> = {
     metricFormats: 'Formats',
     dragHint: 'Drag to orbit',
     inspectBtn: 'Inspect & DL',
+    catalogKicker: 'BROWSE ALL CC0 3D MODELS',
+    catalogTitle: 'CC0 3D Props Catalog',
+    catalogDesc:
+      '66 public-domain 3D props across 12 categories. Filter by triangle budget or included format, inspect live 3D geometry in your browser, and download commercial-ready bundles with zero credit required.',
     trust1Title: 'True CC0 1.0 Public Domain',
     trust1Desc: 'Free for commercial games, 3D apps, films, and redistribution with zero attribution required.',
     trust2Title: 'Unity 2022.3 & 3D Game Ready',
@@ -112,6 +154,9 @@ export const DICT: Record<Lang, Record<string, string>> = {
     trust3Title: 'Baked PBR & Standard Formats',
     trust3Desc: 'Delivered as FBX, GLB, UnityPackage, and clean PBR maps ready for any modern 3D engine.',
     searchPlaceholder: 'Search props (e.g. chair, oak)',
+    polyFilterLabel: 'Polygon budget',
+    formatFilterLabel: 'Format',
+    sortLabel: 'Sort order',
     polyAll: 'Polygons',
     poly1k: '≤ 1,000 tris (Ultra-Light)',
     poly2k: '≤ 2,000 tris (Small / Mobile)',
@@ -150,6 +195,26 @@ export const DICT: Record<Lang, Record<string, string>> = {
     canDo3: 'Unrestricted modification, kitbashing, and redistribution',
     canDo4: '100% original procedural geometry & Cycles-baked procedural PBR (zero third-party IP or trademarks)',
     canDo5: 'Note: Provided AS-IS without warranty; CC0 waives copyright and related rights only.',
+    faqTitle: 'Frequently Asked Questions',
+    faqDesc: 'Clear answers on CC0 1.0 licensing, commercial permissions, included 3D formats, metric pivots, and engine compatibility.',
+    faq1Q: 'Are commercial use and zero attribution really allowed?',
+    faq1A:
+      'Yes. Every 3D mesh, baked PBR texture map, and Unity prefab is dedicated to the Public Domain under CC0 1.0 Universal. Individuals and studios may use, modify, and redistribute them freely in commercial or non-commercial games, films, architectural visualizations, and 3D apps with zero attribution required.',
+    faq2Q: 'Which file formats and PBR texture maps are included with each model?',
+    faq2A:
+      'Each prop bundle includes the LOD0 mesh (.fbx), contour-preserving lightweight LOD1 (_lod1.fbx), simplified collision mesh (_collider.fbx), glTF 2.0 binary (.glb), Cycles-baked PBR PNG maps (albedo, OpenGL +Y normal, roughness, metallic, ao, Unity-packed metallic_smoothness, plus emission where applicable), a pre-wired Unity 2022.3 .unitypackage prefab, and the CC0 license text.',
+    faq3Q: 'How are scale, pivot origin, and coordinate axes standardized?',
+    faq3A:
+      'All models use real-world metric units (1 unit = 1.0 m) with frozen transforms (Scale = 1, Rotation = 0) and a bottom-center origin at (0, 0, 0). FBX files use Unity Y-up / +Z forward, and GLB files follow the glTF 2.0 Y-up standard for immediate drop-in placement on floors and tabletops.',
+    faq4Q: 'Can I use these props in Unity URP/HDRP, Unreal Engine, Godot, or Blender?',
+    faq4A:
+      'Yes. Unity 2022.3+ projects can import the .unitypackage directly (pre-wired with Standard PBR Material, LODGroup, and Collider, convertible to URP/HDRP), while Unreal Engine 5, Godot 4, Blender, Three.js, and other 3D tools can load the standard .glb or .fbx with baked PBR PNG maps.',
+    faq5Q: 'How is clean CC0 provenance guaranteed against third-party IP or trademarks?',
+    faq5A:
+      'Zero third-party meshes, external photo textures, brand logos, or copyrighted designs are used. Every prop is 100% originally authored from reproducible Blender 4.5 Python geometry scripts and Cycles-baked procedural shader nodes, documented with SHA-256 hashes in data/cc0-provenance.json.',
+    faq6Q: 'Are bulk category ZIP downloads and machine-readable catalogs available?',
+    faq6A:
+      'Yes. All 12 category bulk ZIP packs (cc0-props-<category>.zip) and individual prop bundles are freely downloadable via GitHub Releases, alongside machine-readable endpoints at data/catalog.json, data/cc0-provenance.json, llms.txt, and llms-full.txt.',
     dlgCc0Grant: 'Commercial OK · Modify & Redistribute · No attribution required',
     specHeading: 'TECHNICAL SPECS',
     allCategory: 'All',
@@ -161,6 +226,7 @@ export const DICT: Record<Lang, Record<string, string>> = {
     itemsUnit: 'props',
     copied: 'COPIED',
     copyLink: 'Copy link',
+    openPage: 'Model page ↗',
     gridCellPrefix: 'Grid',
     spinPause: 'Pause',
     spinPlay: 'Spin',
@@ -176,5 +242,11 @@ export const DICT: Record<Lang, Record<string, string>> = {
     specUnityFbx: 'FBX Standard Ready',
     specPbr: 'PBR Maps',
     specLic: 'License',
+    viewHero: 'Three-quarter studio render',
+    viewFront: 'Front orthographic render',
+    viewBack: 'Rear render',
+    viewSide: 'Side profile render',
+    viewTop: 'Top view render',
+    viewCloseup: 'Close-up detail render',
   },
 };

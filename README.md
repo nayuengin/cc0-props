@@ -6,6 +6,8 @@ A curated, Unity-ready 3D props library of **66 models across 12 categories**, a
 
 - **Live Interactive Catalog**: https://nayuengin.github.io/cc0-props/
 - **Release Bulk Packs (ZIP)**: https://github.com/nayuengin/cc0-props/releases/tag/v1.1.0
+- **LLM / AI Retrieval Index (`llms.txt` / `llms-full.txt`)**: https://nayuengin.github.io/cc0-props/llms.txt / https://nayuengin.github.io/cc0-props/llms-full.txt
+- **XML Sitemap**: https://nayuengin.github.io/cc0-props/sitemap.xml
 - **Unity 2022.3 Import Record**: [`docs/unity-verification.md`](./docs/unity-verification.md) (**66 / 66**)
 - **CC0 Provenance Ledger**: [`ledger/cc0-provenance.json`](./ledger/cc0-provenance.json)
 - **License**: [CC0 1.0 Universal (Public Domain Dedication)](./LICENSE)

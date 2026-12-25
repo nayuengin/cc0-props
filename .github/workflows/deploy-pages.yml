@@ -38,10 +38,18 @@ jobs:
           cache: "pnpm"
           cache-dependency-path: site/pnpm-lock.yaml
 
-      - name: Compile catalog and stage downloadable bundles
+      - name: Install CJK fonts and Pillow for OGP card generation
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends fonts-noto-cjk fonts-dejavu-core
+          python3 -m pip install --upgrade pip Pillow
+
+      - name: Compile catalog, stage downloadable bundles, and generate OGP & SEO assets
         run: |
           python3 pipeline/update_ledger_and_catalog.py
           python3 pipeline/stage_site_assets.py --use-release-config
+          python3 pipeline/generate_seo_and_ogp.py --prebuild
+          python3 pipeline/check_leaks.py
 
       - name: Install site dependencies
         working-directory: site
@@ -50,6 +58,9 @@ jobs:
       - name: Build static site
         working-directory: site
         run: pnpm run build
+
+      - name: Pre-render semantic catalog and static category/prop pages
+        run: python3 pipeline/generate_seo_and_ogp.py --postbuild
 
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3

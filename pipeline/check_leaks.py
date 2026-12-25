@@ -33,11 +33,19 @@ FORBIDDEN_PLATFORM_PATTERNS = [
     (re.compile(r"\bfilamented\b", re.IGNORECASE), "forbidden Filamented wording"),
     (re.compile(r"ワールド"), "forbidden VRChat-world wording"),
 ]
-PLATFORM_CHECK_PREFIXES = ("site/", "README.md", "assets/props/", "scripts/props/", "pipeline/build_prop.py", "pipeline/prompts.py")
+PLATFORM_CHECK_PREFIXES = (
+    "site/",
+    "README.md",
+    "assets/props/",
+    "scripts/props/",
+    "pipeline/build_prop.py",
+    "pipeline/prompts.py",
+    "pipeline/generate_seo_and_ogp.py",
+)
 
 TEXT_EXTS = {
     ".py", ".md", ".txt", ".json", ".js", ".mjs", ".ts", ".tsx", ".jsx",
-    ".css", ".html", ".yml", ".yaml", ".toml", ".sh", ".cs", ".svg", ".astro",
+    ".css", ".html", ".yml", ".yaml", ".toml", ".sh", ".cs", ".svg", ".astro", ".xml",
 }
 
 
@@ -76,7 +84,9 @@ def main() -> int:
             rel in PLATFORM_CHECK_PREFIXES
             or any(rel.startswith(pfx) for pfx in PLATFORM_CHECK_PREFIXES if pfx.endswith("/"))
         ) and not rel.startswith("site/src/data/catalog.json")
-        check_site_pass = rel in ("site/index.html", "site/src/i18n.ts", "site/src/main.ts")
+        check_site_pass = (
+            rel.startswith("site/") and not rel.startswith("site/src/data/catalog.json")
+        ) or rel == "pipeline/generate_seo_and_ogp.py"
         for lineno, line in enumerate(text.splitlines(), 1):
             for pat, reason in FORBIDDEN_PATTERNS:
                 if pat.search(line):

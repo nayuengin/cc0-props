@@ -7,9 +7,32 @@ import { PropViewer3D, type ViewMode } from './viewer3d';
 const catalog = catalogJson as unknown as CatalogData;
 const BASE = import.meta.env.BASE_URL || './';
 
+const VIEW_LABEL_KEYS: Record<string, string> = {
+  hero: 'viewHero',
+  front: 'viewFront',
+  back: 'viewBack',
+  side: 'viewSide',
+  top: 'viewTop',
+  closeup: 'viewCloseup',
+};
+
 function resolveUrl(pathOrUrl: string): string {
-  if (/^https?:\/\//i.test(pathOrUrl)) return pathOrUrl;
+  if (/^https?:\/\//i.test(pathOrUrl)) {
+    return pathOrUrl;
+  }
   return `${BASE}${pathOrUrl}`;
+}
+
+function propDedicatedPath(propId: string): string {
+  return `${BASE}props/${propId}/`;
+}
+
+function categoryDedicatedPath(catId: string): string {
+  return `${BASE}category/${catId}/`;
+}
+
+function isPlainPrimaryClick(ev: MouseEvent): boolean {
+  return ev.button === 0 && !ev.ctrlKey && !ev.metaKey && !ev.shiftKey && !ev.altKey;
 }
 
 let currentLang: Lang = (localStorage.getItem('cc0-lang') === 'en' ? 'en' : 'ja') as Lang;
@@ -25,15 +48,27 @@ let heroStageActivated = false;
 let dlgViewer: PropViewer3D | null = null;
 let activeProp: PropItem | null = null;
 
+function syncDocumentTitle(): void {
+  if (activeProp !== null) {
+    document.title = `${propTitle(activeProp)} (${propSubtitle(activeProp)}) — CC0 PROPS`;
+  } else {
+    document.title = t('pageTitle');
+  }
+}
+
 function syncSpinButton(isSpinning: boolean): void {
   const btn = document.getElementById('heroSpinBtn');
-  if (!btn) return;
+  if (btn === null) {
+    return;
+  }
   btn.textContent = isSpinning ? t('spinPause') : t('spinPlay');
 }
 
 function revealResults(force = false): void {
   const section = document.getElementById('catalog');
-  if (!section) return;
+  if (section === null) {
+    return;
+  }
   if (force || section.getBoundingClientRect().top < 0) {
     section.scrollIntoView({ behavior: 'instant', block: 'start' });
   }
@@ -44,8 +79,12 @@ function t(key: string): string {
 }
 
 function fmtBytes(bytes?: number): string {
-  if (!bytes || bytes <= 0) return '';
-  if (bytes < 1024 * 1024) return `${Math.max(1, Math.round(bytes / 1024))} KB`;
+  if (bytes === undefined || bytes <= 0) {
+    return '';
+  }
+  if (bytes < 1024 * 1024) {
+    return `${Math.max(1, Math.round(bytes / 1024))} KB`;
+  }
   return `${(bytes / (1024 * 1024)).toFixed(1)} MB`;
 }
 
@@ -71,20 +110,33 @@ function propDesc(p: PropItem): string {
 
 function categoryName(catId: string): string {
   const found = catalog.categories.find((c) => c.id === catId);
-  if (!found) return catId;
+  if (found === undefined) {
+    return catId;
+  }
   return currentLang === 'ja' ? found.name_ja : found.name_en;
+}
+
+function propImageAlt(p: PropItem, viewKey = 'hero'): string {
+  const catLabel = categoryName(p.category);
+  const viewLabel = t(VIEW_LABEL_KEYS[viewKey] ?? 'viewHero');
+  if (currentLang === 'ja') {
+    return `${p.name_ja}（${p.name_en}）— ${catLabel}のCC0 3Dモデル（${p.triangles.toLocaleString()} tris・${viewLabel}）`;
+  }
+  return `${p.name_en} (${p.name_ja}) — CC0 3D prop in ${catLabel} (${p.triangles.toLocaleString()} tris, ${viewLabel})`;
 }
 
 // ---------------- THEME TOGGLE (Modern Web Guidance compliant 2-state reverting to system) ----------------
 function initThemeToggle(): void {
   const btn = document.getElementById('themeToggle');
   const meta = document.querySelector<HTMLMetaElement>('meta[name="color-scheme"]');
-  if (!btn || !meta) return;
+  if (btn === null || meta === null) {
+    return;
+  }
 
   btn.addEventListener('click', () => {
     const sysDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
     const stored = localStorage.getItem('cc0-color-scheme');
-    const currentDark = stored ? stored === 'dark' : sysDark;
+    const currentDark = stored !== null ? stored === 'dark' : sysDark;
     const target = currentDark ? 'light' : 'dark';
     const matchesSys = (target === 'dark') === sysDark;
     try {
@@ -111,25 +163,37 @@ function initThemeToggle(): void {
 function applyI18n(): void {
   document.documentElement.lang = currentLang;
   const label = document.getElementById('langLabel');
-  if (label) label.textContent = currentLang === 'ja' ? 'EN' : '日本語';
+  if (label !== null) {
+    label.textContent = currentLang === 'ja' ? 'EN' : '日本語';
+  }
 
   document.querySelectorAll<HTMLElement>('[data-i18n]').forEach((el) => {
     const k = el.dataset.i18n;
-    if (k && DICT[currentLang][k]) el.textContent = DICT[currentLang][k];
+    if (k !== undefined && DICT[currentLang][k] !== undefined) {
+      el.textContent = DICT[currentLang][k];
+    }
   });
   document.querySelectorAll<HTMLInputElement>('[data-i18n-placeholder]').forEach((el) => {
     const k = el.dataset.i18nPlaceholder;
-    if (k && DICT[currentLang][k]) el.placeholder = DICT[currentLang][k];
+    if (k !== undefined && DICT[currentLang][k] !== undefined) {
+      el.placeholder = DICT[currentLang][k];
+    }
   });
 
   renderStats();
   renderCategories();
   renderGrid();
   renderPacks();
-  updateHeroDisplay(false);
-  if (heroViewer) syncSpinButton(heroViewer.isAutoRotate());
-  else syncSpinButton(!window.matchMedia('(prefers-reduced-motion: reduce)').matches);
-  if (activeProp) populateDialogMeta(activeProp);
+  void updateHeroDisplay(false);
+  if (heroViewer !== null) {
+    syncSpinButton(heroViewer.isAutoRotate());
+  } else {
+    syncSpinButton(!window.matchMedia('(prefers-reduced-motion: reduce)').matches);
+  }
+  if (activeProp !== null) {
+    populateDialogMeta(activeProp);
+  }
+  syncDocumentTitle();
 }
 
 function renderStats(): void {
@@ -137,23 +201,39 @@ function renderStats(): void {
   const elProps = document.getElementById('statTotalProps');
   const elCats = document.getElementById('statTotalCats');
   const elArch = document.getElementById('heroArchiveCount');
-  if (elProps) elProps.textContent = `${catalog.total_props}`;
-  if (elCats) elCats.textContent = `${nonEmptyCats}`;
-  if (elArch) elArch.textContent = `${catalog.total_props} CC0 MODELS · UNITY & 3D GAMES`;
+  if (elProps !== null) {
+    elProps.textContent = `${catalog.total_props}`;
+  }
+  if (elCats !== null) {
+    elCats.textContent = `${nonEmptyCats}`;
+  }
+  if (elArch !== null) {
+    elArch.textContent = `${catalog.total_props} CC0 MODELS · UNITY & 3D GAMES`;
+  }
 }
 
 // ---------------- HERO 3D STAGE ----------------
 function getHeroCandidates(): PropItem[] {
-  const preferred = ['oak-cafe-chair', 'brass-bankers-lamp', 'stone-toro-lantern', 'retro-crt-monitor', 'vintage-globe-brass', 'iron-bound-treasure-chest', 'spellbook-lectern'];
+  const preferred = [
+    'oak-cafe-chair',
+    'brass-bankers-lamp',
+    'stone-toro-lantern',
+    'retro-crt-monitor',
+    'vintage-globe-brass',
+    'iron-bound-treasure-chest',
+    'spellbook-lectern',
+  ];
   const picks = preferred
     .map((id) => catalog.props.find((p) => p.id === id))
-    .filter((p): p is PropItem => Boolean(p));
+    .filter((p): p is PropItem => p !== undefined);
   return picks.length > 0 ? picks : catalog.props.slice(0, 6);
 }
 
 async function updateHeroDisplay(reloadModel = true): Promise<void> {
   const candidates = getHeroCandidates();
-  if (candidates.length === 0) return;
+  if (candidates.length === 0) {
+    return;
+  }
   const prop = candidates[heroIndex % candidates.length];
 
   const nameEl = document.getElementById('heroPropName');
@@ -161,20 +241,32 @@ async function updateHeroDisplay(reloadModel = true): Promise<void> {
   const fallbackImg = document.getElementById('heroFallbackImg') as HTMLImageElement | null;
   const maxDim = Math.max(...prop.dimensions_m);
   const cellCm = maxDim < 0.35 ? 5 : maxDim < 1.2 ? 10 : 50;
-  if (nameEl) nameEl.textContent = propTitle(prop);
-  if (specEl)
+  if (nameEl !== null) {
+    nameEl.textContent = propTitle(prop);
+  }
+  if (specEl !== null) {
     specEl.textContent = `${prop.triangles.toLocaleString()} tris · ${fmtDims(prop.dimensions_m)} · ${t('gridCellPrefix')} ${cellCm} cm`;
-  if (fallbackImg && reloadModel) {
-    fallbackImg.classList.remove('is-hidden');
-    fallbackImg.src = `${BASE}assets/props/${prop.id}/previews/hero.webp`;
-    fallbackImg.alt = propTitle(prop);
+  }
+  if (fallbackImg !== null) {
+    fallbackImg.alt = propImageAlt(prop, 'hero');
+    if (reloadModel) {
+      fallbackImg.classList.remove('is-hidden');
+      const targetSrc = `${BASE}assets/props/${prop.id}/previews/hero.webp`;
+      if (!fallbackImg.getAttribute('src')?.endsWith(`assets/props/${prop.id}/previews/hero.webp`)) {
+        fallbackImg.src = targetSrc;
+      }
+    }
   }
 
   if (reloadModel) {
-    if (!heroStageActivated) return;
+    if (!heroStageActivated) {
+      return;
+    }
     const canvas = document.getElementById('heroCanvas') as HTMLCanvasElement | null;
-    if (!canvas) return;
-    if (!heroViewer) {
+    if (canvas === null) {
+      return;
+    }
+    if (heroViewer === null) {
       const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
       heroViewer = new PropViewer3D(canvas, {
         autoRotate: !reduced,
@@ -185,8 +277,10 @@ async function updateHeroDisplay(reloadModel = true): Promise<void> {
       syncSpinButton(!reduced);
     }
     try {
-      const ok = await heroViewer.loadGlb(prop.files.glb?.url || `${BASE}assets/props/${prop.id}/${prop.id}.glb`);
-      if (ok) fallbackImg?.classList.add('is-hidden');
+      const ok = await heroViewer.loadGlb(prop.files.glb?.url ?? `${BASE}assets/props/${prop.id}/${prop.id}.glb`);
+      if (ok) {
+        fallbackImg?.classList.add('is-hidden');
+      }
     } catch {
       fallbackImg?.classList.remove('is-hidden');
     }
@@ -201,15 +295,20 @@ function initHeroControls(): void {
   });
   document.getElementById('heroInspectBtn')?.addEventListener('click', () => {
     const candidates = getHeroCandidates();
-    if (candidates.length > 0) openPropDialog(candidates[heroIndex % candidates.length]);
+    if (candidates.length > 0) {
+      void openPropDialog(candidates[heroIndex % candidates.length]);
+    }
   });
   document.getElementById('heroSpinBtn')?.addEventListener('click', () => {
-    if (!heroViewer) return;
+    if (heroViewer === null) {
+      return;
+    }
     heroViewer.setAutoRotate(!heroViewer.isAutoRotate());
   });
   document.querySelectorAll<HTMLButtonElement>('[data-hero-mode]').forEach((btn) => {
     btn.addEventListener('click', () => {
-      const mode = (btn.dataset.heroMode || 'pbr') as ViewMode;
+      const raw = btn.dataset.heroMode;
+      const mode: ViewMode = raw === 'clay' || raw === 'wire' ? raw : 'pbr';
       document.querySelectorAll('[data-hero-mode]').forEach((b) => {
         const active = b === btn;
         b.classList.toggle('is-active', active);
@@ -221,20 +320,22 @@ function initHeroControls(): void {
 
   // Lazy-activate Hero 3D GLB only when stage enters/nears viewport and no prop dialog is open
   const wrap = document.getElementById('heroStageWrap');
-  const startHeroIfReady = () => {
+  const startHeroIfReady = (): void => {
     const dlg = document.getElementById('propDialog') as HTMLDialogElement | null;
-    if (dlg?.open) return;
+    if (dlg?.open === true) {
+      return;
+    }
     if (!heroStageActivated) {
       heroStageActivated = true;
       void updateHeroDisplay(true);
     }
   };
-  if (wrap && typeof IntersectionObserver !== 'undefined') {
+  if (wrap !== null && typeof IntersectionObserver !== 'undefined') {
     const io = new IntersectionObserver(
       (entries) => {
         if (entries.some((e) => e.isIntersecting)) {
           const dlg = document.getElementById('propDialog') as HTMLDialogElement | null;
-          if (!dlg?.open) {
+          if (dlg?.open !== true) {
             io.disconnect();
             startHeroIfReady();
           }
@@ -254,15 +355,29 @@ function getFilteredProps(): PropItem[] {
   const maxTris = polyLimit === 'all' ? Infinity : Number(polyLimit);
 
   const list = catalog.props.filter((p) => {
-    if (selectedCategory !== 'all' && p.category !== selectedCategory) return false;
-    if (p.triangles > maxTris) return false;
-    if (formatFilter === 'unitypackage' && !p.formats.includes('unitypackage')) return false;
-    if (formatFilter === 'lod1' && !p.has_lod1) return false;
-    if (formatFilter === 'fbx' && !p.formats.includes('fbx')) return false;
-    if (formatFilter === 'glb' && !p.formats.includes('glb')) return false;
-    if (formatFilter === 'emission' && !p.has_emission) return false;
+    if (selectedCategory !== 'all' && p.category !== selectedCategory) {
+      return false;
+    }
+    if (p.triangles > maxTris) {
+      return false;
+    }
+    if (formatFilter === 'unitypackage' && !p.formats.includes('unitypackage')) {
+      return false;
+    }
+    if (formatFilter === 'lod1' && !p.has_lod1) {
+      return false;
+    }
+    if (formatFilter === 'fbx' && !p.formats.includes('fbx')) {
+      return false;
+    }
+    if (formatFilter === 'glb' && !p.formats.includes('glb')) {
+      return false;
+    }
+    if (formatFilter === 'emission' && !p.has_emission) {
+      return false;
+    }
 
-    if (q) {
+    if (q !== '') {
       const hay = [
         p.id,
         p.name_ja,
@@ -298,38 +413,46 @@ function getFilteredProps(): PropItem[] {
     const idx = FEATURED.indexOf(p.id);
     return idx >= 0 ? idx : FEATURED.length;
   };
-  if (sortMode === 'curated') list.sort((a, b) => featRank(a) - featRank(b));
-  else if (sortMode === 'tris_asc') list.sort((a, b) => a.triangles - b.triangles);
-  else if (sortMode === 'tris_desc') list.sort((a, b) => b.triangles - a.triangles);
-  else if (sortMode === 'name_asc') list.sort((a, b) => propTitle(a).localeCompare(propTitle(b)));
+  if (sortMode === 'curated') {
+    list.sort((a, b) => featRank(a) - featRank(b));
+  } else if (sortMode === 'tris_asc') {
+    list.sort((a, b) => a.triangles - b.triangles);
+  } else if (sortMode === 'tris_desc') {
+    list.sort((a, b) => b.triangles - a.triangles);
+  } else if (sortMode === 'name_asc') {
+    list.sort((a, b) => propTitle(a).localeCompare(propTitle(b)));
+  }
   return list;
 }
 
 function renderCategories(): void {
   const strip = document.getElementById('categoryStrip');
-  if (!strip) return;
+  if (strip === null) {
+    return;
+  }
   strip.innerHTML = '';
 
-  const makePill = (id: string, label: string, count: number) => {
+  const makePill = (id: string, label: string, count: number): HTMLButtonElement => {
     const btn = document.createElement('button');
     btn.type = 'button';
-    btn.role = 'tab';
-    btn.className = `cat-pill${selectedCategory === id ? ' is-active' : ''}`;
-    btn.setAttribute('aria-selected', String(selectedCategory === id));
+    const isActive = selectedCategory === id;
+    btn.className = `cat-pill${isActive ? ' is-active' : ''}`;
+    btn.setAttribute('aria-pressed', String(isActive));
     btn.innerHTML = `<span>${label}</span><span class="pill-count">${count}</span>`;
     btn.addEventListener('click', () => {
       selectedCategory = id;
       renderCategories();
       renderGrid();
       revealResults();
-      document.querySelector<HTMLButtonElement>('.cat-pill.is-active')?.focus({ preventScroll: true });
     });
     return btn;
   };
 
   strip.appendChild(makePill('all', t('allCategory'), catalog.total_props));
   for (const cat of catalog.categories) {
-    if (cat.count === 0) continue;
+    if (cat.count === 0) {
+      continue;
+    }
     strip.appendChild(makePill(cat.id, currentLang === 'ja' ? cat.name_ja : cat.name_en, cat.count));
   }
 }
@@ -339,7 +462,9 @@ function renderGrid(): void {
   const empty = document.getElementById('emptyState');
   const countEl = document.getElementById('resultsCount');
   const resetBtn = document.getElementById('resetFiltersBtn');
-  if (!grid || !empty || !countEl || !resetBtn) return;
+  if (grid === null || empty === null || countEl === null || resetBtn === null) {
+    return;
+  }
 
   const filtered = getFilteredProps();
   const hasFilter = selectedCategory !== 'all' || searchQuery.trim() !== '' || polyLimit !== 'all' || formatFilter !== 'all';
@@ -359,39 +484,58 @@ function renderGrid(): void {
 
     const heroSrc = `${BASE}assets/props/${prop.id}/previews/hero.webp`;
     const altKey = prop.previews.includes('closeup') ? 'closeup' : prop.previews.includes('side') ? 'side' : '';
-    const altSrc = altKey ? `${BASE}assets/props/${prop.id}/previews/${altKey}.webp` : '';
-    const zipHref = resolveUrl(prop.bundle_zip_url || `downloads/props/${prop.id}.zip`);
+    const altSrc = altKey !== '' ? `${BASE}assets/props/${prop.id}/previews/${altKey}.webp` : '';
+    const zipHref = resolveUrl(prop.bundle_zip_url ?? `downloads/props/${prop.id}.zip`);
     const zipSize = fmtBytes(prop.bundle_zip_bytes);
+    const propHref = propDedicatedPath(prop.id);
+    const catHref = categoryDedicatedPath(prop.category);
+    const titleText = propTitle(prop);
+    const quickAria = currentLang === 'ja' ? `3Dプレビュー: ${titleText}` : `3D preview: ${titleText}`;
+    const zipLabel = `ZIP${zipSize !== '' ? ` ${zipSize}` : ''}`;
+    const zipAria = currentLang === 'ja' ? `${zipLabel} ダウンロード: ${titleText}` : `${zipLabel} download: ${titleText}`;
 
     card.innerHTML = `
-      <div class="card-media" data-open="${prop.id}">
-        <img src="${heroSrc}" alt="${propTitle(prop)}" loading="lazy" decoding="async" width="480" height="360" />
-        ${altSrc ? `<img class="img-alt" src="${altSrc}" alt="" aria-hidden="true" loading="lazy" fetchpriority="low" decoding="async" width="480" height="360" />` : ''}
+      <figure class="card-media" data-open="${prop.id}">
+        <img src="${heroSrc}" alt="${propImageAlt(prop, 'hero')}" loading="lazy" decoding="async" width="480" height="360" />
+        ${altSrc !== '' ? `<img class="img-alt" src="${altSrc}" alt="" aria-hidden="true" loading="lazy" decoding="async" width="480" height="360" />` : ''}
         <div class="card-badges">
           <span class="micro-tag">CC0</span>
           ${prop.formats.includes('unitypackage') ? '<span class="micro-tag">UNITY</span>' : ''}
         </div>
         <div class="card-quick">
-          <button type="button" class="quick-btn" data-open="${prop.id}">3D</button>
+          <button type="button" class="quick-btn" data-open="${prop.id}" aria-label="${quickAria}">3D</button>
         </div>
-      </div>
+      </figure>
       <div class="card-info">
-        <button type="button" class="card-title-btn" data-open="${prop.id}">${propTitle(prop)}</button>
-        <div class="card-sub">${propSubtitle(prop)} · <span class="card-cat">${categoryName(prop.category)}</span></div>
+        <h3 class="card-heading">
+          <a class="card-title-btn" href="${propHref}" data-open-link="${prop.id}">${titleText}</a>
+        </h3>
+        <div class="card-sub">${propSubtitle(prop)} · <a class="card-cat" href="${catHref}">${categoryName(prop.category)}</a></div>
         <div class="card-specs mono">
           <div class="card-metrics-pair">
             <span>${prop.triangles.toLocaleString()} tris</span>
             <span>${fmtDims(prop.dimensions_m)}</span>
           </div>
-          <a class="quick-btn card-zip-btn" href="${zipHref}" download="${prop.id}.zip">ZIP${zipSize ? ` ${zipSize}` : ''}</a>
+          <a class="quick-btn card-zip-btn" href="${zipHref}" download="${prop.id}.zip" aria-label="${zipAria}">${zipLabel}</a>
         </div>
       </div>
     `;
 
     card.querySelectorAll<HTMLElement>('[data-open]').forEach((el) => {
       el.addEventListener('click', (ev) => {
-        if ((ev.target as HTMLElement).closest('a')) return;
-        openPropDialog(prop);
+        if ((ev.target as HTMLElement).closest('a') !== null) {
+          return;
+        }
+        void openPropDialog(prop);
+      });
+    });
+
+    card.querySelectorAll<HTMLAnchorElement>('[data-open-link]').forEach((link) => {
+      link.addEventListener('click', (ev) => {
+        if (isPlainPrimaryClick(ev)) {
+          ev.preventDefault();
+          void openPropDialog(prop);
+        }
       });
     });
 
@@ -402,15 +546,22 @@ function renderGrid(): void {
 
 function renderPacks(): void {
   const grid = document.getElementById('packsGrid');
-  if (!grid) return;
+  if (grid === null) {
+    return;
+  }
   grid.innerHTML = '';
 
   for (const cat of catalog.categories) {
-    if (cat.count === 0 || !cat.pack_zip_file) continue;
+    if (cat.count === 0 || !cat.pack_zip_file) {
+      continue;
+    }
     const card = document.createElement('article');
     card.className = 'pack-card';
     const title = currentLang === 'ja' ? cat.name_ja : cat.name_en;
     const sub = currentLang === 'ja' ? cat.name_en : cat.name_ja;
+    const packSize = fmtBytes(cat.pack_zip_bytes);
+    const catHref = categoryDedicatedPath(cat.id);
+    const dlAria = `${t('packDownload')} (${packSize}) — ${title}`;
     const thumbs = catalog.props
       .filter((p) => p.category === cat.id)
       .slice(0, 4)
@@ -422,15 +573,15 @@ function renderPacks(): void {
     card.innerHTML = `
       <div class="pack-card-top">
         <div>
-          <h3>${title}</h3>
+          <h3><a class="pack-title-link" href="${catHref}">${title}</a></h3>
           <div class="pack-meta">${sub}</div>
         </div>
         <span class="mono pack-meta">${cat.count} ${t('itemsUnit')}</span>
       </div>
-      <div class="pack-thumbs">${thumbs}</div>
-      <a class="pack-dl-btn" href="${resolveUrl(cat.pack_zip_file)}" download="cc0-props-${cat.id}.zip">
+      <div class="pack-thumbs" aria-hidden="true">${thumbs}</div>
+      <a class="pack-dl-btn" href="${resolveUrl(cat.pack_zip_file)}" download="cc0-props-${cat.id}.zip" aria-label="${dlAria}">
         <span>${t('packDownload')}</span>
-        <span class="mono">${fmtBytes(cat.pack_zip_bytes)}</span>
+        <span class="mono">${packSize}</span>
       </a>
     `;
     grid.appendChild(card);
@@ -439,46 +590,59 @@ function renderPacks(): void {
 
 // ---------------- PROP INSPECTOR DIALOG ----------------
 function populateDialogMeta(prop: PropItem): void {
-  const setTxt = (id: string, val: string) => {
+  const setTxt = (id: string, val: string): void => {
     const el = document.getElementById(id);
-    if (el) el.textContent = val;
+    if (el !== null) {
+      el.textContent = val;
+    }
   };
   setTxt('dlgCategory', `${categoryName(prop.category)} · ${propSubtitle(prop)}`);
   setTxt('dlgTitle', propTitle(prop));
   setTxt('dlgDesc', propDesc(prop));
 
+  const pageLink = document.getElementById('dlgPageLink') as HTMLAnchorElement | null;
+  if (pageLink !== null) {
+    pageLink.href = propDedicatedPath(prop.id);
+    pageLink.textContent = t('openPage');
+  }
+
+  const shareBtn = document.getElementById('dlgShareBtn');
+  if (shareBtn !== null) {
+    shareBtn.textContent = t('copyLink');
+  }
+
   // Download buttons
   const dlWrap = document.getElementById('dlgDownloads');
-  if (dlWrap) {
+  if (dlWrap !== null) {
     const items: { label: string; href: string; dl: string; size: string; primary?: boolean }[] = [
       {
         label: t('downloadBundle'),
-        href: resolveUrl(prop.bundle_zip_url || `downloads/props/${prop.id}.zip`),
+        href: resolveUrl(prop.bundle_zip_url ?? `downloads/props/${prop.id}.zip`),
         dl: `${prop.id}.zip`,
         size: fmtBytes(prop.bundle_zip_bytes),
         primary: true,
       },
     ];
-    if (prop.files.unitypackage) {
+    if (prop.files.unitypackage !== undefined) {
       items.push({
         label: t('downloadUnity'),
-        href: prop.files.unitypackage.url || `${BASE}assets/props/${prop.id}/${prop.files.unitypackage.file}`,
+        href: prop.files.unitypackage.url ?? `${BASE}assets/props/${prop.id}/${prop.files.unitypackage.file}`,
         dl: prop.files.unitypackage.file,
         size: fmtBytes(prop.files.unitypackage.bytes),
       });
     }
-    if (prop.files.glb) {
+    if (prop.files.glb !== undefined) {
       items.push({
         label: t('downloadGlb'),
-        href: prop.files.glb.url || `${BASE}assets/props/${prop.id}/${prop.files.glb.file}`,
+        href: prop.files.glb.url ?? `${BASE}assets/props/${prop.id}/${prop.files.glb.file}`,
         dl: prop.files.glb.file,
         size: fmtBytes(prop.files.glb.bytes),
       });
     }
-    if (prop.files.fbx) {
+    if (prop.files.fbx !== undefined) {
       items.push({
         label: t('downloadFbx'),
-        href: prop.files.fbx.url || `${BASE}assets/props/${prop.id}/${prop.files.fbx.file}`,
+        href: prop.files.fbx.url ?? `${BASE}assets/props/${prop.id}/${prop.files.fbx.file}`,
         dl: prop.files.fbx.file,
         size: fmtBytes(prop.files.fbx.bytes),
       });
@@ -486,7 +650,7 @@ function populateDialogMeta(prop: PropItem): void {
     dlWrap.innerHTML = items
       .map(
         (it) => `
-      <a class="dl-btn${it.primary ? ' is-primary' : ''}" href="${it.href}" download="${it.dl}">
+      <a class="dl-btn${it.primary === true ? ' is-primary' : ''}" href="${it.href}" download="${it.dl}">
         <span>${it.label}</span>
         <span class="dl-size">${it.size}</span>
       </a>`
@@ -496,7 +660,7 @@ function populateDialogMeta(prop: PropItem): void {
 
   // Tech Specs
   const specsEl = document.getElementById('dlgSpecs');
-  if (specsEl) {
+  if (specsEl !== null) {
     const [w, d, h] = prop.dimensions_m;
     const rows = [
       [t('specTris'), `${prop.triangles.toLocaleString()} tris`],
@@ -508,14 +672,12 @@ function populateDialogMeta(prop: PropItem): void {
       [t('specPbr'), prop.pbr_maps.join(', ')],
       [t('specLic'), 'CC0 1.0 Public Domain'],
     ];
-    specsEl.innerHTML = rows
-      .map(([k, v]) => `<div class="spec-row"><dt>${k}</dt><dd>${v}</dd></div>`)
-      .join('');
+    specsEl.innerHTML = rows.map(([k, v]) => `<div class="spec-row"><dt>${k}</dt><dd>${v}</dd></div>`).join('');
   }
 
   // Tags
   const tagsEl = document.getElementById('dlgTags');
-  if (tagsEl) {
+  if (tagsEl !== null) {
     tagsEl.innerHTML = '';
     for (const tag of prop.tags) {
       const b = document.createElement('button');
@@ -525,7 +687,9 @@ function populateDialogMeta(prop: PropItem): void {
       b.addEventListener('click', () => {
         closeDialog();
         const inp = document.getElementById('searchInput') as HTMLInputElement | null;
-        if (inp) inp.value = tag;
+        if (inp !== null) {
+          inp.value = tag;
+        }
         searchQuery = tag;
         renderGrid();
         revealResults(true);
@@ -536,24 +700,38 @@ function populateDialogMeta(prop: PropItem): void {
 
   // Studio renders gallery
   const mainImg = document.getElementById('dlgMainImg') as HTMLImageElement | null;
+  const captionEl = document.getElementById('dlgGalleryCaption');
   const thumbs = document.getElementById('dlgThumbs');
-  if (mainImg && thumbs) {
-    const imgs: { label: string; src: string }[] = prop.previews.map((k) => ({
-      label: k.toUpperCase(),
+  if (mainImg !== null && thumbs !== null) {
+    const imgs = prop.previews.map((k) => ({
+      key: k,
+      code: k.toUpperCase(),
+      viewDesc: t(VIEW_LABEL_KEYS[k] ?? 'viewHero'),
+      alt: propImageAlt(prop, k),
       src: `${BASE}assets/props/${prop.id}/previews/${k}.webp`,
     }));
 
-    mainImg.src = imgs[0]?.src || '';
-    mainImg.alt = propTitle(prop);
+    const first = imgs[0];
+    if (first !== undefined) {
+      mainImg.src = first.src;
+      mainImg.alt = first.alt;
+      if (captionEl !== null) {
+        captionEl.textContent = `${first.code} — ${first.viewDesc}`;
+      }
+    }
     thumbs.innerHTML = '';
     imgs.forEach((im, idx) => {
       const b = document.createElement('button');
       b.type = 'button';
       b.className = `thumb-btn${idx === 0 ? ' is-active' : ''}`;
-      b.title = im.label;
-      b.innerHTML = `<img src="${im.src}" alt="${im.label}" loading="lazy" width="120" height="90" />`;
+      b.setAttribute('aria-label', `${im.code}: ${im.viewDesc}`);
+      b.innerHTML = `<img src="${im.src}" alt="" aria-hidden="true" loading="lazy" decoding="async" width="120" height="90" />`;
       b.addEventListener('click', () => {
         mainImg.src = im.src;
+        mainImg.alt = im.alt;
+        if (captionEl !== null) {
+          captionEl.textContent = `${im.code} — ${im.viewDesc}`;
+        }
         thumbs.querySelectorAll('.thumb-btn').forEach((x) => x.classList.remove('is-active'));
         b.classList.add('is-active');
       });
@@ -564,9 +742,12 @@ function populateDialogMeta(prop: PropItem): void {
 
 async function openPropDialog(prop: PropItem): Promise<void> {
   const dlg = document.getElementById('propDialog') as HTMLDialogElement | null;
-  if (!dlg) return;
+  if (dlg === null) {
+    return;
+  }
   activeProp = prop;
   populateDialogMeta(prop);
+  syncDocumentTitle();
 
   // Sync deep-link query param
   const url = new URL(window.location.href);
@@ -575,41 +756,52 @@ async function openPropDialog(prop: PropItem): Promise<void> {
 
   // Default to 3D Viewer tab
   switchDialogTab('3d');
-  if (!dlg.open) dlg.showModal();
+  if (!dlg.open) {
+    dlg.showModal();
+  }
 
   const status = document.getElementById('dlgViewerStatus');
   const glbBytes = prop.files.glb?.bytes ?? 0;
-  if (status) status.textContent = `${t('loading3d')}${glbBytes ? `（${fmtBytes(glbBytes)}）` : '...'}`;
+  if (status !== null) {
+    status.textContent = `${t('loading3d')}${glbBytes > 0 ? `（${fmtBytes(glbBytes)}）` : '...'}`;
+  }
 
   const dlgStill = document.getElementById('dlgStill') as HTMLImageElement | null;
-  if (dlgStill) {
+  if (dlgStill !== null) {
     dlgStill.src = `${BASE}assets/props/${prop.id}/previews/hero.webp`;
-    dlgStill.alt = propTitle(prop);
+    dlgStill.alt = propImageAlt(prop, 'hero');
     dlgStill.classList.remove('is-hidden');
   }
 
   const canvas = document.getElementById('dlgCanvas') as HTMLCanvasElement | null;
-  if (!canvas) return;
-  if (!dlgViewer) {
+  if (canvas === null) {
+    return;
+  }
+  if (dlgViewer === null) {
     dlgViewer = new PropViewer3D(canvas, { autoRotate: false, showGrid: true });
   }
   try {
-    const ok = await dlgViewer.loadGlb(prop.files.glb?.url || `${BASE}assets/props/${prop.id}/${prop.id}.glb`);
+    const ok = await dlgViewer.loadGlb(prop.files.glb?.url ?? `${BASE}assets/props/${prop.id}/${prop.id}.glb`);
     if (ok) {
       dlgStill?.classList.add('is-hidden');
       dlgViewer.resize();
-      if (status)
+      if (status !== null) {
         status.textContent = `${prop.triangles.toLocaleString()} tris · ${fmtDims(prop.dimensions_m)} · ${t('gridCellPrefix')} ${dlgViewer.getGridCellCm()} cm`;
+      }
     }
   } catch {
     dlgStill?.classList.remove('is-hidden');
-    if (status) status.textContent = t('preview3dUnavailable');
+    if (status !== null) {
+      status.textContent = t('preview3dUnavailable');
+    }
   }
 }
 
 function closeDialog(): void {
   const dlg = document.getElementById('propDialog') as HTMLDialogElement | null;
-  if (dlg?.open) dlg.close();
+  if (dlg?.open === true) {
+    dlg.close();
+  }
 }
 
 function switchDialogTab(tab: '3d' | 'gallery'): void {
@@ -618,7 +810,9 @@ function switchDialogTab(tab: '3d' | 'gallery'): void {
   const ctrls = document.getElementById('dlg3dControls');
   const b3d = document.getElementById('tab3dBtn');
   const bGal = document.getElementById('tabGalleryBtn');
-  if (!p3d || !pGal || !ctrls || !b3d || !bGal) return;
+  if (p3d === null || pGal === null || ctrls === null || b3d === null || bGal === null) {
+    return;
+  }
 
   const is3d = tab === '3d';
   p3d.hidden = !is3d;
@@ -628,28 +822,38 @@ function switchDialogTab(tab: '3d' | 'gallery'): void {
   bGal.classList.toggle('is-active', !is3d);
   b3d.setAttribute('aria-selected', String(is3d));
   bGal.setAttribute('aria-selected', String(!is3d));
-  if (is3d) dlgViewer?.resize();
+  if (is3d) {
+    dlgViewer?.resize();
+  }
 }
 
 function initDialog(): void {
   const dlg = document.getElementById('propDialog') as HTMLDialogElement | null;
-  if (!dlg) return;
+  if (dlg === null) {
+    return;
+  }
 
   // Modern Web Guidance Safari fallback for closedby="any"
   if (!('closedBy' in HTMLDialogElement.prototype)) {
     dlg.addEventListener('click', (event) => {
-      if (event.target !== dlg) return;
+      if (event.target !== dlg) {
+        return;
+      }
       const rect = dlg.getBoundingClientRect();
       const inside =
         rect.top <= event.clientY &&
         event.clientY <= rect.top + rect.height &&
         rect.left <= event.clientX &&
         event.clientX <= rect.left + rect.width;
-      if (!inside) dlg.close();
+      if (!inside) {
+        dlg.close();
+      }
     });
   }
 
   dlg.addEventListener('close', () => {
+    activeProp = null;
+    syncDocumentTitle();
     const url = new URL(window.location.href);
     url.searchParams.delete('prop');
     window.history.replaceState({}, '', url.toString());
@@ -660,12 +864,25 @@ function initDialog(): void {
   });
 
   document.getElementById('dlgCloseBtn')?.addEventListener('click', closeDialog);
-  document.getElementById('tab3dBtn')?.addEventListener('click', () => switchDialogTab('3d'));
-  document.getElementById('tabGalleryBtn')?.addEventListener('click', () => switchDialogTab('gallery'));
+  const b3d = document.getElementById('tab3dBtn');
+  const bGal = document.getElementById('tabGalleryBtn');
+  b3d?.addEventListener('click', () => switchDialogTab('3d'));
+  bGal?.addEventListener('click', () => switchDialogTab('gallery'));
+  [b3d, bGal].forEach((tabEl) => {
+    tabEl?.addEventListener('keydown', (ev) => {
+      if (ev.key === 'ArrowRight' || ev.key === 'ArrowLeft') {
+        ev.preventDefault();
+        const nextIs3d = tabEl !== b3d;
+        switchDialogTab(nextIs3d ? '3d' : 'gallery');
+        (nextIs3d ? b3d : bGal)?.focus();
+      }
+    });
+  });
 
   document.querySelectorAll<HTMLButtonElement>('[data-dlg-mode]').forEach((btn) => {
     btn.addEventListener('click', () => {
-      const mode = (btn.dataset.dlgMode || 'pbr') as ViewMode;
+      const raw = btn.dataset.dlgMode;
+      const mode: ViewMode = raw === 'clay' || raw === 'wire' ? raw : 'pbr';
       document.querySelectorAll('[data-dlg-mode]').forEach((b) => {
         const active = b === btn;
         b.classList.toggle('is-active', active);
@@ -686,17 +903,19 @@ function initDialog(): void {
 
   document.getElementById('dlgResetCamBtn')?.addEventListener('click', () => dlgViewer?.resetCamera());
 
+  // Copy dedicated static prop page URL (so X/Discord/Slack shares display the model-specific OGP card!)
   document.getElementById('dlgShareBtn')?.addEventListener('click', async () => {
     const btn = document.getElementById('dlgShareBtn');
+    const shareTarget =
+      activeProp !== null ? new URL(propDedicatedPath(activeProp.id), window.location.origin).toString() : window.location.href;
     try {
-      await navigator.clipboard.writeText(window.location.href);
-      if (btn) {
+      await navigator.clipboard.writeText(shareTarget);
+      if (btn !== null) {
         btn.textContent = t('copied');
-        setTimeout(() => {
-          btn.textContent = t('copyLink');
-        }, 1600);
       }
-    } catch {}
+    } catch {
+      // Clipboard permission unavailable
+    }
   });
 }
 
@@ -707,10 +926,22 @@ function resetFilters(): void {
   polyLimit = 'all';
   formatFilter = 'all';
   sortMode = 'curated';
-  (document.getElementById('searchInput') as HTMLInputElement).value = '';
-  (document.getElementById('polyFilter') as HTMLSelectElement).value = 'all';
-  (document.getElementById('formatFilter') as HTMLSelectElement).value = 'all';
-  (document.getElementById('sortSelect') as HTMLSelectElement).value = 'curated';
+  const sInput = document.getElementById('searchInput') as HTMLInputElement | null;
+  const pSel = document.getElementById('polyFilter') as HTMLSelectElement | null;
+  const fSel = document.getElementById('formatFilter') as HTMLSelectElement | null;
+  const oSel = document.getElementById('sortSelect') as HTMLSelectElement | null;
+  if (sInput !== null) {
+    sInput.value = '';
+  }
+  if (pSel !== null) {
+    pSel.value = 'all';
+  }
+  if (fSel !== null) {
+    fSel.value = 'all';
+  }
+  if (oSel !== null) {
+    oSel.value = 'curated';
+  }
   renderCategories();
   renderGrid();
   revealResults();
@@ -749,19 +980,25 @@ function initControls(): void {
   gBtn?.addEventListener('click', () => {
     grid?.classList.remove('is-compact');
     gBtn.classList.add('is-active');
+    gBtn.setAttribute('aria-pressed', 'true');
     cBtn?.classList.remove('is-active');
+    cBtn?.setAttribute('aria-pressed', 'false');
   });
   cBtn?.addEventListener('click', () => {
     grid?.classList.add('is-compact');
     cBtn.classList.add('is-active');
+    cBtn.setAttribute('aria-pressed', 'true');
     gBtn?.classList.remove('is-active');
+    gBtn?.setAttribute('aria-pressed', 'false');
   });
 
   document.getElementById('langToggle')?.addEventListener('click', () => {
     currentLang = currentLang === 'ja' ? 'en' : 'ja';
     try {
       localStorage.setItem('cc0-lang', currentLang);
-    } catch {}
+    } catch {
+      // Ignore storage errors
+    }
     applyI18n();
   });
 
@@ -776,6 +1013,20 @@ function initControls(): void {
 
 // ---------------- BOOT ----------------
 function boot(): void {
+  const params = new URLSearchParams(window.location.search);
+  const initialCat = params.get('category');
+  if (initialCat !== null && catalog.categories.some((c) => c.id === initialCat && c.count > 0)) {
+    selectedCategory = initialCat;
+  }
+  const initialQuery = params.get('q');
+  if (initialQuery !== null && initialQuery.trim() !== '') {
+    searchQuery = initialQuery.trim();
+    const inp = document.getElementById('searchInput') as HTMLInputElement | null;
+    if (inp !== null) {
+      inp.value = searchQuery;
+    }
+  }
+
   initThemeToggle();
   initHeroControls();
   initControls();
@@ -784,10 +1035,12 @@ function boot(): void {
   void updateHeroDisplay(true);
 
   // Support deep link ?prop=<id>
-  const deepId = new URLSearchParams(window.location.search).get('prop');
-  if (deepId) {
+  const deepId = params.get('prop');
+  if (deepId !== null) {
     const found = catalog.props.find((p) => p.id === deepId);
-    if (found) void openPropDialog(found);
+    if (found !== undefined) {
+      void openPropDialog(found);
+    }
   }
 }
 
