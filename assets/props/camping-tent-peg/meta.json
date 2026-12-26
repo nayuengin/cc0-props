@@ -1,0 +1,57 @@
+{
+  "id": "camping-tent-peg",
+  "name_ja": "テントペグ",
+  "name_en": "Tent Peg",
+  "category": "outdoors",
+  "budget_tier": "small",
+  "tags": [
+    "ペグ",
+    "テントペグ",
+    "杭",
+    "キャンプ",
+    "アウトドア",
+    "テント",
+    "設営",
+    "金物",
+    "tent peg",
+    "camping",
+    "outdoors",
+    "ground stake",
+    "tent",
+    "hiking"
+  ],
+  "description_ja": "先のとがった鋼の軸に、目印になるオレンジの塗装を施した長さ21.8cmのペグです。頭部に丸い打面、ロープを通す穴、折り返した鉤があります。",
+  "description_en": "A 21.8 cm steel tent peg with an orange head, a round striking face, a through-hole for a cord and a hooked return.",
+  "license": "CC0-1.0",
+  "triangles": 1902,
+  "lod1_triangles": 870,
+  "collider_triangles": 96,
+  "dimensions_m": [
+    0.05275,
+    0.218,
+    0.016
+  ],
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "has_glass": false,
+  "has_emission": false,
+  "formats": [
+    "fbx",
+    "glb",
+    "collider",
+    "lod1",
+    "unitypackage"
+  ],
+  "pbr_maps": [
+    "albedo",
+    "ao",
+    "metallic",
+    "metallic_smoothness",
+    "normal",
+    "roughness"
+  ],
+  "script_path": "scripts/props/outdoors/camping-tent-peg.py",
+  "hard_gate_pass": true,
+  "unity_verified": true,
+  "unity_version": "2022.3.22f1"
+}

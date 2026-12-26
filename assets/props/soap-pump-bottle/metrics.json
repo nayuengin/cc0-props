@@ -1,0 +1,215 @@
+{
+  "prop_id": "soap-pump-bottle",
+  "budget_tier": "small",
+  "budget_range_tris": [
+    150,
+    2000
+  ],
+  "triangles": 1984,
+  "polygons": 1068,
+  "vertices": 994,
+  "invalid_vertices": 0,
+  "degenerate_faces": 0,
+  "zero_length_edges": 0,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "loose_vertices": 0,
+  "missing_material_faces": 0,
+  "uv_layers_min": 2,
+  "bbox_min_m": [
+    -0.04948,
+    -0.043,
+    0.0
+  ],
+  "bbox_max_m": [
+    0.04948,
+    0.043,
+    0.156
+  ],
+  "dimensions_m": [
+    0.09895,
+    0.086,
+    0.156
+  ],
+  "center_of_mass_m": [
+    0.00565,
+    0.0,
+    0.06093
+  ],
+  "stability_margin_m": 0.02971,
+  "wall_mounted": false,
+  "grounded_ok": true,
+  "centered_ok": true,
+  "stable_ok": true,
+  "within_budget": true,
+  "hard_gate_pass": true,
+  "hard_gate_errors": [],
+  "parts": [
+    {
+      "name": "Fluted dispenser",
+      "triangles": 1984,
+      "vertices": 994,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_soap-pump-bottle"
+      ],
+      "bbox_min_m": [
+        -0.0495,
+        -0.043,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.0495,
+        0.043,
+        0.156
+      ]
+    }
+  ],
+  "built_at_utc": "2026-12-26T05:26:55.694002+00:00",
+  "blender_version": "4.5.13 LTS",
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "lod1_triangles": 1376,
+  "collider_triangles": 138,
+  "collider_mode": "compound",
+  "has_glass": false,
+  "has_emission": false,
+  "files": {
+    "fbx": {
+      "name": "soap-pump-bottle.fbx",
+      "bytes": 152380,
+      "sha256": "a68724fe52647f6b18aab7701e11b67f1de1387f938fc4d88d58247053a61f6c"
+    },
+    "glb": {
+      "name": "soap-pump-bottle.glb",
+      "bytes": 1870976,
+      "sha256": "48b5e9cdbc49c39cd1909ba34d40c62bd5e8c7a519f0695676704e818b70cd68"
+    },
+    "collider": {
+      "name": "soap-pump-bottle_collider.fbx",
+      "bytes": 17900,
+      "sha256": "d8756e035f3c3164f56a0c334519b01a65d1920c72ce7d97badd47e3f33492d4"
+    },
+    "lod1": {
+      "name": "soap-pump-bottle_lod1.fbx",
+      "bytes": 112828,
+      "sha256": "d4f77c53d19e650d821822e6cc19db1d2193892471a4e820cb52502d6bdd9edf"
+    }
+  },
+  "textures": {
+    "albedo": {
+      "name": "albedo.png",
+      "bytes": 545012
+    },
+    "roughness": {
+      "name": "roughness.png",
+      "bytes": 398997
+    },
+    "metallic": {
+      "name": "metallic.png",
+      "bytes": 3052
+    },
+    "normal": {
+      "name": "normal.png",
+      "bytes": 305516
+    },
+    "ao": {
+      "name": "ao.png",
+      "bytes": 163942
+    },
+    "metallic_smoothness": {
+      "name": "metallic_smoothness.png",
+      "bytes": 555707
+    }
+  },
+  "reimport": {
+    "fbx": {
+      "ok": true,
+      "file": "soap-pump-bottle.fbx",
+      "file_bytes": 152380,
+      "mesh_objects": 1,
+      "vertices": 994,
+      "triangles": 1984,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_soap-pump-bottle"
+      ],
+      "bbox_min_m": [
+        -0.04948,
+        -0.043,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.04948,
+        0.043,
+        0.156
+      ],
+      "dimensions_m": [
+        0.09895,
+        0.086,
+        0.156
+      ]
+    },
+    "lod1": {
+      "ok": true,
+      "file": "soap-pump-bottle_lod1.fbx",
+      "file_bytes": 112828,
+      "mesh_objects": 1,
+      "vertices": 690,
+      "triangles": 1376,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_soap-pump-bottle"
+      ],
+      "bbox_min_m": [
+        -0.04948,
+        -0.043,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.04948,
+        0.043,
+        0.156
+      ],
+      "dimensions_m": [
+        0.09895,
+        0.086,
+        0.156
+      ]
+    },
+    "glb": {
+      "ok": true,
+      "file": "soap-pump-bottle.glb",
+      "file_bytes": 1870976,
+      "mesh_objects": 1,
+      "vertices": 1487,
+      "triangles": 1984,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_soap-pump-bottle"
+      ],
+      "bbox_min_m": [
+        -0.04948,
+        -0.043,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.04948,
+        0.043,
+        0.156
+      ],
+      "dimensions_m": [
+        0.09895,
+        0.086,
+        0.156
+      ]
+    }
+  }
+}

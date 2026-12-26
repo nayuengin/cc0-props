@@ -1,0 +1,454 @@
+{
+  "prop_id": "tachibana-tree",
+  "round": 2,
+  "blind_identification": "A miniature flowering citrus tree bearing orange fruit in a square slatted wooden planter with raised feet.",
+  "evidence_inspected": [
+    "01_hero_blind.png",
+    "02_multiview_sheet.png",
+    "03_clay_wire_sheet.png",
+    "04_closeup_joints.png",
+    "05_cross_section.png",
+    "06_export_reimport_compare.png"
+  ],
+  "summary": "A small flowering citrus tree with three fruits sits firmly in a slatted square planter. The four feet, the rails, the recessed soil and the trunk seat occupy the same positions at both levels of detail. The branch and fruit junctions retain their shape and outward shading.",
+  "structural_review": {
+    "fastening": "The trunk, branches, foliage, fruits, flowers and solid planter are a single connected surface. The trunk emerges through an eight-sided boundary in the soil. Leaves and flowers share edges with their supporting shoots. Each fruit meets a green collar all the way around its neck.",
+    "load_path": "Three fruit collars and three flower stems lead back into branches that merge with the trunk. The trunk connects directly to the middle of the filled box. Four profiled walls run from the upper rim to the lower rail, which distributes the weight to the four feet.",
+    "stability": "The four level feet have centers at X and Z plus or minus 27 mm, each bearing on a 14.6 by 14.6 mm square. The uniform-density center projects at least 32.24 mm inside the support hull at both detail levels. The collision feet coincide with those same four squares at Y 0 and meet the box at Y 4 mm.",
+    "material_grain_direction": "The slats show vertical grain, the rails horizontal grain, and the bark follows the trunk and limbs. Leaf veins point away from the shoots. The soil has a coarse dark surface beneath the rim. Dimpled orange peel and white blossoms with gold centers remain distinct from the foliage."
+  },
+  "parts_checked": [
+    {
+      "id": "P01",
+      "name": "Lower rail and filled planter",
+      "status": "A 72 mm square base spans Y 4 to 11 mm. The four faces have real recessed grooves and form continuous corners."
+    },
+    {
+      "id": "P02",
+      "name": "Upper rail and soil",
+      "status": "The 70 mm rim has a 56 mm opening and a 7 mm wood border. The soil lies 5 mm below the top."
+    },
+    {
+      "id": "P03",
+      "name": "Front wall",
+      "status": "Six grooves are present at both rail junctions. The 3.4 mm deep profile runs through a 28 mm high panel."
+    },
+    {
+      "id": "P04",
+      "name": "Rear wall",
+      "status": "Six grooves are present at both rail junctions. The 3.4 mm deep profile runs through a 28 mm high panel."
+    },
+    {
+      "id": "P05",
+      "name": "Left wall",
+      "status": "Six grooves are present at both rail junctions. The 3.4 mm deep profile runs through a 28 mm high panel."
+    },
+    {
+      "id": "P06",
+      "name": "Right wall",
+      "status": "Six grooves are present at both rail junctions. The 3.4 mm deep profile runs through a 28 mm high panel."
+    },
+    {
+      "id": "P07",
+      "name": "Front left foot",
+      "status": "At X -27, Z 27 mm the full 213.16 square mm sole contacts the ground on both visible levels and the collision mesh."
+    },
+    {
+      "id": "P08",
+      "name": "Front right foot",
+      "status": "At X 27, Z 27 mm the full 213.16 square mm sole contacts the ground on both visible levels and the collision mesh."
+    },
+    {
+      "id": "P09",
+      "name": "Rear left foot",
+      "status": "At X -27, Z -27 mm the full 213.16 square mm sole contacts the ground on both visible levels and the collision mesh."
+    },
+    {
+      "id": "P10",
+      "name": "Rear right foot",
+      "status": "At X 27, Z -27 mm the full 213.16 square mm sole contacts the ground on both visible levels and the collision mesh."
+    },
+    {
+      "id": "P11",
+      "name": "Trunk and branches",
+      "status": "The trunk has a closed connection to the soil. Every branch belongs to the same connected wood surface. The fork edges show no exposed caps or self-crossings."
+    },
+    {
+      "id": "P12",
+      "name": "Central front foliage",
+      "status": "The folded blades are closed and share a 12-edge attachment with the supporting wood. Both levels retain this attachment."
+    },
+    {
+      "id": "P13",
+      "name": "Right tip foliage",
+      "status": "The folded blades are closed and share a 4-edge attachment with the supporting wood. Both levels retain this attachment."
+    },
+    {
+      "id": "P14",
+      "name": "Left tip foliage",
+      "status": "The folded blades are closed and share a 4-edge attachment with the supporting wood. Both levels retain this attachment."
+    },
+    {
+      "id": "P15",
+      "name": "Lower left foliage",
+      "status": "The folded blades are closed and share a 4-edge attachment with the supporting wood. Both levels retain this attachment."
+    },
+    {
+      "id": "P16",
+      "name": "Lower right foliage",
+      "status": "The folded blades are closed and share a 4-edge attachment with the supporting wood. Both levels retain this attachment."
+    },
+    {
+      "id": "P17",
+      "name": "Low rear foliage",
+      "status": "The folded blades are closed and share a 4-edge attachment with the supporting wood. Both levels retain this attachment."
+    },
+    {
+      "id": "P18",
+      "name": "Left fruiting foliage",
+      "status": "The folded blades are closed and share a 6-edge attachment with the supporting wood. Both levels retain this attachment."
+    },
+    {
+      "id": "P19",
+      "name": "Right fruiting foliage",
+      "status": "The folded blades are closed and share a 6-edge attachment with the supporting wood. Both levels retain this attachment."
+    },
+    {
+      "id": "P20",
+      "name": "Upper left foliage",
+      "status": "The folded blades are closed and share a 6-edge attachment with the supporting wood. Both levels retain this attachment."
+    },
+    {
+      "id": "P21",
+      "name": "Upper right foliage",
+      "status": "The folded blades are closed and share a 4-edge attachment with the supporting wood. Both levels retain this attachment."
+    },
+    {
+      "id": "P22",
+      "name": "Central fruiting foliage",
+      "status": "The folded blades are closed and share a 4-edge attachment with the supporting wood. Both levels retain this attachment."
+    },
+    {
+      "id": "P23",
+      "name": "Left fruit",
+      "status": "The orange skin closes around a collar 4.78 mm wide in X. The lower-detail version retains the collar position and reduces the peel from 108 to 56 triangles."
+    },
+    {
+      "id": "P24",
+      "name": "Right fruit",
+      "status": "The orange skin closes around a collar 4.58 mm wide in X. The lower-detail version retains the collar position and reduces the peel from 108 to 56 triangles."
+    },
+    {
+      "id": "P25",
+      "name": "Upper center fruit",
+      "status": "The orange skin closes around a collar 5.13 mm wide in X. The lower-detail version retains the collar position and reduces the peel from 108 to 56 triangles."
+    },
+    {
+      "id": "P26",
+      "name": "Left front blossom",
+      "status": "The flower has a formed edge and a 2.47 mm wide stem junction in X. Both levels retain the same 64 triangles."
+    },
+    {
+      "id": "P27",
+      "name": "Right front blossom",
+      "status": "The flower has a formed edge and a 2.46 mm wide stem junction in X. Both levels retain the same 64 triangles."
+    },
+    {
+      "id": "P28",
+      "name": "Rear blossom",
+      "status": "The flower has a formed edge and a 2.43 mm wide stem junction in X. Both levels retain the same 64 triangles."
+    },
+    {
+      "id": "P29",
+      "name": "Collision mesh",
+      "status": "Eight closed boxes represent the four feet, planter, trunk and two crown regions. The crown boxes represent the bulk of the foliage, leaving individual leaf tips outside the simplified volume."
+    }
+  ],
+  "joints_checked": [
+    {
+      "id": "J01",
+      "pair": "Front left sole to floor",
+      "intent": "Flat bearing",
+      "note": "The four ground vertices at X -27 and Z 27 mm about the foot center match the collision corners exactly. The sole is at Y 0 in all visible exports.",
+      "status": "Seated"
+    },
+    {
+      "id": "J02",
+      "pair": "Front left foot to lower rail",
+      "intent": "Structural support",
+      "note": "All four top corners at Y 4 mm are part of the lower rail and coincide with the top corners of the corresponding collision foot.",
+      "status": "Continuous"
+    },
+    {
+      "id": "J03",
+      "pair": "Front right sole to floor",
+      "intent": "Flat bearing",
+      "note": "The four ground vertices at X 27 and Z 27 mm about the foot center match the collision corners exactly. The sole is at Y 0 in all visible exports.",
+      "status": "Seated"
+    },
+    {
+      "id": "J04",
+      "pair": "Front right foot to lower rail",
+      "intent": "Structural support",
+      "note": "All four top corners at Y 4 mm are part of the lower rail and coincide with the top corners of the corresponding collision foot.",
+      "status": "Continuous"
+    },
+    {
+      "id": "J05",
+      "pair": "Rear left sole to floor",
+      "intent": "Flat bearing",
+      "note": "The four ground vertices at X -27 and Z -27 mm about the foot center match the collision corners exactly. The sole is at Y 0 in all visible exports.",
+      "status": "Seated"
+    },
+    {
+      "id": "J06",
+      "pair": "Rear left foot to lower rail",
+      "intent": "Structural support",
+      "note": "All four top corners at Y 4 mm are part of the lower rail and coincide with the top corners of the corresponding collision foot.",
+      "status": "Continuous"
+    },
+    {
+      "id": "J07",
+      "pair": "Rear right sole to floor",
+      "intent": "Flat bearing",
+      "note": "The four ground vertices at X 27 and Z -27 mm about the foot center match the collision corners exactly. The sole is at Y 0 in all visible exports.",
+      "status": "Seated"
+    },
+    {
+      "id": "J08",
+      "pair": "Rear right foot to lower rail",
+      "intent": "Structural support",
+      "note": "All four top corners at Y 4 mm are part of the lower rail and coincide with the top corners of the corresponding collision foot.",
+      "status": "Continuous"
+    },
+    {
+      "id": "J09",
+      "pair": "Front wall to lower rail",
+      "intent": "Integral bottom edge",
+      "note": "The profiled lower edge joins the rail at Y 11 mm. Each recess extends from 32 to 28.6 mm from the center plane.",
+      "status": "Continuous"
+    },
+    {
+      "id": "J10",
+      "pair": "Front wall to upper rail",
+      "intent": "Integral top edge",
+      "note": "At Y 39 mm the six upper recesses line up with those below. The rail projects 3 mm beyond the outer face.",
+      "status": "Continuous"
+    },
+    {
+      "id": "J11",
+      "pair": "Rear wall to lower rail",
+      "intent": "Integral bottom edge",
+      "note": "The profiled lower edge joins the rail at Y 11 mm. Each recess extends from 32 to 28.6 mm from the center plane.",
+      "status": "Continuous"
+    },
+    {
+      "id": "J12",
+      "pair": "Rear wall to upper rail",
+      "intent": "Integral top edge",
+      "note": "At Y 39 mm the six upper recesses line up with those below. The rail projects 3 mm beyond the outer face.",
+      "status": "Continuous"
+    },
+    {
+      "id": "J13",
+      "pair": "Left wall to lower rail",
+      "intent": "Integral bottom edge",
+      "note": "The profiled lower edge joins the rail at Y 11 mm. Each recess extends from 32 to 28.6 mm from the center plane.",
+      "status": "Continuous"
+    },
+    {
+      "id": "J14",
+      "pair": "Left wall to upper rail",
+      "intent": "Integral top edge",
+      "note": "At Y 39 mm the six upper recesses line up with those below. The rail projects 3 mm beyond the outer face.",
+      "status": "Continuous"
+    },
+    {
+      "id": "J15",
+      "pair": "Right wall to lower rail",
+      "intent": "Integral bottom edge",
+      "note": "The profiled lower edge joins the rail at Y 11 mm. Each recess extends from 32 to 28.6 mm from the center plane.",
+      "status": "Continuous"
+    },
+    {
+      "id": "J16",
+      "pair": "Right wall to upper rail",
+      "intent": "Integral top edge",
+      "note": "At Y 39 mm the six upper recesses line up with those below. The rail projects 3 mm beyond the outer face.",
+      "status": "Continuous"
+    },
+    {
+      "id": "J17",
+      "pair": "Soil to rim",
+      "intent": "Recessed fill",
+      "note": "The 56 mm square fill closes the opening at Y 41 mm. The inner rim rises continuously to Y 46 mm.",
+      "status": "Continuous"
+    },
+    {
+      "id": "J18",
+      "pair": "Trunk to soil",
+      "intent": "Root seat",
+      "note": "Eight shared edges surround a footprint 15.71 mm across at X 0, Y 41, Z 0 mm. The junction is part of the closed volume.",
+      "status": "Continuous"
+    },
+    {
+      "id": "J19",
+      "pair": "Central front growth to wood",
+      "intent": "Branch support",
+      "note": "The 12 shared edges have their boundary center at (-0.17, 73.33, 3.45) mm in the full and lower-detail meshes. No gap separates the shoot from the branch.",
+      "status": "Continuous"
+    },
+    {
+      "id": "J20",
+      "pair": "Right tip growth to wood",
+      "intent": "Branch support",
+      "note": "The 4 shared edges have their boundary center at (2.96, 132.5, -0.5) mm in the full and lower-detail meshes. No gap separates the shoot from the branch.",
+      "status": "Continuous"
+    },
+    {
+      "id": "J21",
+      "pair": "Left tip growth to wood",
+      "intent": "Branch support",
+      "note": "The 4 shared edges have their boundary center at (-2.96, 132.5, -0.5) mm in the full and lower-detail meshes. No gap separates the shoot from the branch.",
+      "status": "Continuous"
+    },
+    {
+      "id": "J22",
+      "pair": "Lower left growth to wood",
+      "intent": "Branch support",
+      "note": "The 4 shared edges have their boundary center at (-23.45, 72.34, -3.56) mm in the full and lower-detail meshes. No gap separates the shoot from the branch.",
+      "status": "Continuous"
+    },
+    {
+      "id": "J23",
+      "pair": "Lower right growth to wood",
+      "intent": "Branch support",
+      "note": "The 4 shared edges have their boundary center at (24.73, 72.98, -2.28) mm in the full and lower-detail meshes. No gap separates the shoot from the branch.",
+      "status": "Continuous"
+    },
+    {
+      "id": "J24",
+      "pair": "Low rear growth to wood",
+      "intent": "Branch support",
+      "note": "The 4 shared edges have their boundary center at (0.18, 85.8, -14.81) mm in the full and lower-detail meshes. No gap separates the shoot from the branch.",
+      "status": "Continuous"
+    },
+    {
+      "id": "J25",
+      "pair": "Left fruiting growth to wood",
+      "intent": "Branch support",
+      "note": "The 6 shared edges have their boundary center at (-24.37, 102.62, 11.05) mm in the full and lower-detail meshes. No gap separates the shoot from the branch.",
+      "status": "Continuous"
+    },
+    {
+      "id": "J26",
+      "pair": "Right fruiting growth to wood",
+      "intent": "Branch support",
+      "note": "The 6 shared edges have their boundary center at (24.61, 107.15, 11.05) mm in the full and lower-detail meshes. No gap separates the shoot from the branch.",
+      "status": "Continuous"
+    },
+    {
+      "id": "J27",
+      "pair": "Upper left growth to wood",
+      "intent": "Branch support",
+      "note": "The 6 shared edges have their boundary center at (-16.99, 123.07, -9.09) mm in the full and lower-detail meshes. No gap separates the shoot from the branch.",
+      "status": "Continuous"
+    },
+    {
+      "id": "J28",
+      "pair": "Upper right growth to wood",
+      "intent": "Branch support",
+      "note": "The 4 shared edges have their boundary center at (16.66, 121.42, -7.06) mm in the full and lower-detail meshes. No gap separates the shoot from the branch.",
+      "status": "Continuous"
+    },
+    {
+      "id": "J29",
+      "pair": "Central fruiting growth to wood",
+      "intent": "Branch support",
+      "note": "The 4 shared edges have their boundary center at (-0.18, 128.3, 15.84) mm in the full and lower-detail meshes. No gap separates the shoot from the branch.",
+      "status": "Continuous"
+    },
+    {
+      "id": "J30",
+      "pair": "Left fruit to collar",
+      "intent": "Fruit support",
+      "note": "The contact ring at (-29.09, 97.78, 16.5) mm has 12 shared edges in the full FBX and GLB and eight at lower detail. No surface cuts through the fruit.",
+      "status": "Continuous"
+    },
+    {
+      "id": "J31",
+      "pair": "Right fruit to collar",
+      "intent": "Fruit support",
+      "note": "The contact ring at (31.73, 102.6, 19.56) mm has 12 shared edges in the full FBX and GLB and eight at lower detail. No surface cuts through the fruit.",
+      "status": "Continuous"
+    },
+    {
+      "id": "J32",
+      "pair": "Upper center fruit to collar",
+      "intent": "Fruit support",
+      "note": "The contact ring at (0, 127.69, 28.15) mm has 12 shared edges in the full FBX and GLB and eight at lower detail. No surface cuts through the fruit.",
+      "status": "Continuous"
+    },
+    {
+      "id": "J33",
+      "pair": "Left front flower to stem",
+      "intent": "Blossom seat",
+      "note": "Both levels have four shared edges around (-35.54, 123.38, 21.82) mm at the back of the petals. The stem ends inside the outline of the flower.",
+      "status": "Continuous"
+    },
+    {
+      "id": "J34",
+      "pair": "Right front flower to stem",
+      "intent": "Blossom seat",
+      "note": "Both levels have four shared edges around (31.59, 126.37, 20.81) mm at the back of the petals. The stem ends inside the outline of the flower.",
+      "status": "Continuous"
+    },
+    {
+      "id": "J35",
+      "pair": "Rear flower to stem",
+      "intent": "Blossom seat",
+      "note": "Both levels have four shared edges around (-23.69, 136.37, -19.8) mm at the back of the petals. The stem ends inside the outline of the flower.",
+      "status": "Continuous"
+    },
+    {
+      "id": "J36",
+      "pair": "Collision box to trunk and crown",
+      "intent": "Connected collision volume",
+      "note": "The trunk starts at the top of the box at 46 mm and reaches 74 mm. The lower crown starts at 71 mm and meets the upper crown over a 4.5 mm interval.",
+      "status": "Continuous"
+    }
+  ],
+  "export_checks": {
+    "geometry": "Full FBX and GLB have 2,000 triangles each and measure 134 by 157 by 95.95 mm. The lower-detail FBX has 1,512 triangles. All three are closed, have consistent winding and positive volume, and show no self-crossing. All 225 planter vertices match exactly across the three meshes, with zero displacement in X, Y and Z. The 16 ground corners and 16 foot tops also match the collision geometry with zero displacement. Both levels use the same origin. The change in total depth is less than 0.023 mm at the foliage.",
+    "normals": "Compared the normal at every triangle corner to its face in all visible exports. No corner points behind the corresponding face. Minimum dot products exceed 0.068 for blossoms, 0.17 for foliage, 0.31 for wood and 0.83 for fruit across the three exports. The junctions remain continuous under oblique lighting.",
+    "surface": "Neither texture coordinate set has collapsed triangles or positive-area overlaps in the full FBX, lower-detail FBX or GLB. Of 180 polygon regions, two meet at two points on the same physical trunk vertices at Y 66 mm. All remaining pairs have at least three pixels of separation at 1,024 pixels. The embedded color, normal, occlusion, roughness and metallic data match the supplied maps. Smoothness matches the complement of roughness. The full FBX and GLB agree on position, normals and texture coordinates to within 0.00009 in combined millimeter and unit coordinates.",
+    "views": "Inspected the neutral image, all sides and underside, clay, wire, checker, outward normals, close views, cross sections and reimport comparison. Additional backface-culled projections of both detail levels cover each foot, all four panels, the soil and trunk seat, the three fruit collars, the three blossoms, the branch forks and the foliage attachments. Local cutaways expose the joints hidden behind other leaves."
+  },
+  "findings": [],
+  "verdict": "PASS",
+  "severity_counts": {
+    "S0": 0,
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+  },
+  "sha256": {
+    "assets/props/tachibana-tree/tachibana-tree.fbx": "793046ba19bbb44274c6c3ad6992557e5a70a39ac1c65ba1fd0f708ef8e93b0a",
+    "assets/props/tachibana-tree/tachibana-tree.glb": "33935b77b4a21e89ce0793765ebcf7fc195c867bccdf93d96c53a0d27c9fbcaa",
+    "assets/props/tachibana-tree/tachibana-tree_collider.fbx": "f4f5826a419d234518b1f9f948db4baae453010bfcaceac14dfb8c504298dddc",
+    "assets/props/tachibana-tree/tachibana-tree_lod1.fbx": "27e6f46b611218d4796a31faf139710e60dd956115014cf69be781f6d3b8b143",
+    "assets/props/tachibana-tree/textures/albedo.png": "0c959bd76ccbad163cbd3b85003dcdc7118c1187f05f501d518641c8e6d2d682",
+    "assets/props/tachibana-tree/textures/ao.png": "45a9bb24054058b4f8f0e27c4297089e1d7864f41d351562f7aeccc07afbb88b",
+    "assets/props/tachibana-tree/textures/metallic.png": "0b80ae7b249baf53735bd91271debb922450a1e2eff0c4ac241072c6822f5246",
+    "assets/props/tachibana-tree/textures/metallic_smoothness.png": "2a2317d2d508632d2439a676d0b985d201b6ef230c764cbddb88da8ff2482695",
+    "assets/props/tachibana-tree/textures/normal.png": "afd0338ac3d0885f7b559d10ef97d6d50ca0f8ed9570bd2bdd7580b4472cc038",
+    "assets/props/tachibana-tree/textures/roughness.png": "9f59c9dfe37928d24a5c95ba685e07632b1f0a78a9e24e57213f0e091076f9f0",
+    "reviews/tachibana-tree/evidence_raw/r2/01_hero_blind.png": "d12ec8928fb50c85c0e9069407ab18011758c35731e93ee4e2926464fbd69a3d",
+    "reviews/tachibana-tree/evidence_raw/r2/02_multiview_sheet.png": "b2d8a501b9bd20c7b1c33d040403f9573a0638d0d8108e96b85882f92419784c",
+    "reviews/tachibana-tree/evidence_raw/r2/03_clay_wire_sheet.png": "6068cf57331192502270213b6305ee3f8c55e0666f1700bb225a571fd6d5dd41",
+    "reviews/tachibana-tree/evidence_raw/r2/04_closeup_joints.png": "9ec568d138aafa01f64c04afbf9813599ab4de20fe4deef95676e64800dc1f25",
+    "reviews/tachibana-tree/evidence_raw/r2/05_cross_section.png": "d7f2030eb8b4e5d078f8393a3a9026c44d47d008e053fedc1de132d926d47d08",
+    "reviews/tachibana-tree/evidence_raw/r2/06_export_reimport_compare.png": "3df3183ea12e731bd641940f17a2cd896e9558c906477862f4ec167306191d00"
+  },
+  "reviewed_at": "2026-12-26T16:32:59+09:00"
+}

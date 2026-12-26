@@ -1,0 +1,61 @@
+{
+  "id": "hamaya-arrow",
+  "name_ja": "鈴付きの破魔矢",
+  "name_en": "Hamaya Arrow with a Bell",
+  "category": "new-year",
+  "budget_tier": "small",
+  "tags": [
+    "正月",
+    "お正月",
+    "初詣",
+    "破魔矢",
+    "はまや",
+    "縁起物",
+    "鈴",
+    "矢羽根",
+    "紅白",
+    "壁掛け",
+    "new year",
+    "hamaya",
+    "arrow",
+    "suzu",
+    "bell",
+    "fletching",
+    "shrine",
+    "wall decoration"
+  ],
+  "description_ja": "紅白の軸に白い矢羽根を一対挿し、朱の結び紐に金の鈴を通した破魔矢です。全長46.5cmで、矢先は丸く仕上げています。初詣の授与所やお正月の壁飾りに。",
+  "description_en": "A 46.5 cm Japanese New Year arrow with paired ivory vanes, a rounded tip and a gold bell threaded onto a red bow. Hang it on a wall or display it at a shrine stall.",
+  "license": "CC0-1.0",
+  "triangles": 1992,
+  "lod1_triangles": 1004,
+  "collider_triangles": 96,
+  "dimensions_m": [
+    0.087,
+    0.044,
+    0.465
+  ],
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "has_glass": false,
+  "has_emission": false,
+  "formats": [
+    "fbx",
+    "glb",
+    "collider",
+    "lod1",
+    "unitypackage"
+  ],
+  "pbr_maps": [
+    "albedo",
+    "ao",
+    "metallic",
+    "metallic_smoothness",
+    "normal",
+    "roughness"
+  ],
+  "script_path": "scripts/props/new-year/hamaya-arrow.py",
+  "hard_gate_pass": true,
+  "unity_verified": true,
+  "unity_version": "2022.3.22f1"
+}

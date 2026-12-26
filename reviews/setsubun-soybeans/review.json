@@ -1,0 +1,523 @@
+{
+  "prop_id": "setsubun-soybeans",
+  "round": 2,
+  "reviewed_at": "2026-12-26T14:45:30+09:00",
+  "blind_identification": "A pile of dry tan soybeans with dark seed scars, plus a loose bean to the right.",
+  "evidence_inspected": [
+    "01_hero_blind.png",
+    "02_multiview_sheet.png",
+    "03_clay_wire_sheet.png",
+    "04_closeup_joints.png",
+    "05_cross_section.png",
+    "06_export_reimport_compare.png"
+  ],
+  "parts_checked": [
+    {
+      "id": "0",
+      "name": "Base bean 0, skin and hilum, 80 / 64 triangles",
+      "status": "PASS"
+    },
+    {
+      "id": "1",
+      "name": "Base bean 1, skin and hilum, 80 / 64 triangles",
+      "status": "PASS"
+    },
+    {
+      "id": "2",
+      "name": "Base bean 2, skin and hilum, 80 / 64 triangles",
+      "status": "PASS"
+    },
+    {
+      "id": "3",
+      "name": "Base bean 3, skin and hilum, 80 / 64 triangles",
+      "status": "PASS"
+    },
+    {
+      "id": "4",
+      "name": "Base bean 4, skin and hilum, 80 / 64 triangles",
+      "status": "PASS"
+    },
+    {
+      "id": "5",
+      "name": "Base bean 5, skin and hilum, 80 / 64 triangles",
+      "status": "PASS"
+    },
+    {
+      "id": "6",
+      "name": "Base bean 6, skin and hilum, 80 / 64 triangles",
+      "status": "PASS"
+    },
+    {
+      "id": "7",
+      "name": "Base bean 7, skin and hilum, 80 / 64 triangles",
+      "status": "PASS"
+    },
+    {
+      "id": "8",
+      "name": "Base bean 8, skin and hilum, 80 / 64 triangles",
+      "status": "PASS"
+    },
+    {
+      "id": "9",
+      "name": "Base bean 9, skin and hilum, 80 / 64 triangles",
+      "status": "PASS"
+    },
+    {
+      "id": "10",
+      "name": "Base bean 10, skin and hilum, 80 / 64 triangles",
+      "status": "PASS"
+    },
+    {
+      "id": "11",
+      "name": "Base bean 11, skin and hilum, 80 / 64 triangles",
+      "status": "PASS"
+    },
+    {
+      "id": "12",
+      "name": "Base bean 12, skin and hilum, 80 / 64 triangles",
+      "status": "PASS"
+    },
+    {
+      "id": "13",
+      "name": "Base bean 13, skin and hilum, 80 / 64 triangles",
+      "status": "PASS"
+    },
+    {
+      "id": "14",
+      "name": "Loose bean 14, skin and hilum, 80 / 64 triangles",
+      "status": "PASS"
+    },
+    {
+      "id": "15",
+      "name": "Middle bean 15, skin and hilum, 80 / 64 triangles",
+      "status": "PASS"
+    },
+    {
+      "id": "16",
+      "name": "Middle bean 16, skin and hilum, 80 / 64 triangles",
+      "status": "PASS"
+    },
+    {
+      "id": "17",
+      "name": "Middle bean 17, skin and hilum, 80 / 64 triangles",
+      "status": "PASS"
+    },
+    {
+      "id": "18",
+      "name": "Middle bean 18, skin and hilum, 80 / 64 triangles",
+      "status": "PASS"
+    },
+    {
+      "id": "19",
+      "name": "Middle bean 19, skin and hilum, 80 / 64 triangles",
+      "status": "PASS"
+    },
+    {
+      "id": "20",
+      "name": "Middle bean 20, skin and hilum, 80 / 64 triangles",
+      "status": "PASS"
+    },
+    {
+      "id": "21",
+      "name": "Middle bean 21, skin and hilum, 80 / 64 triangles",
+      "status": "PASS"
+    },
+    {
+      "id": "22",
+      "name": "Top bean 22, skin and hilum, 80 / 64 triangles",
+      "status": "PASS"
+    },
+    {
+      "id": "23",
+      "name": "Top bean 23, skin and hilum, 80 / 64 triangles",
+      "status": "PASS"
+    }
+  ],
+  "joints_checked": [
+    {
+      "id": "J01",
+      "pair": "0 on floor",
+      "intent": "flat seat",
+      "status": "PASS",
+      "note": "Z=0, 9 / 5 vertices. Footprint approximately 4.65 / 3.29 mm2. Own center margin 0.9825 / 0.7121 mm."
+    },
+    {
+      "id": "J02",
+      "pair": "1 on floor",
+      "intent": "flat seat",
+      "status": "PASS",
+      "note": "Z=0, 9 / 5 vertices. Footprint approximately 4.65 / 3.29 mm2. Own center margin 0.8041 / 0.5793 mm."
+    },
+    {
+      "id": "J03",
+      "pair": "2 on floor",
+      "intent": "flat seat",
+      "status": "PASS",
+      "note": "Z=0, 9 / 5 vertices. Footprint approximately 4.65 / 3.29 mm2. Own center margin 0.922 / 0.6591 mm."
+    },
+    {
+      "id": "J04",
+      "pair": "3 on floor",
+      "intent": "flat seat",
+      "status": "PASS",
+      "note": "Z=0, 9 / 5 vertices. Footprint approximately 4.65 / 3.29 mm2. Own center margin 0.8994 / 0.6686 mm."
+    },
+    {
+      "id": "J05",
+      "pair": "4 on floor",
+      "intent": "flat seat",
+      "status": "PASS",
+      "note": "Z=0, 9 / 5 vertices. Footprint approximately 4.65 / 3.29 mm2. Own center margin 0.8529 / 0.5665 mm."
+    },
+    {
+      "id": "J06",
+      "pair": "5 on floor",
+      "intent": "flat seat",
+      "status": "PASS",
+      "note": "Z=0, 9 / 5 vertices. Footprint approximately 4.65 / 3.29 mm2. Own center margin 0.801 / 0.5702 mm."
+    },
+    {
+      "id": "J07",
+      "pair": "6 on floor",
+      "intent": "flat seat",
+      "status": "PASS",
+      "note": "Z=0, 9 / 5 vertices. Footprint approximately 4.65 / 3.29 mm2. Own center margin 0.8872 / 0.6827 mm."
+    },
+    {
+      "id": "J08",
+      "pair": "7 on floor",
+      "intent": "flat seat",
+      "status": "PASS",
+      "note": "Z=0, 9 / 5 vertices. Footprint approximately 4.65 / 3.29 mm2. Own center margin 0.8608 / 0.6882 mm."
+    },
+    {
+      "id": "J09",
+      "pair": "8 on floor",
+      "intent": "flat seat",
+      "status": "PASS",
+      "note": "Z=0, 9 / 5 vertices. Footprint approximately 4.65 / 3.29 mm2. Own center margin 0.8813 / 0.6347 mm."
+    },
+    {
+      "id": "J10",
+      "pair": "9 on floor",
+      "intent": "flat seat",
+      "status": "PASS",
+      "note": "Z=0, 9 / 5 vertices. Footprint approximately 4.65 / 3.29 mm2. Own center margin 0.954 / 0.6791 mm."
+    },
+    {
+      "id": "J11",
+      "pair": "10 on floor",
+      "intent": "flat seat",
+      "status": "PASS",
+      "note": "Z=0, 9 / 5 vertices. Footprint approximately 4.65 / 3.29 mm2. Own center margin 0.9529 / 0.676 mm."
+    },
+    {
+      "id": "J12",
+      "pair": "11 on floor",
+      "intent": "flat seat",
+      "status": "PASS",
+      "note": "Z=0, 9 / 5 vertices. Footprint approximately 4.65 / 3.29 mm2. Own center margin 0.9237 / 0.654 mm."
+    },
+    {
+      "id": "J13",
+      "pair": "12 on floor",
+      "intent": "flat seat",
+      "status": "PASS",
+      "note": "Z=0, 9 / 5 vertices. Footprint approximately 4.65 / 3.29 mm2. Own center margin 0.8531 / 0.611 mm."
+    },
+    {
+      "id": "J14",
+      "pair": "13 on floor",
+      "intent": "flat seat",
+      "status": "PASS",
+      "note": "Z=0, 9 / 5 vertices. Footprint approximately 4.65 / 3.29 mm2. Own center margin 0.9478 / 0.676 mm."
+    },
+    {
+      "id": "J15",
+      "pair": "14 on floor",
+      "intent": "flat seat",
+      "status": "PASS",
+      "note": "Z=0, 9 / 5 vertices. Footprint approximately 4.65 / 3.29 mm2. Own center margin 0.7952 / 0.5585 mm."
+    },
+    {
+      "id": "J16",
+      "pair": "15 on 0",
+      "intent": "seed to seed contact",
+      "status": "PASS",
+      "note": "Z about 6.1374 mm. Gap magnitude under 0.0000013 mm in both meshes. Four supports enclose own center by 1.99869 / 1.99903 mm."
+    },
+    {
+      "id": "J17",
+      "pair": "15 on 1",
+      "intent": "seed to seed contact",
+      "status": "PASS",
+      "note": "Z about 6.1374 mm. Gap magnitude under 0.0000013 mm in both meshes. Four supports enclose own center by 1.99869 / 1.99903 mm."
+    },
+    {
+      "id": "J18",
+      "pair": "15 on 5",
+      "intent": "seed to seed contact",
+      "status": "PASS",
+      "note": "Z about 6.1374 mm. Gap magnitude under 0.0000013 mm in both meshes. Four supports enclose own center by 1.99869 / 1.99903 mm."
+    },
+    {
+      "id": "J19",
+      "pair": "15 on 6",
+      "intent": "seed to seed contact",
+      "status": "PASS",
+      "note": "Z about 6.1374 mm. Gap magnitude under 0.0000013 mm in both meshes. Four supports enclose own center by 1.99869 / 1.99903 mm."
+    },
+    {
+      "id": "J20",
+      "pair": "16 on 1",
+      "intent": "seed to seed contact",
+      "status": "PASS",
+      "note": "Z about 6.1374 mm. Gap magnitude under 0.0000013 mm in both meshes. Four supports enclose own center by 2.02909 / 2.03009 mm."
+    },
+    {
+      "id": "J21",
+      "pair": "16 on 2",
+      "intent": "seed to seed contact",
+      "status": "PASS",
+      "note": "Z about 6.1374 mm. Gap magnitude under 0.0000013 mm in both meshes. Four supports enclose own center by 2.02909 / 2.03009 mm."
+    },
+    {
+      "id": "J22",
+      "pair": "16 on 6",
+      "intent": "seed to seed contact",
+      "status": "PASS",
+      "note": "Z about 6.1374 mm. Gap magnitude under 0.0000013 mm in both meshes. Four supports enclose own center by 2.02909 / 2.03009 mm."
+    },
+    {
+      "id": "J23",
+      "pair": "16 on 7",
+      "intent": "seed to seed contact",
+      "status": "PASS",
+      "note": "Z about 6.1374 mm. Gap magnitude under 0.0000013 mm in both meshes. Four supports enclose own center by 2.02909 / 2.03009 mm."
+    },
+    {
+      "id": "J24",
+      "pair": "17 on 2",
+      "intent": "seed to seed contact",
+      "status": "PASS",
+      "note": "Z about 6.1374 mm. Gap magnitude under 0.0000013 mm in both meshes. Four supports enclose own center by 2.10356 / 2.10251 mm."
+    },
+    {
+      "id": "J25",
+      "pair": "17 on 3",
+      "intent": "seed to seed contact",
+      "status": "PASS",
+      "note": "Z about 6.1374 mm. Gap magnitude under 0.0000013 mm in both meshes. Four supports enclose own center by 2.10356 / 2.10251 mm."
+    },
+    {
+      "id": "J26",
+      "pair": "17 on 7",
+      "intent": "seed to seed contact",
+      "status": "PASS",
+      "note": "Z about 6.1374 mm. Gap magnitude under 0.0000013 mm in both meshes. Four supports enclose own center by 2.10356 / 2.10251 mm."
+    },
+    {
+      "id": "J27",
+      "pair": "17 on 8",
+      "intent": "seed to seed contact",
+      "status": "PASS",
+      "note": "Z about 6.1374 mm. Gap magnitude under 0.0000013 mm in both meshes. Four supports enclose own center by 2.10356 / 2.10251 mm."
+    },
+    {
+      "id": "J28",
+      "pair": "18 on 3",
+      "intent": "seed to seed contact",
+      "status": "PASS",
+      "note": "Z about 6.1374 mm. Gap magnitude under 0.0000013 mm in both meshes. Four supports enclose own center by 2.02996 / 2.0291 mm."
+    },
+    {
+      "id": "J29",
+      "pair": "18 on 4",
+      "intent": "seed to seed contact",
+      "status": "PASS",
+      "note": "Z about 6.1374 mm. Gap magnitude under 0.0000013 mm in both meshes. Four supports enclose own center by 2.02996 / 2.0291 mm."
+    },
+    {
+      "id": "J30",
+      "pair": "18 on 8",
+      "intent": "seed to seed contact",
+      "status": "PASS",
+      "note": "Z about 6.1374 mm. Gap magnitude under 0.0000013 mm in both meshes. Four supports enclose own center by 2.02996 / 2.0291 mm."
+    },
+    {
+      "id": "J31",
+      "pair": "18 on 9",
+      "intent": "seed to seed contact",
+      "status": "PASS",
+      "note": "Z about 6.1374 mm. Gap magnitude under 0.0000013 mm in both meshes. Four supports enclose own center by 2.02996 / 2.0291 mm."
+    },
+    {
+      "id": "J32",
+      "pair": "19 on 5",
+      "intent": "seed to seed contact",
+      "status": "PASS",
+      "note": "Z about 6.1374 mm. Gap magnitude under 0.0000013 mm in both meshes. Four supports enclose own center by 2.18113 / 2.17999 mm."
+    },
+    {
+      "id": "J33",
+      "pair": "19 on 6",
+      "intent": "seed to seed contact",
+      "status": "PASS",
+      "note": "Z about 6.1374 mm. Gap magnitude under 0.0000013 mm in both meshes. Four supports enclose own center by 2.18113 / 2.17999 mm."
+    },
+    {
+      "id": "J34",
+      "pair": "19 on 10",
+      "intent": "seed to seed contact",
+      "status": "PASS",
+      "note": "Z about 6.1374 mm. Gap magnitude under 0.0000013 mm in both meshes. Four supports enclose own center by 2.18113 / 2.17999 mm."
+    },
+    {
+      "id": "J35",
+      "pair": "19 on 11",
+      "intent": "seed to seed contact",
+      "status": "PASS",
+      "note": "Z about 6.1374 mm. Gap magnitude under 0.0000013 mm in both meshes. Four supports enclose own center by 2.18113 / 2.17999 mm."
+    },
+    {
+      "id": "J36",
+      "pair": "20 on 6",
+      "intent": "seed to seed contact",
+      "status": "PASS",
+      "note": "Z about 6.1374 mm. Gap magnitude under 0.0000013 mm in both meshes. Four supports enclose own center by 1.98506 / 1.98413 mm."
+    },
+    {
+      "id": "J37",
+      "pair": "20 on 7",
+      "intent": "seed to seed contact",
+      "status": "PASS",
+      "note": "Z about 6.1374 mm. Gap magnitude under 0.0000013 mm in both meshes. Four supports enclose own center by 1.98506 / 1.98413 mm."
+    },
+    {
+      "id": "J38",
+      "pair": "20 on 11",
+      "intent": "seed to seed contact",
+      "status": "PASS",
+      "note": "Z about 6.1374 mm. Gap magnitude under 0.0000013 mm in both meshes. Four supports enclose own center by 1.98506 / 1.98413 mm."
+    },
+    {
+      "id": "J39",
+      "pair": "20 on 12",
+      "intent": "seed to seed contact",
+      "status": "PASS",
+      "note": "Z about 6.1374 mm. Gap magnitude under 0.0000013 mm in both meshes. Four supports enclose own center by 1.98506 / 1.98413 mm."
+    },
+    {
+      "id": "J40",
+      "pair": "21 on 7",
+      "intent": "seed to seed contact",
+      "status": "PASS",
+      "note": "Z about 6.1374 mm. Gap magnitude under 0.0000013 mm in both meshes. Four supports enclose own center by 2.0596 / 2.0577 mm."
+    },
+    {
+      "id": "J41",
+      "pair": "21 on 8",
+      "intent": "seed to seed contact",
+      "status": "PASS",
+      "note": "Z about 6.1374 mm. Gap magnitude under 0.0000013 mm in both meshes. Four supports enclose own center by 2.0596 / 2.0577 mm."
+    },
+    {
+      "id": "J42",
+      "pair": "21 on 12",
+      "intent": "seed to seed contact",
+      "status": "PASS",
+      "note": "Z about 6.1374 mm. Gap magnitude under 0.0000013 mm in both meshes. Four supports enclose own center by 2.0596 / 2.0577 mm."
+    },
+    {
+      "id": "J43",
+      "pair": "21 on 13",
+      "intent": "seed to seed contact",
+      "status": "PASS",
+      "note": "Z about 6.1374 mm. Gap magnitude under 0.0000013 mm in both meshes. Four supports enclose own center by 2.0596 / 2.0577 mm."
+    },
+    {
+      "id": "J44",
+      "pair": "22 on 15",
+      "intent": "seed to seed contact",
+      "status": "PASS",
+      "note": "Z about 11.001 mm. Gap magnitude under 0.0000013 mm in both meshes. Four supports enclose own center by 2.29234 / 2.29425 mm."
+    },
+    {
+      "id": "J45",
+      "pair": "22 on 16",
+      "intent": "seed to seed contact",
+      "status": "PASS",
+      "note": "Z about 11.001 mm. Gap magnitude under 0.0000013 mm in both meshes. Four supports enclose own center by 2.29234 / 2.29425 mm."
+    },
+    {
+      "id": "J46",
+      "pair": "22 on 19",
+      "intent": "seed to seed contact",
+      "status": "PASS",
+      "note": "Z about 11.001 mm. Gap magnitude under 0.0000013 mm in both meshes. Four supports enclose own center by 2.29234 / 2.29425 mm."
+    },
+    {
+      "id": "J47",
+      "pair": "22 on 20",
+      "intent": "seed to seed contact",
+      "status": "PASS",
+      "note": "Z about 11.001 mm. Gap magnitude under 0.0000013 mm in both meshes. Four supports enclose own center by 2.29234 / 2.29425 mm."
+    },
+    {
+      "id": "J48",
+      "pair": "23 on 16",
+      "intent": "seed to seed contact",
+      "status": "PASS",
+      "note": "Z about 11.001 mm. Gap magnitude under 0.0000013 mm in both meshes. Four supports enclose own center by 2.311 / 2.31101 mm."
+    },
+    {
+      "id": "J49",
+      "pair": "23 on 17",
+      "intent": "seed to seed contact",
+      "status": "PASS",
+      "note": "Z about 11.001 mm. Gap magnitude under 0.0000013 mm in both meshes. Four supports enclose own center by 2.311 / 2.31101 mm."
+    },
+    {
+      "id": "J50",
+      "pair": "23 on 20",
+      "intent": "seed to seed contact",
+      "status": "PASS",
+      "note": "Z about 11.001 mm. Gap magnitude under 0.0000013 mm in both meshes. Four supports enclose own center by 2.311 / 2.31101 mm."
+    },
+    {
+      "id": "J51",
+      "pair": "23 on 21",
+      "intent": "seed to seed contact",
+      "status": "PASS",
+      "note": "Z about 11.001 mm. Gap magnitude under 0.0000013 mm in both meshes. Four supports enclose own center by 2.311 / 2.31101 mm."
+    }
+  ],
+  "findings": [],
+  "summary": "Three layers of dry soybeans and a loose seed. Each upper bean rests in a pocket between four lower beans. The small dark hila, irregular rounded bodies and warm dry surface survive back, underside, untextured, grayscale and repeated distant views. No exposed breaks at the stacked contacts.",
+  "structural_review": {
+    "fastening": "Loose solids. Fifteen flat spots touch the plane. No stems or joining hardware. The separate bean 14 is 4.50550 mm from the group by nearest vertex to face in both meshes.",
+    "load_path": "Two top beans bear on four middle beans each. Each of the seven middle beans bears on four of the fourteen grouped bottom beans. All 36 interfaces checked by clipping opposing projected triangles and minimizing vertical clearance over each overlap. Eleven edge hits at pairs 9/18 and 10/19 resolve to rounding at the same contact points. Extreme signed gaps across both meshes -0.000000472 to +0.00000127 mm.",
+    "stability": "Uniform solid centroids lie inside each local support footprint in both meshes. The aggregate projected centroid has 10.48941 / 10.48978 mm clearance to the floor contact hull boundary. An auxiliary static force and moment balance with nonnegative vertical forces succeeds for the main mesh with vertical reactions alone. LOD1 requires some lateral reaction in this model, infeasible with lateral components limited to 0 or 1% of vertical, feasible at 5% with residual below 6e-13. This assesses possible support paths only, without a friction or motion simulation.",
+    "material_grain_direction": "Dry lightly mottled skin with individual oriented dark seed scars. All 24 inspected in isolation and assembled. Some shortening or bending at reduced detail, most apparent on isolated 5 and 19. The bend on 5 is largely occluded by its neighbor. The visible marks remain continuous at use distance. No metal flecks, unrelated colors or directional wood grain."
+  },
+  "measurements": {
+    "sha256": {
+      "setsubun-soybeans.glb": "a8a98dcb0680ed38debe9afac07becae311c9406671ca41214c484fe10acf954",
+      "setsubun-soybeans.fbx": "1549921c849ef804cc05facfc0160c09917e79560e6338d4d61d14f4fd068f86",
+      "setsubun-soybeans_lod1.fbx": "5c8afc57647909a3cfbb4157b3321226756aac1108d82d4969dc4e46caa66562",
+      "setsubun-soybeans_collider.fbx": "b7cb2d54c2a6dbe40ab9379003d6577cb6ecd2429f0205e6b3a612c250bdaafc"
+    },
+    "method": "Six raw views and supplemental magnified projections, sections and bilinear map samples from the exports. Dimensions in mm, Y-up source metres converted by (X,-Z,Y) x 1000. Component indices are zero-based in FBX connectivity order. Triangle indices use polygon order and fan diagonals unless specified. Static mesh and texture assessment only.",
+    "geometry": "GLB and main FBX match in positions and indices, corner normal component error <=0.000060 and UV error <=3.0e-8. Full / reduced 1008 / 816 vertices, 1920 / 1536 triangles. Bounds 58.80795 x 30.8364 x 17.21944, reduced height 17.20718. All 24 shells closed, positive, minimum face area 0.55599 / 0.79861 mm2, minimum face to corner normal dot 0.63784 / 0.6380. Vertical sections through each individual center give two crossings, spans 7.391 to 7.452. Aggregate volume centroids (-1.95569,-0.38737,5.93833) / (-1.95399,-0.38714,5.93846). Ground hull 1073.76894 / 1068.28063 mm2.",
+    "uv": "Both UV layers in each mesh have 72 separated islands and matching coordinates, no overlaps, folds or collapsed faces. Range 0.009765625 to 0.98828125, spacing at least 17 texels at 1024. Occupancy 57.7623 / 57.019 percent, peak anisotropy 5.11306 / 5.02494. Tangent handedness agrees with the UV basis, absolute tangent-normal dot below 0.000121.",
+    "maps": "1024 square albedo, normal and packed ORM in GLB match source channels. Both FBX use relative references. Inverted roughness in smoothness, metallic zero. Roughness at face centers 119.9 to 153.1. Peak cross-seam sampled differences in RGB 5.835 / 8.79, normal 21.5 / 21.5, roughness 11.36 / 16.16, AO 5.007 / 25.44 on 255 scale. Magnified light and AO projections show no separate contrasting stripes.",
+    "collider": "Single closed convex proxy, 31 vertices, 58 triangles, X -28.498 to 28.584, Y -14.695 to 14.725, Z 0 to 17.21944. Eight ground vertices at Z=0 span X -26.008 to 25.96764, Y -12.60957 to 12.12176. Contact hull 1047.122 mm2 and margin 10.209 mm. Approximates the whole pile including the small space to 14. Floor level and overall support retained."
+  },
+  "verdict": "PASS",
+  "severity_counts": {
+    "S0": 0,
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+  }
+}

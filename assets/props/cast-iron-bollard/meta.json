@@ -1,0 +1,60 @@
+{
+  "id": "cast-iron-bollard",
+  "name_ja": "金帯の鋳鉄製車止め",
+  "name_en": "Cast Iron Street Bollard",
+  "category": "outdoors",
+  "budget_tier": "medium",
+  "tags": [
+    "車止め",
+    "ボラード",
+    "街路",
+    "歩道",
+    "公園",
+    "街並み",
+    "鋳鉄",
+    "金帯",
+    "屋外",
+    "bollard",
+    "street",
+    "pavement",
+    "park",
+    "cast iron",
+    "traffic",
+    "post",
+    "urban"
+  ],
+  "description_ja": "歩道や広場に並べる、深い青緑の車止めです。高さは76.6cm。足元には鋳物の玉飾りを巡らせ、丸い頭の下に金色の帯を二本入れました。",
+  "description_en": "A 76.6 cm cast iron bollard for sidewalks and squares. A beaded foot, two narrow gold bands and a domed cap stand out against deep blue-green paint.",
+  "license": "CC0-1.0",
+  "triangles": 4480,
+  "lod1_triangles": 1664,
+  "collider_triangles": 116,
+  "dimensions_m": [
+    0.34,
+    0.34,
+    0.766
+  ],
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "has_glass": false,
+  "has_emission": false,
+  "formats": [
+    "fbx",
+    "glb",
+    "collider",
+    "lod1",
+    "unitypackage"
+  ],
+  "pbr_maps": [
+    "albedo",
+    "ao",
+    "metallic",
+    "metallic_smoothness",
+    "normal",
+    "roughness"
+  ],
+  "script_path": "scripts/props/outdoors/cast-iron-bollard.py",
+  "hard_gate_pass": true,
+  "unity_verified": true,
+  "unity_version": "2022.3.22f1"
+}

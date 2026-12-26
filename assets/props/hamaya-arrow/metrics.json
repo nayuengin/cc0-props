@@ -1,0 +1,215 @@
+{
+  "prop_id": "hamaya-arrow",
+  "budget_tier": "small",
+  "budget_range_tris": [
+    150,
+    2000
+  ],
+  "triangles": 1992,
+  "polygons": 1052,
+  "vertices": 1012,
+  "invalid_vertices": 0,
+  "degenerate_faces": 0,
+  "zero_length_edges": 0,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "loose_vertices": 0,
+  "missing_material_faces": 0,
+  "uv_layers_min": 2,
+  "bbox_min_m": [
+    -0.0435,
+    -0.022,
+    0.0
+  ],
+  "bbox_max_m": [
+    0.0435,
+    0.022,
+    0.465
+  ],
+  "dimensions_m": [
+    0.087,
+    0.044,
+    0.465
+  ],
+  "center_of_mass_m": [
+    0.00383,
+    0.00829,
+    0.29383
+  ],
+  "stability_margin_m": -0.00054,
+  "wall_mounted": true,
+  "grounded_ok": true,
+  "centered_ok": true,
+  "stable_ok": true,
+  "within_budget": true,
+  "hard_gate_pass": true,
+  "hard_gate_errors": [],
+  "parts": [
+    {
+      "name": "Hamaya and suzu",
+      "triangles": 1992,
+      "vertices": 1012,
+      "uv_layers": 2,
+      "smooth_ratio": 0.7947,
+      "materials": [
+        "M_hamaya-arrow"
+      ],
+      "bbox_min_m": [
+        -0.0435,
+        -0.022,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.0435,
+        0.022,
+        0.465
+      ]
+    }
+  ],
+  "built_at_utc": "2026-12-26T05:44:25.024172+00:00",
+  "blender_version": "4.5.13 LTS",
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "lod1_triangles": 1004,
+  "collider_triangles": 96,
+  "collider_mode": "compound",
+  "has_glass": false,
+  "has_emission": false,
+  "files": {
+    "fbx": {
+      "name": "hamaya-arrow.fbx",
+      "bytes": 168172,
+      "sha256": "57c70e8dfec53ffee5b4e9c508d313a7da1bb0309eda7ff9f5046af94f784432"
+    },
+    "glb": {
+      "name": "hamaya-arrow.glb",
+      "bytes": 3401820,
+      "sha256": "5cb3212bdad354b11f328b61d5a689b9d789b59a74441c1d5320b309e3e31dc5"
+    },
+    "collider": {
+      "name": "hamaya-arrow_collider.fbx",
+      "bytes": 21996,
+      "sha256": "7015a5caaedf5ea6eca6b241f6498959f261056b8c7c27b76a57784bb7ec0154"
+    },
+    "lod1": {
+      "name": "hamaya-arrow_lod1.fbx",
+      "bytes": 99980,
+      "sha256": "a58853a9d0a1148854620cb4f170a0855fbf2c8eb3122ea50eece8a219e531d1"
+    }
+  },
+  "textures": {
+    "albedo": {
+      "name": "albedo.png",
+      "bytes": 1019123
+    },
+    "roughness": {
+      "name": "roughness.png",
+      "bytes": 515883
+    },
+    "metallic": {
+      "name": "metallic.png",
+      "bytes": 6913
+    },
+    "normal": {
+      "name": "normal.png",
+      "bytes": 953731
+    },
+    "ao": {
+      "name": "ao.png",
+      "bytes": 338596
+    },
+    "metallic_smoothness": {
+      "name": "metallic_smoothness.png",
+      "bytes": 736021
+    }
+  },
+  "reimport": {
+    "fbx": {
+      "ok": true,
+      "file": "hamaya-arrow.fbx",
+      "file_bytes": 168172,
+      "mesh_objects": 1,
+      "vertices": 1012,
+      "triangles": 1992,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_hamaya-arrow"
+      ],
+      "bbox_min_m": [
+        -0.0435,
+        -0.022,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.0435,
+        0.022,
+        0.465
+      ],
+      "dimensions_m": [
+        0.087,
+        0.044,
+        0.465
+      ]
+    },
+    "lod1": {
+      "ok": true,
+      "file": "hamaya-arrow_lod1.fbx",
+      "file_bytes": 99980,
+      "mesh_objects": 1,
+      "vertices": 518,
+      "triangles": 1004,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_hamaya-arrow"
+      ],
+      "bbox_min_m": [
+        -0.0435,
+        -0.022,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.0435,
+        0.022,
+        0.465
+      ],
+      "dimensions_m": [
+        0.087,
+        0.044,
+        0.465
+      ]
+    },
+    "glb": {
+      "ok": true,
+      "file": "hamaya-arrow.glb",
+      "file_bytes": 3401820,
+      "mesh_objects": 1,
+      "vertices": 1726,
+      "triangles": 1992,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_hamaya-arrow"
+      ],
+      "bbox_min_m": [
+        -0.0435,
+        -0.022,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.0435,
+        0.022,
+        0.465
+      ],
+      "dimensions_m": [
+        0.087,
+        0.044,
+        0.465
+      ]
+    }
+  }
+}

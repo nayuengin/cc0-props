@@ -1,0 +1,57 @@
+{
+  "id": "camping-mess-tin",
+  "name_ja": "アルミの飯ごう",
+  "name_en": "Aluminium Mess Tin",
+  "category": "outdoors",
+  "budget_tier": "small",
+  "tags": [
+    "キャンプ",
+    "登山",
+    "メスティン",
+    "飯盒",
+    "アルミ",
+    "飯ごう",
+    "弁当箱",
+    "炊飯",
+    "camping",
+    "outdoors",
+    "mess tin",
+    "aluminum",
+    "lunch box",
+    "cookware"
+  ],
+  "description_ja": "角に丸みのあるアルミの飯ごうです。黒い被覆を施した持ち手を蓋の上に畳んでいます。幅18.2cm。キャンプ場の調理台や登山道具の棚に。",
+  "description_en": "An 18.2 cm wide aluminium mess tin with rounded corners and a black coated wire handle folded onto the lid. For a campsite kitchen or a hiking gear shelf.",
+  "license": "CC0-1.0",
+  "triangles": 1892,
+  "lod1_triangles": 1100,
+  "collider_triangles": 68,
+  "dimensions_m": [
+    0.182,
+    0.105,
+    0.073
+  ],
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "has_glass": false,
+  "has_emission": false,
+  "formats": [
+    "fbx",
+    "glb",
+    "collider",
+    "lod1",
+    "unitypackage"
+  ],
+  "pbr_maps": [
+    "albedo",
+    "ao",
+    "metallic",
+    "metallic_smoothness",
+    "normal",
+    "roughness"
+  ],
+  "script_path": "scripts/props/outdoors/camping-mess-tin.py",
+  "hard_gate_pass": true,
+  "unity_verified": true,
+  "unity_version": "2022.3.22f1"
+}

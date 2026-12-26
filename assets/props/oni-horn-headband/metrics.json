@@ -1,0 +1,215 @@
+{
+  "prop_id": "oni-horn-headband",
+  "budget_tier": "small",
+  "budget_range_tris": [
+    150,
+    2000
+  ],
+  "triangles": 1856,
+  "polygons": 960,
+  "vertices": 930,
+  "invalid_vertices": 0,
+  "degenerate_faces": 0,
+  "zero_length_edges": 0,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "loose_vertices": 0,
+  "missing_material_faces": 0,
+  "uv_layers_min": 2,
+  "bbox_min_m": [
+    -0.079,
+    -0.024,
+    0.0
+  ],
+  "bbox_max_m": [
+    0.079,
+    0.024,
+    0.16018
+  ],
+  "dimensions_m": [
+    0.158,
+    0.048,
+    0.16018
+  ],
+  "center_of_mass_m": [
+    -0.0,
+    -0.0,
+    0.09225
+  ],
+  "stability_margin_m": 0.00908,
+  "wall_mounted": false,
+  "grounded_ok": true,
+  "centered_ok": true,
+  "stable_ok": true,
+  "within_budget": true,
+  "hard_gate_pass": true,
+  "hard_gate_errors": [],
+  "parts": [
+    {
+      "name": "Tiger horn headband",
+      "triangles": 1856,
+      "vertices": 930,
+      "uv_layers": 2,
+      "smooth_ratio": 0.975,
+      "materials": [
+        "M_oni-horn-headband"
+      ],
+      "bbox_min_m": [
+        -0.079,
+        -0.024,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.079,
+        0.024,
+        0.1602
+      ]
+    }
+  ],
+  "built_at_utc": "2026-12-26T06:36:52.972225+00:00",
+  "blender_version": "4.5.13 LTS",
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "lod1_triangles": 1184,
+  "collider_triangles": 132,
+  "collider_mode": "compound",
+  "has_glass": false,
+  "has_emission": false,
+  "files": {
+    "fbx": {
+      "name": "oni-horn-headband.fbx",
+      "bytes": 150940,
+      "sha256": "53b3cee79fb28735b1d92d1a1ae0ab8d9e0bd7c42e6b89dd09cacaab699454cc"
+    },
+    "glb": {
+      "name": "oni-horn-headband.glb",
+      "bytes": 2870152,
+      "sha256": "1de1a45797349d110ddca074f09f59ccd4b13f9a9068d8c00f1d3dce278041ee"
+    },
+    "collider": {
+      "name": "oni-horn-headband_collider.fbx",
+      "bytes": 27180,
+      "sha256": "7e34de24efb46e532cecd9520ef737ff5abb29133565b63c7c8aabeb08b9de7a"
+    },
+    "lod1": {
+      "name": "oni-horn-headband_lod1.fbx",
+      "bytes": 106828,
+      "sha256": "ec29c8da7587d64e3124ce076f11e5972f4e369641d956ff066b74524c48aeac"
+    }
+  },
+  "textures": {
+    "albedo": {
+      "name": "albedo.png",
+      "bytes": 931227
+    },
+    "roughness": {
+      "name": "roughness.png",
+      "bytes": 449502
+    },
+    "metallic": {
+      "name": "metallic.png",
+      "bytes": 1097
+    },
+    "normal": {
+      "name": "normal.png",
+      "bytes": 876634
+    },
+    "ao": {
+      "name": "ao.png",
+      "bytes": 194326
+    },
+    "metallic_smoothness": {
+      "name": "metallic_smoothness.png",
+      "bytes": 638869
+    }
+  },
+  "reimport": {
+    "fbx": {
+      "ok": true,
+      "file": "oni-horn-headband.fbx",
+      "file_bytes": 150940,
+      "mesh_objects": 1,
+      "vertices": 930,
+      "triangles": 1856,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_oni-horn-headband"
+      ],
+      "bbox_min_m": [
+        -0.079,
+        -0.024,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.079,
+        0.024,
+        0.16018
+      ],
+      "dimensions_m": [
+        0.158,
+        0.048,
+        0.16018
+      ]
+    },
+    "lod1": {
+      "ok": true,
+      "file": "oni-horn-headband_lod1.fbx",
+      "file_bytes": 106828,
+      "mesh_objects": 1,
+      "vertices": 594,
+      "triangles": 1184,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_oni-horn-headband"
+      ],
+      "bbox_min_m": [
+        -0.079,
+        -0.024,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.079,
+        0.024,
+        0.16018
+      ],
+      "dimensions_m": [
+        0.158,
+        0.048,
+        0.16018
+      ]
+    },
+    "glb": {
+      "ok": true,
+      "file": "oni-horn-headband.glb",
+      "file_bytes": 2870152,
+      "mesh_objects": 1,
+      "vertices": 1105,
+      "triangles": 1856,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_oni-horn-headband"
+      ],
+      "bbox_min_m": [
+        -0.079,
+        -0.024,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.079,
+        0.024,
+        0.16018
+      ],
+      "dimensions_m": [
+        0.158,
+        0.048,
+        0.16018
+      ]
+    }
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "id": "hina-three-attendants",
+  "name_ja": "花衣の三人官女",
+  "name_en": "Three Hina Court Ladies in Floral Robes",
+  "category": "hinamatsuri",
+  "budget_tier": "small",
+  "tags": [
+    "雛祭り",
+    "ひな祭り",
+    "ひな人形",
+    "雛人形",
+    "三人官女",
+    "桃の節句",
+    "提子",
+    "三方",
+    "長柄銚子",
+    "緋袴",
+    "梅",
+    "hina dolls",
+    "court attendants",
+    "hinamatsuri",
+    "Japan",
+    "sake"
+  ],
+  "description_ja": "白い花柄の衣に緋袴を合わせ、後ろ髪を赤い紐で結んだ三人官女です。向かって左から提子、三方、長柄銚子を持ち、中央の一人は座っています。三人並べた幅は25cmです。",
+  "description_en": "Three Hina court ladies wear white floral robes over scarlet hakama, with red bows in their hair. Two standing ladies carry sake pitchers, one with a long handle. Between them sits a lady holding a lacquered offering stand. The set is 25 cm wide.",
+  "license": "CC0-1.0",
+  "triangles": 1996,
+  "lod1_triangles": 1612,
+  "collider_triangles": 108,
+  "dimensions_m": [
+    0.25,
+    0.075,
+    0.11
+  ],
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "has_glass": false,
+  "has_emission": false,
+  "formats": [
+    "fbx",
+    "glb",
+    "collider",
+    "lod1",
+    "unitypackage"
+  ],
+  "pbr_maps": [
+    "albedo",
+    "ao",
+    "metallic",
+    "metallic_smoothness",
+    "normal",
+    "roughness"
+  ],
+  "script_path": "scripts/props/hinamatsuri/hina-three-attendants.py",
+  "hard_gate_pass": true,
+  "unity_verified": true,
+  "unity_version": "2022.3.22f1"
+}

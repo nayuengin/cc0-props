@@ -1,0 +1,59 @@
+{
+  "id": "miniature-hina-chest",
+  "name_ja": "梅の蒔絵の雛箪笥",
+  "name_en": "Miniature Hina Chest with Plum Blossoms",
+  "category": "hinamatsuri",
+  "budget_tier": "small",
+  "tags": [
+    "雛道具",
+    "雛箪笥",
+    "箪笥",
+    "ひな祭り",
+    "桃の節句",
+    "蒔絵",
+    "梅",
+    "漆器",
+    "引出し",
+    "hinamatsuri",
+    "chest",
+    "furniture",
+    "drawers",
+    "plum",
+    "miniature",
+    "lacquer"
+  ],
+  "description_ja": "雛飾りに添える幅12cmの小さな箪笥です。黒塗りの三段の引き出しに梅の蒔絵と金の輪の引き手をあしらいました。引き出しは固定です。",
+  "description_en": "A 12 cm miniature chest for a Hina display. Gold plum sprays flank three drop rings on black lacquer. The drawers are fixed in place.",
+  "license": "CC0-1.0",
+  "triangles": 1996,
+  "lod1_triangles": 1324,
+  "collider_triangles": 84,
+  "dimensions_m": [
+    0.12,
+    0.054,
+    0.075
+  ],
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "has_glass": false,
+  "has_emission": false,
+  "formats": [
+    "fbx",
+    "glb",
+    "collider",
+    "lod1",
+    "unitypackage"
+  ],
+  "pbr_maps": [
+    "albedo",
+    "ao",
+    "metallic",
+    "metallic_smoothness",
+    "normal",
+    "roughness"
+  ],
+  "script_path": "scripts/props/hinamatsuri/miniature-hina-chest.py",
+  "hard_gate_pass": true,
+  "unity_verified": true,
+  "unity_version": "2022.3.22f1"
+}

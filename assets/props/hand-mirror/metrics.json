@@ -1,0 +1,215 @@
+{
+  "prop_id": "hand-mirror",
+  "budget_tier": "small",
+  "budget_range_tris": [
+    150,
+    2000
+  ],
+  "triangles": 1840,
+  "polygons": 1019,
+  "vertices": 922,
+  "invalid_vertices": 0,
+  "degenerate_faces": 0,
+  "zero_length_edges": 0,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "loose_vertices": 0,
+  "missing_material_faces": 0,
+  "uv_layers_min": 2,
+  "bbox_min_m": [
+    -0.066,
+    -0.007,
+    0.0
+  ],
+  "bbox_max_m": [
+    0.066,
+    0.007,
+    0.242
+  ],
+  "dimensions_m": [
+    0.132,
+    0.014,
+    0.242
+  ],
+  "center_of_mass_m": [
+    0.0,
+    0.0,
+    0.15122
+  ],
+  "stability_margin_m": 0.007,
+  "wall_mounted": false,
+  "grounded_ok": true,
+  "centered_ok": true,
+  "stable_ok": true,
+  "within_budget": true,
+  "hard_gate_pass": true,
+  "hard_gate_errors": [],
+  "parts": [
+    {
+      "name": "Plum blossom mirror",
+      "triangles": 1840,
+      "vertices": 922,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_hand-mirror"
+      ],
+      "bbox_min_m": [
+        -0.066,
+        -0.007,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.066,
+        0.007,
+        0.242
+      ]
+    }
+  ],
+  "built_at_utc": "2026-12-26T05:42:47.594016+00:00",
+  "blender_version": "4.5.13 LTS",
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "lod1_triangles": 904,
+  "collider_triangles": 172,
+  "collider_mode": "convex",
+  "has_glass": false,
+  "has_emission": false,
+  "files": {
+    "fbx": {
+      "name": "hand-mirror.fbx",
+      "bytes": 162956,
+      "sha256": "943a081e1dba27f3d96b7f6dcd30ef0c354ea917d76e236a40139fe6a1a7895d"
+    },
+    "glb": {
+      "name": "hand-mirror.glb",
+      "bytes": 1139384,
+      "sha256": "3614897fc5b557463037ae15eea156597d4427c5b7112b6a28ae6a0e4bd4b34c"
+    },
+    "collider": {
+      "name": "hand-mirror_collider.fbx",
+      "bytes": 19852,
+      "sha256": "1c8bbec4674b7d6f8ab918fdfd6af5f5e44b4084726c254524d80927695c3651"
+    },
+    "lod1": {
+      "name": "hand-mirror_lod1.fbx",
+      "bytes": 90092,
+      "sha256": "e67deb6ccb5ec28792339ad075a19aeb53d04799a347817b976b5ba60927e181"
+    }
+  },
+  "textures": {
+    "albedo": {
+      "name": "albedo.png",
+      "bytes": 318511
+    },
+    "roughness": {
+      "name": "roughness.png",
+      "bytes": 171543
+    },
+    "metallic": {
+      "name": "metallic.png",
+      "bytes": 31680
+    },
+    "normal": {
+      "name": "normal.png",
+      "bytes": 172097
+    },
+    "ao": {
+      "name": "ao.png",
+      "bytes": 113539
+    },
+    "metallic_smoothness": {
+      "name": "metallic_smoothness.png",
+      "bytes": 302471
+    }
+  },
+  "reimport": {
+    "fbx": {
+      "ok": true,
+      "file": "hand-mirror.fbx",
+      "file_bytes": 162956,
+      "mesh_objects": 1,
+      "vertices": 922,
+      "triangles": 1840,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_hand-mirror"
+      ],
+      "bbox_min_m": [
+        -0.066,
+        -0.007,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.066,
+        0.007,
+        0.242
+      ],
+      "dimensions_m": [
+        0.132,
+        0.014,
+        0.242
+      ]
+    },
+    "lod1": {
+      "ok": true,
+      "file": "hand-mirror_lod1.fbx",
+      "file_bytes": 90092,
+      "mesh_objects": 1,
+      "vertices": 454,
+      "triangles": 904,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_hand-mirror"
+      ],
+      "bbox_min_m": [
+        -0.066,
+        -0.007,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.066,
+        0.007,
+        0.242
+      ],
+      "dimensions_m": [
+        0.132,
+        0.014,
+        0.242
+      ]
+    },
+    "glb": {
+      "ok": true,
+      "file": "hand-mirror.glb",
+      "file_bytes": 1139384,
+      "mesh_objects": 1,
+      "vertices": 1888,
+      "triangles": 1840,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_hand-mirror"
+      ],
+      "bbox_min_m": [
+        -0.066,
+        -0.007,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.066,
+        0.007,
+        0.242
+      ],
+      "dimensions_m": [
+        0.132,
+        0.014,
+        0.242
+      ]
+    }
+  }
+}

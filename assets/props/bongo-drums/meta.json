@@ -1,0 +1,59 @@
+{
+  "id": "bongo-drums",
+  "name_ja": "木胴のボンゴ",
+  "name_en": "Wooden Bongo Drums",
+  "category": "leisure",
+  "budget_tier": "small",
+  "tags": [
+    "ボンゴ",
+    "打楽器",
+    "ラテン音楽",
+    "楽器",
+    "木製",
+    "太鼓",
+    "音楽室",
+    "スタジオ",
+    "bongos",
+    "percussion",
+    "music",
+    "drum",
+    "hand drum",
+    "instrument",
+    "studio",
+    "wood"
+  ],
+  "description_ja": "大きさの違う二つの太鼓を、胴に沿って削った木材でつなぎました。胴の下は空洞で、打面の縁に沿って四つずつ締め金具が並びます。",
+  "description_en": "A pair of open-bottomed drums with amber staves and pale hide heads. A shaped wooden bridge joins the two shells, each with four metal tension lugs.",
+  "license": "CC0-1.0",
+  "triangles": 1916,
+  "lod1_triangles": 1180,
+  "collider_triangles": 148,
+  "dimensions_m": [
+    0.338,
+    0.168,
+    0.169
+  ],
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "has_glass": false,
+  "has_emission": false,
+  "formats": [
+    "fbx",
+    "glb",
+    "collider",
+    "lod1",
+    "unitypackage"
+  ],
+  "pbr_maps": [
+    "albedo",
+    "ao",
+    "metallic",
+    "metallic_smoothness",
+    "normal",
+    "roughness"
+  ],
+  "script_path": "scripts/props/leisure/bongo-drums.py",
+  "hard_gate_pass": true,
+  "unity_verified": true,
+  "unity_version": "2022.3.22f1"
+}

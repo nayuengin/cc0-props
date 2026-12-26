@@ -1,0 +1,60 @@
+{
+  "id": "new-year-kite",
+  "name_ja": "富士と日の丸の角凧",
+  "name_en": "Mount Fuji New Year Kite",
+  "category": "new-year",
+  "budget_tier": "small",
+  "tags": [
+    "正月",
+    "お正月",
+    "凧",
+    "角凧",
+    "和凧",
+    "凧揚げ",
+    "富士山",
+    "日の丸",
+    "和紙",
+    "竹ひご",
+    "new year",
+    "kite",
+    "japanese kite",
+    "mount fuji",
+    "sun",
+    "bamboo",
+    "washi"
+  ],
+  "description_ja": "雪をかぶった富士山と日の丸を描いた、幅41cmの和凧です。裏からは竹ひごの骨組みと綴じ紐が見えます。お正月の玄関や床の間に立て掛けて飾れます。",
+  "description_en": "A 41 cm wide Japanese kite with a red sun rising behind snowcapped Mount Fuji. Turn it over to see the tied bamboo frame. Lean it against a wall for a New Year display.",
+  "license": "CC0-1.0",
+  "triangles": 1936,
+  "lod1_triangles": 1168,
+  "collider_triangles": 96,
+  "dimensions_m": [
+    0.41,
+    0.02056,
+    0.535
+  ],
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "has_glass": false,
+  "has_emission": false,
+  "formats": [
+    "fbx",
+    "glb",
+    "collider",
+    "lod1",
+    "unitypackage"
+  ],
+  "pbr_maps": [
+    "albedo",
+    "ao",
+    "metallic",
+    "metallic_smoothness",
+    "normal",
+    "roughness"
+  ],
+  "script_path": "scripts/props/new-year/new-year-kite.py",
+  "hard_gate_pass": true,
+  "unity_verified": true,
+  "unity_version": "2022.3.22f1"
+}

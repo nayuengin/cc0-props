@@ -1,0 +1,715 @@
+{
+  "prop_id": "fiddle-leaf-planter",
+  "round": 4,
+  "reviewed_at": "2026-12-26T07:07:55.428432+00:00",
+  "verdict": "PASS",
+  "severity_counts": {
+    "S0": 0,
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+  },
+  "findings": [],
+  "blind_identification": "A broad-leaved houseplant with branching stems and fiddle-shaped green leaves in a tapered cream pot on a four-legged wooden stand.",
+  "summary": "The fourteen closed blades, tapering laterals and raised pot remain distinct in all three reloads. The display meshes have 4930 triangles in FBX and GLB and 3574 in LOD1. All 39 FBX components are closed with positive volume. Spatial welding alone merges six fitted wood parts and reports 210 candidate contacts within the stand. The original corner indices and plane intersections resolve them to the lap and mortises. Both UV sets have zero collapsed or area-overlapping triangles in every export, including both quad diagonals tested in FBX. Normals agree with face orientation. The separate and embedded texture channels agree. Crown collision bridges spaces between leaves, as expected for two convex envelopes.",
+  "structural_review": {
+    "fastening": "The upper X rail seats in the notched Y rail. Four through tenons project 1.5 mm beyond the posts. The pot rests on the rails with a 3.53 mm minimum clearance to each raised post. The soil enters the inner wall and bed slightly but stays inside the ceramic exterior. Each petiole joins a woody node and runs into a blade along its midrib. Only the low front petiole shares both surfaces of a branch fork. No leaf crosses another blade.",
+    "load_path": "The trunk extends about 73 mm into the soil. The ceramic base is 14 mm thick and the side wall spans 14.2 mm at Z320. The two 18 mm wide rails provide a combined 7276 mm2 of bearing at Z165, with about 7265 mm2 retained at LOD1. A fitted half-lap shares load between the two pairs of legs.",
+    "stability": "Four equal 218.86 mm2 soles at Z0 enclose the uniform-volume centroid by over 105 mm in both display levels. Each proxy touches the floor over 243.36 mm2. The four contact patches overlap the displayed feet by 218.86 mm2 each at full resolution and 217.72 mm2 each after reduction. The collision crown covers open air between shoots and should be treated as a coarse envelope.",
+    "material_grain_direction": "Vertical post grain changes to horizontal grain on the two rails. Branch streaks follow the rising axes. Pale vein networks continue from the green petioles. Sheet-like leaves have real edges and lighter tips at the top of the canopy. The light ceramic lip is rounded above darker, rougher soil. The six 2048 square maps give dielectric responses throughout."
+  },
+  "parts_checked": [
+    {
+      "id": "P001",
+      "name": "Ceramic wall, base and rolled rim",
+      "status": "PASS"
+    },
+    {
+      "id": "P002",
+      "name": "Mounded soil",
+      "status": "PASS"
+    },
+    {
+      "id": "P003",
+      "name": "X rail and through tenons",
+      "status": "PASS"
+    },
+    {
+      "id": "P004",
+      "name": "Y rail and through tenons",
+      "status": "PASS"
+    },
+    {
+      "id": "P005",
+      "name": "East post",
+      "status": "PASS"
+    },
+    {
+      "id": "P006",
+      "name": "North post",
+      "status": "PASS"
+    },
+    {
+      "id": "P007",
+      "name": "West post",
+      "status": "PASS"
+    },
+    {
+      "id": "P008",
+      "name": "South post",
+      "status": "PASS"
+    },
+    {
+      "id": "P009",
+      "name": "Rooted leader",
+      "status": "PASS"
+    },
+    {
+      "id": "P010",
+      "name": "Left lateral",
+      "status": "PASS"
+    },
+    {
+      "id": "P011",
+      "name": "Right lateral",
+      "status": "PASS"
+    },
+    {
+      "id": "P012",
+      "name": "Petiole 1",
+      "status": "PASS"
+    },
+    {
+      "id": "P013",
+      "name": "Blade 1",
+      "status": "PASS"
+    },
+    {
+      "id": "P014",
+      "name": "Petiole 2",
+      "status": "PASS"
+    },
+    {
+      "id": "P015",
+      "name": "Blade 2",
+      "status": "PASS"
+    },
+    {
+      "id": "P016",
+      "name": "Petiole 3",
+      "status": "PASS"
+    },
+    {
+      "id": "P017",
+      "name": "Blade 3",
+      "status": "PASS"
+    },
+    {
+      "id": "P018",
+      "name": "Petiole 4",
+      "status": "PASS"
+    },
+    {
+      "id": "P019",
+      "name": "Blade 4",
+      "status": "PASS"
+    },
+    {
+      "id": "P020",
+      "name": "Petiole 5",
+      "status": "PASS"
+    },
+    {
+      "id": "P021",
+      "name": "Blade 5",
+      "status": "PASS"
+    },
+    {
+      "id": "P022",
+      "name": "Petiole 6",
+      "status": "PASS"
+    },
+    {
+      "id": "P023",
+      "name": "Blade 6",
+      "status": "PASS"
+    },
+    {
+      "id": "P024",
+      "name": "Petiole 7",
+      "status": "PASS"
+    },
+    {
+      "id": "P025",
+      "name": "Blade 7",
+      "status": "PASS"
+    },
+    {
+      "id": "P026",
+      "name": "Petiole 8",
+      "status": "PASS"
+    },
+    {
+      "id": "P027",
+      "name": "Blade 8",
+      "status": "PASS"
+    },
+    {
+      "id": "P028",
+      "name": "Petiole 9",
+      "status": "PASS"
+    },
+    {
+      "id": "P029",
+      "name": "Blade 9",
+      "status": "PASS"
+    },
+    {
+      "id": "P030",
+      "name": "Petiole 10",
+      "status": "PASS"
+    },
+    {
+      "id": "P031",
+      "name": "Blade 10",
+      "status": "PASS"
+    },
+    {
+      "id": "P032",
+      "name": "Petiole 11",
+      "status": "PASS"
+    },
+    {
+      "id": "P033",
+      "name": "Blade 11",
+      "status": "PASS"
+    },
+    {
+      "id": "P034",
+      "name": "Petiole 12",
+      "status": "PASS"
+    },
+    {
+      "id": "P035",
+      "name": "Blade 12",
+      "status": "PASS"
+    },
+    {
+      "id": "P036",
+      "name": "Petiole 13",
+      "status": "PASS"
+    },
+    {
+      "id": "P037",
+      "name": "Blade 13",
+      "status": "PASS"
+    },
+    {
+      "id": "P038",
+      "name": "Petiole 14",
+      "status": "PASS"
+    },
+    {
+      "id": "P039",
+      "name": "Blade 14",
+      "status": "PASS"
+    },
+    {
+      "id": "P040",
+      "name": "Collision post east",
+      "status": "PASS"
+    },
+    {
+      "id": "P041",
+      "name": "Collision post north",
+      "status": "PASS"
+    },
+    {
+      "id": "P042",
+      "name": "Collision post west",
+      "status": "PASS"
+    },
+    {
+      "id": "P043",
+      "name": "Collision post south",
+      "status": "PASS"
+    },
+    {
+      "id": "P044",
+      "name": "Collision X rail",
+      "status": "PASS"
+    },
+    {
+      "id": "P045",
+      "name": "Collision Y rail",
+      "status": "PASS"
+    },
+    {
+      "id": "P046",
+      "name": "Collision Pot",
+      "status": "PASS"
+    },
+    {
+      "id": "P047",
+      "name": "Collision Stem",
+      "status": "PASS"
+    },
+    {
+      "id": "P048",
+      "name": "Collision Lower crown",
+      "status": "PASS"
+    },
+    {
+      "id": "P049",
+      "name": "Collision Upper crown",
+      "status": "PASS"
+    }
+  ],
+  "joints_checked": [
+    {
+      "id": "J001",
+      "pair": "X rail / east post",
+      "intent": "Through tenon",
+      "status": "PASS",
+      "note": "The through opening fits the rail over 2088 mm2 of opposed faces in each display level. The post stays 3.53 mm clear of the pot."
+    },
+    {
+      "id": "J002",
+      "pair": "east post / floor",
+      "intent": "Bear weight",
+      "status": "PASS",
+      "note": "A beveled foot ends on 218.86 mm2 of flat wood at zero elevation."
+    },
+    {
+      "id": "J003",
+      "pair": "Y rail / north post",
+      "intent": "Through tenon",
+      "status": "PASS",
+      "note": "The through opening fits the rail over 2088 mm2 of opposed faces in each display level. The post stays 3.53 mm clear of the pot."
+    },
+    {
+      "id": "J004",
+      "pair": "north post / floor",
+      "intent": "Bear weight",
+      "status": "PASS",
+      "note": "A beveled foot ends on 218.86 mm2 of flat wood at zero elevation."
+    },
+    {
+      "id": "J005",
+      "pair": "X rail / west post",
+      "intent": "Through tenon",
+      "status": "PASS",
+      "note": "The through opening fits the rail over 2088 mm2 of opposed faces in each display level. The post stays 3.53 mm clear of the pot."
+    },
+    {
+      "id": "J006",
+      "pair": "west post / floor",
+      "intent": "Bear weight",
+      "status": "PASS",
+      "note": "A beveled foot ends on 218.86 mm2 of flat wood at zero elevation."
+    },
+    {
+      "id": "J007",
+      "pair": "Y rail / south post",
+      "intent": "Through tenon",
+      "status": "PASS",
+      "note": "The through opening fits the rail over 2088 mm2 of opposed faces in each display level. The post stays 3.53 mm clear of the pot."
+    },
+    {
+      "id": "J008",
+      "pair": "south post / floor",
+      "intent": "Bear weight",
+      "status": "PASS",
+      "note": "A beveled foot ends on 218.86 mm2 of flat wood at zero elevation."
+    },
+    {
+      "id": "J009",
+      "pair": "X rail / Y rail",
+      "intent": "Half-lap",
+      "status": "PASS",
+      "note": "The seat at Z150 measures 18 by 18 mm. Including the four shoulders the meeting area is 1404 mm2 with no through-cut."
+    },
+    {
+      "id": "J010",
+      "pair": "Pot / X rail",
+      "intent": "Carry the ceramic foot",
+      "status": "PASS",
+      "note": "Opposed bearing surfaces coincide at Z165 over 3800.04 mm2 and 3794.67 mm2 in LOD1."
+    },
+    {
+      "id": "J011",
+      "pair": "Pot / Y rail",
+      "intent": "Carry the ceramic foot",
+      "status": "PASS",
+      "note": "Opposed bearing surfaces coincide at Z165 over 3476.04 mm2 and 3470.67 mm2 in LOD1."
+    },
+    {
+      "id": "J012",
+      "pair": "Soil / pot cavity",
+      "intent": "Contain the planting medium",
+      "status": "PASS",
+      "note": "The bed starts at Z178 inside the closed 14 mm base. The top meets the inner wall between Z463.8 and Z466.6, over 33 mm below the crown of the lip."
+    },
+    {
+      "id": "J013",
+      "pair": "Leader / soil",
+      "intent": "Root embedment",
+      "status": "PASS",
+      "note": "The leader starts just above Z400 and exits the mound at Z473.1 to 474.6. It never pierces the pot."
+    },
+    {
+      "id": "J014",
+      "pair": "Left lateral / leader",
+      "intent": "Lower fork",
+      "status": "PASS",
+      "note": "The fork has an intersection contour from Z604.9 to 627.8, retained from Z604.6 to 627.0 at LOD1."
+    },
+    {
+      "id": "J015",
+      "pair": "Right lateral / leader",
+      "intent": "Upper fork",
+      "status": "PASS",
+      "note": "The junction extends from Z699.6 to 724.3, retained from Z699.9 to 723.5 at LOD1."
+    },
+    {
+      "id": "J016",
+      "pair": "Petiole 1 / leader",
+      "intent": "Node attachment",
+      "status": "PASS",
+      "note": "The root contour begins near Z609 mm. The same stem contact survives LOD1."
+    },
+    {
+      "id": "J017",
+      "pair": "Petiole 1 / blade 1",
+      "intent": "Support the midrib",
+      "status": "PASS",
+      "note": "Contact starts near Z626 mm along the base of the blade. The reduced closed blade remains attached without crossing other foliage."
+    },
+    {
+      "id": "J018",
+      "pair": "Petiole 2 / leader",
+      "intent": "Node attachment",
+      "status": "PASS",
+      "note": "The root contour begins near Z656 mm. The same stem contact survives LOD1."
+    },
+    {
+      "id": "J019",
+      "pair": "Petiole 2 / blade 2",
+      "intent": "Support the midrib",
+      "status": "PASS",
+      "note": "Contact starts near Z678 mm along the base of the blade. The reduced closed blade remains attached without crossing other foliage."
+    },
+    {
+      "id": "J020",
+      "pair": "Petiole 3 / left lateral",
+      "intent": "Node attachment",
+      "status": "PASS",
+      "note": "The root contour begins near Z663 mm. The same stem contact survives LOD1."
+    },
+    {
+      "id": "J021",
+      "pair": "Petiole 3 / blade 3",
+      "intent": "Support the midrib",
+      "status": "PASS",
+      "note": "Contact starts near Z681 mm along the base of the blade. The reduced closed blade remains attached without crossing other foliage."
+    },
+    {
+      "id": "J022",
+      "pair": "Petiole 4 / left lateral",
+      "intent": "Node attachment",
+      "status": "PASS",
+      "note": "The root contour begins near Z700 mm. The same stem contact survives LOD1."
+    },
+    {
+      "id": "J023",
+      "pair": "Petiole 4 / blade 4",
+      "intent": "Support the midrib",
+      "status": "PASS",
+      "note": "Contact starts near Z718 mm along the base of the blade. The reduced closed blade remains attached without crossing other foliage."
+    },
+    {
+      "id": "J024",
+      "pair": "Petiole 5 / right lateral",
+      "intent": "Node attachment",
+      "status": "PASS",
+      "note": "The root contour begins near Z749 mm. The same stem contact survives LOD1."
+    },
+    {
+      "id": "J025",
+      "pair": "Petiole 5 / blade 5",
+      "intent": "Support the midrib",
+      "status": "PASS",
+      "note": "Contact starts near Z767 mm along the base of the blade. The reduced closed blade remains attached without crossing other foliage."
+    },
+    {
+      "id": "J026",
+      "pair": "Petiole 6 / right lateral",
+      "intent": "Node attachment",
+      "status": "PASS",
+      "note": "The root contour begins near Z779 mm. The same stem contact survives LOD1."
+    },
+    {
+      "id": "J027",
+      "pair": "Petiole 6 / blade 6",
+      "intent": "Support the midrib",
+      "status": "PASS",
+      "note": "Contact starts near Z799 mm along the base of the blade. The reduced closed blade remains attached without crossing other foliage."
+    },
+    {
+      "id": "J028",
+      "pair": "Petiole 7 / leader",
+      "intent": "Node attachment",
+      "status": "PASS",
+      "note": "The root contour begins near Z754 mm. The same stem contact survives LOD1."
+    },
+    {
+      "id": "J029",
+      "pair": "Petiole 7 / blade 7",
+      "intent": "Support the midrib",
+      "status": "PASS",
+      "note": "Contact starts near Z781 mm along the base of the blade. The reduced closed blade remains attached without crossing other foliage."
+    },
+    {
+      "id": "J030",
+      "pair": "Petiole 8 / left lateral",
+      "intent": "Node attachment",
+      "status": "PASS",
+      "note": "The root contour begins near Z744 mm. The same stem contact survives LOD1."
+    },
+    {
+      "id": "J031",
+      "pair": "Petiole 8 / blade 8",
+      "intent": "Support the midrib",
+      "status": "PASS",
+      "note": "Contact starts near Z764 mm along the base of the blade. The reduced closed blade remains attached without crossing other foliage."
+    },
+    {
+      "id": "J032",
+      "pair": "Petiole 9 / leader",
+      "intent": "Node attachment",
+      "status": "PASS",
+      "note": "The root contour begins near Z802 mm. The same stem contact survives LOD1."
+    },
+    {
+      "id": "J033",
+      "pair": "Petiole 9 / blade 9",
+      "intent": "Support the midrib",
+      "status": "PASS",
+      "note": "Contact starts near Z827 mm along the base of the blade. The reduced closed blade remains attached without crossing other foliage."
+    },
+    {
+      "id": "J034",
+      "pair": "Petiole 10 / right lateral",
+      "intent": "Node attachment",
+      "status": "PASS",
+      "note": "The root contour begins near Z814 mm. The same stem contact survives LOD1."
+    },
+    {
+      "id": "J035",
+      "pair": "Petiole 10 / blade 10",
+      "intent": "Support the midrib",
+      "status": "PASS",
+      "note": "Contact starts near Z832 mm along the base of the blade. The reduced closed blade remains attached without crossing other foliage."
+    },
+    {
+      "id": "J036",
+      "pair": "Petiole 11 / leader",
+      "intent": "Node attachment",
+      "status": "PASS",
+      "note": "The root contour begins near Z898 mm. The same stem contact survives LOD1."
+    },
+    {
+      "id": "J037",
+      "pair": "Petiole 11 / blade 11",
+      "intent": "Support the midrib",
+      "status": "PASS",
+      "note": "Contact starts near Z927 mm along the base of the blade. The reduced closed blade remains attached without crossing other foliage."
+    },
+    {
+      "id": "J038",
+      "pair": "Petiole 12 / left lateral",
+      "intent": "Node attachment",
+      "status": "PASS",
+      "note": "The root contour begins near Z835 mm. The same stem contact survives LOD1."
+    },
+    {
+      "id": "J039",
+      "pair": "Petiole 12 / blade 12",
+      "intent": "Support the midrib",
+      "status": "PASS",
+      "note": "Contact starts near Z866 mm along the base of the blade. The reduced closed blade remains attached without crossing other foliage."
+    },
+    {
+      "id": "J040",
+      "pair": "Petiole 13 / right lateral",
+      "intent": "Node attachment",
+      "status": "PASS",
+      "note": "The root contour begins near Z896 mm. The same stem contact survives LOD1."
+    },
+    {
+      "id": "J041",
+      "pair": "Petiole 13 / blade 13",
+      "intent": "Support the midrib",
+      "status": "PASS",
+      "note": "Contact starts near Z926 mm along the base of the blade. The reduced closed blade remains attached without crossing other foliage."
+    },
+    {
+      "id": "J042",
+      "pair": "Petiole 14 / leader",
+      "intent": "Node attachment",
+      "status": "PASS",
+      "note": "The root contour begins near Z950 mm. The same stem contact survives LOD1."
+    },
+    {
+      "id": "J043",
+      "pair": "Petiole 14 / blade 14",
+      "intent": "Support the midrib",
+      "status": "PASS",
+      "note": "Contact starts near Z976 mm along the base of the blade. The reduced closed blade remains attached without crossing other foliage."
+    },
+    {
+      "id": "J044",
+      "pair": "Petiole 1 / left lateral",
+      "intent": "Shared fork",
+      "status": "PASS",
+      "note": "The low root also enters the branch at Z603 to 614. Both contacts stay local to this one crotch."
+    },
+    {
+      "id": "J045",
+      "pair": "Collision post east / floor",
+      "intent": "Locate the sole",
+      "status": "PASS",
+      "note": "The 15.6 mm square foot reaches Z0 and includes the full display footprint to measurement tolerance."
+    },
+    {
+      "id": "J046",
+      "pair": "Collision post east / X proxy rail",
+      "intent": "Connect across the mortise",
+      "status": "PASS",
+      "note": "The simplified solids overlap over 486 mm2 at Z150."
+    },
+    {
+      "id": "J047",
+      "pair": "Collision post north / floor",
+      "intent": "Locate the sole",
+      "status": "PASS",
+      "note": "The 15.6 mm square foot reaches Z0 and includes the full display footprint to measurement tolerance."
+    },
+    {
+      "id": "J048",
+      "pair": "Collision post north / Y proxy rail",
+      "intent": "Connect across the mortise",
+      "status": "PASS",
+      "note": "The simplified solids overlap over 486 mm2 at Z150."
+    },
+    {
+      "id": "J049",
+      "pair": "Collision post west / floor",
+      "intent": "Locate the sole",
+      "status": "PASS",
+      "note": "The 15.6 mm square foot reaches Z0 and includes the full display footprint to measurement tolerance."
+    },
+    {
+      "id": "J050",
+      "pair": "Collision post west / X proxy rail",
+      "intent": "Connect across the mortise",
+      "status": "PASS",
+      "note": "The simplified solids overlap over 486 mm2 at Z150."
+    },
+    {
+      "id": "J051",
+      "pair": "Collision post south / floor",
+      "intent": "Locate the sole",
+      "status": "PASS",
+      "note": "The 15.6 mm square foot reaches Z0 and includes the full display footprint to measurement tolerance."
+    },
+    {
+      "id": "J052",
+      "pair": "Collision post south / Y proxy rail",
+      "intent": "Connect across the mortise",
+      "status": "PASS",
+      "note": "The simplified solids overlap over 486 mm2 at Z150."
+    },
+    {
+      "id": "J053",
+      "pair": "X / Y proxy rails",
+      "intent": "Join the cross",
+      "status": "PASS",
+      "note": "A 324 mm2 intersection replaces the lap at Z150."
+    },
+    {
+      "id": "J054",
+      "pair": "Pot proxy / X proxy rail",
+      "intent": "Seat the pot",
+      "status": "PASS",
+      "note": "The proxy base meets this rail over 3880.59 mm2 at Z165."
+    },
+    {
+      "id": "J055",
+      "pair": "Pot proxy / Y proxy rail",
+      "intent": "Seat the pot",
+      "status": "PASS",
+      "note": "The proxy base meets this rail over 3880.59 mm2 at Z165."
+    },
+    {
+      "id": "J056",
+      "pair": "Stem / pot proxies",
+      "intent": "Close the lip opening",
+      "status": "PASS",
+      "note": "The 60 by 40 mm stem box meets the capped pot at Z500."
+    },
+    {
+      "id": "J057",
+      "pair": "Lower crown / stem proxies",
+      "intent": "Connect foliage",
+      "status": "PASS",
+      "note": "The lower hull encompasses the 2400 mm2 stem section at Z700."
+    },
+    {
+      "id": "J058",
+      "pair": "Upper crown / stem proxies",
+      "intent": "Tie in the upper foliage",
+      "status": "PASS",
+      "note": "The upper hull meets the stem from Z808.2 to 810 and overlaps by about 83 mm2 at Z809."
+    },
+    {
+      "id": "J059",
+      "pair": "Upper / lower crown proxies",
+      "intent": "Cover the continuous canopy",
+      "status": "PASS",
+      "note": "The two convex hulls overlap over 852.5 mm2 at Z788. The gaps between individual leaves are simplified."
+    }
+  ],
+  "evidence_inspected": [
+    "01_hero_blind.png",
+    "02_multiview_sheet.png",
+    "03_clay_wire_sheet.png",
+    "04_closeup_joints.png",
+    "05_cross_section.png",
+    "06_export_reimport_compare.png",
+    "reimport_metrics.json",
+    "metrics.json",
+    "fiddle-leaf-planter.glb",
+    "fiddle-leaf-planter.fbx",
+    "fiddle-leaf-planter_lod1.fbx",
+    "fiddle-leaf-planter_collider.fbx",
+    "textures/albedo.png",
+    "textures/normal.png",
+    "textures/ao.png",
+    "textures/roughness.png",
+    "textures/metallic.png",
+    "textures/metallic_smoothness.png",
+    "previews/hero.webp",
+    "previews/closeup.webp",
+    "previews/front.webp",
+    "previews/back.webp",
+    "previews/side.webp",
+    "previews/top.webp"
+  ],
+  "artifact_sha256": {
+    "fiddle-leaf-planter.fbx": "fe667991a1037886aeeaf21cc9e8148b9b45b8854fd4351f631cf21b404fcfe4",
+    "fiddle-leaf-planter.glb": "e45caf94fcb035757a987e0738137ca735f6ce558849b432984fbdb60950c335",
+    "fiddle-leaf-planter_collider.fbx": "6fae1c23c9c36be74783b72fd07597ea421e372e8c1496a07e38a757cf5425db",
+    "fiddle-leaf-planter_lod1.fbx": "ed8404c7e1582a3d68c6b9916350a5f385b7a7fe36c14ecfebf5ec74b6a9d3d4"
+  }
+}

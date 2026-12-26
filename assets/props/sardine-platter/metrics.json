@@ -1,0 +1,215 @@
+{
+  "prop_id": "sardine-platter",
+  "budget_tier": "small",
+  "budget_range_tris": [
+    150,
+    2000
+  ],
+  "triangles": 1968,
+  "polygons": 1077,
+  "vertices": 1002,
+  "invalid_vertices": 0,
+  "degenerate_faces": 0,
+  "zero_length_edges": 0,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "loose_vertices": 0,
+  "missing_material_faces": 0,
+  "uv_layers_min": 2,
+  "bbox_min_m": [
+    -0.1425,
+    -0.053,
+    0.0
+  ],
+  "bbox_max_m": [
+    0.1425,
+    0.053,
+    0.03813
+  ],
+  "dimensions_m": [
+    0.285,
+    0.106,
+    0.03813
+  ],
+  "center_of_mass_m": [
+    -0.00304,
+    -3e-05,
+    0.01738
+  ],
+  "stability_margin_m": 0.03717,
+  "wall_mounted": false,
+  "grounded_ok": true,
+  "centered_ok": true,
+  "stable_ok": true,
+  "within_budget": true,
+  "hard_gate_pass": true,
+  "hard_gate_errors": [],
+  "parts": [
+    {
+      "name": "Sardine platter",
+      "triangles": 1968,
+      "vertices": 1002,
+      "uv_layers": 2,
+      "smooth_ratio": 0.7428,
+      "materials": [
+        "M_sardine-platter"
+      ],
+      "bbox_min_m": [
+        -0.1425,
+        -0.053,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.1425,
+        0.053,
+        0.0381
+      ]
+    }
+  ],
+  "built_at_utc": "2026-12-26T07:36:40.760383+00:00",
+  "blender_version": "4.5.13 LTS",
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "lod1_triangles": 1400,
+  "collider_triangles": 146,
+  "collider_mode": "compound",
+  "has_glass": false,
+  "has_emission": false,
+  "files": {
+    "fbx": {
+      "name": "sardine-platter.fbx",
+      "bytes": 173644,
+      "sha256": "959432676f4ee8b523acf34ce352cecd03e86d30c8a623be4b28641c9aec8dfa"
+    },
+    "glb": {
+      "name": "sardine-platter.glb",
+      "bytes": 3798992,
+      "sha256": "ed7768b68b32a169c5bff90571d47e8e02fa4834deeb58de515eae2ac929759e"
+    },
+    "collider": {
+      "name": "sardine-platter_collider.fbx",
+      "bytes": 20764,
+      "sha256": "8a00136442d028875539c554955be263ca6788714d4955f4d84daf4d5fb1536d"
+    },
+    "lod1": {
+      "name": "sardine-platter_lod1.fbx",
+      "bytes": 134108,
+      "sha256": "d88126219d163494e8f6691f9d92ee1be667a0351fb0c66b54cf1dd0680a029e"
+    }
+  },
+  "textures": {
+    "albedo": {
+      "name": "albedo.png",
+      "bytes": 1485871
+    },
+    "roughness": {
+      "name": "roughness.png",
+      "bytes": 496966
+    },
+    "metallic": {
+      "name": "metallic.png",
+      "bytes": 1097
+    },
+    "normal": {
+      "name": "normal.png",
+      "bytes": 1039720
+    },
+    "ao": {
+      "name": "ao.png",
+      "bytes": 275264
+    },
+    "metallic_smoothness": {
+      "name": "metallic_smoothness.png",
+      "bytes": 695712
+    }
+  },
+  "reimport": {
+    "fbx": {
+      "ok": true,
+      "file": "sardine-platter.fbx",
+      "file_bytes": 173644,
+      "mesh_objects": 1,
+      "vertices": 1002,
+      "triangles": 1968,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_sardine-platter"
+      ],
+      "bbox_min_m": [
+        -0.1425,
+        -0.053,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.1425,
+        0.053,
+        0.03813
+      ],
+      "dimensions_m": [
+        0.285,
+        0.106,
+        0.03813
+      ]
+    },
+    "lod1": {
+      "ok": true,
+      "file": "sardine-platter_lod1.fbx",
+      "file_bytes": 134108,
+      "mesh_objects": 1,
+      "vertices": 718,
+      "triangles": 1400,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_sardine-platter"
+      ],
+      "bbox_min_m": [
+        -0.1425,
+        -0.053,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.1425,
+        0.053,
+        0.03813
+      ],
+      "dimensions_m": [
+        0.285,
+        0.106,
+        0.03813
+      ]
+    },
+    "glb": {
+      "ok": true,
+      "file": "sardine-platter.glb",
+      "file_bytes": 3798992,
+      "mesh_objects": 1,
+      "vertices": 1664,
+      "triangles": 1968,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_sardine-platter"
+      ],
+      "bbox_min_m": [
+        -0.1425,
+        -0.053,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.1425,
+        0.053,
+        0.03813
+      ],
+      "dimensions_m": [
+        0.285,
+        0.106,
+        0.03813
+      ]
+    }
+  }
+}

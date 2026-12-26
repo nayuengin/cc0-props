@@ -1,0 +1,215 @@
+{
+  "prop_id": "hina-imperial-pair",
+  "budget_tier": "small",
+  "budget_range_tris": [
+    150,
+    2000
+  ],
+  "triangles": 1888,
+  "polygons": 984,
+  "vertices": 948,
+  "invalid_vertices": 0,
+  "degenerate_faces": 0,
+  "zero_length_edges": 0,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "loose_vertices": 0,
+  "missing_material_faces": 0,
+  "uv_layers_min": 2,
+  "bbox_min_m": [
+    -0.112,
+    -0.0435,
+    0.0
+  ],
+  "bbox_max_m": [
+    0.112,
+    0.0435,
+    0.154
+  ],
+  "dimensions_m": [
+    0.224,
+    0.087,
+    0.154
+  ],
+  "center_of_mass_m": [
+    0.00078,
+    -0.00188,
+    0.03822
+  ],
+  "stability_margin_m": 0.04162,
+  "wall_mounted": false,
+  "grounded_ok": true,
+  "centered_ok": true,
+  "stable_ok": true,
+  "within_budget": true,
+  "hard_gate_pass": true,
+  "hard_gate_errors": [],
+  "parts": [
+    {
+      "name": "Hina dolls",
+      "triangles": 1888,
+      "vertices": 948,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_hina-imperial-pair"
+      ],
+      "bbox_min_m": [
+        -0.112,
+        -0.0435,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.112,
+        0.0435,
+        0.154
+      ]
+    }
+  ],
+  "built_at_utc": "2026-12-26T06:46:39.008554+00:00",
+  "blender_version": "4.5.13 LTS",
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "lod1_triangles": 1464,
+  "collider_triangles": 64,
+  "collider_mode": "convex",
+  "has_glass": false,
+  "has_emission": false,
+  "files": {
+    "fbx": {
+      "name": "hina-imperial-pair.fbx",
+      "bytes": 159644,
+      "sha256": "d00f32babe746c1196a45470a117be22af9e247d2407869a00b46f57159be1cb"
+    },
+    "glb": {
+      "name": "hina-imperial-pair.glb",
+      "bytes": 2073476,
+      "sha256": "06bed17e880f1b91253f321aae60a3033affdeaa8833462c09272a8c1fcf1e4a"
+    },
+    "collider": {
+      "name": "hina-imperial-pair_collider.fbx",
+      "bytes": 14476,
+      "sha256": "4cf89a3d8f7e22b85c2962de1f4246d4bb495c993aa083dc4bf28482defb031a"
+    },
+    "lod1": {
+      "name": "hina-imperial-pair_lod1.fbx",
+      "bytes": 130732,
+      "sha256": "79b522b88163806c4da4317d98349ea7457050f67c7e9054620a599f17cddfef"
+    }
+  },
+  "textures": {
+    "albedo": {
+      "name": "albedo.png",
+      "bytes": 507234
+    },
+    "roughness": {
+      "name": "roughness.png",
+      "bytes": 304242
+    },
+    "metallic": {
+      "name": "metallic.png",
+      "bytes": 108624
+    },
+    "normal": {
+      "name": "normal.png",
+      "bytes": 517864
+    },
+    "ao": {
+      "name": "ao.png",
+      "bytes": 237942
+    },
+    "metallic_smoothness": {
+      "name": "metallic_smoothness.png",
+      "bytes": 637580
+    }
+  },
+  "reimport": {
+    "fbx": {
+      "ok": true,
+      "file": "hina-imperial-pair.fbx",
+      "file_bytes": 159644,
+      "mesh_objects": 1,
+      "vertices": 948,
+      "triangles": 1888,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_hina-imperial-pair"
+      ],
+      "bbox_min_m": [
+        -0.112,
+        -0.0435,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.112,
+        0.0435,
+        0.154
+      ],
+      "dimensions_m": [
+        0.224,
+        0.087,
+        0.154
+      ]
+    },
+    "lod1": {
+      "ok": true,
+      "file": "hina-imperial-pair_lod1.fbx",
+      "file_bytes": 130732,
+      "mesh_objects": 1,
+      "vertices": 736,
+      "triangles": 1464,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_hina-imperial-pair"
+      ],
+      "bbox_min_m": [
+        -0.112,
+        -0.0435,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.112,
+        0.0435,
+        0.154
+      ],
+      "dimensions_m": [
+        0.224,
+        0.087,
+        0.154
+      ]
+    },
+    "glb": {
+      "ok": true,
+      "file": "hina-imperial-pair.glb",
+      "file_bytes": 2073476,
+      "mesh_objects": 1,
+      "vertices": 1519,
+      "triangles": 1888,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_hina-imperial-pair"
+      ],
+      "bbox_min_m": [
+        -0.112,
+        -0.0435,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.112,
+        0.0435,
+        0.154
+      ],
+      "dimensions_m": [
+        0.224,
+        0.087,
+        0.154
+      ]
+    }
+  }
+}

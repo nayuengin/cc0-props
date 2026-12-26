@@ -1,0 +1,354 @@
+{
+  "prop_id": "watermelon-wedge",
+  "round": 1,
+  "reviewed_at": "2026-12-26T04:39:05.432371+00:00",
+  "verdict": "PASS",
+  "severity_counts": {
+    "S0": 0,
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+  },
+  "findings": [],
+  "blind_identification": "A cut watermelon wedge with red flesh, seven exposed dark seeds and a pale rind edged in green.",
+  "summary": "The wedge is a continuous volume with four cuts converging at one tip. Seven embedded seed details on each broad face retain their distinct positions through LOD1. The flat central patch on the striped rind supports the cut fruit. I found no detached detail, open seam, crossed face or unsupported contact in the six sheets, close views and exported geometry.",
+  "structural_review": {
+    "fastening": "The four cut surfaces and curved skin share edges. The FBX contains a single closed orientable shell in both levels. Matching GLB positions across attribute splits recover the same shell. The pith and seeds are surface details with continuous supporting flesh.",
+    "load_path": "At 65 mm above ground the solid spans 145.31 by 39.70 mm. It widens below and transfers its weight through the rind into one flat contact polygon. The central section has no internal plane or thin backing.",
+    "stability": "With uniform density the center of volume is 39.07 mm high and projects 41.00 mm inside the contact boundary. Surface areas at ground are 5894.97 and 5855.33 square mm at full and reduced detail. The convex proxy shares this ground plane and retains 36.03 mm of margin.",
+    "material_grain_direction": "Pale pith follows the curved cuts. Fine fibers run toward the base and broken green stripes cross the rind. The fourteen mapped seeds have outward normal relief, zero metalness and roughness near 60/255 against cut surfaces averaging 93 to 98/255 at triangle centers. The highlight shifts across a seed when the light moves. Six 1024 square maps agree with the embedded channels, including inverse roughness in smoothness alpha."
+  },
+  "parts_checked": [
+    {
+      "id": "P001",
+      "name": "Solid flesh and pointed apex",
+      "status": "PASS"
+    },
+    {
+      "id": "P002",
+      "name": "Front cut",
+      "status": "PASS"
+    },
+    {
+      "id": "P003",
+      "name": "Rear cut",
+      "status": "PASS"
+    },
+    {
+      "id": "P004",
+      "name": "Left end cut",
+      "status": "PASS"
+    },
+    {
+      "id": "P005",
+      "name": "Right end cut",
+      "status": "PASS"
+    },
+    {
+      "id": "P006",
+      "name": "Pith and green cut edge",
+      "status": "PASS"
+    },
+    {
+      "id": "P007",
+      "name": "Striped skin and flat bearing surface",
+      "status": "PASS"
+    },
+    {
+      "id": "P008",
+      "name": "Reduced mesh",
+      "status": "PASS"
+    },
+    {
+      "id": "P009",
+      "name": "Single convex collision mesh",
+      "status": "PASS"
+    },
+    {
+      "id": "P010",
+      "name": "Front seed 1 relief",
+      "status": "PASS"
+    },
+    {
+      "id": "P011",
+      "name": "Front seed 2 relief",
+      "status": "PASS"
+    },
+    {
+      "id": "P012",
+      "name": "Front seed 3 relief",
+      "status": "PASS"
+    },
+    {
+      "id": "P013",
+      "name": "Front seed 4 relief",
+      "status": "PASS"
+    },
+    {
+      "id": "P014",
+      "name": "Front seed 5 relief",
+      "status": "PASS"
+    },
+    {
+      "id": "P015",
+      "name": "Front seed 6 relief",
+      "status": "PASS"
+    },
+    {
+      "id": "P016",
+      "name": "Front seed 7 relief",
+      "status": "PASS"
+    },
+    {
+      "id": "P017",
+      "name": "Rear seed 1 relief",
+      "status": "PASS"
+    },
+    {
+      "id": "P018",
+      "name": "Rear seed 2 relief",
+      "status": "PASS"
+    },
+    {
+      "id": "P019",
+      "name": "Rear seed 3 relief",
+      "status": "PASS"
+    },
+    {
+      "id": "P020",
+      "name": "Rear seed 4 relief",
+      "status": "PASS"
+    },
+    {
+      "id": "P021",
+      "name": "Rear seed 5 relief",
+      "status": "PASS"
+    },
+    {
+      "id": "P022",
+      "name": "Rear seed 6 relief",
+      "status": "PASS"
+    },
+    {
+      "id": "P023",
+      "name": "Rear seed 7 relief",
+      "status": "PASS"
+    }
+  ],
+  "joints_checked": [
+    {
+      "id": "J001",
+      "pair": "Four cut faces / tip",
+      "intent": "Terminate in a closed point",
+      "status": "PASS",
+      "note": "All four fans share one point at height 126 mm. The span narrows to 9.53 by 2.60 mm at height 122 mm with no reversed cap."
+    },
+    {
+      "id": "J002",
+      "pair": "Front cut / left end",
+      "intent": "Close the sloping edge",
+      "status": "PASS",
+      "note": "Both cuts share the full edge from the tip to height 42.04 mm. The pale band and red transition track the corner on both levels."
+    },
+    {
+      "id": "J003",
+      "pair": "Front cut / right end",
+      "intent": "Close the sloping edge",
+      "status": "PASS",
+      "note": "Both cuts share the full edge from the tip to height 42.04 mm. The pale band and red transition track the corner on both levels."
+    },
+    {
+      "id": "J004",
+      "pair": "Rear cut / left end",
+      "intent": "Close the sloping edge",
+      "status": "PASS",
+      "note": "Both cuts share the full edge from the tip to height 42.04 mm. The pale band and red transition track the corner on both levels."
+    },
+    {
+      "id": "J005",
+      "pair": "Rear cut / right end",
+      "intent": "Close the sloping edge",
+      "status": "PASS",
+      "note": "Both cuts share the full edge from the tip to height 42.04 mm. The pale band and red transition track the corner on both levels."
+    },
+    {
+      "id": "J006",
+      "pair": "Front cut / skin",
+      "intent": "Wrap the cut to the outer rind",
+      "status": "PASS",
+      "note": "The boundary has 46 common segments at full detail and 24 in LOD1. The edge is green on both sides and no gap opens at the tips."
+    },
+    {
+      "id": "J007",
+      "pair": "Rear cut / skin",
+      "intent": "Wrap the cut to the outer rind",
+      "status": "PASS",
+      "note": "The boundary has 46 common segments at full detail and 24 in LOD1. The edge is green on both sides and no gap opens at the tips."
+    },
+    {
+      "id": "J008",
+      "pair": "Left cut / skin",
+      "intent": "Wrap the cut to the outer rind",
+      "status": "PASS",
+      "note": "The boundary has 18 common segments at full detail and 10 in LOD1. The edge is green on both sides and no gap opens at the tips."
+    },
+    {
+      "id": "J009",
+      "pair": "Right cut / skin",
+      "intent": "Wrap the cut to the outer rind",
+      "status": "PASS",
+      "note": "The boundary has 18 common segments at full detail and 10 in LOD1. The edge is green on both sides and no gap opens at the tips."
+    },
+    {
+      "id": "J010",
+      "pair": "Front seed 1 / red flesh",
+      "intent": "Seat shallow relief inside the cut",
+      "status": "PASS",
+      "note": "Dark core at lateral -56.43 mm and height 53.59 mm on both meshes. The normal slopes outward and the roughness mask follows the core."
+    },
+    {
+      "id": "J011",
+      "pair": "Front seed 2 / red flesh",
+      "intent": "Seat shallow relief inside the cut",
+      "status": "PASS",
+      "note": "Dark core at lateral -32.51 mm and height 72.48 mm on both meshes. The normal slopes outward and the roughness mask follows the core."
+    },
+    {
+      "id": "J012",
+      "pair": "Front seed 3 / red flesh",
+      "intent": "Seat shallow relief inside the cut",
+      "status": "PASS",
+      "note": "Dark core at lateral -22.61 mm and height 40.41 mm on both meshes. The normal slopes outward and the roughness mask follows the core."
+    },
+    {
+      "id": "J013",
+      "pair": "Front seed 4 / red flesh",
+      "intent": "Seat shallow relief inside the cut",
+      "status": "PASS",
+      "note": "Dark core at lateral 1.39 mm and height 61.24 mm on both meshes. The normal slopes outward and the roughness mask follows the core."
+    },
+    {
+      "id": "J014",
+      "pair": "Front seed 5 / red flesh",
+      "intent": "Seat shallow relief inside the cut",
+      "status": "PASS",
+      "note": "Dark core at lateral 19.43 mm and height 82.17 mm on both meshes. The normal slopes outward and the roughness mask follows the core."
+    },
+    {
+      "id": "J015",
+      "pair": "Front seed 6 / red flesh",
+      "intent": "Seat shallow relief inside the cut",
+      "status": "PASS",
+      "note": "Dark core at lateral 29.43 mm and height 40.17 mm on both meshes. The normal slopes outward and the roughness mask follows the core."
+    },
+    {
+      "id": "J016",
+      "pair": "Front seed 7 / red flesh",
+      "intent": "Seat shallow relief inside the cut",
+      "status": "PASS",
+      "note": "Dark core at lateral 49.40 mm and height 55.95 mm on both meshes. The normal slopes outward and the roughness mask follows the core."
+    },
+    {
+      "id": "J017",
+      "pair": "Rear seed 1 / red flesh",
+      "intent": "Seat shallow relief inside the cut",
+      "status": "PASS",
+      "note": "Dark core at lateral -56.44 mm and height 58.05 mm on both meshes. The normal slopes outward and the roughness mask follows the core."
+    },
+    {
+      "id": "J018",
+      "pair": "Rear seed 2 / red flesh",
+      "intent": "Seat shallow relief inside the cut",
+      "status": "PASS",
+      "note": "Dark core at lateral -40.39 mm and height 46.07 mm on both meshes. The normal slopes outward and the roughness mask follows the core."
+    },
+    {
+      "id": "J019",
+      "pair": "Rear seed 3 / red flesh",
+      "intent": "Seat shallow relief inside the cut",
+      "status": "PASS",
+      "note": "Dark core at lateral -19.37 mm and height 57.13 mm on both meshes. The normal slopes outward and the roughness mask follows the core."
+    },
+    {
+      "id": "J020",
+      "pair": "Rear seed 4 / red flesh",
+      "intent": "Seat shallow relief inside the cut",
+      "status": "PASS",
+      "note": "Dark core at lateral -4.44 mm and height 82.24 mm on both meshes. The normal slopes outward and the roughness mask follows the core."
+    },
+    {
+      "id": "J021",
+      "pair": "Rear seed 5 / red flesh",
+      "intent": "Seat shallow relief inside the cut",
+      "status": "PASS",
+      "note": "Dark core at lateral 7.62 mm and height 41.20 mm on both meshes. The normal slopes outward and the roughness mask follows the core."
+    },
+    {
+      "id": "J022",
+      "pair": "Rear seed 6 / red flesh",
+      "intent": "Seat shallow relief inside the cut",
+      "status": "PASS",
+      "note": "Dark core at lateral 27.46 mm and height 67.46 mm on both meshes. The normal slopes outward and the roughness mask follows the core."
+    },
+    {
+      "id": "J023",
+      "pair": "Rear seed 7 / red flesh",
+      "intent": "Seat shallow relief inside the cut",
+      "status": "PASS",
+      "note": "Dark core at lateral 52.47 mm and height 48.53 mm on both meshes. The normal slopes outward and the roughness mask follows the core."
+    },
+    {
+      "id": "J024",
+      "pair": "Rind / ground",
+      "intent": "Carry weight on a real contact patch",
+      "status": "PASS",
+      "note": "The single bearing polygon lies at height zero at both levels. There is no isolated low corner."
+    },
+    {
+      "id": "J025",
+      "pair": "Convex proxy / rind",
+      "intent": "Keep ground and outer shape aligned",
+      "status": "PASS",
+      "note": "The 42-triangle proxy is closed and contacts 4859.17 square mm at height zero. The least matching of its three orthogonal projections covers 97.72 percent by intersection over union."
+    },
+    {
+      "id": "J026",
+      "pair": "FBX / GLB / LOD1",
+      "intent": "Preserve geometry, shading and UVs through export",
+      "status": "PASS",
+      "note": "The main meshes have 1784 triangles and LOD1 has 548. The files and reimport records agree on 200 by 82 by 126 mm. No nonadjacent surface intersections, zero-area UV triangles or positive-area UV overlaps were found in either channel. Face and corner normal dot products exceed 0.96."
+    }
+  ],
+  "evidence_inspected": [
+    "01_hero_blind.png",
+    "02_multiview_sheet.png",
+    "03_clay_wire_sheet.png",
+    "04_closeup_joints.png",
+    "05_cross_section.png",
+    "06_export_reimport_compare.png",
+    "reimport_metrics.json",
+    "metrics.json",
+    "watermelon-wedge.glb",
+    "watermelon-wedge.fbx",
+    "watermelon-wedge_lod1.fbx",
+    "watermelon-wedge_collider.fbx",
+    "textures/albedo.png",
+    "textures/normal.png",
+    "textures/ao.png",
+    "textures/roughness.png",
+    "textures/metallic.png",
+    "textures/metallic_smoothness.png",
+    "previews/hero.webp",
+    "previews/closeup.webp",
+    "previews/front.webp",
+    "previews/back.webp",
+    "previews/side.webp",
+    "previews/top.webp"
+  ],
+  "artifact_sha256": {
+    "watermelon-wedge.fbx": "760371b2c2d66c1b132dd83498d94e79c6a96e845fcbbe2556d67fc2de9318ef",
+    "watermelon-wedge.glb": "729929341b362d0d6fe2b6e73b74458fd1db1576b3c462b36e5a4e0ce612f109",
+    "watermelon-wedge_collider.fbx": "08b1a79fc86257c1a82cdd1925c09a8cc697c81dd68e3048cca8cae8e6aac927",
+    "watermelon-wedge_lod1.fbx": "a4f39e0455a1cf9fb763791bcad226b81f13b9f5e4646d253b4c74394007bbf1"
+  }
+}

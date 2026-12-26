@@ -1,0 +1,215 @@
+{
+  "prop_id": "tachibana-tree",
+  "budget_tier": "small",
+  "budget_range_tris": [
+    150,
+    2000
+  ],
+  "triangles": 2000,
+  "polygons": 1445,
+  "vertices": 1002,
+  "invalid_vertices": 0,
+  "degenerate_faces": 0,
+  "zero_length_edges": 0,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "loose_vertices": 0,
+  "missing_material_faces": 0,
+  "uv_layers_min": 2,
+  "bbox_min_m": [
+    -0.067,
+    -0.04798,
+    0.0
+  ],
+  "bbox_max_m": [
+    0.067,
+    0.04798,
+    0.157
+  ],
+  "dimensions_m": [
+    0.134,
+    0.09595,
+    0.157
+  ],
+  "center_of_mass_m": [
+    0.0005,
+    -0.00184,
+    0.07185
+  ],
+  "stability_margin_m": 0.03246,
+  "wall_mounted": false,
+  "grounded_ok": true,
+  "centered_ok": true,
+  "stable_ok": true,
+  "within_budget": true,
+  "hard_gate_pass": true,
+  "hard_gate_errors": [],
+  "parts": [
+    {
+      "name": "Tachibana tree",
+      "triangles": 2000,
+      "vertices": 1002,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_tachibana-tree"
+      ],
+      "bbox_min_m": [
+        -0.067,
+        -0.048,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.067,
+        0.048,
+        0.157
+      ]
+    }
+  ],
+  "built_at_utc": "2026-12-26T07:25:02.678337+00:00",
+  "blender_version": "4.5.13 LTS",
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "lod1_triangles": 1512,
+  "collider_triangles": 96,
+  "collider_mode": "boxes",
+  "has_glass": false,
+  "has_emission": false,
+  "files": {
+    "fbx": {
+      "name": "tachibana-tree.fbx",
+      "bytes": 228540,
+      "sha256": "793046ba19bbb44274c6c3ad6992557e5a70a39ac1c65ba1fd0f708ef8e93b0a"
+    },
+    "glb": {
+      "name": "tachibana-tree.glb",
+      "bytes": 2193656,
+      "sha256": "33935b77b4a21e89ce0793765ebcf7fc195c867bccdf93d96c53a0d27c9fbcaa"
+    },
+    "collider": {
+      "name": "tachibana-tree_collider.fbx",
+      "bytes": 24652,
+      "sha256": "f4f5826a419d234518b1f9f948db4baae453010bfcaceac14dfb8c504298dddc"
+    },
+    "lod1": {
+      "name": "tachibana-tree_lod1.fbx",
+      "bytes": 188316,
+      "sha256": "27e6f46b611218d4796a31faf139710e60dd956115014cf69be781f6d3b8b143"
+    }
+  },
+  "textures": {
+    "albedo": {
+      "name": "albedo.png",
+      "bytes": 640873
+    },
+    "roughness": {
+      "name": "roughness.png",
+      "bytes": 300031
+    },
+    "metallic": {
+      "name": "metallic.png",
+      "bytes": 1834
+    },
+    "normal": {
+      "name": "normal.png",
+      "bytes": 483867
+    },
+    "ao": {
+      "name": "ao.png",
+      "bytes": 300762
+    },
+    "metallic_smoothness": {
+      "name": "metallic_smoothness.png",
+      "bytes": 418742
+    }
+  },
+  "reimport": {
+    "fbx": {
+      "ok": true,
+      "file": "tachibana-tree.fbx",
+      "file_bytes": 228540,
+      "mesh_objects": 1,
+      "vertices": 1002,
+      "triangles": 2000,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_tachibana-tree"
+      ],
+      "bbox_min_m": [
+        -0.067,
+        -0.04798,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.067,
+        0.04798,
+        0.157
+      ],
+      "dimensions_m": [
+        0.134,
+        0.09595,
+        0.157
+      ]
+    },
+    "lod1": {
+      "ok": true,
+      "file": "tachibana-tree_lod1.fbx",
+      "file_bytes": 188316,
+      "mesh_objects": 1,
+      "vertices": 758,
+      "triangles": 1512,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_tachibana-tree"
+      ],
+      "bbox_min_m": [
+        -0.067,
+        -0.04797,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.067,
+        0.04797,
+        0.157
+      ],
+      "dimensions_m": [
+        0.134,
+        0.09593,
+        0.157
+      ]
+    },
+    "glb": {
+      "ok": true,
+      "file": "tachibana-tree.glb",
+      "file_bytes": 2193656,
+      "mesh_objects": 1,
+      "vertices": 2683,
+      "triangles": 2000,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_tachibana-tree"
+      ],
+      "bbox_min_m": [
+        -0.067,
+        -0.04798,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.067,
+        0.04798,
+        0.157
+      ],
+      "dimensions_m": [
+        0.134,
+        0.09595,
+        0.157
+      ]
+    }
+  }
+}

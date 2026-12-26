@@ -1,0 +1,215 @@
+{
+  "prop_id": "toso-sake-set",
+  "budget_tier": "small",
+  "budget_range_tris": [
+    150,
+    2000
+  ],
+  "triangles": 2000,
+  "polygons": 1108,
+  "vertices": 1008,
+  "invalid_vertices": 0,
+  "degenerate_faces": 0,
+  "zero_length_edges": 0,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "loose_vertices": 0,
+  "missing_material_faces": 0,
+  "uv_layers_min": 2,
+  "bbox_min_m": [
+    -0.08,
+    -0.0525,
+    0.0
+  ],
+  "bbox_max_m": [
+    0.08,
+    0.0525,
+    0.157
+  ],
+  "dimensions_m": [
+    0.16,
+    0.105,
+    0.157
+  ],
+  "center_of_mass_m": [
+    0.02201,
+    0.0,
+    0.04987
+  ],
+  "stability_margin_m": 0.02737,
+  "wall_mounted": false,
+  "grounded_ok": true,
+  "centered_ok": true,
+  "stable_ok": true,
+  "within_budget": true,
+  "hard_gate_pass": true,
+  "hard_gate_errors": [],
+  "parts": [
+    {
+      "name": "Lacquer toso pot",
+      "triangles": 2000,
+      "vertices": 1008,
+      "uv_layers": 2,
+      "smooth_ratio": 0.9061,
+      "materials": [
+        "M_toso-sake-set"
+      ],
+      "bbox_min_m": [
+        -0.08,
+        -0.0525,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.08,
+        0.0525,
+        0.157
+      ]
+    }
+  ],
+  "built_at_utc": "2026-12-26T04:08:26.012507+00:00",
+  "blender_version": "4.5.13 LTS",
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "lod1_triangles": 1308,
+  "collider_triangles": 194,
+  "collider_mode": "compound",
+  "has_glass": false,
+  "has_emission": false,
+  "files": {
+    "fbx": {
+      "name": "toso-sake-set.fbx",
+      "bytes": 165884,
+      "sha256": "a17c6d34682917de4891854b2a500cb2eaa510291378462e5c0696eb23863a77"
+    },
+    "glb": {
+      "name": "toso-sake-set.glb",
+      "bytes": 1377088,
+      "sha256": "157a79066901b944660f3fbcf99ca7cd516d7dff699001286050d1d63e0ba824"
+    },
+    "collider": {
+      "name": "toso-sake-set_collider.fbx",
+      "bytes": 37324,
+      "sha256": "f4b9b5535dd1c392525a932cb2dc904b04c6d0d7e2a8524845eefa2014ab70de"
+    },
+    "lod1": {
+      "name": "toso-sake-set_lod1.fbx",
+      "bytes": 118716,
+      "sha256": "c481a2e05de12c198381d93df63ac06d2fb584d16b715124833626cafc62cb16"
+    }
+  },
+  "textures": {
+    "albedo": {
+      "name": "albedo.png",
+      "bytes": 368407
+    },
+    "roughness": {
+      "name": "roughness.png",
+      "bytes": 314790
+    },
+    "metallic": {
+      "name": "metallic.png",
+      "bytes": 44538
+    },
+    "normal": {
+      "name": "normal.png",
+      "bytes": 39301
+    },
+    "ao": {
+      "name": "ao.png",
+      "bytes": 170009
+    },
+    "metallic_smoothness": {
+      "name": "metallic_smoothness.png",
+      "bytes": 534679
+    }
+  },
+  "reimport": {
+    "fbx": {
+      "ok": true,
+      "file": "toso-sake-set.fbx",
+      "file_bytes": 165884,
+      "mesh_objects": 1,
+      "vertices": 1008,
+      "triangles": 2000,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_toso-sake-set"
+      ],
+      "bbox_min_m": [
+        -0.08,
+        -0.0525,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.08,
+        0.0525,
+        0.157
+      ],
+      "dimensions_m": [
+        0.16,
+        0.105,
+        0.157
+      ]
+    },
+    "lod1": {
+      "ok": true,
+      "file": "toso-sake-set_lod1.fbx",
+      "file_bytes": 118716,
+      "mesh_objects": 1,
+      "vertices": 662,
+      "triangles": 1308,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_toso-sake-set"
+      ],
+      "bbox_min_m": [
+        -0.08,
+        -0.0525,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.08,
+        0.0525,
+        0.157
+      ],
+      "dimensions_m": [
+        0.16,
+        0.105,
+        0.157
+      ]
+    },
+    "glb": {
+      "ok": true,
+      "file": "toso-sake-set.glb",
+      "file_bytes": 1377088,
+      "mesh_objects": 1,
+      "vertices": 1601,
+      "triangles": 2000,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_toso-sake-set"
+      ],
+      "bbox_min_m": [
+        -0.08,
+        -0.0525,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.08,
+        0.0525,
+        0.157
+      ],
+      "dimensions_m": [
+        0.16,
+        0.105,
+        0.157
+      ]
+    }
+  }
+}

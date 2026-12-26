@@ -1,0 +1,215 @@
+{
+  "prop_id": "shimenawa-wreath",
+  "budget_tier": "small",
+  "budget_range_tris": [
+    150,
+    2000
+  ],
+  "triangles": 2000,
+  "polygons": 1686,
+  "vertices": 1094,
+  "invalid_vertices": 0,
+  "degenerate_faces": 0,
+  "zero_length_edges": 0,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "loose_vertices": 0,
+  "missing_material_faces": 0,
+  "uv_layers_min": 2,
+  "bbox_min_m": [
+    -0.1255,
+    -0.04678,
+    0.0
+  ],
+  "bbox_max_m": [
+    0.1255,
+    0.04678,
+    0.34236
+  ],
+  "dimensions_m": [
+    0.251,
+    0.09356,
+    0.34236
+  ],
+  "center_of_mass_m": [
+    -0.00199,
+    0.01982,
+    0.17645
+  ],
+  "stability_margin_m": -1.0,
+  "wall_mounted": true,
+  "grounded_ok": true,
+  "centered_ok": true,
+  "stable_ok": true,
+  "within_budget": true,
+  "hard_gate_pass": true,
+  "hard_gate_errors": [],
+  "parts": [
+    {
+      "name": "Bound straw wreath",
+      "triangles": 2000,
+      "vertices": 1094,
+      "uv_layers": 2,
+      "smooth_ratio": 0.7817,
+      "materials": [
+        "M_shimenawa-wreath"
+      ],
+      "bbox_min_m": [
+        -0.1255,
+        -0.0468,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.1255,
+        0.0468,
+        0.3424
+      ]
+    }
+  ],
+  "built_at_utc": "2026-12-26T05:49:20.324159+00:00",
+  "blender_version": "4.5.13 LTS",
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "lod1_triangles": 1472,
+  "collider_triangles": 98,
+  "collider_mode": "compound",
+  "has_glass": false,
+  "has_emission": false,
+  "files": {
+    "fbx": {
+      "name": "shimenawa-wreath.fbx",
+      "bytes": 180188,
+      "sha256": "a4cddc1669f8dfe9c0e7fa3be5f8556d390bef57b8edf8aa10bb48d486b0386f"
+    },
+    "glb": {
+      "name": "shimenawa-wreath.glb",
+      "bytes": 3129708,
+      "sha256": "40aef1ea391549ff40310e40687cf16075c3c3e9932809ae0dfb91d5809be139"
+    },
+    "collider": {
+      "name": "shimenawa-wreath_collider.fbx",
+      "bytes": 31916,
+      "sha256": "f204504d0b819ba2f52f862d613f07013eab429cbfcde17b9bab75a7a72933c4"
+    },
+    "lod1": {
+      "name": "shimenawa-wreath_lod1.fbx",
+      "bytes": 140972,
+      "sha256": "881008ac77b6bd64d08805566f5c053882ede7f57d2b0221a2eae732ff01b0bf"
+    }
+  },
+  "textures": {
+    "albedo": {
+      "name": "albedo.png",
+      "bytes": 886710
+    },
+    "roughness": {
+      "name": "roughness.png",
+      "bytes": 431874
+    },
+    "metallic": {
+      "name": "metallic.png",
+      "bytes": 1097
+    },
+    "normal": {
+      "name": "normal.png",
+      "bytes": 938848
+    },
+    "ao": {
+      "name": "ao.png",
+      "bytes": 352150
+    },
+    "metallic_smoothness": {
+      "name": "metallic_smoothness.png",
+      "bytes": 599875
+    }
+  },
+  "reimport": {
+    "fbx": {
+      "ok": true,
+      "file": "shimenawa-wreath.fbx",
+      "file_bytes": 180188,
+      "mesh_objects": 1,
+      "vertices": 1094,
+      "triangles": 2000,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_shimenawa-wreath"
+      ],
+      "bbox_min_m": [
+        -0.1255,
+        -0.04678,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.1255,
+        0.04678,
+        0.34236
+      ],
+      "dimensions_m": [
+        0.251,
+        0.09356,
+        0.34236
+      ]
+    },
+    "lod1": {
+      "ok": true,
+      "file": "shimenawa-wreath_lod1.fbx",
+      "file_bytes": 140972,
+      "mesh_objects": 1,
+      "vertices": 802,
+      "triangles": 1472,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_shimenawa-wreath"
+      ],
+      "bbox_min_m": [
+        -0.1255,
+        -0.04678,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.1255,
+        0.04678,
+        0.34236
+      ],
+      "dimensions_m": [
+        0.251,
+        0.09356,
+        0.34236
+      ]
+    },
+    "glb": {
+      "ok": true,
+      "file": "shimenawa-wreath.glb",
+      "file_bytes": 3129708,
+      "mesh_objects": 1,
+      "vertices": 2110,
+      "triangles": 2000,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_shimenawa-wreath"
+      ],
+      "bbox_min_m": [
+        -0.1255,
+        -0.04678,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.1255,
+        0.04678,
+        0.34236
+      ],
+      "dimensions_m": [
+        0.251,
+        0.09356,
+        0.34236
+      ]
+    }
+  }
+}

@@ -1,0 +1,325 @@
+{
+  "prop_id": "bongo-drums",
+  "round": 2,
+  "reviewed_at": "2026-12-26T14:33:56+09:00",
+  "blind_identification": "A pair of bongo drums, one large and one small, with tapered wooden shells, pale skins, metal hoops and tension rods, joined by a wooden bridge.",
+  "evidence_inspected": [
+    "01_hero_blind.png",
+    "02_multiview_sheet.png",
+    "03_clay_wire_sheet.png",
+    "04_closeup_joints.png",
+    "05_cross_section.png",
+    "06_export_reimport_compare.png"
+  ],
+  "parts_checked": [
+    {
+      "id": "0",
+      "name": "Open tapered shell at X-85, upper and lower metal bands and 4 mm skin",
+      "status": "PASS"
+    },
+    {
+      "id": "1",
+      "name": "Tensioner at 45 degrees on shell 0, both seats and shaft",
+      "status": "PASS"
+    },
+    {
+      "id": "2",
+      "name": "Tensioner at 135 degrees on shell 0, both seats and shaft",
+      "status": "PASS"
+    },
+    {
+      "id": "3",
+      "name": "Tensioner at 225 degrees on shell 0, both seats and shaft",
+      "status": "PASS"
+    },
+    {
+      "id": "4",
+      "name": "Tensioner at 315 degrees on shell 0, both seats and shaft",
+      "status": "PASS"
+    },
+    {
+      "id": "5",
+      "name": "Open tapered shell at X102, upper and lower metal bands and 4 mm skin",
+      "status": "PASS"
+    },
+    {
+      "id": "6",
+      "name": "Tensioner at 45 degrees on shell 5, both seats and shaft",
+      "status": "PASS"
+    },
+    {
+      "id": "7",
+      "name": "Tensioner at 135 degrees on shell 5, both seats and shaft",
+      "status": "PASS"
+    },
+    {
+      "id": "8",
+      "name": "Tensioner at 225 degrees on shell 5, both seats and shaft",
+      "status": "PASS"
+    },
+    {
+      "id": "9",
+      "name": "Tensioner at 315 degrees on shell 5, both seats and shaft",
+      "status": "PASS"
+    },
+    {
+      "id": "10",
+      "name": "Longitudinally grained wooden connector between the two bodies, 28 wide by 52 high",
+      "status": "PASS"
+    }
+  ],
+  "joints_checked": [
+    {
+      "id": "J01",
+      "pair": "0 skin to upper shoulder",
+      "intent": "Continuous head seat",
+      "status": "PASS",
+      "note": "An axial ray at Y3.12 crosses the head from Z165 to 169. The recessed interior rises to the head without a loose disk."
+    },
+    {
+      "id": "J02",
+      "pair": "0 upper hoop to wall",
+      "intent": "Carry four tension points",
+      "status": "PASS",
+      "note": "The stepped rim flares from radius 74 to 84 around the shell. Side facets between Z146 and 159 receive all four upper blocks."
+    },
+    {
+      "id": "J03",
+      "pair": "0 lower band to floor",
+      "intent": "Reinforce the opening and support the shell",
+      "status": "PASS",
+      "note": "The continuous lip transitions into the wall by Z17 and lands between radii 53 and 60 at Z0, open in the middle."
+    },
+    {
+      "id": "J04",
+      "pair": "1 lower shoe to 0 wall",
+      "intent": "Fit tapered facet",
+      "status": "PASS",
+      "note": "Z42 to 58, 14.5 wide. Combined lower and upper seat areas per bracket measure 421.683 and 421.631 square mm across levels. No free edge lifting."
+    },
+    {
+      "id": "J05",
+      "pair": "1 shaft to both shoes",
+      "intent": "Connect hardware above the stave surface",
+      "status": "PASS",
+      "note": "The 6 mm shaft joins both shoulders in one manifold between Z58 and 146. Its inner edge is 4 mm clear of the adjacent seat plane at each end."
+    },
+    {
+      "id": "J06",
+      "pair": "1 upper block to 0 hoop",
+      "intent": "Seat against the rim",
+      "status": "PASS",
+      "note": "13 mm high on the hoop at Z146. All four rear corners fitted in both meshes. Normal-mapped relief stays on the outward face."
+    },
+    {
+      "id": "J07",
+      "pair": "2 lower shoe to 0 wall",
+      "intent": "Fit tapered facet",
+      "status": "PASS",
+      "note": "Z42 to 58, 14.5 wide. Combined lower and upper seat areas per bracket measure 421.683 and 421.631 square mm across levels. No free edge lifting."
+    },
+    {
+      "id": "J08",
+      "pair": "2 shaft to both shoes",
+      "intent": "Connect hardware above the stave surface",
+      "status": "PASS",
+      "note": "The 6 mm shaft joins both shoulders in one manifold between Z58 and 146. Its inner edge is 4 mm clear of the adjacent seat plane at each end."
+    },
+    {
+      "id": "J09",
+      "pair": "2 upper block to 0 hoop",
+      "intent": "Seat against the rim",
+      "status": "PASS",
+      "note": "13 mm high on the hoop at Z146. All four rear corners fitted in both meshes. Normal-mapped relief stays on the outward face."
+    },
+    {
+      "id": "J10",
+      "pair": "3 lower shoe to 0 wall",
+      "intent": "Fit tapered facet",
+      "status": "PASS",
+      "note": "Z42 to 58, 14.5 wide. Combined lower and upper seat areas per bracket measure 421.683 and 421.631 square mm across levels. No free edge lifting."
+    },
+    {
+      "id": "J11",
+      "pair": "3 shaft to both shoes",
+      "intent": "Connect hardware above the stave surface",
+      "status": "PASS",
+      "note": "The 6 mm shaft joins both shoulders in one manifold between Z58 and 146. Its inner edge is 4 mm clear of the adjacent seat plane at each end."
+    },
+    {
+      "id": "J12",
+      "pair": "3 upper block to 0 hoop",
+      "intent": "Seat against the rim",
+      "status": "PASS",
+      "note": "13 mm high on the hoop at Z146. All four rear corners fitted in both meshes. Normal-mapped relief stays on the outward face."
+    },
+    {
+      "id": "J13",
+      "pair": "4 lower shoe to 0 wall",
+      "intent": "Fit tapered facet",
+      "status": "PASS",
+      "note": "Z42 to 58, 14.5 wide. Combined lower and upper seat areas per bracket measure 421.683 and 421.631 square mm across levels. No free edge lifting."
+    },
+    {
+      "id": "J14",
+      "pair": "4 shaft to both shoes",
+      "intent": "Connect hardware above the stave surface",
+      "status": "PASS",
+      "note": "The 6 mm shaft joins both shoulders in one manifold between Z58 and 146. Its inner edge is 4 mm clear of the adjacent seat plane at each end."
+    },
+    {
+      "id": "J15",
+      "pair": "4 upper block to 0 hoop",
+      "intent": "Seat against the rim",
+      "status": "PASS",
+      "note": "13 mm high on the hoop at Z146. All four rear corners fitted in both meshes. Normal-mapped relief stays on the outward face."
+    },
+    {
+      "id": "J16",
+      "pair": "5 skin to upper shoulder",
+      "intent": "Continuous head seat",
+      "status": "PASS",
+      "note": "An axial ray at Y3.12 crosses the head from Z147 to 151. The recessed interior rises to the head without a loose disk."
+    },
+    {
+      "id": "J17",
+      "pair": "5 upper hoop to wall",
+      "intent": "Carry four tension points",
+      "status": "PASS",
+      "note": "The stepped rim flares from radius 57 to 67 around the shell. Side facets between Z128 and 141 receive all four upper blocks."
+    },
+    {
+      "id": "J18",
+      "pair": "5 lower band to floor",
+      "intent": "Reinforce the opening and support the shell",
+      "status": "PASS",
+      "note": "The continuous lip transitions into the wall by Z17 and lands between radii 36 and 43 at Z0, open in the middle."
+    },
+    {
+      "id": "J19",
+      "pair": "6 lower shoe to 5 wall",
+      "intent": "Fit tapered facet",
+      "status": "PASS",
+      "note": "Z42 to 58, 14.5 wide. Combined lower and upper seat areas per bracket measure 422.104 and 422.034 square mm across levels. No free edge lifting."
+    },
+    {
+      "id": "J20",
+      "pair": "6 shaft to both shoes",
+      "intent": "Connect hardware above the stave surface",
+      "status": "PASS",
+      "note": "The 6 mm shaft joins both shoulders in one manifold between Z58 and 128. Its inner edge is 4 mm clear of the adjacent seat plane at each end."
+    },
+    {
+      "id": "J21",
+      "pair": "6 upper block to 5 hoop",
+      "intent": "Seat against the rim",
+      "status": "PASS",
+      "note": "13 mm high on the hoop at Z128. All four rear corners fitted in both meshes. Normal-mapped relief stays on the outward face."
+    },
+    {
+      "id": "J22",
+      "pair": "7 lower shoe to 5 wall",
+      "intent": "Fit tapered facet",
+      "status": "PASS",
+      "note": "Z42 to 58, 14.5 wide. Combined lower and upper seat areas per bracket measure 422.104 and 422.034 square mm across levels. No free edge lifting."
+    },
+    {
+      "id": "J23",
+      "pair": "7 shaft to both shoes",
+      "intent": "Connect hardware above the stave surface",
+      "status": "PASS",
+      "note": "The 6 mm shaft joins both shoulders in one manifold between Z58 and 128. Its inner edge is 4 mm clear of the adjacent seat plane at each end."
+    },
+    {
+      "id": "J24",
+      "pair": "7 upper block to 5 hoop",
+      "intent": "Seat against the rim",
+      "status": "PASS",
+      "note": "13 mm high on the hoop at Z128. All four rear corners fitted in both meshes. Normal-mapped relief stays on the outward face."
+    },
+    {
+      "id": "J25",
+      "pair": "8 lower shoe to 5 wall",
+      "intent": "Fit tapered facet",
+      "status": "PASS",
+      "note": "Z42 to 58, 14.5 wide. Combined lower and upper seat areas per bracket measure 422.104 and 422.034 square mm across levels. No free edge lifting."
+    },
+    {
+      "id": "J26",
+      "pair": "8 shaft to both shoes",
+      "intent": "Connect hardware above the stave surface",
+      "status": "PASS",
+      "note": "The 6 mm shaft joins both shoulders in one manifold between Z58 and 128. Its inner edge is 4 mm clear of the adjacent seat plane at each end."
+    },
+    {
+      "id": "J27",
+      "pair": "8 upper block to 5 hoop",
+      "intent": "Seat against the rim",
+      "status": "PASS",
+      "note": "13 mm high on the hoop at Z128. All four rear corners fitted in both meshes. Normal-mapped relief stays on the outward face."
+    },
+    {
+      "id": "J28",
+      "pair": "9 lower shoe to 5 wall",
+      "intent": "Fit tapered facet",
+      "status": "PASS",
+      "note": "Z42 to 58, 14.5 wide. Combined lower and upper seat areas per bracket measure 422.104 and 422.034 square mm across levels. No free edge lifting."
+    },
+    {
+      "id": "J29",
+      "pair": "9 shaft to both shoes",
+      "intent": "Connect hardware above the stave surface",
+      "status": "PASS",
+      "note": "The 6 mm shaft joins both shoulders in one manifold between Z58 and 128. Its inner edge is 4 mm clear of the adjacent seat plane at each end."
+    },
+    {
+      "id": "J30",
+      "pair": "9 upper block to 5 hoop",
+      "intent": "Seat against the rim",
+      "status": "PASS",
+      "note": "13 mm high on the hoop at Z128. All four rear corners fitted in both meshes. Normal-mapped relief stays on the outward face."
+    },
+    {
+      "id": "J31",
+      "pair": "10 to 0",
+      "intent": "Connect the larger shell",
+      "status": "PASS",
+      "note": "Faceted end on Z51 to 103 contacts 1481.66/1514.71 square mm on the two levels without entering the bore."
+    },
+    {
+      "id": "J32",
+      "pair": "10 to 5",
+      "intent": "Connect the smaller shell",
+      "status": "PASS",
+      "note": "Opposite fitted end contacts 1484.34/1517.33 square mm. Both exterior edges meet the sloping shell."
+    }
+  ],
+  "findings": [],
+  "summary": "The two unequal open shells, taut pale heads, hoops, separate tensioners and fitted crosspiece identify a bongo pair even at reduced size. Both levels stand on two unbroken rings. Close inspection of all sixteen lug seats, the open throats and both ends of the bridge found no exposed intersection or transfer of the wood onto the hardware.",
+  "structural_review": {
+    "fastening": "Each tensioner has one continuous solid from its lower shoe through a sloping bar to a hoop block. The hex details are surface relief. Each end has a broad flat seat on an actual drum facet. The crosspiece terminates in two planes per side following the taper and the side break of the shell.",
+    "load_path": "The two membranes bear on continuous shoulders over the wooden walls. Hoop loads return through the four brackets on each shell. The broad wooden web couples the drums above their separate foot rings without blocking either mouth.",
+    "stability": "Two annular seats at Z0 give 2444.32 and 1708.86 square mm at full detail, 2373 and 1659 at reduced detail. Their support hulls enclose the projected uniform-solid centroids (-8.089,0) and (-7.975,0) with 52.790 and 52.780 mm clearance. Both proxy bases also land at Z0.",
+    "material_grain_direction": "Staves and their interior faces run vertically. The bridge has longitudinal grain along X. Both light heads show fine irregular texture while rims, shoe faces, hex relief and shafts carry the metallic response. The pair remains legible in grayscale and ten small views."
+  },
+  "measurements": {
+    "sha256": {
+      "bongo-drums.glb": "be849f1d707001c3ea77d408b8bc098f99e925d247aac17522d5b0a3722ad58e",
+      "bongo-drums.fbx": "5dbeb8613fbe46882235e8ff21ef7536317533c93b39e36c2bbc6813592f8981",
+      "bongo-drums_lod1.fbx": "678a082540a523171d65b57bac56ab2f58dc4ab7b66e06101dff389943e100f1",
+      "bongo-drums_collider.fbx": "4b4afef15131b2fefc2f994a00f31b692f89b48ab434f083fc192d551af0332b"
+    },
+    "method": "Six raw views and supplemental magnified projections, sections and bilinear map samples from the exports. Dimensions in mm, Y-up source metres converted by (X,-Z,Y) x 1000. Component indices are zero-based in FBX connectivity order. Triangle indices use polygon order and fan diagonals unless specified. Static mesh and texture assessment only.",
+    "geometry": "338 x 168 x 169. FBX full/reduced 980/612 vertices and 1916/1180 triangles. Each has eleven closed positive-volume components, paired opposite edges, minimum triangle area 3.69/9 square mm and minimum corner-to-face dot 0.94160/0.91866. GLB matches full positions, UV and normals to 0, 2.98e-8 and 5.92e-5 respectively. The apparent self-hit on triangles 395 and 435 is their shared corner at Z144. All other edge hits localize to opposite-facing seats. Direct comparison of each seat with its tapered wall or hoop plane gives at most 0.00000557 mm departure. Maximum bridge end error 0.00000178 mm.",
+    "uv": "Both layers at each level have 36 islands, no overlaps or collapsed triangles and at least 7.75 texels separation at 1024. Coverage 68.4323/68.0946 percent. Mirrored chart faces include the shoe bottoms and bridge. Stretch peaks near 29.58 on lug ledges. The 24 triangles above 10 cover 560 square mm per level, on plain metal transitions. Magnification from above and below shows intact nut outlines and no foreign material stripe.",
+    "maps": "The GLB albedo, normal and packed AO/roughness/metallic match the 1024 source pixels. The packed smoothness channel equals inverse roughness. Both FBX image references checked. The reduced mesh lacks explicit tangent vectors, so its normal-map projections used the UV derivatives. Metal at lug face centers is 231/255 and both skin caps sample 0. Sections through the hollow bodies reach the underside of each skin before its upper face.",
+    "collider": "Three closed convex parts. The 12-sided envelopes cover X -169 to -1 and 35 to 169 with heights 169 and 151. The proxy bridge runs from X -21 to 55 at Z51 to 103, overlapping both solids. The lower faces span X -147 to 147, Y -62 to 62 and support area 28812.50 square mm by hull, margin 54.782 mm. The simplified proxy fills the open mouths and omits individual projecting lugs. Neither simplification changes the resting plane."
+  },
+  "verdict": "PASS",
+  "severity_counts": {
+    "S0": 0,
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+  }
+}

@@ -2,41 +2,41 @@
 
 **CC0 1.0 Public Domain** — Free forever. Commercial use OK. No attribution required.
 
-A curated, Unity-ready 3D props library of **116 models across 20 categories**, authored procedurally in Blender 4.5 with Cycles-baked PBR textures, real-world metric scale, bottom-center origins, LOD1s for higher-poly meshes, and simplified colliders. Convex colliders span cavities. For objects that need to fit inside a vessel, replace the proxy with compound colliders.
+A curated, Unity-ready 3D props library of **166 models across 20 categories**, authored procedurally in Blender 4.5 with Cycles-baked PBR textures, real-world metric scale, bottom-center origins, LOD1s for higher-poly meshes, and simplified colliders. Convex colliders span cavities. For objects that need to fit inside a vessel, replace the proxy with compound colliders.
 
 - **Live Interactive Catalog**: https://nayuengin.github.io/cc0-props/
-- **Release Bulk Packs (ZIP)**: https://github.com/nayuengin/cc0-props/releases/tag/v1.3.0
+- **Release Bulk Packs (ZIP)**: https://github.com/nayuengin/cc0-props/releases/tag/v1.4.0
 - **LLM / AI Retrieval Index (`llms.txt` / `llms-full.txt`)**: https://nayuengin.github.io/cc0-props/llms.txt / https://nayuengin.github.io/cc0-props/llms-full.txt
 - **XML Sitemap**: https://nayuengin.github.io/cc0-props/sitemap.xml
-- **Unity 2022.3 Import Record**: [`docs/unity-verification.md`](./docs/unity-verification.md) (**116 / 116**)
+- **Unity 2022.3 Import Record**: [`docs/unity-verification.md`](./docs/unity-verification.md) (**166 / 166**)
 - **CC0 Provenance Ledger**: [`ledger/cc0-provenance.json`](./ledger/cc0-provenance.json)
 - **License**: [CC0 1.0 Universal (Public Domain Dedication)](./LICENSE)
 - **Curator**: nayuengin
 
-## Included Categories (`v1.3.0` — 116 Props)
+## Included Categories (`v1.4.0` — 166 Props)
 
 | Category | 日本語 | Props | Release Pack |
 |---|---|---:|---|
-| Furniture | 家具 | 9 | `cc0-props-furniture.zip` |
+| Furniture | 家具 | 10 | `cc0-props-furniture.zip` |
 | Lighting | 照明 | 8 | `cc0-props-lighting.zip` |
 | Kitchen & Tableware | キッチン・食器 | 8 | `cc0-props-kitchen.zip` |
-| Food & Drink | 食品 | 2 | `cc0-props-food.zip` |
+| Food & Drink | 食品 | 3 | `cc0-props-food.zip` |
 | Books & Stationery | 本・文具 | 5 | `cc0-props-books-stationery.zip` |
-| Plants & Greenery | 植物 | 3 | `cc0-props-plants.zip` |
+| Plants & Greenery | 植物 | 4 | `cc0-props-plants.zip` |
 | Tools & Workshop | 工具 | 6 | `cc0-props-tools.zip` |
 | Electronics & Appliances | 家電 | 7 | `cc0-props-electronics.zip` |
 | Vehicle & Street Props | 乗り物小物 | 5 | `cc0-props-vehicle-props.zip` |
 | Fantasy & RPG | ファンタジー | 4 | `cc0-props-fantasy.zip` |
 | Japanese & Traditional | 和風 | 6 | `cc0-props-japanese.zip` |
 | Seasonal & Holiday | 季節物 | 6 | `cc0-props-seasonal.zip` |
-| Office | オフィス | 17 | `cc0-props-office.zip` |
-| Japanese New Year | 正月 | 11 | `cc0-props-new-year.zip` |
-| Setsubun | 節分 | 5 | `cc0-props-setsubun.zip` |
-| Hinamatsuri | ひな祭り | 4 | `cc0-props-hinamatsuri.zip` |
-| Bath & Vanity | 浴室・洗面 | 3 | `cc0-props-wellness.zip` |
-| Outdoors | アウトドア | 1 | `cc0-props-outdoors.zip` |
-| Sports & Music | スポーツ・楽器 | 3 | `cc0-props-leisure.zip` |
-| Laboratory | 実験器具 | 3 | `cc0-props-laboratory.zip` |
+| Office | オフィス | 23 | `cc0-props-office.zip` |
+| Japanese New Year | 正月 | 18 | `cc0-props-new-year.zip` |
+| Setsubun | 節分 | 15 | `cc0-props-setsubun.zip` |
+| Hinamatsuri | ひな祭り | 15 | `cc0-props-hinamatsuri.zip` |
+| Bath & Vanity | 浴室・洗面 | 6 | `cc0-props-wellness.zip` |
+| Outdoors | アウトドア | 6 | `cc0-props-outdoors.zip` |
+| Sports & Music | スポーツ・楽器 | 7 | `cc0-props-leisure.zip` |
+| Laboratory | 実験器具 | 4 | `cc0-props-laboratory.zip` |
 
 ## Technical Specification
 
@@ -44,12 +44,14 @@ A curated, Unity-ready 3D props library of **116 models across 20 categories**, 
 |---|---|
 | License | CC0 1.0 Public Domain (commercial use OK, modification OK, redistribution OK, no credit required) |
 | Units & Scale | Real-world meters (`1 unit = 1 m`), transforms applied (`scale = 1`, `rotation = 0`) |
-| Origin / Pivot | Bottom-center `(0, 0, 0)` — drag and drop directly onto floors or surfaces |
+| Origin / Pivot | Bottom-center `(0, 0, 0)`. Mount hanging decorations and masks on a support. Lean the kite against a wall or attach it to a frame. |
 | Coordinate System | FBX: Unity Y-up, `+Z` forward; GLB: glTF 2.0 Y-up standard |
 | Materials & PBR | Cycles-baked procedural PBR maps (`Albedo`, `Normal` OpenGL +Y, `Roughness`, `Metallic`, `AO`, Unity-packed `MetallicSmoothness`, optional `Emission`) |
 | Polygon Budgets | Small props: `200–2,000 tris` / Medium: `1,000–5,000 tris` / Furniture: `1,500–8,000 tris` / Large: `≤ 15,000 tris` |
 | Formats | `.fbx` (+ `_collider.fbx` and `_lod1.fbx` when available), `.glb`, PBR `.png` textures, Unity 2022.3 `.unitypackage` (Prefab + Standard Material + Collider + optional LODGroup) |
-| Quality Gate | Independent adversarial 3D inspection (`S0 = 0, S1 = 0, S2 = 0`) covering multi-angle, macro joinery, cross-section structure, FBX/GLB re-import, and headless Unity 2022.3.22f1 verification |
+| Inspection | Independent review of multiple angles, close-ups, joints and cross-sections, FBX/GLB re-import checks, and Unity 2022.3.22f1 verification |
+
+When importing FBX files manually, import the authored normals and calculate tangents with MikkTSpace. Some LOD1 meshes omit tangents. The included Unity packages already use these settings.
 
 ## Repository Structure
 

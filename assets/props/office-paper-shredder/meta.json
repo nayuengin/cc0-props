@@ -1,0 +1,57 @@
+{
+  "id": "office-paper-shredder",
+  "name_ja": "卓上シュレッダー",
+  "name_en": "Desktop Paper Shredder",
+  "category": "office",
+  "budget_tier": "small",
+  "tags": [
+    "オフィス",
+    "事務所",
+    "卓上",
+    "シュレッダー",
+    "細断機",
+    "書類",
+    "事務機器",
+    "黒",
+    "office",
+    "desktop",
+    "paper",
+    "shredder",
+    "document",
+    "equipment"
+  ],
+  "description_ja": "角を丸めた黒い卓上シュレッダーです。上部の傾斜に沿って銀縁の投入口があり、くず入れの正面には細長い確認窓が付いています。",
+  "description_en": "A black desktop paper shredder with a silver-rimmed feed slot on the sloping front and a narrow fill-level window in the bin.",
+  "license": "CC0-1.0",
+  "triangles": 1916,
+  "lod1_triangles": 996,
+  "collider_triangles": 120,
+  "dimensions_m": [
+    0.34,
+    0.17,
+    0.25
+  ],
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "has_glass": false,
+  "has_emission": false,
+  "formats": [
+    "fbx",
+    "glb",
+    "collider",
+    "lod1",
+    "unitypackage"
+  ],
+  "pbr_maps": [
+    "albedo",
+    "ao",
+    "metallic",
+    "metallic_smoothness",
+    "normal",
+    "roughness"
+  ],
+  "script_path": "scripts/props/office/office-paper-shredder.py",
+  "hard_gate_pass": true,
+  "unity_verified": true,
+  "unity_version": "2022.3.22f1"
+}

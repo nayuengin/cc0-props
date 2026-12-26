@@ -1,0 +1,132 @@
+{
+  "prop_id": "cast-iron-bollard",
+  "round": 1,
+  "reviewed_at": "2026-12-26T13:21:38+09:00",
+  "blind_identification": "A dark green cast-metal street bollard with a domed cap, twin gold rings and a wide ornamented circular foot.",
+  "evidence_inspected": [
+    "01_hero_blind.png",
+    "02_multiview_sheet.png",
+    "03_clay_wire_sheet.png",
+    "04_closeup_joints.png",
+    "05_cross_section.png",
+    "06_export_reimport_compare.png"
+  ],
+  "parts_checked": [
+    {
+      "id": "0a",
+      "name": "Solid sole and chamfered drum",
+      "status": "PASS"
+    },
+    {
+      "id": "0b",
+      "name": "All sixteen lobes and recessed lower collar",
+      "status": "PASS"
+    },
+    {
+      "id": "0c",
+      "name": "Shoulder and tapered shaft",
+      "status": "PASS"
+    },
+    {
+      "id": "0d",
+      "name": "Lower ring, recessed waist and upper ring",
+      "status": "PASS"
+    },
+    {
+      "id": "0e",
+      "name": "Upper lip and round crown",
+      "status": "PASS"
+    },
+    {
+      "id": "C0-C2",
+      "name": "Base, stem and cap collision hulls",
+      "status": "PASS"
+    }
+  ],
+  "joints_checked": [
+    {
+      "id": "J01",
+      "pair": "Sole to ground",
+      "intent": "Broad flat bearing",
+      "status": "PASS",
+      "note": "Z0 cap at radius 165 on both displayed meshes, no projecting center or lower edge."
+    },
+    {
+      "id": "J02",
+      "pair": "Drum to relief",
+      "intent": "Integral ledge",
+      "status": "PASS",
+      "note": "Outer radius 170 rolls back along the top ledge before the lobes start. Four circumferential close views show no gaps."
+    },
+    {
+      "id": "J03",
+      "pair": "Relief to shaft shoulder",
+      "intent": "Load through integral core",
+      "status": "PASS",
+      "note": "At Z92 all sixteen peaks reach radius 153 from valleys at 135 in both levels. The grooves return to a continuous collar at Z111-119."
+    },
+    {
+      "id": "J04",
+      "pair": "Shoulder to taper",
+      "intent": "Solid change of section",
+      "status": "PASS",
+      "note": "Lower flare narrows into the stem before reaching radius 69 at Z551. No opposing surfaces or hidden joint."
+    },
+    {
+      "id": "J05",
+      "pair": "Shaft to lower band",
+      "intent": "Raised finish on casting",
+      "status": "PASS",
+      "note": "Z567-587 rolls to radius 77 with no separate floating skin."
+    },
+    {
+      "id": "J06",
+      "pair": "Lower band to waist to upper band",
+      "intent": "Clear dark cutback",
+      "status": "PASS",
+      "note": "Z590-608 radius 68, second band Z611-631. Both remain distinct from below and above."
+    },
+    {
+      "id": "J07",
+      "pair": "Upper ring to crown",
+      "intent": "Continuous stepped lip",
+      "status": "PASS",
+      "note": "Dark neck above Z634 expands to radius 87 under the dome, returning to a closed pole at Z766."
+    },
+    {
+      "id": "J08",
+      "pair": "C0 to C1 to C2 and ground",
+      "intent": "Static collision support",
+      "status": "PASS",
+      "note": "Connected face footprints at Z146 and Z560. Entire octagon on ground, no extra height below or above."
+    }
+  ],
+  "findings": [],
+  "summary": "The broad, weighted foot, taper and paired bright rings identify a bollard from all sides. The dark shaft and double step below the dome survive grayscale, alternate light and ten small projections. The reduced relief is more angular in isolation but retains all sixteen lobes. No missing support or persistent edge contamination found.",
+  "structural_review": {
+    "fastening": "Continuous casting from sole to pole of the dome. Relief and both bands follow the same indexed surface. No loose rings, fasteners or independent cap requiring an unseen fixture.",
+    "load_path": "The dome feeds into a neck of nominal diameter 136, broadening through the taper and lower shoulder to a flat foot. The sections are filled across the axis with no breaks.",
+    "stability": "Centered volume centroids at Z255.559 and 255.340 project inside the 32 and 20 sided sole polygons at Z0. Margins 164.205 and 162.969, footprint areas 84981.35 and 84129.88 mm2. The separate collision file also rests on a broad centered face.",
+    "material_grain_direction": "Fine nondirectional cast texture across the dark finish. Brighter, smoother metallic bands follow the raised horizontal rims. Pole compression does not redirect a distinctive motif."
+  },
+  "measurements": {
+    "sha256": {
+      "cast-iron-bollard.glb": "f17be6dc74f414b2eb55ffe4ffbd2accf39239be6ecbf08f3578f7fe982ff4d6",
+      "cast-iron-bollard.fbx": "aef19cb8629291c498bf3087c174ff47d3656eeae4b24407cf08db6a61a83035",
+      "cast-iron-bollard_lod1.fbx": "e1d7716f969618ba89be6a138a3291441bc19018da46877dd8717c241d68c6dd",
+      "cast-iron-bollard_collider.fbx": "221a6bae2942febc9a4919a0ff870f2e77d0af7019f86995afba92fb288109ae"
+    },
+    "method": "Six raw views and supplemental magnified projections, sections and bilinear map samples from the exports. Dimensions in mm, Y-up source metres converted by (X,-Z,Y) x 1000. Component indices are zero-based in FBX connectivity order. Triangle indices use polygon order and fan diagonals unless specified. Static mesh and texture assessment only.",
+    "geometry": "340 x 340 x 766. Full GLB and FBX coincide in positions and triangles, maximum corner UV and normal differences 2.99e-8 and 6.23e-5. Full and LOD1 FBX 2242/834 vertices, 4480/1664 triangles. One closed, consistently wound component each, positive volumes 23395306 and 23199284 mm3, minimum triangle areas 15.196 and 34.121 mm2. No strict crossings or coincident faces. Minimum geometric to corner normal dots 0.7404 and 0.4566, including the reduced bead transitions.",
+    "uv": "Both layers at each level in 0.015625 to 0.984375 with three charts, minimum spacing 26.7 pixels at 1024. Coverage 79.71 and 79.68 percent, peak axial ratios 7.79 and 7.86. No positive area overlap, collapsed or flipped UV triangles. Tangent orientation checked at all 13440 and 4992 corners.",
+    "maps": "Embedded base, normal and ORM match corresponding 1024 maps pixel for pixel. Packed metallic and inverse roughness agree, FBX references relative. Viewed isolated metallic regions, frontal wrap and four overlapping views of the relief. Peak wrap RGB delta 35 and metallic delta 29 near the lower band boundary at V0.69385. The difference is confined to filtering at the transition. At 44 azimuths per level metallic is 215 at Z576 and 620, 42 at Z599, at most 50.3 at Z566 and 45.6 at Z631.6. No continuous stripe on the shaft.",
+    "collider": "Three closed octagonal proxies, 44/28/44 triangles. Lower radii 170,170,128 at Z0,63,146. Middle 108 to 69 at Z146 to 560. Head 78,87,48 at Z560,680,766. Adjacent end faces meet at both levels. Facets and flattened crown simplify the silhouette. Centered Z0 contact area 81741.54 mm2 and inradius 157.06."
+  },
+  "verdict": "PASS",
+  "severity_counts": {
+    "S0": 0,
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+  }
+}

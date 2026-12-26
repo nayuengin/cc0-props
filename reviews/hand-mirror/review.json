@@ -1,0 +1,208 @@
+{
+  "prop_id": "hand-mirror",
+  "round": 2,
+  "reviewed_at": "2026-12-26T06:13:11.807754+00:00",
+  "verdict": "PASS",
+  "severity_counts": {
+    "S0": 0,
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+  },
+  "findings": [],
+  "blind_identification": "A round handheld vanity mirror with a bright metal rim and a flared dark blue handle edged in gold.",
+  "summary": "The hand mirror is recognizable in the unlabeled view. I checked all six sheets, the six preview images and independent front, rear, shoulder, rim and end views of the exported geometry. The 132 x 14 x 242 mm main FBX and GLB have 1,840 triangles each. The 904-triangle reduced FBX retains 99.60% front silhouette intersection over union and both inset faces. All three are single closed solids after joining coincident positions. I found no self-crossings, inverted surface normals, zero-area faces or positive-area overlaps on either UV set. Both UV sets have 12 islands with a minimum gap of 20 texels at 1024. The six supplied texture maps agree with the embedded GLB channels, including the smoothness conversion. All three reimports retain scale, two UV layers and material coverage.",
+  "structural_review": {
+    "fastening": "The reflective center, dark perimeter line, beveled surround, painted reverse and grip meet along shared edges of one shell. A 1.45 mm raised rim protects each face. The flared neck flows into the lower arc on both sides without a detached collar, buried cap or unsupported ornament.",
+    "load_path": "The 11.10 mm central section thickens to 14 mm across the raised lip. Load passes through both shoulders into a 14 mm deep grip. Cross sections at 109 and 84 mm above the end have 456.20 and 285.58 square mm of material respectively in both versions.",
+    "stability": "The end and the lower hull share a 9.0 x 11.3 mm contact patch at zero height. Uniform-density balance falls 4.5 mm inside its narrow edge, with the center about 152 mm up. This is a handheld, top-heavy shape with little upright tipping margin. Laid flat, the raised surround and grip share the support plane, with the balance point inside the support polygon in both versions.",
+    "material_grain_direction": "The pale flowers and gold branch remain continuous across the dark reverse. Fine variations follow the gold surround and the navy grip has a restrained lacquer finish. No exposed directional timber grain is implied. The mirror center samples RGB 235, 237, 240 with metallic 253 and roughness 28 on an eight-bit scale. Its brightness changes with viewing angle in an independent environment-lighting test. The diagonal highlight in the hero is absent from the color map. Actual reflections depend on scene lighting and renderer support."
+  },
+  "parts_checked": [
+    {
+      "id": "P001",
+      "name": "Reflective circular face",
+      "status": "PASS"
+    },
+    {
+      "id": "P002",
+      "name": "Narrow dark inner border",
+      "status": "PASS"
+    },
+    {
+      "id": "P003",
+      "name": "Front lip and outer gold wall",
+      "status": "PASS"
+    },
+    {
+      "id": "P004",
+      "name": "Reverse lip",
+      "status": "PASS"
+    },
+    {
+      "id": "P005",
+      "name": "Lacquered back with flowering branch",
+      "status": "PASS"
+    },
+    {
+      "id": "P006",
+      "name": "Left and right shoulders",
+      "status": "PASS"
+    },
+    {
+      "id": "P007",
+      "name": "Waisted grip with gold chamfers",
+      "status": "PASS"
+    },
+    {
+      "id": "P008",
+      "name": "Rounded handle end with flat bearing surface",
+      "status": "PASS"
+    },
+    {
+      "id": "P009",
+      "name": "UCX 01 head",
+      "status": "PASS"
+    },
+    {
+      "id": "P010",
+      "name": "UCX 02 lower grip",
+      "status": "PASS"
+    },
+    {
+      "id": "P011",
+      "name": "UCX 03 waist and upper grip",
+      "status": "PASS"
+    },
+    {
+      "id": "P012",
+      "name": "UCX 04 shoulder transition",
+      "status": "PASS"
+    }
+  ],
+  "joints_checked": [
+    {
+      "id": "J001",
+      "pair": "Mirror face / inner border",
+      "intent": "Seat the polished face concentrically",
+      "status": "PASS",
+      "note": "The radius changes from 61.30 to 61.95 mm across the dark line at a constant 5.55 mm offset from the midplane. The flat normals and material separation survive the change from 80 to 32 face sectors."
+    },
+    {
+      "id": "J002",
+      "pair": "Inner border / front lip",
+      "intent": "Protect the reflective surface",
+      "status": "PASS",
+      "note": "The front edge climbs from the inset to 7 mm at radius 64.65 mm. No crack or second coplanar skin appears in the oblique close views."
+    },
+    {
+      "id": "J003",
+      "pair": "Front lip / outer wall / reverse lip",
+      "intent": "Enclose the disk edge",
+      "status": "PASS",
+      "note": "Both crests roll into the 66 mm outer radius. The outside wall spans 11.30 mm in depth before the two chamfers."
+    },
+    {
+      "id": "J004",
+      "pair": "Reverse lip / painted back",
+      "intent": "Enclose the recessed reverse",
+      "status": "PASS",
+      "note": "The opposite radial section returns to the inset at 5.55 mm. The branch terminates at the surround without a floating decal or visible split in the flower design."
+    },
+    {
+      "id": "J005",
+      "pair": "Left shoulder / lower arc",
+      "intent": "Transfer load from the head into the neck",
+      "status": "PASS",
+      "note": "The left shoulder reaches 21.52 mm from center at 113 mm height at both resolutions. Front and rear chamfers continue into the rim, with no open edge or self-intersection."
+    },
+    {
+      "id": "J006",
+      "pair": "Right shoulder / lower arc",
+      "intent": "Transfer load from the head into the neck",
+      "status": "PASS",
+      "note": "The right shoulder reaches 21.52 mm from center at 113 mm height at both resolutions. Front and rear chamfers continue into the rim, with no open edge or self-intersection."
+    },
+    {
+      "id": "J007",
+      "pair": "Neck / grip",
+      "intent": "Maintain a solid load-bearing waist",
+      "status": "PASS",
+      "note": "Width increases from 20.66 mm at 84 mm height to 26.16 mm at 103 mm height. Both versions retain full depth and a continuous section."
+    },
+    {
+      "id": "J008",
+      "pair": "Grip / end",
+      "intent": "Round the grip into a bearing surface",
+      "status": "PASS",
+      "note": "Both outlines widen to 29.30 mm near 15 mm height and taper to the same flat end. The gold edge follows the curve on both sides."
+    },
+    {
+      "id": "J009",
+      "pair": "Handle end / ground / UCX 02",
+      "intent": "Align the bottom-centered origin",
+      "status": "PASS",
+      "note": "The visual and collision floor polygons coincide over 101.70 square mm at zero height for both levels of detail."
+    },
+    {
+      "id": "J010",
+      "pair": "UCX 02 / UCX 03",
+      "intent": "Join the lower grip to the waist",
+      "status": "PASS",
+      "note": "The two convex solids abut over 267.80 square mm at 86 mm height with no gap."
+    },
+    {
+      "id": "J011",
+      "pair": "UCX 03 / UCX 04",
+      "intent": "Widen the proxy at the shoulders",
+      "status": "PASS",
+      "note": "The solids share 382.20 square mm at 107 mm height with no gap."
+    },
+    {
+      "id": "J012",
+      "pair": "UCX 04 / UCX 01",
+      "intent": "Join the shoulder proxy to the disk",
+      "status": "PASS",
+      "note": "The two hulls meet over 656.68 square mm at 115.024 mm height. All four hulls are closed and convex."
+    },
+    {
+      "id": "J013",
+      "pair": "Combined hulls / visual shell",
+      "intent": "Approximate the head and grip without obstructing the waist",
+      "status": "PASS",
+      "note": "The front, side and top silhouette intersections over union are 98.98%, 96.53% and 99.80% against the main shell. The shallow face recesses are bridged within the raised lip depth."
+    }
+  ],
+  "evidence_inspected": [
+    "01_hero_blind.png",
+    "02_multiview_sheet.png",
+    "03_clay_wire_sheet.png",
+    "04_closeup_joints.png",
+    "05_cross_section.png",
+    "06_export_reimport_compare.png",
+    "reimport_metrics.json",
+    "metrics.json",
+    "hand-mirror.glb",
+    "hand-mirror.fbx",
+    "hand-mirror_lod1.fbx",
+    "hand-mirror_collider.fbx",
+    "textures/albedo.png",
+    "textures/normal.png",
+    "textures/ao.png",
+    "textures/roughness.png",
+    "textures/metallic.png",
+    "textures/metallic_smoothness.png",
+    "previews/hero.webp",
+    "previews/closeup.webp",
+    "previews/front.webp",
+    "previews/back.webp",
+    "previews/side.webp",
+    "previews/top.webp"
+  ],
+  "artifact_sha256": {
+    "hand-mirror.fbx": "943a081e1dba27f3d96b7f6dcd30ef0c354ea917d76e236a40139fe6a1a7895d",
+    "hand-mirror.glb": "3614897fc5b557463037ae15eea156597d4427c5b7112b6a28ae6a0e4bd4b34c",
+    "hand-mirror_collider.fbx": "1c8bbec4674b7d6f8ab918fdfd6af5f5e44b4084726c254524d80927695c3651",
+    "hand-mirror_lod1.fbx": "e67deb6ccb5ec28792339ad075a19aeb53d04799a347817b976b5ba60927e181"
+  }
+}

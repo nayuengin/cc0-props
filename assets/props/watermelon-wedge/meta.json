@@ -1,0 +1,61 @@
+{
+  "id": "watermelon-wedge",
+  "name_ja": "ひと切れのスイカ",
+  "name_en": "Watermelon Wedge",
+  "category": "food",
+  "budget_tier": "small",
+  "tags": [
+    "すいか",
+    "スイカ",
+    "西瓜",
+    "果物",
+    "フルーツ",
+    "断面",
+    "夏",
+    "デザート",
+    "海の家",
+    "食べ物",
+    "fruit",
+    "watermelon",
+    "melon",
+    "slice",
+    "summer",
+    "picnic",
+    "dessert",
+    "food"
+  ],
+  "description_ja": "幅20cmに切った夏のスイカです。赤い果肉に黒い種が並び、裏返すと濃い緑の縞が見えます。皮の底を平らに切って、ひと切れで立つようにしました。",
+  "description_en": "A 20 cm slice of watermelon with deep red flesh, dark seeds and a striped green rind. The bottom is trimmed flat so the wedge stands on its own.",
+  "license": "CC0-1.0",
+  "triangles": 1784,
+  "lod1_triangles": 548,
+  "collider_triangles": 42,
+  "dimensions_m": [
+    0.2,
+    0.082,
+    0.126
+  ],
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "has_glass": false,
+  "has_emission": false,
+  "formats": [
+    "fbx",
+    "glb",
+    "collider",
+    "lod1",
+    "unitypackage"
+  ],
+  "pbr_maps": [
+    "albedo",
+    "ao",
+    "metallic",
+    "metallic_smoothness",
+    "normal",
+    "roughness"
+  ],
+  "script_path": "scripts/props/food/watermelon-wedge.py",
+  "hard_gate_pass": true,
+  "unity_verified": true,
+  "unity_version": "2022.3.22f1"
+}

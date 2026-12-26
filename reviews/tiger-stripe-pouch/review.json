@@ -1,0 +1,176 @@
+{
+  "prop_id": "tiger-stripe-pouch",
+  "round": 4,
+  "reviewed_at": "2026-12-26T16:27:02+09:00",
+  "blind_identification": "A yellow fabric drawstring purse with dark tiger stripes, tied at a gathered mouth with a navy bow and two tasseled cords.",
+  "evidence_inspected": [
+    "01_hero_blind.png",
+    "02_multiview_sheet.png",
+    "03_clay_wire_sheet.png",
+    "04_closeup_joints.png",
+    "05_cross_section.png",
+    "06_export_reimport_compare.png"
+  ],
+  "parts_checked": [
+    {
+      "id": "0.body",
+      "name": "Striped pouch, shoulders and side seams",
+      "status": "PASS"
+    },
+    {
+      "id": "0.foot",
+      "name": "Bottom contact panel",
+      "status": "PASS"
+    },
+    {
+      "id": "0.neck",
+      "name": "Raised encircling cord",
+      "status": "PASS"
+    },
+    {
+      "id": "0.mouth",
+      "name": "Folded lip and gathered interior",
+      "status": "PASS"
+    },
+    {
+      "id": "5",
+      "name": "Central bow binding",
+      "status": "PASS"
+    },
+    {
+      "id": "1",
+      "name": "left bow loop",
+      "status": "PASS"
+    },
+    {
+      "id": "2",
+      "name": "left hanging cord with terminal knot and flare",
+      "status": "PASS"
+    },
+    {
+      "id": "3",
+      "name": "right bow loop",
+      "status": "PASS"
+    },
+    {
+      "id": "4",
+      "name": "right hanging cord with terminal knot and flare",
+      "status": "PASS"
+    }
+  ],
+  "joints_checked": [
+    {
+      "id": "J01",
+      "pair": "0.foot to 0.body and floor",
+      "intent": "Support the loaded shape",
+      "status": "PASS",
+      "note": "32 shared perimeter edges spanning 248.689. No floor intrusion, lifted seam or disconnected bottom in either mesh."
+    },
+    {
+      "id": "J02",
+      "pair": "0.body to 0.neck",
+      "intent": "Gather the shoulders",
+      "status": "PASS",
+      "note": "The body narrows into the raised navy band around Z 123 to 133. Continuous perimeter rings and no separate floating tie."
+    },
+    {
+      "id": "J03",
+      "pair": "0.neck to 0.mouth",
+      "intent": "Turn the fabric inward",
+      "status": "PASS",
+      "note": "The open folded rim returns through 32 sections down to the 15.308 perimeter closure. No shelf across the neck, no opening through the bag."
+    },
+    {
+      "id": "J04",
+      "pair": "5 to 0.neck",
+      "intent": "Capture the bow",
+      "status": "PASS",
+      "note": "Central crossover is confined to the matching navy band around Z 123.67 to 131.89 across both levels, with no orange cloth poking through."
+    },
+    {
+      "id": "J05",
+      "pair": "1 upper to 5",
+      "intent": "Anchor the outgoing loop",
+      "status": "PASS",
+      "note": "At X -3.9442 Y -27.5583 Z 132. All cap vertices inside. Minimum vertical cover 1.4118 / 0.5588. All 13 strand sections keep radius 3.55."
+    },
+    {
+      "id": "J06",
+      "pair": "1 lower to 5",
+      "intent": "Retain the loop return",
+      "status": "PASS",
+      "note": "Center Z 123. Minimum vertical cover 1.3963 / 0.5462. Open bend clears the body and the tail."
+    },
+    {
+      "id": "J07",
+      "pair": "2 to 5",
+      "intent": "Suspend the free end",
+      "status": "PASS",
+      "note": "Center Y -35.0583 Z 126. Minimum cap vertex cover along Y 0.8497 / 0.2808. No loose end at the binding."
+    },
+    {
+      "id": "J08",
+      "pair": "2 to terminal flare",
+      "intent": "Keep one continuous finishing knot",
+      "status": "PASS",
+      "note": "Radius increases from 3.45 to 6.6 at Z 61, narrows to 4.2 then flares to 6.2. Minimum forward vertex clearance to the bag 0.197 / 0.315. No material crossing into the pouch."
+    },
+    {
+      "id": "J09",
+      "pair": "3 upper to 5",
+      "intent": "Anchor the outgoing loop",
+      "status": "PASS",
+      "note": "At X 4.0558 Y -27.5583 Z 132. All cap vertices inside. Minimum vertical cover 1.4118 / 1.0855. All 13 strand sections keep radius 3.55."
+    },
+    {
+      "id": "J10",
+      "pair": "3 lower to 5",
+      "intent": "Retain the loop return",
+      "status": "PASS",
+      "note": "Center Z 123. Minimum vertical cover 1.3963 / 1.0699. Open bend clears the body and the tail."
+    },
+    {
+      "id": "J11",
+      "pair": "4 to 5",
+      "intent": "Suspend the free end",
+      "status": "PASS",
+      "note": "Center Y -35.0583 Z 126. Minimum cap vertex cover along Y 0.8497 / 0.3337. No loose end at the binding."
+    },
+    {
+      "id": "J12",
+      "pair": "4 to terminal flare",
+      "intent": "Keep one continuous finishing knot",
+      "status": "PASS",
+      "note": "Radius increases from 3.45 to 6.6 at Z 61, narrows to 4.2 then flares to 6.2. Minimum forward vertex clearance to the bag 0.15 / 1.133. No material crossing into the pouch."
+    }
+  ],
+  "findings": [],
+  "summary": "A tied fabric purse with a deeply gathered mouth. The interior folds converge below the binding and the bow stays supported. The top, underside, side seams and suspended ends read consistently in both exports and at both levels of detail.",
+  "structural_review": {
+    "fastening": "Six closed solids. The belt is a raised part of the main shell. Only the central binding crosses that belt, both arms of each bow and the two tails. All six buried cord ends were checked with the knot removed and by sectioning the assembled knot.",
+    "load_path": "The two loops and the independent tails feed into the same binding. At X 0, Z 127.5 the binding overlaps the front belt by 3.217 / 1.890. All terminal flares share geometry with their cords. The lower body expands to the shoulders and rests on a single continuous floor panel.",
+    "stability": "Uniform solid centroid projections (0.05745,1.84489) / (0.05768,1.88288) have margins 28.355 / 28.393. Contact spans X -48.9442 to 49.0558 and Y -26.5583 to 31.4417 at Z 0 in the display and collision meshes.",
+    "material_grain_direction": "Fine diagonal cloth weave beneath horizontal broken-edged stripes, with a narrow line down each side and cord fibers following the bow. The rear-left stripe terminates on the separate ground panel. At three of 32 perimeter edge midpoints the red change exceeds 40, up to 200.27. Underside magnification shows a clean cut at the base boundary, confined to Z 0. No colored fringe on the flanks or cord."
+  },
+  "measurements": {
+    "sha256": {
+      "tiger-stripe-pouch.glb": "cb549177e628ed0a23869fbfdd24d6b158aa08e469d82970850103efcdf2a5cc",
+      "tiger-stripe-pouch.fbx": "226bff3fdb3a3c9a0b167122a7bfee1c89315d7ecc109ee1349aca97885218d1",
+      "tiger-stripe-pouch_lod1.fbx": "3df40db490cb04284e332c040de56063579ff98eff0fa4a0e259483456c11e11",
+      "tiger-stripe-pouch_collider.fbx": "8026a19cf01e56d164cd450c115cd3ba5e76a8ffe9865b1031303cfba5f6786e"
+    },
+    "method": "Six raw views and supplemental magnified projections, sections and bilinear map samples from the exports. Dimensions in mm, Y-up source metres converted by (X,-Z,Y) x 1000. Component indices are zero-based in FBX connectivity order. Triangle indices use polygon order and fan diagonals unless specified. Static mesh and texture assessment only.",
+    "geometry": "162.57492 x 98.54814 x 155.72651 full, depth 99.10935 reduced. FBX 996 / 836 vertices and 1968 / 1648 triangles. GLB matches full positions and UVs exactly, normal components within 0.00005860. Edge multiplicity two, minimum triangle area 0.072448 square mm, minimum geometric normal dot 0.21809. No unrelated crossings or coincident area. Native LOD1 includes two 32-sided caps. A first-vertex fan gave 18 reversed corners and 32 apparent overlaps per UV. Constrained triangulation respecting the native simple polygon boundaries preserved area and removed those artifacts.",
+    "mouth": "32 checked rim spans of 3.523 to 4.480. At Z 133.99 / 139 / 148 / 150.2, 128 radial sections per height and LOD gave paired walls in every direction, minimum radial widths 6.157 / 5.672 / 4.435 / 3.462. The internal folds continue from Z 150.27-155.73 to a 4.962 by 3.434 closure at Z 113, area 9.75627 square mm. Of the 30 closure triangle centroids, 30 are visible vertically, 0 from front or back at 45 degrees and 9 / 15 from either side at 45 degrees. Even in a side view only a pinched tip is visible.",
+    "uv": "Two matching UV channels, all formats in 0.015625 to 0.984375. 18 charts with minimum 14 px clearance, zero positive overlap or internal sign breaks after polygon-aware triangulation. Stretch over 20 on 32 triangles of the deep inner gather, maximum 97.79. Magnified top albedo shows compressed fine fibers near the pinch, without a printed stripe, hard panel or unrelated color across the opening.",
+    "maps": "External 1024 images match GLB albedo, normal and AO/roughness/metallic channels. Nonmetal fabric. Smoothness alpha equals 255 minus roughness and red matches metallic. Four FBX references per level. Full FBX tangent pairs and GLB handedness checked, reduced frame derived from UVs. Mapped face dot minima 0.24410 / 0.24410 / 0.22675 at 88560 / 88560 / 74160 samples. Separate unlit, AO, opposing light, gray and ten repeated projections confirm the knot, stripe tips and open folds.",
+    "collider": "Two closed convex forms of 116 and 44 triangles, spanning Z 0-124 and 120-154. Central sections confirm overlapping volumes. The upper hull fills the gathered opening and omits the small bow projections as expected of a simplified static shape. The 12-sided bottom covers 4263.000 square mm against 4435.574 on the 32-sided visible sole. The center retains a 28.052 mm margin on the proxy."
+  },
+  "verdict": "PASS",
+  "severity_counts": {
+    "S0": 0,
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "id": "tiger-stripe-pouch",
+  "name_ja": "節分の虎柄巾着",
+  "name_en": "Tiger-Stripe Drawstring Pouch",
+  "category": "setsubun",
+  "budget_tier": "small",
+  "tags": [
+    "節分",
+    "虎柄",
+    "鬼",
+    "福豆",
+    "巾着",
+    "和小物",
+    "豆まき",
+    "袋",
+    "setsubun",
+    "tiger",
+    "stripes",
+    "pouch",
+    "drawstring",
+    "fabric",
+    "oni",
+    "beans"
+  ],
+  "description_ja": "鬼の腰巻きを思わせる虎柄の巾着です。ふっくらとした黄色い布の口を、房のついた紺の組み紐で結びました。",
+  "description_en": "A soft pouch with the tiger stripes of a festival ogre’s costume. A navy cord gathers the fabric into folds and ends in a pair of small tassels.",
+  "license": "CC0-1.0",
+  "triangles": 1968,
+  "lod1_triangles": 1648,
+  "collider_triangles": 160,
+  "dimensions_m": [
+    0.16257,
+    0.09855,
+    0.15573
+  ],
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "has_glass": false,
+  "has_emission": false,
+  "formats": [
+    "fbx",
+    "glb",
+    "collider",
+    "lod1",
+    "unitypackage"
+  ],
+  "pbr_maps": [
+    "albedo",
+    "ao",
+    "metallic",
+    "metallic_smoothness",
+    "normal",
+    "roughness"
+  ],
+  "script_path": "scripts/props/setsubun/tiger-stripe-pouch.py",
+  "hard_gate_pass": true,
+  "unity_verified": true,
+  "unity_version": "2022.3.22f1"
+}

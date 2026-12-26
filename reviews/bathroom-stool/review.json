@@ -1,0 +1,270 @@
+{
+  "prop_id": "bathroom-stool",
+  "round": 2,
+  "reviewed_at": "2026-12-26T15:00:50+09:00",
+  "blind_identification": "A low natural wooden step stool with a thick rectangular seat, two splayed arched end boards forming four feet and a horizontal stretcher.",
+  "evidence_inspected": [
+    "01_hero_blind.png",
+    "02_multiview_sheet.png",
+    "03_clay_wire_sheet.png",
+    "04_closeup_joints.png",
+    "05_cross_section.png",
+    "06_export_reimport_compare.png"
+  ],
+  "parts_checked": [
+    {
+      "id": "P0",
+      "name": "Seat bullnose and end grain, 1012 / 420 triangles",
+      "status": "PASS"
+    },
+    {
+      "id": "P1",
+      "name": "Seat upper face, 46 / 30 triangles",
+      "status": "PASS"
+    },
+    {
+      "id": "P2",
+      "name": "Left arch, edges and soles, 1232 / 504 triangles",
+      "status": "PASS"
+    },
+    {
+      "id": "P3",
+      "name": "Seat lower face, 96 / 64 triangles",
+      "status": "PASS"
+    },
+    {
+      "id": "P4",
+      "name": "Left board inside, 163 / 103 triangles",
+      "status": "PASS"
+    },
+    {
+      "id": "P5",
+      "name": "Left board outside, 163 / 103 triangles",
+      "status": "PASS"
+    },
+    {
+      "id": "P6",
+      "name": "Left tenon bevel, 96 / 64 triangles",
+      "status": "PASS"
+    },
+    {
+      "id": "P7",
+      "name": "Left tenon end, 24 / 16 triangles",
+      "status": "PASS"
+    },
+    {
+      "id": "P8",
+      "name": "Right arch, edges and soles, 1232 / 504 triangles",
+      "status": "PASS"
+    },
+    {
+      "id": "P9",
+      "name": "Right board inside, 163 / 103 triangles",
+      "status": "PASS"
+    },
+    {
+      "id": "P10",
+      "name": "Right board outside, 163 / 103 triangles",
+      "status": "PASS"
+    },
+    {
+      "id": "P11",
+      "name": "Right tenon bevel, 96 / 64 triangles",
+      "status": "PASS"
+    },
+    {
+      "id": "P12",
+      "name": "Right tenon end, 24 / 16 triangles",
+      "status": "PASS"
+    },
+    {
+      "id": "P13",
+      "name": "Stretcher and shoulders, 48 / 32 triangles",
+      "status": "PASS"
+    }
+  ],
+  "joints_checked": [
+    {
+      "id": "J01",
+      "pair": "P0 to P1",
+      "intent": "Seat bullnose and end grain to Seat upper face",
+      "status": "PASS",
+      "note": "Shared edges 46 / 30, length 957.04 / 956.92 mm. Height 184.00 to 184.00 mm."
+    },
+    {
+      "id": "J02",
+      "pair": "P0 to P3",
+      "intent": "Seat bullnose and end grain to Seat lower face",
+      "status": "PASS",
+      "note": "Shared edges 46 / 30, length 957.04 / 956.92 mm. Height 142.00 to 142.00 mm."
+    },
+    {
+      "id": "J03",
+      "pair": "P2 to P3",
+      "intent": "Left arch, edges and soles to Seat lower face",
+      "status": "PASS",
+      "note": "Shared edges 22 / 14, length 71.68 / 71.52 mm. Height 142.00 to 142.00 mm."
+    },
+    {
+      "id": "J04",
+      "pair": "P2 to P4",
+      "intent": "Left arch, edges and soles to Left board inside",
+      "status": "PASS",
+      "note": "Shared edges 56 / 36, length 499.38 / 499.22 mm. Height 3.40 to 142.00 mm."
+    },
+    {
+      "id": "J05",
+      "pair": "P2 to P5",
+      "intent": "Left arch, edges and soles to Left board outside",
+      "status": "PASS",
+      "note": "Shared edges 56 / 36, length 499.38 / 499.22 mm. Height 3.40 to 142.00 mm."
+    },
+    {
+      "id": "J06",
+      "pair": "P3 to P4",
+      "intent": "Seat lower face to Left board inside",
+      "status": "PASS",
+      "note": "Shared edges 1 / 1, length 141.20 / 141.20 mm. Height 142.00 to 142.00 mm."
+    },
+    {
+      "id": "J07",
+      "pair": "P3 to P5",
+      "intent": "Seat lower face to Left board outside",
+      "status": "PASS",
+      "note": "Shared edges 1 / 1, length 141.20 / 141.20 mm. Height 142.00 to 142.00 mm."
+    },
+    {
+      "id": "J08",
+      "pair": "P3 to P8",
+      "intent": "Seat lower face to Right arch, edges and soles",
+      "status": "PASS",
+      "note": "Shared edges 22 / 14, length 71.68 / 71.52 mm. Height 142.00 to 142.00 mm."
+    },
+    {
+      "id": "J09",
+      "pair": "P3 to P9",
+      "intent": "Seat lower face to Right board inside",
+      "status": "PASS",
+      "note": "Shared edges 1 / 1, length 141.20 / 141.20 mm. Height 142.00 to 142.00 mm."
+    },
+    {
+      "id": "J10",
+      "pair": "P3 to P10",
+      "intent": "Seat lower face to Right board outside",
+      "status": "PASS",
+      "note": "Shared edges 1 / 1, length 141.20 / 141.20 mm. Height 142.00 to 142.00 mm."
+    },
+    {
+      "id": "J11",
+      "pair": "P4 to P13",
+      "intent": "Left board inside to Stretcher and shoulders",
+      "status": "PASS",
+      "note": "Shared edges 24 / 16, length 107.42 / 107.27 mm. Height 62.00 to 94.00 mm."
+    },
+    {
+      "id": "J12",
+      "pair": "P5 to P6",
+      "intent": "Left board outside to Left tenon bevel",
+      "status": "PASS",
+      "note": "Shared edges 24 / 16, length 81.23 / 81.13 mm. Height 65.50 to 90.50 mm."
+    },
+    {
+      "id": "J13",
+      "pair": "P6 to P7",
+      "intent": "Left tenon bevel to Left tenon end",
+      "status": "PASS",
+      "note": "Shared edges 24 / 16, length 75.41 / 75.35 mm. Height 66.42 to 89.58 mm."
+    },
+    {
+      "id": "J14",
+      "pair": "P8 to P9",
+      "intent": "Right arch, edges and soles to Right board inside",
+      "status": "PASS",
+      "note": "Shared edges 56 / 36, length 499.38 / 499.22 mm. Height 3.40 to 142.00 mm."
+    },
+    {
+      "id": "J15",
+      "pair": "P8 to P10",
+      "intent": "Right arch, edges and soles to Right board outside",
+      "status": "PASS",
+      "note": "Shared edges 56 / 36, length 499.38 / 499.22 mm. Height 3.40 to 142.00 mm."
+    },
+    {
+      "id": "J16",
+      "pair": "P9 to P13",
+      "intent": "Right board inside to Stretcher and shoulders",
+      "status": "PASS",
+      "note": "Shared edges 24 / 16, length 107.42 / 107.27 mm. Height 62.00 to 94.00 mm."
+    },
+    {
+      "id": "J17",
+      "pair": "P10 to P11",
+      "intent": "Right board outside to Right tenon bevel",
+      "status": "PASS",
+      "note": "Shared edges 24 / 16, length 81.23 / 81.13 mm. Height 65.50 to 90.50 mm."
+    },
+    {
+      "id": "J18",
+      "pair": "P11 to P12",
+      "intent": "Right tenon bevel to Right tenon end",
+      "status": "PASS",
+      "note": "Shared edges 24 / 16, length 75.41 / 75.35 mm. Height 66.42 to 89.58 mm."
+    },
+    {
+      "id": "J19",
+      "pair": "Left front sole to ground",
+      "intent": "P2 bears on a level surface",
+      "status": "PASS",
+      "note": "25.20 by 48.48 flat at Z 0 in both LODs, within the corresponding 32 by 59 collider flat."
+    },
+    {
+      "id": "J20",
+      "pair": "Left back sole to ground",
+      "intent": "P2 bears on a level surface",
+      "status": "PASS",
+      "note": "25.20 by 48.48 flat at Z 0 in both LODs, within the corresponding 32 by 59 collider flat."
+    },
+    {
+      "id": "J21",
+      "pair": "Right front sole to ground",
+      "intent": "P8 bears on a level surface",
+      "status": "PASS",
+      "note": "25.20 by 48.48 flat at Z 0 in both LODs, within the corresponding 32 by 59 collider flat."
+    },
+    {
+      "id": "J22",
+      "pair": "Right back sole to ground",
+      "intent": "P8 bears on a level surface",
+      "status": "PASS",
+      "note": "25.20 by 48.48 flat at Z 0 in both LODs, within the corresponding 32 by 59 collider flat."
+    }
+  ],
+  "findings": [],
+  "summary": "The arched end boards and the two visible through-tenons distinguish a small wood stool in silhouette, in grey and at ten repeated placements. Both detail levels retain four flat soles and a clear gap above the stretcher. No loose plugs, open cuts or conflicting support planes found.",
+  "structural_review": {
+    "fastening": "Each splayed board meets the underside at Z 142 over a rounded 32 by 148 footprint, 4725.48 / 4724.44 square mm per side. Broad permanent joints are plausible. The 24 by 32 stretcher ends at both inner faces. The 17 by 25 tenon shoulders show on the outer faces with about 2.17 of projection along X. Hiding the rail reveals matching openings on the two insides. An axial cut at Y 0.1 Z 78.1 meets only the two end faces at +/-142.67.",
+    "load_path": "The 42 thick seat bears on the tops of both end boards. A transverse check at Y 14 Z 78.01 finds solid 32 horizontal thickness on each side. The boards bridge crowns at Z 34 and transfer load to four separate pads. The brace lies at Z 62 to 94 leaving 28 above the arch crowns and 48 below the seat.",
+    "stability": "Z 0 has four flat contacts in each mesh, 1221.62 square mm each. Uniform solid centroids (0,0,129.55) and (0,0,129.52) project 87.15 inside the nearest support edge. Both side openings pass rays at Y 0.21 Z 33.2 and meet wood by Z 35. The collider keeps all four contacts and the top height.",
+    "material_grain_direction": "Grain runs along X on the top, underside and stretcher and climbs the end boards. The cut seat ends, arch cuts, sole ends and small tenon ends show end grain. The changes align with separate pieces. The thin rim transitions on the rounded seat track the bevel, with continuous wood bands and no contrasting atlas patches."
+  },
+  "measurements": {
+    "sha256": {
+      "bathroom-stool.glb": "5869a2a45391a7c30d2bafd2ed1cb7fa32a5408b582739d726a5ff4c4d1183fe",
+      "bathroom-stool.fbx": "d18fbddee54513a660d864be185f001cb9dcdfdbd8f023f978076d01cda06e8a",
+      "bathroom-stool_lod1.fbx": "7c1c23ecf0027277e51aa0589867f042b661166df8a583512c47e6f6555b199b",
+      "bathroom-stool_collider.fbx": "d5ffcb73ca7ebe868ce9dd0688a1b49cf8655e42d39cc4a8a81f4bb1060bd44f"
+    },
+    "method": "Six raw views and supplemental magnified projections, sections and bilinear map samples from the exports. Dimensions in mm, Y-up source metres converted by (X,-Z,Y) x 1000. Component indices are zero-based in FBX connectivity order. Triangle indices use polygon order and fan diagonals unless specified. Static mesh and texture assessment only.",
+    "geometry": "330 x 194 x 184. GLB and full FBX positions agree over 4558 triangles. Reduced FBX has 2126. Each is one closed outward solid with no overlapping surface area. The two full-detail floating point intersection candidates (2498/2496 and 2781/2774) resolve exactly to t=1, u=v=0 at shared vertices 553 and 1415 using rational arithmetic on source coordinates. Reduced detail has no crossing candidates. Minimum normal dot 0.910 / 0.896. P indices follow the fourteen UV0 regions.",
+    "uv": "UV0 and UV1 in all three outputs span 0.015625 to 0.984375. No overlap, zero area or inverted triangle. Full / reduced occupancy 60.865 / 60.867 percent. Minimum 24 px separation at 2048 and peak stretch ratios 3.48 / 3.59 on rounded board edges. GLB versus FBX UV difference below 3e-8. Both FBX tangent sets and the GLB have consistent handedness.",
+    "maps": "2048 albedo, normal and packed AO, roughness and metal match the embedded pixels. Packed smoothness equals inverse roughness. Both FBX versions reference four relative maps. All wood is nonmetallic with sampled roughness 95 to 119 of 255. The strongest RGB jump at the tenon is across two distinct grain directions. No inverted lighting or seam across the seat under oblique light.",
+    "collider": "Eight closed convex solids. One seat, two boards, four lower feet and the central rail meet at Z 142, Z 37 and the sloped inner shoulders. The proxy rectangles span X 125 to 157 in magnitude and Y 35 to 94 in magnitude at Z 0. Each bears on 1888 square mm with all visible sole flats contained. The arch approximation remains open to 37. The centered projection has a 94 margin and the seat top stays at Z 184."
+  },
+  "verdict": "PASS",
+  "severity_counts": {
+    "S0": 0,
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+  }
+}

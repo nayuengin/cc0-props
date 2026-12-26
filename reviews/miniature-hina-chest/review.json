@@ -1,0 +1,278 @@
+{
+  "prop_id": "miniature-hina-chest",
+  "round": 2,
+  "blind_identification": "A miniature dark lacquer chest of three drawers with gold plum blossom decoration and hanging ring pulls.",
+  "evidence_inspected": [
+    "01_hero_blind.png",
+    "02_multiview_sheet.png",
+    "03_clay_wire_sheet.png",
+    "04_closeup_joints.png",
+    "05_cross_section.png",
+    "06_export_reimport_compare.png"
+  ],
+  "summary": "The three decorated fronts, side sprays and brass-colored loops identify a small lacquer chest at a glance. The fronts are reliefs on a solid miniature. Each pull is fixed into its boss and sits clear of the dark face. The four feet make separate, level contacts in both visible meshes and the collision geometry.",
+  "structural_review": {
+    "fastening": "The plinth and cap form one continuous profile with the case. The four feet enter its underside. The three fronts enter its face, and each stepped boss embeds into a front. The top arc of each loop beds in the neck of its boss under the cap, giving the appearance of a fixed casting. There are no separate moving drawers or swiveling hinges.",
+    "load_path": "The case carries the weight of the ornamental fronts and hardware down the full width of the solid plinth. Four tapered pads transfer this load to the surface. The cap and lower molding are integral and do not rely on painted gold edges for structure.",
+    "stability": "At a uniform density the computed center projects to X 0, Z -1.93 mm, 18.93 mm inside the support hull. Each foot has a flat octagonal footprint of 92.08 square mm. The four collision pads reach the same plane at the same centers and each has 108 square mm of rectangular contact.",
+    "material_grain_direction": "Opaque lacquer covers the case and feet. There is no exposed wood grain requiring end-grain continuity. The gold outlines follow the moldings, the flower sprays track the front and side panels, and each metal pull has a subtly mottled finish."
+  },
+  "parts_checked": [
+    {
+      "id": "P01",
+      "name": "Solid case, cap and plinth",
+      "status": "The section has a solid core with a 45.2 mm body depth and a 47.6 mm cap and plinth depth. Chamfers and recessed sides have positive thickness."
+    },
+    {
+      "id": "P02",
+      "name": "Front left foot",
+      "status": "At X -51, Z 12.8 mm the beveled sole widens into a 7.5 mm tall support. No corner is suspended."
+    },
+    {
+      "id": "P03",
+      "name": "Front right foot",
+      "status": "At X 51, Z 12.8 mm the beveled sole widens into a 7.5 mm tall support. No corner is suspended."
+    },
+    {
+      "id": "P04",
+      "name": "Rear left foot",
+      "status": "At X -51, Z -19.2 mm the beveled sole widens into a 7.5 mm tall support. No corner is suspended."
+    },
+    {
+      "id": "P05",
+      "name": "Rear right foot",
+      "status": "At X 51, Z -19.2 mm the beveled sole widens into a 7.5 mm tall support. No corner is suspended."
+    },
+    {
+      "id": "P06",
+      "name": "Lower false drawer front",
+      "status": "The panel is 106 by 17.8 by 3.7 mm at Y 20 mm. Its border and plum spray remain on the panel."
+    },
+    {
+      "id": "P07",
+      "name": "Lower stepped boss",
+      "status": "At Y 23.4 mm the circular backing narrows to a 3.3 mm neck and flares out to a retaining cap."
+    },
+    {
+      "id": "P08",
+      "name": "Lower fixed ring",
+      "status": "The center is at Y 17.92 mm. A closed, approximately 2.1 mm thick curved section surrounds a clear aperture. The lower edge stays in front of the panel."
+    },
+    {
+      "id": "P09",
+      "name": "Middle false drawer front",
+      "status": "The panel is 106 by 17.8 by 3.7 mm at Y 40 mm. Its border and plum spray remain on the panel."
+    },
+    {
+      "id": "P10",
+      "name": "Middle stepped boss",
+      "status": "At Y 43.4 mm the circular backing narrows to a 3.3 mm neck and flares out to a retaining cap."
+    },
+    {
+      "id": "P11",
+      "name": "Middle fixed ring",
+      "status": "The center is at Y 37.92 mm. A closed, approximately 2.1 mm thick curved section surrounds a clear aperture. The lower edge stays in front of the panel."
+    },
+    {
+      "id": "P12",
+      "name": "Upper false drawer front",
+      "status": "The panel is 106 by 17.8 by 3.7 mm at Y 60 mm. Its border and plum spray remain on the panel."
+    },
+    {
+      "id": "P13",
+      "name": "Upper stepped boss",
+      "status": "At Y 63.4 mm the circular backing narrows to a 3.3 mm neck and flares out to a retaining cap."
+    },
+    {
+      "id": "P14",
+      "name": "Upper fixed ring",
+      "status": "The center is at Y 57.92 mm. A closed, approximately 2.1 mm thick curved section surrounds a clear aperture. The lower edge stays in front of the panel."
+    },
+    {
+      "id": "P15",
+      "name": "Collision solids",
+      "status": "Seven closed boxes describe the case, four feet, the bank of fronts and the hardware. Only the four feet reach the ground. The combined front and hardware boxes simplify the spaces between the pulls."
+    }
+  ],
+  "joints_checked": [
+    {
+      "id": "J01",
+      "pair": "Cap to case",
+      "intent": "Upper molding",
+      "note": "The body widens from 117.6 to 120 mm between Y 69.7 and 71 mm. A continuous bevel closes the top at 75 mm.",
+      "status": "Continuous"
+    },
+    {
+      "id": "J02",
+      "pair": "Case to plinth",
+      "intent": "Lower molding",
+      "note": "Unbroken faces extend from the side walls at Y 10.6 mm to the wider band at 9.4 mm and the inset underside at 6 mm.",
+      "status": "Continuous"
+    },
+    {
+      "id": "J03",
+      "pair": "Front left foot to plinth",
+      "intent": "Bearing seat",
+      "note": "The foot reaches Y 7.5 mm inside the underside at 6 mm. The 1.5 mm seat is confined to the molding, with no exposed top face.",
+      "status": "Continuous"
+    },
+    {
+      "id": "J04",
+      "pair": "Front left foot to ground",
+      "intent": "Flat bearing",
+      "note": "The eight sole vertices lie at Y 0. The corresponding 12 by 9 mm collision foot is centered at X -51, Z 12.8 mm and spans Y 0 to 7 mm.",
+      "status": "Seated"
+    },
+    {
+      "id": "J05",
+      "pair": "Front right foot to plinth",
+      "intent": "Bearing seat",
+      "note": "The foot reaches Y 7.5 mm inside the underside at 6 mm. The 1.5 mm seat is confined to the molding, with no exposed top face.",
+      "status": "Continuous"
+    },
+    {
+      "id": "J06",
+      "pair": "Front right foot to ground",
+      "intent": "Flat bearing",
+      "note": "The eight sole vertices lie at Y 0. The corresponding 12 by 9 mm collision foot is centered at X 51, Z 12.8 mm and spans Y 0 to 7 mm.",
+      "status": "Seated"
+    },
+    {
+      "id": "J07",
+      "pair": "Rear left foot to plinth",
+      "intent": "Bearing seat",
+      "note": "The foot reaches Y 7.5 mm inside the underside at 6 mm. The 1.5 mm seat is confined to the molding, with no exposed top face.",
+      "status": "Continuous"
+    },
+    {
+      "id": "J08",
+      "pair": "Rear left foot to ground",
+      "intent": "Flat bearing",
+      "note": "The eight sole vertices lie at Y 0. The corresponding 12 by 9 mm collision foot is centered at X -51, Z -19.2 mm and spans Y 0 to 7 mm.",
+      "status": "Seated"
+    },
+    {
+      "id": "J09",
+      "pair": "Rear right foot to plinth",
+      "intent": "Bearing seat",
+      "note": "The foot reaches Y 7.5 mm inside the underside at 6 mm. The 1.5 mm seat is confined to the molding, with no exposed top face.",
+      "status": "Continuous"
+    },
+    {
+      "id": "J10",
+      "pair": "Rear right foot to ground",
+      "intent": "Flat bearing",
+      "note": "The eight sole vertices lie at Y 0. The corresponding 12 by 9 mm collision foot is centered at X 51, Z -19.2 mm and spans Y 0 to 7 mm.",
+      "status": "Seated"
+    },
+    {
+      "id": "J11",
+      "pair": "Lower front to case",
+      "intent": "Inset relief",
+      "note": "The panel at Y 20 mm enters the case from Z 19.4 to 18.4 mm and projects to 22.1 mm. Adjacent reliefs are separated by a 2.2 mm reveal.",
+      "status": "Continuous"
+    },
+    {
+      "id": "J12",
+      "pair": "Lower boss to front",
+      "intent": "Seated fastener",
+      "note": "The back at Z 21.4 mm is 0.7 mm inside the face. The 7.4 mm wide flange clears the panel edges.",
+      "status": "Continuous"
+    },
+    {
+      "id": "J13",
+      "pair": "Lower ring to boss",
+      "intent": "Fixed pull",
+      "note": "The top arc at Y 23.4 mm passes into the neck centered on the same height, between the flange and cap. The ring has 1.81 mm clearance from the lacquer in the full mesh and 1.83 mm at lower detail.",
+      "status": "Continuous"
+    },
+    {
+      "id": "J14",
+      "pair": "Middle front to case",
+      "intent": "Inset relief",
+      "note": "The panel at Y 40 mm enters the case from Z 19.4 to 18.4 mm and projects to 22.1 mm. Adjacent reliefs are separated by a 2.2 mm reveal.",
+      "status": "Continuous"
+    },
+    {
+      "id": "J15",
+      "pair": "Middle boss to front",
+      "intent": "Seated fastener",
+      "note": "The back at Z 21.4 mm is 0.7 mm inside the face. The 7.4 mm wide flange clears the panel edges.",
+      "status": "Continuous"
+    },
+    {
+      "id": "J16",
+      "pair": "Middle ring to boss",
+      "intent": "Fixed pull",
+      "note": "The top arc at Y 43.4 mm passes into the neck centered on the same height, between the flange and cap. The ring has 1.81 mm clearance from the lacquer in the full mesh and 1.83 mm at lower detail.",
+      "status": "Continuous"
+    },
+    {
+      "id": "J17",
+      "pair": "Upper front to case",
+      "intent": "Inset relief",
+      "note": "The panel at Y 60 mm enters the case from Z 19.4 to 18.4 mm and projects to 22.1 mm. Adjacent reliefs are separated by a 2.2 mm reveal.",
+      "status": "Continuous"
+    },
+    {
+      "id": "J18",
+      "pair": "Upper boss to front",
+      "intent": "Seated fastener",
+      "note": "The back at Z 21.4 mm is 0.7 mm inside the face. The 7.4 mm wide flange clears the panel edges.",
+      "status": "Continuous"
+    },
+    {
+      "id": "J19",
+      "pair": "Upper ring to boss",
+      "intent": "Fixed pull",
+      "note": "The top arc at Y 63.4 mm passes into the neck centered on the same height, between the flange and cap. The ring has 1.81 mm clearance from the lacquer in the full mesh and 1.83 mm at lower detail.",
+      "status": "Continuous"
+    },
+    {
+      "id": "J20",
+      "pair": "Collision feet to collision case",
+      "intent": "Support continuity",
+      "note": "The top of each of the four pads overlaps the underside of the main box by 1 mm. The case does not bridge the air gap down to the floor.",
+      "status": "Continuous"
+    },
+    {
+      "id": "J21",
+      "pair": "Collision fronts and pulls to case",
+      "intent": "Front projection",
+      "note": "The front box spans Z 19.3 to 22.1 mm, entering the case by 1.3 mm. The hardware box starts at 21.9 mm and ends at 26.9 mm, 0.1 mm short of the outermost cap.",
+      "status": "Continuous"
+    }
+  ],
+  "export_checks": {
+    "geometry": "The full FBX and GLB have 1,996 triangles each, the lower-detail FBX has 1,324. All measure 120 by 75 by 54 mm, centered over the bottom origin. In each mesh all 14 shells have positive volume and consistently paired edges. Surface crossings are confined to the 13 described pairs of seats between separate shells. No shell crosses itself. The minimum face to corner normal dot product is above 0.68 across the three meshes.",
+    "surface": "Both texture coordinate sets have 36 islands without flat triangles or positive-area overlaps in all three meshes. Minimum spacing is 9.89 pixels or greater at 1,024 pixels. The embedded color, normal, occlusion, roughness and metallic data match the source channels exactly. The separate smoothness channel matches inverted roughness. The pull surfaces sample metallic 199 of 255, the feet 0. The full FBX and GLB agree on position, normals and both coordinate sets to within 0.00007 in combined millimeter and unit coordinates.",
+    "views": "Inspected the overall silhouette, orthogonal views, underside, clay and wire details, macro views, cut sections, and all three reimport views. Additional backface-culled projections of the exported meshes cover all four foot seats, three bosses and ring profiles, both sides of every drawer, the back, and the upper and lower trim."
+  },
+  "findings": [],
+  "verdict": "PASS",
+  "severity_counts": {
+    "S0": 0,
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+  },
+  "sha256": {
+    "assets/props/miniature-hina-chest/miniature-hina-chest.fbx": "964eeedc7a95e12b448ca60791f33b2249d53dbd65538edd7099d290398fe714",
+    "assets/props/miniature-hina-chest/miniature-hina-chest.glb": "cedc8e6c157a72f8694ba1ede9894006da529727f13ed56c8b32eff47975a7b2",
+    "assets/props/miniature-hina-chest/miniature-hina-chest_collider.fbx": "c3014e9d54562e81e891ea1c4bc6b9480ca686a3c621b110787518120a335043",
+    "assets/props/miniature-hina-chest/miniature-hina-chest_lod1.fbx": "14aef6c6075fd76f9a5cfb60cb1eaf13571c168478dac725cc129fbbda47affd",
+    "assets/props/miniature-hina-chest/textures/albedo.png": "85a38841b30f934f8b068777496b2b4e57c429bf9ad685213b68e471bd1e0d24",
+    "assets/props/miniature-hina-chest/textures/ao.png": "e21fbfdafcb7e7948bbdaad5dc32e9ec0608eb93cfc2cb22d7095b3114edd2e6",
+    "assets/props/miniature-hina-chest/textures/metallic.png": "98b4e43bf1234d462a41514a47cc3399f3bb2f02859f80f12cc228d059e11d98",
+    "assets/props/miniature-hina-chest/textures/metallic_smoothness.png": "55b75814475300e5571e2f7aa5e995bee8a74c2cb7e6b622441fea866923f9ce",
+    "assets/props/miniature-hina-chest/textures/normal.png": "c1902cd923a196034881b3e19471915d1dc700cc15245aeebba15dae0b03a676",
+    "assets/props/miniature-hina-chest/textures/roughness.png": "c0c495f5e27b7c9dd97b69e3474307cf6555f9275dc6708762dcf40f03174cf6",
+    "reviews/miniature-hina-chest/evidence_raw/r2/01_hero_blind.png": "d24dacaf910c60b72d436e967b2a596269f6eb95a4d48261a29a57285e6d74bc",
+    "reviews/miniature-hina-chest/evidence_raw/r2/02_multiview_sheet.png": "88ce232de2cbae80c76d383f4c484d657a39eae871a5e47bb18a8815ef9a204b",
+    "reviews/miniature-hina-chest/evidence_raw/r2/03_clay_wire_sheet.png": "2d8a248f1bcb5cf911139011909764d85004777de25537ff69967948b6a55649",
+    "reviews/miniature-hina-chest/evidence_raw/r2/04_closeup_joints.png": "13450634858e427f0aa591afc274f883da8d3db3838636ac9ef8f5e4cdfcc20e",
+    "reviews/miniature-hina-chest/evidence_raw/r2/05_cross_section.png": "8aaf85e72546cd2e4dc67fae01252d6a70ef70b0c4bcce4abc9cd9c29fcc75fc",
+    "reviews/miniature-hina-chest/evidence_raw/r2/06_export_reimport_compare.png": "dd0888c887a2fbc13062a2fe611549add09b9c04ded6c4d5df3b2c0705a9a380"
+  },
+  "reviewed_at": "2026-12-26T16:26:12+09:00"
+}

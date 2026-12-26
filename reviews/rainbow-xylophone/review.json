@@ -1,0 +1,865 @@
+{
+  "prop_id": "rainbow-xylophone",
+  "round": 3,
+  "reviewed_at": "2026-12-26T05:50:13.165612+00:00",
+  "verdict": "PASS",
+  "severity_counts": {
+    "S0": 0,
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+  },
+  "findings": [],
+  "blind_identification": "A small wooden toy xylophone with seven rainbow bars, two golden pin heads on each bar and sloping wooden side rails on short feet.",
+  "summary": "A small xylophone is readable from the graduated color bars, paired pin rows and open wood frame. I checked the four rail ends, feet, both bar supports, pin seats and undersides in additional close views and sections. All 29 closed pieces remain present in the GLB and main FBX at 1,988 triangles and the LOD at 1,680. The 50 physical component contacts are consistent across all three files. The notched sides in the LOD contain concave 25-corner faces. I tested their original polygon boundaries and used constrained triangulation to preserve the cutouts. In both UV sets the 1,438 main and 1,074 reduced FBX polygons are valid with zero area overlaps. The resulting triangles and GLB also have no UV overlap or collapse, crossed surfaces or reversed normals. The reimport comparison preserves the two rows, material assignments and 265 by 190 by 100.21 mm envelope.",
+  "structural_review": {
+    "fastening": "Each metal pin has a square shank through a larger hole in the painted bar and a fitted socket in the wood rail. Every head covers the bar opening. The rails bear in machined notches through the sloped side pieces. The slotted end details are surface relief. Actual bearing comes from the wood shoulders. All four foot blocks have flat attachment surfaces.",
+    "load_path": "The seven bars each rest across two rails 86 mm apart along the slope. Both ends of each rail have a real bottom seat in the side pieces. Load passes through these two sides to four solid feet. The side cutouts and bar holes provide clearance where needed, with no unintended penetrations.",
+    "stability": "The four contact pads at x=+/-125.75 and y=+/-72 mm are level at zero. In both meshes the uniform-volume center projects at least 74.97 mm inside their support hull. The 15 convex collision pieces retain the open underside and gaps between bars. Each proxy foot fits inside the corresponding actual contact pad.",
+    "material_grain_direction": "Side grain follows the 190 mm length and the transverse rails carry grain along their span. Sampled color changes are lower along both wood members than across them. Fine paint texture has no strong transverse grain. The paired heads are metallic while the colored tops and pale wood are dielectric. The six 1024-square map files match the packed and unpacked material channels including smoothness. The four end slots read as shallow, flush hardware."
+  },
+  "parts_checked": [
+    {
+      "id": "P001",
+      "name": "Red bar, 174 mm long",
+      "status": "PASS"
+    },
+    {
+      "id": "P002",
+      "name": "Red bar low pin and head",
+      "status": "PASS"
+    },
+    {
+      "id": "P003",
+      "name": "Red bar high pin and head",
+      "status": "PASS"
+    },
+    {
+      "id": "P004",
+      "name": "Orange bar, 166 mm long",
+      "status": "PASS"
+    },
+    {
+      "id": "P005",
+      "name": "Orange bar low pin and head",
+      "status": "PASS"
+    },
+    {
+      "id": "P006",
+      "name": "Orange bar high pin and head",
+      "status": "PASS"
+    },
+    {
+      "id": "P007",
+      "name": "Yellow bar, 158 mm long",
+      "status": "PASS"
+    },
+    {
+      "id": "P008",
+      "name": "Yellow bar low pin and head",
+      "status": "PASS"
+    },
+    {
+      "id": "P009",
+      "name": "Yellow bar high pin and head",
+      "status": "PASS"
+    },
+    {
+      "id": "P010",
+      "name": "Lime bar, 150 mm long",
+      "status": "PASS"
+    },
+    {
+      "id": "P011",
+      "name": "Lime bar low pin and head",
+      "status": "PASS"
+    },
+    {
+      "id": "P012",
+      "name": "Lime bar high pin and head",
+      "status": "PASS"
+    },
+    {
+      "id": "P013",
+      "name": "Green bar, 142 mm long",
+      "status": "PASS"
+    },
+    {
+      "id": "P014",
+      "name": "Green bar low pin and head",
+      "status": "PASS"
+    },
+    {
+      "id": "P015",
+      "name": "Green bar high pin and head",
+      "status": "PASS"
+    },
+    {
+      "id": "P016",
+      "name": "Blue bar, 134 mm long",
+      "status": "PASS"
+    },
+    {
+      "id": "P017",
+      "name": "Blue bar low pin and head",
+      "status": "PASS"
+    },
+    {
+      "id": "P018",
+      "name": "Blue bar high pin and head",
+      "status": "PASS"
+    },
+    {
+      "id": "P019",
+      "name": "Violet bar, 126 mm long",
+      "status": "PASS"
+    },
+    {
+      "id": "P020",
+      "name": "Violet bar low pin and head",
+      "status": "PASS"
+    },
+    {
+      "id": "P021",
+      "name": "Violet bar high pin and head",
+      "status": "PASS"
+    },
+    {
+      "id": "P022",
+      "name": "Left notched cheek",
+      "status": "PASS"
+    },
+    {
+      "id": "P023",
+      "name": "Left low foot",
+      "status": "PASS"
+    },
+    {
+      "id": "P024",
+      "name": "Left high foot",
+      "status": "PASS"
+    },
+    {
+      "id": "P025",
+      "name": "Right notched cheek",
+      "status": "PASS"
+    },
+    {
+      "id": "P026",
+      "name": "Right low foot",
+      "status": "PASS"
+    },
+    {
+      "id": "P027",
+      "name": "Right high foot",
+      "status": "PASS"
+    },
+    {
+      "id": "P028",
+      "name": "Low cross rail with two end shoulders",
+      "status": "PASS"
+    },
+    {
+      "id": "P029",
+      "name": "High cross rail with two end shoulders",
+      "status": "PASS"
+    },
+    {
+      "id": "P030",
+      "name": "Collision hull 01, left low foot",
+      "status": "PASS"
+    },
+    {
+      "id": "P031",
+      "name": "Collision hull 02, left high foot",
+      "status": "PASS"
+    },
+    {
+      "id": "P032",
+      "name": "Collision hull 03, left cheek",
+      "status": "PASS"
+    },
+    {
+      "id": "P033",
+      "name": "Collision hull 04, low rail",
+      "status": "PASS"
+    },
+    {
+      "id": "P034",
+      "name": "Collision hull 05, right low foot",
+      "status": "PASS"
+    },
+    {
+      "id": "P035",
+      "name": "Collision hull 06, right high foot",
+      "status": "PASS"
+    },
+    {
+      "id": "P036",
+      "name": "Collision hull 07, right cheek",
+      "status": "PASS"
+    },
+    {
+      "id": "P037",
+      "name": "Collision hull 08, high rail",
+      "status": "PASS"
+    },
+    {
+      "id": "P038",
+      "name": "Collision hull 09, red bar",
+      "status": "PASS"
+    },
+    {
+      "id": "P039",
+      "name": "Collision hull 10, orange bar",
+      "status": "PASS"
+    },
+    {
+      "id": "P040",
+      "name": "Collision hull 11, yellow bar",
+      "status": "PASS"
+    },
+    {
+      "id": "P041",
+      "name": "Collision hull 12, lime bar",
+      "status": "PASS"
+    },
+    {
+      "id": "P042",
+      "name": "Collision hull 13, green bar",
+      "status": "PASS"
+    },
+    {
+      "id": "P043",
+      "name": "Collision hull 14, blue bar",
+      "status": "PASS"
+    },
+    {
+      "id": "P044",
+      "name": "Collision hull 15, violet bar",
+      "status": "PASS"
+    }
+  ],
+  "joints_checked": [
+    {
+      "id": "J001",
+      "pair": "Red bar / low rail",
+      "intent": "Bear the bar on the inclined support",
+      "status": "PASS",
+      "note": "The 174 mm bar at x=-102 mm is 10 mm thick. Its lower face bears on 461.28 square mm here at both detail levels."
+    },
+    {
+      "id": "J002",
+      "pair": "Red low pin / red bar",
+      "intent": "Locate the bar with side clearance",
+      "status": "PASS",
+      "note": "The 3.10 mm square shank clears the 3.94 mm opening by 0.42 mm per side. The head seats over 68.82 square mm in the main mesh and 60.24 in the LOD."
+    },
+    {
+      "id": "J003",
+      "pair": "Red low pin / low rail",
+      "intent": "Anchor the pin below the bar",
+      "status": "PASS",
+      "note": "All four shank walls fit the rail for 9.5 mm, totaling 117.8 square mm of contact. The tip leaves 0.4 mm to the socket floor and 4.1 mm of wood remains below the socket."
+    },
+    {
+      "id": "J004",
+      "pair": "Collision hull 09 / hull 04",
+      "intent": "Keep bar collision on its rail",
+      "status": "PASS",
+      "note": "The two convex pieces meet over 496 square mm. The bar proxy spans the small pin opening."
+    },
+    {
+      "id": "J005",
+      "pair": "Red bar / high rail",
+      "intent": "Bear the bar on the inclined support",
+      "status": "PASS",
+      "note": "The 174 mm bar at x=-102 mm is 10 mm thick. Its lower face bears on 461.28 square mm here at both detail levels."
+    },
+    {
+      "id": "J006",
+      "pair": "Red high pin / red bar",
+      "intent": "Locate the bar with side clearance",
+      "status": "PASS",
+      "note": "The 3.10 mm square shank clears the 3.94 mm opening by 0.42 mm per side. The head seats over 68.82 square mm in the main mesh and 60.24 in the LOD."
+    },
+    {
+      "id": "J007",
+      "pair": "Red high pin / high rail",
+      "intent": "Anchor the pin below the bar",
+      "status": "PASS",
+      "note": "All four shank walls fit the rail for 9.5 mm, totaling 117.8 square mm of contact. The tip leaves 0.4 mm to the socket floor and 4.1 mm of wood remains below the socket."
+    },
+    {
+      "id": "J008",
+      "pair": "Collision hull 09 / hull 08",
+      "intent": "Keep bar collision on its rail",
+      "status": "PASS",
+      "note": "The two convex pieces meet over 496 square mm. The bar proxy spans the small pin opening."
+    },
+    {
+      "id": "J009",
+      "pair": "Orange bar / low rail",
+      "intent": "Bear the bar on the inclined support",
+      "status": "PASS",
+      "note": "The 166 mm bar at x=-68 mm is 10 mm thick. Its lower face bears on 461.28 square mm here at both detail levels."
+    },
+    {
+      "id": "J010",
+      "pair": "Orange low pin / orange bar",
+      "intent": "Locate the bar with side clearance",
+      "status": "PASS",
+      "note": "The 3.10 mm square shank clears the 3.94 mm opening by 0.42 mm per side. The head seats over 68.82 square mm in the main mesh and 60.24 in the LOD."
+    },
+    {
+      "id": "J011",
+      "pair": "Orange low pin / low rail",
+      "intent": "Anchor the pin below the bar",
+      "status": "PASS",
+      "note": "All four shank walls fit the rail for 9.5 mm, totaling 117.8 square mm of contact. The tip leaves 0.4 mm to the socket floor and 4.1 mm of wood remains below the socket."
+    },
+    {
+      "id": "J012",
+      "pair": "Collision hull 10 / hull 04",
+      "intent": "Keep bar collision on its rail",
+      "status": "PASS",
+      "note": "The two convex pieces meet over 496 square mm. The bar proxy spans the small pin opening."
+    },
+    {
+      "id": "J013",
+      "pair": "Orange bar / high rail",
+      "intent": "Bear the bar on the inclined support",
+      "status": "PASS",
+      "note": "The 166 mm bar at x=-68 mm is 10 mm thick. Its lower face bears on 461.28 square mm here at both detail levels."
+    },
+    {
+      "id": "J014",
+      "pair": "Orange high pin / orange bar",
+      "intent": "Locate the bar with side clearance",
+      "status": "PASS",
+      "note": "The 3.10 mm square shank clears the 3.94 mm opening by 0.42 mm per side. The head seats over 68.82 square mm in the main mesh and 60.24 in the LOD."
+    },
+    {
+      "id": "J015",
+      "pair": "Orange high pin / high rail",
+      "intent": "Anchor the pin below the bar",
+      "status": "PASS",
+      "note": "All four shank walls fit the rail for 9.5 mm, totaling 117.8 square mm of contact. The tip leaves 0.4 mm to the socket floor and 4.1 mm of wood remains below the socket."
+    },
+    {
+      "id": "J016",
+      "pair": "Collision hull 10 / hull 08",
+      "intent": "Keep bar collision on its rail",
+      "status": "PASS",
+      "note": "The two convex pieces meet over 496 square mm. The bar proxy spans the small pin opening."
+    },
+    {
+      "id": "J017",
+      "pair": "Red bar / orange bar",
+      "intent": "Keep the bars separate",
+      "status": "PASS",
+      "note": "The 34 mm center spacing leaves 3.0 mm between the widest edges, 4.2 mm on the LOD and 3.0 mm on the proxies."
+    },
+    {
+      "id": "J018",
+      "pair": "Yellow bar / low rail",
+      "intent": "Bear the bar on the inclined support",
+      "status": "PASS",
+      "note": "The 158 mm bar at x=-34 mm is 10 mm thick. Its lower face bears on 461.28 square mm here at both detail levels."
+    },
+    {
+      "id": "J019",
+      "pair": "Yellow low pin / yellow bar",
+      "intent": "Locate the bar with side clearance",
+      "status": "PASS",
+      "note": "The 3.10 mm square shank clears the 3.94 mm opening by 0.42 mm per side. The head seats over 68.82 square mm in the main mesh and 60.24 in the LOD."
+    },
+    {
+      "id": "J020",
+      "pair": "Yellow low pin / low rail",
+      "intent": "Anchor the pin below the bar",
+      "status": "PASS",
+      "note": "All four shank walls fit the rail for 9.5 mm, totaling 117.8 square mm of contact. The tip leaves 0.4 mm to the socket floor and 4.1 mm of wood remains below the socket."
+    },
+    {
+      "id": "J021",
+      "pair": "Collision hull 11 / hull 04",
+      "intent": "Keep bar collision on its rail",
+      "status": "PASS",
+      "note": "The two convex pieces meet over 496 square mm. The bar proxy spans the small pin opening."
+    },
+    {
+      "id": "J022",
+      "pair": "Yellow bar / high rail",
+      "intent": "Bear the bar on the inclined support",
+      "status": "PASS",
+      "note": "The 158 mm bar at x=-34 mm is 10 mm thick. Its lower face bears on 461.28 square mm here at both detail levels."
+    },
+    {
+      "id": "J023",
+      "pair": "Yellow high pin / yellow bar",
+      "intent": "Locate the bar with side clearance",
+      "status": "PASS",
+      "note": "The 3.10 mm square shank clears the 3.94 mm opening by 0.42 mm per side. The head seats over 68.82 square mm in the main mesh and 60.24 in the LOD."
+    },
+    {
+      "id": "J024",
+      "pair": "Yellow high pin / high rail",
+      "intent": "Anchor the pin below the bar",
+      "status": "PASS",
+      "note": "All four shank walls fit the rail for 9.5 mm, totaling 117.8 square mm of contact. The tip leaves 0.4 mm to the socket floor and 4.1 mm of wood remains below the socket."
+    },
+    {
+      "id": "J025",
+      "pair": "Collision hull 11 / hull 08",
+      "intent": "Keep bar collision on its rail",
+      "status": "PASS",
+      "note": "The two convex pieces meet over 496 square mm. The bar proxy spans the small pin opening."
+    },
+    {
+      "id": "J026",
+      "pair": "Orange bar / yellow bar",
+      "intent": "Keep the bars separate",
+      "status": "PASS",
+      "note": "The 34 mm center spacing leaves 3.0 mm between the widest edges, 4.2 mm on the LOD and 3.0 mm on the proxies."
+    },
+    {
+      "id": "J027",
+      "pair": "Lime bar / low rail",
+      "intent": "Bear the bar on the inclined support",
+      "status": "PASS",
+      "note": "The 150 mm bar at x=0 mm is 10 mm thick. Its lower face bears on 461.28 square mm here at both detail levels."
+    },
+    {
+      "id": "J028",
+      "pair": "Lime low pin / lime bar",
+      "intent": "Locate the bar with side clearance",
+      "status": "PASS",
+      "note": "The 3.10 mm square shank clears the 3.94 mm opening by 0.42 mm per side. The head seats over 68.82 square mm in the main mesh and 60.24 in the LOD."
+    },
+    {
+      "id": "J029",
+      "pair": "Lime low pin / low rail",
+      "intent": "Anchor the pin below the bar",
+      "status": "PASS",
+      "note": "All four shank walls fit the rail for 9.5 mm, totaling 117.8 square mm of contact. The tip leaves 0.4 mm to the socket floor and 4.1 mm of wood remains below the socket."
+    },
+    {
+      "id": "J030",
+      "pair": "Collision hull 12 / hull 04",
+      "intent": "Keep bar collision on its rail",
+      "status": "PASS",
+      "note": "The two convex pieces meet over 496 square mm. The bar proxy spans the small pin opening."
+    },
+    {
+      "id": "J031",
+      "pair": "Lime bar / high rail",
+      "intent": "Bear the bar on the inclined support",
+      "status": "PASS",
+      "note": "The 150 mm bar at x=0 mm is 10 mm thick. Its lower face bears on 461.28 square mm here at both detail levels."
+    },
+    {
+      "id": "J032",
+      "pair": "Lime high pin / lime bar",
+      "intent": "Locate the bar with side clearance",
+      "status": "PASS",
+      "note": "The 3.10 mm square shank clears the 3.94 mm opening by 0.42 mm per side. The head seats over 68.82 square mm in the main mesh and 60.24 in the LOD."
+    },
+    {
+      "id": "J033",
+      "pair": "Lime high pin / high rail",
+      "intent": "Anchor the pin below the bar",
+      "status": "PASS",
+      "note": "All four shank walls fit the rail for 9.5 mm, totaling 117.8 square mm of contact. The tip leaves 0.4 mm to the socket floor and 4.1 mm of wood remains below the socket."
+    },
+    {
+      "id": "J034",
+      "pair": "Collision hull 12 / hull 08",
+      "intent": "Keep bar collision on its rail",
+      "status": "PASS",
+      "note": "The two convex pieces meet over 496 square mm. The bar proxy spans the small pin opening."
+    },
+    {
+      "id": "J035",
+      "pair": "Yellow bar / lime bar",
+      "intent": "Keep the bars separate",
+      "status": "PASS",
+      "note": "The 34 mm center spacing leaves 3.0 mm between the widest edges, 4.2 mm on the LOD and 3.0 mm on the proxies."
+    },
+    {
+      "id": "J036",
+      "pair": "Green bar / low rail",
+      "intent": "Bear the bar on the inclined support",
+      "status": "PASS",
+      "note": "The 142 mm bar at x=34 mm is 10 mm thick. Its lower face bears on 461.28 square mm here at both detail levels."
+    },
+    {
+      "id": "J037",
+      "pair": "Green low pin / green bar",
+      "intent": "Locate the bar with side clearance",
+      "status": "PASS",
+      "note": "The 3.10 mm square shank clears the 3.94 mm opening by 0.42 mm per side. The head seats over 68.82 square mm in the main mesh and 60.24 in the LOD."
+    },
+    {
+      "id": "J038",
+      "pair": "Green low pin / low rail",
+      "intent": "Anchor the pin below the bar",
+      "status": "PASS",
+      "note": "All four shank walls fit the rail for 9.5 mm, totaling 117.8 square mm of contact. The tip leaves 0.4 mm to the socket floor and 4.1 mm of wood remains below the socket."
+    },
+    {
+      "id": "J039",
+      "pair": "Collision hull 13 / hull 04",
+      "intent": "Keep bar collision on its rail",
+      "status": "PASS",
+      "note": "The two convex pieces meet over 496 square mm. The bar proxy spans the small pin opening."
+    },
+    {
+      "id": "J040",
+      "pair": "Green bar / high rail",
+      "intent": "Bear the bar on the inclined support",
+      "status": "PASS",
+      "note": "The 142 mm bar at x=34 mm is 10 mm thick. Its lower face bears on 461.28 square mm here at both detail levels."
+    },
+    {
+      "id": "J041",
+      "pair": "Green high pin / green bar",
+      "intent": "Locate the bar with side clearance",
+      "status": "PASS",
+      "note": "The 3.10 mm square shank clears the 3.94 mm opening by 0.42 mm per side. The head seats over 68.82 square mm in the main mesh and 60.24 in the LOD."
+    },
+    {
+      "id": "J042",
+      "pair": "Green high pin / high rail",
+      "intent": "Anchor the pin below the bar",
+      "status": "PASS",
+      "note": "All four shank walls fit the rail for 9.5 mm, totaling 117.8 square mm of contact. The tip leaves 0.4 mm to the socket floor and 4.1 mm of wood remains below the socket."
+    },
+    {
+      "id": "J043",
+      "pair": "Collision hull 13 / hull 08",
+      "intent": "Keep bar collision on its rail",
+      "status": "PASS",
+      "note": "The two convex pieces meet over 496 square mm. The bar proxy spans the small pin opening."
+    },
+    {
+      "id": "J044",
+      "pair": "Lime bar / green bar",
+      "intent": "Keep the bars separate",
+      "status": "PASS",
+      "note": "The 34 mm center spacing leaves 3.0 mm between the widest edges, 4.2 mm on the LOD and 3.0 mm on the proxies."
+    },
+    {
+      "id": "J045",
+      "pair": "Blue bar / low rail",
+      "intent": "Bear the bar on the inclined support",
+      "status": "PASS",
+      "note": "The 134 mm bar at x=68 mm is 10 mm thick. Its lower face bears on 461.28 square mm here at both detail levels."
+    },
+    {
+      "id": "J046",
+      "pair": "Blue low pin / blue bar",
+      "intent": "Locate the bar with side clearance",
+      "status": "PASS",
+      "note": "The 3.10 mm square shank clears the 3.94 mm opening by 0.42 mm per side. The head seats over 68.82 square mm in the main mesh and 60.24 in the LOD."
+    },
+    {
+      "id": "J047",
+      "pair": "Blue low pin / low rail",
+      "intent": "Anchor the pin below the bar",
+      "status": "PASS",
+      "note": "All four shank walls fit the rail for 9.5 mm, totaling 117.8 square mm of contact. The tip leaves 0.4 mm to the socket floor and 4.1 mm of wood remains below the socket."
+    },
+    {
+      "id": "J048",
+      "pair": "Collision hull 14 / hull 04",
+      "intent": "Keep bar collision on its rail",
+      "status": "PASS",
+      "note": "The two convex pieces meet over 496 square mm. The bar proxy spans the small pin opening."
+    },
+    {
+      "id": "J049",
+      "pair": "Blue bar / high rail",
+      "intent": "Bear the bar on the inclined support",
+      "status": "PASS",
+      "note": "The 134 mm bar at x=68 mm is 10 mm thick. Its lower face bears on 461.28 square mm here at both detail levels."
+    },
+    {
+      "id": "J050",
+      "pair": "Blue high pin / blue bar",
+      "intent": "Locate the bar with side clearance",
+      "status": "PASS",
+      "note": "The 3.10 mm square shank clears the 3.94 mm opening by 0.42 mm per side. The head seats over 68.82 square mm in the main mesh and 60.24 in the LOD."
+    },
+    {
+      "id": "J051",
+      "pair": "Blue high pin / high rail",
+      "intent": "Anchor the pin below the bar",
+      "status": "PASS",
+      "note": "All four shank walls fit the rail for 9.5 mm, totaling 117.8 square mm of contact. The tip leaves 0.4 mm to the socket floor and 4.1 mm of wood remains below the socket."
+    },
+    {
+      "id": "J052",
+      "pair": "Collision hull 14 / hull 08",
+      "intent": "Keep bar collision on its rail",
+      "status": "PASS",
+      "note": "The two convex pieces meet over 496 square mm. The bar proxy spans the small pin opening."
+    },
+    {
+      "id": "J053",
+      "pair": "Green bar / blue bar",
+      "intent": "Keep the bars separate",
+      "status": "PASS",
+      "note": "The 34 mm center spacing leaves 3.0 mm between the widest edges, 4.2 mm on the LOD and 3.0 mm on the proxies."
+    },
+    {
+      "id": "J054",
+      "pair": "Violet bar / low rail",
+      "intent": "Bear the bar on the inclined support",
+      "status": "PASS",
+      "note": "The 126 mm bar at x=102 mm is 10 mm thick. Its lower face bears on 461.28 square mm here at both detail levels."
+    },
+    {
+      "id": "J055",
+      "pair": "Violet low pin / violet bar",
+      "intent": "Locate the bar with side clearance",
+      "status": "PASS",
+      "note": "The 3.10 mm square shank clears the 3.94 mm opening by 0.42 mm per side. The head seats over 68.82 square mm in the main mesh and 60.24 in the LOD."
+    },
+    {
+      "id": "J056",
+      "pair": "Violet low pin / low rail",
+      "intent": "Anchor the pin below the bar",
+      "status": "PASS",
+      "note": "All four shank walls fit the rail for 9.5 mm, totaling 117.8 square mm of contact. The tip leaves 0.4 mm to the socket floor and 4.1 mm of wood remains below the socket."
+    },
+    {
+      "id": "J057",
+      "pair": "Collision hull 15 / hull 04",
+      "intent": "Keep bar collision on its rail",
+      "status": "PASS",
+      "note": "The two convex pieces meet over 496 square mm. The bar proxy spans the small pin opening."
+    },
+    {
+      "id": "J058",
+      "pair": "Violet bar / high rail",
+      "intent": "Bear the bar on the inclined support",
+      "status": "PASS",
+      "note": "The 126 mm bar at x=102 mm is 10 mm thick. Its lower face bears on 461.28 square mm here at both detail levels."
+    },
+    {
+      "id": "J059",
+      "pair": "Violet high pin / violet bar",
+      "intent": "Locate the bar with side clearance",
+      "status": "PASS",
+      "note": "The 3.10 mm square shank clears the 3.94 mm opening by 0.42 mm per side. The head seats over 68.82 square mm in the main mesh and 60.24 in the LOD."
+    },
+    {
+      "id": "J060",
+      "pair": "Violet high pin / high rail",
+      "intent": "Anchor the pin below the bar",
+      "status": "PASS",
+      "note": "All four shank walls fit the rail for 9.5 mm, totaling 117.8 square mm of contact. The tip leaves 0.4 mm to the socket floor and 4.1 mm of wood remains below the socket."
+    },
+    {
+      "id": "J061",
+      "pair": "Collision hull 15 / hull 08",
+      "intent": "Keep bar collision on its rail",
+      "status": "PASS",
+      "note": "The two convex pieces meet over 496 square mm. The bar proxy spans the small pin opening."
+    },
+    {
+      "id": "J062",
+      "pair": "Blue bar / violet bar",
+      "intent": "Keep the bars separate",
+      "status": "PASS",
+      "note": "The 34 mm center spacing leaves 3.0 mm between the widest edges, 4.2 mm on the LOD and 3.0 mm on the proxies."
+    },
+    {
+      "id": "J063",
+      "pair": "Left cheek / end bar",
+      "intent": "Maintain clearance to the frame",
+      "status": "PASS",
+      "note": "The side starts at an absolute x of 119 mm. The end bar stops at 117.5 mm and at 116.9 mm in the reduced mesh."
+    },
+    {
+      "id": "J064",
+      "pair": "Left cheek / low rail",
+      "intent": "Seat the rail end in the side notch",
+      "status": "PASS",
+      "note": "The 16 mm rail fits the 16.24 mm notch and bears on 185.5 square mm. The end is inset 0.25 mm from the outside face. Its screw relief sits inside this boundary."
+    },
+    {
+      "id": "J065",
+      "pair": "Left low foot / cheek",
+      "intent": "Support the frame at the corner",
+      "status": "PASS",
+      "note": "The flat foot top and cheek bottom share 217.2 square mm at height 14 mm in both detail levels."
+    },
+    {
+      "id": "J066",
+      "pair": "Left low foot / plane",
+      "intent": "Provide level support",
+      "status": "PASS",
+      "note": "The beveled foot ends in a 12 by 18.1 mm pad at z=0. No lower vertex protrudes."
+    },
+    {
+      "id": "J067",
+      "pair": "Collision hull 03 / hull 04",
+      "intent": "Support the rail proxy inside the cheek",
+      "status": "PASS",
+      "note": "At the section 125 mm from center the rail enters the simplified side over 208.62 square mm. The visible timber uses a notch here."
+    },
+    {
+      "id": "J068",
+      "pair": "Collision hull 01 / hull 03 and plane",
+      "intent": "Match the corner support",
+      "status": "PASS",
+      "note": "The proxy foot bears on 216 square mm at z=0 and shares 216 square mm with the side at height 14. Its base falls entirely inside the visible pad."
+    },
+    {
+      "id": "J069",
+      "pair": "Left cheek / high rail",
+      "intent": "Seat the rail end in the side notch",
+      "status": "PASS",
+      "note": "The 16 mm rail fits the 16.24 mm notch and bears on 185.5 square mm. The end is inset 0.25 mm from the outside face. Its screw relief sits inside this boundary."
+    },
+    {
+      "id": "J070",
+      "pair": "Left high foot / cheek",
+      "intent": "Support the frame at the corner",
+      "status": "PASS",
+      "note": "The flat foot top and cheek bottom share 217.2 square mm at height 14 mm in both detail levels."
+    },
+    {
+      "id": "J071",
+      "pair": "Left high foot / plane",
+      "intent": "Provide level support",
+      "status": "PASS",
+      "note": "The beveled foot ends in a 12 by 18.1 mm pad at z=0. No lower vertex protrudes."
+    },
+    {
+      "id": "J072",
+      "pair": "Collision hull 03 / hull 08",
+      "intent": "Support the rail proxy inside the cheek",
+      "status": "PASS",
+      "note": "At the section 125 mm from center the rail enters the simplified side over 208.62 square mm. The visible timber uses a notch here."
+    },
+    {
+      "id": "J073",
+      "pair": "Collision hull 02 / hull 03 and plane",
+      "intent": "Match the corner support",
+      "status": "PASS",
+      "note": "The proxy foot bears on 216 square mm at z=0 and shares 216 square mm with the side at height 14. Its base falls entirely inside the visible pad."
+    },
+    {
+      "id": "J074",
+      "pair": "Right cheek / end bar",
+      "intent": "Maintain clearance to the frame",
+      "status": "PASS",
+      "note": "The side starts at an absolute x of 119 mm. The end bar stops at 117.5 mm and at 116.9 mm in the reduced mesh."
+    },
+    {
+      "id": "J075",
+      "pair": "Right cheek / low rail",
+      "intent": "Seat the rail end in the side notch",
+      "status": "PASS",
+      "note": "The 16 mm rail fits the 16.24 mm notch and bears on 185.5 square mm. The end is inset 0.25 mm from the outside face. Its screw relief sits inside this boundary."
+    },
+    {
+      "id": "J076",
+      "pair": "Right low foot / cheek",
+      "intent": "Support the frame at the corner",
+      "status": "PASS",
+      "note": "The flat foot top and cheek bottom share 217.2 square mm at height 14 mm in both detail levels."
+    },
+    {
+      "id": "J077",
+      "pair": "Right low foot / plane",
+      "intent": "Provide level support",
+      "status": "PASS",
+      "note": "The beveled foot ends in a 12 by 18.1 mm pad at z=0. No lower vertex protrudes."
+    },
+    {
+      "id": "J078",
+      "pair": "Collision hull 07 / hull 04",
+      "intent": "Support the rail proxy inside the cheek",
+      "status": "PASS",
+      "note": "At the section 125 mm from center the rail enters the simplified side over 208.62 square mm. The visible timber uses a notch here."
+    },
+    {
+      "id": "J079",
+      "pair": "Collision hull 05 / hull 07 and plane",
+      "intent": "Match the corner support",
+      "status": "PASS",
+      "note": "The proxy foot bears on 216 square mm at z=0 and shares 216 square mm with the side at height 14. Its base falls entirely inside the visible pad."
+    },
+    {
+      "id": "J080",
+      "pair": "Right cheek / high rail",
+      "intent": "Seat the rail end in the side notch",
+      "status": "PASS",
+      "note": "The 16 mm rail fits the 16.24 mm notch and bears on 185.5 square mm. The end is inset 0.25 mm from the outside face. Its screw relief sits inside this boundary."
+    },
+    {
+      "id": "J081",
+      "pair": "Right high foot / cheek",
+      "intent": "Support the frame at the corner",
+      "status": "PASS",
+      "note": "The flat foot top and cheek bottom share 217.2 square mm at height 14 mm in both detail levels."
+    },
+    {
+      "id": "J082",
+      "pair": "Right high foot / plane",
+      "intent": "Provide level support",
+      "status": "PASS",
+      "note": "The beveled foot ends in a 12 by 18.1 mm pad at z=0. No lower vertex protrudes."
+    },
+    {
+      "id": "J083",
+      "pair": "Collision hull 07 / hull 08",
+      "intent": "Support the rail proxy inside the cheek",
+      "status": "PASS",
+      "note": "At the section 125 mm from center the rail enters the simplified side over 208.62 square mm. The visible timber uses a notch here."
+    },
+    {
+      "id": "J084",
+      "pair": "Collision hull 06 / hull 07 and plane",
+      "intent": "Match the corner support",
+      "status": "PASS",
+      "note": "The proxy foot bears on 216 square mm at z=0 and shares 216 square mm with the side at height 14. Its base falls entirely inside the visible pad."
+    }
+  ],
+  "evidence_inspected": [
+    "01_hero_blind.png",
+    "02_multiview_sheet.png",
+    "03_clay_wire_sheet.png",
+    "04_closeup_joints.png",
+    "05_cross_section.png",
+    "06_export_reimport_compare.png",
+    "reimport_metrics.json",
+    "metrics.json",
+    "rainbow-xylophone.glb",
+    "rainbow-xylophone.fbx",
+    "rainbow-xylophone_lod1.fbx",
+    "rainbow-xylophone_collider.fbx",
+    "textures/albedo.png",
+    "textures/normal.png",
+    "textures/ao.png",
+    "textures/roughness.png",
+    "textures/metallic.png",
+    "textures/metallic_smoothness.png",
+    "previews/hero.webp",
+    "previews/closeup.webp",
+    "previews/front.webp",
+    "previews/back.webp",
+    "previews/side.webp",
+    "previews/top.webp"
+  ],
+  "artifact_sha256": {
+    "rainbow-xylophone.fbx": "80cacf1828dea05f38118439565580431a25ffdb3a0cb7e566ac458c238c975b",
+    "rainbow-xylophone.glb": "41821269e30c8002273c5aef865d50937e0134a9a3bba9af2cab2ba89263646f",
+    "rainbow-xylophone_collider.fbx": "6192a55c2e54efdad29e0efb24a142081bab3e32c6b3f2e96a271e1ef1fdc91a",
+    "rainbow-xylophone_lod1.fbx": "40e98dac4f44b85c32ffcec73adec1b54065602c3b62036b9030fb02c097af3e"
+  }
+}

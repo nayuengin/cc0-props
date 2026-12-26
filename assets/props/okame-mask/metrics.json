@@ -1,0 +1,215 @@
+{
+  "prop_id": "okame-mask",
+  "budget_tier": "small",
+  "budget_range_tris": [
+    150,
+    2000
+  ],
+  "triangles": 1988,
+  "polygons": 1718,
+  "vertices": 988,
+  "invalid_vertices": 0,
+  "degenerate_faces": 0,
+  "zero_length_edges": 0,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "loose_vertices": 0,
+  "missing_material_faces": 0,
+  "uv_layers_min": 2,
+  "bbox_min_m": [
+    -0.091,
+    -0.04078,
+    0.0
+  ],
+  "bbox_max_m": [
+    0.091,
+    0.04078,
+    0.206
+  ],
+  "dimensions_m": [
+    0.182,
+    0.08156,
+    0.206
+  ],
+  "center_of_mass_m": [
+    -0.0,
+    0.008,
+    0.09377
+  ],
+  "stability_margin_m": -0.02477,
+  "wall_mounted": true,
+  "grounded_ok": true,
+  "centered_ok": true,
+  "stable_ok": true,
+  "within_budget": true,
+  "hard_gate_pass": true,
+  "hard_gate_errors": [],
+  "parts": [
+    {
+      "name": "Okame mask",
+      "triangles": 1988,
+      "vertices": 988,
+      "uv_layers": 2,
+      "smooth_ratio": 0.9662,
+      "materials": [
+        "M_okame-mask"
+      ],
+      "bbox_min_m": [
+        -0.091,
+        -0.0408,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.091,
+        0.0408,
+        0.206
+      ]
+    }
+  ],
+  "built_at_utc": "2026-12-26T06:33:56.155993+00:00",
+  "blender_version": "4.5.13 LTS",
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "lod1_triangles": 1152,
+  "collider_triangles": 56,
+  "collider_mode": "compound",
+  "has_glass": false,
+  "has_emission": false,
+  "files": {
+    "fbx": {
+      "name": "okame-mask.fbx",
+      "bytes": 200508,
+      "sha256": "f0d6b069b749eb9e3c3a69b361789a5ac3f9bff7aca839e75d72eae0ea7467bc"
+    },
+    "glb": {
+      "name": "okame-mask.glb",
+      "bytes": 2373504,
+      "sha256": "17308fc43df66243b5570fe1596b5861caea4f5e7e03f2510606527edb573a34"
+    },
+    "collider": {
+      "name": "okame-mask_collider.fbx",
+      "bytes": 16812,
+      "sha256": "220097ba2055c99a0c9aaa24de761cbe249ddd45965a02aefacf3e194ef4a07e"
+    },
+    "lod1": {
+      "name": "okame-mask_lod1.fbx",
+      "bytes": 126204,
+      "sha256": "ef42f2ac036330c878b8c855a9a7920dd80cf5b987691d5450a1d1213c3f2258"
+    }
+  },
+  "textures": {
+    "albedo": {
+      "name": "albedo.png",
+      "bytes": 655095
+    },
+    "roughness": {
+      "name": "roughness.png",
+      "bytes": 355712
+    },
+    "metallic": {
+      "name": "metallic.png",
+      "bytes": 1097
+    },
+    "normal": {
+      "name": "normal.png",
+      "bytes": 777018
+    },
+    "ao": {
+      "name": "ao.png",
+      "bytes": 161767
+    },
+    "metallic_smoothness": {
+      "name": "metallic_smoothness.png",
+      "bytes": 505369
+    }
+  },
+  "reimport": {
+    "fbx": {
+      "ok": true,
+      "file": "okame-mask.fbx",
+      "file_bytes": 200508,
+      "mesh_objects": 1,
+      "vertices": 988,
+      "triangles": 1988,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_okame-mask"
+      ],
+      "bbox_min_m": [
+        -0.091,
+        -0.04078,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.091,
+        0.04078,
+        0.206
+      ],
+      "dimensions_m": [
+        0.182,
+        0.08156,
+        0.206
+      ]
+    },
+    "lod1": {
+      "ok": true,
+      "file": "okame-mask_lod1.fbx",
+      "file_bytes": 126204,
+      "mesh_objects": 1,
+      "vertices": 570,
+      "triangles": 1152,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_okame-mask"
+      ],
+      "bbox_min_m": [
+        -0.091,
+        -0.04078,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.091,
+        0.04078,
+        0.206
+      ],
+      "dimensions_m": [
+        0.182,
+        0.08156,
+        0.206
+      ]
+    },
+    "glb": {
+      "ok": true,
+      "file": "okame-mask.glb",
+      "file_bytes": 2373504,
+      "mesh_objects": 1,
+      "vertices": 1427,
+      "triangles": 1988,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_okame-mask"
+      ],
+      "bbox_min_m": [
+        -0.091,
+        -0.04078,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.091,
+        0.04078,
+        0.206
+      ],
+      "dimensions_m": [
+        0.182,
+        0.08156,
+        0.206
+      ]
+    }
+  }
+}

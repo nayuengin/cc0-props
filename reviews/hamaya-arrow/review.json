@@ -1,0 +1,287 @@
+{
+  "prop_id": "hamaya-arrow",
+  "round": 4,
+  "reviewed_at": "2026-12-26T06:08:41.640765+00:00",
+  "verdict": "PASS",
+  "severity_counts": {
+    "S0": 0,
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+  },
+  "findings": [],
+  "blind_identification": "A Japanese ceremonial arrow or hamaya charm with a red and white striped shaft, white fletching, gold fittings and a small gold bell tied on a red bow.",
+  "summary": "The blunt gold tip, striped staff, paired vanes and red bow carrying a slotted bell identify a ceremonial arrow. The six inspection sheets, six previews and the reimport comparison agree with the 1,992-triangle GLB and FBX and the 1,004-triangle reduced FBX. Both levels have nine closed shells with consistent winding, no same-shell intersections, positive corner normal alignment and no collapsed or overlapping triangles in either UV set. Both keep the threaded eye, the bell opening and the tip contact at zero.",
+  "structural_review": {
+    "fastening": "The shaft, terminal fittings and ribbed wrap form one continuous body. Opposed vane roots key into the shaft and the front knot enters the wrap. Both loops and the loose end seat in the knot. The right loop runs through a real metal eye embedded into the crown of the hollow bell.",
+    "load_path": "The bell hangs from the inside of the eye on the lower strand of the right loop, which closes into the knot and wrapped collar. The shaft carries those attachments and the vanes. The lower ferrule terminates at the ground plane.",
+    "stability": "The complete bounding box is centered over the origin and the tip contacts the floor at y = 11.5 mm. Treat this as a carried or externally supported arrow. With uniform volume weighting the projected center lies 0.55 mm beyond the small end face at full detail and 0.30 mm beyond it at reduced detail. The pose does not imply a freestanding base.",
+    "material_grain_direction": "The shaft grain follows its length under the red bands. Fine diagonal texture follows each vane, and the cord has a distinct strand direction. Warm metallic end fittings and bell contrast with the matte knot and vanes. The six 1024-square source maps agree with the embedded color, normal and surface channels."
+  },
+  "parts_checked": [
+    {
+      "id": "P001",
+      "name": "Gold lower ferrule",
+      "status": "PASS"
+    },
+    {
+      "id": "P002",
+      "name": "Striped shaft",
+      "status": "PASS"
+    },
+    {
+      "id": "P003",
+      "name": "Top cap",
+      "status": "PASS"
+    },
+    {
+      "id": "P004",
+      "name": "Left vane",
+      "status": "PASS"
+    },
+    {
+      "id": "P005",
+      "name": "Right vane",
+      "status": "PASS"
+    },
+    {
+      "id": "P006",
+      "name": "Wrapped collar",
+      "status": "PASS"
+    },
+    {
+      "id": "P007",
+      "name": "Knot",
+      "status": "PASS"
+    },
+    {
+      "id": "P008",
+      "name": "Left bow loop",
+      "status": "PASS"
+    },
+    {
+      "id": "P009",
+      "name": "Right bow loop",
+      "status": "PASS"
+    },
+    {
+      "id": "P010",
+      "name": "Hanging end",
+      "status": "PASS"
+    },
+    {
+      "id": "P011",
+      "name": "Bell eye",
+      "status": "PASS"
+    },
+    {
+      "id": "P012",
+      "name": "Slotted bell shell",
+      "status": "PASS"
+    },
+    {
+      "id": "P013",
+      "name": "Collision hull 01",
+      "status": "PASS"
+    },
+    {
+      "id": "P014",
+      "name": "Collision hull 02",
+      "status": "PASS"
+    },
+    {
+      "id": "P015",
+      "name": "Collision hull 03",
+      "status": "PASS"
+    },
+    {
+      "id": "P016",
+      "name": "Collision hull 04",
+      "status": "PASS"
+    },
+    {
+      "id": "P017",
+      "name": "Collision hull 05",
+      "status": "PASS"
+    },
+    {
+      "id": "P018",
+      "name": "Collision hull 06",
+      "status": "PASS"
+    }
+  ],
+  "joints_checked": [
+    {
+      "id": "J001",
+      "pair": "Ferrule / floor",
+      "intent": "Locate the lower end",
+      "status": "PASS",
+      "note": "The 2 mm radius land has a 12.00 square mm contact area at full detail and 11.31 at reduced detail, at zero height."
+    },
+    {
+      "id": "J002",
+      "pair": "Lower ferrule / shaft",
+      "intent": "Seat the ferrule",
+      "status": "PASS",
+      "note": "The continuous shoulder narrows from 10 mm radius to 7 mm by 55.2 mm height."
+    },
+    {
+      "id": "J003",
+      "pair": "Shaft / top cap",
+      "intent": "Close the upper end",
+      "status": "PASS",
+      "note": "The gold termination widens from 7 to 7.7 mm and closes at 465 mm."
+    },
+    {
+      "id": "J004",
+      "pair": "Left vane / shaft",
+      "intent": "Hold the fletching",
+      "status": "PASS",
+      "note": "A root inset up to 1.7 mm meets the shaft along about 81 mm of height. The vane tapers from 3.34 to 2.08 mm between the 15 and 32.5 mm offsets on both meshes."
+    },
+    {
+      "id": "J005",
+      "pair": "Right vane / shaft",
+      "intent": "Hold the fletching",
+      "status": "PASS",
+      "note": "A root inset up to 1.7 mm meets the shaft along about 81 mm of height. The vane tapers from 3.34 to 2.08 mm between the 15 and 32.5 mm offsets on both meshes."
+    },
+    {
+      "id": "J006",
+      "pair": "Collar / shaft",
+      "intent": "Retain the bow",
+      "status": "PASS",
+      "note": "Raised wraps are continuous with the 7 mm radius shaft and reach 10.5 mm radius."
+    },
+    {
+      "id": "J007",
+      "pair": "Knot / collar",
+      "intent": "Bind the front of the wrap",
+      "status": "PASS",
+      "note": "The knot keys into the wrapped zone from 325.2 to about 338.9 mm at full detail and 338.8 mm at reduced detail."
+    },
+    {
+      "id": "J008",
+      "pair": "Left loop / knot",
+      "intent": "Return both strands into the knot",
+      "status": "PASS",
+      "note": "The strand contacts the left face on the lower and upper runs between 327.5 and 336.6 mm. The opening stays clear."
+    },
+    {
+      "id": "J009",
+      "pair": "Right loop / knot",
+      "intent": "Transfer the bell load",
+      "status": "PASS",
+      "note": "Both strand ends enter the right face between about 327 and 337 mm. No break or crossing of the loop was found."
+    },
+    {
+      "id": "J010",
+      "pair": "Loose cord / knot",
+      "intent": "Retain the hanging end",
+      "status": "PASS",
+      "note": "The end seats in the knot around 325 to 328 mm and falls clear of the bell."
+    },
+    {
+      "id": "J011",
+      "pair": "Right loop / eye",
+      "intent": "Thread and bear on the inner arch",
+      "status": "PASS",
+      "note": "The 6.06 mm clear bore carries a strand about 4.32 mm high. A central section shows local seating into the inner crown by 0.32 mm at full detail and 0.28 mm at reduced detail, consistent with cord compression. Both sides of the eye remain open and the cord stays clear of the outside of the arch."
+    },
+    {
+      "id": "J012",
+      "pair": "Eye / shell",
+      "intent": "Anchor the eye",
+      "status": "PASS",
+      "note": "The loop base at 309.95 mm embeds into a solid crown spanning 309 to 313.55 mm. It clears the cavity."
+    },
+    {
+      "id": "J013",
+      "pair": "Bell shell / cavity",
+      "intent": "Keep the slit open",
+      "status": "PASS",
+      "note": "Rays through the slit reach the inside of the crown. Three mm off center the lower shell has about 1.86 mm of wall at full detail and 1.70 mm at reduced detail."
+    },
+    {
+      "id": "J014",
+      "pair": "Bell / shaft and cord",
+      "intent": "Maintain hanging clearance",
+      "status": "PASS",
+      "note": "The shell clears the shaft by 1.50 mm and the supporting cord by 1.48 mm. The reduced clearances are 1.59 and 1.57 mm respectively."
+    },
+    {
+      "id": "J015",
+      "pair": "UCX 01 / floor and ferrule",
+      "intent": "Register the tip",
+      "status": "PASS",
+      "note": "The convex tip reaches the same zero plane and overlaps 10.39 square mm of the full end face and 10.26 square mm of the reduced one."
+    },
+    {
+      "id": "J016",
+      "pair": "UCX 01 / UCX 02",
+      "intent": "Span the shaft",
+      "status": "PASS",
+      "note": "The two hulls share 127.31 square mm at height 54 mm."
+    },
+    {
+      "id": "J017",
+      "pair": "UCX 03 / UCX 02",
+      "intent": "Include the vane",
+      "status": "PASS",
+      "note": "The thin tapered hull intersects the shaft proxy at the embedded root and follows the oblique silhouette."
+    },
+    {
+      "id": "J018",
+      "pair": "UCX 04 / UCX 02",
+      "intent": "Include the vane",
+      "status": "PASS",
+      "note": "The thin tapered hull intersects the shaft proxy at the embedded root and follows the oblique silhouette."
+    },
+    {
+      "id": "J019",
+      "pair": "UCX 06 / UCX 02",
+      "intent": "Connect the bow proxy",
+      "status": "PASS",
+      "note": "The broad bow hull intersects the shaft near its collar. It simplifies the open loops and omits the slender free end."
+    },
+    {
+      "id": "J020",
+      "pair": "UCX 05 / UCX 06",
+      "intent": "Include the suspended bell",
+      "status": "PASS",
+      "note": "The bell hull meets the bow proxy near the top of the eye and stays separated from the shaft proxy."
+    }
+  ],
+  "evidence_inspected": [
+    "01_hero_blind.png",
+    "02_multiview_sheet.png",
+    "03_clay_wire_sheet.png",
+    "04_closeup_joints.png",
+    "05_cross_section.png",
+    "06_export_reimport_compare.png",
+    "reimport_metrics.json",
+    "metrics.json",
+    "hamaya-arrow.glb",
+    "hamaya-arrow.fbx",
+    "hamaya-arrow_lod1.fbx",
+    "hamaya-arrow_collider.fbx",
+    "textures/albedo.png",
+    "textures/normal.png",
+    "textures/ao.png",
+    "textures/roughness.png",
+    "textures/metallic.png",
+    "textures/metallic_smoothness.png",
+    "previews/hero.webp",
+    "previews/closeup.webp",
+    "previews/front.webp",
+    "previews/back.webp",
+    "previews/side.webp",
+    "previews/top.webp"
+  ],
+  "artifact_sha256": {
+    "hamaya-arrow.fbx": "57c70e8dfec53ffee5b4e9c508d313a7da1bb0309eda7ff9f5046af94f784432",
+    "hamaya-arrow.glb": "5cb3212bdad354b11f328b61d5a689b9d789b59a74441c1d5320b309e3e31dc5",
+    "hamaya-arrow_collider.fbx": "7015a5caaedf5ea6eca6b241f6498959f261056b8c7c27b76a57784bb7ec0154",
+    "hamaya-arrow_lod1.fbx": "a58853a9d0a1148854620cb4f170a0855fbf2c8eb3122ea50eece8a219e531d1"
+  }
+}

@@ -1,0 +1,219 @@
+{
+  "prop_id": "two-hole-punch",
+  "round": 2,
+  "reviewed_at": "2026-12-26T13:35:57+09:00",
+  "blind_identification": "A two-hole desktop paper punch with a red U-shaped lever above two silver dies on a black rectangular base.",
+  "evidence_inspected": [
+    "01_hero_blind.png",
+    "02_multiview_sheet.png",
+    "03_clay_wire_sheet.png",
+    "04_closeup_joints.png",
+    "05_cross_section.png",
+    "06_export_reimport_compare.png"
+  ],
+  "parts_checked": [
+    {
+      "id": "P0",
+      "name": "Dark outer base, deck, tray edge and flat underside. 382 and 268 triangles.",
+      "status": "PASS"
+    },
+    {
+      "id": "P1",
+      "name": "Chip chamber and inside faces. 56 and 46 triangles.",
+      "status": "PASS"
+    },
+    {
+      "id": "P2",
+      "name": "Red U lever with two arms and a rounded rear bridge. 710 and 400 triangles.",
+      "status": "PASS"
+    },
+    {
+      "id": "P3",
+      "name": "Left side fastener, 112 and 40 triangles.",
+      "status": "PASS"
+    },
+    {
+      "id": "P4",
+      "name": "Left support post with flared base, 48 and 32 triangles.",
+      "status": "PASS"
+    },
+    {
+      "id": "P5",
+      "name": "Left metal die with open bore, 90 and 60 triangles.",
+      "status": "PASS"
+    },
+    {
+      "id": "P6",
+      "name": "Left cutter barrel and dished cutting lip, 165 and 90 triangles.",
+      "status": "PASS"
+    },
+    {
+      "id": "P7",
+      "name": "Right side fastener, 112 and 40 triangles.",
+      "status": "PASS"
+    },
+    {
+      "id": "P8",
+      "name": "Right support post with flared base, 48 and 32 triangles.",
+      "status": "PASS"
+    },
+    {
+      "id": "P9",
+      "name": "Right metal die with open bore, 90 and 60 triangles.",
+      "status": "PASS"
+    },
+    {
+      "id": "P10",
+      "name": "Right cutter barrel and dished cutting lip, 165 and 90 triangles.",
+      "status": "PASS"
+    },
+    {
+      "id": "C0-C14",
+      "name": "Base, two crossbar boxes, two die and cutter pairs, two posts and three boxes along each arm.",
+      "status": "PASS"
+    }
+  ],
+  "joints_checked": [
+    {
+      "id": "J01",
+      "pair": "P0 to ground",
+      "intent": "Stable full underside",
+      "status": "PASS",
+      "note": "Both meshes present a continuous face at Z0 bounded by the eased lower edges. The outer groove stays above this plane."
+    },
+    {
+      "id": "J02",
+      "pair": "P0 around P1",
+      "intent": "Enclose chips under the deck",
+      "status": "PASS",
+      "note": "The interior spans X +/-62 and Y +/-32 between Z1.65 and 9.6. At Z3 the center sections give side and end wall thicknesses of 5.5 and 6 mm."
+    },
+    {
+      "id": "J03",
+      "pair": "P2 bridge to both arms",
+      "intent": "Hold the two arms together above a clear opening",
+      "status": "PASS",
+      "note": "At Y-13 Z47 the inner walls are at X +/-24.5. At Y10.5 Z72 one continuous span extends from X-55.5 to 55.5. At X0.12 Y8 the bridge has 26.43 and 25.27 mm vertical thickness."
+    },
+    {
+      "id": "J04",
+      "pair": "P3 to P2",
+      "intent": "Seat the outer head in the arm",
+      "status": "PASS",
+      "note": "Centered at Y-14.842 Z47.319 on the side face. Radius 4.94 joins in a 16 or 8 edge loop. The cap projects 1.89 mm with a 0.51 mm recess on the detailed version."
+    },
+    {
+      "id": "J05",
+      "pair": "P4 to P0",
+      "intent": "Carry the post on the deck",
+      "status": "PASS",
+      "note": "Centered at X-40 Y10 Z15.5. The flared foot joins along 12 or 8 shared edges and narrows to the shaft by Z17.8."
+    },
+    {
+      "id": "J06",
+      "pair": "P4 to P2",
+      "intent": "Follow the sloping underside",
+      "status": "PASS",
+      "note": "The 12 or 8 edge upper loop rises from Z50.009 to 59.127. A vertical ray through the post has continuous solid from Z9.6 to 82.362."
+    },
+    {
+      "id": "J07",
+      "pair": "P5 to P0 and P1",
+      "intent": "Seat the die and discharge chips",
+      "status": "PASS",
+      "note": "At X-40 Y-11 the outer ring at Z15.5 and inner exit at Z9.6 each share 15 or 10 edges with the deck or chamber. The outlet opens above a 7.95 mm deep void."
+    },
+    {
+      "id": "J08",
+      "pair": "P6 to P2",
+      "intent": "Anchor the cutter housing",
+      "status": "PASS",
+      "note": "The 7.31 mm radius barrel meets the oblique arm on 15 or 10 shared edges at Z31.676 to 43.450 or Z31.933 to 43.193."
+    },
+    {
+      "id": "J09",
+      "pair": "P6 over P5",
+      "intent": "Preserve an open paper path and align cutter and die",
+      "status": "PASS",
+      "note": "Axis X-40 Y-11 on both levels. The 1.56 mm dished tip sits over a genuine through bore. The cutting edge clears the die mouth by 4.30 mm vertically."
+    },
+    {
+      "id": "J10",
+      "pair": "P7 to P2",
+      "intent": "Seat the outer head in the arm",
+      "status": "PASS",
+      "note": "Centered at Y-14.842 Z47.319 on the side face. Radius 4.94 joins in a 16 or 8 edge loop. The cap projects 1.89 mm with a 0.51 mm recess on the detailed version."
+    },
+    {
+      "id": "J11",
+      "pair": "P8 to P0",
+      "intent": "Carry the post on the deck",
+      "status": "PASS",
+      "note": "Centered at X40 Y10 Z15.5. The flared foot joins along 12 or 8 shared edges and narrows to the shaft by Z17.8."
+    },
+    {
+      "id": "J12",
+      "pair": "P8 to P2",
+      "intent": "Follow the sloping underside",
+      "status": "PASS",
+      "note": "The 12 or 8 edge upper loop rises from Z50.009 to 59.127. A vertical ray through the post has continuous solid from Z9.6 to 82.362."
+    },
+    {
+      "id": "J13",
+      "pair": "P9 to P0 and P1",
+      "intent": "Seat the die and discharge chips",
+      "status": "PASS",
+      "note": "At X40 Y-11 the outer ring at Z15.5 and inner exit at Z9.6 each share 15 or 10 edges with the deck or chamber. The outlet opens above a 7.95 mm deep void."
+    },
+    {
+      "id": "J14",
+      "pair": "P10 to P2",
+      "intent": "Anchor the cutter housing",
+      "status": "PASS",
+      "note": "The 7.31 mm radius barrel meets the oblique arm on 15 or 10 shared edges at Z31.676 to 43.450 or Z31.933 to 43.193."
+    },
+    {
+      "id": "J15",
+      "pair": "P10 over P9",
+      "intent": "Preserve an open paper path and align cutter and die",
+      "status": "PASS",
+      "note": "Axis X40 Y-11 on both levels. The 1.56 mm dished tip sits over a genuine through bore. The cutting edge clears the die mouth by 4.30 mm vertically."
+    },
+    {
+      "id": "J16",
+      "pair": "C0 to ground and C1-C14",
+      "intent": "Represent the static envelope without lifting the asset",
+      "status": "PASS",
+      "note": "The grounded box supports the full connected proxy assembly. No box passes below Z0. The full display centroid is 36.750 mm inside the base rectangle."
+    }
+  ],
+  "findings": [],
+  "summary": "Both cutters, open dies and the shared catch tray are legible from the low front, section and isolated underside views. A 4.30 mm paper slot remains open through to the posts. Both channels connect directly into the tray in the exports. No blocking defect found for a static open punch.",
+  "structural_review": {
+    "fastening": "The rounded lever wraps over two posts. Side fastener heads, cutter housings, posts and dies all join the surrounding surfaces along complete edge loops on both levels. The underside seam follows the tray perimeter. The exported shell depicts a fixed open position with no separately articulated hinge or sliding parts.",
+    "load_path": "The red bridge connects both arms to two 16.46 by 11.26 mm post shafts. Each broadens to 18.8 by 13.6 at the deck. The metal housings face the dies on 80 mm centers. A 5.9 mm deck carries these regions to the tray perimeter and broad underside.",
+    "stability": "Contact triangles at Z0 cover 9557.913 and 9552.947 mm2. Signed-volume centers (0,1.2502,37.8242) and (0,1.2572,37.6620) project inside the footprint by 35.130 and 35.123 mm. The proxy base sits at the same height.",
+    "material_grain_direction": "The red surface wraps the lever. Dark matte tray, satin posts, brighter turned die and fastener faces stay distinct in grayscale. Circumferential machining on the heads, recess shading at the cutting edges and a fine perimeter groove hold up in oblique, isolated and repeated views. The strongest darkening is inside the chip chamber."
+  },
+  "measurements": {
+    "sha256": {
+      "two-hole-punch.glb": "805ad55bf8f3e46b255c65190726b0d4b7e52d96c00d83cafc1ed26adce9cb91",
+      "two-hole-punch.fbx": "581a7df511e37ab1ffac27f34257d69696c7bd76bd99c0a44bdb251d38afed6f",
+      "two-hole-punch_lod1.fbx": "97257bdf392c2226dca1225bfd942a3230c9016ee2ddbc53680b3f196f8a1f02",
+      "two-hole-punch_collider.fbx": "d97d414adc63fb50f9433aadeb90b22967353800b00fc7bdd1c16b4da9717c8d"
+    },
+    "method": "Six raw views and supplemental magnified projections, sections and bilinear map samples from the exports. Dimensions in mm, Y-up source metres converted by (X,-Z,Y) x 1000. Component indices are zero-based in FBX connectivity order. Triangle indices use polygon order and fan diagonals unless specified. Static mesh and texture assessment only.",
+    "geometry": "135 x 76 x 86 mm. GLB positions and triangulation agree with full FBX, maximum UV and normal differences 2.981e-8 and 5.976e-5 or less. Full and reduced have 987 and 577 control points, 1978 and 1158 triangles. Each is a single positive-volume closed shell. All 2173 and 1295 polygon edges are paired in opposing directions. Minimum normal dots 0.6951 and 0.7242. No strict crossings or coincident surface areas. P0 to P10 index connected face regions sharing the same metallic value in FBX triangle order.",
+    "feed": "No triangle enters the band Z18.661 to 22.959 in front of Y4.369. At both axes a ray from Y=-40 first meets the upright at Y4.37. The cutter tips reach Z22.96 over lips at Z18.66. The cutting rim radius is 2.96 and the shank radius is 3.32. The die bore tapers from radius 4.55 to 3.91. Near the outlet at Z9.601, minimum measured free radii are 3.825 and 3.719 mm. At each die and each level, 120 vertical probes at radius 3.32 from Z20 to 1.66 hit no intervening face. The axial section crosses the tray bottom at Z0 and Z1.65 then the dished cutter center at Z24.52.",
+    "uv": "Both UV layers on both levels have 21 charts, minimum gap 8.182 texels at 1024, coverage 45.576% and 45.396%. No overlap, collapsed or inverted faces. Maximum anisotropy 14.507 and 14.919 on the unlettered, tapered bore wall. Both tangent bases are consistently oriented, maximum absolute tangent to normal dot under 1.84e-7 in FBX and 0.000115 in GLB.",
+    "maps": "Embedded GLB base, normals and packed ORM agree channel by channel with the 1024 PNGs. Both FBXs reference relative texture paths. Packed metallic and smoothness equal metal and 255 minus roughness. Forty-five bilinear samples per triangle including edges gave constant metal 24 on the handle, 45 on the tray and deck, 156 on posts, 224 on heads, dies and cutters. Red minus green never exceeded 1 on silver areas in either export. The large color jumps follow physical material boundaries. AO varies most sharply at small recesses under magnification, with continuous base color and no gap at the cutter shoulder.",
+    "collider": "Fifteen closed convex boxes. C0 spans Z0 to 15.5 with contact area 10260 mm2. C3/C9 and C5/C11 seat directly on C0. C5/C11 overlap C8/C14 by 3.5 vertically. C6-8 and C12-14 overlap along each arm and meet the C1/C2 crossbar assembly. C4/C10 overlap the forward arms by 7 vertically. The boxes fill the fine bores and chamber but preserve the open feed slot, Z18.5 to 24 at the dies."
+  },
+  "verdict": "PASS",
+  "severity_counts": {
+    "S0": 0,
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+  }
+}

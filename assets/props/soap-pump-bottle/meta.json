@@ -1,0 +1,58 @@
+{
+  "id": "soap-pump-bottle",
+  "name_ja": "しのぎのソープディスペンサー",
+  "name_en": "Fluted Ceramic Soap Dispenser",
+  "category": "wellness",
+  "budget_tier": "small",
+  "tags": [
+    "ソープディスペンサー",
+    "ハンドソープ",
+    "せっけん",
+    "洗面台",
+    "手洗い",
+    "浴室",
+    "ポンプ",
+    "陶器",
+    "しのぎ",
+    "liquid soap",
+    "pump",
+    "ceramic",
+    "bathroom",
+    "sink",
+    "vanity"
+  ],
+  "description_ja": "丸みのある白い陶器に縦の溝を刻み、裾に青緑の線を引いたハンドソープ用のボトルです。高さは15.6cmで、銀色のポンプの先が左に伸びています。",
+  "description_en": "A 15.6 cm ceramic hand soap bottle with sixteen vertical flutes, a teal stripe around the foot and a curved chrome spout pointing left. Static model.",
+  "license": "CC0-1.0",
+  "triangles": 1984,
+  "lod1_triangles": 1376,
+  "collider_triangles": 138,
+  "dimensions_m": [
+    0.09895,
+    0.086,
+    0.156
+  ],
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "has_glass": false,
+  "has_emission": false,
+  "formats": [
+    "fbx",
+    "glb",
+    "collider",
+    "lod1",
+    "unitypackage"
+  ],
+  "pbr_maps": [
+    "albedo",
+    "ao",
+    "metallic",
+    "metallic_smoothness",
+    "normal",
+    "roughness"
+  ],
+  "script_path": "scripts/props/wellness/soap-pump-bottle.py",
+  "hard_gate_pass": true,
+  "unity_verified": true,
+  "unity_version": "2022.3.22f1"
+}

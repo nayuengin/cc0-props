@@ -1,0 +1,323 @@
+{
+  "prop_id": "zodiac-sheep-figurine",
+  "round": 2,
+  "reviewed_at": "2026-12-26T05:27:55.401283+00:00",
+  "verdict": "PASS",
+  "severity_counts": {
+    "S0": 0,
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+  },
+  "findings": [],
+  "blind_identification": "A small white ram figurine with painted eyes and muzzle, large gold spiral horns, and a square red lacquered display stand.",
+  "summary": "The ram and lacquer stand remain legible on reimport. Both full exports have 1,928 triangles and the reduced FBX has 1,208. I found eight closed solids in each, no reversed faces, no self-crossing shell, and no zero-area or overlapping triangles in either UV set on the tested triangulations. The only shell crossings occur at the two attached curls, the four hoof seats and the four stand foot seats. The 138 by 156 mm base stays fixed as overall height changes from 150.14 to 148.67 mm.",
+  "structural_review": {
+    "fastening": "The head, ankles and body make a single molded form. Each curl has a buried root and a second broad contact on the cheek. No tip breaks through the face. The four flat hooves sit 0.18 mm into the platform. Four feet have a concealed 1 mm return inside the 16 mm platform.",
+    "load_path": "The curls bear on the head and cheeks. Body weight passes through four integral legs into the tabletop of the stand, then into four spread feet. Each pad lies entirely within its receiving surface.",
+    "stability": "The uniform-density projection is at least 33.42 mm inside the hoof support hull and 58.49 mm inside the floor support hull across the two levels. The bottom faces of the four visible feet cover 1,426 square mm at z=0. The corresponding four collider soles are level there.",
+    "material_grain_direction": "Cream glaze, painted facial features, gold spirals and red lacquer have distinct surface response without directional wood grain. The gold has high metallic response where the cream and lacquer are dielectric. All six 1024-square map files agree with their decoded GLB channels, including the inverted roughness in smoothness alpha."
+  },
+  "parts_checked": [
+    {
+      "id": "P001",
+      "name": "Integral body and head",
+      "status": "PASS"
+    },
+    {
+      "id": "P002",
+      "name": "Painted eyes and muzzle",
+      "status": "PASS"
+    },
+    {
+      "id": "P003",
+      "name": "Negative X gold spiral",
+      "status": "PASS"
+    },
+    {
+      "id": "P004",
+      "name": "Positive X gold spiral",
+      "status": "PASS"
+    },
+    {
+      "id": "P005",
+      "name": "Beveled lacquer platform",
+      "status": "PASS"
+    },
+    {
+      "id": "P006",
+      "name": "Leg at (-27, -23) mm",
+      "status": "PASS"
+    },
+    {
+      "id": "P007",
+      "name": "Leg at (27, -23) mm",
+      "status": "PASS"
+    },
+    {
+      "id": "P008",
+      "name": "Leg at (-27, 36) mm",
+      "status": "PASS"
+    },
+    {
+      "id": "P009",
+      "name": "Leg at (27, 36) mm",
+      "status": "PASS"
+    },
+    {
+      "id": "P010",
+      "name": "Stand foot at (-49, -59) mm",
+      "status": "PASS"
+    },
+    {
+      "id": "P011",
+      "name": "Stand foot at (49, -59) mm",
+      "status": "PASS"
+    },
+    {
+      "id": "P012",
+      "name": "Stand foot at (-49, 59) mm",
+      "status": "PASS"
+    },
+    {
+      "id": "P013",
+      "name": "Stand foot at (49, 59) mm",
+      "status": "PASS"
+    },
+    {
+      "id": "P014",
+      "name": "Six convex collision solids",
+      "status": "PASS"
+    }
+  ],
+  "joints_checked": [
+    {
+      "id": "J001",
+      "pair": "negative X spiral root / temple",
+      "intent": "Anchor the curl",
+      "status": "PASS",
+      "note": "At x=-25 mm the shared section measures 83.67 square mm at full resolution and 53.41 at reduced resolution. The root is concealed."
+    },
+    {
+      "id": "J002",
+      "pair": "negative X spiral return / cheek",
+      "intent": "Seat the outer bend",
+      "status": "PASS",
+      "note": "At x=-44 mm the shared area is 327.02 and 260.19 square mm, respectively. It drops to zero at x=-53 mm. The free curl retains an open center."
+    },
+    {
+      "id": "J003",
+      "pair": "negative X spiral tip / adjacent turn",
+      "intent": "Keep a readable spiral",
+      "status": "PASS",
+      "note": "Oblique and head-on inspection and a triangle crossing test show an intact exposed tip without self-intersection at either level."
+    },
+    {
+      "id": "J004",
+      "pair": "positive X spiral root / temple",
+      "intent": "Anchor the curl",
+      "status": "PASS",
+      "note": "At x=25 mm the shared section measures 85.61 square mm at full resolution and 56.98 at reduced resolution. The root is concealed."
+    },
+    {
+      "id": "J005",
+      "pair": "positive X spiral return / cheek",
+      "intent": "Seat the outer bend",
+      "status": "PASS",
+      "note": "At x=44 mm the shared area is 331.64 and 268.75 square mm, respectively. It drops to zero at x=53 mm. The free curl retains an open center."
+    },
+    {
+      "id": "J006",
+      "pair": "positive X spiral tip / adjacent turn",
+      "intent": "Keep a readable spiral",
+      "status": "PASS",
+      "note": "Oblique and head-on inspection and a triangle crossing test show an intact exposed tip without self-intersection at either level."
+    },
+    {
+      "id": "J007",
+      "pair": "Leg at (-27, -23) mm / trunk",
+      "intent": "Integral support",
+      "status": "PASS",
+      "note": "The ankle continues into the body in one closed shell. Its section at z=29 mm is 427.87 square mm, reduced to 369.16."
+    },
+    {
+      "id": "J008",
+      "pair": "Leg at (-27, -23) mm / platform",
+      "intent": "Plant the hoof",
+      "status": "PASS",
+      "note": "The 259.68 square mm pad starts at z=24.82 mm. Through the upper surface at z=25 mm the section is 271.79 square mm, reduced to 264. No lifted side."
+    },
+    {
+      "id": "J009",
+      "pair": "Leg at (27, -23) mm / trunk",
+      "intent": "Integral support",
+      "status": "PASS",
+      "note": "The ankle continues into the body in one closed shell. Its section at z=29 mm is 427.87 square mm, reduced to 369.16."
+    },
+    {
+      "id": "J010",
+      "pair": "Leg at (27, -23) mm / platform",
+      "intent": "Plant the hoof",
+      "status": "PASS",
+      "note": "The 259.68 square mm pad starts at z=24.82 mm. Through the upper surface at z=25 mm the section is 271.79 square mm, reduced to 264. No lifted side."
+    },
+    {
+      "id": "J011",
+      "pair": "Leg at (-27, 36) mm / trunk",
+      "intent": "Integral support",
+      "status": "PASS",
+      "note": "The ankle continues into the body in one closed shell. Its section at z=29 mm is 434.3 square mm, reduced to 381.05."
+    },
+    {
+      "id": "J012",
+      "pair": "Leg at (-27, 36) mm / platform",
+      "intent": "Plant the hoof",
+      "status": "PASS",
+      "note": "The 259.68 square mm pad starts at z=24.82 mm. Through the upper surface at z=25 mm the section is 271.79 square mm, reduced to 264.43. No lifted side."
+    },
+    {
+      "id": "J013",
+      "pair": "Leg at (27, 36) mm / trunk",
+      "intent": "Integral support",
+      "status": "PASS",
+      "note": "The ankle continues into the body in one closed shell. Its section at z=29 mm is 434.3 square mm, reduced to 381.05."
+    },
+    {
+      "id": "J014",
+      "pair": "Leg at (27, 36) mm / platform",
+      "intent": "Plant the hoof",
+      "status": "PASS",
+      "note": "The 259.68 square mm pad starts at z=24.82 mm. Through the upper surface at z=25 mm the section is 271.79 square mm, reduced to 264.43. No lifted side."
+    },
+    {
+      "id": "J015",
+      "pair": "Belly / platform",
+      "intent": "Leave the underside raised",
+      "status": "PASS",
+      "note": "The center ray reaches the belly at z=35.427 mm, leaving 10.427 mm of clear space over the top in both meshes."
+    },
+    {
+      "id": "J016",
+      "pair": "Stand foot at (-49, -59) mm / stand",
+      "intent": "Fit the top of the foot",
+      "status": "PASS",
+      "note": "All 466 square mm of the top seat are inside the platform footprint. The top is at z=10 mm and the lower face of the platform at z=9 mm."
+    },
+    {
+      "id": "J017",
+      "pair": "Stand foot at (-49, -59) mm / ground",
+      "intent": "Level support",
+      "status": "PASS",
+      "note": "The 356.50 square mm beveled sole lies at z=0 at both resolutions."
+    },
+    {
+      "id": "J018",
+      "pair": "Stand foot at (-49, -59) mm / matching collider",
+      "intent": "Match the floor position",
+      "status": "PASS",
+      "note": "A 22 by 22 mm square proxy surrounds the full sole at the same elevation and reaches the underside of the platform at z=9 mm."
+    },
+    {
+      "id": "J019",
+      "pair": "Stand foot at (49, -59) mm / stand",
+      "intent": "Fit the top of the foot",
+      "status": "PASS",
+      "note": "All 466 square mm of the top seat are inside the platform footprint. The top is at z=10 mm and the lower face of the platform at z=9 mm."
+    },
+    {
+      "id": "J020",
+      "pair": "Stand foot at (49, -59) mm / ground",
+      "intent": "Level support",
+      "status": "PASS",
+      "note": "The 356.50 square mm beveled sole lies at z=0 at both resolutions."
+    },
+    {
+      "id": "J021",
+      "pair": "Stand foot at (49, -59) mm / matching collider",
+      "intent": "Match the floor position",
+      "status": "PASS",
+      "note": "A 22 by 22 mm square proxy surrounds the full sole at the same elevation and reaches the underside of the platform at z=9 mm."
+    },
+    {
+      "id": "J022",
+      "pair": "Stand foot at (-49, 59) mm / stand",
+      "intent": "Fit the top of the foot",
+      "status": "PASS",
+      "note": "All 466 square mm of the top seat are inside the platform footprint. The top is at z=10 mm and the lower face of the platform at z=9 mm."
+    },
+    {
+      "id": "J023",
+      "pair": "Stand foot at (-49, 59) mm / ground",
+      "intent": "Level support",
+      "status": "PASS",
+      "note": "The 356.50 square mm beveled sole lies at z=0 at both resolutions."
+    },
+    {
+      "id": "J024",
+      "pair": "Stand foot at (-49, 59) mm / matching collider",
+      "intent": "Match the floor position",
+      "status": "PASS",
+      "note": "A 22 by 22 mm square proxy surrounds the full sole at the same elevation and reaches the underside of the platform at z=9 mm."
+    },
+    {
+      "id": "J025",
+      "pair": "Stand foot at (49, 59) mm / stand",
+      "intent": "Fit the top of the foot",
+      "status": "PASS",
+      "note": "All 466 square mm of the top seat are inside the platform footprint. The top is at z=10 mm and the lower face of the platform at z=9 mm."
+    },
+    {
+      "id": "J026",
+      "pair": "Stand foot at (49, 59) mm / ground",
+      "intent": "Level support",
+      "status": "PASS",
+      "note": "The 356.50 square mm beveled sole lies at z=0 at both resolutions."
+    },
+    {
+      "id": "J027",
+      "pair": "Stand foot at (49, 59) mm / matching collider",
+      "intent": "Match the floor position",
+      "status": "PASS",
+      "note": "A 22 by 22 mm square proxy surrounds the full sole at the same elevation and reaches the underside of the platform at z=9 mm."
+    },
+    {
+      "id": "J028",
+      "pair": "Animal hull / platform hull",
+      "intent": "Keep the support chain closed",
+      "status": "PASS",
+      "note": "The plate runs from z=9 to 25 mm. The animal hull begins at 25 and covers the projected area of all four hoof pads. This simple envelope bridges the shallow belly recess and omits the outermost curl ridges."
+    }
+  ],
+  "evidence_inspected": [
+    "01_hero_blind.png",
+    "02_multiview_sheet.png",
+    "03_clay_wire_sheet.png",
+    "04_closeup_joints.png",
+    "05_cross_section.png",
+    "06_export_reimport_compare.png",
+    "reimport_metrics.json",
+    "metrics.json",
+    "zodiac-sheep-figurine.glb",
+    "zodiac-sheep-figurine.fbx",
+    "zodiac-sheep-figurine_lod1.fbx",
+    "zodiac-sheep-figurine_collider.fbx",
+    "textures/albedo.png",
+    "textures/normal.png",
+    "textures/ao.png",
+    "textures/roughness.png",
+    "textures/metallic.png",
+    "textures/metallic_smoothness.png",
+    "previews/hero.webp",
+    "previews/closeup.webp",
+    "previews/front.webp",
+    "previews/back.webp",
+    "previews/side.webp",
+    "previews/top.webp"
+  ],
+  "artifact_sha256": {
+    "zodiac-sheep-figurine.fbx": "6796926c7d6aa4500f72468072cc680bfdbc8b50b4eaf90dcfd2ec09d7dbfb59",
+    "zodiac-sheep-figurine.glb": "d33be488ef8aa4c6ad15333432f329cd4936d5a2b310423a99ba104b96ba2ad2",
+    "zodiac-sheep-figurine_collider.fbx": "5f5a2f0016b7cce1a1c5bccae6a90e1c34eea8e6e95a185a1227ff730fddd918",
+    "zodiac-sheep-figurine_lod1.fbx": "baa726fe6438d8e221e36651fd229e849891e9cfa2c704f0f3a9d41ef3c11336"
+  }
+}

@@ -522,6 +522,7 @@ def main() -> int:
             closeup_targets=meta.get("closeup_targets"),
             cross_sections=meta.get("cross_sections"),
             backdrop=meta.get("studio_backdrop"),
+            reflection_card=meta.get("reflection_card", False),
         )
 
         # 9. Fresh-process re-import verification (FBX, LOD1, GLB)

@@ -1,0 +1,59 @@
+{
+  "id": "fiddle-leaf-planter",
+  "name_ja": "縦溝セラミック鉢のカシワバゴムノキ",
+  "name_en": "Fiddle-Leaf Fig in Fluted Planter",
+  "category": "plants",
+  "budget_tier": "medium",
+  "tags": [
+    "観葉植物",
+    "カシワバゴムノキ",
+    "フィカス",
+    "植木鉢",
+    "鉢スタンド",
+    "陶器",
+    "オーク材",
+    "インテリア",
+    "fiddle-leaf fig",
+    "ficus lyrata",
+    "houseplant",
+    "planter",
+    "plant stand",
+    "ceramic",
+    "oak",
+    "interior"
+  ],
+  "description_ja": "縦溝を刻んだマットなクリーム色の陶器鉢に植えた、カシワバゴムノキです。鉢を支えるオーク材のスタンドは、相欠きで十字に組んだ貫が4本の脚を貫通ほぞで抜ける構造です。枝分かれした幹の節から短い葉柄が伸び、バイオリン形の艶やかな葉が14枚、ゆるやかに反りながら広がります。",
+  "description_en": "A fiddle-leaf fig potted in a tall matte-cream ceramic planter with vertical flutes. The oak stand crosses two half-lapped rails whose tenons run right through four tapered legs. Fourteen glossy, violin-shaped leaves arch from short petioles at the nodes of a branching trunk.",
+  "license": "CC0-1.0",
+  "triangles": 4930,
+  "lod1_triangles": 3574,
+  "collider_triangles": 206,
+  "dimensions_m": [
+    0.51907,
+    0.49588,
+    1.07569
+  ],
+  "texture_resolution": 2048,
+  "has_lod1": true,
+  "has_glass": false,
+  "has_emission": false,
+  "formats": [
+    "fbx",
+    "glb",
+    "collider",
+    "lod1",
+    "unitypackage"
+  ],
+  "pbr_maps": [
+    "albedo",
+    "ao",
+    "metallic",
+    "metallic_smoothness",
+    "normal",
+    "roughness"
+  ],
+  "script_path": "scripts/props/plants/fiddle-leaf-planter.py",
+  "hard_gate_pass": true,
+  "unity_verified": true,
+  "unity_version": "2022.3.22f1"
+}

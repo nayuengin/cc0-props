@@ -1,0 +1,225 @@
+{
+  "prop_id": "clam-shell-game",
+  "round": 5,
+  "blind_identification": "A pair of painted clam shells for a matching game. The raised pointed hinge and shoulders distinguish them from small dishes. Each shell has a gold border and a different scene inside.",
+  "evidence_inspected": [
+    "01_hero_blind.png",
+    "02_multiview_sheet.png",
+    "03_clay_wire_sheet.png",
+    "04_closeup_joints.png",
+    "05_cross_section.png",
+    "06_export_reimport_compare.png"
+  ],
+  "summary": "Both pieces have the pointed hinge, sloping shoulders and broad curved edge of painted clam shells. The matching outer tips and floor outlines now stay in place across the full mesh, reduced mesh and collision geometry. Both interior scenes remain distinct in the reduced mesh.",
+  "structural_review": {
+    "fastening": "The two valves are separate game pieces. Each forms one closed solid from the flattened underside around the outer flank and lip to the inner painting. The hinge is part of the shell outline. The decoration follows the shell surface, with no protruding panels or loose trim.",
+    "load_path": "Each raised hinge blends into both shoulders. From there the curved walls carry down to an oval bearing surface. All 28 radial sections per valve at each detail level show positive wall separation. The centre is 2.388 mm thick, and the clear distance between the two shells is 5.011 mm.",
+    "stability": "All floor triangles lie at Y = 0 and no vertex falls below the plane. Each visible and collision footprint covers 121.74856 square millimetres. Assuming uniform density, the projected centres of mass lie 4.605 mm inside the two full FBX outlines, 4.575 and 4.629 mm inside the GLB outlines and 4.760 mm inside the two reduced outlines.",
+    "material_grain_direction": "The pale exterior has curved growth marks and finer lines that spread away from the hinge. On the inside, the gold border narrows and rises toward the hinge. The metallic channel has a median of zero on the outside and peaks at 182 out of 255 on the inner gilding. The pine, bridge, roof and blossoms follow the inner wall without seams crossing them."
+  },
+  "parts_checked": [
+    {
+      "id": "P01",
+      "name": "Left valve and seat",
+      "status": "The curved outer surface broadens into a continuous flat contact area. The bearing perimeter keeps all 28 points at both levels."
+    },
+    {
+      "id": "P02",
+      "name": "Left hinge and shoulders",
+      "status": "Two changes of slope flank the raised beak. The high point is offset from the centre and gives the shell a distinct profile from above and behind."
+    },
+    {
+      "id": "P03",
+      "name": "Left lip and cavity",
+      "status": "The inner wall turns over the edge to meet the outer surface. The gold band and pale border continue around the point. The bowl remains open and the floor remains closed."
+    },
+    {
+      "id": "P04",
+      "name": "Left painted interior",
+      "status": "Pine branches and a red bridge retain their placement against the blue water in both detail levels and the GLB."
+    },
+    {
+      "id": "P05",
+      "name": "Left collision base and fourteen wall sectors",
+      "status": "All fifteen solids are closed. Their combined floor triangles reproduce the visible bearing outline and their outer hinge tip coincides with the shell tip."
+    },
+    {
+      "id": "P06",
+      "name": "Right valve and seat",
+      "status": "The curved outer surface broadens into a continuous flat contact area. The bearing perimeter keeps all 28 points at both levels."
+    },
+    {
+      "id": "P07",
+      "name": "Right hinge and shoulders",
+      "status": "Two changes of slope flank the raised beak. The high point is offset from the centre and gives the shell a distinct profile from above and behind."
+    },
+    {
+      "id": "P08",
+      "name": "Right lip and cavity",
+      "status": "The inner wall turns over the edge to meet the outer surface. The gold band and pale border continue around the point. The bowl remains open and the floor remains closed."
+    },
+    {
+      "id": "P09",
+      "name": "Right painted interior",
+      "status": "The dark roof, red bays, blossom tree and blue water are visible in both detail levels and the GLB."
+    },
+    {
+      "id": "P10",
+      "name": "Right collision base and fourteen wall sectors",
+      "status": "All fifteen solids are closed. Their combined floor triangles reproduce the visible bearing outline and their outer hinge tip coincides with the shell tip."
+    }
+  ],
+  "joints_checked": [
+    {
+      "id": "J01",
+      "pair": "Left hinge to shoulders",
+      "intent": "One continuous ridge",
+      "note": "The outer tip rises 2.586 mm above the plane extended from the broad lip. At both detail levels the outer ring departs from its overall best fit plane by up to 2.769 mm. Both shoulders flow into the point.",
+      "status": "Continuous"
+    },
+    {
+      "id": "J02",
+      "pair": "Left outer flank to inner wall",
+      "intent": "Continuous edge",
+      "note": "All 28 projected radial profiles have a lip separation of at least 0.466 mm in both meshes. Below the lip the smallest measured separation is 0.546 mm at full detail and 0.533 mm at reduced detail.",
+      "status": "Continuous"
+    },
+    {
+      "id": "J03",
+      "pair": "Left inner wall to bearing surface",
+      "intent": "Thickened floor",
+      "note": "The inner surface closes at 2.388 mm above the centre of the flat seat at both levels. The side wall meets this floor without a gap or crossing.",
+      "status": "Continuous"
+    },
+    {
+      "id": "J04",
+      "pair": "Left painting and gilding to inner wall",
+      "intent": "Surface finish",
+      "note": "The coloured scene and border share the wall geometry. Close projections from the inner and outer sides show no image on the wrong face.",
+      "status": "Mapped"
+    },
+    {
+      "id": "J05",
+      "pair": "Left shell to tabletop",
+      "intent": "Direct support",
+      "note": "Twenty-eight floor triangles form the same oval in both FBX meshes and the GLB. The projected centre of mass falls within this area in all three meshes.",
+      "status": "Seated"
+    },
+    {
+      "id": "J06",
+      "pair": "Left collision base to wall sectors",
+      "intent": "Unbroken collision coverage",
+      "note": "Each of the fourteen sectors shares four vertices with the central solid and six with the following sector, including the return to the first. The base and every sector meet the ground plane.",
+      "status": "Continuous"
+    },
+    {
+      "id": "J07",
+      "pair": "Left collision seat to visible seat",
+      "intent": "Common floor outline",
+      "note": "The union of 26 collision floor triangles matches all 28 visible floor triangles in area and perimeter. Their centroids coincide at X = -35.02289 mm and Z = 2.06543 mm. The maximum outline distance is 0 mm.",
+      "status": "Aligned"
+    },
+    {
+      "id": "J08",
+      "pair": "Left hinge across detail levels and collision mesh",
+      "intent": "Fixed outer tip",
+      "note": "The outer tip stays at (-38.06859, 28.99494, -26.50915) mm in both detail levels, the GLB and the collision solids. The depth offset is zero.",
+      "status": "Aligned"
+    },
+    {
+      "id": "J09",
+      "pair": "Right hinge to shoulders",
+      "intent": "One continuous ridge",
+      "note": "The outer tip rises 2.586 mm above the plane extended from the broad lip. At both detail levels the outer ring departs from its overall best fit plane by up to 2.769 mm. Both shoulders flow into the point.",
+      "status": "Continuous"
+    },
+    {
+      "id": "J10",
+      "pair": "Right outer flank to inner wall",
+      "intent": "Continuous edge",
+      "note": "All 28 projected radial profiles have a lip separation of at least 0.466 mm in both meshes. Below the lip the smallest measured separation is 0.546 mm at full detail and 0.533 mm at reduced detail.",
+      "status": "Continuous"
+    },
+    {
+      "id": "J11",
+      "pair": "Right inner wall to bearing surface",
+      "intent": "Thickened floor",
+      "note": "The inner surface closes at 2.388 mm above the centre of the flat seat at both levels. The side wall meets this floor without a gap or crossing.",
+      "status": "Continuous"
+    },
+    {
+      "id": "J12",
+      "pair": "Right painting and gilding to inner wall",
+      "intent": "Surface finish",
+      "note": "The coloured scene and border share the wall geometry. Close projections from the inner and outer sides show no image on the wrong face.",
+      "status": "Mapped"
+    },
+    {
+      "id": "J13",
+      "pair": "Right shell to tabletop",
+      "intent": "Direct support",
+      "note": "Twenty-eight floor triangles form the same oval in both FBX meshes and the GLB. The projected centre of mass falls within this area in all three meshes.",
+      "status": "Seated"
+    },
+    {
+      "id": "J14",
+      "pair": "Right collision base to wall sectors",
+      "intent": "Unbroken collision coverage",
+      "note": "Each of the fourteen sectors shares four vertices with the central solid and six with the following sector, including the return to the first. The base and every sector meet the ground plane.",
+      "status": "Continuous"
+    },
+    {
+      "id": "J15",
+      "pair": "Right collision seat to visible seat",
+      "intent": "Common floor outline",
+      "note": "The union of 26 collision floor triangles matches all 28 visible floor triangles in area and perimeter. Their centroids coincide at X = +35.02289 mm and Z = 2.06543 mm. The maximum outline distance is 0 mm.",
+      "status": "Aligned"
+    },
+    {
+      "id": "J16",
+      "pair": "Right hinge across detail levels and collision mesh",
+      "intent": "Fixed outer tip",
+      "note": "The outer tip stays at (+38.06859, 28.99494, -26.50915) mm in both detail levels, the GLB and the collision solids. The depth offset is zero.",
+      "status": "Aligned"
+    },
+    {
+      "id": "J17",
+      "pair": "Left and right shells",
+      "intent": "Separate pieces",
+      "note": "The mirrored outlines retain a 5.011 mm gap through the closest approach. No supporting joint is required between the pieces.",
+      "status": "Clear"
+    }
+  ],
+  "export_checks": {
+    "geometry": "The full FBX and GLB each have 1,904 triangles and identical vertex positions. All 620 positions of the 1,232 triangle LOD1 mesh occur in the full mesh. The reduced rim omits the narrow top bevel and lowers the maximum height by 0.419 mm while retaining the entire outer profile. All visible exports have two closed components with positive volume. There are no reversed corner normals, unpaired edges, repeated directed edges or self intersections. The thirty closed collision solids have 980 triangles in total. Their vertices all coincide with full mesh vertices.",
+    "surface": "Both UV channels contain six islands per visible export. The minimum separation is 29 pixels at 1024 resolution. Neither layer has collapsed or overlapping triangles. All retained corners have matching UV coordinates at both levels. Both FBX files reference colour, normal, metallic and roughness textures. The colour, normal, occlusion, roughness and metallic channels embedded in the GLB match the separate images pixel for pixel. The packed metallic and smoothness channels agree with the corresponding sources.",
+    "views": "The neutral view, six inspection images and additional close projections with back faces culled cover the painted interiors, rear hinge ridges, side profiles, undersides and ground contacts. At a fixed camera position the change in detail leaves the footprints and tip locations unchanged. Depth bounds are -26.50915 to +26.50915 mm in all four exports."
+  },
+  "findings": [],
+  "verdict": "PASS",
+  "severity_counts": {
+    "S0": 0,
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+  },
+  "sha256": {
+    "assets/props/clam-shell-game/clam-shell-game.fbx": "8dceaa1baf9e18d1a95d301209fce5cf2c7276967e779ad0780bf02942b67ead",
+    "assets/props/clam-shell-game/clam-shell-game.glb": "d32b13a5e9661d3575b78a06b5575458c04aaac765e04dbe655d0ae13c456ebc",
+    "assets/props/clam-shell-game/clam-shell-game_collider.fbx": "ba49f4155c989a2cb03c3fb3202ac72bcb921691ab46afbe6c38837fada151da",
+    "assets/props/clam-shell-game/clam-shell-game_lod1.fbx": "4750109a9c5689accefa0bbbd9fc0589ab7a0712e90e1434538f4d7e02079803",
+    "assets/props/clam-shell-game/textures/albedo.png": "efd11f0ae48cfccef0ce6a6024ceeeb7644cab84d137fb615669cbf75e0011c9",
+    "assets/props/clam-shell-game/textures/ao.png": "29dabfcebb879e884aa6729160e84c7f072558411db4a7f42c9fa93872505823",
+    "assets/props/clam-shell-game/textures/metallic.png": "18794d41bcd6fb5eff87bec5b74429664f8bea4b60caa61be11dddeedf467459",
+    "assets/props/clam-shell-game/textures/metallic_smoothness.png": "7f8dbc3bd8f00a569d098b1a523a46200501bfb3e7781046de45c0fe1f3db9ae",
+    "assets/props/clam-shell-game/textures/normal.png": "b0fd79c1fff907daa3b0c585ad7d6a2a4825f979a041f98f97223505d87befdd",
+    "assets/props/clam-shell-game/textures/roughness.png": "e077147977c0718bfdcbdf3f77512c233a3cb2757a8ce6446719318a4693c119",
+    "reviews/clam-shell-game/evidence_raw/r5/01_hero_blind.png": "7b7571aadc4c2a517f96254fb43c227ca67442dfe913bd3d979e883d454a9318",
+    "reviews/clam-shell-game/evidence_raw/r5/02_multiview_sheet.png": "1ea4a4e977aa501ad002374acc3839c68d16c33a7674f07f87d869f55f3d4e04",
+    "reviews/clam-shell-game/evidence_raw/r5/03_clay_wire_sheet.png": "540b30b0cf1e5e4ae2135db0042718c9d30aa1954ccdc39945a8001066125040",
+    "reviews/clam-shell-game/evidence_raw/r5/04_closeup_joints.png": "0521cc88f429e0e21ca228aa692cf60720977bdc164a3f13757c998ac5336904",
+    "reviews/clam-shell-game/evidence_raw/r5/05_cross_section.png": "949c6374325c4113521c7ed4a5a7e6c0042d2fa670b7064c40bdfe7c136548e6",
+    "reviews/clam-shell-game/evidence_raw/r5/06_export_reimport_compare.png": "87434ca9d3c16c64cd67f68c53845fbe5fc1740481329dbdb323bc1a94c9750f"
+  },
+  "reviewed_at": "2026-12-26T16:46:35+09:00"
+}

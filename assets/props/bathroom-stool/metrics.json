@@ -1,0 +1,215 @@
+{
+  "prop_id": "bathroom-stool",
+  "budget_tier": "furniture",
+  "budget_range_tris": [
+    600,
+    8000
+  ],
+  "triangles": 4558,
+  "polygons": 2520,
+  "vertices": 2279,
+  "invalid_vertices": 0,
+  "degenerate_faces": 0,
+  "zero_length_edges": 0,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "loose_vertices": 0,
+  "missing_material_faces": 0,
+  "uv_layers_min": 2,
+  "bbox_min_m": [
+    -0.165,
+    -0.097,
+    0.0
+  ],
+  "bbox_max_m": [
+    0.165,
+    0.097,
+    0.184
+  ],
+  "dimensions_m": [
+    0.33,
+    0.194,
+    0.184
+  ],
+  "center_of_mass_m": [
+    0.0,
+    -0.0,
+    0.11744
+  ],
+  "stability_margin_m": 0.09201,
+  "wall_mounted": false,
+  "grounded_ok": true,
+  "centered_ok": true,
+  "stable_ok": true,
+  "within_budget": true,
+  "hard_gate_pass": true,
+  "hard_gate_errors": [],
+  "parts": [
+    {
+      "name": "Hinoki stool",
+      "triangles": 4558,
+      "vertices": 2279,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_bathroom-stool"
+      ],
+      "bbox_min_m": [
+        -0.165,
+        -0.097,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.165,
+        0.097,
+        0.184
+      ]
+    }
+  ],
+  "built_at_utc": "2026-12-26T05:30:45.739968+00:00",
+  "blender_version": "4.5.13 LTS",
+  "texture_resolution": 2048,
+  "has_lod1": true,
+  "lod1_triangles": 2126,
+  "collider_triangles": 112,
+  "collider_mode": "convex",
+  "has_glass": false,
+  "has_emission": false,
+  "files": {
+    "fbx": {
+      "name": "bathroom-stool.fbx",
+      "bytes": 335420,
+      "sha256": "d18fbddee54513a660d864be185f001cb9dcdfdbd8f023f978076d01cda06e8a"
+    },
+    "glb": {
+      "name": "bathroom-stool.glb",
+      "bytes": 4019324,
+      "sha256": "5869a2a45391a7c30d2bafd2ed1cb7fa32a5408b582739d726a5ff4c4d1183fe"
+    },
+    "collider": {
+      "name": "bathroom-stool_collider.fbx",
+      "bytes": 25628,
+      "sha256": "d5ffcb73ca7ebe868ce9dd0688a1b49cf8655e42d39cc4a8a81f4bb1060bd44f"
+    },
+    "lod1": {
+      "name": "bathroom-stool_lod1.fbx",
+      "bytes": 175420,
+      "sha256": "7c1c23ecf0027277e51aa0589867f042b661166df8a583512c47e6f6555b199b"
+    }
+  },
+  "textures": {
+    "albedo": {
+      "name": "albedo.png",
+      "bytes": 1481239
+    },
+    "roughness": {
+      "name": "roughness.png",
+      "bytes": 468414
+    },
+    "metallic": {
+      "name": "metallic.png",
+      "bytes": 4145
+    },
+    "normal": {
+      "name": "normal.png",
+      "bytes": 229527
+    },
+    "ao": {
+      "name": "ao.png",
+      "bytes": 726533
+    },
+    "metallic_smoothness": {
+      "name": "metallic_smoothness.png",
+      "bytes": 618239
+    }
+  },
+  "reimport": {
+    "fbx": {
+      "ok": true,
+      "file": "bathroom-stool.fbx",
+      "file_bytes": 335420,
+      "mesh_objects": 1,
+      "vertices": 2279,
+      "triangles": 4558,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_bathroom-stool"
+      ],
+      "bbox_min_m": [
+        -0.165,
+        -0.097,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.165,
+        0.097,
+        0.184
+      ],
+      "dimensions_m": [
+        0.33,
+        0.194,
+        0.184
+      ]
+    },
+    "lod1": {
+      "ok": true,
+      "file": "bathroom-stool_lod1.fbx",
+      "file_bytes": 175420,
+      "mesh_objects": 1,
+      "vertices": 1063,
+      "triangles": 2126,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_bathroom-stool"
+      ],
+      "bbox_min_m": [
+        -0.165,
+        -0.097,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.165,
+        0.097,
+        0.184
+      ],
+      "dimensions_m": [
+        0.33,
+        0.194,
+        0.184
+      ]
+    },
+    "glb": {
+      "ok": true,
+      "file": "bathroom-stool.glb",
+      "file_bytes": 4019324,
+      "mesh_objects": 1,
+      "vertices": 2941,
+      "triangles": 4558,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_bathroom-stool"
+      ],
+      "bbox_min_m": [
+        -0.165,
+        -0.097,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.165,
+        0.097,
+        0.184
+      ],
+      "dimensions_m": [
+        0.33,
+        0.194,
+        0.184
+      ]
+    }
+  }
+}

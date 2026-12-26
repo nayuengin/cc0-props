@@ -1,0 +1,215 @@
+{
+  "prop_id": "hina-five-musicians",
+  "budget_tier": "small",
+  "budget_range_tris": [
+    150,
+    2000
+  ],
+  "triangles": 1972,
+  "polygons": 1074,
+  "vertices": 996,
+  "invalid_vertices": 0,
+  "degenerate_faces": 0,
+  "zero_length_edges": 0,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "loose_vertices": 0,
+  "missing_material_faces": 0,
+  "uv_layers_min": 2,
+  "bbox_min_m": [
+    -0.185,
+    -0.03625,
+    0.0
+  ],
+  "bbox_max_m": [
+    0.185,
+    0.03625,
+    0.11
+  ],
+  "dimensions_m": [
+    0.37,
+    0.0725,
+    0.11
+  ],
+  "center_of_mass_m": [
+    -0.01008,
+    0.00453,
+    0.03864
+  ],
+  "stability_margin_m": 0.02822,
+  "wall_mounted": false,
+  "grounded_ok": true,
+  "centered_ok": true,
+  "stable_ok": true,
+  "within_budget": true,
+  "hard_gate_pass": true,
+  "hard_gate_errors": [],
+  "parts": [
+    {
+      "name": "Hina dolls",
+      "triangles": 1972,
+      "vertices": 996,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_hina-five-musicians"
+      ],
+      "bbox_min_m": [
+        -0.185,
+        -0.0362,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.185,
+        0.0362,
+        0.11
+      ]
+    }
+  ],
+  "built_at_utc": "2026-12-26T06:32:12.738547+00:00",
+  "blender_version": "4.5.13 LTS",
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "lod1_triangles": 1692,
+  "collider_triangles": 132,
+  "collider_mode": "convex",
+  "has_glass": false,
+  "has_emission": false,
+  "files": {
+    "fbx": {
+      "name": "hina-five-musicians.fbx",
+      "bytes": 170172,
+      "sha256": "914e392d2ab9dcafea58cb384b293c1b5446216e002e56dae60165ecab9f0caf"
+    },
+    "glb": {
+      "name": "hina-five-musicians.glb",
+      "bytes": 2442716,
+      "sha256": "73dce09f4a084ae603abcfea6530d9e8f964ef3e42c047cb570b39440ff70ae7"
+    },
+    "collider": {
+      "name": "hina-five-musicians_collider.fbx",
+      "bytes": 21788,
+      "sha256": "b2382753bd561193ed29c09230c20e919490e91fa9b990fad6208e8482e27a12"
+    },
+    "lod1": {
+      "name": "hina-five-musicians_lod1.fbx",
+      "bytes": 155468,
+      "sha256": "710fdeb55f375469091c5caeb965439eee795311965a327b04b00b43e0587403"
+    }
+  },
+  "textures": {
+    "albedo": {
+      "name": "albedo.png",
+      "bytes": 657842
+    },
+    "roughness": {
+      "name": "roughness.png",
+      "bytes": 334054
+    },
+    "metallic": {
+      "name": "metallic.png",
+      "bytes": 146157
+    },
+    "normal": {
+      "name": "normal.png",
+      "bytes": 597493
+    },
+    "ao": {
+      "name": "ao.png",
+      "bytes": 262284
+    },
+    "metallic_smoothness": {
+      "name": "metallic_smoothness.png",
+      "bytes": 758561
+    }
+  },
+  "reimport": {
+    "fbx": {
+      "ok": true,
+      "file": "hina-five-musicians.fbx",
+      "file_bytes": 170172,
+      "mesh_objects": 1,
+      "vertices": 996,
+      "triangles": 1972,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_hina-five-musicians"
+      ],
+      "bbox_min_m": [
+        -0.185,
+        -0.03625,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.185,
+        0.03625,
+        0.11
+      ],
+      "dimensions_m": [
+        0.37,
+        0.0725,
+        0.11
+      ]
+    },
+    "lod1": {
+      "ok": true,
+      "file": "hina-five-musicians_lod1.fbx",
+      "file_bytes": 155468,
+      "mesh_objects": 1,
+      "vertices": 856,
+      "triangles": 1692,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_hina-five-musicians"
+      ],
+      "bbox_min_m": [
+        -0.185,
+        -0.03625,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.185,
+        0.03625,
+        0.11
+      ],
+      "dimensions_m": [
+        0.37,
+        0.0725,
+        0.11
+      ]
+    },
+    "glb": {
+      "ok": true,
+      "file": "hina-five-musicians.glb",
+      "file_bytes": 2442716,
+      "mesh_objects": 1,
+      "vertices": 1713,
+      "triangles": 1972,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_hina-five-musicians"
+      ],
+      "bbox_min_m": [
+        -0.185,
+        -0.03625,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.185,
+        0.03625,
+        0.11
+      ],
+      "dimensions_m": [
+        0.37,
+        0.0725,
+        0.11
+      ]
+    }
+  }
+}

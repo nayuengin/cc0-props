@@ -1,0 +1,215 @@
+{
+  "prop_id": "new-year-kite",
+  "budget_tier": "small",
+  "budget_range_tris": [
+    150,
+    2000
+  ],
+  "triangles": 1936,
+  "polygons": 1096,
+  "vertices": 1004,
+  "invalid_vertices": 0,
+  "degenerate_faces": 0,
+  "zero_length_edges": 0,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "loose_vertices": 0,
+  "missing_material_faces": 0,
+  "uv_layers_min": 2,
+  "bbox_min_m": [
+    -0.205,
+    -0.01028,
+    0.0
+  ],
+  "bbox_max_m": [
+    0.205,
+    0.01028,
+    0.535
+  ],
+  "dimensions_m": [
+    0.41,
+    0.02056,
+    0.535
+  ],
+  "center_of_mass_m": [
+    -0.0,
+    -0.00608,
+    0.2672
+  ],
+  "stability_margin_m": 0.00129,
+  "wall_mounted": false,
+  "grounded_ok": true,
+  "centered_ok": true,
+  "stable_ok": true,
+  "within_budget": true,
+  "hard_gate_pass": true,
+  "hard_gate_errors": [],
+  "parts": [
+    {
+      "name": "Fuji kite",
+      "triangles": 1936,
+      "vertices": 1004,
+      "uv_layers": 2,
+      "smooth_ratio": 0.6515,
+      "materials": [
+        "M_new-year-kite"
+      ],
+      "bbox_min_m": [
+        -0.205,
+        -0.0103,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.205,
+        0.0103,
+        0.535
+      ]
+    }
+  ],
+  "built_at_utc": "2026-12-26T04:04:40.704787+00:00",
+  "blender_version": "4.5.13 LTS",
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "lod1_triangles": 1168,
+  "collider_triangles": 96,
+  "collider_mode": "compound",
+  "has_glass": false,
+  "has_emission": false,
+  "files": {
+    "fbx": {
+      "name": "new-year-kite.fbx",
+      "bytes": 155820,
+      "sha256": "affa195581ba7fc3177741ca97e824150f3ccf07dd2aad1c71c86aee2b36d407"
+    },
+    "glb": {
+      "name": "new-year-kite.glb",
+      "bytes": 3184536,
+      "sha256": "4acff882f8416a761eff8f8626827c20a2bba93ec6e9e342818b560e85bec9e2"
+    },
+    "collider": {
+      "name": "new-year-kite_collider.fbx",
+      "bytes": 24380,
+      "sha256": "57751f20fd334b29b26d455b3cbcec1ea94fa797bc73656f319316f1ba5a90f2"
+    },
+    "lod1": {
+      "name": "new-year-kite_lod1.fbx",
+      "bytes": 98476,
+      "sha256": "4234c5f8ba60ba5a3c485419dce494c93f3213bccd2ddb32ea2e6bf2d44a2344"
+    }
+  },
+  "textures": {
+    "albedo": {
+      "name": "albedo.png",
+      "bytes": 975502
+    },
+    "roughness": {
+      "name": "roughness.png",
+      "bytes": 468716
+    },
+    "metallic": {
+      "name": "metallic.png",
+      "bytes": 1097
+    },
+    "normal": {
+      "name": "normal.png",
+      "bytes": 839929
+    },
+    "ao": {
+      "name": "ao.png",
+      "bytes": 254689
+    },
+    "metallic_smoothness": {
+      "name": "metallic_smoothness.png",
+      "bytes": 645437
+    }
+  },
+  "reimport": {
+    "fbx": {
+      "ok": true,
+      "file": "new-year-kite.fbx",
+      "file_bytes": 155820,
+      "mesh_objects": 1,
+      "vertices": 1004,
+      "triangles": 1936,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_new-year-kite"
+      ],
+      "bbox_min_m": [
+        -0.205,
+        -0.01028,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.205,
+        0.01028,
+        0.535
+      ],
+      "dimensions_m": [
+        0.41,
+        0.02056,
+        0.535
+      ]
+    },
+    "lod1": {
+      "ok": true,
+      "file": "new-year-kite_lod1.fbx",
+      "file_bytes": 98476,
+      "mesh_objects": 1,
+      "vertices": 620,
+      "triangles": 1168,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_new-year-kite"
+      ],
+      "bbox_min_m": [
+        -0.205,
+        -0.01028,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.205,
+        0.01028,
+        0.535
+      ],
+      "dimensions_m": [
+        0.41,
+        0.02056,
+        0.535
+      ]
+    },
+    "glb": {
+      "ok": true,
+      "file": "new-year-kite.glb",
+      "file_bytes": 3184536,
+      "mesh_objects": 1,
+      "vertices": 3025,
+      "triangles": 1936,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_new-year-kite"
+      ],
+      "bbox_min_m": [
+        -0.205,
+        -0.01028,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.205,
+        0.01028,
+        0.535
+      ],
+      "dimensions_m": [
+        0.41,
+        0.02056,
+        0.535
+      ]
+    }
+  }
+}

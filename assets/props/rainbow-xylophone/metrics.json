@@ -1,0 +1,215 @@
+{
+  "prop_id": "rainbow-xylophone",
+  "budget_tier": "small",
+  "budget_range_tris": [
+    150,
+    2000
+  ],
+  "triangles": 1988,
+  "polygons": 1438,
+  "vertices": 1024,
+  "invalid_vertices": 0,
+  "degenerate_faces": 0,
+  "zero_length_edges": 0,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "loose_vertices": 0,
+  "missing_material_faces": 0,
+  "uv_layers_min": 2,
+  "bbox_min_m": [
+    -0.1325,
+    -0.095,
+    0.0
+  ],
+  "bbox_max_m": [
+    0.1325,
+    0.095,
+    0.10021
+  ],
+  "dimensions_m": [
+    0.265,
+    0.19,
+    0.10021
+  ],
+  "center_of_mass_m": [
+    -0.00323,
+    0.0039,
+    0.05946
+  ],
+  "stability_margin_m": 0.0786,
+  "wall_mounted": false,
+  "grounded_ok": true,
+  "centered_ok": true,
+  "stable_ok": true,
+  "within_budget": true,
+  "hard_gate_pass": true,
+  "hard_gate_errors": [],
+  "parts": [
+    {
+      "name": "Sloped xylophone",
+      "triangles": 1988,
+      "vertices": 1024,
+      "uv_layers": 2,
+      "smooth_ratio": 0.3046,
+      "materials": [
+        "M_rainbow-xylophone"
+      ],
+      "bbox_min_m": [
+        -0.1325,
+        -0.095,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.1325,
+        0.095,
+        0.1002
+      ]
+    }
+  ],
+  "built_at_utc": "2026-12-26T05:28:09.789759+00:00",
+  "blender_version": "4.5.13 LTS",
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "lod1_triangles": 1680,
+  "collider_triangles": 208,
+  "collider_mode": "convex",
+  "has_glass": false,
+  "has_emission": false,
+  "files": {
+    "fbx": {
+      "name": "rainbow-xylophone.fbx",
+      "bytes": 168588,
+      "sha256": "80cacf1828dea05f38118439565580431a25ffdb3a0cb7e566ac458c238c975b"
+    },
+    "glb": {
+      "name": "rainbow-xylophone.glb",
+      "bytes": 2379824,
+      "sha256": "41821269e30c8002273c5aef865d50937e0134a9a3bba9af2cab2ba89263646f"
+    },
+    "collider": {
+      "name": "rainbow-xylophone_collider.fbx",
+      "bytes": 40124,
+      "sha256": "6192a55c2e54efdad29e0efb24a142081bab3e32c6b3f2e96a271e1ef1fdc91a"
+    },
+    "lod1": {
+      "name": "rainbow-xylophone_lod1.fbx",
+      "bytes": 68140,
+      "sha256": "40e98dac4f44b85c32ffcec73adec1b54065602c3b62036b9030fb02c097af3e"
+    }
+  },
+  "textures": {
+    "albedo": {
+      "name": "albedo.png",
+      "bytes": 697248
+    },
+    "roughness": {
+      "name": "roughness.png",
+      "bytes": 297873
+    },
+    "metallic": {
+      "name": "metallic.png",
+      "bytes": 3753
+    },
+    "normal": {
+      "name": "normal.png",
+      "bytes": 669675
+    },
+    "ao": {
+      "name": "ao.png",
+      "bytes": 221124
+    },
+    "metallic_smoothness": {
+      "name": "metallic_smoothness.png",
+      "bytes": 419196
+    }
+  },
+  "reimport": {
+    "fbx": {
+      "ok": true,
+      "file": "rainbow-xylophone.fbx",
+      "file_bytes": 168588,
+      "mesh_objects": 1,
+      "vertices": 1024,
+      "triangles": 1988,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_rainbow-xylophone"
+      ],
+      "bbox_min_m": [
+        -0.1325,
+        -0.095,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.1325,
+        0.095,
+        0.10021
+      ],
+      "dimensions_m": [
+        0.265,
+        0.19,
+        0.10021
+      ]
+    },
+    "lod1": {
+      "ok": true,
+      "file": "rainbow-xylophone_lod1.fbx",
+      "file_bytes": 68140,
+      "mesh_objects": 1,
+      "vertices": 870,
+      "triangles": 1680,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_rainbow-xylophone"
+      ],
+      "bbox_min_m": [
+        -0.1325,
+        -0.095,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.1325,
+        0.095,
+        0.10021
+      ],
+      "dimensions_m": [
+        0.265,
+        0.19,
+        0.10021
+      ]
+    },
+    "glb": {
+      "ok": true,
+      "file": "rainbow-xylophone.glb",
+      "file_bytes": 2379824,
+      "mesh_objects": 1,
+      "vertices": 3038,
+      "triangles": 1988,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_rainbow-xylophone"
+      ],
+      "bbox_min_m": [
+        -0.1325,
+        -0.095,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.1325,
+        0.095,
+        0.10021
+      ],
+      "dimensions_m": [
+        0.265,
+        0.19,
+        0.10021
+      ]
+    }
+  }
+}

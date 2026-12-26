@@ -1,0 +1,57 @@
+{
+  "id": "two-hole-punch",
+  "name_ja": "赤い二穴パンチ",
+  "name_en": "Red Two-Hole Punch",
+  "category": "office",
+  "budget_tier": "small",
+  "tags": [
+    "オフィス",
+    "事務所",
+    "文具",
+    "穴あけパンチ",
+    "二穴パンチ",
+    "書類",
+    "卓上",
+    "赤",
+    "office",
+    "stationery",
+    "desk",
+    "hole punch",
+    "paper",
+    "red"
+  ],
+  "description_ja": "赤いコの字形のレバーを持ち上げた状態の二穴パンチです。8cm間隔で並ぶ2本の抜き刃の下に、紙を差し込む隙間があります。黒い台座の底は抜きくずの受け皿です。",
+  "description_en": "A desk punch with a raised red U-shaped lever. Two steel cutters sit 8 cm apart above the paper slot and a black chip tray.",
+  "license": "CC0-1.0",
+  "triangles": 1978,
+  "lod1_triangles": 1158,
+  "collider_triangles": 180,
+  "dimensions_m": [
+    0.135,
+    0.076,
+    0.086
+  ],
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "has_glass": false,
+  "has_emission": false,
+  "formats": [
+    "fbx",
+    "glb",
+    "collider",
+    "lod1",
+    "unitypackage"
+  ],
+  "pbr_maps": [
+    "albedo",
+    "ao",
+    "metallic",
+    "metallic_smoothness",
+    "normal",
+    "roughness"
+  ],
+  "script_path": "scripts/props/office/two-hole-punch.py",
+  "hard_gate_pass": true,
+  "unity_verified": true,
+  "unity_version": "2022.3.22f1"
+}

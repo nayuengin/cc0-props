@@ -1,0 +1,61 @@
+{
+  "id": "hina-imperial-pair",
+  "name_ja": "松と梅の親王飾り",
+  "name_en": "Imperial Hina Dolls with Pine and Plum",
+  "category": "hinamatsuri",
+  "budget_tier": "small",
+  "tags": [
+    "ひな祭り",
+    "雛人形",
+    "ひな人形",
+    "お内裏様",
+    "お雛様",
+    "男雛",
+    "女雛",
+    "親王飾り",
+    "桃の節句",
+    "笏",
+    "扇",
+    "松",
+    "梅",
+    "hina dolls",
+    "hinamatsuri",
+    "imperial couple",
+    "fan",
+    "Japan"
+  ],
+  "description_ja": "錦の台に座る二人のひな人形です。向かって左の男雛は紺の衣に笏、右の女雛は朱の重ね衣に花扇を合わせました。台を含めた高さは男雛が15.4cm、女雛が12.4cmです。",
+  "description_en": "Two seated Hina dolls on brocade stands. The emperor in navy holds a ceremonial baton and the empress in vermilion opens a floral fan. They stand 15.4 and 12.4 cm tall including the bases.",
+  "license": "CC0-1.0",
+  "triangles": 1888,
+  "lod1_triangles": 1464,
+  "collider_triangles": 64,
+  "dimensions_m": [
+    0.224,
+    0.087,
+    0.154
+  ],
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "has_glass": false,
+  "has_emission": false,
+  "formats": [
+    "fbx",
+    "glb",
+    "collider",
+    "lod1",
+    "unitypackage"
+  ],
+  "pbr_maps": [
+    "albedo",
+    "ao",
+    "metallic",
+    "metallic_smoothness",
+    "normal",
+    "roughness"
+  ],
+  "script_path": "scripts/props/hinamatsuri/hina-imperial-pair.py",
+  "hard_gate_pass": true,
+  "unity_verified": true,
+  "unity_version": "2022.3.22f1"
+}

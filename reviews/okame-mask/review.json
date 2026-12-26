@@ -1,0 +1,230 @@
+{
+  "prop_id": "okame-mask",
+  "round": 2,
+  "reviewed_at": "2026-12-26T06:53:20.178913+00:00",
+  "verdict": "PASS",
+  "severity_counts": {
+    "S0": 0,
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+  },
+  "findings": [],
+  "blind_identification": "A smiling Japanese Okame or Otafuku face mask with round blushing cheeks, crescent eye holes, black painted hair, red lips and side tie holes.",
+  "summary": "A single hollow mask retains four through openings in the 1988-triangle FBX and GLB and the 1152-triangle LOD1 FBX. Both UV sets are free of collapsed and overlapping faces in all three files. I checked the six evidence sheets, the preview set and enlarged views inside and outside both eyes, both tie holes, the lips, chin and crown. The coarser inside rim shows wider facets under grazing light, with continuous normals across the brow and no cracks or inverted faces.",
+  "structural_review": {
+    "fastening": "One closed shell connects the front and lining around the perimeter and all four cutouts. The mirrored temple holes provide real tie points with over 7.2 mm of projected material to the outer contour at either detail level. No separate strap or stand is present.",
+    "load_path": "The continuous brow, eye bridge and cheeks connect both tie points to the chin. Depth along the front axis is 7.7 mm at the nose, lips, cheek and forehead samples. The openings retain solid side walls into the rear cavity.",
+    "stability": "The upright placement touches zero at the chin at Y = 38.50 mm. The projected center lies near Y = 3.89 mm, so this mask requires external support to stay upright. The middle collision hull meets zero along a 14 mm edge. Both lateral hulls start 9 mm higher, following the raised cheeks. The coarse hulls cover the small openings and part of the rear recess.",
+    "material_grain_direction": "Painted strands follow the center part down toward the temples. The pale outer face, warmer matte lining, blush and glossy lips read distinctly under angled light. The nonmetallic 1024 px maps match the GLB channels, including the packed smoothness conversion."
+  },
+  "parts_checked": [
+    {
+      "id": "P001",
+      "name": "Front shell",
+      "status": "PASS"
+    },
+    {
+      "id": "P002",
+      "name": "Interior lining",
+      "status": "PASS"
+    },
+    {
+      "id": "P003",
+      "name": "Crown and hairline",
+      "status": "PASS"
+    },
+    {
+      "id": "P004",
+      "name": "Chin rim",
+      "status": "PASS"
+    },
+    {
+      "id": "P005",
+      "name": "Left cheek",
+      "status": "PASS"
+    },
+    {
+      "id": "P006",
+      "name": "Right cheek",
+      "status": "PASS"
+    },
+    {
+      "id": "P007",
+      "name": "Nose relief",
+      "status": "PASS"
+    },
+    {
+      "id": "P008",
+      "name": "Sculpted lips",
+      "status": "PASS"
+    },
+    {
+      "id": "P009",
+      "name": "Left eye",
+      "status": "PASS"
+    },
+    {
+      "id": "P010",
+      "name": "Right eye",
+      "status": "PASS"
+    },
+    {
+      "id": "P011",
+      "name": "Left tie hole",
+      "status": "PASS"
+    },
+    {
+      "id": "P012",
+      "name": "Right tie hole",
+      "status": "PASS"
+    },
+    {
+      "id": "P013",
+      "name": "Central convex hull",
+      "status": "PASS"
+    },
+    {
+      "id": "P014",
+      "name": "Negative X side hull",
+      "status": "PASS"
+    },
+    {
+      "id": "P015",
+      "name": "Positive X side hull",
+      "status": "PASS"
+    }
+  ],
+  "joints_checked": [
+    {
+      "id": "J001",
+      "pair": "Hairline / brow",
+      "intent": "carry painted strands over relief",
+      "status": "PASS",
+      "note": "The central part remains centered in front and elevated views. No hard normal split occurs across the upper brow."
+    },
+    {
+      "id": "J002",
+      "pair": "Front / lining at outer rim",
+      "intent": "close the shell",
+      "status": "PASS",
+      "note": "A single watertight oriented surface encloses the wall. The top, side and chin views show a continuous return edge."
+    },
+    {
+      "id": "J003",
+      "pair": "Nose / face",
+      "intent": "preserve relief",
+      "status": "PASS",
+      "note": "The section at X = 0 and Z = 80 mm runs from Y = -40.51 to -32.81 mm. The hollow relief continues into the lining."
+    },
+    {
+      "id": "J004",
+      "pair": "Lips / chin",
+      "intent": "integrate raised contours",
+      "status": "PASS",
+      "note": "The upper and lower lips project from the same mesh as the chin. Their red boundary follows the shallow sculpted crease."
+    },
+    {
+      "id": "J005",
+      "pair": "Negative X eye / lining",
+      "intent": "leave a clear viewing slit",
+      "status": "PASS",
+      "note": "The ray at X = -38.5, Z = 106 mm clears both surfaces. Projected open area is 322 square mm at full detail and 345 square mm on LOD1."
+    },
+    {
+      "id": "J006",
+      "pair": "Negative X tie hole / temple",
+      "intent": "allow a cord to pass",
+      "status": "PASS",
+      "note": "At X = -80, Z = 106 mm the ray passes through. The full-detail opening is 4.45 x 6.07 mm in front projection with a continuous lined edge."
+    },
+    {
+      "id": "J007",
+      "pair": "Negative X cheek / jaw",
+      "intent": "connect lower face to the rim",
+      "status": "PASS",
+      "note": "The section below both openings at Z = 60.2 mm remains one continuous curved band across the jaw."
+    },
+    {
+      "id": "J008",
+      "pair": "Negative X collision hull / central hull",
+      "intent": "cover the lateral cheek",
+      "status": "PASS",
+      "note": "The convex side piece overlaps the center in low sections and tapers away toward the upper temple. It reaches 91 mm from center."
+    },
+    {
+      "id": "J009",
+      "pair": "Positive X eye / lining",
+      "intent": "leave a clear viewing slit",
+      "status": "PASS",
+      "note": "The ray at X = 38.5, Z = 106 mm clears both surfaces. Projected open area is 322 square mm at full detail and 345 square mm on LOD1."
+    },
+    {
+      "id": "J010",
+      "pair": "Positive X tie hole / temple",
+      "intent": "allow a cord to pass",
+      "status": "PASS",
+      "note": "At X = 80, Z = 106 mm the ray passes through. The full-detail opening is 4.45 x 6.07 mm in front projection with a continuous lined edge."
+    },
+    {
+      "id": "J011",
+      "pair": "Positive X cheek / jaw",
+      "intent": "connect lower face to the rim",
+      "status": "PASS",
+      "note": "The section below both openings at Z = 60.2 mm remains one continuous curved band across the jaw."
+    },
+    {
+      "id": "J012",
+      "pair": "Positive X collision hull / central hull",
+      "intent": "cover the lateral cheek",
+      "status": "PASS",
+      "note": "The convex side piece overlaps the center in low sections and tapers away toward the upper temple. It reaches 91 mm from center."
+    },
+    {
+      "id": "J013",
+      "pair": "Chin / placement plane",
+      "intent": "locate lowest point",
+      "status": "PASS",
+      "note": "Both visible meshes reach Z = 0 without a buried face. The single point locates the shell for placement and needs a support for upright balance."
+    },
+    {
+      "id": "J014",
+      "pair": "Central hull / placement plane",
+      "intent": "retain collision height",
+      "status": "PASS",
+      "note": "The lowest hull edge runs from X = -7 to +7 mm at Y = 39 mm on Z = 0. The compound spans 206 mm vertically."
+    }
+  ],
+  "evidence_inspected": [
+    "01_hero_blind.png",
+    "02_multiview_sheet.png",
+    "03_clay_wire_sheet.png",
+    "04_closeup_joints.png",
+    "05_cross_section.png",
+    "06_export_reimport_compare.png",
+    "reimport_metrics.json",
+    "metrics.json",
+    "okame-mask.glb",
+    "okame-mask.fbx",
+    "okame-mask_lod1.fbx",
+    "okame-mask_collider.fbx",
+    "textures/albedo.png",
+    "textures/normal.png",
+    "textures/ao.png",
+    "textures/roughness.png",
+    "textures/metallic.png",
+    "textures/metallic_smoothness.png",
+    "previews/hero.webp",
+    "previews/closeup.webp",
+    "previews/front.webp",
+    "previews/back.webp",
+    "previews/side.webp",
+    "previews/top.webp"
+  ],
+  "artifact_sha256": {
+    "okame-mask.fbx": "f0d6b069b749eb9e3c3a69b361789a5ac3f9bff7aca839e75d72eae0ea7467bc",
+    "okame-mask.glb": "17308fc43df66243b5570fe1596b5861caea4f5e7e03f2510606527edb573a34",
+    "okame-mask_collider.fbx": "220097ba2055c99a0c9aaa24de761cbe249ddd45965a02aefacf3e194ef4a07e",
+    "okame-mask_lod1.fbx": "ef42f2ac036330c878b8c855a9a7920dd80cf5b987691d5450a1d1213c3f2258"
+  }
+}

@@ -1,0 +1,555 @@
+{
+  "prop_id": "vial-rack",
+  "round": 5,
+  "reviewed_at": "2026-12-26T06:46:40.115423+00:00",
+  "verdict": "PASS",
+  "severity_counts": {
+    "S0": 0,
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+  },
+  "findings": [],
+  "blind_identification": "Four red-filled sample tubes with blank wrap labels and purple, blue, green and red ribbed caps in a white open-sided laboratory rack on dark feet.",
+  "summary": "The four labeled tubes stand on flat ends within an open guard. The corner posts bear on the tray and the four feet reach the same plane. The 111 by 31 by 97 mm dimensions and 14 closed components survive reimport. Full FBX and GLB agree in positions and have 1884 triangles each. The reduced FBX has 1180. Both UV sets have zero collapsed or overlapping faces in each output. All measured contacts are bearing surfaces with no crossing faces.",
+  "structural_review": {
+    "fastening": "Each cap and lower collar shares the tube profile, with a recessed band between them. Each tube is supported at its flat lower end. The upper rail is a continuous ring supported at the four corners by 40 mm posts. The post contacts are approximately 7.7 square mm at each end at full detail and 7.1 at reduced detail.",
+    "load_path": "The tube ends bear directly on the 5 mm tray. The 4 mm high guard rests on the posts independently of the tubes. Tray loads transfer through four feet beneath those posts. Their upper contacts measure 20.77 square mm at full detail and 18.47 at reduced detail.",
+    "stability": "Each tube center projects at least 5.54 mm inside its own support in either mesh. The assembly center projects 14.30 mm inside the floor support hull. The four soles each have 17.40 square mm at full detail and 15.98 at reduced detail. Four aligned collision feet contact the same zero plane over 14.96 square mm each, with at least 14.30 square mm overlapping the respective visible sole.",
+    "material_grain_direction": "The vertical ribbing follows all four cap axes and stops at the circumferential collar. The pale matte labels wrap cleanly and leave a red strip visible from behind. The tube finish is glossy and the rack and feet have different roughness. The materials have no directional wood grain. The six 1024-pixel maps match the embedded channels."
+  },
+  "parts_checked": [
+    {
+      "id": "P001",
+      "name": "Beveled lower tray",
+      "status": "PASS"
+    },
+    {
+      "id": "P002",
+      "name": "Continuous upper guard",
+      "status": "PASS"
+    },
+    {
+      "id": "P003",
+      "name": "Tray and four rail collision shapes",
+      "status": "PASS"
+    },
+    {
+      "id": "P004",
+      "name": "Purple ribbed cap and collar",
+      "status": "PASS"
+    },
+    {
+      "id": "P005",
+      "name": "Purple tube and flat bearing end",
+      "status": "PASS"
+    },
+    {
+      "id": "P006",
+      "name": "Purple wrap label",
+      "status": "PASS"
+    },
+    {
+      "id": "P007",
+      "name": "Purple tube collision shape",
+      "status": "PASS"
+    },
+    {
+      "id": "P008",
+      "name": "Blue ribbed cap and collar",
+      "status": "PASS"
+    },
+    {
+      "id": "P009",
+      "name": "Blue tube and flat bearing end",
+      "status": "PASS"
+    },
+    {
+      "id": "P010",
+      "name": "Blue wrap label",
+      "status": "PASS"
+    },
+    {
+      "id": "P011",
+      "name": "Blue tube collision shape",
+      "status": "PASS"
+    },
+    {
+      "id": "P012",
+      "name": "Green ribbed cap and collar",
+      "status": "PASS"
+    },
+    {
+      "id": "P013",
+      "name": "Green tube and flat bearing end",
+      "status": "PASS"
+    },
+    {
+      "id": "P014",
+      "name": "Green wrap label",
+      "status": "PASS"
+    },
+    {
+      "id": "P015",
+      "name": "Green tube collision shape",
+      "status": "PASS"
+    },
+    {
+      "id": "P016",
+      "name": "Red ribbed cap and collar",
+      "status": "PASS"
+    },
+    {
+      "id": "P017",
+      "name": "Red tube and flat bearing end",
+      "status": "PASS"
+    },
+    {
+      "id": "P018",
+      "name": "Red wrap label",
+      "status": "PASS"
+    },
+    {
+      "id": "P019",
+      "name": "Red tube collision shape",
+      "status": "PASS"
+    },
+    {
+      "id": "P020",
+      "name": "Front left post",
+      "status": "PASS"
+    },
+    {
+      "id": "P021",
+      "name": "Front left foot",
+      "status": "PASS"
+    },
+    {
+      "id": "P022",
+      "name": "Front left post and foot collision shapes",
+      "status": "PASS"
+    },
+    {
+      "id": "P023",
+      "name": "Front right post",
+      "status": "PASS"
+    },
+    {
+      "id": "P024",
+      "name": "Front right foot",
+      "status": "PASS"
+    },
+    {
+      "id": "P025",
+      "name": "Front right post and foot collision shapes",
+      "status": "PASS"
+    },
+    {
+      "id": "P026",
+      "name": "Rear left post",
+      "status": "PASS"
+    },
+    {
+      "id": "P027",
+      "name": "Rear left foot",
+      "status": "PASS"
+    },
+    {
+      "id": "P028",
+      "name": "Rear left post and foot collision shapes",
+      "status": "PASS"
+    },
+    {
+      "id": "P029",
+      "name": "Rear right post",
+      "status": "PASS"
+    },
+    {
+      "id": "P030",
+      "name": "Rear right foot",
+      "status": "PASS"
+    },
+    {
+      "id": "P031",
+      "name": "Rear right post and foot collision shapes",
+      "status": "PASS"
+    }
+  ],
+  "joints_checked": [
+    {
+      "id": "J001",
+      "pair": "Purple cap / collar",
+      "intent": "Keep the cap detail continuous",
+      "status": "PASS",
+      "note": "The side radius drops from 10.7 to 10.1 mm at the ring near 78.4 mm height and returns to 10.7 above it. Both meshes preserve the groove."
+    },
+    {
+      "id": "J002",
+      "pair": "Purple collar / tube",
+      "intent": "Seat the wider collar on the neck",
+      "status": "PASS",
+      "note": "At 75 mm height the profile steps from 8.45 to 9.55 mm radius. The section through the neck is closed."
+    },
+    {
+      "id": "J003",
+      "pair": "Purple label / body",
+      "intent": "Conform to the cylindrical side",
+      "status": "PASS",
+      "note": "The label is carried by the surface texture with rounded corners and aligned rear edges. There is no loose label plane."
+    },
+    {
+      "id": "J004",
+      "pair": "Purple tube / tray",
+      "intent": "Support the tube upright",
+      "status": "PASS",
+      "note": "The base at 9 mm height contacts the tray over 109.34 square mm at full detail and 101.82 at reduced detail."
+    },
+    {
+      "id": "J005",
+      "pair": "Purple tube / guard",
+      "intent": "Limit lateral movement without clipping",
+      "status": "PASS",
+      "note": "The closest separation between the body and the inner rail is 1.85 mm in both meshes."
+    },
+    {
+      "id": "J006",
+      "pair": "Purple tube proxy / tray proxy",
+      "intent": "Land on the tray",
+      "status": "PASS",
+      "note": "The convex approximation starts at 9 mm, shares 257.96 square mm with the tray proxy and ends at 97 mm."
+    },
+    {
+      "id": "J007",
+      "pair": "Blue cap / collar",
+      "intent": "Keep the cap detail continuous",
+      "status": "PASS",
+      "note": "The side radius drops from 10.7 to 10.1 mm at the ring near 78.4 mm height and returns to 10.7 above it. Both meshes preserve the groove."
+    },
+    {
+      "id": "J008",
+      "pair": "Blue collar / tube",
+      "intent": "Seat the wider collar on the neck",
+      "status": "PASS",
+      "note": "At 75 mm height the profile steps from 8.45 to 9.55 mm radius. The section through the neck is closed."
+    },
+    {
+      "id": "J009",
+      "pair": "Blue label / body",
+      "intent": "Conform to the cylindrical side",
+      "status": "PASS",
+      "note": "The label is carried by the surface texture with rounded corners and aligned rear edges. There is no loose label plane."
+    },
+    {
+      "id": "J010",
+      "pair": "Blue tube / tray",
+      "intent": "Support the tube upright",
+      "status": "PASS",
+      "note": "The base at 9 mm height contacts the tray over 109.34 square mm at full detail and 101.82 at reduced detail."
+    },
+    {
+      "id": "J011",
+      "pair": "Blue tube / guard",
+      "intent": "Limit lateral movement without clipping",
+      "status": "PASS",
+      "note": "The closest separation between the body and the inner rail is 1.85 mm in both meshes."
+    },
+    {
+      "id": "J012",
+      "pair": "Blue tube proxy / tray proxy",
+      "intent": "Land on the tray",
+      "status": "PASS",
+      "note": "The convex approximation starts at 9 mm, shares 257.96 square mm with the tray proxy and ends at 97 mm."
+    },
+    {
+      "id": "J013",
+      "pair": "Green cap / collar",
+      "intent": "Keep the cap detail continuous",
+      "status": "PASS",
+      "note": "The side radius drops from 10.7 to 10.1 mm at the ring near 78.4 mm height and returns to 10.7 above it. Both meshes preserve the groove."
+    },
+    {
+      "id": "J014",
+      "pair": "Green collar / tube",
+      "intent": "Seat the wider collar on the neck",
+      "status": "PASS",
+      "note": "At 75 mm height the profile steps from 8.45 to 9.55 mm radius. The section through the neck is closed."
+    },
+    {
+      "id": "J015",
+      "pair": "Green label / body",
+      "intent": "Conform to the cylindrical side",
+      "status": "PASS",
+      "note": "The label is carried by the surface texture with rounded corners and aligned rear edges. There is no loose label plane."
+    },
+    {
+      "id": "J016",
+      "pair": "Green tube / tray",
+      "intent": "Support the tube upright",
+      "status": "PASS",
+      "note": "The base at 9 mm height contacts the tray over 109.34 square mm at full detail and 101.82 at reduced detail."
+    },
+    {
+      "id": "J017",
+      "pair": "Green tube / guard",
+      "intent": "Limit lateral movement without clipping",
+      "status": "PASS",
+      "note": "The closest separation between the body and the inner rail is 1.85 mm in both meshes."
+    },
+    {
+      "id": "J018",
+      "pair": "Green tube proxy / tray proxy",
+      "intent": "Land on the tray",
+      "status": "PASS",
+      "note": "The convex approximation starts at 9 mm, shares 257.96 square mm with the tray proxy and ends at 97 mm."
+    },
+    {
+      "id": "J019",
+      "pair": "Red cap / collar",
+      "intent": "Keep the cap detail continuous",
+      "status": "PASS",
+      "note": "The side radius drops from 10.7 to 10.1 mm at the ring near 78.4 mm height and returns to 10.7 above it. Both meshes preserve the groove."
+    },
+    {
+      "id": "J020",
+      "pair": "Red collar / tube",
+      "intent": "Seat the wider collar on the neck",
+      "status": "PASS",
+      "note": "At 75 mm height the profile steps from 8.45 to 9.55 mm radius. The section through the neck is closed."
+    },
+    {
+      "id": "J021",
+      "pair": "Red label / body",
+      "intent": "Conform to the cylindrical side",
+      "status": "PASS",
+      "note": "The label is carried by the surface texture with rounded corners and aligned rear edges. There is no loose label plane."
+    },
+    {
+      "id": "J022",
+      "pair": "Red tube / tray",
+      "intent": "Support the tube upright",
+      "status": "PASS",
+      "note": "The base at 9 mm height contacts the tray over 109.34 square mm at full detail and 101.82 at reduced detail."
+    },
+    {
+      "id": "J023",
+      "pair": "Red tube / guard",
+      "intent": "Limit lateral movement without clipping",
+      "status": "PASS",
+      "note": "The closest separation between the body and the inner rail is 1.85 mm in both meshes."
+    },
+    {
+      "id": "J024",
+      "pair": "Red tube proxy / tray proxy",
+      "intent": "Land on the tray",
+      "status": "PASS",
+      "note": "The convex approximation starts at 9 mm, shares 257.96 square mm with the tray proxy and ends at 97 mm."
+    },
+    {
+      "id": "J025",
+      "pair": "Purple cap / blue cap",
+      "intent": "Keep adjacent closures clear",
+      "status": "PASS",
+      "note": "The closest surfaces remain 3.14 mm apart at full detail and 2.60 mm apart at reduced detail."
+    },
+    {
+      "id": "J026",
+      "pair": "Blue cap / green cap",
+      "intent": "Keep adjacent closures clear",
+      "status": "PASS",
+      "note": "The closest surfaces remain 3.14 mm apart at full detail and 2.60 mm apart at reduced detail."
+    },
+    {
+      "id": "J027",
+      "pair": "Green cap / red cap",
+      "intent": "Keep adjacent closures clear",
+      "status": "PASS",
+      "note": "The closest surfaces remain 3.14 mm apart at full detail and 2.60 mm apart at reduced detail."
+    },
+    {
+      "id": "J028",
+      "pair": "Front left post / guard",
+      "intent": "Support the guard",
+      "status": "PASS",
+      "note": "The post meets the underside at 49 mm height over 7.70 square mm at full detail and 7.07 at reduced detail."
+    },
+    {
+      "id": "J029",
+      "pair": "Front left post / tray",
+      "intent": "Support the post",
+      "status": "PASS",
+      "note": "The lower joint at 9 mm has 7.68 square mm of planar contact at full detail and 7.07 at reduced detail."
+    },
+    {
+      "id": "J030",
+      "pair": "Front left foot / tray",
+      "intent": "Bear on the tray underside",
+      "status": "PASS",
+      "note": "At 4 mm height the flat contact covers 20.77 square mm at full detail and 18.47 at reduced detail. The outer foot rim extends under the corner bevel."
+    },
+    {
+      "id": "J031",
+      "pair": "Front left foot / floor",
+      "intent": "Keep a level stance",
+      "status": "PASS",
+      "note": "The flat underside reaches zero height with a 2.48 mm radial extent in both meshes."
+    },
+    {
+      "id": "J032",
+      "pair": "Front left proxy foot / tray / post / rails",
+      "intent": "Reproduce the corner load path",
+      "status": "PASS",
+      "note": "The proxy foot and post contact opposite sides of the tray at 4 and 9 mm. The post meets the two rail pieces at 49 mm. The proxy foot reaches the visible floor plane."
+    },
+    {
+      "id": "J033",
+      "pair": "Front right post / guard",
+      "intent": "Support the guard",
+      "status": "PASS",
+      "note": "The post meets the underside at 49 mm height over 7.70 square mm at full detail and 7.07 at reduced detail."
+    },
+    {
+      "id": "J034",
+      "pair": "Front right post / tray",
+      "intent": "Support the post",
+      "status": "PASS",
+      "note": "The lower joint at 9 mm has 7.68 square mm of planar contact at full detail and 7.07 at reduced detail."
+    },
+    {
+      "id": "J035",
+      "pair": "Front right foot / tray",
+      "intent": "Bear on the tray underside",
+      "status": "PASS",
+      "note": "At 4 mm height the flat contact covers 20.77 square mm at full detail and 18.47 at reduced detail. The outer foot rim extends under the corner bevel."
+    },
+    {
+      "id": "J036",
+      "pair": "Front right foot / floor",
+      "intent": "Keep a level stance",
+      "status": "PASS",
+      "note": "The flat underside reaches zero height with a 2.48 mm radial extent in both meshes."
+    },
+    {
+      "id": "J037",
+      "pair": "Front right proxy foot / tray / post / rails",
+      "intent": "Reproduce the corner load path",
+      "status": "PASS",
+      "note": "The proxy foot and post contact opposite sides of the tray at 4 and 9 mm. The post meets the two rail pieces at 49 mm. The proxy foot reaches the visible floor plane."
+    },
+    {
+      "id": "J038",
+      "pair": "Rear left post / guard",
+      "intent": "Support the guard",
+      "status": "PASS",
+      "note": "The post meets the underside at 49 mm height over 7.70 square mm at full detail and 7.07 at reduced detail."
+    },
+    {
+      "id": "J039",
+      "pair": "Rear left post / tray",
+      "intent": "Support the post",
+      "status": "PASS",
+      "note": "The lower joint at 9 mm has 7.68 square mm of planar contact at full detail and 7.07 at reduced detail."
+    },
+    {
+      "id": "J040",
+      "pair": "Rear left foot / tray",
+      "intent": "Bear on the tray underside",
+      "status": "PASS",
+      "note": "At 4 mm height the flat contact covers 20.77 square mm at full detail and 18.47 at reduced detail. The outer foot rim extends under the corner bevel."
+    },
+    {
+      "id": "J041",
+      "pair": "Rear left foot / floor",
+      "intent": "Keep a level stance",
+      "status": "PASS",
+      "note": "The flat underside reaches zero height with a 2.48 mm radial extent in both meshes."
+    },
+    {
+      "id": "J042",
+      "pair": "Rear left proxy foot / tray / post / rails",
+      "intent": "Reproduce the corner load path",
+      "status": "PASS",
+      "note": "The proxy foot and post contact opposite sides of the tray at 4 and 9 mm. The post meets the two rail pieces at 49 mm. The proxy foot reaches the visible floor plane."
+    },
+    {
+      "id": "J043",
+      "pair": "Rear right post / guard",
+      "intent": "Support the guard",
+      "status": "PASS",
+      "note": "The post meets the underside at 49 mm height over 7.70 square mm at full detail and 7.07 at reduced detail."
+    },
+    {
+      "id": "J044",
+      "pair": "Rear right post / tray",
+      "intent": "Support the post",
+      "status": "PASS",
+      "note": "The lower joint at 9 mm has 7.68 square mm of planar contact at full detail and 7.07 at reduced detail."
+    },
+    {
+      "id": "J045",
+      "pair": "Rear right foot / tray",
+      "intent": "Bear on the tray underside",
+      "status": "PASS",
+      "note": "At 4 mm height the flat contact covers 20.77 square mm at full detail and 18.47 at reduced detail. The outer foot rim extends under the corner bevel."
+    },
+    {
+      "id": "J046",
+      "pair": "Rear right foot / floor",
+      "intent": "Keep a level stance",
+      "status": "PASS",
+      "note": "The flat underside reaches zero height with a 2.48 mm radial extent in both meshes."
+    },
+    {
+      "id": "J047",
+      "pair": "Rear right proxy foot / tray / post / rails",
+      "intent": "Reproduce the corner load path",
+      "status": "PASS",
+      "note": "The proxy foot and post contact opposite sides of the tray at 4 and 9 mm. The post meets the two rail pieces at 49 mm. The proxy foot reaches the visible floor plane."
+    },
+    {
+      "id": "J048",
+      "pair": "Long rails / end rails",
+      "intent": "Form a closed rectangular guard",
+      "status": "PASS",
+      "note": "The ring spans heights 49 to 53 mm. Its opening measures 100.6 by 20.6 mm at mid-height and the straight sides are 5.2 mm wide."
+    },
+    {
+      "id": "J049",
+      "pair": "Collision rails / corner returns",
+      "intent": "Keep the rack opening clear",
+      "status": "PASS",
+      "note": "Each end rail meets the two long proxies over 12.2 square mm per corner. The 17 convex pieces use 332 triangles in total."
+    }
+  ],
+  "evidence_inspected": [
+    "01_hero_blind.png",
+    "02_multiview_sheet.png",
+    "03_clay_wire_sheet.png",
+    "04_closeup_joints.png",
+    "05_cross_section.png",
+    "06_export_reimport_compare.png",
+    "reimport_metrics.json",
+    "metrics.json",
+    "vial-rack.glb",
+    "vial-rack.fbx",
+    "vial-rack_lod1.fbx",
+    "vial-rack_collider.fbx",
+    "textures/albedo.png",
+    "textures/normal.png",
+    "textures/ao.png",
+    "textures/roughness.png",
+    "textures/metallic.png",
+    "textures/metallic_smoothness.png",
+    "previews/hero.webp",
+    "previews/closeup.webp",
+    "previews/front.webp",
+    "previews/back.webp",
+    "previews/side.webp",
+    "previews/top.webp"
+  ],
+  "artifact_sha256": {
+    "vial-rack.fbx": "f570b32d47c63b074da4e0804c397a591f642bb31f094181bb584bcd57c4f953",
+    "vial-rack.glb": "0d5ff473718ed889bd9f5635c84669f8a8184c991b3dbc53d8423bca500c7a3a",
+    "vial-rack_collider.fbx": "78c8ebde0cea153e0461fb94aafe8f5eb2adbef2a26b59b43a63a1dd7640a92e",
+    "vial-rack_lod1.fbx": "e2cf11d6f62826451ed4b8ecb9a87cd5be507a5a6c72b61d96386bb4acc097bd"
+  }
+}

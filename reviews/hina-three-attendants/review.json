@@ -1,0 +1,469 @@
+{
+  "prop_id": "hina-three-attendants",
+  "round": 2,
+  "reviewed_at": "2026-12-26T07:14:49.885572+00:00",
+  "verdict": "PASS",
+  "severity_counts": {
+    "S0": 0,
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+  },
+  "findings": [],
+  "blind_identification": "A trio of Japanese festival court dolls, two standing attendants flanking a seated attendant, in cream floral robes and red skirts. They carry a gold pouring vessel, a black tray or stand and a long-handled gold cup.",
+  "summary": "The two standing figures and the shorter seated one retain distinct vessels, readable collars and ribbons, and separate flat seats. Both 1996-triangle exports and the 1612-triangle reduction resolve into three outward closed shells. No local self-crossing, inverted surface, collapsed UV triangle or positive-area UV overlap was found in either channel. Reloaded shapes and painted details agree with the six evidence panels and public views.",
+  "structural_review": {
+    "fastening": "Each figurine is a single continuous solid. Rear views show a dark nape running to the raised tied lock. Each folded cuff extends into the actual vessel with a short, solid bridge. Side, underside and transverse sections show no loose hand, plate, handle or tie.",
+    "load_path": "The projecting gold vessels and central stand return through the folded fronts to the broad torso and bell-shaped robe. The head and rear relief also bear on that torso. Each separate robe ends in its own closed horizontal sole.",
+    "stability": "At Z 0 both standing bases measure 1396.03 square mm each and the seated base 2250.18. LOD1 retains 1342.90 and 2164.54 respectively. The smallest projected uniform-density centroid margin is 17.39 mm. The three convex collision solids touch that plane and contain all three sole patches. They simplify small vessel overhangs and recesses.",
+    "material_grain_direction": "The glazed cream floral field wraps the shoulders, gold bands follow the pouring vessels and red folds descend into the hem. Dark hair, small painted bows and facial marks align at both levels. No directional timber grain is implied. The six 1024-square source maps and embedded color, normals and packed channels agree."
+  },
+  "parts_checked": [
+    {
+      "id": "P001",
+      "name": "Left standing closed foot and red pleated skirt",
+      "status": "PASS"
+    },
+    {
+      "id": "P002",
+      "name": "Left standing flowered robe and crossed collar",
+      "status": "PASS"
+    },
+    {
+      "id": "P003",
+      "name": "Left standing head with painted face",
+      "status": "PASS"
+    },
+    {
+      "id": "P004",
+      "name": "Left standing red crown cap",
+      "status": "PASS"
+    },
+    {
+      "id": "P005",
+      "name": "Left standing rear tied lock and bow",
+      "status": "PASS"
+    },
+    {
+      "id": "P006",
+      "name": "Left standing folded cuff",
+      "status": "PASS"
+    },
+    {
+      "id": "P007",
+      "name": "Left standing vessel support",
+      "status": "PASS"
+    },
+    {
+      "id": "P008",
+      "name": "Left standing convex collision body",
+      "status": "PASS"
+    },
+    {
+      "id": "P009",
+      "name": "Center seated closed foot and red pleated skirt",
+      "status": "PASS"
+    },
+    {
+      "id": "P010",
+      "name": "Center seated flowered robe and crossed collar",
+      "status": "PASS"
+    },
+    {
+      "id": "P011",
+      "name": "Center seated head with painted face",
+      "status": "PASS"
+    },
+    {
+      "id": "P012",
+      "name": "Center seated red crown cap",
+      "status": "PASS"
+    },
+    {
+      "id": "P013",
+      "name": "Center seated rear tied lock and bow",
+      "status": "PASS"
+    },
+    {
+      "id": "P014",
+      "name": "Center seated folded cuff",
+      "status": "PASS"
+    },
+    {
+      "id": "P015",
+      "name": "Center seated vessel support",
+      "status": "PASS"
+    },
+    {
+      "id": "P016",
+      "name": "Center seated convex collision body",
+      "status": "PASS"
+    },
+    {
+      "id": "P017",
+      "name": "Right standing closed foot and red pleated skirt",
+      "status": "PASS"
+    },
+    {
+      "id": "P018",
+      "name": "Right standing flowered robe and crossed collar",
+      "status": "PASS"
+    },
+    {
+      "id": "P019",
+      "name": "Right standing head with painted face",
+      "status": "PASS"
+    },
+    {
+      "id": "P020",
+      "name": "Right standing red crown cap",
+      "status": "PASS"
+    },
+    {
+      "id": "P021",
+      "name": "Right standing rear tied lock and bow",
+      "status": "PASS"
+    },
+    {
+      "id": "P022",
+      "name": "Right standing folded cuff",
+      "status": "PASS"
+    },
+    {
+      "id": "P023",
+      "name": "Right standing vessel support",
+      "status": "PASS"
+    },
+    {
+      "id": "P024",
+      "name": "Right standing convex collision body",
+      "status": "PASS"
+    },
+    {
+      "id": "P025",
+      "name": "Left ewer body and lid",
+      "status": "PASS"
+    },
+    {
+      "id": "P026",
+      "name": "Left ewer spout",
+      "status": "PASS"
+    },
+    {
+      "id": "P027",
+      "name": "Left arch handle",
+      "status": "PASS"
+    },
+    {
+      "id": "P028",
+      "name": "Center pedestal",
+      "status": "PASS"
+    },
+    {
+      "id": "P029",
+      "name": "Center offering tray",
+      "status": "PASS"
+    },
+    {
+      "id": "P030",
+      "name": "Right cup and cover",
+      "status": "PASS"
+    },
+    {
+      "id": "P031",
+      "name": "Right pouring lip",
+      "status": "PASS"
+    },
+    {
+      "id": "P032",
+      "name": "Right long handle",
+      "status": "PASS"
+    }
+  ],
+  "joints_checked": [
+    {
+      "id": "J001",
+      "pair": "Left standing sole / floor",
+      "intent": "Bear independently",
+      "status": "PASS",
+      "note": "Flat triangles from X -116 to -68 mm at Z 0. Full and reduced contact areas are 1396.03 and 1342.90 square mm. Center of volume stays at least 17.39 mm inside the edge."
+    },
+    {
+      "id": "J002",
+      "pair": "Left standing skirt / robe",
+      "intent": "Transmit torso load",
+      "status": "PASS",
+      "note": "Continuous flare and painted pleats all around. The underside is capped without a second overlapping skirt."
+    },
+    {
+      "id": "J003",
+      "pair": "Left standing collar / head",
+      "intent": "Seat head on shoulders",
+      "status": "PASS",
+      "note": "The axial ray stays in solid material from the foot through the crown. The Z 75.4 mm slice has finite neck width at both resolutions."
+    },
+    {
+      "id": "J004",
+      "pair": "Left standing head / cap",
+      "intent": "Keep the crown seated",
+      "status": "PASS",
+      "note": "The red cap follows the top profile and the dark hairline wraps the face without a second skin."
+    },
+    {
+      "id": "J005",
+      "pair": "Left standing nape / ribbon and rear lock",
+      "intent": "Join the hair relief to the back",
+      "status": "PASS",
+      "note": "The notch above the bow opens away from a continuous dark base. Rear and side views confirm the lock returns to the robe."
+    },
+    {
+      "id": "J006",
+      "pair": "Left standing torso / cuff",
+      "intent": "Support the front projection",
+      "status": "PASS",
+      "note": "A continuous solid reaches through the projecting cuff. At Y -18.9 mm the section exceeds 182 square mm at both resolutions."
+    },
+    {
+      "id": "J007",
+      "pair": "Left standing cuff / grip",
+      "intent": "Transfer the carried load",
+      "status": "PASS",
+      "note": "At Y -20.55 mm the bridge section measures 58.09 square mm in each mesh and remains solid to the vessel."
+    },
+    {
+      "id": "J008",
+      "pair": "Left standing collision / sole",
+      "intent": "Match the support plane",
+      "status": "PASS",
+      "note": "Closed convex proxy has 2000 square mm at Z 0 including the full contact area at both detail levels."
+    },
+    {
+      "id": "J009",
+      "pair": "Center seated sole / floor",
+      "intent": "Bear independently",
+      "status": "PASS",
+      "note": "Flat triangles from X -35 to 35 mm at Z 0. Full and reduced contact areas are 2250.18 and 2164.54 square mm. Center of volume stays at least 19.57 mm inside the edge."
+    },
+    {
+      "id": "J010",
+      "pair": "Center seated skirt / robe",
+      "intent": "Transmit torso load",
+      "status": "PASS",
+      "note": "Continuous flare and painted pleats all around. The underside is capped without a second overlapping skirt."
+    },
+    {
+      "id": "J011",
+      "pair": "Center seated collar / head",
+      "intent": "Seat head on shoulders",
+      "status": "PASS",
+      "note": "The axial ray stays in solid material from the foot through the crown. The Z 48.8 mm slice has finite neck width at both resolutions."
+    },
+    {
+      "id": "J012",
+      "pair": "Center seated head / cap",
+      "intent": "Keep the crown seated",
+      "status": "PASS",
+      "note": "The red cap follows the top profile and the dark hairline wraps the face without a second skin."
+    },
+    {
+      "id": "J013",
+      "pair": "Center seated nape / ribbon and rear lock",
+      "intent": "Join the hair relief to the back",
+      "status": "PASS",
+      "note": "The notch above the bow opens away from a continuous dark base. Rear and side views confirm the lock returns to the robe."
+    },
+    {
+      "id": "J014",
+      "pair": "Center seated torso / cuff",
+      "intent": "Support the front projection",
+      "status": "PASS",
+      "note": "A continuous solid reaches through the projecting cuff. At Y -18.9 mm the section exceeds 182 square mm at both resolutions."
+    },
+    {
+      "id": "J015",
+      "pair": "Center seated cuff / grip",
+      "intent": "Transfer the carried load",
+      "status": "PASS",
+      "note": "At Y -20.55 mm the bridge section measures 58.09 square mm in each mesh and remains solid to the vessel."
+    },
+    {
+      "id": "J016",
+      "pair": "Center seated collision / sole",
+      "intent": "Match the support plane",
+      "status": "PASS",
+      "note": "Closed convex proxy has 3588 square mm at Z 0 including the full contact area at both detail levels."
+    },
+    {
+      "id": "J017",
+      "pair": "Right standing sole / floor",
+      "intent": "Bear independently",
+      "status": "PASS",
+      "note": "Flat triangles from X 68 to 116 mm at Z 0. Full and reduced contact areas are 1396.03 and 1342.90 square mm. Center of volume stays at least 17.62 mm inside the edge."
+    },
+    {
+      "id": "J018",
+      "pair": "Right standing skirt / robe",
+      "intent": "Transmit torso load",
+      "status": "PASS",
+      "note": "Continuous flare and painted pleats all around. The underside is capped without a second overlapping skirt."
+    },
+    {
+      "id": "J019",
+      "pair": "Right standing collar / head",
+      "intent": "Seat head on shoulders",
+      "status": "PASS",
+      "note": "The axial ray stays in solid material from the foot through the crown. The Z 75.4 mm slice has finite neck width at both resolutions."
+    },
+    {
+      "id": "J020",
+      "pair": "Right standing head / cap",
+      "intent": "Keep the crown seated",
+      "status": "PASS",
+      "note": "The red cap follows the top profile and the dark hairline wraps the face without a second skin."
+    },
+    {
+      "id": "J021",
+      "pair": "Right standing nape / ribbon and rear lock",
+      "intent": "Join the hair relief to the back",
+      "status": "PASS",
+      "note": "The notch above the bow opens away from a continuous dark base. Rear and side views confirm the lock returns to the robe."
+    },
+    {
+      "id": "J022",
+      "pair": "Right standing torso / cuff",
+      "intent": "Support the front projection",
+      "status": "PASS",
+      "note": "A continuous solid reaches through the projecting cuff. At Y -18.9 mm the section exceeds 182 square mm at both resolutions."
+    },
+    {
+      "id": "J023",
+      "pair": "Right standing cuff / grip",
+      "intent": "Transfer the carried load",
+      "status": "PASS",
+      "note": "At Y -20.55 mm the bridge section measures 58.09 square mm in each mesh and remains solid to the vessel."
+    },
+    {
+      "id": "J024",
+      "pair": "Right standing collision / sole",
+      "intent": "Match the support plane",
+      "status": "PASS",
+      "note": "Closed convex proxy has 2000 square mm at Z 0 including the full contact area at both detail levels."
+    },
+    {
+      "id": "J025",
+      "pair": "Left grip / ewer belly",
+      "intent": "Carry the pitcher",
+      "status": "PASS",
+      "note": "At Y -21.05 mm the bridge has expanded to 61.84 square mm. Center ray crosses the vessel and grip into the body without a gap."
+    },
+    {
+      "id": "J026",
+      "pair": "Left belly / spout",
+      "intent": "Form a raised pouring edge",
+      "status": "PASS",
+      "note": "The spout merges into the outer wall with a 4.37 mm vertical chord at X -104.2 and Y -33.95 mm."
+    },
+    {
+      "id": "J027",
+      "pair": "Left ewer / lid",
+      "intent": "Support the top knob",
+      "status": "PASS",
+      "note": "Closed raised lid reaches Z 63 mm below the arch, with a distinct exposed top."
+    },
+    {
+      "id": "J028",
+      "pair": "Left handle foot / ewer shoulder",
+      "intent": "Anchor the raised loop",
+      "status": "PASS",
+      "note": "The arch returns to the shoulder on this side. Both resolutions retain the 59.93 square mm open section at Y -26.21 mm."
+    },
+    {
+      "id": "J029",
+      "pair": "Right handle foot / ewer shoulder",
+      "intent": "Anchor the raised loop",
+      "status": "PASS",
+      "note": "The arch returns to the shoulder on this side. Both resolutions retain the 59.93 square mm open section at Y -26.21 mm."
+    },
+    {
+      "id": "J030",
+      "pair": "Center grip / pedestal",
+      "intent": "Anchor the black stand",
+      "status": "PASS",
+      "note": "58.74 square mm at Y -21.05 mm. The central material continues back through the cuff."
+    },
+    {
+      "id": "J031",
+      "pair": "Center pedestal / tray",
+      "intent": "Support the flared rim",
+      "status": "PASS",
+      "note": "The center of the stand spans Z 22.7 to 36 mm. At X 12 and Y -29.1 mm the outer dish retains 4.61 mm of depth."
+    },
+    {
+      "id": "J032",
+      "pair": "Right grip / covered cup",
+      "intent": "Carry the long-handled vessel",
+      "status": "PASS",
+      "note": "56.78 square mm at Y -21.05 mm and no separation through the center."
+    },
+    {
+      "id": "J033",
+      "pair": "Right cup / lip and cover",
+      "intent": "Continue the upper rim",
+      "status": "PASS",
+      "note": "The pointed lip and raised cover are features of the same closed shell. The lip has a 3 mm end height."
+    },
+    {
+      "id": "J034",
+      "pair": "Right cover / handle",
+      "intent": "Anchor the narrow extension",
+      "status": "PASS",
+      "note": "A continuous root leads to a 3.2 by 2.6 mm shaft. The end holds that section near X 120 mm in both meshes."
+    },
+    {
+      "id": "J035",
+      "pair": "Left figure / center figure",
+      "intent": "Keep individual pieces separate",
+      "status": "PASS",
+      "note": "The nearest surface gap is 18.63 mm in both meshes. The collision pair keeps a 19.09 mm gap."
+    },
+    {
+      "id": "J036",
+      "pair": "Right figure / center figure",
+      "intent": "Keep individual pieces separate",
+      "status": "PASS",
+      "note": "The nearest surface gap is 18.63 mm in both meshes. The collision pair keeps a 19.09 mm gap."
+    }
+  ],
+  "evidence_inspected": [
+    "01_hero_blind.png",
+    "02_multiview_sheet.png",
+    "03_clay_wire_sheet.png",
+    "04_closeup_joints.png",
+    "05_cross_section.png",
+    "06_export_reimport_compare.png",
+    "reimport_metrics.json",
+    "metrics.json",
+    "hina-three-attendants.glb",
+    "hina-three-attendants.fbx",
+    "hina-three-attendants_lod1.fbx",
+    "hina-three-attendants_collider.fbx",
+    "textures/albedo.png",
+    "textures/normal.png",
+    "textures/ao.png",
+    "textures/roughness.png",
+    "textures/metallic.png",
+    "textures/metallic_smoothness.png",
+    "previews/hero.webp",
+    "previews/closeup.webp",
+    "previews/front.webp",
+    "previews/back.webp",
+    "previews/side.webp",
+    "previews/top.webp"
+  ],
+  "artifact_sha256": {
+    "hina-three-attendants.fbx": "271dee162df38c0abd19547a2892dbab3313968a8c3f2afe9270fa5f76822fb1",
+    "hina-three-attendants.glb": "71517f72b8a30c82da9fc87d9349a0caaf9b717d0ce3d0037e39c2f4c6c6f67c",
+    "hina-three-attendants_collider.fbx": "33c90a8dc4c047585eace702edbcc392a09bc52d02e680029a08a4ee441dacba",
+    "hina-three-attendants_lod1.fbx": "8ea1f6f233892e744301f31ebd7f0bb02da0ff991458a19eae41bea4f8efe813"
+  }
+}

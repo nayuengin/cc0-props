@@ -1,0 +1,215 @@
+{
+  "prop_id": "setsubun-door-plaque",
+  "budget_tier": "small",
+  "budget_range_tris": [
+    150,
+    2000
+  ],
+  "triangles": 1860,
+  "polygons": 968,
+  "vertices": 936,
+  "invalid_vertices": 0,
+  "degenerate_faces": 0,
+  "zero_length_edges": 0,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "loose_vertices": 0,
+  "missing_material_faces": 0,
+  "uv_layers_min": 2,
+  "bbox_min_m": [
+    -0.055,
+    -0.0132,
+    0.0
+  ],
+  "bbox_max_m": [
+    0.055,
+    0.0132,
+    0.1744
+  ],
+  "dimensions_m": [
+    0.11,
+    0.0264,
+    0.1744
+  ],
+  "center_of_mass_m": [
+    0.0,
+    -0.0,
+    0.07888
+  ],
+  "stability_margin_m": 0.006,
+  "wall_mounted": false,
+  "grounded_ok": true,
+  "centered_ok": true,
+  "stable_ok": true,
+  "within_budget": true,
+  "hard_gate_pass": true,
+  "hard_gate_errors": [],
+  "parts": [
+    {
+      "name": "DoorCharm",
+      "triangles": 1860,
+      "vertices": 936,
+      "uv_layers": 2,
+      "smooth_ratio": 0.8285,
+      "materials": [
+        "M_setsubun-door-plaque"
+      ],
+      "bbox_min_m": [
+        -0.055,
+        -0.0132,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.055,
+        0.0132,
+        0.1744
+      ]
+    }
+  ],
+  "built_at_utc": "2026-12-26T07:11:39.309042+00:00",
+  "blender_version": "4.5.13 LTS",
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "lod1_triangles": 1292,
+  "collider_triangles": 482,
+  "collider_mode": "custom",
+  "has_glass": false,
+  "has_emission": false,
+  "files": {
+    "fbx": {
+      "name": "setsubun-door-plaque.fbx",
+      "bytes": 144460,
+      "sha256": "e5453e595fedcbe37b143091360463120b2d699e4b47b059e939bd1c2854aac6"
+    },
+    "glb": {
+      "name": "setsubun-door-plaque.glb",
+      "bytes": 2756944,
+      "sha256": "6c47076a8b3932c7b2d225e2716deee6bf604b63245a39323eeb7fdf1b37b405"
+    },
+    "collider": {
+      "name": "setsubun-door-plaque_collider.fbx",
+      "bytes": 26844,
+      "sha256": "b8606bca853143d023d561b88a353be4bd3b890c51512594cd19044c22bbf08d"
+    },
+    "lod1": {
+      "name": "setsubun-door-plaque_lod1.fbx",
+      "bytes": 56716,
+      "sha256": "f6136d4d459d9cc8f61132f354a796400ead09fae36069bef69dc946d091a3b4"
+    }
+  },
+  "textures": {
+    "albedo": {
+      "name": "albedo.png",
+      "bytes": 891758
+    },
+    "roughness": {
+      "name": "roughness.png",
+      "bytes": 433418
+    },
+    "metallic": {
+      "name": "metallic.png",
+      "bytes": 1097
+    },
+    "normal": {
+      "name": "normal.png",
+      "bytes": 853479
+    },
+    "ao": {
+      "name": "ao.png",
+      "bytes": 123864
+    },
+    "metallic_smoothness": {
+      "name": "metallic_smoothness.png",
+      "bytes": 601780
+    }
+  },
+  "reimport": {
+    "fbx": {
+      "ok": true,
+      "file": "setsubun-door-plaque.fbx",
+      "file_bytes": 144460,
+      "mesh_objects": 1,
+      "vertices": 936,
+      "triangles": 1860,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_setsubun-door-plaque"
+      ],
+      "bbox_min_m": [
+        -0.055,
+        -0.0132,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.055,
+        0.0132,
+        0.1744
+      ],
+      "dimensions_m": [
+        0.11,
+        0.0264,
+        0.1744
+      ]
+    },
+    "lod1": {
+      "ok": true,
+      "file": "setsubun-door-plaque_lod1.fbx",
+      "file_bytes": 56716,
+      "mesh_objects": 1,
+      "vertices": 652,
+      "triangles": 1292,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_setsubun-door-plaque"
+      ],
+      "bbox_min_m": [
+        -0.055,
+        -0.0132,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.055,
+        0.0132,
+        0.1744
+      ],
+      "dimensions_m": [
+        0.11,
+        0.02639,
+        0.1744
+      ]
+    },
+    "glb": {
+      "ok": true,
+      "file": "setsubun-door-plaque.glb",
+      "file_bytes": 2756944,
+      "mesh_objects": 1,
+      "vertices": 1462,
+      "triangles": 1860,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_setsubun-door-plaque"
+      ],
+      "bbox_min_m": [
+        -0.055,
+        -0.0132,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.055,
+        0.0132,
+        0.1744
+      ],
+      "dimensions_m": [
+        0.11,
+        0.0264,
+        0.1744
+      ]
+    }
+  }
+}

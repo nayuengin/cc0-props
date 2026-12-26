@@ -1,0 +1,224 @@
+{
+  "prop_id": "hina-tiered-dais",
+  "round": 2,
+  "reviewed_at": "2026-12-26T16:39:33+09:00",
+  "blind_identification": "A miniature three-tier ceremonial display platform for dolls or ornaments. Three red-covered platforms each have a striped gold-edged valance hanging in front of a dark stepped cabinet.",
+  "evidence_inspected": [
+    "01_hero_blind.png",
+    "02_multiview_sheet.png",
+    "03_clay_wire_sheet.png",
+    "04_closeup_joints.png",
+    "05_cross_section.png",
+    "06_export_reimport_compare.png"
+  ],
+  "parts_checked": [
+    {
+      "id": "0-body",
+      "name": "Continuous dark cabinet, back, full sole and lacquered side cheeks",
+      "status": "PASS"
+    },
+    {
+      "id": "0-step1",
+      "name": "Tier 1 riser, felt deck and turned front nose",
+      "status": "PASS"
+    },
+    {
+      "id": "0-hem1",
+      "name": "Tier 1 woven face, inside return and lower edge",
+      "status": "PASS"
+    },
+    {
+      "id": "0-ends1",
+      "name": "Tier 1 left and right gold end faces",
+      "status": "PASS"
+    },
+    {
+      "id": "0-step2",
+      "name": "Tier 2 riser, felt deck and turned front nose",
+      "status": "PASS"
+    },
+    {
+      "id": "0-hem2",
+      "name": "Tier 2 woven face, inside return and lower edge",
+      "status": "PASS"
+    },
+    {
+      "id": "0-ends2",
+      "name": "Tier 2 left and right gold end faces",
+      "status": "PASS"
+    },
+    {
+      "id": "0-step3",
+      "name": "Tier 3 riser, felt deck and turned front nose",
+      "status": "PASS"
+    },
+    {
+      "id": "0-hem3",
+      "name": "Tier 3 woven face, inside return and lower edge",
+      "status": "PASS"
+    },
+    {
+      "id": "0-ends3",
+      "name": "Tier 3 left and right gold end faces",
+      "status": "PASS"
+    }
+  ],
+  "joints_checked": [
+    {
+      "id": "J01",
+      "pair": "Riser 1 / deck 1",
+      "intent": "Support a level display surface",
+      "status": "PASS",
+      "note": "Riser at Y-154.5 reaches Z50 under the return. The nose rolls through Z58.6 and Z60.3 into Z61. Clear flat depth 105 mm."
+    },
+    {
+      "id": "J02",
+      "pair": "Deck 1 / hanging face 1",
+      "intent": "Suspend the valance across the whole leading edge",
+      "status": "PASS",
+      "note": "Shared front line at Y-157.02, Z53.7 and shared inner root at Y-155.59, Z50. No exposed break at any of the 33 full or 17 reduced cross sections."
+    },
+    {
+      "id": "J03",
+      "pair": "Hem 1 / return 1",
+      "intent": "Close the folded bottom without striking the wall",
+      "status": "PASS",
+      "note": "Alternating full edge levels Z34.5 and Z32.4, thickness 1.19 and 1.85. Reduced edge at Z32.4 remains closed, 1.85 thick. Wall clearance 1.15."
+    },
+    {
+      "id": "J04",
+      "pair": "Drop 1 / left cheek",
+      "intent": "Bind the end of the cloth and close its root",
+      "status": "PASS",
+      "note": "X-232.5. End area 22.617 / 32.397 square mm. One 3.967 edge joins cheek, three edges totaling 35.891 / 40.756 meet wrap. The end is gold through its depth at Z43."
+    },
+    {
+      "id": "J05",
+      "pair": "Drop 1 / right cheek",
+      "intent": "Bind the end of the cloth and close its root",
+      "status": "PASS",
+      "note": "X232.5. End area 22.617 / 32.397 square mm. One 3.967 edge joins cheek, three edges totaling 35.891 / 40.756 meet wrap. The end is gold through its depth at Z43."
+    },
+    {
+      "id": "J06",
+      "pair": "Riser 2 / deck 2",
+      "intent": "Support a level display surface",
+      "status": "PASS",
+      "note": "Riser at Y-49.5 reaches Z111 under the return. The nose rolls through Z119.6 and Z121.3 into Z122. Clear flat depth 105 mm."
+    },
+    {
+      "id": "J07",
+      "pair": "Deck 2 / hanging face 2",
+      "intent": "Suspend the valance across the whole leading edge",
+      "status": "PASS",
+      "note": "Shared front line at Y-52.02, Z114.7 and shared inner root at Y-50.59, Z111. No exposed break at any of the 33 full or 17 reduced cross sections."
+    },
+    {
+      "id": "J08",
+      "pair": "Hem 2 / return 2",
+      "intent": "Close the folded bottom without striking the wall",
+      "status": "PASS",
+      "note": "Alternating full edge levels Z95.5 and Z93.4, thickness 1.19 and 1.85. Reduced edge at Z93.4 remains closed, 1.85 thick. Wall clearance 1.15."
+    },
+    {
+      "id": "J09",
+      "pair": "Drop 2 / left cheek",
+      "intent": "Bind the end of the cloth and close its root",
+      "status": "PASS",
+      "note": "X-232.5. End area 22.617 / 32.397 square mm. One 3.967 edge joins cheek, three edges totaling 35.891 / 40.756 meet wrap. The end is gold through its depth at Z104."
+    },
+    {
+      "id": "J10",
+      "pair": "Drop 2 / right cheek",
+      "intent": "Bind the end of the cloth and close its root",
+      "status": "PASS",
+      "note": "X232.5. End area 22.617 / 32.397 square mm. One 3.967 edge joins cheek, three edges totaling 35.891 / 40.756 meet wrap. The end is gold through its depth at Z104."
+    },
+    {
+      "id": "J11",
+      "pair": "Riser 3 / deck 3",
+      "intent": "Support a level display surface",
+      "status": "PASS",
+      "note": "Riser at Y55.5 reaches Z172 under the return. The nose rolls through Z180.6 and Z182.3 into Z183. Clear flat depth 101.25 mm."
+    },
+    {
+      "id": "J12",
+      "pair": "Deck 3 / hanging face 3",
+      "intent": "Suspend the valance across the whole leading edge",
+      "status": "PASS",
+      "note": "Shared front line at Y52.98, Z175.7 and shared inner root at Y54.41, Z172. No exposed break at any of the 33 full or 17 reduced cross sections."
+    },
+    {
+      "id": "J13",
+      "pair": "Hem 3 / return 3",
+      "intent": "Close the folded bottom without striking the wall",
+      "status": "PASS",
+      "note": "Alternating full edge levels Z156.5 and Z154.4, thickness 1.19 and 1.85. Reduced edge at Z154.4 remains closed, 1.85 thick. Wall clearance 1.15."
+    },
+    {
+      "id": "J14",
+      "pair": "Drop 3 / left cheek",
+      "intent": "Bind the end of the cloth and close its root",
+      "status": "PASS",
+      "note": "X-232.5. End area 22.617 / 32.397 square mm. One 3.967 edge joins cheek, three edges totaling 35.891 / 40.756 meet wrap. The end is gold through its depth at Z165."
+    },
+    {
+      "id": "J15",
+      "pair": "Drop 3 / right cheek",
+      "intent": "Bind the end of the cloth and close its root",
+      "status": "PASS",
+      "note": "X232.5. End area 22.617 / 32.397 square mm. One 3.967 edge joins cheek, three edges totaling 35.891 / 40.756 meet wrap. The end is gold through its depth at Z165."
+    },
+    {
+      "id": "J16",
+      "pair": "Side cheeks / wrap",
+      "intent": "Close the cabinet around all three steps",
+      "status": "PASS",
+      "note": "Each side shares 21 edges totaling 985.815 with the wrap in addition to the three end roots. Neither side has an internal double wall."
+    },
+    {
+      "id": "J17",
+      "pair": "Rear / upper tread / base",
+      "intent": "Carry the top into the back and foot",
+      "status": "PASS",
+      "note": "Top runs to Y156.75, Z183. The 0.75 bevel returns to Y157.5, Z182.25. Vertical back and underside share the full lower edge."
+    },
+    {
+      "id": "J18",
+      "pair": "Sole / ground / collision",
+      "intent": "Support all tiers on a common plane",
+      "status": "PASS",
+      "note": "All three box bottoms tile the rendered ground region at Z0. Projected mass center is interior at both levels and all nine deck probes agree."
+    }
+  ],
+  "findings": [],
+  "summary": "The red shelves, patterned drops and dark stepped stand read as a miniature ceremonial dais. The front foot stays brown all the way down and all six hanging ends now carry the gold material around the corner in both detail levels. The folded lips have real returns, clear the risers and share continuous roots with the body. All three usable levels and the full rectangular foot have matching support.",
+  "structural_review": {
+    "fastening": "The stepped cabinet, tread coverings and projecting valances form one closed skin. The drop returns under the front rim through a 1.09 mm recess above each riser. Cross sections and isolated caps show continuous edges around each free lip. No separate ornament or unsupported sheet relies on a painted contact.",
+    "load_path": "Each flat deck runs across 465 mm and feeds the stepped side walls and continuous body. Shelf loads lead down to the rectangular underside. Hanging fabric is carried at its upper fold. The 1.15 mm clearance behind its lower edge is open by design.",
+    "stability": "Display and collider start at Z0 over X +/-232.5 and Y -154.5 to 157.5. Floor unions measure 145079.997 and 145079.995 square mm. Uniform solid centroid projections at X near zero and Y 35.897 / 35.862 leave over 121 mm to the nearest edge.",
+    "material_grain_direction": "Fine red felt runs over the flat decks and noses. Sixteen repeated stripe groups hang vertically inside the gold binding. The low contrast dark lacquer pattern runs across the back and along the sides. Reflections change with the light. In the unlit view the gold weave retains texture without a painted glint. Grayscale and ten small placements retain three distinct ledges. The simplified hem is straighter at distance."
+  },
+  "measurements": {
+    "sha256": {
+      "hina-tiered-dais.glb": "99e50ef2ff692008116a86ff5ac2384ed66e928f2d1c529219a1789569e160cc",
+      "hina-tiered-dais.fbx": "c19ba62821123a726da159df04e1d94e704618a36d4842a3d4c32c98fd7e7917",
+      "hina-tiered-dais_lod1.fbx": "ab60534ed3da8648eba4f396cdff6140c17c364b7931c5d65c4dd7b48b2f3ce3",
+      "hina-tiered-dais_collider.fbx": "370b503c9db598fff80bba16d60bd05ec70673ebf66de2d057332d8604efca59"
+    },
+    "method": "Six raw views and supplemental magnified projections, sections and bilinear map samples from the exports. Dimensions in mm, Y-up source metres converted by (X,-Z,Y) x 1000. Component indices are zero-based in FBX connectivity order. Triangle indices use polygon order and fan diagonals unless specified. Static mesh and texture assessment only.",
+    "geometry": "465 x 315 x 183. Full FBX 990 vertices / 1976 triangles, LOD1 510 / 1016. Each is a single coherently wound closed component with paired edges and no degenerate, crossing or coincident patches. GLB positions and both UV sets match full FBX, maximum normal difference 0.000040. LOD1 has two concave 24-corner planar sides. A naive fan gave 72 reversed normal corners, 10 orientation breaks and 104 overlap pairs per UV layer. Both native outlines are simple. Constrained triangulation of their YZ boundaries preserves area and gives zero such errors. Minimum normal to face dot 0.92515.",
+    "uv": "Both layers on all three outputs have nine matching islands within 0.015625 to 0.984375 and zero positive overlap on the actual outlines. Minimum gaps at 1024 are 26.834 and 23.200 px, area fractions 0.80184 and 0.80408. Peak directional ratios 1 on sides, 1.6 on caps and 5.788 on the wrap. Close views of front, underside, side roots and rear show no torn motif or exposed filler.",
+    "maps": "External 1024 albedo, normal and AO/roughness/metallic channels exactly match the GLB. Both FBX files reference the texture set. Smoothness alpha equals 255 minus roughness and red equals metallic. Checked tangents and binormals, deriving the reduced basis from UV gradients. Minimum mapped face dots GLB / full / low 0.86587 / 0.86587 / 0.86828 over 88920 / 88920 / 45720 samples. The transition at the upper diagonal of each gold cap meets the dark supporting cheek under the red fold.",
+    "foot_retest": "At each of Z0.20, 0.75 and 4, 211 front rays from X -232.42 to +232.42 on each output give mean red 38.95, 38.90, 38.77 and maxima 41.35, 41.65, 40.94. No red line. Albedo rows 1006 / 1007 / 1008 over columns 16 through 1007 average R 39.10 / 38.92 / 39.04, roughness 88.85 / 88.55 / 88.66. The adjacent padding stays brown.",
+    "cap_retest": "Rays through both ends at Y -156.30, Z43 with tier offsets (105,61) hit gold RGB red 202.4 to 232.0, metallic 186, roughness 92 on every export. Front, underside and back are gold around the fold. All six cap charts were sampled across both triangles including edges. Full caps have M186 throughout. Each low cap has a bilinear corner attenuation within 0.062 by 0.095 mm at its lower tip, minimum M139.5 and AO191.25 at the vertex. This subtexel spot retains the gold hue and forms no visible strip or dark end at use scale. Checked the caps both isolated by chart and against the cheek, including a 4 mm view of the corner.",
+    "collider": "Three closed convex 12-triangle boxes, from Z0 to 61, 122 and 183. Y boundaries -154.5, -49.5, 55.5, 157.5. Internal separations 0 and 0.00000373 from float precision. Nine vertical probes at X0.61 and Y -154.21, -101 and -56.9 plus 105 per tier enter at 0 and exit on the correct shelf for every render mesh and the collider. Only the ornamental projection of up to 3 mm and rounded edge are simplified."
+  },
+  "verdict": "PASS",
+  "severity_counts": {
+    "S0": 0,
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+  }
+}

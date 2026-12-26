@@ -1,0 +1,59 @@
+{
+  "id": "demon-target-board",
+  "name_ja": "豆まき用の鬼の的",
+  "name_en": "Oni Bean-Throwing Target",
+  "category": "setsubun",
+  "budget_tier": "small",
+  "tags": [
+    "豆まき",
+    "節分",
+    "鬼",
+    "的当て",
+    "的",
+    "木製",
+    "赤鬼",
+    "遊び",
+    "福豆",
+    "setsubun",
+    "oni",
+    "target",
+    "easel",
+    "bean throwing",
+    "festival",
+    "game"
+  ],
+  "description_ja": "赤と白の同心円の真ん中に、小さな赤鬼を描いた豆まきの的です。直径30cmの木の円板を三脚に載せました。",
+  "description_en": "A little red ogre marks the centre of this bean-throwing target. The 30 cm wooden disc rests on the ledge of a three-legged easel.",
+  "license": "CC0-1.0",
+  "triangles": 1700,
+  "lod1_triangles": 1112,
+  "collider_triangles": 260,
+  "dimensions_m": [
+    0.3,
+    0.22419,
+    0.36042
+  ],
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "has_glass": false,
+  "has_emission": false,
+  "formats": [
+    "fbx",
+    "glb",
+    "collider",
+    "lod1",
+    "unitypackage"
+  ],
+  "pbr_maps": [
+    "albedo",
+    "ao",
+    "metallic",
+    "metallic_smoothness",
+    "normal",
+    "roughness"
+  ],
+  "script_path": "scripts/props/setsubun/demon-target-board.py",
+  "hard_gate_pass": true,
+  "unity_verified": true,
+  "unity_version": "2022.3.22f1"
+}

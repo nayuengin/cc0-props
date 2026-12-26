@@ -1,0 +1,57 @@
+{
+  "id": "laser-printer",
+  "name_ja": "卓上レーザープリンター",
+  "name_en": "Desktop Laser Printer",
+  "category": "office",
+  "budget_tier": "small",
+  "tags": [
+    "オフィス",
+    "事務所",
+    "事務機器",
+    "プリンター",
+    "印刷機",
+    "レーザープリンター",
+    "書類",
+    "卓上",
+    "office",
+    "desktop",
+    "laser printer",
+    "printing",
+    "paper",
+    "equipment"
+  ],
+  "description_ja": "白い筐体に水色のボタンが2つ並ぶ卓上レーザープリンターです。前面には引き手の付いた給紙トレーと黒い排紙口があり、背面には通気溝が並びます。",
+  "description_en": "A white desktop laser printer with two pale blue buttons, a recessed drawer pull and a black output shelf. A row of narrow cooling vents runs across the back.",
+  "license": "CC0-1.0",
+  "triangles": 1966,
+  "lod1_triangles": 1214,
+  "collider_triangles": 156,
+  "dimensions_m": [
+    0.41,
+    0.32,
+    0.218
+  ],
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "has_glass": false,
+  "has_emission": false,
+  "formats": [
+    "fbx",
+    "glb",
+    "collider",
+    "lod1",
+    "unitypackage"
+  ],
+  "pbr_maps": [
+    "albedo",
+    "ao",
+    "metallic",
+    "metallic_smoothness",
+    "normal",
+    "roughness"
+  ],
+  "script_path": "scripts/props/office/laser-printer.py",
+  "hard_gate_pass": true,
+  "unity_verified": true,
+  "unity_version": "2022.3.22f1"
+}

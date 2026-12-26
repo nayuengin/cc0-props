@@ -1,0 +1,199 @@
+{
+  "prop_id": "hina-imperial-pair",
+  "round": 2,
+  "blind_identification": "Two ornamental Japanese Hina dolls on adjacent patterned stands, one with a tall black hat and baton, the other with a crown and open fan.",
+  "evidence_inspected": [
+    "01_hero_blind.png",
+    "02_multiview_sheet.png",
+    "03_clay_wire_sheet.png",
+    "04_closeup_joints.png",
+    "05_cross_section.png",
+    "06_export_reimport_compare.png"
+  ],
+  "summary": "Each ornament is a single solid figure on its own broad stand. The fan, baton and headpieces keep a distinct outline from the front and side. The close views and centre cuts show solid connections through the hands and heads. Both stands rest at the same height.",
+  "structural_review": {
+    "fastening": "The blue and red figures each form one closed volume. The plinth, robe, neck, head and ornament share successive rings. The projecting hands narrow into short supports and join the backs of the accessories around complete loops. A casting or carving can carry these details without separate hardware.",
+    "load_path": "Each accessory loads its own sleeve and robe. The cap and crown bear through the head and a 22 mm wide neck. Each robe continues into a 22 mm tall stand, with no hidden closure across the joint.",
+    "stability": "On a level plane, the two 103.6 by 84.6 mm soles each have 8730.68 square mm in contact. At uniform solid density the projected centres are 41.57 and 41.46 mm inside their respective support boundaries in the GLB. Both margins exceed 41.59 mm in the lighter mesh. The display carries its own weight.",
+    "material_grain_direction": "The robes, cheeks, hair, fan ribs and pedestal motifs read as paint on a shaped ornament. The baton has a lengthwise finish. The painted patterns carry no directional structural load. The coloured diamonds continue around the base corners, and the gold and dark finishes have different reflectance."
+  },
+  "parts_checked": [
+    {
+      "id": "P01",
+      "name": "Left black and gold stand",
+      "status": "Rounded footprint, continuous trim and flat underside"
+    },
+    {
+      "id": "P02",
+      "name": "Blue robe and folded hands",
+      "status": "Patterns stay aligned with the front opening and the rear hem"
+    },
+    {
+      "id": "P03",
+      "name": "Left head and court cap",
+      "status": "Both wings and stem retain thickness"
+    },
+    {
+      "id": "P04",
+      "name": "Baton",
+      "status": "35.5 mm tall with a bevel on its front edge"
+    },
+    {
+      "id": "P05",
+      "name": "Right black and gold stand",
+      "status": "Continuous trim and flat underside"
+    },
+    {
+      "id": "P06",
+      "name": "Red robe and folded hands",
+      "status": "The cuff emerges beneath the fan and joins the body"
+    },
+    {
+      "id": "P07",
+      "name": "Right head and crown",
+      "status": "Crown points and painted red details survive the reduction"
+    },
+    {
+      "id": "P08",
+      "name": "Open fan",
+      "status": "47.2 mm span with a continuous edge and painted ribs"
+    },
+    {
+      "id": "P09",
+      "name": "Two collision hulls",
+      "status": "Two closed meshes of 28 and 36 triangles, aligned with the separate stands"
+    }
+  ],
+  "joints_checked": [
+    {
+      "id": "J01",
+      "pair": "Left stand to shelf",
+      "intent": "Level bearing",
+      "note": "The entire sole lies at height zero. The corner bevel begins above the sole.",
+      "status": "Seated"
+    },
+    {
+      "id": "J02",
+      "pair": "Right stand to shelf",
+      "intent": "Level bearing",
+      "note": "The second sole also lies at height zero. The clear space between stands is 12 mm.",
+      "status": "Seated"
+    },
+    {
+      "id": "J03",
+      "pair": "Left stand to blue robe",
+      "intent": "Carry the seated figure",
+      "note": "The top at 22 mm turns inward and rises into the hem.",
+      "status": "Continuous"
+    },
+    {
+      "id": "J04",
+      "pair": "Right stand to red robe",
+      "intent": "Carry the seated figure",
+      "note": "The same continuous transition is present on the opposite side.",
+      "status": "Continuous"
+    },
+    {
+      "id": "J05",
+      "pair": "Blue robe to head",
+      "intent": "Support the head",
+      "note": "The ring at height 81 mm encloses 370.44 square mm at full detail.",
+      "status": "Continuous"
+    },
+    {
+      "id": "J06",
+      "pair": "Red robe to head",
+      "intent": "Support the head",
+      "note": "The ring at height 81 mm encloses 370.44 square mm at full detail.",
+      "status": "Continuous"
+    },
+    {
+      "id": "J07",
+      "pair": "Left head to cap and wings",
+      "intent": "Hold the cap upright",
+      "note": "A continuous brim leads into the wing roots and the 12 mm wide upper stem. The wings have a 2.3 mm outer edge.",
+      "status": "Continuous"
+    },
+    {
+      "id": "J08",
+      "pair": "Right head to crown",
+      "intent": "Hold the crown",
+      "note": "The hair tapers to a 16 by 14 mm section at 110 mm. The crown flares above it.",
+      "status": "Continuous"
+    },
+    {
+      "id": "J09",
+      "pair": "Blue robe to hands",
+      "intent": "Support the central grip",
+      "note": "The raised cuff narrows from 28.4 mm wide into the grip.",
+      "status": "Continuous"
+    },
+    {
+      "id": "J10",
+      "pair": "Hands to baton",
+      "intent": "Support the upright baton",
+      "note": "A 4.4 by 4.6 mm neck with section area 15.24 square mm joins the 2.6 mm thick baton at its back face.",
+      "status": "Continuous"
+    },
+    {
+      "id": "J11",
+      "pair": "Red robe to hands",
+      "intent": "Support the fan",
+      "note": "The opposite cuff also spans 28.4 mm before it narrows.",
+      "status": "Continuous"
+    },
+    {
+      "id": "J12",
+      "pair": "Hands to fan",
+      "intent": "Support the spread fan",
+      "note": "A 15.24 square mm neck meets the back of the 2.6 mm thick leaf without emerging through its face.",
+      "status": "Continuous"
+    },
+    {
+      "id": "J13",
+      "pair": "Left collision hull to shelf",
+      "intent": "Level bearing",
+      "note": "Four bottom vertices at zero enclose 8798.4 square mm. The top reaches 154 mm.",
+      "status": "Seated"
+    },
+    {
+      "id": "J14",
+      "pair": "Right collision hull to shelf",
+      "intent": "Level bearing",
+      "note": "Four bottom vertices at zero enclose 8798.4 square mm. The top reaches 124 mm.",
+      "status": "Seated"
+    }
+  ],
+  "export_checks": {
+    "geometry": "224 by 87 by 154 mm overall, with the origin between the feet at floor level. FBX and GLB each give 1888 triangles, and the lighter FBX gives 1464. Each contains two closed outward shells, no open edges, no collapsed triangles and no crossing surfaces. The concave quad behind the baton was split along its interior diagonal. The corresponding GLB triangles confirm the winding.",
+    "surface": "On both UV sets of all three meshes, polygon intersections gave zero positive-area overlaps and no flat or mirrored triangles. The 26 islands have at least 15 pixels of separation at 1024. Embedded base colour, normal, occlusion, roughness and metal channels match the separate maps. The packed smoothness equals inverted roughness. Both FBX files reference the colour, normal, metallic and roughness maps.",
+    "views": "The six supplied images include bottom and side views, a checker, two vertical cuts and the three reimports. Additional backface-culled projections from both sides of the grips, below the stands, behind the robes and above the crowns verified the silhouettes, relief and texture placement in both detail levels."
+  },
+  "findings": [],
+  "verdict": "PASS",
+  "severity_counts": {
+    "S0": 0,
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+  },
+  "sha256": {
+    "assets/props/hina-imperial-pair/hina-imperial-pair.fbx": "d00f32babe746c1196a45470a117be22af9e247d2407869a00b46f57159be1cb",
+    "assets/props/hina-imperial-pair/hina-imperial-pair.glb": "06bed17e880f1b91253f321aae60a3033affdeaa8833462c09272a8c1fcf1e4a",
+    "assets/props/hina-imperial-pair/hina-imperial-pair_collider.fbx": "4cf89a3d8f7e22b85c2962de1f4246d4bb495c993aa083dc4bf28482defb031a",
+    "assets/props/hina-imperial-pair/hina-imperial-pair_lod1.fbx": "79b522b88163806c4da4317d98349ea7457050f67c7e9054620a599f17cddfef",
+    "assets/props/hina-imperial-pair/textures/albedo.png": "f39f1c96ce47e0b2b93023c382ec82229ae3ea1d894732a538fb7cdc43d329ed",
+    "assets/props/hina-imperial-pair/textures/ao.png": "30e41b7079583bd01ed2fcf0683afde14e4e043fe24ad90168be7b7dec2a310d",
+    "assets/props/hina-imperial-pair/textures/metallic.png": "a1d92640172c43a046b44f88e9f8b8177e3a1e1e2b55831428b1d068dd2f0e96",
+    "assets/props/hina-imperial-pair/textures/metallic_smoothness.png": "948f638a18e29e15996dd112c96b7eca27fec8bb42b2fb5d4dfa32d11188548d",
+    "assets/props/hina-imperial-pair/textures/normal.png": "dab05a55d359972a31d3b3d29bb944b5a31a9bf23f2b6ed6fcd41c37e3970dda",
+    "assets/props/hina-imperial-pair/textures/roughness.png": "bfebac5317ebfbbb71c6e90c94989206ecf5adab6fd2a07111e4dfe6ac5bf728",
+    "reviews/hina-imperial-pair/evidence_raw/r2/01_hero_blind.png": "8eb62738024019f1a81a9c28bacba19de5b29b08129f947d79f995d5477d98c4",
+    "reviews/hina-imperial-pair/evidence_raw/r2/02_multiview_sheet.png": "0c977dea431aa9875d16a2e30d849e71d39db12e48635eea425ae6bc17aef681",
+    "reviews/hina-imperial-pair/evidence_raw/r2/03_clay_wire_sheet.png": "9d2bc21599078f6c386174425ae2692593c465202ee3656e5a40f68ed880a7fd",
+    "reviews/hina-imperial-pair/evidence_raw/r2/04_closeup_joints.png": "3f9cb2fcfa2d08e9f7a53b58e543fd9b56d94c6d4b638075ac48e3aafe294eea",
+    "reviews/hina-imperial-pair/evidence_raw/r2/05_cross_section.png": "ceb2d2b424455104f0f64f21f70bffc2f2e4552b6e30535796d184c8135a6b38",
+    "reviews/hina-imperial-pair/evidence_raw/r2/06_export_reimport_compare.png": "28541d1d0e2ebd2ad7bac121ac8cbe8fb159b98dbfeb16c1d66cdbbfff0443a9"
+  },
+  "reviewed_at": "2026-12-26T16:17:29+09:00"
+}

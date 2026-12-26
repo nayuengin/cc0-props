@@ -1,0 +1,535 @@
+{
+  "prop_id": "park-bench-cast-iron",
+  "budget_tier": "furniture",
+  "budget_range_tris": [
+    600,
+    8000
+  ],
+  "triangles": 7994,
+  "polygons": 4511,
+  "vertices": 4163,
+  "invalid_vertices": 0,
+  "degenerate_faces": 0,
+  "zero_length_edges": 0,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "loose_vertices": 0,
+  "missing_material_faces": 0,
+  "uv_layers_min": 2,
+  "bbox_min_m": [
+    -0.76,
+    -0.31,
+    0.0
+  ],
+  "bbox_max_m": [
+    0.76,
+    0.31,
+    0.80038
+  ],
+  "dimensions_m": [
+    1.52,
+    0.62,
+    0.80038
+  ],
+  "center_of_mass_m": [
+    -0.0,
+    0.04004,
+    0.4679
+  ],
+  "stability_margin_m": 0.26996,
+  "wall_mounted": false,
+  "grounded_ok": true,
+  "centered_ok": true,
+  "stable_ok": true,
+  "within_budget": true,
+  "hard_gate_pass": true,
+  "hard_gate_errors": [],
+  "parts": [
+    {
+      "name": "end_casting_left",
+      "triangles": 2952,
+      "vertices": 1490,
+      "uv_layers": 2,
+      "smooth_ratio": 0.6787,
+      "materials": [
+        "M_park-bench-cast-iron"
+      ],
+      "bbox_min_m": [
+        -0.76,
+        -0.31,
+        0.0
+      ],
+      "bbox_max_m": [
+        -0.63,
+        0.31,
+        0.8004
+      ]
+    },
+    {
+      "name": "end_casting_right",
+      "triangles": 2952,
+      "vertices": 1490,
+      "uv_layers": 2,
+      "smooth_ratio": 0.6787,
+      "materials": [
+        "M_park-bench-cast-iron"
+      ],
+      "bbox_min_m": [
+        0.63,
+        -0.31,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.76,
+        0.31,
+        0.8004
+      ]
+    },
+    {
+      "name": "seat_slat_1",
+      "triangles": 40,
+      "vertices": 22,
+      "uv_layers": 2,
+      "smooth_ratio": 0.3793,
+      "materials": [
+        "M_park-bench-cast-iron"
+      ],
+      "bbox_min_m": [
+        -0.693,
+        -0.2491,
+        0.4221
+      ],
+      "bbox_max_m": [
+        0.693,
+        -0.18,
+        0.4517
+      ]
+    },
+    {
+      "name": "seat_slat_2",
+      "triangles": 40,
+      "vertices": 22,
+      "uv_layers": 2,
+      "smooth_ratio": 0.3793,
+      "materials": [
+        "M_park-bench-cast-iron"
+      ],
+      "bbox_min_m": [
+        -0.693,
+        -0.1697,
+        0.431
+      ],
+      "bbox_max_m": [
+        0.693,
+        -0.1015,
+        0.4545
+      ]
+    },
+    {
+      "name": "seat_slat_3",
+      "triangles": 40,
+      "vertices": 22,
+      "uv_layers": 2,
+      "smooth_ratio": 0.3793,
+      "materials": [
+        "M_park-bench-cast-iron"
+      ],
+      "bbox_min_m": [
+        -0.693,
+        -0.0913,
+        0.4216
+      ],
+      "bbox_max_m": [
+        0.693,
+        -0.0223,
+        0.4499
+      ]
+    },
+    {
+      "name": "seat_slat_4",
+      "triangles": 40,
+      "vertices": 22,
+      "uv_layers": 2,
+      "smooth_ratio": 0.3793,
+      "materials": [
+        "M_park-bench-cast-iron"
+      ],
+      "bbox_min_m": [
+        -0.693,
+        -0.0128,
+        0.4126
+      ],
+      "bbox_max_m": [
+        0.693,
+        0.0562,
+        0.4406
+      ]
+    },
+    {
+      "name": "seat_slat_5",
+      "triangles": 40,
+      "vertices": 22,
+      "uv_layers": 2,
+      "smooth_ratio": 0.3793,
+      "materials": [
+        "M_park-bench-cast-iron"
+      ],
+      "bbox_min_m": [
+        -0.693,
+        0.0663,
+        0.4103
+      ],
+      "bbox_max_m": [
+        0.693,
+        0.1345,
+        0.4339
+      ]
+    },
+    {
+      "name": "seat_carriage_bolts",
+      "triangles": 750,
+      "vertices": 435,
+      "uv_layers": 2,
+      "smooth_ratio": 0.9412,
+      "materials": [
+        "M_park-bench-cast-iron"
+      ],
+      "bbox_min_m": [
+        -0.6659,
+        -0.2277,
+        0.3958
+      ],
+      "bbox_max_m": [
+        0.6659,
+        0.1122,
+        0.4603
+      ]
+    },
+    {
+      "name": "back_slat_1",
+      "triangles": 40,
+      "vertices": 22,
+      "uv_layers": 2,
+      "smooth_ratio": 0.3793,
+      "materials": [
+        "M_park-bench-cast-iron"
+      ],
+      "bbox_min_m": [
+        -0.693,
+        0.1681,
+        0.4632
+      ],
+      "bbox_max_m": [
+        0.693,
+        0.1976,
+        0.5343
+      ]
+    },
+    {
+      "name": "back_slat_2",
+      "triangles": 40,
+      "vertices": 22,
+      "uv_layers": 2,
+      "smooth_ratio": 0.3793,
+      "materials": [
+        "M_park-bench-cast-iron"
+      ],
+      "bbox_min_m": [
+        -0.693,
+        0.1798,
+        0.5462
+      ],
+      "bbox_max_m": [
+        0.693,
+        0.2124,
+        0.6173
+      ]
+    },
+    {
+      "name": "back_slat_3",
+      "triangles": 40,
+      "vertices": 22,
+      "uv_layers": 2,
+      "smooth_ratio": 0.3793,
+      "materials": [
+        "M_park-bench-cast-iron"
+      ],
+      "bbox_min_m": [
+        -0.693,
+        0.1964,
+        0.6284
+      ],
+      "bbox_max_m": [
+        0.693,
+        0.2326,
+        0.6993
+      ]
+    },
+    {
+      "name": "back_slat_4",
+      "triangles": 40,
+      "vertices": 22,
+      "uv_layers": 2,
+      "smooth_ratio": 0.3793,
+      "materials": [
+        "M_park-bench-cast-iron"
+      ],
+      "bbox_min_m": [
+        -0.693,
+        0.2189,
+        0.7092
+      ],
+      "bbox_max_m": [
+        0.693,
+        0.2598,
+        0.7793
+      ]
+    },
+    {
+      "name": "back_carriage_bolts",
+      "triangles": 600,
+      "vertices": 348,
+      "uv_layers": 2,
+      "smooth_ratio": 0.9412,
+      "materials": [
+        "M_park-bench-cast-iron"
+      ],
+      "bbox_min_m": [
+        -0.6659,
+        0.1649,
+        0.489
+      ],
+      "bbox_max_m": [
+        0.6659,
+        0.2651,
+        0.7594
+      ]
+    },
+    {
+      "name": "seat_strap",
+      "triangles": 100,
+      "vertices": 52,
+      "uv_layers": 2,
+      "smooth_ratio": 0.52,
+      "materials": [
+        "M_park-bench-cast-iron"
+      ],
+      "bbox_min_m": [
+        -0.019,
+        -0.241,
+        0.4044
+      ],
+      "bbox_max_m": [
+        0.019,
+        0.1769,
+        0.433
+      ]
+    },
+    {
+      "name": "back_strap",
+      "triangles": 68,
+      "vertices": 36,
+      "uv_layers": 2,
+      "smooth_ratio": 0.5294,
+      "materials": [
+        "M_park-bench-cast-iron"
+      ],
+      "bbox_min_m": [
+        -0.0185,
+        0.169,
+        0.4194
+      ],
+      "bbox_max_m": [
+        0.0185,
+        0.2664,
+        0.7722
+      ]
+    },
+    {
+      "name": "tie_rod",
+      "triangles": 104,
+      "vertices": 58,
+      "uv_layers": 2,
+      "smooth_ratio": 0.5526,
+      "materials": [
+        "M_park-bench-cast-iron"
+      ],
+      "bbox_min_m": [
+        -0.7285,
+        -0.0439,
+        0.2611
+      ],
+      "bbox_max_m": [
+        0.7285,
+        -0.0161,
+        0.2889
+      ]
+    },
+    {
+      "name": "centre_strut",
+      "triangles": 108,
+      "vertices": 56,
+      "uv_layers": 2,
+      "smooth_ratio": 0.7667,
+      "materials": [
+        "M_park-bench-cast-iron"
+      ],
+      "bbox_min_m": [
+        -0.0152,
+        -0.0452,
+        0.2605
+      ],
+      "bbox_max_m": [
+        0.0152,
+        -0.0148,
+        0.4185
+      ]
+    }
+  ],
+  "built_at_utc": "2026-12-26T06:00:13.796753+00:00",
+  "blender_version": "4.5.13 LTS",
+  "texture_resolution": 2048,
+  "has_lod1": true,
+  "lod1_triangles": 5170,
+  "collider_triangles": 564,
+  "collider_mode": "boxes",
+  "has_glass": false,
+  "has_emission": false,
+  "files": {
+    "fbx": {
+      "name": "park-bench-cast-iron.fbx",
+      "bytes": 629068,
+      "sha256": "c79cea68ee622128b2de16fba28118820af60299205b6099566be0887f4ce327"
+    },
+    "glb": {
+      "name": "park-bench-cast-iron.glb",
+      "bytes": 11671288,
+      "sha256": "b26d51c5f05d7d154b0d09b8fd0814a4c354df44e4aa7e226e7d4324cde8a561"
+    },
+    "collider": {
+      "name": "park-bench-cast-iron_collider.fbx",
+      "bytes": 100668,
+      "sha256": "e569aba4d66f4bbe82a04ffc7afdec4a0a05161f2ea7dadea29fe6bda3445156"
+    },
+    "lod1": {
+      "name": "park-bench-cast-iron_lod1.fbx",
+      "bytes": 416092,
+      "sha256": "b2331acf2e814e4893963ff9d3ef8d6236345e5db2b235695a693215bb49821b"
+    }
+  },
+  "textures": {
+    "albedo": {
+      "name": "albedo.png",
+      "bytes": 2468950
+    },
+    "roughness": {
+      "name": "roughness.png",
+      "bytes": 1753911
+    },
+    "metallic": {
+      "name": "metallic.png",
+      "bytes": 23169
+    },
+    "normal": {
+      "name": "normal.png",
+      "bytes": 3568076
+    },
+    "ao": {
+      "name": "ao.png",
+      "bytes": 1545476
+    },
+    "metallic_smoothness": {
+      "name": "metallic_smoothness.png",
+      "bytes": 2480397
+    }
+  },
+  "reimport": {
+    "fbx": {
+      "ok": true,
+      "file": "park-bench-cast-iron.fbx",
+      "file_bytes": 629068,
+      "mesh_objects": 1,
+      "vertices": 4163,
+      "triangles": 7994,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_park-bench-cast-iron"
+      ],
+      "bbox_min_m": [
+        -0.76,
+        -0.31,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.76,
+        0.31,
+        0.80038
+      ],
+      "dimensions_m": [
+        1.52,
+        0.62,
+        0.80038
+      ]
+    },
+    "lod1": {
+      "ok": true,
+      "file": "park-bench-cast-iron_lod1.fbx",
+      "file_bytes": 416092,
+      "mesh_objects": 1,
+      "vertices": 2751,
+      "triangles": 5170,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_park-bench-cast-iron"
+      ],
+      "bbox_min_m": [
+        -0.76,
+        -0.31,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.76,
+        0.31,
+        0.80038
+      ],
+      "dimensions_m": [
+        1.52,
+        0.62,
+        0.80038
+      ]
+    },
+    "glb": {
+      "ok": true,
+      "file": "park-bench-cast-iron.glb",
+      "file_bytes": 11671288,
+      "mesh_objects": 1,
+      "vertices": 9134,
+      "triangles": 7994,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_park-bench-cast-iron"
+      ],
+      "bbox_min_m": [
+        -0.76,
+        -0.31,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.76,
+        0.31,
+        0.80038
+      ],
+      "dimensions_m": [
+        1.52,
+        0.62,
+        0.80038
+      ]
+    }
+  }
+}

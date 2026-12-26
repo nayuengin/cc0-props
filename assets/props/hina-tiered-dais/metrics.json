@@ -1,0 +1,215 @@
+{
+  "prop_id": "hina-tiered-dais",
+  "budget_tier": "small",
+  "budget_range_tris": [
+    150,
+    2000
+  ],
+  "triangles": 1976,
+  "polygons": 1010,
+  "vertices": 990,
+  "invalid_vertices": 0,
+  "degenerate_faces": 0,
+  "zero_length_edges": 0,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "loose_vertices": 0,
+  "missing_material_faces": 0,
+  "uv_layers_min": 2,
+  "bbox_min_m": [
+    -0.2325,
+    -0.1575,
+    0.0
+  ],
+  "bbox_max_m": [
+    0.2325,
+    0.1575,
+    0.183
+  ],
+  "dimensions_m": [
+    0.465,
+    0.315,
+    0.183
+  ],
+  "center_of_mass_m": [
+    0.0,
+    0.01639,
+    0.07466
+  ],
+  "stability_margin_m": 0.14111,
+  "wall_mounted": false,
+  "grounded_ok": true,
+  "centered_ok": true,
+  "stable_ok": true,
+  "within_budget": true,
+  "hard_gate_pass": true,
+  "hard_gate_errors": [],
+  "parts": [
+    {
+      "name": "Hina steps",
+      "triangles": 1976,
+      "vertices": 990,
+      "uv_layers": 2,
+      "smooth_ratio": 0.3802,
+      "materials": [
+        "M_hina-tiered-dais"
+      ],
+      "bbox_min_m": [
+        -0.2325,
+        -0.1575,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.2325,
+        0.1575,
+        0.183
+      ]
+    }
+  ],
+  "built_at_utc": "2026-12-26T07:22:32.167417+00:00",
+  "blender_version": "4.5.13 LTS",
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "lod1_triangles": 1016,
+  "collider_triangles": 36,
+  "collider_mode": "boxes",
+  "has_glass": false,
+  "has_emission": false,
+  "files": {
+    "fbx": {
+      "name": "hina-tiered-dais.fbx",
+      "bytes": 97708,
+      "sha256": "c19ba62821123a726da159df04e1d94e704618a36d4842a3d4c32c98fd7e7917"
+    },
+    "glb": {
+      "name": "hina-tiered-dais.glb",
+      "bytes": 2613612,
+      "sha256": "99e50ef2ff692008116a86ff5ac2384ed66e928f2d1c529219a1789569e160cc"
+    },
+    "collider": {
+      "name": "hina-tiered-dais_collider.fbx",
+      "bytes": 15308,
+      "sha256": "370b503c9db598fff80bba16d60bd05ec70673ebf66de2d057332d8604efca59"
+    },
+    "lod1": {
+      "name": "hina-tiered-dais_lod1.fbx",
+      "bytes": 37980,
+      "sha256": "ab60534ed3da8648eba4f396cdff6140c17c364b7931c5d65c4dd7b48b2f3ce3"
+    }
+  },
+  "textures": {
+    "albedo": {
+      "name": "albedo.png",
+      "bytes": 1014883
+    },
+    "roughness": {
+      "name": "roughness.png",
+      "bytes": 312853
+    },
+    "metallic": {
+      "name": "metallic.png",
+      "bytes": 52687
+    },
+    "normal": {
+      "name": "normal.png",
+      "bytes": 600951
+    },
+    "ao": {
+      "name": "ao.png",
+      "bytes": 181702
+    },
+    "metallic_smoothness": {
+      "name": "metallic_smoothness.png",
+      "bytes": 495623
+    }
+  },
+  "reimport": {
+    "fbx": {
+      "ok": true,
+      "file": "hina-tiered-dais.fbx",
+      "file_bytes": 97708,
+      "mesh_objects": 1,
+      "vertices": 990,
+      "triangles": 1976,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_hina-tiered-dais"
+      ],
+      "bbox_min_m": [
+        -0.2325,
+        -0.1575,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.2325,
+        0.1575,
+        0.183
+      ],
+      "dimensions_m": [
+        0.465,
+        0.315,
+        0.183
+      ]
+    },
+    "lod1": {
+      "ok": true,
+      "file": "hina-tiered-dais_lod1.fbx",
+      "file_bytes": 37980,
+      "mesh_objects": 1,
+      "vertices": 510,
+      "triangles": 1016,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_hina-tiered-dais"
+      ],
+      "bbox_min_m": [
+        -0.2325,
+        -0.1575,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.2325,
+        0.1575,
+        0.183
+      ],
+      "dimensions_m": [
+        0.465,
+        0.315,
+        0.183
+      ]
+    },
+    "glb": {
+      "ok": true,
+      "file": "hina-tiered-dais.glb",
+      "file_bytes": 2613612,
+      "mesh_objects": 1,
+      "vertices": 2139,
+      "triangles": 1976,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_hina-tiered-dais"
+      ],
+      "bbox_min_m": [
+        -0.2325,
+        -0.1575,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.2325,
+        0.1575,
+        0.183
+      ],
+      "dimensions_m": [
+        0.465,
+        0.315,
+        0.183
+      ]
+    }
+  }
+}

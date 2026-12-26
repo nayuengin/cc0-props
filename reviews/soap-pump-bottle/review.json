@@ -1,0 +1,230 @@
+{
+  "prop_id": "soap-pump-bottle",
+  "round": 2,
+  "reviewed_at": "2026-12-26T05:46:04.214934+00:00",
+  "verdict": "PASS",
+  "severity_counts": {
+    "S0": 0,
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+  },
+  "findings": [],
+  "blind_identification": "A cream, pear-shaped liquid soap or lotion dispenser. A teal band runs around the foot. A metal collar, narrower plunger and round push head carry a short downturned side spout.",
+  "summary": "The silhouette, recessed outlet, metal pump and glazed foot identify a soap dispenser from both sides. I checked the opposite socket angles, the underside, collar and bore in additional views of the exported geometry. The dark line under the collar follows a bevel and contact shading. The static exterior is continuous from the recessed foot to the outlet. I found no open seams, unintended intersections, reversed faces or unsupported pieces. GLB and FBX each have 1,984 triangles. The 1,376-triangle LOD preserves the footprint, 98.95 by 86 by 156 mm envelope and recessed outlet. Both UV sets in each file have zero collapsed or overlapping triangles. The reimport comparison retained the materials and proportions.",
+  "structural_review": {
+    "fastening": "The small opening is built into the bent tube. An expanding socket joins that tube into the push head, with a continuous ring into the centered plunger and a wider beveled ferrule seated in the shoulder. There are no hidden floating end caps. These are fixed exterior surfaces. The bore ends within the bend and the opaque vessel has a solid interior.",
+    "load_path": "The overhung spout returns into the broad head through an enlarged root. The central stem takes the head into the collar, supported all around by the tapered shoulder. The body widens and turns into an annular foot around a raised center.",
+    "stability": "On both meshes the level foot spans radii 25.5 to 29 mm at z=0. The contact areas are 597.55 and 595.42 square mm. The uniform-volume center projects more than 28.7 mm inside the support hull in either case. The proxy stands on the same plane and encloses this projected center. Its upper sections simplify the taper, plunger and bend.",
+    "material_grain_direction": "The restrained vertical relief follows the vessel. The teal stripe wraps the lower slope with no loose trim geometry. Samples on the glaze and pump separate nonmetallic ceramic from reflective metal at metallic values of 0 and 249 out of 255. Highlights turn at the flared socket and rolled edge. No directional wood grain is implied. All six 1024-square source maps agree with the corresponding embedded or reconstructed channels, including inverted roughness for smoothness."
+  },
+  "parts_checked": [
+    {
+      "id": "P001",
+      "name": "Recessed underside",
+      "status": "PASS"
+    },
+    {
+      "id": "P002",
+      "name": "Contact ring",
+      "status": "PASS"
+    },
+    {
+      "id": "P003",
+      "name": "Glazed lower body and teal band",
+      "status": "PASS"
+    },
+    {
+      "id": "P004",
+      "name": "Fluted belly",
+      "status": "PASS"
+    },
+    {
+      "id": "P005",
+      "name": "Shoulder and neck seat",
+      "status": "PASS"
+    },
+    {
+      "id": "P006",
+      "name": "Beveled pump collar",
+      "status": "PASS"
+    },
+    {
+      "id": "P007",
+      "name": "Exposed plunger",
+      "status": "PASS"
+    },
+    {
+      "id": "P008",
+      "name": "Push head and lid bevel",
+      "status": "PASS"
+    },
+    {
+      "id": "P009",
+      "name": "Flared tube socket",
+      "status": "PASS"
+    },
+    {
+      "id": "P010",
+      "name": "Straight spout",
+      "status": "PASS"
+    },
+    {
+      "id": "P011",
+      "name": "Downturned elbow",
+      "status": "PASS"
+    },
+    {
+      "id": "P012",
+      "name": "Outlet rim and blind bore",
+      "status": "PASS"
+    },
+    {
+      "id": "P013",
+      "name": "Lower collision hull",
+      "status": "PASS"
+    },
+    {
+      "id": "P014",
+      "name": "Pump collision hull",
+      "status": "PASS"
+    },
+    {
+      "id": "P015",
+      "name": "Spout collision hull",
+      "status": "PASS"
+    }
+  ],
+  "joints_checked": [
+    {
+      "id": "J001",
+      "pair": "Foot / plane",
+      "intent": "Support the vessel",
+      "status": "PASS",
+      "note": "The full annulus lies on z=0, with the center recessed by 2 mm and no geometry below the ring."
+    },
+    {
+      "id": "J002",
+      "pair": "Underside / ring",
+      "intent": "Return around the recessed base",
+      "status": "PASS",
+      "note": "The inner edge turns from radius 25.5 at the plane to radius 23.5 at the raised center in both exports."
+    },
+    {
+      "id": "J003",
+      "pair": "Ring / lower slope",
+      "intent": "Spread load into the foot",
+      "status": "PASS",
+      "note": "From radius 29 the outside rises to 30.6 at 1 mm and 34 at 8 mm. The teal stripe crosses the sloped surface without a second skin."
+    },
+    {
+      "id": "J004",
+      "pair": "Lower body / belly / shoulder",
+      "intent": "Maintain a continuous supporting wall",
+      "status": "PASS",
+      "note": "The maximum radius reaches 43 mm at height 37 and the shoulder narrows to 20.2 at 104 mm. Side and oblique checks show continuous fluting."
+    },
+    {
+      "id": "J005",
+      "pair": "Shoulder / collar",
+      "intent": "Seat the metal closure",
+      "status": "PASS",
+      "note": "At z=106 the shoulder leaves a 1.6 mm radial ledge around the lower bevel. The main cross section still spans 898.64 square mm at 106.1. No daylight separates the two finishes."
+    },
+    {
+      "id": "J006",
+      "pair": "Collar / plunger",
+      "intent": "Carry the pump stem",
+      "status": "PASS",
+      "note": "The ferrule top returns into a 9.1 mm radius stem at height 122.1. The exposed length is 6.9 mm."
+    },
+    {
+      "id": "J007",
+      "pair": "Plunger / head",
+      "intent": "Support the button centrally",
+      "status": "PASS",
+      "note": "At z=129 the underside projects by 2.5 mm radially and meets the stem all around. The upper edge bevels into a flat top at z=156."
+    },
+    {
+      "id": "J008",
+      "pair": "Push head / socket",
+      "intent": "Anchor the projecting arm",
+      "status": "PASS",
+      "note": "At x=-6 the flaring root has sections of 30.55 and 33.55 square mm. Both are continuous with the head, including the lower corners seen from behind."
+    },
+    {
+      "id": "J009",
+      "pair": "Socket / tube",
+      "intent": "Ease from flared root into narrow shaft",
+      "status": "PASS",
+      "note": "Both meshes transition through a 3.07 mm radius to 2.75 mm. The straight octagonal section measures 21.39 square mm."
+    },
+    {
+      "id": "J010",
+      "pair": "Shaft / elbow",
+      "intent": "Turn the outlet down",
+      "status": "PASS",
+      "note": "The small facets change direction in successive rings before the lip. Neither mesh has a triangle crossing through the bend."
+    },
+    {
+      "id": "J011",
+      "pair": "Elbow / lip / bore",
+      "intent": "Give the outlet a real recess and material thickness",
+      "status": "PASS",
+      "note": "The front radii are 2.47 and 1.69 mm. The inner radius drops to 1.44 mm with a recessed end 5.84 mm along the outlet axis. The minimum measured inner-to-outer clearance is 0.554 mm at the bend in both meshes."
+    },
+    {
+      "id": "J012",
+      "pair": "Lower hull / plane",
+      "intent": "Approximate the body support",
+      "status": "PASS",
+      "note": "The convex base has 2378.71 square mm on z=0. It overlaps 341.72 and 348.99 square mm of the actual contact rings and fills the shallow center recess."
+    },
+    {
+      "id": "J013",
+      "pair": "Lower hull / pump hull",
+      "intent": "Carry collision through the shoulder",
+      "status": "PASS",
+      "note": "The two hulls share 916.41 square mm at z=106. The upper hull covers the narrower exposed stem as a single volume."
+    },
+    {
+      "id": "J014",
+      "pair": "Pump hull / spout hull",
+      "intent": "Cover the overhang",
+      "status": "PASS",
+      "note": "The third convex hull enters the pump proxy with 19.52 square mm of shared section at x=-4. It reaches the outlet within 0.13 mm in x."
+    }
+  ],
+  "evidence_inspected": [
+    "01_hero_blind.png",
+    "02_multiview_sheet.png",
+    "03_clay_wire_sheet.png",
+    "04_closeup_joints.png",
+    "05_cross_section.png",
+    "06_export_reimport_compare.png",
+    "reimport_metrics.json",
+    "metrics.json",
+    "soap-pump-bottle.glb",
+    "soap-pump-bottle.fbx",
+    "soap-pump-bottle_lod1.fbx",
+    "soap-pump-bottle_collider.fbx",
+    "textures/albedo.png",
+    "textures/normal.png",
+    "textures/ao.png",
+    "textures/roughness.png",
+    "textures/metallic.png",
+    "textures/metallic_smoothness.png",
+    "previews/hero.webp",
+    "previews/closeup.webp",
+    "previews/front.webp",
+    "previews/back.webp",
+    "previews/side.webp",
+    "previews/top.webp"
+  ],
+  "artifact_sha256": {
+    "soap-pump-bottle.fbx": "a68724fe52647f6b18aab7701e11b67f1de1387f938fc4d88d58247053a61f6c",
+    "soap-pump-bottle.glb": "48b5e9cdbc49c39cd1909ba34d40c62bd5e8c7a519f0695676704e818b70cd68",
+    "soap-pump-bottle_collider.fbx": "d8756e035f3c3164f56a0c334519b01a65d1920c72ce7d97badd47e3f33492d4",
+    "soap-pump-bottle_lod1.fbx": "d4f77c53d19e650d821822e6cc19db1d2193892471a4e820cb52502d6bdd9edf"
+  }
+}

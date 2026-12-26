@@ -1,0 +1,215 @@
+{
+  "prop_id": "new-year-soba-bowl",
+  "budget_tier": "small",
+  "budget_range_tris": [
+    150,
+    2000
+  ],
+  "triangles": 1964,
+  "polygons": 1055,
+  "vertices": 994,
+  "invalid_vertices": 0,
+  "degenerate_faces": 0,
+  "zero_length_edges": 0,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "loose_vertices": 0,
+  "missing_material_faces": 0,
+  "uv_layers_min": 2,
+  "bbox_min_m": [
+    -0.095,
+    -0.095,
+    0.0
+  ],
+  "bbox_max_m": [
+    0.095,
+    0.095,
+    0.1526
+  ],
+  "dimensions_m": [
+    0.19,
+    0.19,
+    0.1526
+  ],
+  "center_of_mass_m": [
+    -0.00159,
+    0.00128,
+    0.07448
+  ],
+  "stability_margin_m": 0.03976,
+  "wall_mounted": false,
+  "grounded_ok": true,
+  "centered_ok": true,
+  "stable_ok": true,
+  "within_budget": true,
+  "hard_gate_pass": true,
+  "hard_gate_errors": [],
+  "parts": [
+    {
+      "name": "Toshikoshi soba",
+      "triangles": 1964,
+      "vertices": 994,
+      "uv_layers": 2,
+      "smooth_ratio": 0.7602,
+      "materials": [
+        "M_new-year-soba-bowl"
+      ],
+      "bbox_min_m": [
+        -0.095,
+        -0.095,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.095,
+        0.095,
+        0.1526
+      ]
+    }
+  ],
+  "built_at_utc": "2026-12-26T05:41:04.739316+00:00",
+  "blender_version": "4.5.13 LTS",
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "lod1_triangles": 1380,
+  "collider_triangles": 84,
+  "collider_mode": "compound",
+  "has_glass": false,
+  "has_emission": false,
+  "files": {
+    "fbx": {
+      "name": "new-year-soba-bowl.fbx",
+      "bytes": 172236,
+      "sha256": "3fc44c7458a3e67dbacd1e1320a4c230d7f61fd6259b6d762e7536615e3a27a0"
+    },
+    "glb": {
+      "name": "new-year-soba-bowl.glb",
+      "bytes": 3014488,
+      "sha256": "28ce7c2513fcdc654cfade616577c4a26d7edf719e0a5f899be43b4acd3df9b9"
+    },
+    "collider": {
+      "name": "new-year-soba-bowl_collider.fbx",
+      "bytes": 16748,
+      "sha256": "c8a9dd876034e654f749de5a710af4584ca527bc2b590bec53a25f5a4a87e3cf"
+    },
+    "lod1": {
+      "name": "new-year-soba-bowl_lod1.fbx",
+      "bytes": 133324,
+      "sha256": "ce0d0bb1b86835b0123fe159f3796988ab4409f072714573fd410097b32cb84d"
+    }
+  },
+  "textures": {
+    "albedo": {
+      "name": "albedo.png",
+      "bytes": 1092604
+    },
+    "roughness": {
+      "name": "roughness.png",
+      "bytes": 341162
+    },
+    "metallic": {
+      "name": "metallic.png",
+      "bytes": 1097
+    },
+    "normal": {
+      "name": "normal.png",
+      "bytes": 837331
+    },
+    "ao": {
+      "name": "ao.png",
+      "bytes": 268353
+    },
+    "metallic_smoothness": {
+      "name": "metallic_smoothness.png",
+      "bytes": 487892
+    }
+  },
+  "reimport": {
+    "fbx": {
+      "ok": true,
+      "file": "new-year-soba-bowl.fbx",
+      "file_bytes": 172236,
+      "mesh_objects": 1,
+      "vertices": 994,
+      "triangles": 1964,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_new-year-soba-bowl"
+      ],
+      "bbox_min_m": [
+        -0.095,
+        -0.095,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.095,
+        0.095,
+        0.1526
+      ],
+      "dimensions_m": [
+        0.19,
+        0.19,
+        0.1526
+      ]
+    },
+    "lod1": {
+      "ok": true,
+      "file": "new-year-soba-bowl_lod1.fbx",
+      "file_bytes": 133324,
+      "mesh_objects": 1,
+      "vertices": 702,
+      "triangles": 1380,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_new-year-soba-bowl"
+      ],
+      "bbox_min_m": [
+        -0.095,
+        -0.095,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.095,
+        0.095,
+        0.1526
+      ],
+      "dimensions_m": [
+        0.19,
+        0.19,
+        0.1526
+      ]
+    },
+    "glb": {
+      "ok": true,
+      "file": "new-year-soba-bowl.glb",
+      "file_bytes": 3014488,
+      "mesh_objects": 1,
+      "vertices": 1816,
+      "triangles": 1964,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_new-year-soba-bowl"
+      ],
+      "bbox_min_m": [
+        -0.095,
+        -0.095,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.095,
+        0.095,
+        0.1526
+      ],
+      "dimensions_m": [
+        0.19,
+        0.19,
+        0.1526
+      ]
+    }
+  }
+}

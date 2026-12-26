@@ -1,0 +1,215 @@
+{
+  "prop_id": "table-tennis-paddle",
+  "budget_tier": "small",
+  "budget_range_tris": [
+    150,
+    2000
+  ],
+  "triangles": 1644,
+  "polygons": 873,
+  "vertices": 824,
+  "invalid_vertices": 0,
+  "degenerate_faces": 0,
+  "zero_length_edges": 0,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "loose_vertices": 0,
+  "missing_material_faces": 0,
+  "uv_layers_min": 2,
+  "bbox_min_m": [
+    -0.0755,
+    -0.12801,
+    0.0
+  ],
+  "bbox_max_m": [
+    0.0755,
+    0.12801,
+    0.02858
+  ],
+  "dimensions_m": [
+    0.151,
+    0.25602,
+    0.02858
+  ],
+  "center_of_mass_m": [
+    -0.0,
+    0.02288,
+    0.01049
+  ],
+  "stability_margin_m": 0.0583,
+  "wall_mounted": false,
+  "grounded_ok": true,
+  "centered_ok": true,
+  "stable_ok": true,
+  "within_budget": true,
+  "hard_gate_pass": true,
+  "hard_gate_errors": [],
+  "parts": [
+    {
+      "name": "Five ply paddle",
+      "triangles": 1644,
+      "vertices": 824,
+      "uv_layers": 2,
+      "smooth_ratio": 0.8648,
+      "materials": [
+        "M_table-tennis-paddle"
+      ],
+      "bbox_min_m": [
+        -0.0755,
+        -0.128,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.0755,
+        0.128,
+        0.0286
+      ]
+    }
+  ],
+  "built_at_utc": "2026-12-26T04:55:29.914592+00:00",
+  "blender_version": "4.5.13 LTS",
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "lod1_triangles": 972,
+  "collider_triangles": 82,
+  "collider_mode": "compound",
+  "has_glass": false,
+  "has_emission": false,
+  "files": {
+    "fbx": {
+      "name": "table-tennis-paddle.fbx",
+      "bytes": 152892,
+      "sha256": "6ea0b5ce66640793e29893671bf33237eae58fd2fbd89c0c0403767e5a37ff66"
+    },
+    "glb": {
+      "name": "table-tennis-paddle.glb",
+      "bytes": 1903568,
+      "sha256": "2a4e5ed74b8cc601026dca13f07be7da97198e42137173a39295044070ceb46c"
+    },
+    "collider": {
+      "name": "table-tennis-paddle_collider.fbx",
+      "bytes": 15516,
+      "sha256": "826ebf186be2f6d488748295fca938ee833afb4c8305aa95b305f7c7c5cac6ae"
+    },
+    "lod1": {
+      "name": "table-tennis-paddle_lod1.fbx",
+      "bytes": 100748,
+      "sha256": "0523d82a8b081c0d654d6ad1cd629c1599c1e7fcee8ab4f85d86e0ff2d68ea44"
+    }
+  },
+  "textures": {
+    "albedo": {
+      "name": "albedo.png",
+      "bytes": 517775
+    },
+    "roughness": {
+      "name": "roughness.png",
+      "bytes": 274396
+    },
+    "metallic": {
+      "name": "metallic.png",
+      "bytes": 1097
+    },
+    "normal": {
+      "name": "normal.png",
+      "bytes": 608822
+    },
+    "ao": {
+      "name": "ao.png",
+      "bytes": 141711
+    },
+    "metallic_smoothness": {
+      "name": "metallic_smoothness.png",
+      "bytes": 394138
+    }
+  },
+  "reimport": {
+    "fbx": {
+      "ok": true,
+      "file": "table-tennis-paddle.fbx",
+      "file_bytes": 152892,
+      "mesh_objects": 1,
+      "vertices": 824,
+      "triangles": 1644,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_table-tennis-paddle"
+      ],
+      "bbox_min_m": [
+        -0.0755,
+        -0.12801,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.0755,
+        0.12801,
+        0.02858
+      ],
+      "dimensions_m": [
+        0.151,
+        0.25602,
+        0.02858
+      ]
+    },
+    "lod1": {
+      "ok": true,
+      "file": "table-tennis-paddle_lod1.fbx",
+      "file_bytes": 100748,
+      "mesh_objects": 1,
+      "vertices": 488,
+      "triangles": 972,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_table-tennis-paddle"
+      ],
+      "bbox_min_m": [
+        -0.0755,
+        -0.12801,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.0755,
+        0.12801,
+        0.02858
+      ],
+      "dimensions_m": [
+        0.151,
+        0.25603,
+        0.02858
+      ]
+    },
+    "glb": {
+      "ok": true,
+      "file": "table-tennis-paddle.glb",
+      "file_bytes": 1903568,
+      "mesh_objects": 1,
+      "vertices": 1436,
+      "triangles": 1644,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_table-tennis-paddle"
+      ],
+      "bbox_min_m": [
+        -0.0755,
+        -0.12801,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.0755,
+        0.12801,
+        0.02858
+      ],
+      "dimensions_m": [
+        0.151,
+        0.25602,
+        0.02858
+      ]
+    }
+  }
+}

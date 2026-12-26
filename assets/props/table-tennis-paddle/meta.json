@@ -1,0 +1,56 @@
+{
+  "id": "table-tennis-paddle",
+  "name_ja": "卓球ラケット",
+  "name_en": "Table Tennis Paddle",
+  "category": "leisure",
+  "budget_tier": "small",
+  "tags": [
+    "卓球",
+    "卓球ラケット",
+    "ラケット",
+    "ピンポン",
+    "シェークハンド",
+    "スポーツ",
+    "体育館",
+    "table tennis",
+    "ping pong",
+    "paddle",
+    "racket",
+    "sport",
+    "gym"
+  ],
+  "description_ja": "表に赤、裏に黒のラバーを貼ったシェークハンドの卓球ラケットです。グリップは手元に向かって広がり、中央に濃い色の木を挟んでいます。",
+  "description_en": "A shakehand paddle with red and black rubber faces, a laminated blade and a dark strip of wood down the flared handle.",
+  "license": "CC0-1.0",
+  "triangles": 1644,
+  "lod1_triangles": 972,
+  "collider_triangles": 82,
+  "dimensions_m": [
+    0.151,
+    0.25602,
+    0.02858
+  ],
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "has_glass": false,
+  "has_emission": false,
+  "formats": [
+    "fbx",
+    "glb",
+    "collider",
+    "lod1",
+    "unitypackage"
+  ],
+  "pbr_maps": [
+    "albedo",
+    "ao",
+    "metallic",
+    "metallic_smoothness",
+    "normal",
+    "roughness"
+  ],
+  "script_path": "scripts/props/leisure/table-tennis-paddle.py",
+  "hard_gate_pass": true,
+  "unity_verified": true,
+  "unity_version": "2022.3.22f1"
+}

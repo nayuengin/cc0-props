@@ -1,0 +1,267 @@
+{
+  "prop_id": "oni-festival-mask",
+  "round": 2,
+  "reviewed_at": "2026-12-26T15:54:49+09:00",
+  "blind_identification": "A red Japanese oni face mask with two yellow horns, black curls and eyebrows, eye cutouts, holes near the temples and two curved ivory tusks.",
+  "evidence_inspected": [
+    "01_hero_blind.png",
+    "02_multiview_sheet.png",
+    "03_clay_wire_sheet.png",
+    "04_closeup_joints.png",
+    "05_cross_section.png",
+    "06_export_reimport_compare.png"
+  ],
+  "parts_checked": [
+    {
+      "id": "0",
+      "name": "Tan lining",
+      "status": "PASS"
+    },
+    {
+      "id": "1",
+      "name": "Painted red shell including curls, brows, nose, cheeks, mouth and teeth",
+      "status": "PASS"
+    },
+    {
+      "id": "2",
+      "name": "Negative-X eye wall",
+      "status": "PASS"
+    },
+    {
+      "id": "3",
+      "name": "Negative-X tie wall",
+      "status": "PASS"
+    },
+    {
+      "id": "4",
+      "name": "Negative-X horn",
+      "status": "PASS"
+    },
+    {
+      "id": "5",
+      "name": "Negative-X horn cap",
+      "status": "PASS"
+    },
+    {
+      "id": "6",
+      "name": "Negative-X tusk",
+      "status": "PASS"
+    },
+    {
+      "id": "7",
+      "name": "Negative-X tusk cap",
+      "status": "PASS"
+    },
+    {
+      "id": "8",
+      "name": "Positive-X eye wall",
+      "status": "PASS"
+    },
+    {
+      "id": "9",
+      "name": "Positive-X tie wall",
+      "status": "PASS"
+    },
+    {
+      "id": "10",
+      "name": "Positive-X horn",
+      "status": "PASS"
+    },
+    {
+      "id": "11",
+      "name": "Positive-X horn cap",
+      "status": "PASS"
+    },
+    {
+      "id": "12",
+      "name": "Positive-X tusk",
+      "status": "PASS"
+    },
+    {
+      "id": "13",
+      "name": "Positive-X tusk cap",
+      "status": "PASS"
+    },
+    {
+      "id": "14",
+      "name": "Rounded perimeter",
+      "status": "PASS"
+    },
+    {
+      "id": "C",
+      "name": "Five convex proxy shells including the narrow chin edge",
+      "status": "PASS"
+    }
+  ],
+  "joints_checked": [
+    {
+      "id": "J01",
+      "pair": "0 Tan lining to 14 Rounded perimeter",
+      "intent": "Maintain the sculpted join",
+      "status": "PASS",
+      "note": "Shared boundary, full and reduced. 40/28 edges, length 621.87/621.09 mm. Full Z 1.96 to 204.04 mm."
+    },
+    {
+      "id": "J02",
+      "pair": "1 Painted red shell including curls, brows, nose, cheeks, mouth and teeth to 14 Rounded perimeter",
+      "intent": "Maintain the sculpted join",
+      "status": "PASS",
+      "note": "Shared boundary, full and reduced. 40/28 edges, length 621.87/621.09 mm. Full Z 1.96 to 204.04 mm."
+    },
+    {
+      "id": "J03",
+      "pair": "0 Tan lining to 3 Negative-X tie wall",
+      "intent": "Maintain the sculpted join",
+      "status": "PASS",
+      "note": "Shared boundary, full and reduced. 8/8 edges, length 29.83/29.83 mm. Full Z 95.10 to 102.90 mm."
+    },
+    {
+      "id": "J04",
+      "pair": "1 Painted red shell including curls, brows, nose, cheeks, mouth and teeth to 3 Negative-X tie wall",
+      "intent": "Maintain the sculpted join",
+      "status": "PASS",
+      "note": "Shared boundary, full and reduced. 8/8 edges, length 31.11/31.11 mm. Full Z 95.10 to 102.90 mm."
+    },
+    {
+      "id": "J05",
+      "pair": "1 Painted red shell including curls, brows, nose, cheeks, mouth and teeth to 4 Negative-X horn",
+      "intent": "Maintain the sculpted join",
+      "status": "PASS",
+      "note": "Shared boundary, full and reduced. 10/10 edges, length 103.15/103.15 mm. Full Z 165.78 to 188.22 mm."
+    },
+    {
+      "id": "J06",
+      "pair": "1 Painted red shell including curls, brows, nose, cheeks, mouth and teeth to 6 Negative-X tusk",
+      "intent": "Maintain the sculpted join",
+      "status": "PASS",
+      "note": "Shared boundary, full and reduced. 8/8 edges, length 57.62/57.62 mm. Full Z 29.40 to 44.60 mm."
+    },
+    {
+      "id": "J07",
+      "pair": "0 Tan lining to 2 Negative-X eye wall",
+      "intent": "Maintain the sculpted join",
+      "status": "PASS",
+      "note": "Shared boundary, full and reduced. 12/12 edges, length 102.20/102.20 mm. Full Z 98.00 to 119.00 mm."
+    },
+    {
+      "id": "J08",
+      "pair": "1 Painted red shell including curls, brows, nose, cheeks, mouth and teeth to 2 Negative-X eye wall",
+      "intent": "Maintain the sculpted join",
+      "status": "PASS",
+      "note": "Shared boundary, full and reduced. 12/12 edges, length 102.20/102.20 mm. Full Z 98.00 to 119.00 mm."
+    },
+    {
+      "id": "J09",
+      "pair": "4 Negative-X horn to 5 Negative-X horn cap",
+      "intent": "Maintain the sculpted join",
+      "status": "PASS",
+      "note": "Shared boundary, full and reduced. 10/10 edges, length 16.56/16.56 mm. Full Z 223.17 to 223.93 mm."
+    },
+    {
+      "id": "J10",
+      "pair": "6 Negative-X tusk to 7 Negative-X tusk cap",
+      "intent": "Maintain the sculpted join",
+      "status": "PASS",
+      "note": "Shared boundary, full and reduced. 8/8 edges, length 13.16/13.16 mm. Full Z 61.19 to 62.21 mm."
+    },
+    {
+      "id": "J11",
+      "pair": "0 Tan lining to 9 Positive-X tie wall",
+      "intent": "Maintain the sculpted join",
+      "status": "PASS",
+      "note": "Shared boundary, full and reduced. 8/8 edges, length 29.83/29.83 mm. Full Z 95.10 to 102.90 mm."
+    },
+    {
+      "id": "J12",
+      "pair": "1 Painted red shell including curls, brows, nose, cheeks, mouth and teeth to 9 Positive-X tie wall",
+      "intent": "Maintain the sculpted join",
+      "status": "PASS",
+      "note": "Shared boundary, full and reduced. 8/8 edges, length 31.11/31.11 mm. Full Z 95.10 to 102.90 mm."
+    },
+    {
+      "id": "J13",
+      "pair": "1 Painted red shell including curls, brows, nose, cheeks, mouth and teeth to 10 Positive-X horn",
+      "intent": "Maintain the sculpted join",
+      "status": "PASS",
+      "note": "Shared boundary, full and reduced. 10/10 edges, length 103.15/103.15 mm. Full Z 165.78 to 188.22 mm."
+    },
+    {
+      "id": "J14",
+      "pair": "1 Painted red shell including curls, brows, nose, cheeks, mouth and teeth to 12 Positive-X tusk",
+      "intent": "Maintain the sculpted join",
+      "status": "PASS",
+      "note": "Shared boundary, full and reduced. 8/8 edges, length 57.62/57.62 mm. Full Z 29.40 to 44.60 mm."
+    },
+    {
+      "id": "J15",
+      "pair": "0 Tan lining to 8 Positive-X eye wall",
+      "intent": "Maintain the sculpted join",
+      "status": "PASS",
+      "note": "Shared boundary, full and reduced. 12/12 edges, length 102.20/102.20 mm. Full Z 98.00 to 119.00 mm."
+    },
+    {
+      "id": "J16",
+      "pair": "1 Painted red shell including curls, brows, nose, cheeks, mouth and teeth to 8 Positive-X eye wall",
+      "intent": "Maintain the sculpted join",
+      "status": "PASS",
+      "note": "Shared boundary, full and reduced. 12/12 edges, length 102.20/102.20 mm. Full Z 98.00 to 119.00 mm."
+    },
+    {
+      "id": "J17",
+      "pair": "10 Positive-X horn to 11 Positive-X horn cap",
+      "intent": "Maintain the sculpted join",
+      "status": "PASS",
+      "note": "Shared boundary, full and reduced. 10/10 edges, length 16.56/16.56 mm. Full Z 223.17 to 223.93 mm."
+    },
+    {
+      "id": "J18",
+      "pair": "12 Positive-X tusk to 13 Positive-X tusk cap",
+      "intent": "Maintain the sculpted join",
+      "status": "PASS",
+      "note": "Shared boundary, full and reduced. 8/8 edges, length 13.16/13.16 mm. Full Z 61.19 to 62.21 mm."
+    },
+    {
+      "id": "J19",
+      "pair": "Proxy body, flanks and horns",
+      "intent": "Connect the coarse contact volumes",
+      "status": "PASS",
+      "note": "Each body to flank intersection accommodates a ball of radius 2.45 mm and each flank to horn intersection a radius of 1.59 mm."
+    },
+    {
+      "id": "J20",
+      "pair": "Mask and collision chin to datum",
+      "intent": "Keep a common placement height",
+      "status": "PASS",
+      "note": "Both visible levels and the collision mesh reach Z=0. All require external support when upright."
+    }
+  ],
+  "findings": [],
+  "summary": "The paired eye cutouts, painted scowl, two horns and upturned tusks read as an oni mask from a distance and in grayscale. The concave back, rolled perimeter and slanted tie holes form a single solid in both levels. No visible separation, surface puncture, shading break or loss of the design in the reduced mesh. Assess as a mask requiring support when displayed upright.",
+  "structural_review": {
+    "fastening": "All 18 chart boundaries are shared geometry. Each horn has a ten-edge seat and each tusk has an eight-edge seat. Isolating the face reveals openings exactly at those roots. The eyes and the tie holes have walls joining face to lining. No unsupported ornaments or overlapping bases.",
+    "load_path": "The two horn seats and both tusk bends transfer into the cheek and brow shell. Front to lining along Y is 7.70 at X=0 and Z=14,42,81,119,197. A quarter-mm grid over overlapping front and lining gives 6.916 to 8.421 full and 6.944 to 8.493 reduced. Rays along Y at X=+/-35 Z=108 and X=+/-80.1 Z=99 clear both eye and tie pairs. Tie bores move 2.8 inward toward the back. Each has a 7.8 high aperture surrounded by solid material.",
+    "stability": "Chin touches Z=0 at one point X=0 Y=38.959 or 39.035. Uniform-volume centres are (0,7.742,114.538) and (0,8.045,114.133). Neither mesh balances upright on the chin. An external restraint or mount is needed for display. There is no strap or stand in the model. Allow 41.676 behind the origin for the rear edge.",
+    "material_grain_direction": "The subtly mottled red face and natural tan backing read as a painted molded shell. Curls follow the brow, dark lines follow the teeth and horn bands wrap each taper. The eyes and rim transition from red to tan inside the reveal. The tusks retain ivory albedo even on their shaded inner curves. No directional wood grain or fixed specular glints."
+  },
+  "measurements": {
+    "sha256": {
+      "oni-festival-mask.glb": "a6e38785cf5d136906b9ea995178ddfe9b4cdc2ee068edbecfe075f330062cf7",
+      "oni-festival-mask.fbx": "a2768ed9f02e93e6c4dda6c9f2c8ffe12f95983c2983f9eb16c580ffcfec9674",
+      "oni-festival-mask_lod1.fbx": "5c69e7f5d44bc5d9e03bffd89b28b698b565690c4294997ed4ee602d84425a1b",
+      "oni-festival-mask_collider.fbx": "481be6309b0749b04c8f4588c6c199cc246aeada36904a6f9e394ef764abfee7"
+    },
+    "method": "Six raw views and supplemental magnified projections, sections and bilinear map samples from the exports. Dimensions in mm, Y-up source metres converted by (X,-Z,Y) x 1000. Component indices are zero-based in FBX connectivity order. Triangle indices use polygon order and fan diagonals unless specified. Static mesh and texture assessment only.",
+    "geometry": "Part numbers 0 to 14 refer to connected UV charts in FBX triangle order on one welded shell. Full 992 vertices, 1996 triangles, 182 x 83.35073 x 224.93412. Reduced 604 vertices, 1220 triangles, depth 83.19927 with width and height retained. Euler characteristic -6, paired edges, positive signed volume and no duplicate directed edges, strict crossings or coincident surface area in either. Full GLB matches full FBX positions exactly at matched diagonals, UV delta <= 2.99e-8 and normal delta < 0.000058. Minimum distance from either tusk cap vertex set to the face triangles is 10.910 full and 10.248 reduced.",
+    "normals": "Full minimum face/corner dot 0.08203. The reduced mesh has two grazing split normals on triangles 57 and 611 at (+/-34.848,4.823,31.626), minimum -0.00271633. Linear interpolation places 0.000167 square mm per triangle below zero. No face winding reversal. With 45 tangent-space samples per triangle, minimum dots are 0.08009 on the full exports and -0.000714 on reduced triangle 57. Of 40602 extra mapped samples near both corners, 32 below zero extend at most 0.00475 mm from the negative-X corner. No discernible lighting seam, black patch or silhouette defect in magnified views of either root.",
+    "uv": "Both UV layers have 15 charts each, no zero-area triangles or positive-area overlaps, bounds 0.013671875 to 0.986328125, coverage 63.84% full and 63.66% reduced. Minimum chart separation 10 px at 1024. Mirroring affects 932 and 568 triangles respectively with consistent tangent orientation in each island. Max stretch ratio about 9.14 and 10.4 on the horns. Their banding still follows the form.",
+    "maps": "GLB albedo, normal and packed AO/roughness/metallic equal the external 1024 images channel by channel. Both FBX files reference the material images. Packed smoothness is 255 minus roughness. Metal zero. Sampled roughness across chart vertices and centres runs about 77 to 191. AO darkens the inside of each tusk near the cheek. Checks with AO, flat albedo, normal display, opposite light directions, omitted horns and tusks and a ten-view comparison preserve the painted identity.",
+    "collider": "Five closed convex pieces, 60 triangles total. Central body X +/-45 Y -38 to 40 Z 0 to 206 overlaps both flanks at |X| 38 to 91, Z 13 to 196. Each horn proxy at |X| 34 to 65, Z 177 to 224 overlaps a flank. The only ground contact is an edge from X=-8 to 8 at Y=39 Z=0. It follows the chin height without supplying a freestanding base. Eye and tie openings and the back cavity are filled by coarse collision, as confirmed by Y rays. This proxy suits broad contact, not threading a physical cord or fitting a head."
+  },
+  "verdict": "PASS",
+  "severity_counts": {
+    "S0": 0,
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+  }
+}

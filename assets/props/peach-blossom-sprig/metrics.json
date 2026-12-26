@@ -1,0 +1,215 @@
+{
+  "prop_id": "peach-blossom-sprig",
+  "budget_tier": "small",
+  "budget_range_tris": [
+    150,
+    2000
+  ],
+  "triangles": 1906,
+  "polygons": 1160,
+  "vertices": 993,
+  "invalid_vertices": 0,
+  "degenerate_faces": 0,
+  "zero_length_edges": 0,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "loose_vertices": 0,
+  "missing_material_faces": 0,
+  "uv_layers_min": 2,
+  "bbox_min_m": [
+    -0.08694,
+    -0.11751,
+    0.0
+  ],
+  "bbox_max_m": [
+    0.08694,
+    0.11751,
+    0.0195
+  ],
+  "dimensions_m": [
+    0.17389,
+    0.23502,
+    0.0195
+  ],
+  "center_of_mass_m": [
+    -0.00913,
+    0.00166,
+    0.0087
+  ],
+  "stability_margin_m": 0.03391,
+  "wall_mounted": false,
+  "grounded_ok": true,
+  "centered_ok": true,
+  "stable_ok": true,
+  "within_budget": true,
+  "hard_gate_pass": true,
+  "hard_gate_errors": [],
+  "parts": [
+    {
+      "name": "Peach blossom",
+      "triangles": 1906,
+      "vertices": 993,
+      "uv_layers": 2,
+      "smooth_ratio": 0.9224,
+      "materials": [
+        "M_peach-blossom-sprig"
+      ],
+      "bbox_min_m": [
+        -0.0869,
+        -0.1175,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.0869,
+        0.1175,
+        0.0195
+      ]
+    }
+  ],
+  "built_at_utc": "2026-12-26T07:29:23.287801+00:00",
+  "blender_version": "4.5.13 LTS",
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "lod1_triangles": 1394,
+  "collider_triangles": 1356,
+  "collider_mode": "convex",
+  "has_glass": false,
+  "has_emission": false,
+  "files": {
+    "fbx": {
+      "name": "peach-blossom-sprig.fbx",
+      "bytes": 208348,
+      "sha256": "834d505115972af7b4c0272b6a6c1a388374589023a9447b5296382f92fb74ee"
+    },
+    "glb": {
+      "name": "peach-blossom-sprig.glb",
+      "bytes": 1479584,
+      "sha256": "4181d3e54ea5ad9008bdf32db928bb640e8ab163d010b2a3b146f77f0b9ce5f3"
+    },
+    "collider": {
+      "name": "peach-blossom-sprig_collider.fbx",
+      "bytes": 118796,
+      "sha256": "cfb2bd11421298066ac0750f9421741b89a09ec7f5d9e5e4d0ded9194545eec9"
+    },
+    "lod1": {
+      "name": "peach-blossom-sprig_lod1.fbx",
+      "bytes": 159724,
+      "sha256": "5eb984daa41391a390803ec7e29b85c8f7026a7f481e3dfba9cb756df0a8aed2"
+    }
+  },
+  "textures": {
+    "albedo": {
+      "name": "albedo.png",
+      "bytes": 376214
+    },
+    "roughness": {
+      "name": "roughness.png",
+      "bytes": 10026
+    },
+    "metallic": {
+      "name": "metallic.png",
+      "bytes": 1097
+    },
+    "normal": {
+      "name": "normal.png",
+      "bytes": 566592
+    },
+    "ao": {
+      "name": "ao.png",
+      "bytes": 228011
+    },
+    "metallic_smoothness": {
+      "name": "metallic_smoothness.png",
+      "bytes": 14915
+    }
+  },
+  "reimport": {
+    "fbx": {
+      "ok": true,
+      "file": "peach-blossom-sprig.fbx",
+      "file_bytes": 208348,
+      "mesh_objects": 1,
+      "vertices": 993,
+      "triangles": 1906,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_peach-blossom-sprig"
+      ],
+      "bbox_min_m": [
+        -0.08694,
+        -0.11751,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.08694,
+        0.11751,
+        0.0195
+      ],
+      "dimensions_m": [
+        0.17389,
+        0.23502,
+        0.0195
+      ]
+    },
+    "lod1": {
+      "ok": true,
+      "file": "peach-blossom-sprig_lod1.fbx",
+      "file_bytes": 159724,
+      "mesh_objects": 1,
+      "vertices": 737,
+      "triangles": 1394,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_peach-blossom-sprig"
+      ],
+      "bbox_min_m": [
+        -0.08671,
+        -0.11777,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.08671,
+        0.11777,
+        0.0195
+      ],
+      "dimensions_m": [
+        0.17343,
+        0.23553,
+        0.0195
+      ]
+    },
+    "glb": {
+      "ok": true,
+      "file": "peach-blossom-sprig.glb",
+      "file_bytes": 1479584,
+      "mesh_objects": 1,
+      "vertices": 1603,
+      "triangles": 1906,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_peach-blossom-sprig"
+      ],
+      "bbox_min_m": [
+        -0.08694,
+        -0.11751,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.08694,
+        0.11751,
+        0.0195
+      ],
+      "dimensions_m": [
+        0.17389,
+        0.23502,
+        0.0195
+      ]
+    }
+  }
+}

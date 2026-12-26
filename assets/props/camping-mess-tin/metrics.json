@@ -1,0 +1,215 @@
+{
+  "prop_id": "camping-mess-tin",
+  "budget_tier": "small",
+  "budget_range_tris": [
+    150,
+    2000
+  ],
+  "triangles": 1892,
+  "polygons": 968,
+  "vertices": 948,
+  "invalid_vertices": 0,
+  "degenerate_faces": 0,
+  "zero_length_edges": 0,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "loose_vertices": 0,
+  "missing_material_faces": 0,
+  "uv_layers_min": 2,
+  "bbox_min_m": [
+    -0.091,
+    -0.0525,
+    0.0
+  ],
+  "bbox_max_m": [
+    0.091,
+    0.0525,
+    0.073
+  ],
+  "dimensions_m": [
+    0.182,
+    0.105,
+    0.073
+  ],
+  "center_of_mass_m": [
+    -0.00125,
+    -0.0,
+    0.03691
+  ],
+  "stability_margin_m": 0.0493,
+  "wall_mounted": false,
+  "grounded_ok": true,
+  "centered_ok": true,
+  "stable_ok": true,
+  "within_budget": true,
+  "hard_gate_pass": true,
+  "hard_gate_errors": [],
+  "parts": [
+    {
+      "name": "Mess tin",
+      "triangles": 1892,
+      "vertices": 948,
+      "uv_layers": 2,
+      "smooth_ratio": 0.7583,
+      "materials": [
+        "M_camping-mess-tin"
+      ],
+      "bbox_min_m": [
+        -0.091,
+        -0.0525,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.091,
+        0.0525,
+        0.073
+      ]
+    }
+  ],
+  "built_at_utc": "2026-12-26T06:43:21.186458+00:00",
+  "blender_version": "4.5.13 LTS",
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "lod1_triangles": 1100,
+  "collider_triangles": 68,
+  "collider_mode": "custom",
+  "has_glass": false,
+  "has_emission": false,
+  "files": {
+    "fbx": {
+      "name": "camping-mess-tin.fbx",
+      "bytes": 153484,
+      "sha256": "d718e944fd7327a3b7fe0c503aa328338bdaafacb299176ff17477685b5687d6"
+    },
+    "glb": {
+      "name": "camping-mess-tin.glb",
+      "bytes": 3063860,
+      "sha256": "2b1dd6b14fe2d1419f6875178b4f6b107d500bd3e51c54e993caaa5d2390e8f6"
+    },
+    "collider": {
+      "name": "camping-mess-tin_collider.fbx",
+      "bytes": 15724,
+      "sha256": "4e50d8712669eadd45a2e7996e9828a8716b57ae11a74b35f4204a20e0f6676d"
+    },
+    "lod1": {
+      "name": "camping-mess-tin_lod1.fbx",
+      "bytes": 48092,
+      "sha256": "5fe2810e9d01c999b7d3e250ad5e06ce0b517192587b5a3fd213526827da940a"
+    }
+  },
+  "textures": {
+    "albedo": {
+      "name": "albedo.png",
+      "bytes": 923739
+    },
+    "roughness": {
+      "name": "roughness.png",
+      "bytes": 476051
+    },
+    "metallic": {
+      "name": "metallic.png",
+      "bytes": 5162
+    },
+    "normal": {
+      "name": "normal.png",
+      "bytes": 929548
+    },
+    "ao": {
+      "name": "ao.png",
+      "bytes": 216876
+    },
+    "metallic_smoothness": {
+      "name": "metallic_smoothness.png",
+      "bytes": 691748
+    }
+  },
+  "reimport": {
+    "fbx": {
+      "ok": true,
+      "file": "camping-mess-tin.fbx",
+      "file_bytes": 153484,
+      "mesh_objects": 1,
+      "vertices": 948,
+      "triangles": 1892,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_camping-mess-tin"
+      ],
+      "bbox_min_m": [
+        -0.091,
+        -0.0525,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.091,
+        0.0525,
+        0.073
+      ],
+      "dimensions_m": [
+        0.182,
+        0.105,
+        0.073
+      ]
+    },
+    "lod1": {
+      "ok": true,
+      "file": "camping-mess-tin_lod1.fbx",
+      "file_bytes": 48092,
+      "mesh_objects": 1,
+      "vertices": 552,
+      "triangles": 1100,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_camping-mess-tin"
+      ],
+      "bbox_min_m": [
+        -0.091,
+        -0.0525,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.091,
+        0.0525,
+        0.073
+      ],
+      "dimensions_m": [
+        0.182,
+        0.105,
+        0.073
+      ]
+    },
+    "glb": {
+      "ok": true,
+      "file": "camping-mess-tin.glb",
+      "file_bytes": 3063860,
+      "mesh_objects": 1,
+      "vertices": 1853,
+      "triangles": 1892,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_camping-mess-tin"
+      ],
+      "bbox_min_m": [
+        -0.091,
+        -0.0525,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.091,
+        0.0525,
+        0.073
+      ],
+      "dimensions_m": [
+        0.182,
+        0.105,
+        0.073
+      ]
+    }
+  }
+}

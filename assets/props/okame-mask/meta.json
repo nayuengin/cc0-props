@@ -1,0 +1,60 @@
+{
+  "id": "okame-mask",
+  "name_ja": "お多福のお面",
+  "name_en": "Okame Mask",
+  "category": "setsubun",
+  "budget_tier": "small",
+  "tags": [
+    "節分",
+    "お多福",
+    "おたふく",
+    "おかめ",
+    "お面",
+    "張り子",
+    "豆まき",
+    "福の神",
+    "縁起物",
+    "壁飾り",
+    "setsubun",
+    "okame",
+    "otafuku",
+    "mask",
+    "festival",
+    "papier-mache",
+    "good fortune"
+  ],
+  "description_ja": "ふっくらした頬に紅をさし、中央で髪を分けたお多福のお面です。幅18.2cm。三日月形の目と左右の紐穴が開いています。豆まきの場に赤鬼のお面と並べて飾れます。",
+  "description_en": "An 18.2 cm wide Japanese Okame mask with blushing cheeks, centre-parted hair, crescent eye openings and two cord holes. Pair it with a red oni for Setsubun.",
+  "license": "CC0-1.0",
+  "triangles": 1988,
+  "lod1_triangles": 1152,
+  "collider_triangles": 56,
+  "dimensions_m": [
+    0.182,
+    0.08156,
+    0.206
+  ],
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "has_glass": false,
+  "has_emission": false,
+  "formats": [
+    "fbx",
+    "glb",
+    "collider",
+    "lod1",
+    "unitypackage"
+  ],
+  "pbr_maps": [
+    "albedo",
+    "ao",
+    "metallic",
+    "metallic_smoothness",
+    "normal",
+    "roughness"
+  ],
+  "script_path": "scripts/props/setsubun/okame-mask.py",
+  "hard_gate_pass": true,
+  "unity_verified": true,
+  "unity_version": "2022.3.22f1"
+}

@@ -1,0 +1,165 @@
+{
+  "prop_id": "camping-tent-peg",
+  "round": 1,
+  "reviewed_at": "2026-12-26T14:25:03+09:00",
+  "blind_identification": "A metal tent peg lying on its side. It has a pointed spike and an orange head with a hooked arm, a cord hole and a rounded striking end.",
+  "evidence_inspected": [
+    "01_hero_blind.png",
+    "02_multiview_sheet.png",
+    "03_clay_wire_sheet.png",
+    "04_closeup_joints.png",
+    "05_cross_section.png",
+    "06_export_reimport_compare.png"
+  ],
+  "parts_checked": [
+    {
+      "id": "0a",
+      "name": "Capped point, taper and shaft flat",
+      "status": "PASS"
+    },
+    {
+      "id": "0b",
+      "name": "Flared collar and lower shoulder",
+      "status": "PASS"
+    },
+    {
+      "id": "0c",
+      "name": "Eye cheeks, lips and bore",
+      "status": "PASS"
+    },
+    {
+      "id": "0d",
+      "name": "Neck, striking head and metal face",
+      "status": "PASS"
+    },
+    {
+      "id": "0e",
+      "name": "Side seat and hook bridge",
+      "status": "PASS"
+    },
+    {
+      "id": "0f",
+      "name": "Bent return, bearing flat and closed finger end",
+      "status": "PASS"
+    },
+    {
+      "id": "C0-C7",
+      "name": "Eight separate convex collision solids",
+      "status": "PASS"
+    }
+  ],
+  "joints_checked": [
+    {
+      "id": "J01",
+      "pair": "point cap to taper",
+      "intent": "Close the striking axis at the ground end",
+      "status": "PASS",
+      "note": "The end ring at Y-109 measures 1.12 across, with 20 / 12 shared edges. It grows to 1.84 across by Y-108.2."
+    },
+    {
+      "id": "J02",
+      "pair": "taper to shaft",
+      "intent": "Preserve a straight load path",
+      "status": "PASS",
+      "note": "The stem is 12 across from Y-84 to 61, with a flat from Z0 and no internal end face at the transition."
+    },
+    {
+      "id": "J03",
+      "pair": "shaft to shoulder",
+      "intent": "Capture the metal stem",
+      "status": "PASS",
+      "note": "The common 12.22 ring at Y64 carries 20 / 12 shared edges. The coating widens to 19.7 by Y71 without a gap."
+    },
+    {
+      "id": "J04",
+      "pair": "shoulder to eye cheeks",
+      "intent": "Seat the eye on both sides",
+      "status": "PASS",
+      "note": "The cheek panels at Z0 and 16 share all four 16 mm sides with the outer shell. No double faces beneath them."
+    },
+    {
+      "id": "J05",
+      "pair": "lower cheek to bore",
+      "intent": "Round the lower opening",
+      "status": "PASS",
+      "note": "28 / 16 edges at the lip and the same count at Z1.15. A section through the hole remains clear."
+    },
+    {
+      "id": "J06",
+      "pair": "upper cheek to bore",
+      "intent": "Round the opposite opening",
+      "status": "PASS",
+      "note": "28 / 16 edges at Z16 and Z14.85 meet the same 13.7 long barrel. A ray at X16.398 Y82.004 misses both meshes."
+    },
+    {
+      "id": "J07",
+      "pair": "eye to striking pad",
+      "intent": "Carry impact through the two side walls",
+      "status": "PASS",
+      "note": "The neck contracts to 15.08 wide at Y96-97, then broadens under the metal rim. The closed strike face has a 17.36 by 16 perimeter extent at Y109."
+    },
+    {
+      "id": "J08",
+      "pair": "eye to side seat",
+      "intent": "Join the hook without obstructing the hole",
+      "status": "PASS",
+      "note": "The entire 16 by 12 rectangular boundary is shared at X6.375. No separate cap closes the root."
+    },
+    {
+      "id": "J09",
+      "pair": "seat to bridge",
+      "intent": "Spread the bridge into the side wall",
+      "status": "PASS",
+      "note": "At X5.575 the shared loop spans Y75.75 to 88.25, Z2.55 to 13.25, with 20 / 12 edges."
+    },
+    {
+      "id": "J10",
+      "pair": "bridge to return",
+      "intent": "Keep the curved elbow solid",
+      "status": "PASS",
+      "note": "The outer and inner radii turn together. The finger measures 9.49 / 9.49 across at Y55.662 Z6.187 and leaves over 27 to the shaft."
+    },
+    {
+      "id": "J11",
+      "pair": "return to end cap",
+      "intent": "Close the free end",
+      "status": "PASS",
+      "note": "The 5.20 by 8.04 end at Y48 shares 20 / 12 edges. Its bottom at 2.48 clears the plane while the nearby finger flat rests on it."
+    },
+    {
+      "id": "J12",
+      "pair": "collision pieces to model and plane",
+      "intent": "Retain the bore, throat and stable rest",
+      "status": "PASS",
+      "note": "Face contacts join the tip, stem, shoulders, side rails and bent arm. The bore remains open through the 12 by 14 proxy aperture. No box drops below Z0."
+    }
+  ],
+  "findings": [],
+  "summary": "The bent keeper, open cord eye, striking pad and taper read as a tent peg even at small scale and without the orange finish. Both exports retain an open throat and a flat bearing surface. The head and hook form one closed skin. Magnification shows a more angular elbow on LOD1 but no visible split, material spill or loss of the functional opening at distance.",
+  "structural_review": {
+    "fastening": "The return, root flare and eye join through common vertices. The coated head widens from the shaft ring at Y64 and narrows beneath the striking pad. The eye goes through both cheeks, with a real bore visible in section. No loose collar, hidden overlapping plate or unsupported hook end.",
+    "load_path": "The strike face is centered on X16.375 above the long shaft. Two solid rails around the eye connect it to the lower shoulder. The hook flares to a 16 by 12 seat at the outside of that web. The X section at Y81.873 Z8.037 leaves 4.425 / 4.415 of material between the bore and the free outer wall. Cord tension can bear on the curved return.",
+    "stability": "As laid down, the shaft flat, head, lower cheek and hook provide 606.10 / 597.02 square mm of coplanar contact. The 66 / 46 Z0 vertices span Y -84 to 109. Uniform-solid centroids (11.577,29.827,6.809) and (11.423,30.884,6.826) project 10.774 and 10.976 inside their support hulls. No penetration below zero.",
+    "material_grain_direction": "Fine axial texture follows the metal stem. Subtle stipple covers the orange hook and head. The irregular light line on the outside bend follows the rounded bevel under opposite lighting. The reduced elbow has a flatter central arc at high enlargement. Neither the normals nor the albedo show a tear."
+  },
+  "measurements": {
+    "sha256": {
+      "camping-tent-peg.glb": "8fa0499caf360205d163a7c1acb323de923600e74d1bb6f8f2823b5c818e2172",
+      "camping-tent-peg.fbx": "d18d2ae76cd1b66b7375ddfb54b34d5eec8f1763eb7f7af8ff6e7d4c0d803685",
+      "camping-tent-peg_lod1.fbx": "8190788ef8df134b2153bcf1c6444868d1307573af4d08f4194bdcd814d3df3e",
+      "camping-tent-peg_collider.fbx": "262e85550587fa3884c82d0b0712f17c72cc4dd76d9bd1b2ad4b9cf83307bee5"
+    },
+    "method": "Six raw views and supplemental magnified projections, sections and bilinear map samples from the exports. Dimensions in mm, Y-up source metres converted by (X,-Z,Y) x 1000. Component indices are zero-based in FBX connectivity order. Triangle indices use polygon order and fan diagonals unless specified. Static mesh and texture assessment only.",
+    "geometry": "52.75 x 218 x 16. GLB against full FBX has identical corner positions, maximum UV difference 2.98e-8 and normal difference 5.85e-5. Full / reduced FBX have 951 / 435 vertices, 1902 / 870 triangles, 1976 / 916 paired polygon edges and one closed component of genus one. Volumes 35133.43 / 33657.57 cubic mm. No strict triangle crossings or duplicate surface area. Minimum triangle area 0.0448 square mm, minimum corner normal dot 0.688 / 0.746. Tangent signs consistent.",
+    "uv": "Both channels in each mesh have 12 islands, 24.92 pixels of separation at 1024, 60.911 / 60.896 percent area and no overlap or collapsed faces. Peak stretch 93.98 / 94.31 is confined to the pinched flat neck at Y95-96. The two triangles above 50 span only 1.44 square mm total per LOD. Full triangles 502 and 522 and reduced 226 and 238 keep the orange coating and flat normals. Magnified views of both sides under raking light show no color break across them.",
+    "maps": "The GLB 1024 albedo, normal and packed AO/roughness/metallic match the source maps. Metallic and inverted roughness also match the metallic-smoothness pack. Relative texture paths in both FBXs. Metal values of 226 on shaft and strike face, 7 on grip and bore. Filtering at the Y64 and 107.5 boundaries stays on the transitions. Darker inner bore AO follows the recess. Checked normal-lit, isolated, unlit, grayscale and ten small views across the two meshes.",
+    "collider": "Eight closed convex boxes. Shaft, lower shoulder, strike block and hook finger touch Z0 on 16 corners spanning X -25.625 to 24.875 and Y -84 to 109. Support hull 6555.60 square mm, full centroid margin 12.235. Simplified tip stops 3 short of the visual point and clears the plane. Side rails leave X10.375 to 22.375 and Y75 to 89 open. The two hook boxes retain the mouth and meet flat against the left rail."
+  },
+  "verdict": "PASS",
+  "severity_counts": {
+    "S0": 0,
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+  }
+}

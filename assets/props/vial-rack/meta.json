@@ -1,0 +1,60 @@
+{
+  "id": "vial-rack",
+  "name_ja": "検体チューブとスタンド",
+  "name_en": "Sample Tubes and Rack",
+  "category": "laboratory",
+  "budget_tier": "small",
+  "tags": [
+    "試験管",
+    "試験管立て",
+    "検体",
+    "採血管",
+    "チューブ",
+    "検査室",
+    "研究室",
+    "実験室",
+    "病院",
+    "laboratory",
+    "vial",
+    "sample",
+    "tube",
+    "rack",
+    "medical",
+    "hospital",
+    "science"
+  ],
+  "description_ja": "白い金属製スタンドに、紫、青、緑、赤のキャップを付けた検体チューブを4本並べました。ラベルは無地で、液面は不透明な表面に描いています。",
+  "description_en": "Four colour-coded tubes sit on a white metal stand with rubber feet. Each has a blank label, a fluted cap and a painted liquid level on an opaque body.",
+  "license": "CC0-1.0",
+  "triangles": 1884,
+  "lod1_triangles": 1180,
+  "collider_triangles": 332,
+  "dimensions_m": [
+    0.111,
+    0.031,
+    0.097
+  ],
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "has_glass": false,
+  "has_emission": false,
+  "formats": [
+    "fbx",
+    "glb",
+    "collider",
+    "lod1",
+    "unitypackage"
+  ],
+  "pbr_maps": [
+    "albedo",
+    "ao",
+    "metallic",
+    "metallic_smoothness",
+    "normal",
+    "roughness"
+  ],
+  "script_path": "scripts/props/laboratory/vial-rack.py",
+  "hard_gate_pass": true,
+  "unity_verified": true,
+  "unity_version": "2022.3.22f1"
+}

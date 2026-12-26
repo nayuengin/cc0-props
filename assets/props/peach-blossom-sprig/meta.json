@@ -1,0 +1,59 @@
+{
+  "id": "peach-blossom-sprig",
+  "name_ja": "桃の花の小枝",
+  "name_en": "Peach Blossom Sprig",
+  "category": "hinamatsuri",
+  "budget_tier": "small",
+  "tags": [
+    "桃",
+    "花",
+    "ひな祭り",
+    "桃の節句",
+    "桃の花",
+    "枝",
+    "蕾",
+    "春",
+    "植物",
+    "hinamatsuri",
+    "peach",
+    "blossoms",
+    "branch",
+    "floral",
+    "spring",
+    "bud"
+  ],
+  "description_ja": "ひな祭りに飾る桃の小枝です。約23.5cmの枝に開き具合の異なる四輪と七つのつぼみをつけ、花を上にして横たえました。",
+  "description_en": "A spring sprig with four cupped peach blossoms and seven buds. The branch lies flat with the flowers facing upward for a Hina display.",
+  "license": "CC0-1.0",
+  "triangles": 1906,
+  "lod1_triangles": 1394,
+  "collider_triangles": 1356,
+  "dimensions_m": [
+    0.17389,
+    0.23502,
+    0.0195
+  ],
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "has_glass": false,
+  "has_emission": false,
+  "formats": [
+    "fbx",
+    "glb",
+    "collider",
+    "lod1",
+    "unitypackage"
+  ],
+  "pbr_maps": [
+    "albedo",
+    "ao",
+    "metallic",
+    "metallic_smoothness",
+    "normal",
+    "roughness"
+  ],
+  "script_path": "scripts/props/hinamatsuri/peach-blossom-sprig.py",
+  "hard_gate_pass": true,
+  "unity_verified": true,
+  "unity_version": "2022.3.22f1"
+}

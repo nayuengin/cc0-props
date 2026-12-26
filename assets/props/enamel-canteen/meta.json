@@ -1,0 +1,58 @@
+{
+  "id": "enamel-canteen",
+  "name_ja": "革ベルトのほうろう水筒",
+  "name_en": "Enamel Canteen in a Leather Sling",
+  "category": "outdoors",
+  "budget_tier": "small",
+  "tags": [
+    "キャンプ",
+    "ほうろう",
+    "琺瑯",
+    "水筒",
+    "登山",
+    "水色",
+    "革",
+    "ピクニック",
+    "camping",
+    "hiking",
+    "canteen",
+    "water bottle",
+    "enamel",
+    "leather",
+    "outdoors"
+  ],
+  "description_ja": "水色のほうろうに茶色い革のベルトを巻いた水筒です。幅19.2cm、厚さ7.2cmの扁平な形で、底にも革を回しています。",
+  "description_en": "A pale blue enamel canteen with a ribbed black cap. Two stitched leather straps cradle the flattened body, which measures 19.2 cm across and 7.2 cm deep.",
+  "license": "CC0-1.0",
+  "triangles": 1960,
+  "lod1_triangles": 1480,
+  "collider_triangles": 144,
+  "dimensions_m": [
+    0.192,
+    0.072,
+    0.152
+  ],
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "has_glass": false,
+  "has_emission": false,
+  "formats": [
+    "fbx",
+    "glb",
+    "collider",
+    "lod1",
+    "unitypackage"
+  ],
+  "pbr_maps": [
+    "albedo",
+    "ao",
+    "metallic",
+    "metallic_smoothness",
+    "normal",
+    "roughness"
+  ],
+  "script_path": "scripts/props/outdoors/enamel-canteen.py",
+  "hard_gate_pass": true,
+  "unity_verified": true,
+  "unity_version": "2022.3.22f1"
+}

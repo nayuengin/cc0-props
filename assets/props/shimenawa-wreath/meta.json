@@ -1,0 +1,61 @@
+{
+  "id": "shimenawa-wreath",
+  "name_ja": "松と橙のしめ飾り",
+  "name_en": "Shimenawa Wreath with Pine and Bitter Orange",
+  "category": "new-year",
+  "budget_tier": "small",
+  "tags": [
+    "正月",
+    "お正月",
+    "しめ飾り",
+    "しめ縄",
+    "注連縄",
+    "紙垂",
+    "松",
+    "橙",
+    "玄関",
+    "壁掛け",
+    "new year",
+    "shimenawa",
+    "rice straw",
+    "wreath",
+    "pine",
+    "shide",
+    "daidai",
+    "door decoration"
+  ],
+  "description_ja": "三つ撚りの藁の輪に松と橙を添え、左右に白い紙垂を下げたお正月のしめ飾りです。輪の外径は24.5cmで、玄関の扉や壁に飾れます。",
+  "description_en": "A Japanese New Year door wreath with a sprig of pine, a bitter orange and a pair of folded paper streamers. The three-ply rice straw ring measures 24.5 cm across.",
+  "license": "CC0-1.0",
+  "triangles": 2000,
+  "lod1_triangles": 1472,
+  "collider_triangles": 98,
+  "dimensions_m": [
+    0.251,
+    0.09356,
+    0.34236
+  ],
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "has_glass": false,
+  "has_emission": false,
+  "formats": [
+    "fbx",
+    "glb",
+    "collider",
+    "lod1",
+    "unitypackage"
+  ],
+  "pbr_maps": [
+    "albedo",
+    "ao",
+    "metallic",
+    "metallic_smoothness",
+    "normal",
+    "roughness"
+  ],
+  "script_path": "scripts/props/new-year/shimenawa-wreath.py",
+  "hard_gate_pass": true,
+  "unity_verified": true,
+  "unity_version": "2022.3.22f1"
+}

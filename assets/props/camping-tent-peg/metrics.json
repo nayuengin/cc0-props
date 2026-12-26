@@ -1,0 +1,215 @@
+{
+  "prop_id": "camping-tent-peg",
+  "budget_tier": "small",
+  "budget_range_tris": [
+    150,
+    2000
+  ],
+  "triangles": 1902,
+  "polygons": 1025,
+  "vertices": 951,
+  "invalid_vertices": 0,
+  "degenerate_faces": 0,
+  "zero_length_edges": 0,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "loose_vertices": 0,
+  "missing_material_faces": 0,
+  "uv_layers_min": 2,
+  "bbox_min_m": [
+    -0.02637,
+    -0.109,
+    0.0
+  ],
+  "bbox_max_m": [
+    0.02637,
+    0.109,
+    0.016
+  ],
+  "dimensions_m": [
+    0.05275,
+    0.218,
+    0.016
+  ],
+  "center_of_mass_m": [
+    0.01075,
+    0.02804,
+    0.0068
+  ],
+  "stability_margin_m": 0.01401,
+  "wall_mounted": false,
+  "grounded_ok": true,
+  "centered_ok": true,
+  "stable_ok": true,
+  "within_budget": true,
+  "hard_gate_pass": true,
+  "hard_gate_errors": [],
+  "parts": [
+    {
+      "name": "Forged peg",
+      "triangles": 1902,
+      "vertices": 951,
+      "uv_layers": 2,
+      "smooth_ratio": 0.8322,
+      "materials": [
+        "M_camping-tent-peg"
+      ],
+      "bbox_min_m": [
+        -0.0264,
+        -0.109,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.0264,
+        0.109,
+        0.016
+      ]
+    }
+  ],
+  "built_at_utc": "2026-12-26T05:03:36.248210+00:00",
+  "blender_version": "4.5.13 LTS",
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "lod1_triangles": 870,
+  "collider_triangles": 96,
+  "collider_mode": "boxes",
+  "has_glass": false,
+  "has_emission": false,
+  "files": {
+    "fbx": {
+      "name": "camping-tent-peg.fbx",
+      "bytes": 159260,
+      "sha256": "d18d2ae76cd1b66b7375ddfb54b34d5eec8f1763eb7f7af8ff6e7d4c0d803685"
+    },
+    "glb": {
+      "name": "camping-tent-peg.glb",
+      "bytes": 3146160,
+      "sha256": "8fa0499caf360205d163a7c1acb323de923600e74d1bb6f8f2823b5c818e2172"
+    },
+    "collider": {
+      "name": "camping-tent-peg_collider.fbx",
+      "bytes": 24716,
+      "sha256": "262e85550587fa3884c82d0b0712f17c72cc4dd76d9bd1b2ad4b9cf83307bee5"
+    },
+    "lod1": {
+      "name": "camping-tent-peg_lod1.fbx",
+      "bytes": 92284,
+      "sha256": "8190788ef8df134b2153bcf1c6444868d1307573af4d08f4194bdcd814d3df3e"
+    }
+  },
+  "textures": {
+    "albedo": {
+      "name": "albedo.png",
+      "bytes": 977902
+    },
+    "roughness": {
+      "name": "roughness.png",
+      "bytes": 492608
+    },
+    "metallic": {
+      "name": "metallic.png",
+      "bytes": 11836
+    },
+    "normal": {
+      "name": "normal.png",
+      "bytes": 940583
+    },
+    "ao": {
+      "name": "ao.png",
+      "bytes": 249562
+    },
+    "metallic_smoothness": {
+      "name": "metallic_smoothness.png",
+      "bytes": 717687
+    }
+  },
+  "reimport": {
+    "fbx": {
+      "ok": true,
+      "file": "camping-tent-peg.fbx",
+      "file_bytes": 159260,
+      "mesh_objects": 1,
+      "vertices": 951,
+      "triangles": 1902,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_camping-tent-peg"
+      ],
+      "bbox_min_m": [
+        -0.02637,
+        -0.109,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.02637,
+        0.109,
+        0.016
+      ],
+      "dimensions_m": [
+        0.05275,
+        0.218,
+        0.016
+      ]
+    },
+    "lod1": {
+      "ok": true,
+      "file": "camping-tent-peg_lod1.fbx",
+      "file_bytes": 92284,
+      "mesh_objects": 1,
+      "vertices": 435,
+      "triangles": 870,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_camping-tent-peg"
+      ],
+      "bbox_min_m": [
+        -0.02637,
+        -0.109,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.02637,
+        0.109,
+        0.016
+      ],
+      "dimensions_m": [
+        0.05275,
+        0.218,
+        0.016
+      ]
+    },
+    "glb": {
+      "ok": true,
+      "file": "camping-tent-peg.glb",
+      "file_bytes": 3146160,
+      "mesh_objects": 1,
+      "vertices": 1430,
+      "triangles": 1902,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_camping-tent-peg"
+      ],
+      "bbox_min_m": [
+        -0.02637,
+        -0.109,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.02637,
+        0.109,
+        0.016
+      ],
+      "dimensions_m": [
+        0.05275,
+        0.218,
+        0.016
+      ]
+    }
+  }
+}

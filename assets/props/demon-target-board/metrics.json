@@ -1,0 +1,215 @@
+{
+  "prop_id": "demon-target-board",
+  "budget_tier": "small",
+  "budget_range_tris": [
+    150,
+    2000
+  ],
+  "triangles": 1700,
+  "polygons": 1012,
+  "vertices": 872,
+  "invalid_vertices": 0,
+  "degenerate_faces": 0,
+  "zero_length_edges": 0,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "loose_vertices": 0,
+  "missing_material_faces": 0,
+  "uv_layers_min": 2,
+  "bbox_min_m": [
+    -0.15,
+    -0.11209,
+    0.0
+  ],
+  "bbox_max_m": [
+    0.15,
+    0.11209,
+    0.36042
+  ],
+  "dimensions_m": [
+    0.3,
+    0.22419,
+    0.36042
+  ],
+  "center_of_mass_m": [
+    0.0,
+    -0.03642,
+    0.17699
+  ],
+  "stability_margin_m": 0.04856,
+  "wall_mounted": false,
+  "grounded_ok": true,
+  "centered_ok": true,
+  "stable_ok": true,
+  "within_budget": true,
+  "hard_gate_pass": true,
+  "hard_gate_errors": [],
+  "parts": [
+    {
+      "name": "FestivalTarget",
+      "triangles": 1700,
+      "vertices": 872,
+      "uv_layers": 2,
+      "smooth_ratio": 0.6324,
+      "materials": [
+        "M_demon-target-board"
+      ],
+      "bbox_min_m": [
+        -0.15,
+        -0.1121,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.15,
+        0.1121,
+        0.3604
+      ]
+    }
+  ],
+  "built_at_utc": "2026-12-26T06:30:31.699585+00:00",
+  "blender_version": "4.5.13 LTS",
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "lod1_triangles": 1112,
+  "collider_triangles": 260,
+  "collider_mode": "custom",
+  "has_glass": false,
+  "has_emission": false,
+  "files": {
+    "fbx": {
+      "name": "demon-target-board.fbx",
+      "bytes": 155996,
+      "sha256": "8ff9d4473362feb016305f52fed43ea74717fa710ca8453d45e653c4bec63b2a"
+    },
+    "glb": {
+      "name": "demon-target-board.glb",
+      "bytes": 2488392,
+      "sha256": "8bc8cad7168a944b1b43ec7c65ac496fa8ef581a998a056e9fe5935bc83b0bdb"
+    },
+    "collider": {
+      "name": "demon-target-board_collider.fbx",
+      "bytes": 28796,
+      "sha256": "c92f5ad82f21895f327dadcf6ed7e34a6fbc626eda0cfbcb214d118744c18250"
+    },
+    "lod1": {
+      "name": "demon-target-board_lod1.fbx",
+      "bytes": 53500,
+      "sha256": "ed5035951187abb4bd612222c8c6ea1afdafb373208ac623e0c5f4e78636692a"
+    }
+  },
+  "textures": {
+    "albedo": {
+      "name": "albedo.png",
+      "bytes": 713120
+    },
+    "roughness": {
+      "name": "roughness.png",
+      "bytes": 388269
+    },
+    "metallic": {
+      "name": "metallic.png",
+      "bytes": 3917
+    },
+    "normal": {
+      "name": "normal.png",
+      "bytes": 725003
+    },
+    "ao": {
+      "name": "ao.png",
+      "bytes": 213837
+    },
+    "metallic_smoothness": {
+      "name": "metallic_smoothness.png",
+      "bytes": 556105
+    }
+  },
+  "reimport": {
+    "fbx": {
+      "ok": true,
+      "file": "demon-target-board.fbx",
+      "file_bytes": 155996,
+      "mesh_objects": 1,
+      "vertices": 872,
+      "triangles": 1700,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_demon-target-board"
+      ],
+      "bbox_min_m": [
+        -0.15,
+        -0.11209,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.15,
+        0.11209,
+        0.36042
+      ],
+      "dimensions_m": [
+        0.3,
+        0.22419,
+        0.36042
+      ]
+    },
+    "lod1": {
+      "ok": true,
+      "file": "demon-target-board_lod1.fbx",
+      "file_bytes": 53500,
+      "mesh_objects": 1,
+      "vertices": 578,
+      "triangles": 1112,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_demon-target-board"
+      ],
+      "bbox_min_m": [
+        -0.15,
+        -0.11209,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.15,
+        0.11209,
+        0.36042
+      ],
+      "dimensions_m": [
+        0.3,
+        0.22419,
+        0.36042
+      ]
+    },
+    "glb": {
+      "ok": true,
+      "file": "demon-target-board.glb",
+      "file_bytes": 2488392,
+      "mesh_objects": 1,
+      "vertices": 1599,
+      "triangles": 1700,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_demon-target-board"
+      ],
+      "bbox_min_m": [
+        -0.15,
+        -0.11209,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.15,
+        0.11209,
+        0.36042
+      ],
+      "dimensions_m": [
+        0.3,
+        0.22419,
+        0.36042
+      ]
+    }
+  }
+}

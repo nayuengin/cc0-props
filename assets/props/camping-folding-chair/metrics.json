@@ -1,0 +1,215 @@
+{
+  "prop_id": "camping-folding-chair",
+  "budget_tier": "furniture",
+  "budget_range_tris": [
+    600,
+    8000
+  ],
+  "triangles": 6530,
+  "polygons": 3720,
+  "vertices": 3249,
+  "invalid_vertices": 0,
+  "degenerate_faces": 0,
+  "zero_length_edges": 0,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "loose_vertices": 0,
+  "missing_material_faces": 0,
+  "uv_layers_min": 2,
+  "bbox_min_m": [
+    -0.28,
+    -0.26,
+    0.0
+  ],
+  "bbox_max_m": [
+    0.28,
+    0.26,
+    0.66
+  ],
+  "dimensions_m": [
+    0.56,
+    0.52,
+    0.66
+  ],
+  "center_of_mass_m": [
+    -0.0,
+    0.0365,
+    0.33587
+  ],
+  "stability_margin_m": 0.2235,
+  "wall_mounted": false,
+  "grounded_ok": true,
+  "centered_ok": true,
+  "stable_ok": true,
+  "within_budget": true,
+  "hard_gate_pass": true,
+  "hard_gate_errors": [],
+  "parts": [
+    {
+      "name": "Camp chair",
+      "triangles": 6530,
+      "vertices": 3249,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_camping-folding-chair"
+      ],
+      "bbox_min_m": [
+        -0.28,
+        -0.26,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.28,
+        0.26,
+        0.66
+      ]
+    }
+  ],
+  "built_at_utc": "2026-12-26T06:16:44.106592+00:00",
+  "blender_version": "4.5.13 LTS",
+  "texture_resolution": 2048,
+  "has_lod1": true,
+  "lod1_triangles": 3946,
+  "collider_triangles": 1400,
+  "collider_mode": "compound",
+  "has_glass": false,
+  "has_emission": false,
+  "files": {
+    "fbx": {
+      "name": "camping-folding-chair.fbx",
+      "bytes": 535644,
+      "sha256": "e7219e482a6ac1315406d073c06d2079b2a5ba16f2ec671f5585bfebb7f7c4b8"
+    },
+    "glb": {
+      "name": "camping-folding-chair.glb",
+      "bytes": 11702720,
+      "sha256": "eeb6c5bfd0ed62d96f35b429c99136f6b8b7a0cd7ef5785871e1f15a4e4f3047"
+    },
+    "collider": {
+      "name": "camping-folding-chair_collider.fbx",
+      "bytes": 123596,
+      "sha256": "c1a2900b3129d013bce4a9ce805d92cc5a4aea475807b02b6e214c228c9729f5"
+    },
+    "lod1": {
+      "name": "camping-folding-chair_lod1.fbx",
+      "bytes": 346188,
+      "sha256": "62e5dcb3fc24ed9bedca3e320d5f9c19afbd40f1c113fb78333da2a3e52e9aba"
+    }
+  },
+  "textures": {
+    "albedo": {
+      "name": "albedo.png",
+      "bytes": 3341962
+    },
+    "roughness": {
+      "name": "roughness.png",
+      "bytes": 1378302
+    },
+    "metallic": {
+      "name": "metallic.png",
+      "bytes": 34495
+    },
+    "normal": {
+      "name": "normal.png",
+      "bytes": 3870610
+    },
+    "ao": {
+      "name": "ao.png",
+      "bytes": 1412710
+    },
+    "metallic_smoothness": {
+      "name": "metallic_smoothness.png",
+      "bytes": 2008034
+    }
+  },
+  "reimport": {
+    "fbx": {
+      "ok": true,
+      "file": "camping-folding-chair.fbx",
+      "file_bytes": 535644,
+      "mesh_objects": 1,
+      "vertices": 3249,
+      "triangles": 6530,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_camping-folding-chair"
+      ],
+      "bbox_min_m": [
+        -0.28,
+        -0.26,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.28,
+        0.26,
+        0.66
+      ],
+      "dimensions_m": [
+        0.56,
+        0.52,
+        0.66
+      ]
+    },
+    "lod1": {
+      "ok": true,
+      "file": "camping-folding-chair_lod1.fbx",
+      "file_bytes": 346188,
+      "mesh_objects": 1,
+      "vertices": 1957,
+      "triangles": 3946,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_camping-folding-chair"
+      ],
+      "bbox_min_m": [
+        -0.28,
+        -0.26,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.28,
+        0.26,
+        0.66
+      ],
+      "dimensions_m": [
+        0.56,
+        0.52,
+        0.66
+      ]
+    },
+    "glb": {
+      "ok": true,
+      "file": "camping-folding-chair.glb",
+      "file_bytes": 11702720,
+      "mesh_objects": 1,
+      "vertices": 5382,
+      "triangles": 6530,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_camping-folding-chair"
+      ],
+      "bbox_min_m": [
+        -0.28,
+        -0.26,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.28,
+        0.26,
+        0.66
+      ],
+      "dimensions_m": [
+        0.56,
+        0.52,
+        0.66
+      ]
+    }
+  }
+}

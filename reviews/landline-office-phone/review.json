@@ -1,0 +1,391 @@
+{
+  "prop_id": "landline-office-phone",
+  "round": 2,
+  "reviewed_at": "2026-12-26T13:57:53+09:00",
+  "blind_identification": "Corded desk telephone. Dark handset on the left, a coiled line curling around the front left corner, twelve raised dialing keys and a blue display reading 12:00.",
+  "evidence_inspected": [
+    "01_hero_blind.png",
+    "02_multiview_sheet.png",
+    "03_clay_wire_sheet.png",
+    "04_closeup_joints.png",
+    "05_cross_section.png",
+    "06_export_reimport_compare.png"
+  ],
+  "parts_checked": [
+    {
+      "id": "P0, P25",
+      "name": "Beveled wedge casing and cord-side wall",
+      "status": "PASS"
+    },
+    {
+      "id": "P1",
+      "name": "Inclined deck with recessed LCD, frame and printed readout",
+      "status": "PASS"
+    },
+    {
+      "id": "P14",
+      "name": "Underside panel",
+      "status": "PASS"
+    },
+    {
+      "id": "P2",
+      "name": "Raised dialing key *",
+      "status": "PASS"
+    },
+    {
+      "id": "P3",
+      "name": "Raised dialing key 0",
+      "status": "PASS"
+    },
+    {
+      "id": "P4",
+      "name": "Raised dialing key #",
+      "status": "PASS"
+    },
+    {
+      "id": "P5",
+      "name": "Raised dialing key 7",
+      "status": "PASS"
+    },
+    {
+      "id": "P6",
+      "name": "Raised dialing key 8",
+      "status": "PASS"
+    },
+    {
+      "id": "P7",
+      "name": "Raised dialing key 9",
+      "status": "PASS"
+    },
+    {
+      "id": "P8",
+      "name": "Raised dialing key 4",
+      "status": "PASS"
+    },
+    {
+      "id": "P9",
+      "name": "Raised dialing key 5",
+      "status": "PASS"
+    },
+    {
+      "id": "P10",
+      "name": "Raised dialing key 6",
+      "status": "PASS"
+    },
+    {
+      "id": "P11",
+      "name": "Raised dialing key 1",
+      "status": "PASS"
+    },
+    {
+      "id": "P12",
+      "name": "Raised dialing key 2",
+      "status": "PASS"
+    },
+    {
+      "id": "P13",
+      "name": "Raised dialing key 3",
+      "status": "PASS"
+    },
+    {
+      "id": "P15",
+      "name": "Tapered rubber pad at (-65,-53)",
+      "status": "PASS"
+    },
+    {
+      "id": "P16",
+      "name": "Tapered rubber pad at (82,-53)",
+      "status": "PASS"
+    },
+    {
+      "id": "P17",
+      "name": "Tapered rubber pad at (82,71)",
+      "status": "PASS"
+    },
+    {
+      "id": "P18",
+      "name": "Tapered rubber pad at (-65,71)",
+      "status": "PASS"
+    },
+    {
+      "id": "P19, P20, P23",
+      "name": "Handset ends and arched handle",
+      "status": "PASS"
+    },
+    {
+      "id": "P21",
+      "name": "Rear receiver seat",
+      "status": "PASS"
+    },
+    {
+      "id": "P22",
+      "name": "Front receiver seat",
+      "status": "PASS"
+    },
+    {
+      "id": "P24",
+      "name": "Coiled cord with two attachments",
+      "status": "PASS"
+    },
+    {
+      "id": "C0-C20",
+      "name": "Compound static collision envelope",
+      "status": "PASS"
+    }
+  ],
+  "joints_checked": [
+    {
+      "id": "J01",
+      "pair": "P0 / P25",
+      "intent": "Close the sidewall",
+      "status": "PASS",
+      "note": "Four shared enclosing edges in both levels, cord socket internal to the side panel."
+    },
+    {
+      "id": "J02",
+      "pair": "P0 / P1",
+      "intent": "Close the top",
+      "status": "PASS",
+      "note": "16 / 12 shared edges around the z=58+0.35y deck."
+    },
+    {
+      "id": "J03",
+      "pair": "P0 / P14",
+      "intent": "Close the bottom",
+      "status": "PASS",
+      "note": "20 / 16 shared edges around the z=5 panel."
+    },
+    {
+      "id": "J04",
+      "pair": "P1 frame / LCD",
+      "intent": "Protect the screen",
+      "status": "PASS",
+      "note": "Continuous rim, z-0.35y=58.91. The 85.2 by 31.2 projected screen sits at 56.5, a 2.41 drop. No open edge or overprint across the rim."
+    },
+    {
+      "id": "J05",
+      "pair": "P2 / P1",
+      "intent": "Seat the key",
+      "status": "PASS",
+      "note": "Center (1,-48), 28 by 18.2 footprint, eight shared edges at both levels. Top rises 5.76 vertically. Legend * stays within its cap."
+    },
+    {
+      "id": "J06",
+      "pair": "P3 / P1",
+      "intent": "Seat the key",
+      "status": "PASS",
+      "note": "Center (37,-48), 28 by 18.2 footprint, eight shared edges at both levels. Top rises 5.76 vertically. Legend 0 stays within its cap."
+    },
+    {
+      "id": "J07",
+      "pair": "P4 / P1",
+      "intent": "Seat the key",
+      "status": "PASS",
+      "note": "Center (73,-48), 28 by 18.2 footprint, eight shared edges at both levels. Top rises 5.76 vertically. Legend # stays within its cap."
+    },
+    {
+      "id": "J08",
+      "pair": "P5 / P1",
+      "intent": "Seat the key",
+      "status": "PASS",
+      "note": "Center (1,-23.5), 28 by 18.2 footprint, eight shared edges at both levels. Top rises 5.76 vertically. Legend 7 stays within its cap."
+    },
+    {
+      "id": "J09",
+      "pair": "P6 / P1",
+      "intent": "Seat the key",
+      "status": "PASS",
+      "note": "Center (37,-23.5), 28 by 18.2 footprint, eight shared edges at both levels. Top rises 5.76 vertically. Legend 8 stays within its cap."
+    },
+    {
+      "id": "J10",
+      "pair": "P7 / P1",
+      "intent": "Seat the key",
+      "status": "PASS",
+      "note": "Center (73,-23.5), 28 by 18.2 footprint, eight shared edges at both levels. Top rises 5.76 vertically. Legend 9 stays within its cap."
+    },
+    {
+      "id": "J11",
+      "pair": "P8 / P1",
+      "intent": "Seat the key",
+      "status": "PASS",
+      "note": "Center (1,-0.5), 28 by 18.2 footprint, eight shared edges at both levels. Top rises 5.76 vertically. Legend 4 stays within its cap."
+    },
+    {
+      "id": "J12",
+      "pair": "P9 / P1",
+      "intent": "Seat the key",
+      "status": "PASS",
+      "note": "Center (37,-0.5), 28 by 18.2 footprint, eight shared edges at both levels. Top rises 5.76 vertically. Legend 5 stays within its cap."
+    },
+    {
+      "id": "J13",
+      "pair": "P10 / P1",
+      "intent": "Seat the key",
+      "status": "PASS",
+      "note": "Center (73,-0.5), 28 by 18.2 footprint, eight shared edges at both levels. Top rises 5.76 vertically. Legend 6 stays within its cap."
+    },
+    {
+      "id": "J14",
+      "pair": "P11 / P1",
+      "intent": "Seat the key",
+      "status": "PASS",
+      "note": "Center (1,22.5), 28 by 18.2 footprint, eight shared edges at both levels. Top rises 5.76 vertically. Legend 1 stays within its cap."
+    },
+    {
+      "id": "J15",
+      "pair": "P12 / P1",
+      "intent": "Seat the key",
+      "status": "PASS",
+      "note": "Center (37,22.5), 28 by 18.2 footprint, eight shared edges at both levels. Top rises 5.76 vertically. Legend 2 stays within its cap."
+    },
+    {
+      "id": "J16",
+      "pair": "P13 / P1",
+      "intent": "Seat the key",
+      "status": "PASS",
+      "note": "Center (73,22.5), 28 by 18.2 footprint, eight shared edges at both levels. Top rises 5.76 vertically. Legend 3 stays within its cap."
+    },
+    {
+      "id": "J17",
+      "pair": "P15 / P14",
+      "intent": "Carry base",
+      "status": "PASS",
+      "note": "8 / 6 welded edges at z=5. No cream rim in enlarged low-angle views."
+    },
+    {
+      "id": "J18",
+      "pair": "P15 / table / C9",
+      "intent": "Ground the prop",
+      "status": "PASS",
+      "note": "Flat z=0 surface of 186.491 / 171.303 square mm. Proxy square shares its center and base plane."
+    },
+    {
+      "id": "J19",
+      "pair": "P16 / P14",
+      "intent": "Carry base",
+      "status": "PASS",
+      "note": "8 / 6 welded edges at z=5. No cream rim in enlarged low-angle views."
+    },
+    {
+      "id": "J20",
+      "pair": "P16 / table / C10",
+      "intent": "Ground the prop",
+      "status": "PASS",
+      "note": "Flat z=0 surface of 186.491 / 171.303 square mm. Proxy square shares its center and base plane."
+    },
+    {
+      "id": "J21",
+      "pair": "P17 / P14",
+      "intent": "Carry base",
+      "status": "PASS",
+      "note": "8 / 6 welded edges at z=5. No cream rim in enlarged low-angle views."
+    },
+    {
+      "id": "J22",
+      "pair": "P17 / table / C11",
+      "intent": "Ground the prop",
+      "status": "PASS",
+      "note": "Flat z=0 surface of 186.491 / 171.303 square mm. Proxy square shares its center and base plane."
+    },
+    {
+      "id": "J23",
+      "pair": "P18 / P14",
+      "intent": "Carry base",
+      "status": "PASS",
+      "note": "8 / 6 welded edges at z=5. No cream rim in enlarged low-angle views."
+    },
+    {
+      "id": "J24",
+      "pair": "P18 / table / C12",
+      "intent": "Ground the prop",
+      "status": "PASS",
+      "note": "Flat z=0 surface of 186.491 / 171.303 square mm. Proxy square shares its center and base plane."
+    },
+    {
+      "id": "J25",
+      "pair": "P19 / P20",
+      "intent": "Close rear end",
+      "status": "PASS",
+      "note": "12 / 8 common edges at y=78, z=92 to 111."
+    },
+    {
+      "id": "J26",
+      "pair": "P23 / P20",
+      "intent": "Close mouthpiece",
+      "status": "PASS",
+      "note": "12 / 8 common edges at y=-66, z=43 to 60, with a fitted cord exit."
+    },
+    {
+      "id": "J27",
+      "pair": "P21 / P1 / P20",
+      "intent": "Support rear end",
+      "status": "PASS",
+      "note": "Four welded edges at each end of the seat across y=44 to 68. Vertical rise 4.2 to 4.6. A vertical ray at (-54.03,55.2) traverses material from z=5 to 116.933."
+    },
+    {
+      "id": "J28",
+      "pair": "P22 / P1 / P20",
+      "intent": "Support mouthpiece",
+      "status": "PASS",
+      "note": "Four welded edges per end across y=-57 to -38. Rise 3.95 to 4.3. At (-54.03,-47.2) material is continuous from z=5 to 74.674."
+    },
+    {
+      "id": "J29",
+      "pair": "P20 / P1",
+      "intent": "Leave finger clearance",
+      "status": "PASS",
+      "note": "At (-54.03,0.2), deck z=58.07, grip underside 76.889 / 76.286, outside 101.889 / 101.829. Open gap remains between the supports."
+    },
+    {
+      "id": "J30",
+      "pair": "P24 / P23",
+      "intent": "Connect to handset",
+      "status": "PASS",
+      "note": "Five / four common ring edges centered at (-54,-66,52)."
+    },
+    {
+      "id": "J31",
+      "pair": "P24 / P25",
+      "intent": "Connect to case",
+      "status": "PASS",
+      "note": "Five / four common ring edges at (-88,-26,15). Sampled centerline lengths 278.694 / 282.392, maximum section radii 3.087 / 3.134. Segments three or more apart have sampled center distances at least 7.32 / 7.28. Lowest cord z=11.99 / 12.12."
+    },
+    {
+      "id": "J32",
+      "pair": "C0-C8 / C9-C12 / C13-C20",
+      "intent": "Keep body and receiver supported above the four proxy feet",
+      "status": "PASS",
+      "note": "Foot tops meet C0 at z=5. Body and stepped deck support the receiver envelope. C20 overlaps C0 and both remaining cord boxes, clear of the table."
+    }
+  ],
+  "findings": [],
+  "summary": "Corded desktop phone identifiable before disclosure. All twelve legends, the recessed blue readout, both receiver seats and the cord remain distinct across the two levels. Magnified pad rims retain dark rubber up to the cream shell. No actionable defect in the static exports.",
+  "structural_review": {
+    "fastening": "One closed body. The raised keys, inset screen, flared pads, cord terminal rings and two receiver seats meet along actual shared boundaries. The handset is in its resting pose.",
+    "load_path": "The two 34 mm wide seats bridge the receiver to the inclined deck. The four walls carry it to the underside and all four pads. The flexible cord is clear of the table.",
+    "stability": "Both levels have four finite contact patches at z=0. The uniform-volume centroid projects 57.985 / 56.843 inside the support polygon. The proxy support has 57.865 margin for the full mesh centroid.",
+    "material_grain_direction": "Molded casing, charcoal receiver, rubber cord and pads have fine nondirectional variation. Upright key legends, four signal bars and 12:00 align with the incline. The glass is smoother than the bezel."
+  },
+  "measurements": {
+    "sha256": {
+      "landline-office-phone.glb": "a7992ae338607b3fbb3e199eccc46ca475fc5c2dba280ae31045e1874410a7f0",
+      "landline-office-phone.fbx": "c0a15f5862579c679b3b4a640a5e79a7a42c73febd548098b72e9afd9ccfda26",
+      "landline-office-phone_lod1.fbx": "15492f97ea8e14091e45b208471ae4467467da1e600bf74c9b26a0f274265a0c",
+      "landline-office-phone_collider.fbx": "c933b55ca196b4a00324853a3195e2bf22cf247c26471fcf188550f246004099"
+    },
+    "method": "Six raw views and supplemental magnified projections, sections and bilinear map samples from the exports. Dimensions in mm, Y-up source metres converted by (X,-Z,Y) x 1000. Component indices are zero-based in FBX connectivity order. Triangle indices use polygon order and fan diagonals unless specified. Static mesh and texture assessment only.",
+    "geometry": "210 x 184 x 118, minimum (-105,-92,0). Full and reduced FBX have 962 / 633 positions and 1928 / 1270 triangles. 2160 / 1481 undirected edges all paired with opposite directions. Positive volumes 2008542.5 / 1990238.9 cubic mm. No strict crossings or coplanar area conflicts. Smallest triangle area 1.592 / 2.855 square mm. Minimum geometric-to-corner normal dot 0.641 / 0.511. GLB to full FBX corner position difference zero, UV difference below 0.00000003 and normal difference below 0.000063 after diagonal alignment.",
+    "uv": "P indices below follow UV0 chart order by first fan triangle. UV0 and UV1 coincide per level. Each has 26 charts with 11 px minimum separation at 1024. Full / reduced coverage 60.441 / 60.385 percent. No flipped, collapsed or overlapping triangles. Peak local stretch 7.86 / 7.22 is confined to side faces. Key faces and screen remain legible, without broken tangent shading.",
+    "maps": "GLB base color, normal and packed occlusion, roughness and metallic agree with the 1024 maps. Metallic and smoothness packing checked, zero metal. Four relative texture references per display FBX. At (6,60) the LCD reads RGB 136/185/205 and roughness 44, versus 225/215/194 and 99 on the casing at (-9,62). At z=4.5 the eight pad sections across both resolutions stay within red 35.0 to 37.91. Lit, unlit, occlusion, underside, isolated and grayscale comparisons preserve the deliberate material boundaries. Repeated small views retain the asymmetric handset and sloping wedge.",
+    "support": "Full / reduced support hull areas 22815.531 / 22480.508 square mm. Volume centroids (2.423,21.135,40.588) / (2.509,21.189,40.441).",
+    "collider": "21 closed convex boxes. C0 spans 193 x 166 at z=5 to 31. C1 to C8 step up the incline, tops 35.731 to 86.569. C9 to C12 are 16 x 16 x 5 at the four pad centers. Their 16 lowest vertices span a 22820 square mm hull at z=0. C13 to C17 follow the handset to z=118. C18 to C20 simplify the coil to x=-102 and y=-90. Small omissions at the curved coil and keys do not shift the rest plane."
+  },
+  "verdict": "PASS",
+  "severity_counts": {
+    "S0": 0,
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+  }
+}

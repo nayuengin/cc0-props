@@ -1,0 +1,202 @@
+{
+  "prop_id": "office-paper-shredder",
+  "round": 2,
+  "reviewed_at": "2026-12-26T14:17:26+09:00",
+  "blind_identification": "A compact black office paper shredder, with a silver-edged feed slot, detachable-looking motor hood and a narrow fill-level window on its bin.",
+  "evidence_inspected": [
+    "01_hero_blind.png",
+    "02_multiview_sheet.png",
+    "03_clay_wire_sheet.png",
+    "04_closeup_joints.png",
+    "05_cross_section.png",
+    "06_export_reimport_compare.png"
+  ],
+  "parts_checked": [
+    {
+      "id": "C0",
+      "name": "Outer bin, seat groove and motor housing",
+      "status": "PASS"
+    },
+    {
+      "id": "C1",
+      "name": "Roof panel",
+      "status": "PASS"
+    },
+    {
+      "id": "C2",
+      "name": "Level strip, vertical surround and front panel",
+      "status": "PASS"
+    },
+    {
+      "id": "C3",
+      "name": "Sloping inlet panel and rolled metal rim",
+      "status": "PASS"
+    },
+    {
+      "id": "C4",
+      "name": "Feed chute",
+      "status": "PASS"
+    },
+    {
+      "id": "C5",
+      "name": "Underside of head around discharge",
+      "status": "PASS"
+    },
+    {
+      "id": "C6",
+      "name": "Inner bin walls",
+      "status": "PASS"
+    },
+    {
+      "id": "C7",
+      "name": "Bin floor",
+      "status": "PASS"
+    },
+    {
+      "id": "C8",
+      "name": "Outer bottom",
+      "status": "PASS"
+    },
+    {
+      "id": "C9",
+      "name": "Front left pad",
+      "status": "PASS"
+    },
+    {
+      "id": "C10",
+      "name": "Front right pad",
+      "status": "PASS"
+    },
+    {
+      "id": "C11",
+      "name": "Rear right pad",
+      "status": "PASS"
+    },
+    {
+      "id": "C12",
+      "name": "Rear left pad",
+      "status": "PASS"
+    }
+  ],
+  "joints_checked": [
+    {
+      "id": "J01",
+      "pair": "C0 / C1",
+      "intent": "Roof fillet to flat cap",
+      "status": "PASS",
+      "note": "24/16 shared edges at Z=250. No bright seam on the cap."
+    },
+    {
+      "id": "J02",
+      "pair": "C0 / C2",
+      "intent": "Front shell to sight panel",
+      "status": "PASS",
+      "note": "All four boundaries meet. At Z=79.9 the panel centre is backed by 7.627 of solid wall."
+    },
+    {
+      "id": "J03",
+      "pair": "C2 bezel / inset strip",
+      "intent": "Recessed fill indicator",
+      "status": "PASS",
+      "note": "At Z=79.9 the bezel at X=9.2 stands 1.720/1.584 proud of the central face. Metal rises from 42 to 213 of 255 at the rim. No detached face."
+    },
+    {
+      "id": "J04",
+      "pair": "C0 / C3",
+      "intent": "Sloping feed panel to hood",
+      "status": "PASS",
+      "note": "Four shared edges around the 280-wide panel, Z=213 to 242. Both ends of the raised inlet stay within it."
+    },
+    {
+      "id": "J05",
+      "pair": "C3 / C4",
+      "intent": "Feed lip to hollow chute",
+      "status": "PASS",
+      "note": "24/16 shared edges span X=+/-107.65 at Z=225.16 to 230.15. Clear Y gap at X=0.77 is 7.040 at Z=219.02 and 9.187 at Z=189."
+    },
+    {
+      "id": "J06",
+      "pair": "C4 / C5",
+      "intent": "Discharge into bin",
+      "status": "PASS",
+      "note": "Outlet at Z=155 has 24/16 welded edges and 11.62 depth. Sections just above and below show an open route into the bin."
+    },
+    {
+      "id": "J07",
+      "pair": "C5 / C6 / C0",
+      "intent": "Head seat on bin walls",
+      "status": "PASS",
+      "note": "20/12 shared inner edges at Z=155. The exterior groove preserves continuous solid bearing around all four sides."
+    },
+    {
+      "id": "J08",
+      "pair": "C6 / C7",
+      "intent": "Inner walls to bin floor",
+      "status": "PASS",
+      "note": "20/12 shared edges around the floor at Z=14. Corner returns enclose the bin without folded triangles."
+    },
+    {
+      "id": "J09",
+      "pair": "C0 / C8",
+      "intent": "Outer wall to underside",
+      "status": "PASS",
+      "note": "24/16 shared edges at Z=5. Vertical section near (1,-49) confirms 9 between the outer bottom and floor."
+    },
+    {
+      "id": "J10",
+      "pair": "C8 / C9",
+      "intent": "Pad root and ground contact",
+      "status": "PASS",
+      "note": "At (-123,-48) the 28 diameter root shares 12/8 edges at Z=5. The 1.3 high bevel meets a flat at Z=0. No crescent of body colour on the dark pad."
+    },
+    {
+      "id": "J11",
+      "pair": "C8 / C10",
+      "intent": "Pad root and ground contact",
+      "status": "PASS",
+      "note": "At (123,-48) the 28 diameter root shares 12/8 edges at Z=5. The 1.3 high bevel meets a flat at Z=0. No crescent of body colour on the dark pad."
+    },
+    {
+      "id": "J12",
+      "pair": "C8 / C11",
+      "intent": "Pad root and ground contact",
+      "status": "PASS",
+      "note": "At (123,48) the 28 diameter root shares 12/8 edges at Z=5. The 1.3 high bevel meets a flat at Z=0. No crescent of body colour on the dark pad."
+    },
+    {
+      "id": "J13",
+      "pair": "C8 / C12",
+      "intent": "Pad root and ground contact",
+      "status": "PASS",
+      "note": "At (-123,48) the 28 diameter root shares 12/8 edges at Z=5. The 1.3 high bevel meets a flat at Z=0. No crescent of body colour on the dark pad."
+    }
+  ],
+  "findings": [],
+  "summary": "The bin, sight strip and slanted feed distinguish the shredder in front, side and reduced views. The opening leads through the hood into the bin. A silver line at one elevated rear silhouette tracks the raised front feed trim C3 in chart-isolated projections. The roof and rear shell themselves stay dark. No stray colour on the feet, unsupported mounting or blocked passage in either visual mesh.",
+  "structural_review": {
+    "fastening": "One welded solid. C0 to C12 denote surface charts. The groove under the hood suggests a seated cap and the moulded rims surround the opaque indicator and open slot. The bin seat is continuous and the tapered feet are integrated at Z=5.",
+    "load_path": "The head bears on the perimeter around the hollow bin at Z=155. At Y sections through the front and rear just below the seat the walls measure 7.750/6.737 across full/reduced. Bin walls transfer loads to a 9 thick bottom, then to four 5-high pads.",
+    "stability": "Centres of the Z=0 pads are (+/-123,+/-48). Each flat spans 364.32/343.49 square mm. Uniform-density centres (0,1.300,163.120) and (0,1.310,162.835) project 57.720/57.710 inside the ground hull. No tip, hover or fifth contact.",
+    "material_grain_direction": "Moulded charcoal surfaces have fine nondirectional grain. Bright trim flows around the slot and panel while the level marks remain horizontal. With AO removed, changed lights, and material channels separated, the hood and feet retain their own colours."
+  },
+  "measurements": {
+    "sha256": {
+      "office-paper-shredder.glb": "e12fba27ea01b0ba4937436695357c2b5adba7350067f0a2f1a6002857250d10",
+      "office-paper-shredder.fbx": "99c18782b47a70dc4ce28369fcc0784b466e7856a4ba7603190a6499ec75afe7",
+      "office-paper-shredder_lod1.fbx": "89511798efb7e7d4d21bb6ff35be13407bf9fa0fc375e0ec12d5da756ddfdae9",
+      "office-paper-shredder_collider.fbx": "2fde155e9d086e66ab91d2533d32fc6edfdd3df592a2261f1ee35afee024de22"
+    },
+    "method": "Six raw views and supplemental magnified projections, sections and bilinear map samples from the exports. Dimensions in mm, Y-up source metres converted by (X,-Z,Y) x 1000. Component indices are zero-based in FBX connectivity order. Triangle indices use polygon order and fan diagonals unless specified. Static mesh and texture assessment only.",
+    "geometry": "340 x 170 x 250 throughout. GLB and FBX positions match exactly, UV and normal deviations <=2.99e-8 and 5.50e-5. Main and reduced 960/500 vertices and 1916/996 triangles. All 2072/1104 polygon edges paired in reverse. Positive volume, min face area 0.675/0.878 square mm and face-to-corner dot >=0.8878/0.7212. No strict crossings or coplanar duplication.",
+    "uv": "Both UV layers agree in each file. 13 islands separated by at least 12 pixels at 1024. Bounds 0.01172 to 0.98828, coverage 69.018/68.995 percent. No UV overlap, reversal, collapsed face or tangent parity error. Highest anisotropy 6.7503/6.7479 lies along the plain dark chute. No broken surface pattern in the isolated chute views.",
+    "maps": "GLB base colour, normal and ORM match the separate 1024 maps. FBX links resolve with matching metal and inverted roughness in the smoothness pack. Seven-subdivision triangle samples on C0 stay at RGB <=(70,69,71), metal <=9 of 255. Feet C9-C12 stay within (27,29,30) through (30,31,33) with zero metal while C8 stays at least (65,65,66). Rear, rim, feet, masked inner wall and repeated ten-instance comparisons agree.",
+    "collider": "Ten closed convex boxes. Six touching tiers span Z=5,155,205,218,229,240,250. The simplified body encloses the paper path. Four 22 x 22 x 5 pads sit on the same centres as the visual pads and terminate at Z=0. Total support hull 31624 square mm, margin 57.700. No unsupported collider segment."
+  },
+  "verdict": "PASS",
+  "severity_counts": {
+    "S0": 0,
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+  }
+}

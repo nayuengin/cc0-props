@@ -1,0 +1,59 @@
+{
+  "id": "setsubun-garland",
+  "name_ja": "節分の吊るし飾り",
+  "name_en": "Setsubun Garland",
+  "category": "setsubun",
+  "budget_tier": "small",
+  "tags": [
+    "節分",
+    "吊るし飾り",
+    "赤鬼",
+    "青鬼",
+    "大豆",
+    "紙垂",
+    "藁縄",
+    "壁飾り",
+    "魔除け",
+    "setsubun",
+    "garland",
+    "oni",
+    "soybean pod",
+    "shide",
+    "rice straw",
+    "wall hanging"
+  ],
+  "description_ja": "赤鬼と青鬼の間に大豆のさやを吊るし、両脇に白い紙垂を添えた節分飾りです。幅42cm。藁縄の両端に壁掛け用の輪が付いています。",
+  "description_en": "A 42 cm Setsubun garland with a soybean pod between a red oni and a blue oni. Folded paper streamers flank the pair. The straw rope has a hanging loop at each end.",
+  "license": "CC0-1.0",
+  "triangles": 1972,
+  "lod1_triangles": 1508,
+  "collider_triangles": 154,
+  "dimensions_m": [
+    0.42,
+    0.02845,
+    0.215
+  ],
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "has_glass": false,
+  "has_emission": false,
+  "formats": [
+    "fbx",
+    "glb",
+    "collider",
+    "lod1",
+    "unitypackage"
+  ],
+  "pbr_maps": [
+    "albedo",
+    "ao",
+    "metallic",
+    "metallic_smoothness",
+    "normal",
+    "roughness"
+  ],
+  "script_path": "scripts/props/setsubun/setsubun-garland.py",
+  "hard_gate_pass": true,
+  "unity_verified": true,
+  "unity_version": "2022.3.22f1"
+}

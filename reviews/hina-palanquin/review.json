@@ -1,0 +1,665 @@
+{
+  "prop_id": "hina-palanquin",
+  "round": 1,
+  "reviewed_at": "2026-12-26T07:03:24.851264+00:00",
+  "verdict": "PASS",
+  "severity_counts": {
+    "S0": 0,
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+  },
+  "findings": [],
+  "blind_identification": "A miniature Japanese ceremonial palanquin with a black lacquered enclosed cabin, gold plum branches and trim, bamboo blinds, a roof beam and red tassels.",
+  "summary": "The 205 x 82 x 156 mm miniature has a solid decorated cabin, a convex roof profile with turned-up ends and two suspended tassels. Both bows clear the eaves despite apparent overlap in front view. The six evidence images, previews and reload agree with the geometry. The main FBX and GLB have 1760 triangles and the reduced FBX has 1072. Each has one closed outward surface after welding seams, four true bow openings, no nonadjacent intersections and zero collapsed or overlapping triangles on either UV set.",
+  "structural_review": {
+    "fastening": "Four corner feet widen into the plinth. The side panels sit within raised posts and rails. The ridge has a broad saddle under the beam and a smaller foot under the finial. Each red cord is continuous from the underside of the beam through the knot into the tassel.",
+    "load_path": "The crest and suspended ornaments feed the beam. Its central seat bears on the curved roof, which rests on the top rail. The solid cabin distributes the load through the plinth to four feet.",
+    "stability": "All four 10.8 mm square pads meet Z=0 in each detail level. Their centers are at X=+/-41 and Y=+/-29 mm. The uniform-density center projects at the origin with 34.4 mm to the nearest edge of the support polygon. Each 11 mm square proxy foot covers its display pad.",
+    "material_grain_direction": "The lacquer has low roughness and subtle streaks along the roof. Gold ornament and caps carry a metallic response. The three inset blinds have horizontal weave and red vertical ties. The nonmetallic tassel fibers run down toward the hem. All six 1024-square maps and the embedded channel values agree."
+  },
+  "parts_checked": [
+    {
+      "id": "P001",
+      "name": "Lower plinth and rim",
+      "status": "PASS"
+    },
+    {
+      "id": "P002",
+      "name": "Cabin sill",
+      "status": "PASS"
+    },
+    {
+      "id": "P003",
+      "name": "Front blind and trim",
+      "status": "PASS"
+    },
+    {
+      "id": "P004",
+      "name": "Rear plum panel",
+      "status": "PASS"
+    },
+    {
+      "id": "P005",
+      "name": "Left blind and trim",
+      "status": "PASS"
+    },
+    {
+      "id": "P006",
+      "name": "Right blind and trim",
+      "status": "PASS"
+    },
+    {
+      "id": "P007",
+      "name": "Upper rail",
+      "status": "PASS"
+    },
+    {
+      "id": "P008",
+      "name": "Roof and decorated gables",
+      "status": "PASS"
+    },
+    {
+      "id": "P009",
+      "name": "Ridge saddle",
+      "status": "PASS"
+    },
+    {
+      "id": "P010",
+      "name": "Carrying beam",
+      "status": "PASS"
+    },
+    {
+      "id": "P011",
+      "name": "Gold crest and neck",
+      "status": "PASS"
+    },
+    {
+      "id": "P012",
+      "name": "Left front foot",
+      "status": "PASS"
+    },
+    {
+      "id": "P013",
+      "name": "Left front corner post",
+      "status": "PASS"
+    },
+    {
+      "id": "P014",
+      "name": "Collision 07 for left front foot",
+      "status": "PASS"
+    },
+    {
+      "id": "P015",
+      "name": "Left rear foot",
+      "status": "PASS"
+    },
+    {
+      "id": "P016",
+      "name": "Left rear corner post",
+      "status": "PASS"
+    },
+    {
+      "id": "P017",
+      "name": "Collision 08 for left rear foot",
+      "status": "PASS"
+    },
+    {
+      "id": "P018",
+      "name": "Left turned eave",
+      "status": "PASS"
+    },
+    {
+      "id": "P019",
+      "name": "Left gilt beam cap",
+      "status": "PASS"
+    },
+    {
+      "id": "P020",
+      "name": "Left beam binding and cord",
+      "status": "PASS"
+    },
+    {
+      "id": "P021",
+      "name": "Left bow knot",
+      "status": "PASS"
+    },
+    {
+      "id": "P022",
+      "name": "Left inner bow loop",
+      "status": "PASS"
+    },
+    {
+      "id": "P023",
+      "name": "Left outer bow loop",
+      "status": "PASS"
+    },
+    {
+      "id": "P024",
+      "name": "Left tassel collar",
+      "status": "PASS"
+    },
+    {
+      "id": "P025",
+      "name": "Left tassel skirt",
+      "status": "PASS"
+    },
+    {
+      "id": "P026",
+      "name": "Left collision tassel",
+      "status": "PASS"
+    },
+    {
+      "id": "P027",
+      "name": "Right front foot",
+      "status": "PASS"
+    },
+    {
+      "id": "P028",
+      "name": "Right front corner post",
+      "status": "PASS"
+    },
+    {
+      "id": "P029",
+      "name": "Collision 10 for right front foot",
+      "status": "PASS"
+    },
+    {
+      "id": "P030",
+      "name": "Right rear foot",
+      "status": "PASS"
+    },
+    {
+      "id": "P031",
+      "name": "Right rear corner post",
+      "status": "PASS"
+    },
+    {
+      "id": "P032",
+      "name": "Collision 11 for right rear foot",
+      "status": "PASS"
+    },
+    {
+      "id": "P033",
+      "name": "Right turned eave",
+      "status": "PASS"
+    },
+    {
+      "id": "P034",
+      "name": "Right gilt beam cap",
+      "status": "PASS"
+    },
+    {
+      "id": "P035",
+      "name": "Right beam binding and cord",
+      "status": "PASS"
+    },
+    {
+      "id": "P036",
+      "name": "Right bow knot",
+      "status": "PASS"
+    },
+    {
+      "id": "P037",
+      "name": "Right inner bow loop",
+      "status": "PASS"
+    },
+    {
+      "id": "P038",
+      "name": "Right outer bow loop",
+      "status": "PASS"
+    },
+    {
+      "id": "P039",
+      "name": "Right tassel collar",
+      "status": "PASS"
+    },
+    {
+      "id": "P040",
+      "name": "Right tassel skirt",
+      "status": "PASS"
+    },
+    {
+      "id": "P041",
+      "name": "Right collision tassel",
+      "status": "PASS"
+    },
+    {
+      "id": "P042",
+      "name": "Collision body",
+      "status": "PASS"
+    },
+    {
+      "id": "P043",
+      "name": "Collision eaves",
+      "status": "PASS"
+    },
+    {
+      "id": "P044",
+      "name": "Collision ridge",
+      "status": "PASS"
+    },
+    {
+      "id": "P045",
+      "name": "Collision beam",
+      "status": "PASS"
+    },
+    {
+      "id": "P046",
+      "name": "Collision crest",
+      "status": "PASS"
+    }
+  ],
+  "joints_checked": [
+    {
+      "id": "J001",
+      "pair": "Left front foot / ground",
+      "intent": "Keep the plinth level",
+      "status": "PASS",
+      "note": "At X=-41 and Y=-29 mm the foot covers 116.64 square mm at Z=0 in both meshes."
+    },
+    {
+      "id": "J002",
+      "pair": "Left front foot / plinth",
+      "intent": "Carry the base",
+      "status": "PASS",
+      "note": "The stem broadens to about 144 square mm at Z=11 mm. A vertical ray through the foot runs continuously to the roof."
+    },
+    {
+      "id": "J003",
+      "pair": "Left front post / sill and upper rail",
+      "intent": "Tie the panels to the frame",
+      "status": "PASS",
+      "note": "The post projects 2.3 mm beyond the recessed panel surfaces in both directions and joins the rails without a gap."
+    },
+    {
+      "id": "J004",
+      "pair": "Left front collision foot / ground",
+      "intent": "Match the visible pad",
+      "status": "PASS",
+      "note": "The 121 square mm flat proxy footprint covers the complete pad at the same elevation."
+    },
+    {
+      "id": "J005",
+      "pair": "Left front collision foot / body",
+      "intent": "Keep the block supported",
+      "status": "PASS",
+      "note": "An 11 by 11 mm contact face meets the bottom of the body proxy at Z=11 mm."
+    },
+    {
+      "id": "J006",
+      "pair": "Left rear foot / ground",
+      "intent": "Keep the plinth level",
+      "status": "PASS",
+      "note": "At X=-41 and Y=29 mm the foot covers 116.64 square mm at Z=0 in both meshes."
+    },
+    {
+      "id": "J007",
+      "pair": "Left rear foot / plinth",
+      "intent": "Carry the base",
+      "status": "PASS",
+      "note": "The stem broadens to about 144 square mm at Z=11 mm. A vertical ray through the foot runs continuously to the roof."
+    },
+    {
+      "id": "J008",
+      "pair": "Left rear post / sill and upper rail",
+      "intent": "Tie the panels to the frame",
+      "status": "PASS",
+      "note": "The post projects 2.3 mm beyond the recessed panel surfaces in both directions and joins the rails without a gap."
+    },
+    {
+      "id": "J009",
+      "pair": "Left rear collision foot / ground",
+      "intent": "Match the visible pad",
+      "status": "PASS",
+      "note": "The 121 square mm flat proxy footprint covers the complete pad at the same elevation."
+    },
+    {
+      "id": "J010",
+      "pair": "Left rear collision foot / body",
+      "intent": "Keep the block supported",
+      "status": "PASS",
+      "note": "An 11 by 11 mm contact face meets the bottom of the body proxy at Z=11 mm."
+    },
+    {
+      "id": "J011",
+      "pair": "Left eave / gable",
+      "intent": "Keep the projecting roof solid",
+      "status": "PASS",
+      "note": "The eave has a continuous underside at Z=98 mm and rises toward the 65 mm outer extent. It retains at least 7 mm of depth."
+    },
+    {
+      "id": "J012",
+      "pair": "Left cap / beam",
+      "intent": "Terminate the beam",
+      "status": "PASS",
+      "note": "The cap flares slightly around the 12 mm shaft and closes at 102.5 mm from center."
+    },
+    {
+      "id": "J013",
+      "pair": "Left binding and cord / beam",
+      "intent": "Anchor the tassel",
+      "status": "PASS",
+      "note": "The 2.6 mm wide cord runs straight into the beam under the red band. A vertical ray 70 mm from center crosses a single interval from Z=50 to 137 mm."
+    },
+    {
+      "id": "J014",
+      "pair": "Left cord / knot",
+      "intent": "Hold both loops",
+      "status": "PASS",
+      "note": "The neck is continuous into the solid center of the bow. The cord clears the outer roof edge by 3.7 mm."
+    },
+    {
+      "id": "J015",
+      "pair": "Left inner loop / knot",
+      "intent": "Keep both returns seated and the loop open",
+      "status": "PASS",
+      "note": "The two branches reconnect around a real opening of 14.48 square mm at Y=0.2 mm. Reduced detail retains 12.93 square mm."
+    },
+    {
+      "id": "J016",
+      "pair": "Left outer loop / knot",
+      "intent": "Keep both returns seated and the loop open",
+      "status": "PASS",
+      "note": "The two branches reconnect around a real opening of 14.48 square mm at Y=0.2 mm. Reduced detail retains 12.93 square mm."
+    },
+    {
+      "id": "J017",
+      "pair": "Left bow / eave",
+      "intent": "Avoid penetration at the narrowest gap",
+      "status": "PASS",
+      "note": "The measured surface separation is 0.45 mm in the main mesh and 0.63 mm in the reduced mesh."
+    },
+    {
+      "id": "J018",
+      "pair": "Left collar / knot",
+      "intent": "Transfer the hanging load",
+      "status": "PASS",
+      "note": "The lower cord is 2.6 mm across at Z=90 mm and enters the flared cap below the knot."
+    },
+    {
+      "id": "J019",
+      "pair": "Left skirt / collar",
+      "intent": "Keep the fringe clear",
+      "status": "PASS",
+      "note": "The skirt widens from the neck to a closed hem at Z=50 mm outside the cabin profile."
+    },
+    {
+      "id": "J020",
+      "pair": "Left collision tassel / roof",
+      "intent": "Connect the simplified pendant",
+      "status": "PASS",
+      "note": "The 13 mm wide pendant proxy meets the eave box over 19.5 square mm. The fine cord and loop openings are omitted from collision."
+    },
+    {
+      "id": "J021",
+      "pair": "Right front foot / ground",
+      "intent": "Keep the plinth level",
+      "status": "PASS",
+      "note": "At X=41 and Y=-29 mm the foot covers 116.64 square mm at Z=0 in both meshes."
+    },
+    {
+      "id": "J022",
+      "pair": "Right front foot / plinth",
+      "intent": "Carry the base",
+      "status": "PASS",
+      "note": "The stem broadens to about 144 square mm at Z=11 mm. A vertical ray through the foot runs continuously to the roof."
+    },
+    {
+      "id": "J023",
+      "pair": "Right front post / sill and upper rail",
+      "intent": "Tie the panels to the frame",
+      "status": "PASS",
+      "note": "The post projects 2.3 mm beyond the recessed panel surfaces in both directions and joins the rails without a gap."
+    },
+    {
+      "id": "J024",
+      "pair": "Right front collision foot / ground",
+      "intent": "Match the visible pad",
+      "status": "PASS",
+      "note": "The 121 square mm flat proxy footprint covers the complete pad at the same elevation."
+    },
+    {
+      "id": "J025",
+      "pair": "Right front collision foot / body",
+      "intent": "Keep the block supported",
+      "status": "PASS",
+      "note": "An 11 by 11 mm contact face meets the bottom of the body proxy at Z=11 mm."
+    },
+    {
+      "id": "J026",
+      "pair": "Right rear foot / ground",
+      "intent": "Keep the plinth level",
+      "status": "PASS",
+      "note": "At X=41 and Y=29 mm the foot covers 116.64 square mm at Z=0 in both meshes."
+    },
+    {
+      "id": "J027",
+      "pair": "Right rear foot / plinth",
+      "intent": "Carry the base",
+      "status": "PASS",
+      "note": "The stem broadens to about 144 square mm at Z=11 mm. A vertical ray through the foot runs continuously to the roof."
+    },
+    {
+      "id": "J028",
+      "pair": "Right rear post / sill and upper rail",
+      "intent": "Tie the panels to the frame",
+      "status": "PASS",
+      "note": "The post projects 2.3 mm beyond the recessed panel surfaces in both directions and joins the rails without a gap."
+    },
+    {
+      "id": "J029",
+      "pair": "Right rear collision foot / ground",
+      "intent": "Match the visible pad",
+      "status": "PASS",
+      "note": "The 121 square mm flat proxy footprint covers the complete pad at the same elevation."
+    },
+    {
+      "id": "J030",
+      "pair": "Right rear collision foot / body",
+      "intent": "Keep the block supported",
+      "status": "PASS",
+      "note": "An 11 by 11 mm contact face meets the bottom of the body proxy at Z=11 mm."
+    },
+    {
+      "id": "J031",
+      "pair": "Right eave / gable",
+      "intent": "Keep the projecting roof solid",
+      "status": "PASS",
+      "note": "The eave has a continuous underside at Z=98 mm and rises toward the 65 mm outer extent. It retains at least 7 mm of depth."
+    },
+    {
+      "id": "J032",
+      "pair": "Right cap / beam",
+      "intent": "Terminate the beam",
+      "status": "PASS",
+      "note": "The cap flares slightly around the 12 mm shaft and closes at 102.5 mm from center."
+    },
+    {
+      "id": "J033",
+      "pair": "Right binding and cord / beam",
+      "intent": "Anchor the tassel",
+      "status": "PASS",
+      "note": "The 2.6 mm wide cord runs straight into the beam under the red band. A vertical ray 70 mm from center crosses a single interval from Z=50 to 137 mm."
+    },
+    {
+      "id": "J034",
+      "pair": "Right cord / knot",
+      "intent": "Hold both loops",
+      "status": "PASS",
+      "note": "The neck is continuous into the solid center of the bow. The cord clears the outer roof edge by 3.7 mm."
+    },
+    {
+      "id": "J035",
+      "pair": "Right inner loop / knot",
+      "intent": "Keep both returns seated and the loop open",
+      "status": "PASS",
+      "note": "The two branches reconnect around a real opening of 14.48 square mm at Y=0.2 mm. Reduced detail retains 12.93 square mm."
+    },
+    {
+      "id": "J036",
+      "pair": "Right outer loop / knot",
+      "intent": "Keep both returns seated and the loop open",
+      "status": "PASS",
+      "note": "The two branches reconnect around a real opening of 14.48 square mm at Y=0.2 mm. Reduced detail retains 12.93 square mm."
+    },
+    {
+      "id": "J037",
+      "pair": "Right bow / eave",
+      "intent": "Avoid penetration at the narrowest gap",
+      "status": "PASS",
+      "note": "The measured surface separation is 0.45 mm in the main mesh and 0.63 mm in the reduced mesh."
+    },
+    {
+      "id": "J038",
+      "pair": "Right collar / knot",
+      "intent": "Transfer the hanging load",
+      "status": "PASS",
+      "note": "The lower cord is 2.6 mm across at Z=90 mm and enters the flared cap below the knot."
+    },
+    {
+      "id": "J039",
+      "pair": "Right skirt / collar",
+      "intent": "Keep the fringe clear",
+      "status": "PASS",
+      "note": "The skirt widens from the neck to a closed hem at Z=50 mm outside the cabin profile."
+    },
+    {
+      "id": "J040",
+      "pair": "Right collision tassel / roof",
+      "intent": "Connect the simplified pendant",
+      "status": "PASS",
+      "note": "The 13 mm wide pendant proxy meets the eave box over 19.5 square mm. The fine cord and loop openings are omitted from collision."
+    },
+    {
+      "id": "J041",
+      "pair": "Plinth / cabin sill",
+      "intent": "Spread the four supports",
+      "status": "PASS",
+      "note": "The wide platform spans Z=11 to 17.5 mm and steps into a 98 by 73 mm sill section at Z=19 mm."
+    },
+    {
+      "id": "J042",
+      "pair": "Front blind / frame",
+      "intent": "Seat the decorated face",
+      "status": "PASS",
+      "note": "The inset face belongs to the solid cabin between the posts. The pattern stays on the panel and the relief is closed at each edge."
+    },
+    {
+      "id": "J043",
+      "pair": "Rear plum panel / frame",
+      "intent": "Seat the decorated face",
+      "status": "PASS",
+      "note": "The inset face belongs to the solid cabin between the posts. The pattern stays on the panel and the relief is closed at each edge."
+    },
+    {
+      "id": "J044",
+      "pair": "Left blind / frame",
+      "intent": "Seat the decorated face",
+      "status": "PASS",
+      "note": "The inset face belongs to the solid cabin between the posts. The pattern stays on the panel and the relief is closed at each edge."
+    },
+    {
+      "id": "J045",
+      "pair": "Right blind / frame",
+      "intent": "Seat the decorated face",
+      "status": "PASS",
+      "note": "The inset face belongs to the solid cabin between the posts. The pattern stays on the panel and the relief is closed at each edge."
+    },
+    {
+      "id": "J046",
+      "pair": "Cabin / upper rail",
+      "intent": "Close the top of the inset panels",
+      "status": "PASS",
+      "note": "The middle section of 6789 square mm expands to 7468 square mm at Z=93 mm."
+    },
+    {
+      "id": "J047",
+      "pair": "Rail / roof",
+      "intent": "Carry the roof overhang",
+      "status": "PASS",
+      "note": "The frame remains filled to the 130 by 82 mm underside of the roof at Z=98 mm."
+    },
+    {
+      "id": "J048",
+      "pair": "Roof / saddle",
+      "intent": "Support the carrying bar",
+      "status": "PASS",
+      "note": "The ridge steps into a flared seat with 277 square mm of section at Z=124.6 mm."
+    },
+    {
+      "id": "J049",
+      "pair": "Saddle / beam",
+      "intent": "Center the long span",
+      "status": "PASS",
+      "note": "The neck retains 174 square mm immediately below the 12 mm deep beam in both meshes."
+    },
+    {
+      "id": "J050",
+      "pair": "Beam / crest",
+      "intent": "Secure the finial",
+      "status": "PASS",
+      "note": "The crest grows from a filled section exceeding 86 square mm at Z=137.02 mm. The center stays continuous to Z=156 mm."
+    },
+    {
+      "id": "J051",
+      "pair": "Collision Body / eaves",
+      "intent": "Verify convex proxy support",
+      "status": "PASS",
+      "note": "The shared horizontal face measures 7752 square mm at Z=98 mm within export precision."
+    },
+    {
+      "id": "J052",
+      "pair": "Collision Eaves / ridge",
+      "intent": "Verify convex proxy support",
+      "status": "PASS",
+      "note": "The shared horizontal face measures 4838 square mm at Z=110 mm within export precision."
+    },
+    {
+      "id": "J053",
+      "pair": "Collision Ridge / beam",
+      "intent": "Verify convex proxy support",
+      "status": "PASS",
+      "note": "The shared horizontal face measures 708 square mm at Z=125 mm within export precision."
+    },
+    {
+      "id": "J054",
+      "pair": "Collision Beam / crest",
+      "intent": "Verify convex proxy support",
+      "status": "PASS",
+      "note": "The shared horizontal face measures 160 square mm at Z=137 mm within export precision."
+    }
+  ],
+  "evidence_inspected": [
+    "01_hero_blind.png",
+    "02_multiview_sheet.png",
+    "03_clay_wire_sheet.png",
+    "04_closeup_joints.png",
+    "05_cross_section.png",
+    "06_export_reimport_compare.png",
+    "reimport_metrics.json",
+    "metrics.json",
+    "hina-palanquin.glb",
+    "hina-palanquin.fbx",
+    "hina-palanquin_lod1.fbx",
+    "hina-palanquin_collider.fbx",
+    "textures/albedo.png",
+    "textures/normal.png",
+    "textures/ao.png",
+    "textures/roughness.png",
+    "textures/metallic.png",
+    "textures/metallic_smoothness.png",
+    "previews/hero.webp",
+    "previews/closeup.webp",
+    "previews/front.webp",
+    "previews/back.webp",
+    "previews/side.webp",
+    "previews/top.webp"
+  ],
+  "artifact_sha256": {
+    "hina-palanquin.fbx": "67ebdc0afe1a318f4bf14f6f39650d61568d8ea02dbfa39aca37ccc369be47f2",
+    "hina-palanquin.glb": "dcc243e9b036902e04b7bc1e1560ca83bb89cd6c6cdf4faf4853857e0765ccd4",
+    "hina-palanquin_collider.fbx": "2b78398a5ca724a6b7870831cd4e3dd4b9470244df4c97ca5881efbeae9c5f2f",
+    "hina-palanquin_lod1.fbx": "82c2bbb478ba9ec89bf8e95e8c5826d0afdbd3b4a9675dfc765d51786d70b919"
+  }
+}

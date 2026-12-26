@@ -1,0 +1,58 @@
+{
+  "id": "landline-office-phone",
+  "name_ja": "オフィスの固定電話",
+  "name_en": "Office Desk Phone",
+  "category": "office",
+  "budget_tier": "small",
+  "tags": [
+    "オフィス",
+    "事務所",
+    "受付",
+    "電話機",
+    "固定電話",
+    "受話器",
+    "プッシュホン",
+    "卓上",
+    "office",
+    "reception",
+    "telephone",
+    "landline",
+    "phone",
+    "desk",
+    "handset"
+  ],
+  "description_ja": "アイボリーの卓上電話です。青い液晶の下に12個のダイヤルボタンが並び、黒い受話器から本体の左側へカールコードが伸びています。",
+  "description_en": "An ivory desk phone with a pale blue display, twelve raised dial keys and a black handset connected to the left side by a coiled cord.",
+  "license": "CC0-1.0",
+  "triangles": 1928,
+  "lod1_triangles": 1270,
+  "collider_triangles": 252,
+  "dimensions_m": [
+    0.21,
+    0.184,
+    0.118
+  ],
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "has_glass": false,
+  "has_emission": false,
+  "formats": [
+    "fbx",
+    "glb",
+    "collider",
+    "lod1",
+    "unitypackage"
+  ],
+  "pbr_maps": [
+    "albedo",
+    "ao",
+    "metallic",
+    "metallic_smoothness",
+    "normal",
+    "roughness"
+  ],
+  "script_path": "scripts/props/office/landline-office-phone.py",
+  "hard_gate_pass": true,
+  "unity_verified": true,
+  "unity_version": "2022.3.22f1"
+}

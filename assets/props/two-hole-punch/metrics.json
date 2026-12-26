@@ -1,0 +1,215 @@
+{
+  "prop_id": "two-hole-punch",
+  "budget_tier": "small",
+  "budget_range_tris": [
+    150,
+    2000
+  ],
+  "triangles": 1978,
+  "polygons": 1184,
+  "vertices": 987,
+  "invalid_vertices": 0,
+  "degenerate_faces": 0,
+  "zero_length_edges": 0,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "loose_vertices": 0,
+  "missing_material_faces": 0,
+  "uv_layers_min": 2,
+  "bbox_min_m": [
+    -0.0675,
+    -0.038,
+    0.0
+  ],
+  "bbox_max_m": [
+    0.0675,
+    0.038,
+    0.086
+  ],
+  "dimensions_m": [
+    0.135,
+    0.076,
+    0.086
+  ],
+  "center_of_mass_m": [
+    -0.0,
+    0.00042,
+    0.02297
+  ],
+  "stability_margin_m": 0.03758,
+  "wall_mounted": false,
+  "grounded_ok": true,
+  "centered_ok": true,
+  "stable_ok": true,
+  "within_budget": true,
+  "hard_gate_pass": true,
+  "hard_gate_errors": [],
+  "parts": [
+    {
+      "name": "Hole punch",
+      "triangles": 1978,
+      "vertices": 987,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_two-hole-punch"
+      ],
+      "bbox_min_m": [
+        -0.0675,
+        -0.038,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.0675,
+        0.038,
+        0.086
+      ]
+    }
+  ],
+  "built_at_utc": "2026-12-26T04:12:21.910483+00:00",
+  "blender_version": "4.5.13 LTS",
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "lod1_triangles": 1158,
+  "collider_triangles": 180,
+  "collider_mode": "boxes",
+  "has_glass": false,
+  "has_emission": false,
+  "files": {
+    "fbx": {
+      "name": "two-hole-punch.fbx",
+      "bytes": 181964,
+      "sha256": "581a7df511e37ab1ffac27f34257d69696c7bd76bd99c0a44bdb251d38afed6f"
+    },
+    "glb": {
+      "name": "two-hole-punch.glb",
+      "bytes": 1863028,
+      "sha256": "805ad55bf8f3e46b255c65190726b0d4b7e52d96c00d83cafc1ed26adce9cb91"
+    },
+    "collider": {
+      "name": "two-hole-punch_collider.fbx",
+      "bytes": 37852,
+      "sha256": "d97d414adc63fb50f9433aadeb90b22967353800b00fc7bdd1c16b4da9717c8d"
+    },
+    "lod1": {
+      "name": "two-hole-punch_lod1.fbx",
+      "bytes": 114412,
+      "sha256": "97257bdf392c2226dca1225bfd942a3230c9016ee2ddbc53680b3f196f8a1f02"
+    }
+  },
+  "textures": {
+    "albedo": {
+      "name": "albedo.png",
+      "bytes": 514346
+    },
+    "roughness": {
+      "name": "roughness.png",
+      "bytes": 300104
+    },
+    "metallic": {
+      "name": "metallic.png",
+      "bytes": 11921
+    },
+    "normal": {
+      "name": "normal.png",
+      "bytes": 464181
+    },
+    "ao": {
+      "name": "ao.png",
+      "bytes": 181430
+    },
+    "metallic_smoothness": {
+      "name": "metallic_smoothness.png",
+      "bytes": 443938
+    }
+  },
+  "reimport": {
+    "fbx": {
+      "ok": true,
+      "file": "two-hole-punch.fbx",
+      "file_bytes": 181964,
+      "mesh_objects": 1,
+      "vertices": 987,
+      "triangles": 1978,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_two-hole-punch"
+      ],
+      "bbox_min_m": [
+        -0.0675,
+        -0.038,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.0675,
+        0.038,
+        0.086
+      ],
+      "dimensions_m": [
+        0.135,
+        0.076,
+        0.086
+      ]
+    },
+    "lod1": {
+      "ok": true,
+      "file": "two-hole-punch_lod1.fbx",
+      "file_bytes": 114412,
+      "mesh_objects": 1,
+      "vertices": 577,
+      "triangles": 1158,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_two-hole-punch"
+      ],
+      "bbox_min_m": [
+        -0.0675,
+        -0.038,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.0675,
+        0.038,
+        0.086
+      ],
+      "dimensions_m": [
+        0.135,
+        0.076,
+        0.086
+      ]
+    },
+    "glb": {
+      "ok": true,
+      "file": "two-hole-punch.glb",
+      "file_bytes": 1863028,
+      "mesh_objects": 1,
+      "vertices": 1711,
+      "triangles": 1978,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_two-hole-punch"
+      ],
+      "bbox_min_m": [
+        -0.0675,
+        -0.038,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.0675,
+        0.038,
+        0.086
+      ],
+      "dimensions_m": [
+        0.135,
+        0.076,
+        0.086
+      ]
+    }
+  }
+}

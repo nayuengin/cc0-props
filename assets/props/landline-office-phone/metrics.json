@@ -1,0 +1,215 @@
+{
+  "prop_id": "landline-office-phone",
+  "budget_tier": "small",
+  "budget_range_tris": [
+    150,
+    2000
+  ],
+  "triangles": 1928,
+  "polygons": 1196,
+  "vertices": 962,
+  "invalid_vertices": 0,
+  "degenerate_faces": 0,
+  "zero_length_edges": 0,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "loose_vertices": 0,
+  "missing_material_faces": 0,
+  "uv_layers_min": 2,
+  "bbox_min_m": [
+    -0.105,
+    -0.092,
+    0.0
+  ],
+  "bbox_max_m": [
+    0.105,
+    0.092,
+    0.118
+  ],
+  "dimensions_m": [
+    0.21,
+    0.184,
+    0.118
+  ],
+  "center_of_mass_m": [
+    -0.00332,
+    0.0136,
+    0.0439
+  ],
+  "stability_margin_m": 0.06552,
+  "wall_mounted": false,
+  "grounded_ok": true,
+  "centered_ok": true,
+  "stable_ok": true,
+  "within_budget": true,
+  "hard_gate_pass": true,
+  "hard_gate_errors": [],
+  "parts": [
+    {
+      "name": "Desk telephone",
+      "triangles": 1928,
+      "vertices": 962,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_landline-office-phone"
+      ],
+      "bbox_min_m": [
+        -0.105,
+        -0.092,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.105,
+        0.092,
+        0.118
+      ]
+    }
+  ],
+  "built_at_utc": "2026-12-26T04:45:58.444111+00:00",
+  "blender_version": "4.5.13 LTS",
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "lod1_triangles": 1270,
+  "collider_triangles": 252,
+  "collider_mode": "boxes",
+  "has_glass": false,
+  "has_emission": false,
+  "files": {
+    "fbx": {
+      "name": "landline-office-phone.fbx",
+      "bytes": 200268,
+      "sha256": "c0a15f5862579c679b3b4a640a5e79a7a42c73febd548098b72e9afd9ccfda26"
+    },
+    "glb": {
+      "name": "landline-office-phone.glb",
+      "bytes": 2601668,
+      "sha256": "a7992ae338607b3fbb3e199eccc46ca475fc5c2dba280ae31045e1874410a7f0"
+    },
+    "collider": {
+      "name": "landline-office-phone_collider.fbx",
+      "bytes": 49324,
+      "sha256": "c933b55ca196b4a00324853a3195e2bf22cf247c26471fcf188550f246004099"
+    },
+    "lod1": {
+      "name": "landline-office-phone_lod1.fbx",
+      "bytes": 143580,
+      "sha256": "15492f97ea8e14091e45b208471ae4467467da1e600bf74c9b26a0f274265a0c"
+    }
+  },
+  "textures": {
+    "albedo": {
+      "name": "albedo.png",
+      "bytes": 611141
+    },
+    "roughness": {
+      "name": "roughness.png",
+      "bytes": 424035
+    },
+    "metallic": {
+      "name": "metallic.png",
+      "bytes": 1097
+    },
+    "normal": {
+      "name": "normal.png",
+      "bytes": 773206
+    },
+    "ao": {
+      "name": "ao.png",
+      "bytes": 261093
+    },
+    "metallic_smoothness": {
+      "name": "metallic_smoothness.png",
+      "bytes": 593078
+    }
+  },
+  "reimport": {
+    "fbx": {
+      "ok": true,
+      "file": "landline-office-phone.fbx",
+      "file_bytes": 200268,
+      "mesh_objects": 1,
+      "vertices": 962,
+      "triangles": 1928,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_landline-office-phone"
+      ],
+      "bbox_min_m": [
+        -0.105,
+        -0.092,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.105,
+        0.092,
+        0.118
+      ],
+      "dimensions_m": [
+        0.21,
+        0.184,
+        0.118
+      ]
+    },
+    "lod1": {
+      "ok": true,
+      "file": "landline-office-phone_lod1.fbx",
+      "file_bytes": 143580,
+      "mesh_objects": 1,
+      "vertices": 633,
+      "triangles": 1270,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_landline-office-phone"
+      ],
+      "bbox_min_m": [
+        -0.105,
+        -0.092,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.105,
+        0.092,
+        0.118
+      ],
+      "dimensions_m": [
+        0.21,
+        0.184,
+        0.118
+      ]
+    },
+    "glb": {
+      "ok": true,
+      "file": "landline-office-phone.glb",
+      "file_bytes": 2601668,
+      "mesh_objects": 1,
+      "vertices": 2498,
+      "triangles": 1928,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_landline-office-phone"
+      ],
+      "bbox_min_m": [
+        -0.105,
+        -0.092,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.105,
+        0.092,
+        0.118
+      ],
+      "dimensions_m": [
+        0.21,
+        0.184,
+        0.118
+      ]
+    }
+  }
+}

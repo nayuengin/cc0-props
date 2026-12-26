@@ -1,0 +1,549 @@
+{
+  "prop_id": "hina-ox-cart",
+  "round": 1,
+  "reviewed_at": "2026-12-26T16:05:52+09:00",
+  "blind_identification": "A miniature Japanese ceremonial ox carriage with paired spoked wheels, a black and gold arched roof, reed blinds, hanging red tassels and two long shafts propped on feet.",
+  "evidence_inspected": [
+    "01_hero_blind.png",
+    "02_multiview_sheet.png",
+    "03_clay_wire_sheet.png",
+    "04_closeup_joints.png",
+    "05_cross_section.png",
+    "06_export_reimport_compare.png"
+  ],
+  "parts_checked": [
+    {
+      "id": "0A",
+      "name": "Decorated chassis and floor",
+      "status": "PASS"
+    },
+    {
+      "id": "0B",
+      "name": "Solid cabin, three rolled screen patterns, floral side and corner borders",
+      "status": "PASS"
+    },
+    {
+      "id": "0C",
+      "name": "Curved roof, fascia, gold bands and underside",
+      "status": "PASS"
+    },
+    {
+      "id": "0D",
+      "name": "Finial base, stepped dome and tip",
+      "status": "PASS"
+    },
+    {
+      "id": "near shaft",
+      "name": "Gilded shaft and end cap",
+      "status": "PASS"
+    },
+    {
+      "id": "near stand",
+      "name": "Flared foot and stem",
+      "status": "PASS"
+    },
+    {
+      "id": "near axle",
+      "name": "Axle stub, hub, stepped boss and central cover",
+      "status": "PASS"
+    },
+    {
+      "id": "near rim",
+      "name": "Lacquered open wheel and rim band",
+      "status": "PASS"
+    },
+    {
+      "id": "near spoke 0 deg",
+      "name": "Radial member measured from +X toward +Z",
+      "status": "PASS"
+    },
+    {
+      "id": "near spoke 30 deg",
+      "name": "Radial member measured from +X toward +Z",
+      "status": "PASS"
+    },
+    {
+      "id": "near spoke 60 deg",
+      "name": "Radial member measured from +X toward +Z",
+      "status": "PASS"
+    },
+    {
+      "id": "near spoke 90 deg",
+      "name": "Radial member measured from +X toward +Z",
+      "status": "PASS"
+    },
+    {
+      "id": "near spoke 120 deg",
+      "name": "Radial member measured from +X toward +Z",
+      "status": "PASS"
+    },
+    {
+      "id": "near spoke 150 deg",
+      "name": "Radial member measured from +X toward +Z",
+      "status": "PASS"
+    },
+    {
+      "id": "near spoke 180 deg",
+      "name": "Radial member measured from +X toward +Z",
+      "status": "PASS"
+    },
+    {
+      "id": "near spoke 210 deg",
+      "name": "Radial member measured from +X toward +Z",
+      "status": "PASS"
+    },
+    {
+      "id": "near spoke 240 deg",
+      "name": "Radial member measured from +X toward +Z",
+      "status": "PASS"
+    },
+    {
+      "id": "near spoke 270 deg",
+      "name": "Radial member measured from +X toward +Z",
+      "status": "PASS"
+    },
+    {
+      "id": "near spoke 300 deg",
+      "name": "Radial member measured from +X toward +Z",
+      "status": "PASS"
+    },
+    {
+      "id": "near spoke 330 deg",
+      "name": "Radial member measured from +X toward +Z",
+      "status": "PASS"
+    },
+    {
+      "id": "far shaft",
+      "name": "Gilded shaft and end cap",
+      "status": "PASS"
+    },
+    {
+      "id": "far stand",
+      "name": "Flared foot and stem",
+      "status": "PASS"
+    },
+    {
+      "id": "far axle",
+      "name": "Axle stub, hub, stepped boss and central cover",
+      "status": "PASS"
+    },
+    {
+      "id": "far rim",
+      "name": "Lacquered open wheel and rim band",
+      "status": "PASS"
+    },
+    {
+      "id": "far spoke 0 deg",
+      "name": "Radial member measured from +X toward +Z",
+      "status": "PASS"
+    },
+    {
+      "id": "far spoke 30 deg",
+      "name": "Radial member measured from +X toward +Z",
+      "status": "PASS"
+    },
+    {
+      "id": "far spoke 60 deg",
+      "name": "Radial member measured from +X toward +Z",
+      "status": "PASS"
+    },
+    {
+      "id": "far spoke 90 deg",
+      "name": "Radial member measured from +X toward +Z",
+      "status": "PASS"
+    },
+    {
+      "id": "far spoke 120 deg",
+      "name": "Radial member measured from +X toward +Z",
+      "status": "PASS"
+    },
+    {
+      "id": "far spoke 150 deg",
+      "name": "Radial member measured from +X toward +Z",
+      "status": "PASS"
+    },
+    {
+      "id": "far spoke 180 deg",
+      "name": "Radial member measured from +X toward +Z",
+      "status": "PASS"
+    },
+    {
+      "id": "far spoke 210 deg",
+      "name": "Radial member measured from +X toward +Z",
+      "status": "PASS"
+    },
+    {
+      "id": "far spoke 240 deg",
+      "name": "Radial member measured from +X toward +Z",
+      "status": "PASS"
+    },
+    {
+      "id": "far spoke 270 deg",
+      "name": "Radial member measured from +X toward +Z",
+      "status": "PASS"
+    },
+    {
+      "id": "far spoke 300 deg",
+      "name": "Radial member measured from +X toward +Z",
+      "status": "PASS"
+    },
+    {
+      "id": "far spoke 330 deg",
+      "name": "Radial member measured from +X toward +Z",
+      "status": "PASS"
+    },
+    {
+      "id": "cord X-106.5",
+      "name": "Red suspension, knot, gold collar and brush",
+      "status": "PASS"
+    },
+    {
+      "id": "cord X2.5",
+      "name": "Red suspension, knot, gold collar and brush",
+      "status": "PASS"
+    },
+    {
+      "id": "C",
+      "name": "Nine solid collision proxies",
+      "status": "PASS"
+    }
+  ],
+  "joints_checked": [
+    {
+      "id": "J01",
+      "pair": "0A to 0B",
+      "intent": "Seat the cabin",
+      "status": "PASS",
+      "note": "Deck thickness 21. All four wall edges close a 100 x 92 seat at Z61. Four 71 high corners carry the frame to Z132."
+    },
+    {
+      "id": "J02",
+      "pair": "0B to 0C",
+      "intent": "Hold eaves clear of the wheels",
+      "status": "PASS",
+      "note": "The 384 perimeter is shared at Z132. Projection 17 on the ends and 16.5 laterally. Roof thickness 12 to 33. Both 125-wide end edges and the curved side profiles meet the fascia."
+    },
+    {
+      "id": "J03",
+      "pair": "0C to 0D",
+      "intent": "Secure the cap",
+      "status": "PASS",
+      "note": "The gold 16 square at Z165 surrounds a 14-wide integral neck, 12 or 6 shared edges. Top closes at Z174 in both. The reduced dome is more angular at magnification."
+    },
+    {
+      "id": "J04",
+      "pair": "0A to near shaft",
+      "intent": "Take thrust at the deck",
+      "status": "PASS",
+      "note": "Root 9 x 10 at X2, centred at Y-38. Matching 38 perimeter at closed end X119, all four sides joined."
+    },
+    {
+      "id": "J05",
+      "pair": "near shaft to stand",
+      "intent": "Prop the shaft",
+      "status": "PASS",
+      "note": "Four shared edges enclose 12 x 9 at Z45, with a narrower 8 x 6 stem at Z38."
+    },
+    {
+      "id": "J06",
+      "pair": "near stand to floor",
+      "intent": "Support forward load",
+      "status": "PASS",
+      "note": "Continuous 12 x 9 flat at X76 to 88 and Z0 in both meshes, matched to the centre of the collision foot."
+    },
+    {
+      "id": "J07",
+      "pair": "0A to near axle",
+      "intent": "Secure shaft",
+      "status": "PASS",
+      "note": "Eight shared edges of perimeter 42.861 surround the 14-wide axle at absolute Y48. It bridges 6 to the wheel face at absolute Y54."
+    },
+    {
+      "id": "J08",
+      "pair": "near axle to hub and boss",
+      "intent": "Retain wheel",
+      "status": "PASS",
+      "note": "Eight edges at inner hub, 18-wide seat at outer Y magnitude 63.5. Ring steps to the closed end at 67.5. Central through-section at X-51.8 Z50.1 has no internal breaks."
+    },
+    {
+      "id": "J09",
+      "pair": "near rim to floor",
+      "intent": "Support rear load",
+      "status": "PASS",
+      "note": "Complete flat from X-58.583 to -45.417 at absolute Y54 to 63.5, continuous Z0. Rim clears the cabin by 8 above the deck."
+    },
+    {
+      "id": "J10",
+      "pair": "near hub through near spoke 0 deg to rim",
+      "intent": "Maintain an unbroken radial bridge",
+      "status": "PASS",
+      "note": "Both LODs give a continuous radius of 50 at absolute Y58.7, from X-52 Z50 to the outer tread. Widths 2.950, 3.311 and 3.772 at radii 15, 26 and 40. Solid 9.5 depth through all three probes. Gaps open on both sides."
+    },
+    {
+      "id": "J11",
+      "pair": "near hub through near spoke 30 deg to rim",
+      "intent": "Maintain an unbroken radial bridge",
+      "status": "PASS",
+      "note": "Both LODs give a continuous radius of 50 at absolute Y58.7, from X-52 Z50 to the outer tread. Widths 2.950, 3.311 and 3.772 at radii 15, 26 and 40. Solid 9.5 depth through all three probes. Gaps open on both sides."
+    },
+    {
+      "id": "J12",
+      "pair": "near hub through near spoke 60 deg to rim",
+      "intent": "Maintain an unbroken radial bridge",
+      "status": "PASS",
+      "note": "Both LODs give a continuous radius of 50 at absolute Y58.7, from X-52 Z50 to the outer tread. Widths 2.950, 3.311 and 3.772 at radii 15, 26 and 40. Solid 9.5 depth through all three probes. Gaps open on both sides."
+    },
+    {
+      "id": "J13",
+      "pair": "near hub through near spoke 90 deg to rim",
+      "intent": "Maintain an unbroken radial bridge",
+      "status": "PASS",
+      "note": "Both LODs give a continuous radius of 50 at absolute Y58.7, from X-52 Z50 to the outer tread. Widths 2.950, 3.311 and 3.772 at radii 15, 26 and 40. Solid 9.5 depth through all three probes. Gaps open on both sides."
+    },
+    {
+      "id": "J14",
+      "pair": "near hub through near spoke 120 deg to rim",
+      "intent": "Maintain an unbroken radial bridge",
+      "status": "PASS",
+      "note": "Both LODs give a continuous radius of 50 at absolute Y58.7, from X-52 Z50 to the outer tread. Widths 2.950, 3.311 and 3.772 at radii 15, 26 and 40. Solid 9.5 depth through all three probes. Gaps open on both sides."
+    },
+    {
+      "id": "J15",
+      "pair": "near hub through near spoke 150 deg to rim",
+      "intent": "Maintain an unbroken radial bridge",
+      "status": "PASS",
+      "note": "Both LODs give a continuous radius of 50 at absolute Y58.7, from X-52 Z50 to the outer tread. Widths 2.950, 3.311 and 3.772 at radii 15, 26 and 40. Solid 9.5 depth through all three probes. Gaps open on both sides."
+    },
+    {
+      "id": "J16",
+      "pair": "near hub through near spoke 180 deg to rim",
+      "intent": "Maintain an unbroken radial bridge",
+      "status": "PASS",
+      "note": "Both LODs give a continuous radius of 50 at absolute Y58.7, from X-52 Z50 to the outer tread. Widths 2.950, 3.311 and 3.772 at radii 15, 26 and 40. Solid 9.5 depth through all three probes. Gaps open on both sides."
+    },
+    {
+      "id": "J17",
+      "pair": "near hub through near spoke 210 deg to rim",
+      "intent": "Maintain an unbroken radial bridge",
+      "status": "PASS",
+      "note": "Both LODs give a continuous radius of 50 at absolute Y58.7, from X-52 Z50 to the outer tread. Widths 2.950, 3.311 and 3.772 at radii 15, 26 and 40. Solid 9.5 depth through all three probes. Gaps open on both sides."
+    },
+    {
+      "id": "J18",
+      "pair": "near hub through near spoke 240 deg to rim",
+      "intent": "Maintain an unbroken radial bridge",
+      "status": "PASS",
+      "note": "Both LODs give a continuous radius of 50 at absolute Y58.7, from X-52 Z50 to the outer tread. Widths 2.950, 3.311 and 3.772 at radii 15, 26 and 40. Solid 9.5 depth through all three probes. Gaps open on both sides."
+    },
+    {
+      "id": "J19",
+      "pair": "near hub through near spoke 270 deg to rim",
+      "intent": "Maintain an unbroken radial bridge",
+      "status": "PASS",
+      "note": "Both LODs give a continuous radius of 50 at absolute Y58.7, from X-52 Z50 to the outer tread. Widths 2.950, 3.311 and 3.772 at radii 15, 26 and 40. Solid 9.5 depth through all three probes. Gaps open on both sides."
+    },
+    {
+      "id": "J20",
+      "pair": "near hub through near spoke 300 deg to rim",
+      "intent": "Maintain an unbroken radial bridge",
+      "status": "PASS",
+      "note": "Both LODs give a continuous radius of 50 at absolute Y58.7, from X-52 Z50 to the outer tread. Widths 2.950, 3.311 and 3.772 at radii 15, 26 and 40. Solid 9.5 depth through all three probes. Gaps open on both sides."
+    },
+    {
+      "id": "J21",
+      "pair": "near hub through near spoke 330 deg to rim",
+      "intent": "Maintain an unbroken radial bridge",
+      "status": "PASS",
+      "note": "Both LODs give a continuous radius of 50 at absolute Y58.7, from X-52 Z50 to the outer tread. Widths 2.950, 3.311 and 3.772 at radii 15, 26 and 40. Solid 9.5 depth through all three probes. Gaps open on both sides."
+    },
+    {
+      "id": "J22",
+      "pair": "0A to far shaft",
+      "intent": "Take thrust at the deck",
+      "status": "PASS",
+      "note": "Root 9 x 10 at X2, centred at Y+38. Matching 38 perimeter at closed end X119, all four sides joined."
+    },
+    {
+      "id": "J23",
+      "pair": "far shaft to stand",
+      "intent": "Prop the shaft",
+      "status": "PASS",
+      "note": "Four shared edges enclose 12 x 9 at Z45, with a narrower 8 x 6 stem at Z38."
+    },
+    {
+      "id": "J24",
+      "pair": "far stand to floor",
+      "intent": "Support forward load",
+      "status": "PASS",
+      "note": "Continuous 12 x 9 flat at X76 to 88 and Z0 in both meshes, matched to the centre of the collision foot."
+    },
+    {
+      "id": "J25",
+      "pair": "0A to far axle",
+      "intent": "Secure shaft",
+      "status": "PASS",
+      "note": "Eight shared edges of perimeter 42.861 surround the 14-wide axle at absolute Y48. It bridges 6 to the wheel face at absolute Y54."
+    },
+    {
+      "id": "J26",
+      "pair": "far axle to hub and boss",
+      "intent": "Retain wheel",
+      "status": "PASS",
+      "note": "Eight edges at inner hub, 18-wide seat at outer Y magnitude 63.5. Ring steps to the closed end at 67.5. Central through-section at X-51.8 Z50.1 has no internal breaks."
+    },
+    {
+      "id": "J27",
+      "pair": "far rim to floor",
+      "intent": "Support rear load",
+      "status": "PASS",
+      "note": "Complete flat from X-58.583 to -45.417 at absolute Y54 to 63.5, continuous Z0. Rim clears the cabin by 8 above the deck."
+    },
+    {
+      "id": "J28",
+      "pair": "far hub through far spoke 0 deg to rim",
+      "intent": "Maintain an unbroken radial bridge",
+      "status": "PASS",
+      "note": "Both LODs give a continuous radius of 50 at absolute Y58.7, from X-52 Z50 to the outer tread. Widths 2.950, 3.311 and 3.772 at radii 15, 26 and 40. Solid 9.5 depth through all three probes. Gaps open on both sides."
+    },
+    {
+      "id": "J29",
+      "pair": "far hub through far spoke 30 deg to rim",
+      "intent": "Maintain an unbroken radial bridge",
+      "status": "PASS",
+      "note": "Both LODs give a continuous radius of 50 at absolute Y58.7, from X-52 Z50 to the outer tread. Widths 2.950, 3.311 and 3.772 at radii 15, 26 and 40. Solid 9.5 depth through all three probes. Gaps open on both sides."
+    },
+    {
+      "id": "J30",
+      "pair": "far hub through far spoke 60 deg to rim",
+      "intent": "Maintain an unbroken radial bridge",
+      "status": "PASS",
+      "note": "Both LODs give a continuous radius of 50 at absolute Y58.7, from X-52 Z50 to the outer tread. Widths 2.950, 3.311 and 3.772 at radii 15, 26 and 40. Solid 9.5 depth through all three probes. Gaps open on both sides."
+    },
+    {
+      "id": "J31",
+      "pair": "far hub through far spoke 90 deg to rim",
+      "intent": "Maintain an unbroken radial bridge",
+      "status": "PASS",
+      "note": "Both LODs give a continuous radius of 50 at absolute Y58.7, from X-52 Z50 to the outer tread. Widths 2.950, 3.311 and 3.772 at radii 15, 26 and 40. Solid 9.5 depth through all three probes. Gaps open on both sides."
+    },
+    {
+      "id": "J32",
+      "pair": "far hub through far spoke 120 deg to rim",
+      "intent": "Maintain an unbroken radial bridge",
+      "status": "PASS",
+      "note": "Both LODs give a continuous radius of 50 at absolute Y58.7, from X-52 Z50 to the outer tread. Widths 2.950, 3.311 and 3.772 at radii 15, 26 and 40. Solid 9.5 depth through all three probes. Gaps open on both sides."
+    },
+    {
+      "id": "J33",
+      "pair": "far hub through far spoke 150 deg to rim",
+      "intent": "Maintain an unbroken radial bridge",
+      "status": "PASS",
+      "note": "Both LODs give a continuous radius of 50 at absolute Y58.7, from X-52 Z50 to the outer tread. Widths 2.950, 3.311 and 3.772 at radii 15, 26 and 40. Solid 9.5 depth through all three probes. Gaps open on both sides."
+    },
+    {
+      "id": "J34",
+      "pair": "far hub through far spoke 180 deg to rim",
+      "intent": "Maintain an unbroken radial bridge",
+      "status": "PASS",
+      "note": "Both LODs give a continuous radius of 50 at absolute Y58.7, from X-52 Z50 to the outer tread. Widths 2.950, 3.311 and 3.772 at radii 15, 26 and 40. Solid 9.5 depth through all three probes. Gaps open on both sides."
+    },
+    {
+      "id": "J35",
+      "pair": "far hub through far spoke 210 deg to rim",
+      "intent": "Maintain an unbroken radial bridge",
+      "status": "PASS",
+      "note": "Both LODs give a continuous radius of 50 at absolute Y58.7, from X-52 Z50 to the outer tread. Widths 2.950, 3.311 and 3.772 at radii 15, 26 and 40. Solid 9.5 depth through all three probes. Gaps open on both sides."
+    },
+    {
+      "id": "J36",
+      "pair": "far hub through far spoke 240 deg to rim",
+      "intent": "Maintain an unbroken radial bridge",
+      "status": "PASS",
+      "note": "Both LODs give a continuous radius of 50 at absolute Y58.7, from X-52 Z50 to the outer tread. Widths 2.950, 3.311 and 3.772 at radii 15, 26 and 40. Solid 9.5 depth through all three probes. Gaps open on both sides."
+    },
+    {
+      "id": "J37",
+      "pair": "far hub through far spoke 270 deg to rim",
+      "intent": "Maintain an unbroken radial bridge",
+      "status": "PASS",
+      "note": "Both LODs give a continuous radius of 50 at absolute Y58.7, from X-52 Z50 to the outer tread. Widths 2.950, 3.311 and 3.772 at radii 15, 26 and 40. Solid 9.5 depth through all three probes. Gaps open on both sides."
+    },
+    {
+      "id": "J38",
+      "pair": "far hub through far spoke 300 deg to rim",
+      "intent": "Maintain an unbroken radial bridge",
+      "status": "PASS",
+      "note": "Both LODs give a continuous radius of 50 at absolute Y58.7, from X-52 Z50 to the outer tread. Widths 2.950, 3.311 and 3.772 at radii 15, 26 and 40. Solid 9.5 depth through all three probes. Gaps open on both sides."
+    },
+    {
+      "id": "J39",
+      "pair": "far hub through far spoke 330 deg to rim",
+      "intent": "Maintain an unbroken radial bridge",
+      "status": "PASS",
+      "note": "Both LODs give a continuous radius of 50 at absolute Y58.7, from X-52 Z50 to the outer tread. Widths 2.950, 3.311 and 3.772 at radii 15, 26 and 40. Solid 9.5 depth through all three probes. Gaps open on both sides."
+    },
+    {
+      "id": "J40",
+      "pair": "0C to cord X-106.5",
+      "intent": "Hang from the near eave",
+      "status": "PASS",
+      "note": "Integral octagonal or pentagonal root at Y-55.25 Z132. Width 2 or 1.81. Upper cord descends to Z122, swells at the knot and resumes near Z116."
+    },
+    {
+      "id": "J41",
+      "pair": "cord X-106.5 to tassel end",
+      "intent": "Hold the fringe under its collar",
+      "status": "PASS",
+      "note": "Continuous collar and flared brush terminate in a closed base at Z74. Minimum projected rim clearance 4.349 in both. No tassel intersects a spoke or panel."
+    },
+    {
+      "id": "J42",
+      "pair": "0C to cord X2.5",
+      "intent": "Hang from the near eave",
+      "status": "PASS",
+      "note": "Integral octagonal or pentagonal root at Y-55.25 Z132. Width 2 or 1.81. Upper cord descends to Z122, swells at the knot and resumes near Z116."
+    },
+    {
+      "id": "J43",
+      "pair": "cord X2.5 to tassel end",
+      "intent": "Hold the fringe under its collar",
+      "status": "PASS",
+      "note": "Continuous collar and flared brush terminate in a closed base at Z74. Minimum projected rim clearance 4.349 full and 5.275 reduced. No tassel intersects a spoke or panel."
+    },
+    {
+      "id": "J44",
+      "pair": "Collision support to wheel and shaft footprints",
+      "intent": "Reproduce the four resting regions",
+      "status": "PASS",
+      "note": "Two wheel boxes and two feet reach the same plane as both visual levels. No support is missing or lower than the display surface."
+    }
+  ],
+  "findings": [],
+  "summary": "The two shafts, propped ends, paired open wheels, reed screens and swept roof identify a stationary ceremonial carriage miniature. The floor, both axle paths, all spoke roots and both hanging ornaments remain connected in each export. No blocking discrepancy found.",
+  "structural_review": {
+    "fastening": "Each shaft grows from the chassis with a four-edge root. Axles bridge the clearances to the hubs. Closed spoke and tyre sections, corner posts painted onto the solid cabin, the four seated eaves and the crown make a plausible fixed ornament. The two cord ends are integral to the underside.",
+    "load_path": "The finial and roof load the four walls and deck. Axle stubs transmit load to the 24 spokes, rims and floor. The two shafts also rest on their own flared feet. These are fixed display components.",
+    "stability": "Both levels have two 125.070 mm2 wheel flats and two 108.000 mm2 feet at Z0. Projecting the solids of uniform density puts their centres (-49.550,-0.207,97.746) and (-49.553,-0.168,97.810) inside the 15814.23 mm2 support polygon by 9.033 and 9.030. The four collider contacts surround both projections.",
+    "material_grain_direction": "Horizontal reed bands cross vertical red ties and narrow battens. Tassel fibres descend to flat grouped ends. Lacquer, gold edge bands, rings and flower sprays follow the local outline. Opposite panels are different and the matching pair of cords faces the display side. No conspicuous directional dirt or painted light streak on ten views."
+  },
+  "measurements": {
+    "sha256": {
+      "hina-ox-cart.glb": "dedaa26c74d8dfcfb8eb6a6607b1e0dfad4e640adae2a0517f1f373061642877",
+      "hina-ox-cart.fbx": "492cde352f3d4b3cb8124e96b4394477bf28bed167ab9b3590b92c8f9b76cf83",
+      "hina-ox-cart_lod1.fbx": "9e86d7e8f76e2c3ddc4790732425ae550d4fa4d9ca22901984eebafbe8e5d80d",
+      "hina-ox-cart_collider.fbx": "d15491be9b411e8ba2967be123b144b25f8c523c00f49c5179c64d0dd9641809"
+    },
+    "method": "Six raw views and supplemental magnified projections, sections and bilinear map samples from the exports. Dimensions in mm, Y-up source metres converted by (X,-Z,Y) x 1000. Component indices are zero-based in FBX connectivity order. Triangle indices use polygon order and fan diagonals unless specified. Static mesh and texture assessment only.",
+    "geometry": "Single component in every visible mesh, 238 x 135 x 174. GLB and full FBX agree on all positions (940 welded vertices, 1972 triangles), maximum UV and normal component errors 2.98e-8 and 0.0000523. Reduced FBX 634 vertices, 1360 triangles. Euler characteristic -46 in both meshes corresponds to the 24 wheel openings. All physical edges paired in opposite directions, no zero area, strict crossings or coplanar overlays. All 364 adjacent UV chart pairs per mesh traversed. Wheel masking exposes the axle sockets without extra caps. Angled and underside views confirm closed ends and seat depth.",
+    "uv": "Both UV sets use matching coordinates per export. The 146 islands occupy 44.316% and 44.325% in the two meshes, range 0.0078125 to 0.9814453. Minimum chart gap 3.603 pixels at 1024. Strict polygon intersections of positive area, reversed and collapsed UV triangles all zero. Peak local stretch ratios 8.71 and 9.73. Ornament outlines remain legible in the close views.",
+    "maps": "1024 px embedded albedo, normal and AO/roughness/metal channels agree with the external maps. Relative FBX maps and metallic/smoothness channels checked. GLB, full FBX and reduced FBX minimum corner dots 0.78217, 0.78219, 0.84806. Minimum mapped normal dots 0.76215, 0.76218, 0.83194 over 45 samples per triangle. Tangents agree in handedness. Seam contrast reaches 223.3 RGB and 203 metallic at gold to lacquer transitions. Both faces of each spoke return to metallic 6 by radius 12 and stay dark through 42.5. Metallic 209 at radii 10 and 45. Greyscale, AO, unlit and relit checks retain the screens and axle rings without persistent white glare.",
+    "collider": "Nine convex boxes, 108 triangles. Body from Z40 to 132, roof to 156, crown to 174. Both wheels span Z0 to 100 and omit the axle detail across the 2.5 side gap. Both shafts span Z45 to 55, both supports Z0 to 45. Entire floor polygons measured at Z0, pairs of 80 x 17 and 10 x 8 rectangles, 2880.001 mm2 total. Support hull 21640.50 mm2, 42.45 margin under the full mesh centre. Coarse wheel proxies fill the spokes and broaden the contact patches but retain all four supports and the original rest height."
+  },
+  "verdict": "PASS",
+  "severity_counts": {
+    "S0": 0,
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+  }
+}

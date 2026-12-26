@@ -1,0 +1,215 @@
+{
+  "prop_id": "enamel-canteen",
+  "budget_tier": "small",
+  "budget_range_tris": [
+    150,
+    2000
+  ],
+  "triangles": 1960,
+  "polygons": 1012,
+  "vertices": 984,
+  "invalid_vertices": 0,
+  "degenerate_faces": 0,
+  "zero_length_edges": 0,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "loose_vertices": 0,
+  "missing_material_faces": 0,
+  "uv_layers_min": 2,
+  "bbox_min_m": [
+    -0.096,
+    -0.036,
+    0.0
+  ],
+  "bbox_max_m": [
+    0.096,
+    0.036,
+    0.152
+  ],
+  "dimensions_m": [
+    0.192,
+    0.072,
+    0.152
+  ],
+  "center_of_mass_m": [
+    0.0,
+    0.0,
+    0.05836
+  ],
+  "stability_margin_m": 0.0217,
+  "wall_mounted": false,
+  "grounded_ok": true,
+  "centered_ok": true,
+  "stable_ok": true,
+  "within_budget": true,
+  "hard_gate_pass": true,
+  "hard_gate_errors": [],
+  "parts": [
+    {
+      "name": "Canteen",
+      "triangles": 1960,
+      "vertices": 984,
+      "uv_layers": 2,
+      "smooth_ratio": 0.8498,
+      "materials": [
+        "M_enamel-canteen"
+      ],
+      "bbox_min_m": [
+        -0.096,
+        -0.036,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.096,
+        0.036,
+        0.152
+      ]
+    }
+  ],
+  "built_at_utc": "2026-12-26T06:03:54.078058+00:00",
+  "blender_version": "4.5.13 LTS",
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "lod1_triangles": 1480,
+  "collider_triangles": 144,
+  "collider_mode": "custom",
+  "has_glass": false,
+  "has_emission": false,
+  "files": {
+    "fbx": {
+      "name": "enamel-canteen.fbx",
+      "bytes": 150620,
+      "sha256": "b0420f9da22c8326d08d0f4fb6ec3a11f1d37b689617e25e074a7a738c2a349f"
+    },
+    "glb": {
+      "name": "enamel-canteen.glb",
+      "bytes": 2667040,
+      "sha256": "5c83038b9ade4b937012effc675780588fc5ab693f4ec604cd0c0dcbdffefef1"
+    },
+    "collider": {
+      "name": "enamel-canteen_collider.fbx",
+      "bytes": 15964,
+      "sha256": "085dc13fdd7ae96b09fff35d33f0e50295ec43a6d9ef3897e77e313a0839f32c"
+    },
+    "lod1": {
+      "name": "enamel-canteen_lod1.fbx",
+      "bytes": 56524,
+      "sha256": "b5b1bd60bf6bf4982b3c5d371990ed84b92b8f2d95755a213f1da706855ffc02"
+    }
+  },
+  "textures": {
+    "albedo": {
+      "name": "albedo.png",
+      "bytes": 750931
+    },
+    "roughness": {
+      "name": "roughness.png",
+      "bytes": 424854
+    },
+    "metallic": {
+      "name": "metallic.png",
+      "bytes": 1097
+    },
+    "normal": {
+      "name": "normal.png",
+      "bytes": 834358
+    },
+    "ao": {
+      "name": "ao.png",
+      "bytes": 176773
+    },
+    "metallic_smoothness": {
+      "name": "metallic_smoothness.png",
+      "bytes": 600871
+    }
+  },
+  "reimport": {
+    "fbx": {
+      "ok": true,
+      "file": "enamel-canteen.fbx",
+      "file_bytes": 150620,
+      "mesh_objects": 1,
+      "vertices": 984,
+      "triangles": 1960,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_enamel-canteen"
+      ],
+      "bbox_min_m": [
+        -0.096,
+        -0.036,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.096,
+        0.036,
+        0.152
+      ],
+      "dimensions_m": [
+        0.192,
+        0.072,
+        0.152
+      ]
+    },
+    "lod1": {
+      "ok": true,
+      "file": "enamel-canteen_lod1.fbx",
+      "file_bytes": 56524,
+      "mesh_objects": 1,
+      "vertices": 744,
+      "triangles": 1480,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_enamel-canteen"
+      ],
+      "bbox_min_m": [
+        -0.096,
+        -0.036,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.096,
+        0.036,
+        0.152
+      ],
+      "dimensions_m": [
+        0.192,
+        0.072,
+        0.152
+      ]
+    },
+    "glb": {
+      "ok": true,
+      "file": "enamel-canteen.glb",
+      "file_bytes": 2667040,
+      "mesh_objects": 1,
+      "vertices": 1555,
+      "triangles": 1960,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_enamel-canteen"
+      ],
+      "bbox_min_m": [
+        -0.096,
+        -0.036,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.096,
+        0.036,
+        0.152
+      ],
+      "dimensions_m": [
+        0.192,
+        0.072,
+        0.152
+      ]
+    }
+  }
+}

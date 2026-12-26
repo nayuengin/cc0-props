@@ -1,0 +1,58 @@
+{
+  "id": "stacking-ring-tower",
+  "name_ja": "木の輪積みおもちゃ",
+  "name_en": "Wooden Stacking Rings",
+  "category": "leisure",
+  "budget_tier": "small",
+  "tags": [
+    "輪積み",
+    "輪っか",
+    "木のおもちゃ",
+    "知育玩具",
+    "おもちゃ",
+    "子ども部屋",
+    "木製",
+    "ブナ",
+    "toy",
+    "wood",
+    "stacking rings",
+    "nursery",
+    "playroom",
+    "toddler",
+    "pastel"
+  ],
+  "description_ja": "ブナの台に、青緑、若草、黄、珊瑚色の輪を重ねた木のおもちゃです。高さは19.4cmで、軸の先には、差し込み式の丸いつまみが付いています。",
+  "description_en": "A 19.4 cm wooden stacking toy with a removable beech knob. Four painted rings in turquoise, green, yellow and coral fit around a central wooden post.",
+  "license": "CC0-1.0",
+  "triangles": 1984,
+  "lod1_triangles": 1272,
+  "collider_triangles": 96,
+  "dimensions_m": [
+    0.16,
+    0.16,
+    0.194
+  ],
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "has_glass": false,
+  "has_emission": false,
+  "formats": [
+    "fbx",
+    "glb",
+    "collider",
+    "lod1",
+    "unitypackage"
+  ],
+  "pbr_maps": [
+    "albedo",
+    "ao",
+    "metallic",
+    "metallic_smoothness",
+    "normal",
+    "roughness"
+  ],
+  "script_path": "scripts/props/leisure/stacking-ring-tower.py",
+  "hard_gate_pass": true,
+  "unity_verified": true,
+  "unity_version": "2022.3.22f1"
+}

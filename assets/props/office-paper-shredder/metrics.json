@@ -1,0 +1,215 @@
+{
+  "prop_id": "office-paper-shredder",
+  "budget_tier": "small",
+  "budget_range_tris": [
+    150,
+    2000
+  ],
+  "triangles": 1916,
+  "polygons": 1114,
+  "vertices": 960,
+  "invalid_vertices": 0,
+  "degenerate_faces": 0,
+  "zero_length_edges": 0,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "loose_vertices": 0,
+  "missing_material_faces": 0,
+  "uv_layers_min": 2,
+  "bbox_min_m": [
+    -0.17,
+    -0.085,
+    0.0
+  ],
+  "bbox_max_m": [
+    0.17,
+    0.085,
+    0.25
+  ],
+  "dimensions_m": [
+    0.34,
+    0.17,
+    0.25
+  ],
+  "center_of_mass_m": [
+    0.0,
+    -0.00322,
+    0.11251
+  ],
+  "stability_margin_m": 0.05748,
+  "wall_mounted": false,
+  "grounded_ok": true,
+  "centered_ok": true,
+  "stable_ok": true,
+  "within_budget": true,
+  "hard_gate_pass": true,
+  "hard_gate_errors": [],
+  "parts": [
+    {
+      "name": "Desktop shredder",
+      "triangles": 1916,
+      "vertices": 960,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_office-paper-shredder"
+      ],
+      "bbox_min_m": [
+        -0.17,
+        -0.085,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.17,
+        0.085,
+        0.25
+      ]
+    }
+  ],
+  "built_at_utc": "2026-12-26T04:57:49.851396+00:00",
+  "blender_version": "4.5.13 LTS",
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "lod1_triangles": 996,
+  "collider_triangles": 120,
+  "collider_mode": "boxes",
+  "has_glass": false,
+  "has_emission": false,
+  "files": {
+    "fbx": {
+      "name": "office-paper-shredder.fbx",
+      "bytes": 173068,
+      "sha256": "99c18782b47a70dc4ce28369fcc0784b466e7856a4ba7603190a6499ec75afe7"
+    },
+    "glb": {
+      "name": "office-paper-shredder.glb",
+      "bytes": 2539668,
+      "sha256": "e12fba27ea01b0ba4937436695357c2b5adba7350067f0a2f1a6002857250d10"
+    },
+    "collider": {
+      "name": "office-paper-shredder_collider.fbx",
+      "bytes": 28572,
+      "sha256": "2fde155e9d086e66ab91d2533d32fc6edfdd3df592a2261f1ee35afee024de22"
+    },
+    "lod1": {
+      "name": "office-paper-shredder_lod1.fbx",
+      "bytes": 101436,
+      "sha256": "89511798efb7e7d4d21bb6ff35be13407bf9fa0fc375e0ec12d5da756ddfdae9"
+    }
+  },
+  "textures": {
+    "albedo": {
+      "name": "albedo.png",
+      "bytes": 550164
+    },
+    "roughness": {
+      "name": "roughness.png",
+      "bytes": 486703
+    },
+    "metallic": {
+      "name": "metallic.png",
+      "bytes": 14775
+    },
+    "normal": {
+      "name": "normal.png",
+      "bytes": 842323
+    },
+    "ao": {
+      "name": "ao.png",
+      "bytes": 126125
+    },
+    "metallic_smoothness": {
+      "name": "metallic_smoothness.png",
+      "bytes": 705687
+    }
+  },
+  "reimport": {
+    "fbx": {
+      "ok": true,
+      "file": "office-paper-shredder.fbx",
+      "file_bytes": 173068,
+      "mesh_objects": 1,
+      "vertices": 960,
+      "triangles": 1916,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_office-paper-shredder"
+      ],
+      "bbox_min_m": [
+        -0.17,
+        -0.085,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.17,
+        0.085,
+        0.25
+      ],
+      "dimensions_m": [
+        0.34,
+        0.17,
+        0.25
+      ]
+    },
+    "lod1": {
+      "ok": true,
+      "file": "office-paper-shredder_lod1.fbx",
+      "file_bytes": 101436,
+      "mesh_objects": 1,
+      "vertices": 500,
+      "triangles": 996,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_office-paper-shredder"
+      ],
+      "bbox_min_m": [
+        -0.17,
+        -0.085,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.17,
+        0.085,
+        0.25
+      ],
+      "dimensions_m": [
+        0.34,
+        0.17,
+        0.25
+      ]
+    },
+    "glb": {
+      "ok": true,
+      "file": "office-paper-shredder.glb",
+      "file_bytes": 2539668,
+      "mesh_objects": 1,
+      "vertices": 2295,
+      "triangles": 1916,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_office-paper-shredder"
+      ],
+      "bbox_min_m": [
+        -0.17,
+        -0.085,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.17,
+        0.085,
+        0.25
+      ],
+      "dimensions_m": [
+        0.34,
+        0.17,
+        0.25
+      ]
+    }
+  }
+}

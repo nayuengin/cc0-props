@@ -1,0 +1,215 @@
+{
+  "prop_id": "tiger-stripe-pouch",
+  "budget_tier": "small",
+  "budget_range_tris": [
+    150,
+    2000
+  ],
+  "triangles": 1968,
+  "polygons": 1036,
+  "vertices": 996,
+  "invalid_vertices": 0,
+  "degenerate_faces": 0,
+  "zero_length_edges": 0,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "loose_vertices": 0,
+  "missing_material_faces": 0,
+  "uv_layers_min": 2,
+  "bbox_min_m": [
+    -0.08129,
+    -0.04927,
+    0.0
+  ],
+  "bbox_max_m": [
+    0.08129,
+    0.04927,
+    0.15573
+  ],
+  "dimensions_m": [
+    0.16257,
+    0.09855,
+    0.15573
+  ],
+  "center_of_mass_m": [
+    7e-05,
+    -0.00236,
+    0.07511
+  ],
+  "stability_margin_m": 0.03241,
+  "wall_mounted": false,
+  "grounded_ok": true,
+  "centered_ok": true,
+  "stable_ok": true,
+  "within_budget": true,
+  "hard_gate_pass": true,
+  "hard_gate_errors": [],
+  "parts": [
+    {
+      "name": "KinChaku",
+      "triangles": 1968,
+      "vertices": 996,
+      "uv_layers": 2,
+      "smooth_ratio": 0.8996,
+      "materials": [
+        "M_tiger-stripe-pouch"
+      ],
+      "bbox_min_m": [
+        -0.0813,
+        -0.0493,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.0813,
+        0.0493,
+        0.1557
+      ]
+    }
+  ],
+  "built_at_utc": "2026-12-26T07:12:49.733468+00:00",
+  "blender_version": "4.5.13 LTS",
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "lod1_triangles": 1648,
+  "collider_triangles": 160,
+  "collider_mode": "custom",
+  "has_glass": false,
+  "has_emission": false,
+  "files": {
+    "fbx": {
+      "name": "tiger-stripe-pouch.fbx",
+      "bytes": 174460,
+      "sha256": "226bff3fdb3a3c9a0b167122a7bfee1c89315d7ecc109ee1349aca97885218d1"
+    },
+    "glb": {
+      "name": "tiger-stripe-pouch.glb",
+      "bytes": 4030152,
+      "sha256": "cb549177e628ed0a23869fbfdd24d6b158aa08e469d82970850103efcdf2a5cc"
+    },
+    "collider": {
+      "name": "tiger-stripe-pouch_collider.fbx",
+      "bytes": 16572,
+      "sha256": "8026a19cf01e56d164cd450c115cd3ba5e76a8ffe9865b1031303cfba5f6786e"
+    },
+    "lod1": {
+      "name": "tiger-stripe-pouch_lod1.fbx",
+      "bytes": 72140,
+      "sha256": "3df40db490cb04284e332c040de56063579ff98eff0fa4a0e259483456c11e11"
+    }
+  },
+  "textures": {
+    "albedo": {
+      "name": "albedo.png",
+      "bytes": 1128589
+    },
+    "roughness": {
+      "name": "roughness.png",
+      "bytes": 543370
+    },
+    "metallic": {
+      "name": "metallic.png",
+      "bytes": 1097
+    },
+    "normal": {
+      "name": "normal.png",
+      "bytes": 1485167
+    },
+    "ao": {
+      "name": "ao.png",
+      "bytes": 357296
+    },
+    "metallic_smoothness": {
+      "name": "metallic_smoothness.png",
+      "bytes": 756385
+    }
+  },
+  "reimport": {
+    "fbx": {
+      "ok": true,
+      "file": "tiger-stripe-pouch.fbx",
+      "file_bytes": 174460,
+      "mesh_objects": 1,
+      "vertices": 996,
+      "triangles": 1968,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_tiger-stripe-pouch"
+      ],
+      "bbox_min_m": [
+        -0.08129,
+        -0.04927,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.08129,
+        0.04927,
+        0.15573
+      ],
+      "dimensions_m": [
+        0.16257,
+        0.09855,
+        0.15573
+      ]
+    },
+    "lod1": {
+      "ok": true,
+      "file": "tiger-stripe-pouch_lod1.fbx",
+      "file_bytes": 72140,
+      "mesh_objects": 1,
+      "vertices": 836,
+      "triangles": 1648,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_tiger-stripe-pouch"
+      ],
+      "bbox_min_m": [
+        -0.08129,
+        -0.04984,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.08129,
+        0.04927,
+        0.15573
+      ],
+      "dimensions_m": [
+        0.16257,
+        0.09911,
+        0.15573
+      ]
+    },
+    "glb": {
+      "ok": true,
+      "file": "tiger-stripe-pouch.glb",
+      "file_bytes": 4030152,
+      "mesh_objects": 1,
+      "vertices": 1323,
+      "triangles": 1968,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_tiger-stripe-pouch"
+      ],
+      "bbox_min_m": [
+        -0.08129,
+        -0.04927,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.08129,
+        0.04927,
+        0.15573
+      ],
+      "dimensions_m": [
+        0.16257,
+        0.09855,
+        0.15573
+      ]
+    }
+  }
+}

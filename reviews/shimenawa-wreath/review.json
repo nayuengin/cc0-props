@@ -1,0 +1,840 @@
+{
+  "prop_id": "shimenawa-wreath",
+  "round": 5,
+  "reviewed_at": "2026-12-26T06:18:00.051817+00:00",
+  "verdict": "PASS",
+  "severity_counts": {
+    "S0": 0,
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+  },
+  "findings": [],
+  "blind_identification": "A Japanese New Year shimenawa wreath with twisted straw rope, a tied sheaf, citrus, pine needles and two zigzag paper streamers.",
+  "summary": "The rope ring, tied straw, citrus, pine spray and folded papers identify the wreath in the blind view. I checked all six sheets, six previews, additional oblique and cutaway views of the exports, and the contact network of all 49 closed shells in the main model and 35 in the reduced one. Main FBX and GLB each contain 2,000 triangles. The 1,472-triangle reduced FBX keeps the same 251 x 93.56 x 342.36 mm envelope. There are no self-crossings, reversed surface normals, degenerate triangles or positive-area overlaps in either UV set. The two maps have at least 10 texels between islands at 1024. Embedded channels agree with all six texture files. The reimport views and measurements preserve scale, two UV sets, material coverage and the open center.",
+  "structural_review": {
+    "fastening": "A closed 24 mm wide binding captures the rope and straw sheaf. A distinct peg penetrates the fruit, passes through the front of the binding and ends inside the rope. The needle fan grows from the short branch tucked under the band. The two folded strips are trapped separately under its lower front edge. The concealed insertions and local compression of straw stay confined to the joints.",
+    "load_path": "The continuous twisted ring carries the crown through the wrapping. The peg bears the forward offset of the fruit, the branch supports the pine needles and the band holds the two paper roots. Cross sections through the middle of the peg show 47.74 square mm of engagement with the fruit and 56.73 square mm with the rope in both versions.",
+    "stability": "This is a hanging assembly with a clear opening for external support at the crown. In the upright reference pose the rope touches the ground at one point, 26.22 mm behind the origin. That point lies inside the 84 square mm bottom face of hull 05 at zero height in both versions. The point alone does not provide a stable standing base.",
+    "material_grain_direction": "The straw grain twists along the three lobes of the ring and fans toward each cut end. The binding runs across those fibers. The fruit has a pebbled rind, the branch and needles read separately, and the folded papers have a continuous pale matte finish with distinct creases."
+  },
+  "parts_checked": [
+    {
+      "id": "P001",
+      "name": "Closed twisted rope ring",
+      "status": "PASS"
+    },
+    {
+      "id": "P002",
+      "name": "Flared straw sheaf",
+      "status": "PASS"
+    },
+    {
+      "id": "P003",
+      "name": "Left outer straw 1",
+      "status": "PASS"
+    },
+    {
+      "id": "P004",
+      "name": "Left outer straw 2",
+      "status": "PASS"
+    },
+    {
+      "id": "P005",
+      "name": "Left outer straw 3",
+      "status": "PASS"
+    },
+    {
+      "id": "P006",
+      "name": "Left outer straw 4",
+      "status": "PASS"
+    },
+    {
+      "id": "P007",
+      "name": "Left outer straw 5",
+      "status": "PASS"
+    },
+    {
+      "id": "P008",
+      "name": "Left outer straw 6",
+      "status": "PASS"
+    },
+    {
+      "id": "P009",
+      "name": "Right outer straw 1",
+      "status": "PASS"
+    },
+    {
+      "id": "P010",
+      "name": "Right outer straw 2",
+      "status": "PASS"
+    },
+    {
+      "id": "P011",
+      "name": "Right outer straw 3",
+      "status": "PASS"
+    },
+    {
+      "id": "P012",
+      "name": "Right outer straw 4",
+      "status": "PASS"
+    },
+    {
+      "id": "P013",
+      "name": "Right outer straw 5",
+      "status": "PASS"
+    },
+    {
+      "id": "P014",
+      "name": "Right outer straw 6",
+      "status": "PASS"
+    },
+    {
+      "id": "P015",
+      "name": "Crown wrapping",
+      "status": "PASS"
+    },
+    {
+      "id": "P016",
+      "name": "Left folded paper",
+      "status": "PASS"
+    },
+    {
+      "id": "P017",
+      "name": "Right folded paper",
+      "status": "PASS"
+    },
+    {
+      "id": "P018",
+      "name": "Citrus fruit",
+      "status": "PASS"
+    },
+    {
+      "id": "P019",
+      "name": "Citrus stem",
+      "status": "PASS"
+    },
+    {
+      "id": "P020",
+      "name": "Citrus leaf",
+      "status": "PASS"
+    },
+    {
+      "id": "P021",
+      "name": "Pine branch",
+      "status": "PASS"
+    },
+    {
+      "id": "P022",
+      "name": "Fruit fixing peg",
+      "status": "PASS"
+    },
+    {
+      "id": "P023",
+      "name": "Pine needle 01",
+      "status": "PASS"
+    },
+    {
+      "id": "P024",
+      "name": "Pine needle 02",
+      "status": "PASS"
+    },
+    {
+      "id": "P025",
+      "name": "Pine needle 03",
+      "status": "PASS"
+    },
+    {
+      "id": "P026",
+      "name": "Pine needle 04",
+      "status": "PASS"
+    },
+    {
+      "id": "P027",
+      "name": "Pine needle 05",
+      "status": "PASS"
+    },
+    {
+      "id": "P028",
+      "name": "Pine needle 06",
+      "status": "PASS"
+    },
+    {
+      "id": "P029",
+      "name": "Pine needle 07",
+      "status": "PASS"
+    },
+    {
+      "id": "P030",
+      "name": "Pine needle 08",
+      "status": "PASS"
+    },
+    {
+      "id": "P031",
+      "name": "Pine needle 09",
+      "status": "PASS"
+    },
+    {
+      "id": "P032",
+      "name": "Pine needle 10",
+      "status": "PASS"
+    },
+    {
+      "id": "P033",
+      "name": "Pine needle 11",
+      "status": "PASS"
+    },
+    {
+      "id": "P034",
+      "name": "Pine needle 12",
+      "status": "PASS"
+    },
+    {
+      "id": "P035",
+      "name": "Pine needle 13",
+      "status": "PASS"
+    },
+    {
+      "id": "P036",
+      "name": "Pine needle 14",
+      "status": "PASS"
+    },
+    {
+      "id": "P037",
+      "name": "Pine needle 15",
+      "status": "PASS"
+    },
+    {
+      "id": "P038",
+      "name": "Pine needle 16",
+      "status": "PASS"
+    },
+    {
+      "id": "P039",
+      "name": "Pine needle 17",
+      "status": "PASS"
+    },
+    {
+      "id": "P040",
+      "name": "Pine needle 18",
+      "status": "PASS"
+    },
+    {
+      "id": "P041",
+      "name": "Pine needle 19",
+      "status": "PASS"
+    },
+    {
+      "id": "P042",
+      "name": "Pine needle 20",
+      "status": "PASS"
+    },
+    {
+      "id": "P043",
+      "name": "Pine needle 21",
+      "status": "PASS"
+    },
+    {
+      "id": "P044",
+      "name": "Pine needle 22",
+      "status": "PASS"
+    },
+    {
+      "id": "P045",
+      "name": "Pine needle 23",
+      "status": "PASS"
+    },
+    {
+      "id": "P046",
+      "name": "Pine needle 24",
+      "status": "PASS"
+    },
+    {
+      "id": "P047",
+      "name": "Pine needle 25",
+      "status": "PASS"
+    },
+    {
+      "id": "P048",
+      "name": "Pine needle 26",
+      "status": "PASS"
+    },
+    {
+      "id": "P049",
+      "name": "Pine needle 27",
+      "status": "PASS"
+    },
+    {
+      "id": "P050",
+      "name": "UCX 01 rope sector",
+      "status": "PASS"
+    },
+    {
+      "id": "P051",
+      "name": "UCX 02 rope sector",
+      "status": "PASS"
+    },
+    {
+      "id": "P052",
+      "name": "UCX 03 rope sector",
+      "status": "PASS"
+    },
+    {
+      "id": "P053",
+      "name": "UCX 04 rope sector",
+      "status": "PASS"
+    },
+    {
+      "id": "P054",
+      "name": "UCX 05 rope sector",
+      "status": "PASS"
+    },
+    {
+      "id": "P055",
+      "name": "UCX 06 rope sector",
+      "status": "PASS"
+    },
+    {
+      "id": "P056",
+      "name": "UCX 07 rope sector",
+      "status": "PASS"
+    },
+    {
+      "id": "P057",
+      "name": "UCX 08 rope sector",
+      "status": "PASS"
+    },
+    {
+      "id": "P058",
+      "name": "UCX 09 sheaf",
+      "status": "PASS"
+    },
+    {
+      "id": "P059",
+      "name": "UCX 10 pine fan",
+      "status": "PASS"
+    },
+    {
+      "id": "P060",
+      "name": "UCX 11 fruit",
+      "status": "PASS"
+    }
+  ],
+  "joints_checked": [
+    {
+      "id": "J001",
+      "pair": "Rope ring / first and last turns",
+      "intent": "Close the load-bearing loop",
+      "status": "PASS",
+      "note": "Both resolutions form a closed, consistently wound ring. I found no internal skin crossing at the seam or in the grooves."
+    },
+    {
+      "id": "J002",
+      "pair": "Rope / sheaf",
+      "intent": "Rest the transverse bundle on the crown",
+      "status": "PASS",
+      "note": "The compressed sections meet over 8.14 and 8.44 square mm in the center cut. The leftward extension follows the tilted bundle."
+    },
+    {
+      "id": "J003",
+      "pair": "Rope / binding",
+      "intent": "Capture the ring",
+      "status": "PASS",
+      "note": "Across 32 sampled sections the rope presses into the wrap at the lower and rear returns and stays within the outer contour at both resolutions."
+    },
+    {
+      "id": "J004",
+      "pair": "Sheaf / binding",
+      "intent": "Hold the flared ends together",
+      "status": "PASS",
+      "note": "The bundle passes through the wrap and meets its inner top edge. The reduced bundle retains contact under the upper fold."
+    },
+    {
+      "id": "J005",
+      "pair": "Left outer straw 1 / sheaf",
+      "intent": "Anchor the projecting fiber",
+      "status": "PASS",
+      "note": "The root intersects the bundle at a lateral offset of 69.55 mm in the main exports. This fine strand is omitted at the lower level of detail."
+    },
+    {
+      "id": "J006",
+      "pair": "Left outer straw 2 / sheaf",
+      "intent": "Anchor the projecting fiber",
+      "status": "PASS",
+      "note": "The root intersects the bundle at a lateral offset of 80.71 mm in the main exports. The retained root intersects it at 86.60 mm in the reduced export."
+    },
+    {
+      "id": "J007",
+      "pair": "Left outer straw 3 / sheaf",
+      "intent": "Anchor the projecting fiber",
+      "status": "PASS",
+      "note": "The root intersects the bundle at a lateral offset of 81.42 mm in the main exports. The retained root intersects it at 75.41 mm in the reduced export."
+    },
+    {
+      "id": "J008",
+      "pair": "Left outer straw 4 / sheaf",
+      "intent": "Anchor the projecting fiber",
+      "status": "PASS",
+      "note": "The root intersects the bundle at a lateral offset of 68.85 mm in the main exports. This fine strand is omitted at the lower level of detail."
+    },
+    {
+      "id": "J009",
+      "pair": "Left outer straw 5 / sheaf",
+      "intent": "Anchor the projecting fiber",
+      "status": "PASS",
+      "note": "The root intersects the bundle at a lateral offset of 76.21 mm in the main exports. The retained root intersects it at 70.42 mm in the reduced export."
+    },
+    {
+      "id": "J010",
+      "pair": "Left outer straw 6 / sheaf",
+      "intent": "Anchor the projecting fiber",
+      "status": "PASS",
+      "note": "The root intersects the bundle at a lateral offset of 78.09 mm in the main exports. This fine strand is omitted at the lower level of detail."
+    },
+    {
+      "id": "J011",
+      "pair": "Right outer straw 1 / sheaf",
+      "intent": "Anchor the projecting fiber",
+      "status": "PASS",
+      "note": "The root intersects the bundle at a lateral offset of 63.05 mm in the main exports. This fine strand is omitted at the lower level of detail."
+    },
+    {
+      "id": "J012",
+      "pair": "Right outer straw 2 / sheaf",
+      "intent": "Anchor the projecting fiber",
+      "status": "PASS",
+      "note": "The root intersects the bundle at a lateral offset of 80.40 mm in the main exports. The retained root intersects it at 75.69 mm in the reduced export."
+    },
+    {
+      "id": "J013",
+      "pair": "Right outer straw 3 / sheaf",
+      "intent": "Anchor the projecting fiber",
+      "status": "PASS",
+      "note": "The root intersects the bundle at a lateral offset of 78.23 mm in the main exports. The retained root intersects it at 72.29 mm in the reduced export."
+    },
+    {
+      "id": "J014",
+      "pair": "Right outer straw 4 / sheaf",
+      "intent": "Anchor the projecting fiber",
+      "status": "PASS",
+      "note": "The root intersects the bundle at a lateral offset of 69.13 mm in the main exports. This fine strand is omitted at the lower level of detail."
+    },
+    {
+      "id": "J015",
+      "pair": "Right outer straw 5 / sheaf",
+      "intent": "Anchor the projecting fiber",
+      "status": "PASS",
+      "note": "The root intersects the bundle at a lateral offset of 76.81 mm in the main exports. The retained root intersects it at 77.83 mm in the reduced export."
+    },
+    {
+      "id": "J016",
+      "pair": "Right outer straw 6 / sheaf",
+      "intent": "Anchor the projecting fiber",
+      "status": "PASS",
+      "note": "The root intersects the bundle at a lateral offset of 83.16 mm in the main exports. This fine strand is omitted at the lower level of detail."
+    },
+    {
+      "id": "J017",
+      "pair": "Left paper / binding",
+      "intent": "Capture the top tab",
+      "status": "PASS",
+      "note": "The tab meets the wrap between 222 and 234 mm height across 8 mm of lateral extent. The sheet retains a 0.97 mm depth across the folds."
+    },
+    {
+      "id": "J018",
+      "pair": "Left paper / rope",
+      "intent": "Keep the folds clear",
+      "status": "PASS",
+      "note": "Minimum measured clearances are 0.173 mm on the main shell and 1.169 mm on the reduced shell."
+    },
+    {
+      "id": "J019",
+      "pair": "Right paper / binding",
+      "intent": "Capture the top tab",
+      "status": "PASS",
+      "note": "The tab meets the wrap between 222 and 234 mm height across 8 mm of lateral extent. The sheet retains a 0.97 mm depth across the folds."
+    },
+    {
+      "id": "J020",
+      "pair": "Right paper / rope",
+      "intent": "Keep the folds clear",
+      "status": "PASS",
+      "note": "Minimum measured clearances are 1.133 mm on the main shell and 1.143 mm on the reduced shell."
+    },
+    {
+      "id": "J021",
+      "pair": "Left / right papers",
+      "intent": "Keep each streamer independent",
+      "status": "PASS",
+      "note": "The closest opposing corners have 8 mm clearance. Neither folded surface crosses itself."
+    },
+    {
+      "id": "J022",
+      "pair": "Fruit / binding",
+      "intent": "Seat the back of the fruit",
+      "status": "PASS",
+      "note": "The middle section shows a small compressed contact against the front of the band. The fastener stays out of sight in the intact side views."
+    },
+    {
+      "id": "J023",
+      "pair": "Fruit / fixing peg",
+      "intent": "Retain the citrus",
+      "status": "PASS",
+      "note": "The triangular peg enters the rind at the rear and ends inside the fruit without emerging through the front."
+    },
+    {
+      "id": "J024",
+      "pair": "Fixing peg / binding",
+      "intent": "Route the fixing through the wrap",
+      "status": "PASS",
+      "note": "The peg passes through the band at 234.15 to 240.68 mm height in both versions."
+    },
+    {
+      "id": "J025",
+      "pair": "Fixing peg / rope",
+      "intent": "Anchor the rear of the fixing",
+      "status": "PASS",
+      "note": "The peg crosses the rope surface at 14.34 to 17.20 mm depth in the main shell and 14.66 to 17.29 mm in the reduced one, ending at 29.22 mm."
+    },
+    {
+      "id": "J026",
+      "pair": "Citrus / stem",
+      "intent": "Seat the stem",
+      "status": "PASS",
+      "note": "The stem starts at 259 mm height and enters the rind below the surface around 261.4 mm in both versions."
+    },
+    {
+      "id": "J027",
+      "pair": "Stem / leaf",
+      "intent": "Join the petiole to the stem",
+      "status": "PASS",
+      "note": "The leaf root crosses the stem between 268.23 and 269.85 mm height. The outer blade has a separate raised ridge."
+    },
+    {
+      "id": "J028",
+      "pair": "Pine branch / sheaf",
+      "intent": "Support the spray",
+      "status": "PASS",
+      "note": "The branch is embedded in the sheaf from 6 to 21 mm left of center. It remains engaged after reduction."
+    },
+    {
+      "id": "J029",
+      "pair": "Pine branch / wrap",
+      "intent": "Retain the branch",
+      "status": "PASS",
+      "note": "The left edge captures the branch over roughly 2.2 mm of lateral extent in both exports."
+    },
+    {
+      "id": "J030",
+      "pair": "Pine needle 01 / branch",
+      "intent": "Anchor the tapered needle",
+      "status": "PASS",
+      "note": "The root crosses the branch over a maximum axial span of 3.61 mm. The reduced model keeps this root in place."
+    },
+    {
+      "id": "J031",
+      "pair": "Pine needle 02 / branch",
+      "intent": "Anchor the tapered needle",
+      "status": "PASS",
+      "note": "The root crosses the branch over a maximum axial span of 3.70 mm. This needle is removed in the reduced model."
+    },
+    {
+      "id": "J032",
+      "pair": "Pine needle 03 / branch",
+      "intent": "Anchor the tapered needle",
+      "status": "PASS",
+      "note": "The root crosses the branch over a maximum axial span of 3.34 mm. The reduced model keeps this root in place."
+    },
+    {
+      "id": "J033",
+      "pair": "Pine needle 04 / branch",
+      "intent": "Anchor the tapered needle",
+      "status": "PASS",
+      "note": "The root crosses the branch over a maximum axial span of 3.89 mm. The reduced model keeps this root in place."
+    },
+    {
+      "id": "J034",
+      "pair": "Pine needle 05 / branch",
+      "intent": "Anchor the tapered needle",
+      "status": "PASS",
+      "note": "The root crosses the branch over a maximum axial span of 3.22 mm. This needle is removed in the reduced model."
+    },
+    {
+      "id": "J035",
+      "pair": "Pine needle 06 / branch",
+      "intent": "Anchor the tapered needle",
+      "status": "PASS",
+      "note": "The root crosses the branch over a maximum axial span of 3.99 mm. The reduced model keeps this root in place."
+    },
+    {
+      "id": "J036",
+      "pair": "Pine needle 07 / branch",
+      "intent": "Anchor the tapered needle",
+      "status": "PASS",
+      "note": "The root crosses the branch over a maximum axial span of 3.31 mm. The reduced model keeps this root in place."
+    },
+    {
+      "id": "J037",
+      "pair": "Pine needle 08 / branch",
+      "intent": "Anchor the tapered needle",
+      "status": "PASS",
+      "note": "The root crosses the branch over a maximum axial span of 3.98 mm. This needle is removed in the reduced model."
+    },
+    {
+      "id": "J038",
+      "pair": "Pine needle 09 / branch",
+      "intent": "Anchor the tapered needle",
+      "status": "PASS",
+      "note": "The root crosses the branch over a maximum axial span of 3.59 mm. The reduced model keeps this root in place."
+    },
+    {
+      "id": "J039",
+      "pair": "Pine needle 10 / branch",
+      "intent": "Anchor the tapered needle",
+      "status": "PASS",
+      "note": "The root crosses the branch over a maximum axial span of 3.94 mm. The reduced model keeps this root in place."
+    },
+    {
+      "id": "J040",
+      "pair": "Pine needle 11 / branch",
+      "intent": "Anchor the tapered needle",
+      "status": "PASS",
+      "note": "The root crosses the branch over a maximum axial span of 4.02 mm. This needle is removed in the reduced model."
+    },
+    {
+      "id": "J041",
+      "pair": "Pine needle 12 / branch",
+      "intent": "Anchor the tapered needle",
+      "status": "PASS",
+      "note": "The root crosses the branch over a maximum axial span of 3.86 mm. The reduced model keeps this root in place."
+    },
+    {
+      "id": "J042",
+      "pair": "Pine needle 13 / branch",
+      "intent": "Anchor the tapered needle",
+      "status": "PASS",
+      "note": "The root crosses the branch over a maximum axial span of 4.59 mm. The reduced model keeps this root in place."
+    },
+    {
+      "id": "J043",
+      "pair": "Pine needle 14 / branch",
+      "intent": "Anchor the tapered needle",
+      "status": "PASS",
+      "note": "The root crosses the branch over a maximum axial span of 3.93 mm. This needle is removed in the reduced model."
+    },
+    {
+      "id": "J044",
+      "pair": "Pine needle 15 / branch",
+      "intent": "Anchor the tapered needle",
+      "status": "PASS",
+      "note": "The root crosses the branch over a maximum axial span of 4.72 mm. The reduced model keeps this root in place."
+    },
+    {
+      "id": "J045",
+      "pair": "Pine needle 16 / branch",
+      "intent": "Anchor the tapered needle",
+      "status": "PASS",
+      "note": "The root crosses the branch over a maximum axial span of 4.14 mm. The reduced model keeps this root in place."
+    },
+    {
+      "id": "J046",
+      "pair": "Pine needle 17 / branch",
+      "intent": "Anchor the tapered needle",
+      "status": "PASS",
+      "note": "The root crosses the branch over a maximum axial span of 4.89 mm. This needle is removed in the reduced model."
+    },
+    {
+      "id": "J047",
+      "pair": "Pine needle 18 / branch",
+      "intent": "Anchor the tapered needle",
+      "status": "PASS",
+      "note": "The root crosses the branch over a maximum axial span of 4.55 mm. The reduced model keeps this root in place."
+    },
+    {
+      "id": "J048",
+      "pair": "Pine needle 19 / branch",
+      "intent": "Anchor the tapered needle",
+      "status": "PASS",
+      "note": "The root crosses the branch over a maximum axial span of 4.72 mm. The reduced model keeps this root in place."
+    },
+    {
+      "id": "J049",
+      "pair": "Pine needle 20 / branch",
+      "intent": "Anchor the tapered needle",
+      "status": "PASS",
+      "note": "The root crosses the branch over a maximum axial span of 2.78 mm. This needle is removed in the reduced model."
+    },
+    {
+      "id": "J050",
+      "pair": "Pine needle 21 / branch",
+      "intent": "Anchor the tapered needle",
+      "status": "PASS",
+      "note": "The root crosses the branch over a maximum axial span of 4.50 mm. The reduced model keeps this root in place."
+    },
+    {
+      "id": "J051",
+      "pair": "Pine needle 22 / branch",
+      "intent": "Anchor the tapered needle",
+      "status": "PASS",
+      "note": "The root crosses the branch over a maximum axial span of 4.65 mm. The reduced model keeps this root in place."
+    },
+    {
+      "id": "J052",
+      "pair": "Pine needle 23 / branch",
+      "intent": "Anchor the tapered needle",
+      "status": "PASS",
+      "note": "The root crosses the branch over a maximum axial span of 4.32 mm. This needle is removed in the reduced model."
+    },
+    {
+      "id": "J053",
+      "pair": "Pine needle 24 / branch",
+      "intent": "Anchor the tapered needle",
+      "status": "PASS",
+      "note": "The root crosses the branch over a maximum axial span of 4.81 mm. The reduced model keeps this root in place."
+    },
+    {
+      "id": "J054",
+      "pair": "Pine needle 25 / branch",
+      "intent": "Anchor the tapered needle",
+      "status": "PASS",
+      "note": "The root crosses the branch over a maximum axial span of 3.29 mm. The reduced model keeps this root in place."
+    },
+    {
+      "id": "J055",
+      "pair": "Pine needle 26 / branch",
+      "intent": "Anchor the tapered needle",
+      "status": "PASS",
+      "note": "The root crosses the branch over a maximum axial span of 3.65 mm. The reduced model keeps this root in place."
+    },
+    {
+      "id": "J056",
+      "pair": "Pine needle 27 / branch",
+      "intent": "Anchor the tapered needle",
+      "status": "PASS",
+      "note": "The root crosses the branch over a maximum axial span of 3.72 mm. The reduced model keeps this root in place."
+    },
+    {
+      "id": "J057",
+      "pair": "Needle cluster / neighboring needles and sheaf",
+      "intent": "Keep the visible tips separate",
+      "status": "PASS",
+      "note": "Needle intersections stay at the gathered roots, within 27.55 mm left of center. The fifth needle also meets the sheaf in the main mesh. The fan opens without detached tips."
+    },
+    {
+      "id": "J058",
+      "pair": "UCX 01 / UCX 02",
+      "intent": "Continue the annular collision shape",
+      "status": "PASS",
+      "note": "The two closed convex sectors meet along a 512 square mm triangular face and leave the central opening clear."
+    },
+    {
+      "id": "J059",
+      "pair": "UCX 02 / UCX 03",
+      "intent": "Continue the annular collision shape",
+      "status": "PASS",
+      "note": "The two closed convex sectors meet along a 512 square mm triangular face and leave the central opening clear."
+    },
+    {
+      "id": "J060",
+      "pair": "UCX 03 / UCX 04",
+      "intent": "Continue the annular collision shape",
+      "status": "PASS",
+      "note": "The two closed convex sectors meet along a 512 square mm triangular face and leave the central opening clear."
+    },
+    {
+      "id": "J061",
+      "pair": "UCX 04 / UCX 05",
+      "intent": "Continue the annular collision shape",
+      "status": "PASS",
+      "note": "The two closed convex sectors meet along a 512 square mm triangular face and leave the central opening clear."
+    },
+    {
+      "id": "J062",
+      "pair": "UCX 05 / UCX 06",
+      "intent": "Continue the annular collision shape",
+      "status": "PASS",
+      "note": "The two closed convex sectors meet along a 512 square mm triangular face and leave the central opening clear."
+    },
+    {
+      "id": "J063",
+      "pair": "UCX 06 / UCX 07",
+      "intent": "Continue the annular collision shape",
+      "status": "PASS",
+      "note": "The two closed convex sectors meet along a 512 square mm triangular face and leave the central opening clear."
+    },
+    {
+      "id": "J064",
+      "pair": "UCX 07 / UCX 08",
+      "intent": "Continue the annular collision shape",
+      "status": "PASS",
+      "note": "The two closed convex sectors meet along a 512 square mm triangular face and leave the central opening clear."
+    },
+    {
+      "id": "J065",
+      "pair": "UCX 08 / UCX 01",
+      "intent": "Continue the annular collision shape",
+      "status": "PASS",
+      "note": "The two closed convex sectors meet along a 512 square mm triangular face and leave the central opening clear."
+    },
+    {
+      "id": "J066",
+      "pair": "UCX 05 / rope / ground",
+      "intent": "Match the lowest point",
+      "status": "PASS",
+      "note": "The ground triangle spans 14 by 12 mm. The lowest visible vertex is inside that triangle in all three exports."
+    },
+    {
+      "id": "J067",
+      "pair": "UCX 09 / sectors 01 and 08",
+      "intent": "Bridge the crown",
+      "status": "PASS",
+      "note": "The sheaf proxy intersects both upper sectors and the visible sheaf."
+    },
+    {
+      "id": "J068",
+      "pair": "UCX 10 / UCX 09",
+      "intent": "Attach the spray envelope",
+      "status": "PASS",
+      "note": "The fan hull intersects the bundle hull and branch. The proxy spans the thin needles collectively."
+    },
+    {
+      "id": "J069",
+      "pair": "UCX 11 / UCX 09",
+      "intent": "Include the projecting fruit",
+      "status": "PASS",
+      "note": "The hull intersects the bundle proxy and fruit and reaches the same front extreme at 46.78 mm forward. The simple hulls leave the thin hanging papers outside collision."
+    }
+  ],
+  "evidence_inspected": [
+    "01_hero_blind.png",
+    "02_multiview_sheet.png",
+    "03_clay_wire_sheet.png",
+    "04_closeup_joints.png",
+    "05_cross_section.png",
+    "06_export_reimport_compare.png",
+    "reimport_metrics.json",
+    "metrics.json",
+    "shimenawa-wreath.glb",
+    "shimenawa-wreath.fbx",
+    "shimenawa-wreath_lod1.fbx",
+    "shimenawa-wreath_collider.fbx",
+    "textures/albedo.png",
+    "textures/normal.png",
+    "textures/ao.png",
+    "textures/roughness.png",
+    "textures/metallic.png",
+    "textures/metallic_smoothness.png",
+    "previews/hero.webp",
+    "previews/closeup.webp",
+    "previews/front.webp",
+    "previews/back.webp",
+    "previews/side.webp",
+    "previews/top.webp"
+  ],
+  "artifact_sha256": {
+    "shimenawa-wreath.fbx": "a4cddc1669f8dfe9c0e7fa3be5f8556d390bef57b8edf8aa10bb48d486b0386f",
+    "shimenawa-wreath.glb": "40aef1ea391549ff40310e40687cf16075c3c3e9932809ae0dfb91d5809be139",
+    "shimenawa-wreath_collider.fbx": "f204504d0b819ba2f52f862d613f07013eab429cbfcde17b9bab75a7a72933c4",
+    "shimenawa-wreath_lod1.fbx": "881008ac77b6bd64d08805566f5c053882ede7f57d2b0221a2eae732ff01b0bf"
+  }
+}

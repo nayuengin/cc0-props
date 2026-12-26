@@ -1,0 +1,215 @@
+{
+  "prop_id": "hina-palanquin",
+  "budget_tier": "small",
+  "budget_range_tris": [
+    150,
+    2000
+  ],
+  "triangles": 1760,
+  "polygons": 1022,
+  "vertices": 874,
+  "invalid_vertices": 0,
+  "degenerate_faces": 0,
+  "zero_length_edges": 0,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "loose_vertices": 0,
+  "missing_material_faces": 0,
+  "uv_layers_min": 2,
+  "bbox_min_m": [
+    -0.1025,
+    -0.041,
+    0.0
+  ],
+  "bbox_max_m": [
+    0.1025,
+    0.041,
+    0.156
+  ],
+  "dimensions_m": [
+    0.205,
+    0.082,
+    0.156
+  ],
+  "center_of_mass_m": [
+    -0.0,
+    -0.0,
+    0.07457
+  ],
+  "stability_margin_m": 0.0349,
+  "wall_mounted": false,
+  "grounded_ok": true,
+  "centered_ok": true,
+  "stable_ok": true,
+  "within_budget": true,
+  "hard_gate_pass": true,
+  "hard_gate_errors": [],
+  "parts": [
+    {
+      "name": "Palanquin",
+      "triangles": 1760,
+      "vertices": 874,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_hina-palanquin"
+      ],
+      "bbox_min_m": [
+        -0.1025,
+        -0.041,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.1025,
+        0.041,
+        0.156
+      ]
+    }
+  ],
+  "built_at_utc": "2026-12-26T06:45:31.257164+00:00",
+  "blender_version": "4.5.13 LTS",
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "lod1_triangles": 1072,
+  "collider_triangles": 132,
+  "collider_mode": "boxes",
+  "has_glass": false,
+  "has_emission": false,
+  "files": {
+    "fbx": {
+      "name": "hina-palanquin.fbx",
+      "bytes": 136924,
+      "sha256": "67ebdc0afe1a318f4bf14f6f39650d61568d8ea02dbfa39aca37ccc369be47f2"
+    },
+    "glb": {
+      "name": "hina-palanquin.glb",
+      "bytes": 1570600,
+      "sha256": "dcc243e9b036902e04b7bc1e1560ca83bb89cd6c6cdf4faf4853857e0765ccd4"
+    },
+    "collider": {
+      "name": "hina-palanquin_collider.fbx",
+      "bytes": 30252,
+      "sha256": "2b78398a5ca724a6b7870831cd4e3dd4b9470244df4c97ca5881efbeae9c5f2f"
+    },
+    "lod1": {
+      "name": "hina-palanquin_lod1.fbx",
+      "bytes": 93052,
+      "sha256": "82c2bbb478ba9ec89bf8e95e8c5826d0afdbd3b4a9675dfc765d51786d70b919"
+    }
+  },
+  "textures": {
+    "albedo": {
+      "name": "albedo.png",
+      "bytes": 448025
+    },
+    "roughness": {
+      "name": "roughness.png",
+      "bytes": 271887
+    },
+    "metallic": {
+      "name": "metallic.png",
+      "bytes": 100068
+    },
+    "normal": {
+      "name": "normal.png",
+      "bytes": 166844
+    },
+    "ao": {
+      "name": "ao.png",
+      "bytes": 201683
+    },
+    "metallic_smoothness": {
+      "name": "metallic_smoothness.png",
+      "bytes": 601440
+    }
+  },
+  "reimport": {
+    "fbx": {
+      "ok": true,
+      "file": "hina-palanquin.fbx",
+      "file_bytes": 136924,
+      "mesh_objects": 1,
+      "vertices": 874,
+      "triangles": 1760,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_hina-palanquin"
+      ],
+      "bbox_min_m": [
+        -0.1025,
+        -0.041,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.1025,
+        0.041,
+        0.156
+      ],
+      "dimensions_m": [
+        0.205,
+        0.082,
+        0.156
+      ]
+    },
+    "lod1": {
+      "ok": true,
+      "file": "hina-palanquin_lod1.fbx",
+      "file_bytes": 93052,
+      "mesh_objects": 1,
+      "vertices": 530,
+      "triangles": 1072,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_hina-palanquin"
+      ],
+      "bbox_min_m": [
+        -0.1025,
+        -0.041,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.1025,
+        0.041,
+        0.156
+      ],
+      "dimensions_m": [
+        0.205,
+        0.082,
+        0.156
+      ]
+    },
+    "glb": {
+      "ok": true,
+      "file": "hina-palanquin.glb",
+      "file_bytes": 1570600,
+      "mesh_objects": 1,
+      "vertices": 1943,
+      "triangles": 1760,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_hina-palanquin"
+      ],
+      "bbox_min_m": [
+        -0.1025,
+        -0.041,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.1025,
+        0.041,
+        0.156
+      ],
+      "dimensions_m": [
+        0.205,
+        0.082,
+        0.156
+      ]
+    }
+  }
+}

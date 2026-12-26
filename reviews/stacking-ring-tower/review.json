@@ -1,0 +1,183 @@
+{
+  "prop_id": "stacking-ring-tower",
+  "round": 3,
+  "reviewed_at": "2026-12-26T05:03:48.797637+00:00",
+  "verdict": "PASS",
+  "severity_counts": {
+    "S0": 0,
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+  },
+  "findings": [],
+  "blind_identification": "A stacking ring toy with four graduated turquoise, green, yellow and red rings around a post, a pale wooden base and a round wooden top knob.",
+  "summary": "The pale knob sits on the post inside its socket. The 1 mm visible separation from the red ring leaves the ring unloaded by the knob. All four bores clear the shaft and every horizontal bearing has substantial area. The GLB and FBX carry 1,984 triangles and LOD1 carries 1,272. All three keep six closed, outward shells and the same 160 by 160 by 194 mm extents. Both UV sets have zero collapsed or overlapping triangles, including the alternate FBX diagonals. The six 1024 px maps match the embedded texture channels. No blocking defect found in the views, close sections, reimports or convex proxy.",
+  "structural_review": {
+    "fastening": "The post and plinth are continuous. A 16 mm deep socket drops over the post with at least 0.43 mm radial clearance. Its closed end bears on the post tip. Removing the knob provides an unobstructed upward path for each ring.",
+    "load_path": "The knob transfers its weight through the post. The red, yellow, green and turquoise rings transfer their weight through successively broader flat annular seats to the same plinth.",
+    "stability": "The flat footprint measures 16,765 square mm. The uniform density center projects centrally with a 72.58 mm margin, or 71.48 mm at LOD1. The collision hull covers both footprints at the same zero plane.",
+    "material_grain_direction": "End grain circles the plinth axis on the underside. Side grain wraps the eased plinth and knob, and the exposed spindle shows axial streaks. Colored coats have a tighter highlight than the timber. Close inspection reveals no conspicuous atlas breaks."
+  },
+  "parts_checked": [
+    {
+      "id": "P001",
+      "name": "Turned base with integral upright",
+      "status": "PASS"
+    },
+    {
+      "id": "P002",
+      "name": "Socketed wooden knob",
+      "status": "PASS"
+    },
+    {
+      "id": "P003",
+      "name": "Turquoise lower ring",
+      "status": "PASS"
+    },
+    {
+      "id": "P004",
+      "name": "Green ring",
+      "status": "PASS"
+    },
+    {
+      "id": "P005",
+      "name": "Yellow ring",
+      "status": "PASS"
+    },
+    {
+      "id": "P006",
+      "name": "Red upper ring",
+      "status": "PASS"
+    },
+    {
+      "id": "P007",
+      "name": "Convex collision hull",
+      "status": "PASS"
+    }
+  ],
+  "joints_checked": [
+    {
+      "id": "J001",
+      "pair": "Base / spindle",
+      "intent": "Continuous neck",
+      "status": "PASS",
+      "note": "The 20 mm diameter post emerges from the top at 29 mm without an interior overlap or separate cap."
+    },
+    {
+      "id": "J002",
+      "pair": "Spindle / knob",
+      "intent": "Removable socket",
+      "status": "PASS",
+      "note": "At 170 mm the tip bears on 306.15 square mm inside the knob, or 300.00 at LOD1. The mouth has a 2.55 mm radial rim."
+    },
+    {
+      "id": "J003",
+      "pair": "Knob / red ring",
+      "intent": "Removal clearance",
+      "status": "PASS",
+      "note": "The mouth begins at 154 mm, one millimeter above the red ring. The gap remains present at both resolutions."
+    },
+    {
+      "id": "J004",
+      "pair": "Turquoise ring / spindle",
+      "intent": "Free sliding bore",
+      "status": "PASS",
+      "note": "From 29 to 60 mm the projected bore clears the post by at least 1.36 mm to two decimals, or 1.45 mm at LOD1."
+    },
+    {
+      "id": "J005",
+      "pair": "Green ring / spindle",
+      "intent": "Free sliding bore",
+      "status": "PASS",
+      "note": "From 60 to 91 mm the projected bore clears the post by at least 1.36 mm to two decimals, or 1.45 mm at LOD1."
+    },
+    {
+      "id": "J006",
+      "pair": "Yellow ring / spindle",
+      "intent": "Free sliding bore",
+      "status": "PASS",
+      "note": "From 91 to 122 mm the projected bore clears the post by at least 1.36 mm to two decimals, or 1.45 mm at LOD1."
+    },
+    {
+      "id": "J007",
+      "pair": "Red ring / spindle",
+      "intent": "Free sliding bore",
+      "status": "PASS",
+      "note": "From 122 to 153 mm the projected bore clears the post by at least 1.36 mm to two decimals, or 1.45 mm at LOD1."
+    },
+    {
+      "id": "J008",
+      "pair": "Base / turquoise ring",
+      "intent": "Planar load transfer",
+      "status": "PASS",
+      "note": "At 29 mm both full exports have 10715.94 square mm of shared seat. LOD1 has 10403.25. Rounded shoulders stay clear."
+    },
+    {
+      "id": "J009",
+      "pair": "Turquoise / green",
+      "intent": "Planar load transfer",
+      "status": "PASS",
+      "note": "At 60 mm both full exports have 7272.99 square mm of shared seat. LOD1 has 7060.77. Rounded shoulders stay clear."
+    },
+    {
+      "id": "J010",
+      "pair": "Green / yellow",
+      "intent": "Planar load transfer",
+      "status": "PASS",
+      "note": "At 91 mm both full exports have 4491.84 square mm of shared seat. LOD1 has 4360.77. Rounded shoulders stay clear."
+    },
+    {
+      "id": "J011",
+      "pair": "Yellow / red",
+      "intent": "Planar load transfer",
+      "status": "PASS",
+      "note": "At 122 mm both full exports have 2328.72 square mm of shared seat. LOD1 has 2260.77. Rounded shoulders stay clear."
+    },
+    {
+      "id": "J012",
+      "pair": "Base / ground",
+      "intent": "Flat support",
+      "status": "PASS",
+      "note": "The whole planar underside contacts the floor at zero. No rim dips below it."
+    },
+    {
+      "id": "J013",
+      "pair": "Hull / base and floor",
+      "intent": "Collision coverage",
+      "status": "PASS",
+      "note": "The closed 96 triangle hull begins at zero with 18,342 square mm of flat contact and reaches 194 mm. Three projected silhouette overlaps range from 91 to 94 percent, rounded."
+    }
+  ],
+  "evidence_inspected": [
+    "01_hero_blind.png",
+    "02_multiview_sheet.png",
+    "03_clay_wire_sheet.png",
+    "04_closeup_joints.png",
+    "05_cross_section.png",
+    "06_export_reimport_compare.png",
+    "reimport_metrics.json",
+    "metrics.json",
+    "stacking-ring-tower.glb",
+    "stacking-ring-tower.fbx",
+    "stacking-ring-tower_lod1.fbx",
+    "stacking-ring-tower_collider.fbx",
+    "textures/albedo.png",
+    "textures/normal.png",
+    "textures/ao.png",
+    "textures/roughness.png",
+    "textures/metallic.png",
+    "textures/metallic_smoothness.png",
+    "previews/hero.webp",
+    "previews/closeup.webp",
+    "previews/front.webp",
+    "previews/back.webp",
+    "previews/side.webp",
+    "previews/top.webp"
+  ],
+  "artifact_sha256": {
+    "stacking-ring-tower.fbx": "89217eb402748fabc01bfe4ccea28e9677d698407c78bf86b4ddefba668a7617",
+    "stacking-ring-tower.glb": "c72696f38cdbb491112c91853793a547778a1d3c48445e978b69c52819074cd2",
+    "stacking-ring-tower_collider.fbx": "35659667bc1326e6dfd66db0b6ff4f08cca4bfe9317fe9bf4518e06fea6ea8aa",
+    "stacking-ring-tower_lod1.fbx": "193599f04f3386a7f570fb5da21e8ec53cf149ba4f2b9a9d87c923352a9436c9"
+  }
+}

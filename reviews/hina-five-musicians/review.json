@@ -1,0 +1,446 @@
+{
+  "prop_id": "hina-five-musicians",
+  "round": 1,
+  "reviewed_at": "2026-12-26T06:50:39.604540+00:00",
+  "verdict": "PASS",
+  "severity_counts": {
+    "S0": 0,
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+  },
+  "findings": [],
+  "blind_identification": "Five seated Hina musician dolls in red floral robes and black court hats, with a large standing drum, two smaller drums, a flute and a gold fan.",
+  "summary": "The five instruments and poses remain legible in the front and elevated views and after reimport. The 370 x 72.5 x 110 mm group contains five closed figures. I measured 1972 triangles in FBX and GLB and 1692 in LOD1. Neither UV set has collapsed or overlapping faces. I checked the six sheets against the previews, five individual backs, instrument undersides and side views of the grips. Two corner normals lean past the local facet at the flute and fan cuffs, but the face centers point out, winding is consistent and the magnified shaded views of both levels show intact folds without a black patch or opening.",
+  "structural_review": {
+    "fastening": "Continuous shells carry hats, heads, robes and accessories. Four short molded grips each retain a 26.71 square mm section at Y = -17 mm. The raised sleeves cradle the flute across its middle. The drum and its plinth are one continuous piece.",
+    "load_path": "The tall drum bears on its own foot as well as the connection to the first robe. The other accessories transfer load through their formed grips and lower sleeves into the skirts. Neck sections remain solid even on the reduced backs.",
+    "stability": "All five skirt soles and the extra drum foot share the zero plane. Individual uniform-density centers project at least 16.74 mm inside their support hulls at full detail and 14.65 mm at LOD1. Five convex proxies also meet zero. The flute tips project beyond the simplified fourth hull.",
+    "material_grain_direction": "The 1024 px maps carry a painted finish, glossy black caps, red fabric with repeating cloud and blossom motifs, contrasting drum rims and radial fan ribs. The ornament follows the separate silhouettes on both levels. The six external maps match the GLB channels including the inverted smoothness alpha."
+  },
+  "parts_checked": [
+    {
+      "id": "P001",
+      "name": "Standing drum player - hat and face",
+      "status": "PASS"
+    },
+    {
+      "id": "P002",
+      "name": "Standing drum player - collar and seated robe",
+      "status": "PASS"
+    },
+    {
+      "id": "P003",
+      "name": "Standing drum player - sleeves and grip",
+      "status": "PASS"
+    },
+    {
+      "id": "P004",
+      "name": "Standing drum player - accessory",
+      "status": "PASS"
+    },
+    {
+      "id": "P005",
+      "name": "Standing drum player - convex proxy",
+      "status": "PASS"
+    },
+    {
+      "id": "P006",
+      "name": "Round drum player - hat and face",
+      "status": "PASS"
+    },
+    {
+      "id": "P007",
+      "name": "Round drum player - collar and seated robe",
+      "status": "PASS"
+    },
+    {
+      "id": "P008",
+      "name": "Round drum player - sleeves and grip",
+      "status": "PASS"
+    },
+    {
+      "id": "P009",
+      "name": "Round drum player - accessory",
+      "status": "PASS"
+    },
+    {
+      "id": "P010",
+      "name": "Round drum player - convex proxy",
+      "status": "PASS"
+    },
+    {
+      "id": "P011",
+      "name": "Laced drum player - hat and face",
+      "status": "PASS"
+    },
+    {
+      "id": "P012",
+      "name": "Laced drum player - collar and seated robe",
+      "status": "PASS"
+    },
+    {
+      "id": "P013",
+      "name": "Laced drum player - sleeves and grip",
+      "status": "PASS"
+    },
+    {
+      "id": "P014",
+      "name": "Laced drum player - accessory",
+      "status": "PASS"
+    },
+    {
+      "id": "P015",
+      "name": "Laced drum player - convex proxy",
+      "status": "PASS"
+    },
+    {
+      "id": "P016",
+      "name": "Flute player - hat and face",
+      "status": "PASS"
+    },
+    {
+      "id": "P017",
+      "name": "Flute player - collar and seated robe",
+      "status": "PASS"
+    },
+    {
+      "id": "P018",
+      "name": "Flute player - sleeves and grip",
+      "status": "PASS"
+    },
+    {
+      "id": "P019",
+      "name": "Flute player - accessory",
+      "status": "PASS"
+    },
+    {
+      "id": "P020",
+      "name": "Flute player - convex proxy",
+      "status": "PASS"
+    },
+    {
+      "id": "P021",
+      "name": "Fan bearer - hat and face",
+      "status": "PASS"
+    },
+    {
+      "id": "P022",
+      "name": "Fan bearer - collar and seated robe",
+      "status": "PASS"
+    },
+    {
+      "id": "P023",
+      "name": "Fan bearer - sleeves and grip",
+      "status": "PASS"
+    },
+    {
+      "id": "P024",
+      "name": "Fan bearer - accessory",
+      "status": "PASS"
+    },
+    {
+      "id": "P025",
+      "name": "Fan bearer - convex proxy",
+      "status": "PASS"
+    },
+    {
+      "id": "P026",
+      "name": "Tall drum foot",
+      "status": "PASS"
+    }
+  ],
+  "joints_checked": [
+    {
+      "id": "J001",
+      "pair": "Standing drum player cap / head",
+      "intent": "retain headwear",
+      "status": "PASS",
+      "note": "The dark crown and painted band continue directly into the hair with a closed top."
+    },
+    {
+      "id": "J002",
+      "pair": "Standing drum player head / collar",
+      "intent": "carry head",
+      "status": "PASS",
+      "note": "The center section retains an 18 mm front-to-back neck through the collar, with no separated inner shell."
+    },
+    {
+      "id": "J003",
+      "pair": "Standing drum player sleeves / robe",
+      "intent": "support the grip",
+      "status": "PASS",
+      "note": "The cuffs emerge from the chest as one mesh. Side and underside inspection shows no disconnected cuff or exposed seam."
+    },
+    {
+      "id": "J004",
+      "pair": "Standing drum player robe / floor",
+      "intent": "stand independently",
+      "status": "PASS",
+      "note": "Skirt contact at zero covers 1888 square mm to the nearest unit. The reduced skirt also has flat support."
+    },
+    {
+      "id": "J005",
+      "pair": "Standing drum player proxy / floor",
+      "intent": "provide grounded collision",
+      "status": "PASS",
+      "note": "Convex hull 1 has 4347 square mm on the floor and covers over 98 percent of the corresponding support area."
+    },
+    {
+      "id": "J006",
+      "pair": "Round drum player cap / head",
+      "intent": "retain headwear",
+      "status": "PASS",
+      "note": "The dark crown and painted band continue directly into the hair with a closed top."
+    },
+    {
+      "id": "J007",
+      "pair": "Round drum player head / collar",
+      "intent": "carry head",
+      "status": "PASS",
+      "note": "The center section retains an 18 mm front-to-back neck through the collar, with no separated inner shell."
+    },
+    {
+      "id": "J008",
+      "pair": "Round drum player sleeves / robe",
+      "intent": "support the grip",
+      "status": "PASS",
+      "note": "The cuffs emerge from the chest as one mesh. Side and underside inspection shows no disconnected cuff or exposed seam."
+    },
+    {
+      "id": "J009",
+      "pair": "Round drum player robe / floor",
+      "intent": "stand independently",
+      "status": "PASS",
+      "note": "Skirt contact at zero covers 1800 square mm to the nearest unit. The reduced skirt also has flat support."
+    },
+    {
+      "id": "J010",
+      "pair": "Round drum player proxy / floor",
+      "intent": "provide grounded collision",
+      "status": "PASS",
+      "note": "Convex hull 2 has 2944 square mm on the floor and covers over 98 percent of the corresponding support area."
+    },
+    {
+      "id": "J011",
+      "pair": "Laced drum player cap / head",
+      "intent": "retain headwear",
+      "status": "PASS",
+      "note": "The dark crown and painted band continue directly into the hair with a closed top."
+    },
+    {
+      "id": "J012",
+      "pair": "Laced drum player head / collar",
+      "intent": "carry head",
+      "status": "PASS",
+      "note": "The center section retains an 18 mm front-to-back neck through the collar, with no separated inner shell."
+    },
+    {
+      "id": "J013",
+      "pair": "Laced drum player sleeves / robe",
+      "intent": "support the grip",
+      "status": "PASS",
+      "note": "The cuffs emerge from the chest as one mesh. Side and underside inspection shows no disconnected cuff or exposed seam."
+    },
+    {
+      "id": "J014",
+      "pair": "Laced drum player robe / floor",
+      "intent": "stand independently",
+      "status": "PASS",
+      "note": "Skirt contact at zero covers 1800 square mm to the nearest unit. The reduced skirt also has flat support."
+    },
+    {
+      "id": "J015",
+      "pair": "Laced drum player proxy / floor",
+      "intent": "provide grounded collision",
+      "status": "PASS",
+      "note": "Convex hull 3 has 2944 square mm on the floor and covers over 98 percent of the corresponding support area."
+    },
+    {
+      "id": "J016",
+      "pair": "Flute player cap / head",
+      "intent": "retain headwear",
+      "status": "PASS",
+      "note": "The dark crown and painted band continue directly into the hair with a closed top."
+    },
+    {
+      "id": "J017",
+      "pair": "Flute player head / collar",
+      "intent": "carry head",
+      "status": "PASS",
+      "note": "The center section retains an 18 mm front-to-back neck through the collar, with no separated inner shell."
+    },
+    {
+      "id": "J018",
+      "pair": "Flute player sleeves / robe",
+      "intent": "support the grip",
+      "status": "PASS",
+      "note": "The cuffs emerge from the chest as one mesh. Side and underside inspection shows no disconnected cuff or exposed seam."
+    },
+    {
+      "id": "J019",
+      "pair": "Flute player robe / floor",
+      "intent": "stand independently",
+      "status": "PASS",
+      "note": "Skirt contact at zero covers 1800 square mm to the nearest unit. The reduced skirt also has flat support."
+    },
+    {
+      "id": "J020",
+      "pair": "Flute player proxy / floor",
+      "intent": "provide grounded collision",
+      "status": "PASS",
+      "note": "Convex hull 4 has 2944 square mm on the floor and covers over 98 percent of the corresponding support area."
+    },
+    {
+      "id": "J021",
+      "pair": "Fan bearer cap / head",
+      "intent": "retain headwear",
+      "status": "PASS",
+      "note": "The dark crown and painted band continue directly into the hair with a closed top."
+    },
+    {
+      "id": "J022",
+      "pair": "Fan bearer head / collar",
+      "intent": "carry head",
+      "status": "PASS",
+      "note": "The center section retains an 18 mm front-to-back neck through the collar, with no separated inner shell."
+    },
+    {
+      "id": "J023",
+      "pair": "Fan bearer sleeves / robe",
+      "intent": "support the grip",
+      "status": "PASS",
+      "note": "The cuffs emerge from the chest as one mesh. Side and underside inspection shows no disconnected cuff or exposed seam."
+    },
+    {
+      "id": "J024",
+      "pair": "Fan bearer robe / floor",
+      "intent": "stand independently",
+      "status": "PASS",
+      "note": "Skirt contact at zero covers 1888 square mm to the nearest unit. The reduced skirt also has flat support."
+    },
+    {
+      "id": "J025",
+      "pair": "Fan bearer proxy / floor",
+      "intent": "provide grounded collision",
+      "status": "PASS",
+      "note": "Convex hull 5 has 3128 square mm on the floor and covers over 98 percent of the corresponding support area."
+    },
+    {
+      "id": "J026",
+      "pair": "Tall drum / stand",
+      "intent": "support drum from below",
+      "status": "PASS",
+      "note": "The shell narrows into a 30 mm wide base without a gap under the rim."
+    },
+    {
+      "id": "J027",
+      "pair": "Drum foot / floor",
+      "intent": "take vertical load",
+      "status": "PASS",
+      "note": "A separate 30 x 17.5 mm contact patch sits flush with the robe soles."
+    },
+    {
+      "id": "J028",
+      "pair": "Tall drum / grip",
+      "intent": "retain accessory",
+      "status": "PASS",
+      "note": "The center cut at Z = 35 mm shows 18.5 mm of solid depth ahead of the rear attachment. A continuous 8.7 mm wide bridge joins the grip."
+    },
+    {
+      "id": "J029",
+      "pair": "Round drum / grip",
+      "intent": "retain accessory",
+      "status": "PASS",
+      "note": "The center cut at Z = 31 mm shows 10.5 mm of solid depth ahead of the rear attachment. A continuous 8.7 mm wide bridge joins the grip."
+    },
+    {
+      "id": "J030",
+      "pair": "Laced drum / grip",
+      "intent": "retain accessory",
+      "status": "PASS",
+      "note": "The center cut at Z = 31 mm shows 13.5 mm of solid depth ahead of the rear attachment. A continuous 8.7 mm wide bridge joins the grip."
+    },
+    {
+      "id": "J031",
+      "pair": "Fan / grip",
+      "intent": "retain accessory",
+      "status": "PASS",
+      "note": "The center cut at Z = 37 mm shows 3.5 mm of solid depth ahead of the rear attachment. A continuous 8.7 mm wide bridge joins the grip."
+    },
+    {
+      "id": "J032",
+      "pair": "Flute / hands",
+      "intent": "carry transverse pipe",
+      "status": "PASS",
+      "note": "The raised sleeves reach a continuous central grip on the 44 mm pipe. Both exposed ends are capped and clear of the cheeks."
+    },
+    {
+      "id": "J033",
+      "pair": "Flute / mouth",
+      "intent": "leave facial clearance",
+      "status": "PASS",
+      "note": "The center ray through Z = 58 mm retains 0.81 mm of clearance to the face on both meshes."
+    },
+    {
+      "id": "J034",
+      "pair": "Figures 1 / 2",
+      "intent": "separate neighboring hems",
+      "status": "PASS",
+      "note": "The measured nearest surface gap is at least 4.82 mm on both detail levels."
+    },
+    {
+      "id": "J035",
+      "pair": "Figures 2 / 3",
+      "intent": "separate neighboring hems",
+      "status": "PASS",
+      "note": "The measured nearest surface gap is at least 5.38 mm on both detail levels."
+    },
+    {
+      "id": "J036",
+      "pair": "Figures 3 / 4",
+      "intent": "separate neighboring hems",
+      "status": "PASS",
+      "note": "The measured nearest surface gap is at least 5.38 mm on both detail levels."
+    },
+    {
+      "id": "J037",
+      "pair": "Figures 4 / 5",
+      "intent": "separate neighboring hems",
+      "status": "PASS",
+      "note": "The measured nearest surface gap is at least 4.82 mm on both detail levels."
+    }
+  ],
+  "evidence_inspected": [
+    "01_hero_blind.png",
+    "02_multiview_sheet.png",
+    "03_clay_wire_sheet.png",
+    "04_closeup_joints.png",
+    "05_cross_section.png",
+    "06_export_reimport_compare.png",
+    "reimport_metrics.json",
+    "metrics.json",
+    "hina-five-musicians.glb",
+    "hina-five-musicians.fbx",
+    "hina-five-musicians_lod1.fbx",
+    "hina-five-musicians_collider.fbx",
+    "textures/albedo.png",
+    "textures/normal.png",
+    "textures/ao.png",
+    "textures/roughness.png",
+    "textures/metallic.png",
+    "textures/metallic_smoothness.png",
+    "previews/hero.webp",
+    "previews/closeup.webp",
+    "previews/front.webp",
+    "previews/back.webp",
+    "previews/side.webp",
+    "previews/top.webp"
+  ],
+  "artifact_sha256": {
+    "hina-five-musicians.fbx": "914e392d2ab9dcafea58cb384b293c1b5446216e002e56dae60165ecab9f0caf",
+    "hina-five-musicians.glb": "73dce09f4a084ae603abcfea6530d9e8f964ef3e42c047cb570b39440ff70ae7",
+    "hina-five-musicians_collider.fbx": "b2382753bd561193ed29c09230c20e919490e91fa9b990fad6208e8482e27a12",
+    "hina-five-musicians_lod1.fbx": "710fdeb55f375469091c5caeb965439eee795311965a327b04b00b43e0587403"
+  }
+}

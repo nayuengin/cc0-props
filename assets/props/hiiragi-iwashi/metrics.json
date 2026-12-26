@@ -1,0 +1,215 @@
+{
+  "prop_id": "hiiragi-iwashi",
+  "budget_tier": "small",
+  "budget_range_tris": [
+    150,
+    2000
+  ],
+  "triangles": 1996,
+  "polygons": 1071,
+  "vertices": 1042,
+  "invalid_vertices": 0,
+  "degenerate_faces": 0,
+  "zero_length_edges": 0,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "loose_vertices": 0,
+  "missing_material_faces": 0,
+  "uv_layers_min": 2,
+  "bbox_min_m": [
+    -0.11866,
+    -0.03415,
+    0.0
+  ],
+  "bbox_max_m": [
+    0.11866,
+    0.03415,
+    0.246
+  ],
+  "dimensions_m": [
+    0.23733,
+    0.0683,
+    0.246
+  ],
+  "center_of_mass_m": [
+    0.00051,
+    0.01557,
+    0.13715
+  ],
+  "stability_margin_m": 0.00264,
+  "wall_mounted": true,
+  "grounded_ok": true,
+  "centered_ok": true,
+  "stable_ok": true,
+  "within_budget": true,
+  "hard_gate_pass": true,
+  "hard_gate_errors": [],
+  "parts": [
+    {
+      "name": "Hiiragi iwashi",
+      "triangles": 1996,
+      "vertices": 1042,
+      "uv_layers": 2,
+      "smooth_ratio": 0.733,
+      "materials": [
+        "M_hiiragi-iwashi"
+      ],
+      "bbox_min_m": [
+        -0.1187,
+        -0.0341,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.1187,
+        0.0341,
+        0.246
+      ]
+    }
+  ],
+  "built_at_utc": "2026-12-26T07:49:33.585318+00:00",
+  "blender_version": "4.5.13 LTS",
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "lod1_triangles": 1652,
+  "collider_triangles": 160,
+  "collider_mode": "compound",
+  "has_glass": false,
+  "has_emission": false,
+  "files": {
+    "fbx": {
+      "name": "hiiragi-iwashi.fbx",
+      "bytes": 195004,
+      "sha256": "8ba1195f8021e09e3ebc2099ee04edb623ce12c7e43761983ec6dddce4872572"
+    },
+    "glb": {
+      "name": "hiiragi-iwashi.glb",
+      "bytes": 2913960,
+      "sha256": "ce844cdb3ff191e105c9882f66c5206f41abbbc1d642c8cfe31e4c0a22d2406c"
+    },
+    "collider": {
+      "name": "hiiragi-iwashi_collider.fbx",
+      "bytes": 29564,
+      "sha256": "7f892593c1d4b7b3f9f5f3cc0b013728e675ae8993ee57ff681accd538db3105"
+    },
+    "lod1": {
+      "name": "hiiragi-iwashi_lod1.fbx",
+      "bytes": 170492,
+      "sha256": "d5dd8d3e17a8c1cf52525d83135eb87bf284d64544e0e209980afe53c1bf6539"
+    }
+  },
+  "textures": {
+    "albedo": {
+      "name": "albedo.png",
+      "bytes": 1018692
+    },
+    "roughness": {
+      "name": "roughness.png",
+      "bytes": 401300
+    },
+    "metallic": {
+      "name": "metallic.png",
+      "bytes": 1097
+    },
+    "normal": {
+      "name": "normal.png",
+      "bytes": 759584
+    },
+    "ao": {
+      "name": "ao.png",
+      "bytes": 260899
+    },
+    "metallic_smoothness": {
+      "name": "metallic_smoothness.png",
+      "bytes": 559159
+    }
+  },
+  "reimport": {
+    "fbx": {
+      "ok": true,
+      "file": "hiiragi-iwashi.fbx",
+      "file_bytes": 195004,
+      "mesh_objects": 1,
+      "vertices": 1042,
+      "triangles": 1996,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_hiiragi-iwashi"
+      ],
+      "bbox_min_m": [
+        -0.11866,
+        -0.03415,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.11866,
+        0.03415,
+        0.246
+      ],
+      "dimensions_m": [
+        0.23733,
+        0.0683,
+        0.246
+      ]
+    },
+    "lod1": {
+      "ok": true,
+      "file": "hiiragi-iwashi_lod1.fbx",
+      "file_bytes": 170492,
+      "mesh_objects": 1,
+      "vertices": 870,
+      "triangles": 1652,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_hiiragi-iwashi"
+      ],
+      "bbox_min_m": [
+        -0.11866,
+        -0.03415,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.11866,
+        0.03415,
+        0.246
+      ],
+      "dimensions_m": [
+        0.23733,
+        0.0683,
+        0.246
+      ]
+    },
+    "glb": {
+      "ok": true,
+      "file": "hiiragi-iwashi.glb",
+      "file_bytes": 2913960,
+      "mesh_objects": 1,
+      "vertices": 2072,
+      "triangles": 1996,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_hiiragi-iwashi"
+      ],
+      "bbox_min_m": [
+        -0.11866,
+        -0.03415,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.11866,
+        0.03415,
+        0.246
+      ],
+      "dimensions_m": [
+        0.23733,
+        0.0683,
+        0.246
+      ]
+    }
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "id": "sardine-platter",
+  "name_ja": "鰯の塩焼きと長皿",
+  "name_en": "Grilled Sardines on a Stoneware Platter",
+  "category": "setsubun",
+  "budget_tier": "small",
+  "tags": [
+    "節分",
+    "いわし",
+    "鰯",
+    "塩焼き",
+    "焼き魚",
+    "和食",
+    "大葉",
+    "すだち",
+    "長皿",
+    "焼き物",
+    "setsubun",
+    "sardines",
+    "grilled fish",
+    "shiso",
+    "sudachi",
+    "platter",
+    "stoneware",
+    "Japanese food"
+  ],
+  "description_ja": "青みがかった長皿に鰯の塩焼きを2尾並べ、大葉の上にすだちを添えました。皿の幅は28.5cm。裏には四角い高台があります。",
+  "description_en": "Two salt-grilled sardines for Setsubun, served with a wedge of sudachi on a shiso leaf. The blue-grey stoneware platter is 28.5 cm wide and stands on a rectangular foot ring.",
+  "license": "CC0-1.0",
+  "triangles": 1968,
+  "lod1_triangles": 1400,
+  "collider_triangles": 146,
+  "dimensions_m": [
+    0.285,
+    0.106,
+    0.03813
+  ],
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "has_glass": false,
+  "has_emission": false,
+  "formats": [
+    "fbx",
+    "glb",
+    "collider",
+    "lod1",
+    "unitypackage"
+  ],
+  "pbr_maps": [
+    "albedo",
+    "ao",
+    "metallic",
+    "metallic_smoothness",
+    "normal",
+    "roughness"
+  ],
+  "script_path": "scripts/props/setsubun/sardine-platter.py",
+  "hard_gate_pass": true,
+  "unity_verified": true,
+  "unity_version": "2022.3.22f1"
+}

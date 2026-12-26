@@ -1,0 +1,778 @@
+{
+  "prop_id": "dual-monitor-arm",
+  "round": 3,
+  "reviewed_at": "2026-12-26T06:58:12.022173+00:00",
+  "verdict": "PASS",
+  "severity_counts": {
+    "S0": 0,
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+  },
+  "findings": [],
+  "blind_identification": "A desk-clamped dual monitor mount with two articulated pale arms, a central black height post, a threaded lower clamp and two four-corner mounting plates.",
+  "summary": "Both plates have two real square hole patterns and a recessed central fastener. The clamp retains a 27 mm opening even in the collision FBX. The 890 x 236 x 490 mm mount is a continuous static mesh at both detail levels. The main FBX and GLB have 7856 triangles and the reduced FBX has 4296. Each has outward winding, finite normals, no nonadjacent self-intersections and two UV sets without collapsed triangles or positive-area overlap. The six evidence images, preview set, close views and reload comparison agree on the plate holes, elbow spacing and base.",
+  "structural_review": {
+    "fastening": "The pressure screw crosses the lower jaw along the pad axis. A backed upper jaw carries the post in a flared seat. A collar supports the yoke. Pivot barrels bridge the two levels of each arm, and a recessed hex head seats in each plate. These joints are modeled in fixed positions.",
+    "load_path": "The four lobes of each mounting face converge at a central boss. Each boss feeds a short spindle, a wrist, the rising link, a vertical pivot and the lower link. Opposed links feed the same crosshead and post. The upper bearing face and opposing pad close the load path through a desk edge and the rear return of the clamp.",
+    "stability": "The handle reaches Z=0 over 4380 and 4124 square mm in the two display meshes. The uniform-density projection falls inside this footprint. The 4880 square mm collision foot covers the full main contact. Actual support for mounted screens requires a desk edge between Z=88 and 115 mm. The static shape does not establish a load rating.",
+    "material_grain_direction": "The pale links have a fine lengthwise brushed finish that turns at the machined elbow cheeks. Narrow changes in highlight follow the faceted taper at the pivots. Dark coated plates and clamp parts stay distinct from the metallic fasteners and textured grip. The six 2048-square maps and corresponding embedded channels agree."
+  },
+  "parts_checked": [
+    {
+      "id": "P001",
+      "name": "Fluted hand grip",
+      "status": "PASS"
+    },
+    {
+      "id": "P002",
+      "name": "Pressure screw",
+      "status": "PASS"
+    },
+    {
+      "id": "P003",
+      "name": "Circular pressure shoe",
+      "status": "PASS"
+    },
+    {
+      "id": "P004",
+      "name": "Lower threaded jaw",
+      "status": "PASS"
+    },
+    {
+      "id": "P005",
+      "name": "Back return",
+      "status": "PASS"
+    },
+    {
+      "id": "P006",
+      "name": "Upper bearing jaw",
+      "status": "PASS"
+    },
+    {
+      "id": "P007",
+      "name": "Post seat",
+      "status": "PASS"
+    },
+    {
+      "id": "P008",
+      "name": "Central post and end cap",
+      "status": "PASS"
+    },
+    {
+      "id": "P009",
+      "name": "Support collar",
+      "status": "PASS"
+    },
+    {
+      "id": "P010",
+      "name": "Arm yoke",
+      "status": "PASS"
+    },
+    {
+      "id": "P011",
+      "name": "Left inner link",
+      "status": "PASS"
+    },
+    {
+      "id": "P012",
+      "name": "Left lower elbow cheek",
+      "status": "PASS"
+    },
+    {
+      "id": "P013",
+      "name": "Left pin and bearing",
+      "status": "PASS"
+    },
+    {
+      "id": "P014",
+      "name": "Left upper elbow cheek",
+      "status": "PASS"
+    },
+    {
+      "id": "P015",
+      "name": "Left rising link",
+      "status": "PASS"
+    },
+    {
+      "id": "P016",
+      "name": "Left wrist housing",
+      "status": "PASS"
+    },
+    {
+      "id": "P017",
+      "name": "Left wrist spindle",
+      "status": "PASS"
+    },
+    {
+      "id": "P018",
+      "name": "Left plate boss",
+      "status": "PASS"
+    },
+    {
+      "id": "P019",
+      "name": "Left recessed hex fastener",
+      "status": "PASS"
+    },
+    {
+      "id": "P020",
+      "name": "Left four-lobed plate",
+      "status": "PASS"
+    },
+    {
+      "id": "P021",
+      "name": "Right inner link",
+      "status": "PASS"
+    },
+    {
+      "id": "P022",
+      "name": "Right lower elbow cheek",
+      "status": "PASS"
+    },
+    {
+      "id": "P023",
+      "name": "Right pin and bearing",
+      "status": "PASS"
+    },
+    {
+      "id": "P024",
+      "name": "Right upper elbow cheek",
+      "status": "PASS"
+    },
+    {
+      "id": "P025",
+      "name": "Right rising link",
+      "status": "PASS"
+    },
+    {
+      "id": "P026",
+      "name": "Right wrist housing",
+      "status": "PASS"
+    },
+    {
+      "id": "P027",
+      "name": "Right wrist spindle",
+      "status": "PASS"
+    },
+    {
+      "id": "P028",
+      "name": "Right plate boss",
+      "status": "PASS"
+    },
+    {
+      "id": "P029",
+      "name": "Right recessed hex fastener",
+      "status": "PASS"
+    },
+    {
+      "id": "P030",
+      "name": "Right four-lobed plate",
+      "status": "PASS"
+    },
+    {
+      "id": "P031",
+      "name": "Collision box 01 for grip",
+      "status": "PASS"
+    },
+    {
+      "id": "P032",
+      "name": "Collision box 02 for screw",
+      "status": "PASS"
+    },
+    {
+      "id": "P033",
+      "name": "Collision box 03 for shoe",
+      "status": "PASS"
+    },
+    {
+      "id": "P034",
+      "name": "Collision box 04 for lower jaw",
+      "status": "PASS"
+    },
+    {
+      "id": "P035",
+      "name": "Collision box 05 for return",
+      "status": "PASS"
+    },
+    {
+      "id": "P036",
+      "name": "Collision box 06 for upper jaw",
+      "status": "PASS"
+    },
+    {
+      "id": "P037",
+      "name": "Collision box 07 for post",
+      "status": "PASS"
+    },
+    {
+      "id": "P038",
+      "name": "Collision box 08 for head",
+      "status": "PASS"
+    },
+    {
+      "id": "P039",
+      "name": "Collision box 09 for left plate",
+      "status": "PASS"
+    },
+    {
+      "id": "P040",
+      "name": "Collision box 10 for left wrist",
+      "status": "PASS"
+    },
+    {
+      "id": "P041",
+      "name": "Collision box 11 for left spindle",
+      "status": "PASS"
+    },
+    {
+      "id": "P042",
+      "name": "Collision box 12 for left elbow",
+      "status": "PASS"
+    },
+    {
+      "id": "P043",
+      "name": "Collision box 13 for left inner span A",
+      "status": "PASS"
+    },
+    {
+      "id": "P044",
+      "name": "Collision box 14 for left inner span B",
+      "status": "PASS"
+    },
+    {
+      "id": "P045",
+      "name": "Collision box 15 for left outer span A",
+      "status": "PASS"
+    },
+    {
+      "id": "P046",
+      "name": "Collision box 16 for left outer span B",
+      "status": "PASS"
+    },
+    {
+      "id": "P047",
+      "name": "Collision box 17 for left outer span C",
+      "status": "PASS"
+    },
+    {
+      "id": "P048",
+      "name": "Collision box 18 for right plate",
+      "status": "PASS"
+    },
+    {
+      "id": "P049",
+      "name": "Collision box 19 for right wrist",
+      "status": "PASS"
+    },
+    {
+      "id": "P050",
+      "name": "Collision box 20 for right spindle",
+      "status": "PASS"
+    },
+    {
+      "id": "P051",
+      "name": "Collision box 21 for right elbow",
+      "status": "PASS"
+    },
+    {
+      "id": "P052",
+      "name": "Collision box 22 for right inner span A",
+      "status": "PASS"
+    },
+    {
+      "id": "P053",
+      "name": "Collision box 23 for right inner span B",
+      "status": "PASS"
+    },
+    {
+      "id": "P054",
+      "name": "Collision box 24 for right outer span A",
+      "status": "PASS"
+    },
+    {
+      "id": "P055",
+      "name": "Collision box 25 for right outer span B",
+      "status": "PASS"
+    },
+    {
+      "id": "P056",
+      "name": "Collision box 26 for right outer span C",
+      "status": "PASS"
+    }
+  ],
+  "joints_checked": [
+    {
+      "id": "J001",
+      "pair": "Grip / support plane",
+      "intent": "Set the lowest surface",
+      "status": "PASS",
+      "note": "The grip sits flat at Z=0 in both display meshes. No threads extend below it."
+    },
+    {
+      "id": "J002",
+      "pair": "Grip / screw",
+      "intent": "Transfer torque",
+      "status": "PASS",
+      "note": "The grip spans Z=0 to 18 mm and joins the central stem at Y=52 mm."
+    },
+    {
+      "id": "J003",
+      "pair": "Screw / lower jaw",
+      "intent": "Locate the clamp spindle",
+      "status": "PASS",
+      "note": "The 14 to 15 mm stem enters the 16 mm deep jaw along the same axis above and below it. The thread reads in relief."
+    },
+    {
+      "id": "J004",
+      "pair": "Screw / pressure shoe",
+      "intent": "Transfer clamping force",
+      "status": "PASS",
+      "note": "The shoe terminates at Z=88 mm with 1780 square mm of upper contact in the main mesh and 1629 in the reduced mesh."
+    },
+    {
+      "id": "J005",
+      "pair": "Lower jaw / return",
+      "intent": "Support the threaded end",
+      "status": "PASS",
+      "note": "The lower jaw meets a 60 by 20 mm section at the rear at Z=57 mm."
+    },
+    {
+      "id": "J006",
+      "pair": "Return / upper jaw",
+      "intent": "Close the C profile",
+      "status": "PASS",
+      "note": "The spine behind the screw rises to Z=115 mm. The upper jaw is 19 mm thick."
+    },
+    {
+      "id": "J007",
+      "pair": "Pressure shoe / upper jaw",
+      "intent": "Leave the desk slot clear",
+      "status": "PASS",
+      "note": "The upper contact exceeds 12900 square mm in both levels. A ray at X=0 and Y=52 mm shows clear space from Z=88 to 115 mm."
+    },
+    {
+      "id": "J008",
+      "pair": "Upper jaw / post seat",
+      "intent": "Spread post reactions",
+      "status": "PASS",
+      "note": "The seat flares to about 60 mm across at Z=138.7 mm above the top of the jaw."
+    },
+    {
+      "id": "J009",
+      "pair": "Post seat / post",
+      "intent": "Resist bending",
+      "status": "PASS",
+      "note": "The seat narrows to a 48 mm shaft at Z=142.4 mm without an open seam."
+    },
+    {
+      "id": "J010",
+      "pair": "Post / collar",
+      "intent": "Provide a shoulder beneath the yoke",
+      "status": "PASS",
+      "note": "The cross section expands from 48 to 54 mm across below Z=195 mm."
+    },
+    {
+      "id": "J011",
+      "pair": "Collar and post / yoke",
+      "intent": "Support the two links",
+      "status": "PASS",
+      "note": "The central axis stays filled through the collar and yoke. The post continues above the yoke."
+    },
+    {
+      "id": "J012",
+      "pair": "Post / cap",
+      "intent": "Close the post",
+      "status": "PASS",
+      "note": "The top rolls inward to a filled section roughly 43 mm across at Z=489.6 mm."
+    },
+    {
+      "id": "J013",
+      "pair": "Left inner link / yoke",
+      "intent": "Transfer moment into the crosshead",
+      "status": "PASS",
+      "note": "The link leaves the yoke as a solid shoulder. At 74.1 mm from center its cross section exceeds 1740 square mm in both levels."
+    },
+    {
+      "id": "J014",
+      "pair": "Left inner link / lower cheek",
+      "intent": "Feed the elbow",
+      "status": "PASS",
+      "note": "The tapered end keeps over 950 square mm of section near the cheek at 160 mm from center."
+    },
+    {
+      "id": "J015",
+      "pair": "Left lower cheek / pin",
+      "intent": "Seat the pivot",
+      "status": "PASS",
+      "note": "The lower pad and central bearing share a solid axial path at X=-192 mm and Y=4 mm."
+    },
+    {
+      "id": "J016",
+      "pair": "Left pin / upper cheek",
+      "intent": "Support the second link",
+      "status": "PASS",
+      "note": "The dark bearing bridges the apparent space. At Z=274.01 mm the pin section is 1496 square mm in the main mesh and 1369 in the reduced mesh."
+    },
+    {
+      "id": "J017",
+      "pair": "Left upper cheek / rising link",
+      "intent": "Maintain an offset connection",
+      "status": "PASS",
+      "note": "The upper root keeps over 980 square mm of section at 224 mm from center. The two link levels clear one another."
+    },
+    {
+      "id": "J018",
+      "pair": "Left rising link / wrist",
+      "intent": "Support the outer head",
+      "status": "PASS",
+      "note": "The beam remains solid from the section at 286 mm to the wrist shoulder near 349 mm from center."
+    },
+    {
+      "id": "J019",
+      "pair": "Left wrist / spindle",
+      "intent": "Carry the plate",
+      "status": "PASS",
+      "note": "The spindle has a filled 30 mm wide section at Y=-93.5 mm in both meshes."
+    },
+    {
+      "id": "J020",
+      "pair": "Left spindle / plate boss",
+      "intent": "Seat the shaft",
+      "status": "PASS",
+      "note": "The round boss widens against the plate around X=-380 mm and Z=386 mm. The axis is continuous through the neck."
+    },
+    {
+      "id": "J021",
+      "pair": "Left hex fastener / boss",
+      "intent": "Keep the mounting face clear",
+      "status": "PASS",
+      "note": "The fastener is set back 1.5 mm from the Y=-118 mm plane."
+    },
+    {
+      "id": "J022",
+      "pair": "Left plate / boss",
+      "intent": "Spread the central support",
+      "status": "PASS",
+      "note": "The surrounding 9 mm plate retains over 6600 square mm of planar bearing surface in each level."
+    },
+    {
+      "id": "J023",
+      "pair": "Left plate / 75 mm pattern",
+      "intent": "Preserve all four bolt paths",
+      "status": "PASS",
+      "note": "Rays through each corner center clear both meshes. Mid-plane bores measure 25.46 and 23.38 square mm for main and reduced detail."
+    },
+    {
+      "id": "J024",
+      "pair": "Left plate / 100 mm pattern",
+      "intent": "Preserve all four bolt paths",
+      "status": "PASS",
+      "note": "Rays through each corner center clear both meshes. Mid-plane bores measure 25.46 and 23.38 square mm for main and reduced detail."
+    },
+    {
+      "id": "J025",
+      "pair": "Right inner link / yoke",
+      "intent": "Transfer moment into the crosshead",
+      "status": "PASS",
+      "note": "The link leaves the yoke as a solid shoulder. At 74.1 mm from center its cross section exceeds 1740 square mm in both levels."
+    },
+    {
+      "id": "J026",
+      "pair": "Right inner link / lower cheek",
+      "intent": "Feed the elbow",
+      "status": "PASS",
+      "note": "The tapered end keeps over 950 square mm of section near the cheek at 160 mm from center."
+    },
+    {
+      "id": "J027",
+      "pair": "Right lower cheek / pin",
+      "intent": "Seat the pivot",
+      "status": "PASS",
+      "note": "The lower pad and central bearing share a solid axial path at X=192 mm and Y=4 mm."
+    },
+    {
+      "id": "J028",
+      "pair": "Right pin / upper cheek",
+      "intent": "Support the second link",
+      "status": "PASS",
+      "note": "The dark bearing bridges the apparent space. At Z=274.01 mm the pin section is 1496 square mm in the main mesh and 1369 in the reduced mesh."
+    },
+    {
+      "id": "J029",
+      "pair": "Right upper cheek / rising link",
+      "intent": "Maintain an offset connection",
+      "status": "PASS",
+      "note": "The upper root keeps over 980 square mm of section at 224 mm from center. The two link levels clear one another."
+    },
+    {
+      "id": "J030",
+      "pair": "Right rising link / wrist",
+      "intent": "Support the outer head",
+      "status": "PASS",
+      "note": "The beam remains solid from the section at 286 mm to the wrist shoulder near 349 mm from center."
+    },
+    {
+      "id": "J031",
+      "pair": "Right wrist / spindle",
+      "intent": "Carry the plate",
+      "status": "PASS",
+      "note": "The spindle has a filled 30 mm wide section at Y=-93.5 mm in both meshes."
+    },
+    {
+      "id": "J032",
+      "pair": "Right spindle / plate boss",
+      "intent": "Seat the shaft",
+      "status": "PASS",
+      "note": "The round boss widens against the plate around X=380 mm and Z=386 mm. The axis is continuous through the neck."
+    },
+    {
+      "id": "J033",
+      "pair": "Right hex fastener / boss",
+      "intent": "Keep the mounting face clear",
+      "status": "PASS",
+      "note": "The fastener is set back 1.5 mm from the Y=-118 mm plane."
+    },
+    {
+      "id": "J034",
+      "pair": "Right plate / boss",
+      "intent": "Spread the central support",
+      "status": "PASS",
+      "note": "The surrounding 9 mm plate retains over 6600 square mm of planar bearing surface in each level."
+    },
+    {
+      "id": "J035",
+      "pair": "Right plate / 75 mm pattern",
+      "intent": "Preserve all four bolt paths",
+      "status": "PASS",
+      "note": "Rays through each corner center clear both meshes. Mid-plane bores measure 25.46 and 23.38 square mm for main and reduced detail."
+    },
+    {
+      "id": "J036",
+      "pair": "Right plate / 100 mm pattern",
+      "intent": "Preserve all four bolt paths",
+      "status": "PASS",
+      "note": "Rays through each corner center clear both meshes. Mid-plane bores measure 25.46 and 23.38 square mm for main and reduced detail."
+    },
+    {
+      "id": "J037",
+      "pair": "Collision grip / floor",
+      "intent": "Maintain bottom registration",
+      "status": "PASS",
+      "note": "The box footprint is 40 by 122 mm at Z=0 and overlaps 4380 square mm of the main grip."
+    },
+    {
+      "id": "J038",
+      "pair": "Collision pad / upper jaw",
+      "intent": "Avoid sealing the slot",
+      "status": "PASS",
+      "note": "The two proxy faces leave the same 27 mm opening on the screw axis."
+    },
+    {
+      "id": "J039",
+      "pair": "Collision 02 screw / 01 grip",
+      "intent": "Keep the convex proxies connected",
+      "status": "PASS",
+      "note": "The measured box contact or overlap covers 14 x 14 mm face."
+    },
+    {
+      "id": "J040",
+      "pair": "Collision 03 shoe / 02 screw",
+      "intent": "Keep the convex proxies connected",
+      "status": "PASS",
+      "note": "The measured box contact or overlap covers 14 x 14 mm face."
+    },
+    {
+      "id": "J041",
+      "pair": "Collision 04 lower jaw / 02 screw",
+      "intent": "Keep the convex proxies connected",
+      "status": "PASS",
+      "note": "The measured box contact or overlap covers 16 mm of jaw depth."
+    },
+    {
+      "id": "J042",
+      "pair": "Collision 05 return / 04 lower jaw",
+      "intent": "Keep the convex proxies connected",
+      "status": "PASS",
+      "note": "The measured box contact or overlap covers 60 x 20 mm face."
+    },
+    {
+      "id": "J043",
+      "pair": "Collision 06 upper jaw / 05 return",
+      "intent": "Keep the convex proxies connected",
+      "status": "PASS",
+      "note": "The measured box contact or overlap covers 60 x 20 mm face."
+    },
+    {
+      "id": "J044",
+      "pair": "Collision 07 post / 06 upper jaw",
+      "intent": "Keep the convex proxies connected",
+      "status": "PASS",
+      "note": "The measured box contact or overlap covers 46 x 46 mm face."
+    },
+    {
+      "id": "J045",
+      "pair": "Collision 08 head / 07 post",
+      "intent": "Keep the convex proxies connected",
+      "status": "PASS",
+      "note": "The measured box contact or overlap covers 54 mm of head depth."
+    },
+    {
+      "id": "J046",
+      "pair": "Collision 11 left spindle / 09 left plate",
+      "intent": "Keep the convex proxies connected",
+      "status": "PASS",
+      "note": "The measured box contact or overlap covers 1 mm along Y."
+    },
+    {
+      "id": "J047",
+      "pair": "Collision 11 left spindle / 10 left wrist",
+      "intent": "Keep the convex proxies connected",
+      "status": "PASS",
+      "note": "The measured box contact or overlap covers 1 mm along Y."
+    },
+    {
+      "id": "J048",
+      "pair": "Collision 13 left inner span A / 08 head",
+      "intent": "Keep the convex proxies connected",
+      "status": "PASS",
+      "note": "The measured box contact or overlap covers 0.5 mm along X."
+    },
+    {
+      "id": "J049",
+      "pair": "Collision 14 left inner span B / 12 left elbow",
+      "intent": "Keep the convex proxies connected",
+      "status": "PASS",
+      "note": "The measured box contact or overlap covers 2 mm along X."
+    },
+    {
+      "id": "J050",
+      "pair": "Collision 14 left inner span B / 13 left inner span A",
+      "intent": "Keep the convex proxies connected",
+      "status": "PASS",
+      "note": "The measured box contact or overlap covers 1 mm along X."
+    },
+    {
+      "id": "J051",
+      "pair": "Collision 15 left outer span A / 12 left elbow",
+      "intent": "Keep the convex proxies connected",
+      "status": "PASS",
+      "note": "The measured box contact or overlap covers 43.5 x 37.5 mm face."
+    },
+    {
+      "id": "J052",
+      "pair": "Collision 16 left outer span B / 15 left outer span A",
+      "intent": "Keep the convex proxies connected",
+      "status": "PASS",
+      "note": "The measured box contact or overlap covers 3.5 mm along X."
+    },
+    {
+      "id": "J053",
+      "pair": "Collision 17 left outer span C / 10 left wrist",
+      "intent": "Keep the convex proxies connected",
+      "status": "PASS",
+      "note": "The measured box contact or overlap covers 2.5 mm along X."
+    },
+    {
+      "id": "J054",
+      "pair": "Collision 17 left outer span C / 16 left outer span B",
+      "intent": "Keep the convex proxies connected",
+      "status": "PASS",
+      "note": "The measured box contact or overlap covers 2 mm along X."
+    },
+    {
+      "id": "J055",
+      "pair": "Collision 20 right spindle / 18 right plate",
+      "intent": "Keep the convex proxies connected",
+      "status": "PASS",
+      "note": "The measured box contact or overlap covers 1 mm along Y."
+    },
+    {
+      "id": "J056",
+      "pair": "Collision 20 right spindle / 19 right wrist",
+      "intent": "Keep the convex proxies connected",
+      "status": "PASS",
+      "note": "The measured box contact or overlap covers 1 mm along Y."
+    },
+    {
+      "id": "J057",
+      "pair": "Collision 22 right inner span A / 08 head",
+      "intent": "Keep the convex proxies connected",
+      "status": "PASS",
+      "note": "The measured box contact or overlap covers 0.5 mm along X."
+    },
+    {
+      "id": "J058",
+      "pair": "Collision 23 right inner span B / 21 right elbow",
+      "intent": "Keep the convex proxies connected",
+      "status": "PASS",
+      "note": "The measured box contact or overlap covers 2 mm along X."
+    },
+    {
+      "id": "J059",
+      "pair": "Collision 23 right inner span B / 22 right inner span A",
+      "intent": "Keep the convex proxies connected",
+      "status": "PASS",
+      "note": "The measured box contact or overlap covers 1 mm along X."
+    },
+    {
+      "id": "J060",
+      "pair": "Collision 24 right outer span A / 21 right elbow",
+      "intent": "Keep the convex proxies connected",
+      "status": "PASS",
+      "note": "The measured box contact or overlap covers 43.5 x 37.5 mm face."
+    },
+    {
+      "id": "J061",
+      "pair": "Collision 25 right outer span B / 24 right outer span A",
+      "intent": "Keep the convex proxies connected",
+      "status": "PASS",
+      "note": "The measured box contact or overlap covers 3.5 mm along X."
+    },
+    {
+      "id": "J062",
+      "pair": "Collision 26 right outer span C / 19 right wrist",
+      "intent": "Keep the convex proxies connected",
+      "status": "PASS",
+      "note": "The measured box contact or overlap covers 2.5 mm along X."
+    },
+    {
+      "id": "J063",
+      "pair": "Collision 26 right outer span C / 25 right outer span B",
+      "intent": "Keep the convex proxies connected",
+      "status": "PASS",
+      "note": "The measured box contact or overlap covers 2 mm along X."
+    }
+  ],
+  "evidence_inspected": [
+    "01_hero_blind.png",
+    "02_multiview_sheet.png",
+    "03_clay_wire_sheet.png",
+    "04_closeup_joints.png",
+    "05_cross_section.png",
+    "06_export_reimport_compare.png",
+    "reimport_metrics.json",
+    "metrics.json",
+    "dual-monitor-arm.glb",
+    "dual-monitor-arm.fbx",
+    "dual-monitor-arm_lod1.fbx",
+    "dual-monitor-arm_collider.fbx",
+    "textures/albedo.png",
+    "textures/normal.png",
+    "textures/ao.png",
+    "textures/roughness.png",
+    "textures/metallic.png",
+    "textures/metallic_smoothness.png",
+    "previews/hero.webp",
+    "previews/closeup.webp",
+    "previews/front.webp",
+    "previews/back.webp",
+    "previews/side.webp",
+    "previews/top.webp"
+  ],
+  "artifact_sha256": {
+    "dual-monitor-arm.fbx": "744d32386eb8b82550ad8eca917f85940b4757404534b19677ac2dc47301219c",
+    "dual-monitor-arm.glb": "5e92f38e09efac554902a93f5a8d49073ae65b616b70f94fd774bda1b44f0cd4",
+    "dual-monitor-arm_collider.fbx": "ac5a308828cdccf0479f9ae121f8a4aafa7d59290f9b75df07691924eb9f3c8d",
+    "dual-monitor-arm_lod1.fbx": "8c31e534daa903ddf7fb1fec81ff8c6d4b0462c0465a2b0eee1ab2633cfe9ec6"
+  }
+}

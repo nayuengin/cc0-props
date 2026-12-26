@@ -1,0 +1,215 @@
+{
+  "prop_id": "setsubun-garland",
+  "budget_tier": "small",
+  "budget_range_tris": [
+    150,
+    2000
+  ],
+  "triangles": 1972,
+  "polygons": 1129,
+  "vertices": 1022,
+  "invalid_vertices": 0,
+  "degenerate_faces": 0,
+  "zero_length_edges": 0,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "loose_vertices": 0,
+  "missing_material_faces": 0,
+  "uv_layers_min": 2,
+  "bbox_min_m": [
+    -0.21,
+    -0.01422,
+    0.0
+  ],
+  "bbox_max_m": [
+    0.21,
+    0.01422,
+    0.215
+  ],
+  "dimensions_m": [
+    0.42,
+    0.02845,
+    0.215
+  ],
+  "center_of_mass_m": [
+    0.0002,
+    -1e-05,
+    0.10547
+  ],
+  "stability_margin_m": -0.01077,
+  "wall_mounted": true,
+  "grounded_ok": true,
+  "centered_ok": true,
+  "stable_ok": true,
+  "within_budget": true,
+  "hard_gate_pass": true,
+  "hard_gate_errors": [],
+  "parts": [
+    {
+      "name": "Setsubun garland",
+      "triangles": 1972,
+      "vertices": 1022,
+      "uv_layers": 2,
+      "smooth_ratio": 0.6439,
+      "materials": [
+        "M_setsubun-garland"
+      ],
+      "bbox_min_m": [
+        -0.21,
+        -0.0142,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.21,
+        0.0142,
+        0.215
+      ]
+    }
+  ],
+  "built_at_utc": "2026-12-26T07:24:02.076465+00:00",
+  "blender_version": "4.5.13 LTS",
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "lod1_triangles": 1508,
+  "collider_triangles": 154,
+  "collider_mode": "compound",
+  "has_glass": false,
+  "has_emission": false,
+  "files": {
+    "fbx": {
+      "name": "setsubun-garland.fbx",
+      "bytes": 166428,
+      "sha256": "5c88ef103dbbbb6b7973508bf5fb6354b64f6b441c4b50a226450486f6b71246"
+    },
+    "glb": {
+      "name": "setsubun-garland.glb",
+      "bytes": 2711660,
+      "sha256": "d5a5523e5e5cdb6c64863555cd40e95d072cdc252caf75148f51021af87621a5"
+    },
+    "collider": {
+      "name": "setsubun-garland_collider.fbx",
+      "bytes": 28444,
+      "sha256": "cf34cdeb3d728ff72844c97e1ec46bcbd0251fb51008e1409672e28a553799b7"
+    },
+    "lod1": {
+      "name": "setsubun-garland_lod1.fbx",
+      "bytes": 126828,
+      "sha256": "87900096706fbd9fd0be7e6ac024f039580340b2cbd748bd91fbbdd7ba860ae5"
+    }
+  },
+  "textures": {
+    "albedo": {
+      "name": "albedo.png",
+      "bytes": 886483
+    },
+    "roughness": {
+      "name": "roughness.png",
+      "bytes": 330096
+    },
+    "metallic": {
+      "name": "metallic.png",
+      "bytes": 1097
+    },
+    "normal": {
+      "name": "normal.png",
+      "bytes": 830008
+    },
+    "ao": {
+      "name": "ao.png",
+      "bytes": 225989
+    },
+    "metallic_smoothness": {
+      "name": "metallic_smoothness.png",
+      "bytes": 466009
+    }
+  },
+  "reimport": {
+    "fbx": {
+      "ok": true,
+      "file": "setsubun-garland.fbx",
+      "file_bytes": 166428,
+      "mesh_objects": 1,
+      "vertices": 1022,
+      "triangles": 1972,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_setsubun-garland"
+      ],
+      "bbox_min_m": [
+        -0.21,
+        -0.01422,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.21,
+        0.01422,
+        0.215
+      ],
+      "dimensions_m": [
+        0.42,
+        0.02845,
+        0.215
+      ]
+    },
+    "lod1": {
+      "ok": true,
+      "file": "setsubun-garland_lod1.fbx",
+      "file_bytes": 126828,
+      "mesh_objects": 1,
+      "vertices": 790,
+      "triangles": 1508,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_setsubun-garland"
+      ],
+      "bbox_min_m": [
+        -0.21,
+        -0.01422,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.21,
+        0.01422,
+        0.215
+      ],
+      "dimensions_m": [
+        0.42,
+        0.02845,
+        0.215
+      ]
+    },
+    "glb": {
+      "ok": true,
+      "file": "setsubun-garland.glb",
+      "file_bytes": 2711660,
+      "mesh_objects": 1,
+      "vertices": 1905,
+      "triangles": 1972,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_setsubun-garland"
+      ],
+      "bbox_min_m": [
+        -0.21,
+        -0.01422,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.21,
+        0.01422,
+        0.215
+      ],
+      "dimensions_m": [
+        0.42,
+        0.02845,
+        0.215
+      ]
+    }
+  }
+}

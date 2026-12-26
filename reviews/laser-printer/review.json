@@ -1,0 +1,354 @@
+{
+  "prop_id": "laser-printer",
+  "round": 3,
+  "reviewed_at": "2026-12-26T14:20:13+09:00",
+  "blind_identification": "A compact white desktop printer, with a dark output bay, pull-out lower paper tray and two turquoise control buttons on top.",
+  "evidence_inspected": [
+    "01_hero_blind.png",
+    "02_multiview_sheet.png",
+    "03_clay_wire_sheet.png",
+    "04_closeup_joints.png",
+    "05_cross_section.png",
+    "06_export_reimport_compare.png"
+  ],
+  "parts_checked": [
+    {
+      "id": "C0",
+      "name": "Main wraparound shell",
+      "status": "PASS"
+    },
+    {
+      "id": "C1",
+      "name": "Sloping top",
+      "status": "PASS"
+    },
+    {
+      "id": "C2",
+      "name": "Power collar",
+      "status": "PASS"
+    },
+    {
+      "id": "C3",
+      "name": "Power key side",
+      "status": "PASS"
+    },
+    {
+      "id": "C4",
+      "name": "Power legend and crown",
+      "status": "PASS"
+    },
+    {
+      "id": "C5",
+      "name": "Paper collar",
+      "status": "PASS"
+    },
+    {
+      "id": "C6",
+      "name": "Paper key side",
+      "status": "PASS"
+    },
+    {
+      "id": "C7",
+      "name": "Paper legend and crown",
+      "status": "PASS"
+    },
+    {
+      "id": "C8",
+      "name": "Rear panel and vents",
+      "status": "PASS"
+    },
+    {
+      "id": "C9",
+      "name": "Front fascia and reveals",
+      "status": "PASS"
+    },
+    {
+      "id": "C10",
+      "name": "Cassette return",
+      "status": "PASS"
+    },
+    {
+      "id": "C11",
+      "name": "Cassette front and finger pull",
+      "status": "PASS"
+    },
+    {
+      "id": "C12",
+      "name": "Lower left bay radius",
+      "status": "PASS"
+    },
+    {
+      "id": "C13",
+      "name": "Bay sides and ceiling",
+      "status": "PASS"
+    },
+    {
+      "id": "C14",
+      "name": "Rear wall and delivery slit",
+      "status": "PASS"
+    },
+    {
+      "id": "C15",
+      "name": "Bay floor and guide ribs",
+      "status": "PASS"
+    },
+    {
+      "id": "C16",
+      "name": "Underside",
+      "status": "PASS"
+    },
+    {
+      "id": "C17",
+      "name": "Front left pad",
+      "status": "PASS"
+    },
+    {
+      "id": "C18",
+      "name": "Front right pad",
+      "status": "PASS"
+    },
+    {
+      "id": "C19",
+      "name": "Rear right pad",
+      "status": "PASS"
+    },
+    {
+      "id": "C20",
+      "name": "Rear left pad",
+      "status": "PASS"
+    }
+  ],
+  "joints_checked": [
+    {
+      "id": "J01",
+      "pair": "C0 / C9",
+      "intent": "front closure",
+      "status": "PASS",
+      "note": "4 shared perimeter edges. No crack, inverted fillet or stray strip at the panel return."
+    },
+    {
+      "id": "J02",
+      "pair": "C0 / C8",
+      "intent": "rear closure",
+      "status": "PASS",
+      "note": "4 shared perimeter edges. No crack, inverted fillet or stray strip at the panel return."
+    },
+    {
+      "id": "J03",
+      "pair": "C0 / C1",
+      "intent": "top closure",
+      "status": "PASS",
+      "note": "20/12 shared perimeter edges. No crack, inverted fillet or stray strip at the panel return."
+    },
+    {
+      "id": "J04",
+      "pair": "C0 / C16",
+      "intent": "bottom closure",
+      "status": "PASS",
+      "note": "20/12 shared perimeter edges. No crack, inverted fillet or stray strip at the panel return."
+    },
+    {
+      "id": "J05",
+      "pair": "C1 / C2",
+      "intent": "Control centred on (102,-92)",
+      "status": "PASS",
+      "note": "20/12 common edges. 32.2 wide collar starts flush on the sloped top and rises 1.25."
+    },
+    {
+      "id": "J06",
+      "pair": "C2 / C3",
+      "intent": "Control centred on (102,-92)",
+      "status": "PASS",
+      "note": "20/12 common edges. The button skirt rises from 1.25 to 5.80 over the local roof."
+    },
+    {
+      "id": "J07",
+      "pair": "C3 / C4",
+      "intent": "Control centred on (102,-92)",
+      "status": "PASS",
+      "note": "20/12 common edges. The rounded cap rises to 7.00. The legend stays on the face."
+    },
+    {
+      "id": "J08",
+      "pair": "C1 / C5",
+      "intent": "Control centred on (144,-92)",
+      "status": "PASS",
+      "note": "20/12 common edges. 32.2 wide collar starts flush on the sloped top and rises 1.25."
+    },
+    {
+      "id": "J09",
+      "pair": "C5 / C6",
+      "intent": "Control centred on (144,-92)",
+      "status": "PASS",
+      "note": "20/12 common edges. The button skirt rises from 1.25 to 5.80 over the local roof."
+    },
+    {
+      "id": "J10",
+      "pair": "C6 / C7",
+      "intent": "Control centred on (144,-92)",
+      "status": "PASS",
+      "note": "20/12 common edges. The rounded cap rises to 7.00. The legend stays on the face."
+    },
+    {
+      "id": "J11",
+      "pair": "C9 / C10",
+      "intent": "Cassette seat",
+      "status": "PASS",
+      "note": "16/8 edges at Y=-141.8. The side return reaches Y=-157.5 and meets the bevel around the full perimeter."
+    },
+    {
+      "id": "J12",
+      "pair": "C10 / C11",
+      "intent": "Cassette lip and grip",
+      "status": "PASS",
+      "note": "16/8 edges at Y=-157.5. Pull bottom spans X=+/-41.2 and Z=49.1 to 58.9 at Y=-147.5. A continuous skin separates it from the bay."
+    },
+    {
+      "id": "J13",
+      "pair": "C9 / C12",
+      "intent": "front left fillet",
+      "status": "PASS",
+      "note": "4/2 shared edges in the welded bay, Y=-141 to -29 and Z=81.5 to 148.5. Corner and section checks show no open edge or overlap."
+    },
+    {
+      "id": "J14",
+      "pair": "C9 / C13",
+      "intent": "front lintel and sides",
+      "status": "PASS",
+      "note": "15/9 shared edges in the welded bay, Y=-141 to -29 and Z=81.5 to 148.5. Corner and section checks show no open edge or overlap."
+    },
+    {
+      "id": "J15",
+      "pair": "C9 / C15",
+      "intent": "front floor edge",
+      "status": "PASS",
+      "note": "1 shared edges in the welded bay, Y=-141 to -29 and Z=81.5 to 148.5. Corner and section checks show no open edge or overlap."
+    },
+    {
+      "id": "J16",
+      "pair": "C12 / C13",
+      "intent": "left vertical tangent",
+      "status": "PASS",
+      "note": "1 shared edges in the welded bay, Y=-141 to -29 and Z=81.5 to 148.5. Corner and section checks show no open edge or overlap."
+    },
+    {
+      "id": "J17",
+      "pair": "C12 / C14",
+      "intent": "rear left fillet",
+      "status": "PASS",
+      "note": "4/2 shared edges in the welded bay, Y=-141 to -29 and Z=81.5 to 148.5. Corner and section checks show no open edge or overlap."
+    },
+    {
+      "id": "J18",
+      "pair": "C12 / C15",
+      "intent": "left floor tangent",
+      "status": "PASS",
+      "note": "1 shared edges in the welded bay, Y=-141 to -29 and Z=81.5 to 148.5. Corner and section checks show no open edge or overlap."
+    },
+    {
+      "id": "J19",
+      "pair": "C13 / C14",
+      "intent": "rear lintel and sides",
+      "status": "PASS",
+      "note": "15/9 shared edges in the welded bay, Y=-141 to -29 and Z=81.5 to 148.5. Corner and section checks show no open edge or overlap."
+    },
+    {
+      "id": "J20",
+      "pair": "C13 / C15",
+      "intent": "right floor tangent",
+      "status": "PASS",
+      "note": "1 shared edges in the welded bay, Y=-141 to -29 and Z=81.5 to 148.5. Corner and section checks show no open edge or overlap."
+    },
+    {
+      "id": "J21",
+      "pair": "C14 / C15",
+      "intent": "rear floor edge",
+      "status": "PASS",
+      "note": "1 shared edges in the welded bay, Y=-141 to -29 and Z=81.5 to 148.5. Corner and section checks show no open edge or overlap."
+    },
+    {
+      "id": "J22",
+      "pair": "C14 wall / delivery slit",
+      "intent": "Inset paper exit",
+      "status": "PASS",
+      "note": "The 17-deep recess ends at Y=-12 with a 267.48 x 6.4 back. Both guides stop below it."
+    },
+    {
+      "id": "J23",
+      "pair": "C15 floor / guide X=-78",
+      "intent": "Rising paper guide",
+      "status": "PASS",
+      "note": "Root spans 14.2 x 84 along Y=-127 to -43. Top rises from Z=86.690 at Y=-123.1 to 91.825 at Y=-58.1, below the delivery slit."
+    },
+    {
+      "id": "J24",
+      "pair": "C15 floor / guide X=78",
+      "intent": "Rising paper guide",
+      "status": "PASS",
+      "note": "Root spans 14.2 x 84 along Y=-127 to -43. Top rises from Z=86.690 at Y=-123.1 to 91.825 at Y=-58.1, below the delivery slit."
+    },
+    {
+      "id": "J25",
+      "pair": "C8 rear panel / vent returns",
+      "intent": "Eighteen recessed vents",
+      "status": "PASS",
+      "note": "Centre rays on an 8.5 pitch reach Y=155.4 in every vent and Y=160 on all 17 bridges. The dark grooves stay distinct on both meshes."
+    },
+    {
+      "id": "J26",
+      "pair": "C16 / C17",
+      "intent": "Integrated ground pad",
+      "status": "PASS",
+      "note": "Root at (-163,-103,5) shares 10/6 edges with underside. Continuous dark skirt to Z=0 with no shell-coloured wedges."
+    },
+    {
+      "id": "J27",
+      "pair": "C16 / C18",
+      "intent": "Integrated ground pad",
+      "status": "PASS",
+      "note": "Root at (163,-103,5) shares 10/6 edges with underside. Continuous dark skirt to Z=0 with no shell-coloured wedges."
+    },
+    {
+      "id": "J28",
+      "pair": "C16 / C19",
+      "intent": "Integrated ground pad",
+      "status": "PASS",
+      "note": "Root at (163,119,5) shares 10/6 edges with underside. Continuous dark skirt to Z=0 with no shell-coloured wedges."
+    },
+    {
+      "id": "J29",
+      "pair": "C16 / C20",
+      "intent": "Integrated ground pad",
+      "status": "PASS",
+      "note": "Root at (-163,119,5) shares 10/6 edges with underside. Continuous dark skirt to Z=0 with no shell-coloured wedges."
+    }
+  ],
+  "findings": [],
+  "summary": "The sloped cap, marked keys, recessed delivery bay and lower cassette read as a desktop printer. Both sizes retain an open delivery bay with two rising guides, a recessed feed exit, the rear vent pattern and four level pads. The magnified rim and foot boundaries separate the materials cleanly. No support, penetration or shading defect found.",
+  "structural_review": {
+    "fastening": "One welded static solid with 21 UV regions C0 to C20. The drawer-like front is recessed around its perimeter, the controls have integral tapered collars and the two guide ribs grow out of the bay floor. At the front centre the cassette projects 16 and the finger recess returns 12.5, leaving solid backing.",
+    "load_path": "The roof and controls span the bay with side and rear support. At (0.1,-130.3) the roof section measures 33.041/30.860 over the Z=148.5 ceiling. The cassette and guides bear through the lower body to four foot roots at Z=5.",
+    "stability": "Each of the four Z=0 patches spans 535.62/473.50 square mm. Uniform centres (0.064,21.394,100.947) and (0.063,21.418,100.884) project inside the two support hulls by 110.446/109.274. All four pads carry the same base height.",
+    "material_grain_direction": "Fine nondirectional plastic texture on the warm shell and darker cassette. White power and paper legends follow the sloping top and remain aligned. Ribs run in the delivery direction. All vents run vertically. Close, masked, grayscale, relit, mapped-normal and ten-instance views preserve material separation."
+  },
+  "measurements": {
+    "sha256": {
+      "laser-printer.glb": "abe48c5e03b9e5ad89617741e8853504724d7b99ad7dd3302c8c211b4bf704dc",
+      "laser-printer.fbx": "7895be1b5363f8abcea5b89fb1a5005560239ddbd5f938c5ef40ce3d91f5bdd6",
+      "laser-printer_lod1.fbx": "e933fff72e08fab13eef205becfe89ea43f4ed95db42c0330fb08f4b89ee616c",
+      "laser-printer_collider.fbx": "3eaebb82846186535befc9914c3ea03de36e465bb1e58fc95a53bc2c500143fe"
+    },
+    "method": "Six raw views and supplemental magnified projections, sections and bilinear map samples from the exports. Dimensions in mm, Y-up source metres converted by (X,-Z,Y) x 1000. Component indices are zero-based in FBX connectivity order. Triangle indices use polygon order and fan diagonals unless specified. Static mesh and texture assessment only.",
+    "geometry": "410 x 320 x 218. GLB and full FBX positions match. Max UV and normal differences 2.99e-8 and 5.86e-5. Main and reduced 985/609 vertices, 1966/1214 triangles. 2360/1492 polygon edges each shared twice with opposite directions. One positive volume, no strict crossing or coincident area. Minimum face areas 1.349/1.842 square mm and face to corner normal dot >=0.734/0.709.",
+    "uv": "UV0 and UV1 agree in each export. 21 charts with >=12.325 pixels between them at 1024. Range 0.01172 to 0.98828 and coverage 65.325/65.254 percent. No overlap, flips, collapse or tangent sign conflict. Peak aspect 7.92/10.68 along guide and inner feed detail checked in the exposed bay.",
+    "maps": "1024 GLB albedo, tangent normal and ORM match separate channels. FBX links resolve and smoothness packing matches. Nine-subdivision samples give roof and underside RGB 227,223,217 through 233,229,223 versus foot RGB 34,34,36 through 37,37,39 with zero metallic. C2/C5 collars stay in 88,132,148 through 108,168,190. No encroaching dark fringe or white speckling.",
+    "collider": "13 closed convex boxes. Four 24 x 24 x 5 pads centred at X=+/-163 and Y=-103,119 meet the lower body at Z=5 and the floor at Z=0. Margin 109.606, hull area 86100 square mm. The projecting cassette occupies Y=-160 to -144. The side cheeks preserve X +/-154 and Z=81 to 149 of open bay to Y=-29. Roof steps reach 217, one below the visual maximum. Adjacent planes agree to within 0.00002."
+  },
+  "verdict": "PASS",
+  "severity_counts": {
+    "S0": 0,
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+  }
+}

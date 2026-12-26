@@ -1,0 +1,350 @@
+{
+  "prop_id": "fukubukuro-lucky-bag",
+  "round": 2,
+  "reviewed_at": "2026-12-26T04:55:09.170332+00:00",
+  "verdict": "PASS",
+  "severity_counts": {
+    "S0": 0,
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+  },
+  "findings": [],
+  "blind_identification": "A festive red shopping bag with gold cord handles, cream side gussets, a folding fan and blossom print. It suggests a Japanese New Year gift or lucky bag.",
+  "summary": "The red fan-and-blossom bag has a hollow folded shell and two independently retained handles. The 1,972-triangle GLB and FBX and the 1,348-triangle lower level have closed orientable surfaces, outward corner normals, and no zero-area or overlapping triangles on either UV set. Tests included both FBX diagonals. The six reloaded views, six previews and both sides of all four grommets agree with the solid geometry. All detected crossings are confined to the embedded shoulders behind the bores.",
+  "structural_review": {
+    "fastening": "Each of the four cord ends passes through a genuine flared eyelet. The enlarged inner end seats about 0.09 mm into its backing lip. Sections normal to each bore confirm clear stems and a positive stop all around, including on the reduced mesh.",
+    "load_path": "Both crowns run continuously into paired stops bearing against the inner flanges. The flanges spread tension into the front and rear sheets. Four edge folds and the two central gusset creases connect these sheets to the 3 mm bottom.",
+    "stability": "The measured 270 by 120 mm base is level at zero. The uniform-volume center projects centrally with about 59 mm to the support boundary at both levels. About 31,465 square mm of the collision base directly coincide with the visible footprint at zero.",
+    "material_grain_direction": "Fine matte red and ivory paper texture continues across the upright folds. The radial foil and blossom print stays on the front panel. The diagonal cord relief follows each loop and the gold flanges read as hard fittings. The six 1024-square maps match the embedded channels, including inverse roughness in the smoothness alpha."
+  },
+  "parts_checked": [
+    {
+      "id": "P001",
+      "name": "Lower folded panel and sole",
+      "status": "PASS"
+    },
+    {
+      "id": "P002",
+      "name": "Printed front sheet",
+      "status": "PASS"
+    },
+    {
+      "id": "P003",
+      "name": "Rear folded sheet",
+      "status": "PASS"
+    },
+    {
+      "id": "P004",
+      "name": "Left pleat",
+      "status": "PASS"
+    },
+    {
+      "id": "P005",
+      "name": "Right pleat",
+      "status": "PASS"
+    },
+    {
+      "id": "P006",
+      "name": "Eased mouth and hollow liner",
+      "status": "PASS"
+    },
+    {
+      "id": "P007",
+      "name": "Front cord arch",
+      "status": "PASS"
+    },
+    {
+      "id": "P008",
+      "name": "Rear cord arch",
+      "status": "PASS"
+    },
+    {
+      "id": "P009",
+      "name": "Fan, plum blossoms and branches",
+      "status": "PASS"
+    },
+    {
+      "id": "P010",
+      "name": "Compound collision shape",
+      "status": "PASS"
+    },
+    {
+      "id": "P011",
+      "name": "Front left flared eyelet",
+      "status": "PASS"
+    },
+    {
+      "id": "P012",
+      "name": "Front left retaining button",
+      "status": "PASS"
+    },
+    {
+      "id": "P013",
+      "name": "Front right flared eyelet",
+      "status": "PASS"
+    },
+    {
+      "id": "P014",
+      "name": "Front right retaining button",
+      "status": "PASS"
+    },
+    {
+      "id": "P015",
+      "name": "Rear left flared eyelet",
+      "status": "PASS"
+    },
+    {
+      "id": "P016",
+      "name": "Rear left retaining button",
+      "status": "PASS"
+    },
+    {
+      "id": "P017",
+      "name": "Rear right flared eyelet",
+      "status": "PASS"
+    },
+    {
+      "id": "P018",
+      "name": "Rear right retaining button",
+      "status": "PASS"
+    }
+  ],
+  "joints_checked": [
+    {
+      "id": "J001",
+      "pair": "Front panel / bottom",
+      "intent": "Carry the bag body",
+      "status": "PASS",
+      "note": "The wall and 3 mm floor share a continuous closed shell. The main wall measures about 1.60 mm front to back."
+    },
+    {
+      "id": "J002",
+      "pair": "Front sheet / left gusset",
+      "intent": "Close folded edge",
+      "status": "PASS",
+      "note": "The outer and inner folds return to the same rim without an open edge or an intersecting seam."
+    },
+    {
+      "id": "J003",
+      "pair": "Front left ferrule / sheet",
+      "intent": "Reinforce a pierced wall",
+      "status": "PASS",
+      "note": "The through bore at x = -51 mm and height 238 mm has flares on both faces of the sheet. The rim is integral with the wall."
+    },
+    {
+      "id": "J004",
+      "pair": "Front left cord / bore",
+      "intent": "Guide the carrying cord",
+      "status": "PASS",
+      "note": "Minimum section clearance is 0.416 mm at full detail and 0.046 mm with the reduced stem. The stem clears the octagon."
+    },
+    {
+      "id": "J005",
+      "pair": "Front left stop / inner lip",
+      "intent": "Prevent pull-through",
+      "status": "PASS",
+      "note": "The stop covers the bore by at least 1.136 mm at full detail and 0.272 mm at the lower level. The slight shoulder insertion stays inside the flange."
+    },
+    {
+      "id": "J006",
+      "pair": "Front left proxy leg / wall",
+      "intent": "Locate the collision arch",
+      "status": "PASS",
+      "note": "A center cut at 242.1 mm reaches across the corresponding collision wall. The crown remains hollow."
+    },
+    {
+      "id": "J007",
+      "pair": "Front sheet / right gusset",
+      "intent": "Close folded edge",
+      "status": "PASS",
+      "note": "The outer and inner folds return to the same rim without an open edge or an intersecting seam."
+    },
+    {
+      "id": "J008",
+      "pair": "Front right ferrule / sheet",
+      "intent": "Reinforce a pierced wall",
+      "status": "PASS",
+      "note": "The through bore at x = 51 mm and height 238 mm has flares on both faces of the sheet. The rim is integral with the wall."
+    },
+    {
+      "id": "J009",
+      "pair": "Front right cord / bore",
+      "intent": "Guide the carrying cord",
+      "status": "PASS",
+      "note": "Minimum section clearance is 0.416 mm at full detail and 0.046 mm with the reduced stem. The stem clears the octagon."
+    },
+    {
+      "id": "J010",
+      "pair": "Front right stop / inner lip",
+      "intent": "Prevent pull-through",
+      "status": "PASS",
+      "note": "The stop covers the bore by at least 1.136 mm at full detail and 0.272 mm at the lower level. The slight shoulder insertion stays inside the flange."
+    },
+    {
+      "id": "J011",
+      "pair": "Front right proxy leg / wall",
+      "intent": "Locate the collision arch",
+      "status": "PASS",
+      "note": "A center cut at 242.1 mm reaches across the corresponding collision wall. The crown remains hollow."
+    },
+    {
+      "id": "J012",
+      "pair": "Front collision arch / adjoining segments",
+      "intent": "Maintain continuous coverage",
+      "status": "PASS",
+      "note": "Each of the three internal joins shares the three corners of the adjoining end face."
+    },
+    {
+      "id": "J013",
+      "pair": "Rear panel / bottom",
+      "intent": "Carry the bag body",
+      "status": "PASS",
+      "note": "The wall and 3 mm floor share a continuous closed shell. The main wall measures about 1.60 mm front to back."
+    },
+    {
+      "id": "J014",
+      "pair": "Rear sheet / left gusset",
+      "intent": "Close folded edge",
+      "status": "PASS",
+      "note": "The outer and inner folds return to the same rim without an open edge or an intersecting seam."
+    },
+    {
+      "id": "J015",
+      "pair": "Rear left ferrule / sheet",
+      "intent": "Reinforce a pierced wall",
+      "status": "PASS",
+      "note": "The through bore at x = -51 mm and height 238 mm has flares on both faces of the sheet. The rim is integral with the wall."
+    },
+    {
+      "id": "J016",
+      "pair": "Rear left cord / bore",
+      "intent": "Guide the carrying cord",
+      "status": "PASS",
+      "note": "Minimum section clearance is 0.416 mm at full detail and 0.046 mm with the reduced stem. The stem clears the octagon."
+    },
+    {
+      "id": "J017",
+      "pair": "Rear left stop / inner lip",
+      "intent": "Prevent pull-through",
+      "status": "PASS",
+      "note": "The stop covers the bore by at least 1.136 mm at full detail and 0.272 mm at the lower level. The slight shoulder insertion stays inside the flange."
+    },
+    {
+      "id": "J018",
+      "pair": "Rear left proxy leg / wall",
+      "intent": "Locate the collision arch",
+      "status": "PASS",
+      "note": "A center cut at 242.1 mm reaches across the corresponding collision wall. The crown remains hollow."
+    },
+    {
+      "id": "J019",
+      "pair": "Rear sheet / right gusset",
+      "intent": "Close folded edge",
+      "status": "PASS",
+      "note": "The outer and inner folds return to the same rim without an open edge or an intersecting seam."
+    },
+    {
+      "id": "J020",
+      "pair": "Rear right ferrule / sheet",
+      "intent": "Reinforce a pierced wall",
+      "status": "PASS",
+      "note": "The through bore at x = 51 mm and height 238 mm has flares on both faces of the sheet. The rim is integral with the wall."
+    },
+    {
+      "id": "J021",
+      "pair": "Rear right cord / bore",
+      "intent": "Guide the carrying cord",
+      "status": "PASS",
+      "note": "Minimum section clearance is 0.416 mm at full detail and 0.046 mm with the reduced stem. The stem clears the octagon."
+    },
+    {
+      "id": "J022",
+      "pair": "Rear right stop / inner lip",
+      "intent": "Prevent pull-through",
+      "status": "PASS",
+      "note": "The stop covers the bore by at least 1.136 mm at full detail and 0.272 mm at the lower level. The slight shoulder insertion stays inside the flange."
+    },
+    {
+      "id": "J023",
+      "pair": "Rear right proxy leg / wall",
+      "intent": "Locate the collision arch",
+      "status": "PASS",
+      "note": "A center cut at 242.1 mm reaches across the corresponding collision wall. The crown remains hollow."
+    },
+    {
+      "id": "J024",
+      "pair": "Rear collision arch / adjoining segments",
+      "intent": "Maintain continuous coverage",
+      "status": "PASS",
+      "note": "Each of the three internal joins shares the three corners of the adjoining end face."
+    },
+    {
+      "id": "J025",
+      "pair": "Left pleat / sole and rim",
+      "intent": "Fold the side without capping the mouth",
+      "status": "PASS",
+      "note": "The inward crease rises from the closed bottom into the turned edge without piercing the opposite fold."
+    },
+    {
+      "id": "J026",
+      "pair": "Right pleat / sole and rim",
+      "intent": "Fold the side without capping the mouth",
+      "status": "PASS",
+      "note": "The inward crease rises from the closed bottom into the turned edge without piercing the opposite fold."
+    },
+    {
+      "id": "J027",
+      "pair": "Mouth / liner",
+      "intent": "Preserve the opening",
+      "status": "PASS",
+      "note": "The rim encloses a central opening approximately 152.6 by 32.2 mm between opposing folds and faces."
+    },
+    {
+      "id": "J028",
+      "pair": "Collision shell / opening",
+      "intent": "Keep access to the interior",
+      "status": "PASS",
+      "note": "The 15 closed convex hulls retain about 153 by 30 mm of opening at the rim and 94 to 99 percent silhouette overlap along the principal views."
+    },
+    {
+      "id": "J029",
+      "pair": "Visible and collision soles / support plane",
+      "intent": "Provide flat support",
+      "status": "PASS",
+      "note": "The proxy floor has about 31,470 square mm of support at zero and shares nearly all of that contact with the visible base."
+    }
+  ],
+  "evidence_inspected": [
+    "01_hero_blind.png",
+    "02_multiview_sheet.png",
+    "03_clay_wire_sheet.png",
+    "04_closeup_joints.png",
+    "05_cross_section.png",
+    "06_export_reimport_compare.png",
+    "reimport_metrics.json",
+    "metrics.json",
+    "fukubukuro-lucky-bag.glb",
+    "fukubukuro-lucky-bag.fbx",
+    "fukubukuro-lucky-bag_lod1.fbx",
+    "fukubukuro-lucky-bag_collider.fbx",
+    "textures/albedo.png",
+    "textures/normal.png",
+    "textures/ao.png",
+    "textures/roughness.png",
+    "textures/metallic.png",
+    "textures/metallic_smoothness.png",
+    "previews/hero.webp",
+    "previews/closeup.webp",
+    "previews/front.webp",
+    "previews/back.webp",
+    "previews/side.webp",
+    "previews/top.webp"
+  ],
+  "artifact_sha256": {
+    "fukubukuro-lucky-bag.fbx": "9926926995fd395a8ba435e0e36065a50e620ed296c3891b56493c5afbdd5cb7",
+    "fukubukuro-lucky-bag.glb": "31d397c02a5ccbb6e4d7b7b5121ff55f13c6ef8273d2f8f7d599876b2a45127f",
+    "fukubukuro-lucky-bag_collider.fbx": "85aad468868b6c7ff48943eb997a171a2787988a1a2d74441d1c1869ea8e2271",
+    "fukubukuro-lucky-bag_lod1.fbx": "ec15d1fe6113807c1b732447ec99ade5175572980a99b78101778cfab49ed58a"
+  }
+}

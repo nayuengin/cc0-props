@@ -1,0 +1,270 @@
+{
+  "prop_id": "new-year-soba-bowl",
+  "round": 3,
+  "reviewed_at": "2026-12-26T06:05:28.554449+00:00",
+  "verdict": "PASS",
+  "severity_counts": {
+    "S0": 0,
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+  },
+  "findings": [],
+  "blind_identification": "A dark striped ceramic bowl of noodles in broth, likely tempura soba, topped with a fried shrimp, sliced scallions and a pink-edged fish cake.",
+  "summary": "The striped bowl, soba, tempura, fish cake and scallion stack read clearly from above and on approach. The broth and noodles share a textured surface at 92 mm inside a modeled lip. All eleven shells are closed and consistently wound. The GLB and main FBX contain 1,964 triangles each and the reduced FBX contains 1,380. Neither UV set has collapsed or overlapping triangle area. The six sheets and six published preview files agree with the geometry and the supplied reimport comparison. No unsupported piece or unintended crossing appeared in the contact checks.",
+  "structural_review": {
+    "fastening": "A continuous ceramic profile links the recessed base to the rim. The filling is part of the same closed volume. The shrimp, fish cake and four lower rings sit partly below the liquid surface. A fifth ring bridges two lower rings. Three tail lobes insert separately into the batter.",
+    "load_path": "The shrimp including its tail projects inside the support at the surface by more than 6 mm under either tested quad split. The upper scallion projects more than 9 mm inside its two bearing patches. The contents load the body and foot ring.",
+    "stability": "The level foot at zero height is 5.2 mm wide. The volume centroid projects over 40 mm inside its support polygon at both detail levels. A solid octagonal proxy simplifies the foot recess and touches the same floor. The other two hulls approximate the bowl and rising shrimp.",
+    "material_grain_direction": "Vertical cream stripes follow the flared dark glaze and end above the plain foot. The warmer strands carry normal detail across the broth. The batter is coarse, the shell lobes orange, the fish cake smooth and the scallion cut faces ringed. All six 1024-square maps correspond to the embedded channels."
+  },
+  "parts_checked": [
+    {
+      "id": "P001",
+      "name": "Ceramic wall and rim",
+      "status": "PASS"
+    },
+    {
+      "id": "P002",
+      "name": "Recessed foot",
+      "status": "PASS"
+    },
+    {
+      "id": "P003",
+      "name": "Integrated broth and soba surface",
+      "status": "PASS"
+    },
+    {
+      "id": "P004",
+      "name": "Battered shrimp",
+      "status": "PASS"
+    },
+    {
+      "id": "P005",
+      "name": "Low tail lobe",
+      "status": "PASS"
+    },
+    {
+      "id": "P006",
+      "name": "Middle tail lobe",
+      "status": "PASS"
+    },
+    {
+      "id": "P007",
+      "name": "High tail lobe",
+      "status": "PASS"
+    },
+    {
+      "id": "P008",
+      "name": "Fish cake",
+      "status": "PASS"
+    },
+    {
+      "id": "P009",
+      "name": "Scallion ring 1",
+      "status": "PASS"
+    },
+    {
+      "id": "P010",
+      "name": "Scallion ring 2",
+      "status": "PASS"
+    },
+    {
+      "id": "P011",
+      "name": "Scallion ring 3",
+      "status": "PASS"
+    },
+    {
+      "id": "P012",
+      "name": "Scallion ring 4",
+      "status": "PASS"
+    },
+    {
+      "id": "P013",
+      "name": "Scallion ring 5",
+      "status": "PASS"
+    },
+    {
+      "id": "P014",
+      "name": "Foot collision hull",
+      "status": "PASS"
+    },
+    {
+      "id": "P015",
+      "name": "Body collision hull",
+      "status": "PASS"
+    },
+    {
+      "id": "P016",
+      "name": "Shrimp collision hull",
+      "status": "PASS"
+    }
+  ],
+  "joints_checked": [
+    {
+      "id": "J001",
+      "pair": "Foot / ground",
+      "intent": "Continuous level bearing",
+      "status": "PASS",
+      "note": "The annular land from 35.8 to 41 mm radius contacts 1,246.58 square mm at full detail and 1,240.34 at reduced detail. The central recess clears the floor by 6 mm."
+    },
+    {
+      "id": "J002",
+      "pair": "Foot / bowl",
+      "intent": "Carry the body",
+      "status": "PASS",
+      "note": "A continuous closed profile rises from the foot into the curved body without a second intersecting base."
+    },
+    {
+      "id": "J003",
+      "pair": "Broth / wall",
+      "intent": "Contain the food",
+      "status": "PASS",
+      "note": "The 86 mm radius surface shares its perimeter with the inner wall at 92 mm. The 4 mm rim stands 16 mm above it."
+    },
+    {
+      "id": "J004",
+      "pair": "Soba / broth",
+      "intent": "Show immersed strands",
+      "status": "PASS",
+      "note": "Normal relief and color depict the strands on one surface. No duplicate plane or exposed end cuts through the bowl."
+    },
+    {
+      "id": "J005",
+      "pair": "Batter / broth",
+      "intent": "Support the shrimp",
+      "status": "PASS",
+      "note": "The batter enters the fill by 13.29 mm and cuts about 1,790 square mm at the liquid line on the GLB."
+    },
+    {
+      "id": "J006",
+      "pair": "Low tail lobe / batter",
+      "intent": "Embed the shell end",
+      "status": "PASS",
+      "note": "The lobe enters the crust near 118.86 mm and reaches 141.6 mm. Both detail levels retain its separate tip."
+    },
+    {
+      "id": "J007",
+      "pair": "Middle tail lobe / batter",
+      "intent": "Embed the shell end",
+      "status": "PASS",
+      "note": "The lobe enters the crust near 118.86 mm and reaches 150.6 mm. Both detail levels retain its separate tip."
+    },
+    {
+      "id": "J008",
+      "pair": "High tail lobe / batter",
+      "intent": "Embed the shell end",
+      "status": "PASS",
+      "note": "The lobe enters the crust near 118.86 mm and reaches 152.6 mm. Both detail levels retain its separate tip."
+    },
+    {
+      "id": "J009",
+      "pair": "Batter normals / tail roots",
+      "intent": "Avoid exposed shading reversals",
+      "status": "PASS",
+      "note": "One alternate diagonal of a twisted FBX quad gives a negative corner dot product at (58.44, 38.11, 128.70) mm. A vertical ray places that corner inside the middle lobe between 127.21 and 129.54 mm. The GLB split has positive dots and no reversal appears on the exposed join."
+    },
+    {
+      "id": "J010",
+      "pair": "Fish cake / broth",
+      "intent": "Support the sloping slice",
+      "status": "PASS",
+      "note": "The pink-edged slice starts at 85.54 mm, about 6.46 mm below the surface. Its exposed face clears the rim."
+    },
+    {
+      "id": "J011",
+      "pair": "Scallion 1 / broth",
+      "intent": "Seat the ring",
+      "status": "PASS",
+      "note": "The lower edge enters the broth by 3.35 mm and spans 414.92 square mm at the full-detail surface. The opening survives simplification."
+    },
+    {
+      "id": "J012",
+      "pair": "Scallion 2 / broth",
+      "intent": "Seat the ring",
+      "status": "PASS",
+      "note": "The lower edge enters the broth by 3.48 mm and spans 389.39 square mm at the full-detail surface. The opening survives simplification."
+    },
+    {
+      "id": "J013",
+      "pair": "Scallion 3 / broth",
+      "intent": "Seat the ring",
+      "status": "PASS",
+      "note": "The lower edge enters the broth by 3.03 mm and spans 370.78 square mm at the full-detail surface. The opening survives simplification."
+    },
+    {
+      "id": "J014",
+      "pair": "Scallion 4 / broth",
+      "intent": "Seat the ring",
+      "status": "PASS",
+      "note": "The lower edge enters the broth by 3.31 mm and spans 334.92 square mm at the full-detail surface. The opening survives simplification."
+    },
+    {
+      "id": "J015",
+      "pair": "Scallion 5 / scallion 2",
+      "intent": "Support the upper ring",
+      "status": "PASS",
+      "note": "The opposed faces share 132.86 square mm at full detail and 120.67 at reduced detail. No measurable cut through either ring."
+    },
+    {
+      "id": "J016",
+      "pair": "Scallion 5 / scallion 3",
+      "intent": "Support the upper ring",
+      "status": "PASS",
+      "note": "The opposed faces share 120.71 square mm at full detail and 108.67 at reduced detail. No measurable cut through either ring."
+    },
+    {
+      "id": "J017",
+      "pair": "Foot hull / visible foot",
+      "intent": "Ground collision",
+      "status": "PASS",
+      "note": "Both reach zero. The octagon overlaps 754.02 square mm of the main annulus and 774.03 square mm of the reduced annulus on the floor."
+    },
+    {
+      "id": "J018",
+      "pair": "Foot hull / body hull",
+      "intent": "Continuous support",
+      "status": "PASS",
+      "note": "The two hulls share 4,754.59 square mm at 15 mm."
+    },
+    {
+      "id": "J019",
+      "pair": "Body hull / shrimp hull",
+      "intent": "Continuous upper proxy",
+      "status": "PASS",
+      "note": "The sloped hull overlaps the upper body from 100 to 108 mm, with a common section of 2,119 square mm at 104 mm. Its high point is 0.6 mm below the tallest tail tip."
+    }
+  ],
+  "evidence_inspected": [
+    "01_hero_blind.png",
+    "02_multiview_sheet.png",
+    "03_clay_wire_sheet.png",
+    "04_closeup_joints.png",
+    "05_cross_section.png",
+    "06_export_reimport_compare.png",
+    "reimport_metrics.json",
+    "metrics.json",
+    "new-year-soba-bowl.glb",
+    "new-year-soba-bowl.fbx",
+    "new-year-soba-bowl_lod1.fbx",
+    "new-year-soba-bowl_collider.fbx",
+    "textures/albedo.png",
+    "textures/normal.png",
+    "textures/ao.png",
+    "textures/roughness.png",
+    "textures/metallic.png",
+    "textures/metallic_smoothness.png",
+    "previews/hero.webp",
+    "previews/closeup.webp",
+    "previews/front.webp",
+    "previews/back.webp",
+    "previews/side.webp",
+    "previews/top.webp"
+  ],
+  "artifact_sha256": {
+    "new-year-soba-bowl.fbx": "3fc44c7458a3e67dbacd1e1320a4c230d7f61fd6259b6d762e7536615e3a27a0",
+    "new-year-soba-bowl.glb": "28ce7c2513fcdc654cfade616577c4a26d7edf719e0a5f899be43b4acd3df9b9",
+    "new-year-soba-bowl_collider.fbx": "c8a9dd876034e654f749de5a710af4584ca527bc2b590bec53a25f5a4a87e3cf",
+    "new-year-soba-bowl_lod1.fbx": "ce0d0bb1b86835b0123fe159f3796988ab4409f072714573fd410097b32cb84d"
+  }
+}

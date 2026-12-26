@@ -1,0 +1,60 @@
+{
+  "id": "new-year-soba-bowl",
+  "name_ja": "海老天の年越しそば",
+  "name_en": "New Year's Eve Soba with Prawn Tempura",
+  "category": "new-year",
+  "budget_tier": "small",
+  "tags": [
+    "大晦日",
+    "年越し",
+    "年越しそば",
+    "正月",
+    "蕎麦",
+    "海老天",
+    "かまぼこ",
+    "ねぎ",
+    "丼",
+    "和食",
+    "new year's eve",
+    "toshikoshi soba",
+    "noodles",
+    "prawn tempura",
+    "fish cake",
+    "negi",
+    "bowl"
+  ],
+  "description_ja": "白い十草模様をあしらった藍色の丼に、海老天を一本のせた年越しそばです。手前に紅白のかまぼこ、左に輪切りのねぎを添えました。丼の口径は19cmです。",
+  "description_en": "New Year's Eve soba topped with a single prawn tempura, pink-edged fish cake and sliced green onion. Fine white stripes run up the sides of the 19 cm indigo bowl.",
+  "license": "CC0-1.0",
+  "triangles": 1964,
+  "lod1_triangles": 1380,
+  "collider_triangles": 84,
+  "dimensions_m": [
+    0.19,
+    0.19,
+    0.1526
+  ],
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "has_glass": false,
+  "has_emission": false,
+  "formats": [
+    "fbx",
+    "glb",
+    "collider",
+    "lod1",
+    "unitypackage"
+  ],
+  "pbr_maps": [
+    "albedo",
+    "ao",
+    "metallic",
+    "metallic_smoothness",
+    "normal",
+    "roughness"
+  ],
+  "script_path": "scripts/props/new-year/new-year-soba-bowl.py",
+  "hard_gate_pass": true,
+  "unity_verified": true,
+  "unity_version": "2022.3.22f1"
+}

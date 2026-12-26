@@ -1,0 +1,129 @@
+{
+  "prop_id": "shirozake-service",
+  "round": 2,
+  "reviewed_at": "2026-12-26T13:30:58+09:00",
+  "blind_identification": "A coordinated white porcelain sake service with a short-necked pouring flask and two low footed cups, all with gold edging and red plum blossom branches.",
+  "evidence_inspected": [
+    "01_hero_blind.png",
+    "02_multiview_sheet.png",
+    "03_clay_wire_sheet.png",
+    "04_closeup_joints.png",
+    "05_cross_section.png",
+    "06_export_reimport_compare.png"
+  ],
+  "parts_checked": [
+    {
+      "id": "0",
+      "name": "Open flask, continuous inner floor, neck, flared rim, gilt bands and foot. 1104 and 736 triangles.",
+      "status": "PASS"
+    },
+    {
+      "id": "1",
+      "name": "Left cup at (-37,-40), bowl, well, gilt lip, floral exterior and foot. 416 and 312 triangles.",
+      "status": "PASS"
+    },
+    {
+      "id": "2",
+      "name": "Right cup at (37,-40), bowl, well, gilt lip, floral exterior and foot. 416 and 312 triangles.",
+      "status": "PASS"
+    },
+    {
+      "id": "C0-C4",
+      "name": "Five convex collider solids for three independent vessels.",
+      "status": "PASS"
+    }
+  ],
+  "joints_checked": [
+    {
+      "id": "J01",
+      "pair": "0 floor to belly",
+      "intent": "Contain liquid above the foot recess",
+      "status": "PASS",
+      "note": "Center floor Z3.5 to 8. Of 72 radial probes at Z31.5, thinnest walls 2.778 and 2.746 mm."
+    },
+    {
+      "id": "J02",
+      "pair": "0 belly to throat to lip",
+      "intent": "Maintain an open pouring path",
+      "status": "PASS",
+      "note": "Throat radius 10 at Z80. At Z79.9 the radial minima are 3.408 and 3.369 mm and at Z102.7 they are 2.853 and 2.820 mm. Lip top radii 16 to 18.6 at Z103. All 72 outer samples at Z102.7 on each level have metallic 204."
+    },
+    {
+      "id": "J03",
+      "pair": "0 foot to ground",
+      "intent": "Carry the flask independently",
+      "status": "PASS",
+      "note": "The 24 and 16 sided rings bear between radii 20 and 24 at (0,23), areas 546.626 and 538.818 mm2."
+    },
+    {
+      "id": "J04",
+      "pair": "1 well to bowl and rim",
+      "intent": "Keep the cup open with an intact floor",
+      "status": "PASS",
+      "note": "Center floor Z3.5 to 7. Minimum radial wall across 72 angles at Z14, 21, 29.8 is 2.533, 2.426, 2.050 mm full and 2.494, 2.389, 2.018 reduced. At Z30 the lip spans radii 21.7 to 23.6. At Z29.8 every outer sample is metallic 204 and the well is dielectric."
+    },
+    {
+      "id": "J05",
+      "pair": "1 foot to ground",
+      "intent": "Support the cup separately",
+      "status": "PASS",
+      "note": "Ring at (-37,-40), radii 9.65 to 12, 16 and 12 sides at Z0. Actual annular contact 155.760 and 152.633 mm2."
+    },
+    {
+      "id": "J06",
+      "pair": "2 well to bowl and rim",
+      "intent": "Keep the cup open with an intact floor",
+      "status": "PASS",
+      "note": "Center floor Z3.5 to 7. Minimum radial wall across 72 angles at Z14, 21, 29.8 is 2.533, 2.426, 2.050 mm full and 2.494, 2.389, 2.018 reduced. At Z30 the lip spans radii 21.7 to 23.6. At Z29.8 every outer sample is metallic 204 and the well is dielectric."
+    },
+    {
+      "id": "J07",
+      "pair": "2 foot to ground",
+      "intent": "Support the cup separately",
+      "status": "PASS",
+      "note": "Ring at (37,-40), radii 9.65 to 12, 16 and 12 sides at Z0. Actual annular contact 155.760 and 152.633 mm2."
+    },
+    {
+      "id": "J08",
+      "pair": "C0 to C1 to C2 and ground",
+      "intent": "Approximate the flask outline",
+      "status": "PASS",
+      "note": "Adjacent sections meet at common planes. Bottom radius 24, mouth radius 19. No lift or protrusion below ground."
+    },
+    {
+      "id": "J09",
+      "pair": "C3 and C4 to ground",
+      "intent": "Approximate the cups independently",
+      "status": "PASS",
+      "note": "Both run from radius 12 at the foot to 24 at the top. No bridges between pieces."
+    }
+  ],
+  "findings": [],
+  "summary": "The bulbous flask and two low cups keep their open wells, thin gold edges and separate foot rings in the side, underside and reduced views. Isolating the cups in both exports resolves the almost blank Macro 4 and the apparently detached orange detail in the section. There is no fourth object. No blocking defect found.",
+  "structural_review": {
+    "fastening": "Each vessel is a continuous closed ceramic wall from the inside floor around the lip to the underside. The bands, flowers and dots are surface finishes. There are no loose fittings or hidden connectors.",
+    "load_path": "The flask shoulder and cup walls narrow into annular feet with recessed undersides. Minimum horizontal clearances to the flask are 8.488 and 8.778 mm at full and reduced detail. The two cups have 26 mm between rims.",
+    "stability": "Each vessel balances independently. Projected solid centroids lie on the foot axes. Support margins for flask and each cup are 23.795 and 11.769 mm at full detail, 23.539 and 11.591 mm at reduced detail. All three touch Z=0.",
+    "material_grain_direction": "Clean white glaze inside and out. Flower branches follow the belly and bowls, gilding follows the rims. Grayscale, separate-component and repeated views keep gilt distinct from the white interior. Under two lights the overlapping contours on the red flower move with shading and read as shallow layered enamel relief."
+  },
+  "measurements": {
+    "sha256": {
+      "shirozake-service.glb": "120d7e3d27e6c7f30e0d7b56e7ba78da9b146a668469c97df2101b5c11ac5086",
+      "shirozake-service.fbx": "87a6b848b18fa633ee74ce2175a5462789f60704cc7a326a03c94969d9e6cf62",
+      "shirozake-service_lod1.fbx": "9bb0f7aa3c00a2acf784506bf393743d62e7bb03583f6b4bf081b5f1555131bc",
+      "shirozake-service_collider.fbx": "8b23220ce3601b21bb763814f6224ff7e4527adc6923b884a72d4d7c6adf074e"
+    },
+    "method": "Six raw views and supplemental magnified projections, sections and bilinear map samples from the exports. Dimensions in mm, Y-up source metres converted by (X,-Z,Y) x 1000. Component indices are zero-based in FBX connectivity order. Triangle indices use polygon order and fan diagonals unless specified. Static mesh and texture assessment only.",
+    "geometry": "GLB and full FBX match positions and triangle layout, max UV difference 2.99e-8 or less, normal component difference below 5.88e-5. Extents 122 x 128 x 103. Full and reduced FBX have 974 and 686 control points, 1936 and 1360 triangles, 1992 and 1400 paired polygon edges. Three positive-volume closed shells each. No strict triangle crossings or coincident areas. Minimum face to vertex normal dots 0.9351 and 0.9230.",
+    "uv": "Both UV layers on both levels span 0.013672 to 0.986328. Coverage 83.5224% and 83.3524%, 9 islands with 24 texels minimum gap at 1024. No overlap, collapse or reversed triangle. Peak stretch 12.075 and 12.138 is on the plain inner neck at Z73 to 80. Both FBX tangent bases have consistent handedness and maximum absolute normal dot below 1.24e-7.",
+    "maps": "GLB base, normal and ORM channels match the separate 1024 PNGs pixel for pixel. Both FBXs reference the maps by relative paths. Packed red and alpha match metal and inverted roughness. At (9,-12.17,54.5) on the flask, the fine line across the flower center in Macro 2 follows the layered petal relief. Normal red 120 at pixel (551,627) against 128 at (550,627), albedo (255,226) and (254,226) in RG. The color remains continuous. The same subtle highlight responds to lighting on both levels. No fixed dark mark, rim tint inside the wells or open seam.",
+    "collider": "Five closed convex solids. Three stacked sections meet at Z75 and Z81 on the flask and end at Z103. The other two span Z0 to 30. Their octagonal feet sit at Z0 under all three display feet. Flask and individual cup contact areas 1629.174 and 407.293 mm2, margins 22.173 and 11.087 mm. The simple proxies fill the wells and foot recesses."
+  },
+  "verdict": "PASS",
+  "severity_counts": {
+    "S0": 0,
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+  }
+}

@@ -1,0 +1,314 @@
+{
+  "prop_id": "enamel-canteen",
+  "round": 1,
+  "reviewed_at": "2026-12-26T06:36:10.304800+00:00",
+  "verdict": "PASS",
+  "severity_counts": {
+    "S0": 0,
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+  },
+  "findings": [],
+  "blind_identification": "A flattened turquoise canteen with a black ribbed screw cap and a double-stitched brown leather harness around its waist and underneath.",
+  "summary": "The cap, enamel flask and stitched cradle read clearly from the anonymous view. The folded strap forms a real bearing surface under the vessel, and both ends disappear inside the raised waist band without a visible cut-through. All three visual exports and both collision solids retain this support arrangement.",
+  "structural_review": {
+    "fastening": "The cap flares over the recessed circular neck. The waist belt is a continuous raised zone of the closed exterior. Each end of the separate cradle passes under the belt from 52 to 53.5 mm height, with both tips entirely enclosed by 52.6 mm. The hidden overlap is consistent with an inset joint.",
+    "load_path": "The enamel base begins at 2 mm, inside the 3 mm cradle pad. The pad transmits the central load to the floor. Its two upright ends follow the lower contours into opposite sides of the belt, which surrounds the widest section of the flask.",
+    "stability": "The flat 886.61 square mm strap footprint surrounds the uniform-volume center projection with 14.2 mm of support in its narrow direction. Both visual detail levels sit at zero height. The 840 square mm proxy patch lies entirely inside the visible support.",
+    "material_grain_direction": "The pale enamel has a smooth broad reflection. The more diffuse leather shows fine irregular grain and paired pale seams following each strap, including the underside and both tight outer curves. The dark cap ribs run axially around the grip. These surfaces remain dielectric in the exported textures."
+  },
+  "parts_checked": [
+    {
+      "id": "P001",
+      "name": "Curved lower flask",
+      "status": "PASS"
+    },
+    {
+      "id": "P002",
+      "name": "Left shoulder",
+      "status": "PASS"
+    },
+    {
+      "id": "P003",
+      "name": "Right shoulder",
+      "status": "PASS"
+    },
+    {
+      "id": "P004",
+      "name": "Circular neck",
+      "status": "PASS"
+    },
+    {
+      "id": "P005",
+      "name": "Recessed cap seat",
+      "status": "PASS"
+    },
+    {
+      "id": "P006",
+      "name": "Ribbed cap skirt",
+      "status": "PASS"
+    },
+    {
+      "id": "P007",
+      "name": "Beveled cap crown",
+      "status": "PASS"
+    },
+    {
+      "id": "P008",
+      "name": "Waist band front",
+      "status": "PASS"
+    },
+    {
+      "id": "P009",
+      "name": "Waist band back",
+      "status": "PASS"
+    },
+    {
+      "id": "P010",
+      "name": "Left belt turn",
+      "status": "PASS"
+    },
+    {
+      "id": "P011",
+      "name": "Right belt turn",
+      "status": "PASS"
+    },
+    {
+      "id": "P012",
+      "name": "Upper belt edge and seam",
+      "status": "PASS"
+    },
+    {
+      "id": "P013",
+      "name": "Lower belt edge and seam",
+      "status": "PASS"
+    },
+    {
+      "id": "P014",
+      "name": "Front cradle leg and stitching",
+      "status": "PASS"
+    },
+    {
+      "id": "P015",
+      "name": "Rear cradle leg and stitching",
+      "status": "PASS"
+    },
+    {
+      "id": "P016",
+      "name": "Front return",
+      "status": "PASS"
+    },
+    {
+      "id": "P017",
+      "name": "Rear return",
+      "status": "PASS"
+    },
+    {
+      "id": "P018",
+      "name": "Sole of cradle",
+      "status": "PASS"
+    },
+    {
+      "id": "P019",
+      "name": "Main collision hull",
+      "status": "PASS"
+    },
+    {
+      "id": "P020",
+      "name": "Neck and cap collision hull",
+      "status": "PASS"
+    },
+    {
+      "id": "P021",
+      "name": "Visual texture atlas",
+      "status": "PASS"
+    },
+    {
+      "id": "P022",
+      "name": "Lightmap atlas",
+      "status": "PASS"
+    }
+  ],
+  "joints_checked": [
+    {
+      "id": "J001",
+      "pair": "Cradle sole / floor",
+      "intent": "Provide level support",
+      "status": "PASS",
+      "note": "Both mesh levels have a planar leather pad spanning 28.4 by 32 mm at height zero."
+    },
+    {
+      "id": "J002",
+      "pair": "Cradle sole / flask bottom",
+      "intent": "Bear the vessel",
+      "status": "PASS",
+      "note": "The central pad fills Z 0 to 3 mm and the flask begins at 2 mm. The hidden 1 mm overlap leaves 2 mm of visible leather with no gap."
+    },
+    {
+      "id": "J003",
+      "pair": "Front return / sole",
+      "intent": "Keep the sling continuous",
+      "status": "PASS",
+      "note": "At Y -24 mm the strap spans heights 3.64 to 7.63 mm and the flask starts at 6.28 mm. The fold remains one closed piece."
+    },
+    {
+      "id": "J004",
+      "pair": "Front leg / flask",
+      "intent": "Fit the wall without piercing the visible surface",
+      "status": "PASS",
+      "note": "At height 32 mm the leg runs from 31.30 to 34.31 mm off center against a 32.30 mm vessel radius along this line. The exposed skin stays outside the flask."
+    },
+    {
+      "id": "J005",
+      "pair": "Front end / waist band",
+      "intent": "Tuck the leg under the circumferential band",
+      "status": "PASS",
+      "note": "A vertical probe 34 mm off center finds the band at 52 mm and the strap to 53.5 mm. No exposed blunt end appears in either detail level."
+    },
+    {
+      "id": "J006",
+      "pair": "Rear return / sole",
+      "intent": "Keep the sling continuous",
+      "status": "PASS",
+      "note": "At Y 24 mm the strap spans heights 3.64 to 7.63 mm and the flask starts at 6.28 mm. The fold remains one closed piece."
+    },
+    {
+      "id": "J007",
+      "pair": "Rear leg / flask",
+      "intent": "Fit the wall without piercing the visible surface",
+      "status": "PASS",
+      "note": "At height 32 mm the leg runs from 31.30 to 34.31 mm off center against a 32.30 mm vessel radius along this line. The exposed skin stays outside the flask."
+    },
+    {
+      "id": "J008",
+      "pair": "Rear end / waist band",
+      "intent": "Tuck the leg under the circumferential band",
+      "status": "PASS",
+      "note": "A vertical probe 34 mm off center finds the band at 52 mm and the strap to 53.5 mm. No exposed blunt end appears in either detail level."
+    },
+    {
+      "id": "J009",
+      "pair": "Left belt turn / front and rear spans",
+      "intent": "Wrap the flask",
+      "status": "PASS",
+      "note": "The belt stays continuous around the narrow tip. Both stitch lines follow the turn without an exposed break."
+    },
+    {
+      "id": "J010",
+      "pair": "Left shoulder / neck",
+      "intent": "Transition into the closure",
+      "status": "PASS",
+      "note": "The shoulder tapers to a 16.1 mm neck radius at 123 mm height. The shell has no open edge there."
+    },
+    {
+      "id": "J011",
+      "pair": "Right belt turn / front and rear spans",
+      "intent": "Wrap the flask",
+      "status": "PASS",
+      "note": "The belt stays continuous around the narrow tip. Both stitch lines follow the turn without an exposed break."
+    },
+    {
+      "id": "J012",
+      "pair": "Right shoulder / neck",
+      "intent": "Transition into the closure",
+      "status": "PASS",
+      "note": "The shoulder tapers to a 16.1 mm neck radius at 123 mm height. The shell has no open edge there."
+    },
+    {
+      "id": "J013",
+      "pair": "Lower waist edge / lower flask",
+      "intent": "Stand proud of the enamel",
+      "status": "PASS",
+      "note": "The cross section grows from a 33.4 mm half depth below the edge to 36 mm at the belt face. The leather edge is beveled."
+    },
+    {
+      "id": "J014",
+      "pair": "Upper waist edge / shoulder",
+      "intent": "Return to the glazed wall",
+      "status": "PASS",
+      "note": "The belt rolls in at height 74 mm and returns to about 33.36 mm half depth at 74.5 mm."
+    },
+    {
+      "id": "J015",
+      "pair": "Neck / cap",
+      "intent": "Seat the closure",
+      "status": "PASS",
+      "note": "The neck steps down to radius 15 mm below a cap flare to 18.1 mm at Z 131 mm. No light gap or protruding neck is visible."
+    },
+    {
+      "id": "J016",
+      "pair": "Cap skirt / crown",
+      "intent": "Finish the grip",
+      "status": "PASS",
+      "note": "The radius contracts from 19 mm to 17 mm through the upper bevel and the crown closes at 152 mm."
+    },
+    {
+      "id": "J017",
+      "pair": "Main collision hull / floor",
+      "intent": "Align collision and appearance",
+      "status": "PASS",
+      "note": "The 28 by 30 mm proxy face at zero height lies inside the leather support, with a measured intersection of 840 square mm."
+    },
+    {
+      "id": "J018",
+      "pair": "Main hull / cap hull",
+      "intent": "Avoid a collision gap at the neck",
+      "status": "PASS",
+      "note": "The two convex solids share a 3 mm height interval. Their overlapping section at height 114 mm measures 922.34 square mm."
+    },
+    {
+      "id": "J019",
+      "pair": "GLB / FBX / reduced FBX",
+      "intent": "Retain the silhouette, contact and material",
+      "status": "PASS",
+      "note": "1960, 1960 and 1480 triangles respectively. The two oriented closed components at each level span 192 by 72 by 152 mm. No intracomponent crossing or inverted shading normal was found."
+    },
+    {
+      "id": "J020",
+      "pair": "Texture UVs / lightmap UVs",
+      "intent": "Preserve clean maps",
+      "status": "PASS",
+      "note": "Both layouts in each visual export are within the unit square and have no collapsed or overlapping triangle area."
+    },
+    {
+      "id": "J021",
+      "pair": "Standalone / embedded maps",
+      "intent": "Preserve the finish",
+      "status": "PASS",
+      "note": "All six 1024 square image files match their GLB channels including the inverted roughness used for smoothness."
+    }
+  ],
+  "evidence_inspected": [
+    "01_hero_blind.png",
+    "02_multiview_sheet.png",
+    "03_clay_wire_sheet.png",
+    "04_closeup_joints.png",
+    "05_cross_section.png",
+    "06_export_reimport_compare.png",
+    "reimport_metrics.json",
+    "metrics.json",
+    "enamel-canteen.glb",
+    "enamel-canteen.fbx",
+    "enamel-canteen_lod1.fbx",
+    "enamel-canteen_collider.fbx",
+    "textures/albedo.png",
+    "textures/normal.png",
+    "textures/ao.png",
+    "textures/roughness.png",
+    "textures/metallic.png",
+    "textures/metallic_smoothness.png",
+    "previews/hero.webp",
+    "previews/closeup.webp",
+    "previews/front.webp",
+    "previews/back.webp",
+    "previews/side.webp",
+    "previews/top.webp"
+  ],
+  "artifact_sha256": {
+    "enamel-canteen.fbx": "b0420f9da22c8326d08d0f4fb6ec3a11f1d37b689617e25e074a7a738c2a349f",
+    "enamel-canteen.glb": "5c83038b9ade4b937012effc675780588fc5ab693f4ec604cd0c0dcbdffefef1",
+    "enamel-canteen_collider.fbx": "085dc13fdd7ae96b09fff35d33f0e50295ec43a6d9ef3897e77e313a0839f32c",
+    "enamel-canteen_lod1.fbx": "b5b1bd60bf6bf4982b3c5d371990ed84b92b8f2d95755a213f1da706855ffc02"
+  }
+}

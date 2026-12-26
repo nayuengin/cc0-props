@@ -1,0 +1,54 @@
+{
+  "id": "dual-monitor-arm",
+  "name_ja": "2画面用モニターアーム",
+  "name_en": "Dual Monitor Arm",
+  "category": "office",
+  "budget_tier": "furniture",
+  "tags": [
+    "オフィス",
+    "モニターアーム",
+    "デュアルモニター",
+    "ディスプレイ",
+    "取付金具",
+    "クランプ",
+    "office",
+    "dual monitor",
+    "display mount",
+    "desk clamp",
+    "bracket"
+  ],
+  "description_ja": "黒い支柱から銀色のアームが左右に伸びる、クランプ式のモニター金具です。両端の取付板には、75mmと100mmの間隔でねじ穴が並びます。",
+  "description_en": "Two silver arms on a black post with a screw clamp for a 27 mm desktop. Both mounting plates have 75 mm and 100 mm hole patterns.",
+  "license": "CC0-1.0",
+  "triangles": 7856,
+  "lod1_triangles": 4296,
+  "collider_triangles": 312,
+  "dimensions_m": [
+    0.89,
+    0.236,
+    0.49
+  ],
+  "texture_resolution": 2048,
+  "has_lod1": true,
+  "has_glass": false,
+  "has_emission": false,
+  "formats": [
+    "fbx",
+    "glb",
+    "collider",
+    "lod1",
+    "unitypackage"
+  ],
+  "pbr_maps": [
+    "albedo",
+    "ao",
+    "metallic",
+    "metallic_smoothness",
+    "normal",
+    "roughness"
+  ],
+  "script_path": "scripts/props/office/dual-monitor-arm.py",
+  "hard_gate_pass": true,
+  "unity_verified": true,
+  "unity_version": "2022.3.22f1"
+}

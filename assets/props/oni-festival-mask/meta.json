@@ -1,0 +1,60 @@
+{
+  "id": "oni-festival-mask",
+  "name_ja": "節分の赤鬼面",
+  "name_en": "Red Oni Festival Mask",
+  "category": "setsubun",
+  "budget_tier": "small",
+  "tags": [
+    "節分",
+    "赤鬼",
+    "鬼面",
+    "お面",
+    "豆まき",
+    "張り子",
+    "角",
+    "牙",
+    "壁飾り",
+    "setsubun",
+    "oni",
+    "mask",
+    "festival",
+    "bean throwing",
+    "papier-mache",
+    "horns",
+    "fangs"
+  ],
+  "description_ja": "黒い巻き毛と吊り上がった眉、黄土色の角が特徴の張り子の赤鬼面です。幅18.2cm。目と左右の紐穴が開いていて、裏側は顔に沿ってくぼんでいます。節分の豆まきや壁飾りに。",
+  "description_en": "A red papier-mache oni mask with black curls, swept brows and a pair of ochre horns. The 18.2 cm wide mask has open eyes, two cord holes and a concave back for a Setsubun festival display.",
+  "license": "CC0-1.0",
+  "triangles": 1996,
+  "lod1_triangles": 1220,
+  "collider_triangles": 60,
+  "dimensions_m": [
+    0.182,
+    0.08335,
+    0.22493
+  ],
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "has_glass": false,
+  "has_emission": false,
+  "formats": [
+    "fbx",
+    "glb",
+    "collider",
+    "lod1",
+    "unitypackage"
+  ],
+  "pbr_maps": [
+    "albedo",
+    "ao",
+    "metallic",
+    "metallic_smoothness",
+    "normal",
+    "roughness"
+  ],
+  "script_path": "scripts/props/setsubun/oni-festival-mask.py",
+  "hard_gate_pass": true,
+  "unity_verified": true,
+  "unity_version": "2022.3.22f1"
+}

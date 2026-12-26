@@ -1,0 +1,215 @@
+{
+  "prop_id": "fukubukuro-lucky-bag",
+  "budget_tier": "small",
+  "budget_range_tris": [
+    150,
+    2000
+  ],
+  "triangles": 1972,
+  "polygons": 1080,
+  "vertices": 984,
+  "invalid_vertices": 0,
+  "degenerate_faces": 0,
+  "zero_length_edges": 0,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "loose_vertices": 0,
+  "missing_material_faces": 0,
+  "uv_layers_min": 2,
+  "bbox_min_m": [
+    -0.135,
+    -0.06,
+    0.0
+  ],
+  "bbox_max_m": [
+    0.135,
+    0.06,
+    0.36478
+  ],
+  "dimensions_m": [
+    0.27,
+    0.12,
+    0.36478
+  ],
+  "center_of_mass_m": [
+    0.0,
+    -0.0,
+    0.11875
+  ],
+  "stability_margin_m": 0.06,
+  "wall_mounted": false,
+  "grounded_ok": true,
+  "centered_ok": true,
+  "stable_ok": true,
+  "within_budget": true,
+  "hard_gate_pass": true,
+  "hard_gate_errors": [],
+  "parts": [
+    {
+      "name": "Plum lucky bag",
+      "triangles": 1972,
+      "vertices": 984,
+      "uv_layers": 2,
+      "smooth_ratio": 0.4444,
+      "materials": [
+        "M_fukubukuro-lucky-bag"
+      ],
+      "bbox_min_m": [
+        -0.135,
+        -0.06,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.135,
+        0.06,
+        0.3648
+      ]
+    }
+  ],
+  "built_at_utc": "2026-12-26T04:39:12.453411+00:00",
+  "blender_version": "4.5.13 LTS",
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "lod1_triangles": 1348,
+  "collider_triangles": 172,
+  "collider_mode": "compound",
+  "has_glass": false,
+  "has_emission": false,
+  "files": {
+    "fbx": {
+      "name": "fukubukuro-lucky-bag.fbx",
+      "bytes": 150604,
+      "sha256": "9926926995fd395a8ba435e0e36065a50e620ed296c3891b56493c5afbdd5cb7"
+    },
+    "glb": {
+      "name": "fukubukuro-lucky-bag.glb",
+      "bytes": 2657360,
+      "sha256": "31d397c02a5ccbb6e4d7b7b5121ff55f13c6ef8273d2f8f7d599876b2a45127f"
+    },
+    "collider": {
+      "name": "fukubukuro-lucky-bag_collider.fbx",
+      "bytes": 41100,
+      "sha256": "85aad468868b6c7ff48943eb997a171a2787988a1a2d74441d1c1869ea8e2271"
+    },
+    "lod1": {
+      "name": "fukubukuro-lucky-bag_lod1.fbx",
+      "bytes": 108988,
+      "sha256": "ec15d1fe6113807c1b732447ec99ade5175572980a99b78101778cfab49ed58a"
+    }
+  },
+  "textures": {
+    "albedo": {
+      "name": "albedo.png",
+      "bytes": 796252
+    },
+    "roughness": {
+      "name": "roughness.png",
+      "bytes": 382993
+    },
+    "metallic": {
+      "name": "metallic.png",
+      "bytes": 43620
+    },
+    "normal": {
+      "name": "normal.png",
+      "bytes": 753003
+    },
+    "ao": {
+      "name": "ao.png",
+      "bytes": 197003
+    },
+    "metallic_smoothness": {
+      "name": "metallic_smoothness.png",
+      "bytes": 619108
+    }
+  },
+  "reimport": {
+    "fbx": {
+      "ok": true,
+      "file": "fukubukuro-lucky-bag.fbx",
+      "file_bytes": 150604,
+      "mesh_objects": 1,
+      "vertices": 984,
+      "triangles": 1972,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_fukubukuro-lucky-bag"
+      ],
+      "bbox_min_m": [
+        -0.135,
+        -0.06,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.135,
+        0.06,
+        0.36478
+      ],
+      "dimensions_m": [
+        0.27,
+        0.12,
+        0.36478
+      ]
+    },
+    "lod1": {
+      "ok": true,
+      "file": "fukubukuro-lucky-bag_lod1.fbx",
+      "file_bytes": 108988,
+      "mesh_objects": 1,
+      "vertices": 672,
+      "triangles": 1348,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_fukubukuro-lucky-bag"
+      ],
+      "bbox_min_m": [
+        -0.135,
+        -0.06,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.135,
+        0.06,
+        0.36478
+      ],
+      "dimensions_m": [
+        0.27,
+        0.12,
+        0.36478
+      ]
+    },
+    "glb": {
+      "ok": true,
+      "file": "fukubukuro-lucky-bag.glb",
+      "file_bytes": 2657360,
+      "mesh_objects": 1,
+      "vertices": 2192,
+      "triangles": 1972,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_fukubukuro-lucky-bag"
+      ],
+      "bbox_min_m": [
+        -0.135,
+        -0.06,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.135,
+        0.06,
+        0.36478
+      ],
+      "dimensions_m": [
+        0.27,
+        0.12,
+        0.36478
+      ]
+    }
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "id": "swivel-task-chair",
+  "name_ja": "肘掛け付き回転椅子",
+  "name_en": "Swivel Task Chair",
+  "category": "office",
+  "budget_tier": "furniture",
+  "tags": [
+    "オフィス",
+    "回転椅子",
+    "事務椅子",
+    "デスクチェア",
+    "肘掛け",
+    "キャスター",
+    "腰当て",
+    "office",
+    "swivel chair",
+    "task chair",
+    "armrest",
+    "lumbar",
+    "caster"
+  ],
+  "description_ja": "くすんだ緑の座面と腰当てを備えた、ハイバックの事務椅子です。左右の肘掛けは背もたれにつながり、五本の脚の先に双輪のキャスターが付いています。",
+  "description_en": "A high-backed desk chair with a sage seat and lumbar pad, curved armrests and a five-spoke base on twin-wheel casters.",
+  "license": "CC0-1.0",
+  "triangles": 7730,
+  "lod1_triangles": 3602,
+  "collider_triangles": 372,
+  "dimensions_m": [
+    0.66,
+    0.6277,
+    1.02
+  ],
+  "texture_resolution": 2048,
+  "has_lod1": true,
+  "has_glass": false,
+  "has_emission": false,
+  "formats": [
+    "fbx",
+    "glb",
+    "collider",
+    "lod1",
+    "unitypackage"
+  ],
+  "pbr_maps": [
+    "albedo",
+    "ao",
+    "metallic",
+    "metallic_smoothness",
+    "normal",
+    "roughness"
+  ],
+  "script_path": "scripts/props/office/swivel-task-chair.py",
+  "hard_gate_pass": true,
+  "unity_verified": true,
+  "unity_version": "2022.3.22f1"
+}

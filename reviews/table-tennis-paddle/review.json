@@ -1,0 +1,137 @@
+{
+  "prop_id": "table-tennis-paddle",
+  "round": 1,
+  "reviewed_at": "2026-12-26T14:14:58+09:00",
+  "blind_identification": "A table tennis paddle laid flat, with a red rubber face, layered wood edge and a light wooden handle with a dark longitudinal stripe.",
+  "evidence_inspected": [
+    "01_hero_blind.png",
+    "02_multiview_sheet.png",
+    "03_clay_wire_sheet.png",
+    "04_closeup_joints.png",
+    "05_cross_section.png",
+    "06_export_reimport_compare.png"
+  ],
+  "parts_checked": [
+    {
+      "id": "C0",
+      "name": "Plywood edge and tang through the handle",
+      "status": "PASS"
+    },
+    {
+      "id": "C1",
+      "name": "Lower grip cheek and bare shoulder",
+      "status": "PASS"
+    },
+    {
+      "id": "C2",
+      "name": "Lower sponge and dark rubber edge",
+      "status": "PASS"
+    },
+    {
+      "id": "C3",
+      "name": "Flat black playing surface",
+      "status": "PASS"
+    },
+    {
+      "id": "C4",
+      "name": "Upper grip cheek and bare shoulder",
+      "status": "PASS"
+    },
+    {
+      "id": "C5",
+      "name": "Upper sponge and red rubber edge",
+      "status": "PASS"
+    },
+    {
+      "id": "C6",
+      "name": "Flat red playing surface",
+      "status": "PASS"
+    }
+  ],
+  "joints_checked": [
+    {
+      "id": "J01",
+      "pair": "C0 / C1",
+      "intent": "Grip to continuous wooden core",
+      "status": "PASS",
+      "note": "23/17 common edges spanning 292.27/291.18 from shoulder around butt. Ten millimetres of section above the core plane at the grip maximum."
+    },
+    {
+      "id": "J02",
+      "pair": "C0 / C2",
+      "intent": "Pad skirt to plywood edge",
+      "status": "PASS",
+      "note": "42/26 common arc edges spanning 395.10/394.75. Continuous around the nose with no open ply end."
+    },
+    {
+      "id": "J03",
+      "pair": "C1 / C2",
+      "intent": "Bare shoulder to rubber at the throat",
+      "status": "PASS",
+      "note": "One shared straight edge of length 96.889 from X=-48.444 to +48.444. Both corners meet the core. No step through the wood."
+    },
+    {
+      "id": "J04",
+      "pair": "C2 / C3",
+      "intent": "Rubber side to striking plane",
+      "status": "PASS",
+      "note": "43/27 common edges surround 488.545/488.200 of flat face perimeter. The 3.65 cover terminates uniformly without crossing the opposite face."
+    },
+    {
+      "id": "J05",
+      "pair": "C0 / C4",
+      "intent": "Grip to continuous wooden core",
+      "status": "PASS",
+      "note": "23/17 common edges spanning 292.27/291.18 from shoulder around butt. Ten millimetres of section above the core plane at the grip maximum."
+    },
+    {
+      "id": "J06",
+      "pair": "C0 / C5",
+      "intent": "Pad skirt to plywood edge",
+      "status": "PASS",
+      "note": "42/26 common arc edges spanning 395.10/394.75. Continuous around the nose with no open ply end."
+    },
+    {
+      "id": "J07",
+      "pair": "C4 / C5",
+      "intent": "Bare shoulder to rubber at the throat",
+      "status": "PASS",
+      "note": "One shared straight edge of length 96.889 from X=-48.444 to +48.444. Both corners meet the core. No step through the wood."
+    },
+    {
+      "id": "J08",
+      "pair": "C5 / C6",
+      "intent": "Rubber side to striking plane",
+      "status": "PASS",
+      "note": "43/27 common edges surround 488.545/488.200 of flat face perimeter. The 3.65 cover terminates uniformly without crossing the opposite face."
+    }
+  ],
+  "findings": [],
+  "summary": "The flared handle and layered oval head remain legible edge-on, from the dark reverse and in the ten-instance distance comparison. The apparent space under the butt follows the measured 2.1173 degree resting angle. No isolated elements, through-cuts, stray texture or broken transitions found in either detail level.",
+  "structural_review": {
+    "fastening": "The seven surface regions C0 to C6 are UV charts in one closed solid. The plywood continues through the throat. The grips and pads end on common welded boundaries, consistent with glued laminations.",
+    "load_path": "Either striking surface transfers force through its 3.65 thick covering into the 6.00 core and along the continuous tang into both 10.00 grip cheeks. Overall head and handle thicknesses normal to the face are 13.30 and 26.00.",
+    "stability": "The two lower grip contacts at (+/-5.088,-45.122) and black face tip (0,126.754) span 874.51 square mm on Z=0. Uniform-solid centres project to (0.00024,20.819) and (0.00065,20.709), with 3.134 and 3.137 clearance inside the support triangle. The raised butt is consistent with these contacts.",
+    "material_grain_direction": "The longitudinal stripe and grain bend over the butt on both faces. The narrow dark ply lines stay parallel along the exposed edge. The red and charcoal sheets have fine, non-directional grain. No bleed was evident under isolated, albedo-only, grayscale and relit enlargement."
+  },
+  "measurements": {
+    "sha256": {
+      "table-tennis-paddle.glb": "2a4e5ed74b8cc601026dca13f07be7da97198e42137173a39295044070ceb46c",
+      "table-tennis-paddle.fbx": "6ea0b5ce66640793e29893671bf33237eae58fd2fbd89c0c0403767e5a37ff66",
+      "table-tennis-paddle_lod1.fbx": "0523d82a8b081c0d654d6ad1cd629c1599c1e7fcee8ab4f85d86e0ff2d68ea44",
+      "table-tennis-paddle_collider.fbx": "826ebf186be2f6d488748295fca938ee833afb4c8305aa95b305f7c7c5cac6ae"
+    },
+    "method": "Six raw views and supplemental magnified projections, sections and bilinear map samples from the exports. Dimensions in mm, Y-up source metres converted by (X,-Z,Y) x 1000. Component indices are zero-based in FBX connectivity order. Triangle indices use polygon order and fan diagonals unless specified. Static mesh and texture assessment only.",
+    "geometry": "GLB and main FBX positions agree, UV and normal deviations at most 2.98e-8 and 5.88e-5. Main and LOD1 extents 151.001 x 256.024 x 28.584 and 151.002 x 256.025 x 28.584. 824/488 vertices and 1644/972 triangles. All 1695/1007 polygon edges paired in opposite directions. Positive volume with no duplicate surface or strict crossing. Min face areas 0.623/1.131 square mm and minimum face to corner normal dot 0.837/0.747.",
+    "uv": "UV0 and UV1 match in each mesh. Seven islands, 18 pixels apart at 1024, range 0.01172 to 0.98828. Coverage 49.106/49.058 percent. No overlap, collapse or inconsistent tangent sign. Mirroring is chart-local. Peak stretch 19.50/9.68 on the grip checked at the curved edge and taper without a stripe break or foreign patch.",
+    "maps": "1024 albedo, normal and packed AO, roughness and metal channels agree with the separate maps. FBX links are relative with matching smoothness packing. Nonmetal red (211,34,43) and charcoal (34,38,43) face samples have roughness 167 and 164 of 255. Side and neck views retain the ply separation.",
+    "collider": "Two closed convex hulls spanning X +/-74.654 over the blade and +/-16.190 at the grip. At Z=12 their centreline joins near Y=-25.394. Hulls cut back at the lateral shoulders, by 6.54 along Y at X=10. The simplified outline retains the two grip contacts and the tip on Z=0 as in LOD1. The full mesh centre projection has 3.134 clearance."
+  },
+  "verdict": "PASS",
+  "severity_counts": {
+    "S0": 0,
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+  }
+}

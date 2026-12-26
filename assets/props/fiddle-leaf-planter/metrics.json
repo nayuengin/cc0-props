@@ -1,0 +1,975 @@
+{
+  "prop_id": "fiddle-leaf-planter",
+  "budget_tier": "medium",
+  "budget_range_tris": [
+    400,
+    5000
+  ],
+  "triangles": 4930,
+  "polygons": 3558,
+  "vertices": 2535,
+  "invalid_vertices": 0,
+  "degenerate_faces": 0,
+  "zero_length_edges": 0,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "loose_vertices": 0,
+  "missing_material_faces": 0,
+  "uv_layers_min": 2,
+  "bbox_min_m": [
+    -0.25954,
+    -0.24794,
+    0.0
+  ],
+  "bbox_max_m": [
+    0.25954,
+    0.24794,
+    1.07569
+  ],
+  "dimensions_m": [
+    0.51907,
+    0.49588,
+    1.07569
+  ],
+  "center_of_mass_m": [
+    -0.0004,
+    -0.00369,
+    0.46337
+  ],
+  "stability_margin_m": 0.10445,
+  "wall_mounted": false,
+  "grounded_ok": true,
+  "centered_ok": true,
+  "stable_ok": true,
+  "within_budget": true,
+  "hard_gate_pass": true,
+  "hard_gate_errors": [],
+  "parts": [
+    {
+      "name": "planter",
+      "triangles": 1148,
+      "vertices": 576,
+      "uv_layers": 2,
+      "smooth_ratio": 0.8553,
+      "materials": [
+        "M_fiddle-leaf-planter"
+      ],
+      "bbox_min_m": [
+        -0.1386,
+        -0.1372,
+        0.165
+      ],
+      "bbox_max_m": [
+        0.1394,
+        0.1408,
+        0.5
+      ]
+    },
+    {
+      "name": "soil",
+      "triangles": 140,
+      "vertices": 72,
+      "uv_layers": 2,
+      "smooth_ratio": 0.78,
+      "materials": [
+        "M_fiddle-leaf-planter"
+      ],
+      "bbox_min_m": [
+        -0.1211,
+        -0.1197,
+        0.178
+      ],
+      "bbox_max_m": [
+        0.1219,
+        0.1233,
+        0.4748
+      ]
+    },
+    {
+      "name": "stand_rail_x",
+      "triangles": 76,
+      "vertices": 40,
+      "uv_layers": 2,
+      "smooth_ratio": 0.0714,
+      "materials": [
+        "M_fiddle-leaf-planter"
+      ],
+      "bbox_min_m": [
+        -0.1521,
+        -0.0072,
+        0.135
+      ],
+      "bbox_max_m": [
+        0.1529,
+        0.0108,
+        0.165
+      ]
+    },
+    {
+      "name": "stand_rail_y",
+      "triangles": 76,
+      "vertices": 40,
+      "uv_layers": 2,
+      "smooth_ratio": 0.0714,
+      "materials": [
+        "M_fiddle-leaf-planter"
+      ],
+      "bbox_min_m": [
+        -0.0086,
+        -0.1507,
+        0.135
+      ],
+      "bbox_max_m": [
+        0.0094,
+        0.1543,
+        0.165
+      ]
+    },
+    {
+      "name": "stand_leg_1",
+      "triangles": 96,
+      "vertices": 48,
+      "uv_layers": 2,
+      "smooth_ratio": 0.5185,
+      "materials": [
+        "M_fiddle-leaf-planter"
+      ],
+      "bbox_min_m": [
+        0.1244,
+        -0.0117,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.1514,
+        0.0153,
+        0.3
+      ]
+    },
+    {
+      "name": "stand_leg_2",
+      "triangles": 96,
+      "vertices": 48,
+      "uv_layers": 2,
+      "smooth_ratio": 0.5185,
+      "materials": [
+        "M_fiddle-leaf-planter"
+      ],
+      "bbox_min_m": [
+        -0.0131,
+        0.1258,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.0139,
+        0.1528,
+        0.3
+      ]
+    },
+    {
+      "name": "stand_leg_3",
+      "triangles": 96,
+      "vertices": 48,
+      "uv_layers": 2,
+      "smooth_ratio": 0.5185,
+      "materials": [
+        "M_fiddle-leaf-planter"
+      ],
+      "bbox_min_m": [
+        -0.1506,
+        -0.0117,
+        0.0
+      ],
+      "bbox_max_m": [
+        -0.1236,
+        0.0153,
+        0.3
+      ]
+    },
+    {
+      "name": "stand_leg_4",
+      "triangles": 96,
+      "vertices": 48,
+      "uv_layers": 2,
+      "smooth_ratio": 0.5185,
+      "materials": [
+        "M_fiddle-leaf-planter"
+      ],
+      "bbox_min_m": [
+        -0.0131,
+        -0.1492,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.0139,
+        -0.1222,
+        0.3
+      ]
+    },
+    {
+      "name": "fig_trunk",
+      "triangles": 230,
+      "vertices": 117,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_fiddle-leaf-planter"
+      ],
+      "bbox_min_m": [
+        -0.026,
+        -0.0161,
+        0.4001
+      ],
+      "bbox_max_m": [
+        0.0273,
+        0.0221,
+        0.9687
+      ]
+    },
+    {
+      "name": "fig_branch_left",
+      "triangles": 122,
+      "vertices": 63,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_fiddle-leaf-planter"
+      ],
+      "bbox_min_m": [
+        -0.1109,
+        -0.0443,
+        0.6006
+      ],
+      "bbox_max_m": [
+        -0.0026,
+        0.012,
+        0.854
+      ]
+    },
+    {
+      "name": "fig_branch_right",
+      "triangles": 122,
+      "vertices": 63,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_fiddle-leaf-planter"
+      ],
+      "bbox_min_m": [
+        0.0016,
+        -0.0107,
+        0.6974
+      ],
+      "bbox_max_m": [
+        0.1038,
+        0.0652,
+        0.914
+      ]
+    },
+    {
+      "name": "fig_leaf_01",
+      "triangles": 142,
+      "vertices": 73,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_fiddle-leaf-planter"
+      ],
+      "bbox_min_m": [
+        -0.0138,
+        -0.2012,
+        0.5844
+      ],
+      "bbox_max_m": [
+        0.1612,
+        -0.0083,
+        0.6511
+      ]
+    },
+    {
+      "name": "fig_petiole_01",
+      "triangles": 46,
+      "vertices": 25,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_fiddle-leaf-planter"
+      ],
+      "bbox_min_m": [
+        -0.0118,
+        -0.0379,
+        0.5977
+      ],
+      "bbox_max_m": [
+        0.0211,
+        0.0066,
+        0.6325
+      ]
+    },
+    {
+      "name": "fig_leaf_02",
+      "triangles": 142,
+      "vertices": 73,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_fiddle-leaf-planter"
+      ],
+      "bbox_min_m": [
+        -0.151,
+        0.0188,
+        0.6728
+      ],
+      "bbox_max_m": [
+        0.0151,
+        0.2313,
+        0.7204
+      ]
+    },
+    {
+      "name": "fig_petiole_02",
+      "triangles": 46,
+      "vertices": 25,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_fiddle-leaf-planter"
+      ],
+      "bbox_min_m": [
+        -0.0227,
+        -0.0021,
+        0.6465
+      ],
+      "bbox_max_m": [
+        0.0012,
+        0.0459,
+        0.6859
+      ]
+    },
+    {
+      "name": "fig_leaf_03",
+      "triangles": 142,
+      "vertices": 73,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_fiddle-leaf-planter"
+      ],
+      "bbox_min_m": [
+        -0.1677,
+        -0.228,
+        0.6381
+      ],
+      "bbox_max_m": [
+        -0.0349,
+        -0.0414,
+        0.7056
+      ]
+    },
+    {
+      "name": "fig_petiole_03",
+      "triangles": 46,
+      "vertices": 25,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_fiddle-leaf-planter"
+      ],
+      "bbox_min_m": [
+        -0.0726,
+        -0.064,
+        0.657
+      ],
+      "bbox_max_m": [
+        -0.0523,
+        -0.0129,
+        0.6865
+      ]
+    },
+    {
+      "name": "fig_leaf_04",
+      "triangles": 142,
+      "vertices": 73,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_fiddle-leaf-planter"
+      ],
+      "bbox_min_m": [
+        -0.2573,
+        -0.043,
+        0.7143
+      ],
+      "bbox_max_m": [
+        -0.0976,
+        0.0698,
+        0.7515
+      ]
+    },
+    {
+      "name": "fig_petiole_04",
+      "triangles": 46,
+      "vertices": 25,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_fiddle-leaf-planter"
+      ],
+      "bbox_min_m": [
+        -0.1161,
+        -0.0286,
+        0.6934
+      ],
+      "bbox_max_m": [
+        -0.0736,
+        -0.0144,
+        0.7239
+      ]
+    },
+    {
+      "name": "fig_leaf_05",
+      "triangles": 142,
+      "vertices": 73,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_fiddle-leaf-planter"
+      ],
+      "bbox_min_m": [
+        0.0669,
+        -0.1323,
+        0.7367
+      ],
+      "bbox_max_m": [
+        0.2549,
+        0.0296,
+        0.7953
+      ]
+    },
+    {
+      "name": "fig_petiole_05",
+      "triangles": 46,
+      "vertices": 25,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_fiddle-leaf-planter"
+      ],
+      "bbox_min_m": [
+        0.0477,
+        -0.0023,
+        0.7442
+      ],
+      "bbox_max_m": [
+        0.0943,
+        0.0263,
+        0.7729
+      ]
+    },
+    {
+      "name": "fig_leaf_06",
+      "triangles": 142,
+      "vertices": 73,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_fiddle-leaf-planter"
+      ],
+      "bbox_min_m": [
+        0.0065,
+        0.0646,
+        0.7984
+      ],
+      "bbox_max_m": [
+        0.1299,
+        0.2479,
+        0.8344
+      ]
+    },
+    {
+      "name": "fig_petiole_06",
+      "triangles": 46,
+      "vertices": 25,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_fiddle-leaf-planter"
+      ],
+      "bbox_min_m": [
+        0.0667,
+        0.0346,
+        0.773
+      ],
+      "bbox_max_m": [
+        0.0744,
+        0.0832,
+        0.8057
+      ]
+    },
+    {
+      "name": "fig_leaf_07",
+      "triangles": 142,
+      "vertices": 73,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_fiddle-leaf-planter"
+      ],
+      "bbox_min_m": [
+        -0.0666,
+        -0.2479,
+        0.7678
+      ],
+      "bbox_max_m": [
+        0.084,
+        -0.0306,
+        0.8238
+      ]
+    },
+    {
+      "name": "fig_petiole_07",
+      "triangles": 46,
+      "vertices": 25,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_fiddle-leaf-planter"
+      ],
+      "bbox_min_m": [
+        0.0089,
+        -0.0531,
+        0.7439
+      ],
+      "bbox_max_m": [
+        0.0165,
+        -0.002,
+        0.7909
+      ]
+    },
+    {
+      "name": "fig_leaf_08",
+      "triangles": 142,
+      "vertices": 73,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_fiddle-leaf-planter"
+      ],
+      "bbox_min_m": [
+        -0.2595,
+        -0.1976,
+        0.7575
+      ],
+      "bbox_max_m": [
+        -0.095,
+        -0.0337,
+        0.8048
+      ]
+    },
+    {
+      "name": "fig_petiole_08",
+      "triangles": 46,
+      "vertices": 25,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_fiddle-leaf-planter"
+      ],
+      "bbox_min_m": [
+        -0.1241,
+        -0.0628,
+        0.7348
+      ],
+      "bbox_max_m": [
+        -0.0894,
+        -0.0306,
+        0.7726
+      ]
+    },
+    {
+      "name": "fig_leaf_09",
+      "triangles": 142,
+      "vertices": 73,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_fiddle-leaf-planter"
+      ],
+      "bbox_min_m": [
+        -0.1667,
+        -0.019,
+        0.8271
+      ],
+      "bbox_max_m": [
+        0.0147,
+        0.1341,
+        0.8942
+      ]
+    },
+    {
+      "name": "fig_petiole_09",
+      "triangles": 46,
+      "vertices": 25,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_fiddle-leaf-planter"
+      ],
+      "bbox_min_m": [
+        -0.0139,
+        -0.0092,
+        0.7931
+      ],
+      "bbox_max_m": [
+        0.0214,
+        0.0147,
+        0.8374
+      ]
+    },
+    {
+      "name": "fig_leaf_10",
+      "triangles": 142,
+      "vertices": 73,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_fiddle-leaf-planter"
+      ],
+      "bbox_min_m": [
+        0.1062,
+        0.0206,
+        0.832
+      ],
+      "bbox_max_m": [
+        0.2595,
+        0.1221,
+        0.8742
+      ]
+    },
+    {
+      "name": "fig_petiole_10",
+      "triangles": 46,
+      "vertices": 25,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_fiddle-leaf-planter"
+      ],
+      "bbox_min_m": [
+        0.0826,
+        0.0461,
+        0.8067
+      ],
+      "bbox_max_m": [
+        0.122,
+        0.0568,
+        0.8396
+      ]
+    },
+    {
+      "name": "fig_leaf_11",
+      "triangles": 142,
+      "vertices": 73,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_fiddle-leaf-planter"
+      ],
+      "bbox_min_m": [
+        0.0092,
+        -0.1702,
+        0.9272
+      ],
+      "bbox_max_m": [
+        0.1747,
+        0.0003,
+        0.9748
+      ]
+    },
+    {
+      "name": "fig_petiole_11",
+      "triangles": 46,
+      "vertices": 25,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_fiddle-leaf-planter"
+      ],
+      "bbox_min_m": [
+        0.0112,
+        -0.0298,
+        0.8936
+      ],
+      "bbox_max_m": [
+        0.0395,
+        0.0014,
+        0.937
+      ]
+    },
+    {
+      "name": "fig_leaf_12",
+      "triangles": 142,
+      "vertices": 73,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_fiddle-leaf-planter"
+      ],
+      "bbox_min_m": [
+        -0.2156,
+        -0.054,
+        0.8656
+      ],
+      "bbox_max_m": [
+        -0.1011,
+        0.0634,
+        0.9735
+      ]
+    },
+    {
+      "name": "fig_petiole_12",
+      "triangles": 46,
+      "vertices": 25,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_fiddle-leaf-planter"
+      ],
+      "bbox_min_m": [
+        -0.1252,
+        -0.0418,
+        0.8318
+      ],
+      "bbox_max_m": [
+        -0.1052,
+        -0.0254,
+        0.878
+      ]
+    },
+    {
+      "name": "fig_leaf_13",
+      "triangles": 142,
+      "vertices": 73,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_fiddle-leaf-planter"
+      ],
+      "bbox_min_m": [
+        0.0824,
+        0.0583,
+        0.9255
+      ],
+      "bbox_max_m": [
+        0.1888,
+        0.1841,
+        1.0296
+      ]
+    },
+    {
+      "name": "fig_petiole_13",
+      "triangles": 46,
+      "vertices": 25,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_fiddle-leaf-planter"
+      ],
+      "bbox_min_m": [
+        0.0979,
+        0.0598,
+        0.8925
+      ],
+      "bbox_max_m": [
+        0.1117,
+        0.0822,
+        0.9378
+      ]
+    },
+    {
+      "name": "fig_leaf_14",
+      "triangles": 142,
+      "vertices": 73,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_fiddle-leaf-planter"
+      ],
+      "bbox_min_m": [
+        -0.0529,
+        0.0086,
+        0.976
+      ],
+      "bbox_max_m": [
+        0.0271,
+        0.0852,
+        1.0757
+      ]
+    },
+    {
+      "name": "fig_petiole_14",
+      "triangles": 46,
+      "vertices": 25,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_fiddle-leaf-planter"
+      ],
+      "bbox_min_m": [
+        -0.0049,
+        0.0031,
+        0.9465
+      ],
+      "bbox_max_m": [
+        0.0049,
+        0.0224,
+        0.9865
+      ]
+    }
+  ],
+  "built_at_utc": "2026-12-26T06:48:16.883269+00:00",
+  "blender_version": "4.5.13 LTS",
+  "texture_resolution": 2048,
+  "has_lod1": true,
+  "lod1_triangles": 3574,
+  "collider_triangles": 206,
+  "collider_mode": "boxes",
+  "has_glass": false,
+  "has_emission": false,
+  "files": {
+    "fbx": {
+      "name": "fiddle-leaf-planter.fbx",
+      "bytes": 476988,
+      "sha256": "fe667991a1037886aeeaf21cc9e8148b9b45b8854fd4351f631cf21b404fcfe4"
+    },
+    "glb": {
+      "name": "fiddle-leaf-planter.glb",
+      "bytes": 11338896,
+      "sha256": "e45caf94fcb035757a987e0738137ca735f6ce558849b432984fbdb60950c335"
+    },
+    "collider": {
+      "name": "fiddle-leaf-planter_collider.fbx",
+      "bytes": 31932,
+      "sha256": "6fae1c23c9c36be74783b72fd07597ea421e372e8c1496a07e38a757cf5425db"
+    },
+    "lod1": {
+      "name": "fiddle-leaf-planter_lod1.fbx",
+      "bytes": 349084,
+      "sha256": "ed8404c7e1582a3d68c6b9916350a5f385b7a7fe36c14ecfebf5ec74b6a9d3d4"
+    }
+  },
+  "textures": {
+    "albedo": {
+      "name": "albedo.png",
+      "bytes": 3249122
+    },
+    "roughness": {
+      "name": "roughness.png",
+      "bytes": 1672992
+    },
+    "metallic": {
+      "name": "metallic.png",
+      "bytes": 4145
+    },
+    "normal": {
+      "name": "normal.png",
+      "bytes": 3386739
+    },
+    "ao": {
+      "name": "ao.png",
+      "bytes": 1194819
+    },
+    "metallic_smoothness": {
+      "name": "metallic_smoothness.png",
+      "bytes": 2357606
+    }
+  },
+  "reimport": {
+    "fbx": {
+      "ok": true,
+      "file": "fiddle-leaf-planter.fbx",
+      "file_bytes": 476988,
+      "mesh_objects": 1,
+      "vertices": 2535,
+      "triangles": 4930,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_fiddle-leaf-planter"
+      ],
+      "bbox_min_m": [
+        -0.25954,
+        -0.24794,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.25954,
+        0.24794,
+        1.07569
+      ],
+      "dimensions_m": [
+        0.51907,
+        0.49588,
+        1.07569
+      ]
+    },
+    "lod1": {
+      "ok": true,
+      "file": "fiddle-leaf-planter_lod1.fbx",
+      "file_bytes": 349084,
+      "mesh_objects": 1,
+      "vertices": 1857,
+      "triangles": 3574,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_fiddle-leaf-planter"
+      ],
+      "bbox_min_m": [
+        -0.25958,
+        -0.2479,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.25958,
+        0.2479,
+        1.07563
+      ],
+      "dimensions_m": [
+        0.51916,
+        0.49581,
+        1.07563
+      ]
+    },
+    "glb": {
+      "ok": true,
+      "file": "fiddle-leaf-planter.glb",
+      "file_bytes": 11338896,
+      "mesh_objects": 1,
+      "vertices": 4694,
+      "triangles": 4930,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_fiddle-leaf-planter"
+      ],
+      "bbox_min_m": [
+        -0.25954,
+        -0.24794,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.25954,
+        0.24794,
+        1.07569
+      ],
+      "dimensions_m": [
+        0.51907,
+        0.49588,
+        1.07569
+      ]
+    }
+  }
+}

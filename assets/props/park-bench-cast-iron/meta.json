@@ -1,0 +1,55 @@
+{
+  "id": "park-bench-cast-iron",
+  "name_ja": "鋳鉄脚パークベンチ",
+  "name_en": "Cast-Iron Park Bench",
+  "category": "furniture",
+  "budget_tier": "furniture",
+  "tags": [
+    "ベンチ",
+    "公園",
+    "鋳鉄",
+    "屋外家具",
+    "木製",
+    "渦巻き装飾",
+    "bench",
+    "park",
+    "cast iron",
+    "outdoor furniture",
+    "cedar",
+    "scrollwork"
+  ],
+  "description_ja": "渦巻き装飾をあしらった鋳鉄の側枠2枚に、シダー材の細板9枚を渡したクラシックな公園ベンチです。座面の5枚と背もたれの4枚は体に沿うゆるやかな曲面に並び、丸頭の角根ボルトで1枚ずつ留めています。幅広の脚座にはアンカーボルト用の貫通穴があります。座面の下では、つなぎ棒が左右の側枠を結び、中央の支柱が細板を下から支えます。",
+  "description_en": "A classic park bench with two scrolled cast-iron end frames and nine cedar slats. Five seat slats and four back slats follow a gentle ergonomic curve, each fixed with domed carriage bolts. The wide foot pads have open anchor-bolt holes, and a tie rod with a central strut braces the frames and slats from below.",
+  "license": "CC0-1.0",
+  "triangles": 7994,
+  "lod1_triangles": 5170,
+  "collider_triangles": 564,
+  "dimensions_m": [
+    1.52,
+    0.62,
+    0.80038
+  ],
+  "texture_resolution": 2048,
+  "has_lod1": true,
+  "has_glass": false,
+  "has_emission": false,
+  "formats": [
+    "fbx",
+    "glb",
+    "collider",
+    "lod1",
+    "unitypackage"
+  ],
+  "pbr_maps": [
+    "albedo",
+    "ao",
+    "metallic",
+    "metallic_smoothness",
+    "normal",
+    "roughness"
+  ],
+  "script_path": "scripts/props/furniture/park-bench-cast-iron.py",
+  "hard_gate_pass": true,
+  "unity_verified": true,
+  "unity_version": "2022.3.22f1"
+}

@@ -1,0 +1,215 @@
+{
+  "prop_id": "swivel-task-chair",
+  "budget_tier": "furniture",
+  "budget_range_tris": [
+    600,
+    8000
+  ],
+  "triangles": 7730,
+  "polygons": 4375,
+  "vertices": 3863,
+  "invalid_vertices": 0,
+  "degenerate_faces": 0,
+  "zero_length_edges": 0,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "loose_vertices": 0,
+  "missing_material_faces": 0,
+  "uv_layers_min": 2,
+  "bbox_min_m": [
+    -0.33,
+    -0.31385,
+    0.0
+  ],
+  "bbox_max_m": [
+    0.33,
+    0.31385,
+    1.02
+  ],
+  "dimensions_m": [
+    0.66,
+    0.6277,
+    1.02
+  ],
+  "center_of_mass_m": [
+    -0.0,
+    0.08299,
+    0.46743
+  ],
+  "stability_margin_m": 0.21795,
+  "wall_mounted": false,
+  "grounded_ok": true,
+  "centered_ok": true,
+  "stable_ok": true,
+  "within_budget": true,
+  "hard_gate_pass": true,
+  "hard_gate_errors": [],
+  "parts": [
+    {
+      "name": "Task chair",
+      "triangles": 7730,
+      "vertices": 3863,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_swivel-task-chair"
+      ],
+      "bbox_min_m": [
+        -0.33,
+        -0.3138,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.33,
+        0.3138,
+        1.02
+      ]
+    }
+  ],
+  "built_at_utc": "2026-12-26T05:20:21.145765+00:00",
+  "blender_version": "4.5.13 LTS",
+  "texture_resolution": 2048,
+  "has_lod1": true,
+  "lod1_triangles": 3602,
+  "collider_triangles": 372,
+  "collider_mode": "boxes",
+  "has_glass": false,
+  "has_emission": false,
+  "files": {
+    "fbx": {
+      "name": "swivel-task-chair.fbx",
+      "bytes": 608844,
+      "sha256": "64d7be733abcd4945a523c240818c97475d45d2a796c9a3f7b357c7ef23a73f9"
+    },
+    "glb": {
+      "name": "swivel-task-chair.glb",
+      "bytes": 8728140,
+      "sha256": "37755189eaf83a9df392eb9fb7e3f24c966d5385e15054b14adf17f6cea25b0a"
+    },
+    "collider": {
+      "name": "swivel-task-chair_collider.fbx",
+      "bytes": 68012,
+      "sha256": "f82b40b56fb6acf81624824e68df8c314368c00946a4ac6b5018e25f97894af9"
+    },
+    "lod1": {
+      "name": "swivel-task-chair_lod1.fbx",
+      "bytes": 309420,
+      "sha256": "53fb0f5ec9330f98f0116746afe473964c52d627a3cf8695757a2cec818c92fb"
+    }
+  },
+  "textures": {
+    "albedo": {
+      "name": "albedo.png",
+      "bytes": 2188242
+    },
+    "roughness": {
+      "name": "roughness.png",
+      "bytes": 1141553
+    },
+    "metallic": {
+      "name": "metallic.png",
+      "bytes": 19665
+    },
+    "normal": {
+      "name": "normal.png",
+      "bytes": 2811667
+    },
+    "ao": {
+      "name": "ao.png",
+      "bytes": 1053316
+    },
+    "metallic_smoothness": {
+      "name": "metallic_smoothness.png",
+      "bytes": 1661054
+    }
+  },
+  "reimport": {
+    "fbx": {
+      "ok": true,
+      "file": "swivel-task-chair.fbx",
+      "file_bytes": 608844,
+      "mesh_objects": 1,
+      "vertices": 3863,
+      "triangles": 7730,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_swivel-task-chair"
+      ],
+      "bbox_min_m": [
+        -0.33,
+        -0.31385,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.33,
+        0.31385,
+        1.02
+      ],
+      "dimensions_m": [
+        0.66,
+        0.6277,
+        1.02
+      ]
+    },
+    "lod1": {
+      "ok": true,
+      "file": "swivel-task-chair_lod1.fbx",
+      "file_bytes": 309420,
+      "mesh_objects": 1,
+      "vertices": 1799,
+      "triangles": 3602,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_swivel-task-chair"
+      ],
+      "bbox_min_m": [
+        -0.33,
+        -0.31385,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.33,
+        0.31385,
+        1.02
+      ],
+      "dimensions_m": [
+        0.66,
+        0.6277,
+        1.02
+      ]
+    },
+    "glb": {
+      "ok": true,
+      "file": "swivel-task-chair.glb",
+      "file_bytes": 8728140,
+      "mesh_objects": 1,
+      "vertices": 6051,
+      "triangles": 7730,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_swivel-task-chair"
+      ],
+      "bbox_min_m": [
+        -0.33,
+        -0.31385,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.33,
+        0.31385,
+        1.02
+      ],
+      "dimensions_m": [
+        0.66,
+        0.6277,
+        1.02
+      ]
+    }
+  }
+}

@@ -1,0 +1,215 @@
+{
+  "prop_id": "bongo-drums",
+  "budget_tier": "small",
+  "budget_range_tris": [
+    150,
+    2000
+  ],
+  "triangles": 1916,
+  "polygons": 1026,
+  "vertices": 980,
+  "invalid_vertices": 0,
+  "degenerate_faces": 0,
+  "zero_length_edges": 0,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "loose_vertices": 0,
+  "missing_material_faces": 0,
+  "uv_layers_min": 2,
+  "bbox_min_m": [
+    -0.169,
+    -0.084,
+    0.0
+  ],
+  "bbox_max_m": [
+    0.169,
+    0.084,
+    0.169
+  ],
+  "dimensions_m": [
+    0.338,
+    0.168,
+    0.169
+  ],
+  "center_of_mass_m": [
+    -0.00885,
+    0.0,
+    0.09629
+  ],
+  "stability_margin_m": 0.05485,
+  "wall_mounted": false,
+  "grounded_ok": true,
+  "centered_ok": true,
+  "stable_ok": true,
+  "within_budget": true,
+  "hard_gate_pass": true,
+  "hard_gate_errors": [],
+  "parts": [
+    {
+      "name": "Paired bongos",
+      "triangles": 1916,
+      "vertices": 980,
+      "uv_layers": 2,
+      "smooth_ratio": 0.6745,
+      "materials": [
+        "M_bongo-drums"
+      ],
+      "bbox_min_m": [
+        -0.169,
+        -0.084,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.169,
+        0.084,
+        0.169
+      ]
+    }
+  ],
+  "built_at_utc": "2026-12-26T05:12:28.462639+00:00",
+  "blender_version": "4.5.13 LTS",
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "lod1_triangles": 1180,
+  "collider_triangles": 148,
+  "collider_mode": "convex",
+  "has_glass": false,
+  "has_emission": false,
+  "files": {
+    "fbx": {
+      "name": "bongo-drums.fbx",
+      "bytes": 147452,
+      "sha256": "5dbeb8613fbe46882235e8ff21ef7536317533c93b39e36c2bbc6813592f8981"
+    },
+    "glb": {
+      "name": "bongo-drums.glb",
+      "bytes": 3112220,
+      "sha256": "be849f1d707001c3ea77d408b8bc098f99e925d247aac17522d5b0a3722ad58e"
+    },
+    "collider": {
+      "name": "bongo-drums_collider.fbx",
+      "bytes": 16876,
+      "sha256": "4b4afef15131b2fefc2f994a00f31b692f89b48ab434f083fc192d551af0332b"
+    },
+    "lod1": {
+      "name": "bongo-drums_lod1.fbx",
+      "bytes": 49644,
+      "sha256": "678a082540a523171d65b57bac56ab2f58dc4ab7b66e06101dff389943e100f1"
+    }
+  },
+  "textures": {
+    "albedo": {
+      "name": "albedo.png",
+      "bytes": 981324
+    },
+    "roughness": {
+      "name": "roughness.png",
+      "bytes": 465397
+    },
+    "metallic": {
+      "name": "metallic.png",
+      "bytes": 12021
+    },
+    "normal": {
+      "name": "normal.png",
+      "bytes": 848625
+    },
+    "ao": {
+      "name": "ao.png",
+      "bytes": 272972
+    },
+    "metallic_smoothness": {
+      "name": "metallic_smoothness.png",
+      "bytes": 682293
+    }
+  },
+  "reimport": {
+    "fbx": {
+      "ok": true,
+      "file": "bongo-drums.fbx",
+      "file_bytes": 147452,
+      "mesh_objects": 1,
+      "vertices": 980,
+      "triangles": 1916,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_bongo-drums"
+      ],
+      "bbox_min_m": [
+        -0.169,
+        -0.084,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.169,
+        0.084,
+        0.169
+      ],
+      "dimensions_m": [
+        0.338,
+        0.168,
+        0.169
+      ]
+    },
+    "lod1": {
+      "ok": true,
+      "file": "bongo-drums_lod1.fbx",
+      "file_bytes": 49644,
+      "mesh_objects": 1,
+      "vertices": 612,
+      "triangles": 1180,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_bongo-drums"
+      ],
+      "bbox_min_m": [
+        -0.169,
+        -0.084,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.169,
+        0.084,
+        0.169
+      ],
+      "dimensions_m": [
+        0.338,
+        0.168,
+        0.169
+      ]
+    },
+    "glb": {
+      "ok": true,
+      "file": "bongo-drums.glb",
+      "file_bytes": 3112220,
+      "mesh_objects": 1,
+      "vertices": 2164,
+      "triangles": 1916,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_bongo-drums"
+      ],
+      "bbox_min_m": [
+        -0.169,
+        -0.084,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.169,
+        0.084,
+        0.169
+      ],
+      "dimensions_m": [
+        0.338,
+        0.168,
+        0.169
+      ]
+    }
+  }
+}

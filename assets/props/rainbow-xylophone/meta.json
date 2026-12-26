@@ -1,0 +1,60 @@
+{
+  "id": "rainbow-xylophone",
+  "name_ja": "虹色の木琴",
+  "name_en": "Rainbow Xylophone",
+  "category": "leisure",
+  "budget_tier": "small",
+  "tags": [
+    "木琴",
+    "打楽器",
+    "楽器",
+    "音楽",
+    "虹色",
+    "木製",
+    "おもちゃ",
+    "子ども部屋",
+    "知育玩具",
+    "toy",
+    "rainbow",
+    "xylophone",
+    "percussion",
+    "instrument",
+    "music",
+    "playroom",
+    "wood"
+  ],
+  "description_ja": "赤から紫まで、長さの違う七枚の音板を並べた幅26.5cmの木琴です。手前が低い木の台に、丸い真鍮のピンで音板を留めました。",
+  "description_en": "Seven painted bars, from a long red key to a short violet one, sit on a sloping wooden frame. Two rounded brass pins hold each bar in place.",
+  "license": "CC0-1.0",
+  "triangles": 1988,
+  "lod1_triangles": 1680,
+  "collider_triangles": 208,
+  "dimensions_m": [
+    0.265,
+    0.19,
+    0.10021
+  ],
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "has_glass": false,
+  "has_emission": false,
+  "formats": [
+    "fbx",
+    "glb",
+    "collider",
+    "lod1",
+    "unitypackage"
+  ],
+  "pbr_maps": [
+    "albedo",
+    "ao",
+    "metallic",
+    "metallic_smoothness",
+    "normal",
+    "roughness"
+  ],
+  "script_path": "scripts/props/leisure/rainbow-xylophone.py",
+  "hard_gate_pass": true,
+  "unity_verified": true,
+  "unity_version": "2022.3.22f1"
+}

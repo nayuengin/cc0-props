@@ -1,0 +1,215 @@
+{
+  "prop_id": "miniature-hina-chest",
+  "budget_tier": "small",
+  "budget_range_tris": [
+    150,
+    2000
+  ],
+  "triangles": 1996,
+  "polygons": 1082,
+  "vertices": 1020,
+  "invalid_vertices": 0,
+  "degenerate_faces": 0,
+  "zero_length_edges": 0,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "loose_vertices": 0,
+  "missing_material_faces": 0,
+  "uv_layers_min": 2,
+  "bbox_min_m": [
+    -0.06,
+    -0.027,
+    0.0
+  ],
+  "bbox_max_m": [
+    0.06,
+    0.027,
+    0.075
+  ],
+  "dimensions_m": [
+    0.12,
+    0.054,
+    0.075
+  ],
+  "center_of_mass_m": [
+    -0.0,
+    -0.00373,
+    0.03876
+  ],
+  "stability_margin_m": 0.01417,
+  "wall_mounted": false,
+  "grounded_ok": true,
+  "centered_ok": true,
+  "stable_ok": true,
+  "within_budget": true,
+  "hard_gate_pass": true,
+  "hard_gate_errors": [],
+  "parts": [
+    {
+      "name": "Ume chest",
+      "triangles": 1996,
+      "vertices": 1020,
+      "uv_layers": 2,
+      "smooth_ratio": 0.6599,
+      "materials": [
+        "M_miniature-hina-chest"
+      ],
+      "bbox_min_m": [
+        -0.06,
+        -0.027,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.06,
+        0.027,
+        0.075
+      ]
+    }
+  ],
+  "built_at_utc": "2026-12-26T06:55:57.436556+00:00",
+  "blender_version": "4.5.13 LTS",
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "lod1_triangles": 1324,
+  "collider_triangles": 84,
+  "collider_mode": "boxes",
+  "has_glass": false,
+  "has_emission": false,
+  "files": {
+    "fbx": {
+      "name": "miniature-hina-chest.fbx",
+      "bytes": 145612,
+      "sha256": "964eeedc7a95e12b448ca60791f33b2249d53dbd65538edd7099d290398fe714"
+    },
+    "glb": {
+      "name": "miniature-hina-chest.glb",
+      "bytes": 1975808,
+      "sha256": "cedc8e6c157a72f8694ba1ede9894006da529727f13ed56c8b32eff47975a7b2"
+    },
+    "collider": {
+      "name": "miniature-hina-chest_collider.fbx",
+      "bytes": 22860,
+      "sha256": "c3014e9d54562e81e891ea1c4bc6b9480ca686a3c621b110787518120a335043"
+    },
+    "lod1": {
+      "name": "miniature-hina-chest_lod1.fbx",
+      "bytes": 104636,
+      "sha256": "14aef6c6075fd76f9a5cfb60cb1eaf13571c168478dac725cc129fbbda47affd"
+    }
+  },
+  "textures": {
+    "albedo": {
+      "name": "albedo.png",
+      "bytes": 710527
+    },
+    "roughness": {
+      "name": "roughness.png",
+      "bytes": 364454
+    },
+    "metallic": {
+      "name": "metallic.png",
+      "bytes": 50326
+    },
+    "normal": {
+      "name": "normal.png",
+      "bytes": 234261
+    },
+    "ao": {
+      "name": "ao.png",
+      "bytes": 160286
+    },
+    "metallic_smoothness": {
+      "name": "metallic_smoothness.png",
+      "bytes": 614433
+    }
+  },
+  "reimport": {
+    "fbx": {
+      "ok": true,
+      "file": "miniature-hina-chest.fbx",
+      "file_bytes": 145612,
+      "mesh_objects": 1,
+      "vertices": 1020,
+      "triangles": 1996,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_miniature-hina-chest"
+      ],
+      "bbox_min_m": [
+        -0.06,
+        -0.027,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.06,
+        0.027,
+        0.075
+      ],
+      "dimensions_m": [
+        0.12,
+        0.054,
+        0.075
+      ]
+    },
+    "lod1": {
+      "ok": true,
+      "file": "miniature-hina-chest_lod1.fbx",
+      "file_bytes": 104636,
+      "mesh_objects": 1,
+      "vertices": 684,
+      "triangles": 1324,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_miniature-hina-chest"
+      ],
+      "bbox_min_m": [
+        -0.06,
+        -0.027,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.06,
+        0.027,
+        0.075
+      ],
+      "dimensions_m": [
+        0.12,
+        0.054,
+        0.075
+      ]
+    },
+    "glb": {
+      "ok": true,
+      "file": "miniature-hina-chest.glb",
+      "file_bytes": 1975808,
+      "mesh_objects": 1,
+      "vertices": 1969,
+      "triangles": 1996,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_miniature-hina-chest"
+      ],
+      "bbox_min_m": [
+        -0.06,
+        -0.027,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.06,
+        0.027,
+        0.075
+      ],
+      "dimensions_m": [
+        0.12,
+        0.054,
+        0.075
+      ]
+    }
+  }
+}

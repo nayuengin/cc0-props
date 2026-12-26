@@ -1,0 +1,144 @@
+{
+  "prop_id": "toso-sake-set",
+  "round": 3,
+  "reviewed_at": "2026-12-26T13:25:26+09:00",
+  "blind_identification": "A red lacquered Japanese pouring pot, likely a sake ewer, with plum and pine sprigs, a narrow curved spout, high gold bail and knobbed lid.",
+  "evidence_inspected": [
+    "01_hero_blind.png",
+    "02_multiview_sheet.png",
+    "03_clay_wire_sheet.png",
+    "04_closeup_joints.png",
+    "05_cross_section.png",
+    "06_export_reimport_compare.png"
+  ],
+  "parts_checked": [
+    {
+      "id": "0a",
+      "name": "Annular foot, floor, belly and open neck",
+      "status": "PASS"
+    },
+    {
+      "id": "0b",
+      "name": "Connected swept tube and gold pouring rim",
+      "status": "PASS"
+    },
+    {
+      "id": "1",
+      "name": "Skirted lid, edge trim and integral knob",
+      "status": "PASS"
+    },
+    {
+      "id": "2",
+      "name": "Chamfered gold bail and both end tangs",
+      "status": "PASS"
+    },
+    {
+      "id": "3",
+      "name": "Spout-side metal boss",
+      "status": "PASS"
+    },
+    {
+      "id": "4",
+      "name": "Rear metal boss",
+      "status": "PASS"
+    },
+    {
+      "id": "C0-C13",
+      "name": "Main and spout hulls, opposed metal supports and segmented arch",
+      "status": "PASS"
+    }
+  ],
+  "joints_checked": [
+    {
+      "id": "J01",
+      "pair": "Foot to ground",
+      "intent": "Continuous planar bearing",
+      "status": "PASS",
+      "note": "Radii 29.65 to 32.58 at Z0, supported on all sides at both levels."
+    },
+    {
+      "id": "J02",
+      "pair": "Foot to body",
+      "intent": "Recessed but sealed vessel floor",
+      "status": "PASS",
+      "note": "Center section spans Z2.45 to 11.10. Transverse belly walls near X27 Z40 are 3.50/3.51 thick."
+    },
+    {
+      "id": "J03",
+      "pair": "Spout to cavity to lip",
+      "intent": "Open passage with separate inner and outer surfaces",
+      "status": "PASS",
+      "note": "Nine segments from (-85,0,81) through (-76.3,0,77.52), (-65,0,76), (-42,0,52) and (-23,0,40) to (27,0,40) clear both meshes. At X-65 the transverse bore is 8.77 with about 1.75 wall per side. Outer and inner lip widths 15.08 and 11.36."
+    },
+    {
+      "id": "J04",
+      "pair": "Neck to lid",
+      "intent": "Support and locate without clipping",
+      "status": "PASS",
+      "note": "At Z77.5 the entire lower ridge of the lid lies on the flat neck annulus. Measured bearing lengths 206.181/205.703. Skirt ends at Z74.63 with 1 mm radial thickness. At 120 angles near Z77.49 minimum sampled clearance 1.070/0.533."
+    },
+    {
+      "id": "J05",
+      "pair": "Lid to knob to grip clearance",
+      "intent": "Integral pull under open arch",
+      "status": "PASS",
+      "note": "Cap underside Z78.8 at center, knob rises to 96, inside crown at 153.4. Clear vertical space 57.4."
+    },
+    {
+      "id": "J06",
+      "pair": "Boss 3 to left neck",
+      "intent": "Socket in shoulder",
+      "status": "PASS",
+      "note": "At Y0.042 Z72.53, neck extends from X-8.173 to -3.949 with tip at -6.5, leaving 2.55 to cavity. Reduced wall at -8.171 to -3.946."
+    },
+    {
+      "id": "J07",
+      "pair": "Boss 4 to right neck",
+      "intent": "Socket in shoulder",
+      "status": "PASS",
+      "note": "Same section, neck X58.949 to 63.173 and tip X61.5. Reduced X58.946 to 63.171. Neither end breaks into the interior."
+    },
+    {
+      "id": "J08",
+      "pair": "Both bail feet to bosses 3 and 4",
+      "intent": "Tangs embedded within opposed cylinders",
+      "status": "PASS",
+      "note": "Bail ends at Z72.1 inside bosses spanning 67.85 to 77.15. End width 8.64 versus boss diameter 9.30. Both arch legs maintain their chamfer and stop short of end faces."
+    },
+    {
+      "id": "J09",
+      "pair": "Compound collider to tabletop and handle",
+      "intent": "Static support with grip clearance",
+      "status": "PASS",
+      "note": "No lower spike or height offset. Halfspace checks join hulls 3,6 through 13,5 above the body, matching the handle opening."
+    }
+  ],
+  "findings": [],
+  "summary": "The single lacquer ewer reads clearly from the high bail and long swept open lip. It stays distinct in grayscale and ten small alternate views. The lid actually bears on the neck, the spout leads to the chamber and both pivots are seated. Exposed gold, white blossoms and fine pine needles remain separated at both levels.",
+  "structural_review": {
+    "fastening": "Spout and foot are part of the hollow body. A separate knobbed cover drops inside the neck on a locating skirt. Each metal boss enters the neck wall and each bail end terminates within a boss. Static joinery checked with lid and handle alternately isolated.",
+    "load_path": "The arch bears on opposed bosses at Z72.5. Their roots are embedded in the neck above the flared shoulder, which continues into the closed floor and annular foot. The lid has independent all-around support.",
+    "stability": "Full and reduced projected centroids (24.914,-0.009) and (24.705,-0.031) lie 29.416 and 28.762 inside the respective support polygons. Actual annular contact at Z0 measures 558.21 and 547.00 mm2, with a recessed center at Z2.45. The collision sole also sits flat.",
+    "material_grain_direction": "Smooth red lacquer with fine subtle normal variation, directional gold pinstripe along the spout, and separate botanical branches following both cheeks. Both bosses and bail sample metallic 232. No wood texture direction implied."
+  },
+  "measurements": {
+    "sha256": {
+      "toso-sake-set.glb": "157a79066901b944660f3fbcf99ca7cd516d7dff699001286050d1d63e0ba824",
+      "toso-sake-set.fbx": "a17c6d34682917de4891854b2a500cb2eaa510291378462e5c0696eb23863a77",
+      "toso-sake-set_lod1.fbx": "c481a2e05de12c198381d93df63ac06d2fb584d16b715124833626cafc62cb16",
+      "toso-sake-set_collider.fbx": "f4b9b5535dd1c392525a932cb2dc904b04c6d0d7e2a8524845eefa2014ab70de"
+    },
+    "method": "Six raw views and supplemental magnified projections, sections and bilinear map samples from the exports. Dimensions in mm, Y-up source metres converted by (X,-Z,Y) x 1000. Component indices are zero-based in FBX connectivity order. Triangle indices use polygon order and fan diagonals unless specified. Static mesh and texture assessment only.",
+    "geometry": "160 x 105 x 157. GLB and FBX positions and triangles coincide. UV and normal differences at most 2.24e-8 and 5.81e-5. Full and LOD1 have 1008/662 vertices and 2000/1308 triangles, five closed positive-volume shells apiece. Minimum corner normal dot 0.6449/0.6197. Three numeric self-hit candidates on full triangles 85/117, 313/357 and 391/390 end at shared vertices 58,177,195 within 0.00001 mm. All other crossings limited to both bosses with neck and bail. No coincident face area.",
+    "uv": "Both UV layers have 16 charts, minimum gap 16.67 at 1024. Coverage 72.64/71.75 percent. No positive-area overlap, zero-area UV or internal winding break. 436/304 mirrored triangles have consistent tangent signs at all 6000/3924 corners. Peak ratios 9.16 around the plain knob base and 14.03 inside the reduced shoulder.",
+    "maps": "1024 albedo, normal, and AO/roughness/metallic match embedded images exactly, metallic/smoothness matches M and 255-R. Both FBXs have relative texture references. Median wrap RGB delta below 0.23, maximum 65 at the recessed sole edge. Peak AO delta about 98 on the bevel below the end of the boss. Checked both pivots in magnified AO shading, underside, open neck, gold rim and paired patterns. The strongest changes follow recessed or turned edges, with no split across the exterior fields.",
+    "collider": "Fourteen closed convex pieces. Octagonal Z0 foot with radius 31.8, area 2860.22 mm2, support margin 26.99 for the full display centroid. Main hull ends at Z96. Convex halfspace tests give overlap with spout and both hinge boxes, shared end planes from each hinge to upright and around all eight arch segments. Z157 overall. Chamber simplified to solid while grip opening is clear."
+  },
+  "verdict": "PASS",
+  "severity_counts": {
+    "S0": 0,
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+  }
+}

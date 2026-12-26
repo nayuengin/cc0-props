@@ -1,0 +1,59 @@
+{
+  "id": "hand-mirror",
+  "name_ja": "白梅の手鏡",
+  "name_en": "White Plum Blossom Hand Mirror",
+  "category": "wellness",
+  "budget_tier": "small",
+  "tags": [
+    "手鏡",
+    "化粧鏡",
+    "鏡台",
+    "身だしなみ",
+    "洗面台",
+    "和風",
+    "白梅",
+    "梅の花",
+    "漆器",
+    "hand mirror",
+    "vanity",
+    "makeup",
+    "Japanese",
+    "lacquer",
+    "plum blossom",
+    "gold"
+  ],
+  "description_ja": "金の縁取りを施した直径13.2cmの手鏡です。濃紺の背に白梅の一枝を描きました。鏡面は銀色の金属素材で、リアルタイム反射機能はありません。",
+  "description_en": "A 13.2 cm round hand mirror with a gilded rim and white plum blossoms on deep navy lacquer. The silver face uses a metallic finish. Real-time mirror reflections are not included.",
+  "license": "CC0-1.0",
+  "triangles": 1840,
+  "lod1_triangles": 904,
+  "collider_triangles": 172,
+  "dimensions_m": [
+    0.132,
+    0.014,
+    0.242
+  ],
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "has_glass": false,
+  "has_emission": false,
+  "formats": [
+    "fbx",
+    "glb",
+    "collider",
+    "lod1",
+    "unitypackage"
+  ],
+  "pbr_maps": [
+    "albedo",
+    "ao",
+    "metallic",
+    "metallic_smoothness",
+    "normal",
+    "roughness"
+  ],
+  "script_path": "scripts/props/wellness/hand-mirror.py",
+  "hard_gate_pass": true,
+  "unity_verified": true,
+  "unity_version": "2022.3.22f1"
+}

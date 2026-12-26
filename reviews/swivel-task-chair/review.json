@@ -1,0 +1,1583 @@
+{
+  "prop_id": "swivel-task-chair",
+  "round": 1,
+  "reviewed_at": "2026-12-26T14:52:30+09:00",
+  "blind_identification": "A high-back swivel office chair on a caster base, with black armrests and light green seat and lumbar pads.",
+  "evidence_inspected": [
+    "01_hero_blind.png",
+    "02_multiview_sheet.png",
+    "03_clay_wire_sheet.png",
+    "04_closeup_joints.png",
+    "05_cross_section.png",
+    "06_export_reimport_compare.png"
+  ],
+  "parts_checked": [
+    {
+      "id": "P0",
+      "name": "Hub underside, 5 / 5 triangles",
+      "status": "PASS"
+    },
+    {
+      "id": "P1",
+      "name": "Front hub facet, 20 / 12 triangles",
+      "status": "PASS"
+    },
+    {
+      "id": "P2",
+      "name": "Front spoke, 158 / 78 triangles",
+      "status": "PASS"
+    },
+    {
+      "id": "P3",
+      "name": "Front tip, 16 / 8 triangles",
+      "status": "PASS"
+    },
+    {
+      "id": "P4",
+      "name": "Front axle housing, 22 / 10 triangles",
+      "status": "PASS"
+    },
+    {
+      "id": "P5",
+      "name": "Front housing end, 8 / 4 triangles",
+      "status": "PASS"
+    },
+    {
+      "id": "P6",
+      "name": "Front stem and socket, 32 / 32 triangles",
+      "status": "PASS"
+    },
+    {
+      "id": "P7",
+      "name": "Front first inner wheel, 36 / 16 triangles",
+      "status": "PASS"
+    },
+    {
+      "id": "P8",
+      "name": "Front first tire, 200 / 80 triangles",
+      "status": "PASS"
+    },
+    {
+      "id": "P9",
+      "name": "Front first rim, 120 / 48 triangles",
+      "status": "PASS"
+    },
+    {
+      "id": "P10",
+      "name": "Front first hub cap, 20 / 8 triangles",
+      "status": "PASS"
+    },
+    {
+      "id": "P11",
+      "name": "Front second inner wheel, 36 / 16 triangles",
+      "status": "PASS"
+    },
+    {
+      "id": "P12",
+      "name": "Front second tire, 200 / 80 triangles",
+      "status": "PASS"
+    },
+    {
+      "id": "P13",
+      "name": "Front second rim, 120 / 48 triangles",
+      "status": "PASS"
+    },
+    {
+      "id": "P14",
+      "name": "Front second hub cap, 20 / 8 triangles",
+      "status": "PASS"
+    },
+    {
+      "id": "P15",
+      "name": "Right front hub facet, 20 / 12 triangles",
+      "status": "PASS"
+    },
+    {
+      "id": "P16",
+      "name": "Right front spoke, 158 / 78 triangles",
+      "status": "PASS"
+    },
+    {
+      "id": "P17",
+      "name": "Right front tip, 16 / 8 triangles",
+      "status": "PASS"
+    },
+    {
+      "id": "P18",
+      "name": "Right front axle housing, 22 / 10 triangles",
+      "status": "PASS"
+    },
+    {
+      "id": "P19",
+      "name": "Right front housing end, 8 / 4 triangles",
+      "status": "PASS"
+    },
+    {
+      "id": "P20",
+      "name": "Right front stem and socket, 32 / 32 triangles",
+      "status": "PASS"
+    },
+    {
+      "id": "P21",
+      "name": "Right front first inner wheel, 36 / 16 triangles",
+      "status": "PASS"
+    },
+    {
+      "id": "P22",
+      "name": "Right front first tire, 200 / 80 triangles",
+      "status": "PASS"
+    },
+    {
+      "id": "P23",
+      "name": "Right front first rim, 120 / 48 triangles",
+      "status": "PASS"
+    },
+    {
+      "id": "P24",
+      "name": "Right front first hub cap, 20 / 8 triangles",
+      "status": "PASS"
+    },
+    {
+      "id": "P25",
+      "name": "Right front second inner wheel, 36 / 16 triangles",
+      "status": "PASS"
+    },
+    {
+      "id": "P26",
+      "name": "Right front second tire, 200 / 80 triangles",
+      "status": "PASS"
+    },
+    {
+      "id": "P27",
+      "name": "Right front second rim, 120 / 48 triangles",
+      "status": "PASS"
+    },
+    {
+      "id": "P28",
+      "name": "Right front second hub cap, 20 / 8 triangles",
+      "status": "PASS"
+    },
+    {
+      "id": "P29",
+      "name": "Right rear hub facet, 20 / 12 triangles",
+      "status": "PASS"
+    },
+    {
+      "id": "P30",
+      "name": "Right rear spoke, 158 / 78 triangles",
+      "status": "PASS"
+    },
+    {
+      "id": "P31",
+      "name": "Right rear tip, 16 / 8 triangles",
+      "status": "PASS"
+    },
+    {
+      "id": "P32",
+      "name": "Right rear axle housing, 22 / 10 triangles",
+      "status": "PASS"
+    },
+    {
+      "id": "P33",
+      "name": "Right rear housing end, 8 / 4 triangles",
+      "status": "PASS"
+    },
+    {
+      "id": "P34",
+      "name": "Right rear stem and socket, 32 / 32 triangles",
+      "status": "PASS"
+    },
+    {
+      "id": "P35",
+      "name": "Right rear first inner wheel, 36 / 16 triangles",
+      "status": "PASS"
+    },
+    {
+      "id": "P36",
+      "name": "Right rear first tire, 200 / 80 triangles",
+      "status": "PASS"
+    },
+    {
+      "id": "P37",
+      "name": "Right rear first rim, 120 / 48 triangles",
+      "status": "PASS"
+    },
+    {
+      "id": "P38",
+      "name": "Right rear first hub cap, 20 / 8 triangles",
+      "status": "PASS"
+    },
+    {
+      "id": "P39",
+      "name": "Right rear second inner wheel, 36 / 16 triangles",
+      "status": "PASS"
+    },
+    {
+      "id": "P40",
+      "name": "Right rear second tire, 200 / 80 triangles",
+      "status": "PASS"
+    },
+    {
+      "id": "P41",
+      "name": "Right rear second rim, 120 / 48 triangles",
+      "status": "PASS"
+    },
+    {
+      "id": "P42",
+      "name": "Right rear second hub cap, 20 / 8 triangles",
+      "status": "PASS"
+    },
+    {
+      "id": "P43",
+      "name": "Left rear hub facet, 20 / 12 triangles",
+      "status": "PASS"
+    },
+    {
+      "id": "P44",
+      "name": "Left rear spoke, 158 / 78 triangles",
+      "status": "PASS"
+    },
+    {
+      "id": "P45",
+      "name": "Left rear tip, 16 / 8 triangles",
+      "status": "PASS"
+    },
+    {
+      "id": "P46",
+      "name": "Left rear axle housing, 22 / 10 triangles",
+      "status": "PASS"
+    },
+    {
+      "id": "P47",
+      "name": "Left rear housing end, 8 / 4 triangles",
+      "status": "PASS"
+    },
+    {
+      "id": "P48",
+      "name": "Left rear stem and socket, 32 / 32 triangles",
+      "status": "PASS"
+    },
+    {
+      "id": "P49",
+      "name": "Left rear first inner wheel, 36 / 16 triangles",
+      "status": "PASS"
+    },
+    {
+      "id": "P50",
+      "name": "Left rear first tire, 200 / 80 triangles",
+      "status": "PASS"
+    },
+    {
+      "id": "P51",
+      "name": "Left rear first rim, 120 / 48 triangles",
+      "status": "PASS"
+    },
+    {
+      "id": "P52",
+      "name": "Left rear first hub cap, 20 / 8 triangles",
+      "status": "PASS"
+    },
+    {
+      "id": "P53",
+      "name": "Left rear second inner wheel, 36 / 16 triangles",
+      "status": "PASS"
+    },
+    {
+      "id": "P54",
+      "name": "Left rear second tire, 200 / 80 triangles",
+      "status": "PASS"
+    },
+    {
+      "id": "P55",
+      "name": "Left rear second rim, 120 / 48 triangles",
+      "status": "PASS"
+    },
+    {
+      "id": "P56",
+      "name": "Left rear second hub cap, 20 / 8 triangles",
+      "status": "PASS"
+    },
+    {
+      "id": "P57",
+      "name": "Left front hub facet, 20 / 12 triangles",
+      "status": "PASS"
+    },
+    {
+      "id": "P58",
+      "name": "Left front spoke, 158 / 78 triangles",
+      "status": "PASS"
+    },
+    {
+      "id": "P59",
+      "name": "Left front tip, 16 / 8 triangles",
+      "status": "PASS"
+    },
+    {
+      "id": "P60",
+      "name": "Left front axle housing, 22 / 10 triangles",
+      "status": "PASS"
+    },
+    {
+      "id": "P61",
+      "name": "Left front housing end, 8 / 4 triangles",
+      "status": "PASS"
+    },
+    {
+      "id": "P62",
+      "name": "Left front stem and socket, 32 / 32 triangles",
+      "status": "PASS"
+    },
+    {
+      "id": "P63",
+      "name": "Left front first inner wheel, 36 / 16 triangles",
+      "status": "PASS"
+    },
+    {
+      "id": "P64",
+      "name": "Left front first tire, 200 / 80 triangles",
+      "status": "PASS"
+    },
+    {
+      "id": "P65",
+      "name": "Left front first rim, 120 / 48 triangles",
+      "status": "PASS"
+    },
+    {
+      "id": "P66",
+      "name": "Left front first hub cap, 20 / 8 triangles",
+      "status": "PASS"
+    },
+    {
+      "id": "P67",
+      "name": "Left front second inner wheel, 36 / 16 triangles",
+      "status": "PASS"
+    },
+    {
+      "id": "P68",
+      "name": "Left front second tire, 200 / 80 triangles",
+      "status": "PASS"
+    },
+    {
+      "id": "P69",
+      "name": "Left front second rim, 120 / 48 triangles",
+      "status": "PASS"
+    },
+    {
+      "id": "P70",
+      "name": "Left front second hub cap, 20 / 8 triangles",
+      "status": "PASS"
+    },
+    {
+      "id": "P71",
+      "name": "Hub top, 29 / 17 triangles",
+      "status": "PASS"
+    },
+    {
+      "id": "P72",
+      "name": "Lift sleeve, 192 / 96 triangles",
+      "status": "PASS"
+    },
+    {
+      "id": "P73",
+      "name": "Piston, 48 / 24 triangles",
+      "status": "PASS"
+    },
+    {
+      "id": "P74",
+      "name": "Pan mount and collar, 288 / 144 triangles",
+      "status": "PASS"
+    },
+    {
+      "id": "P75",
+      "name": "Pan underside, 42 / 22 triangles",
+      "status": "PASS"
+    },
+    {
+      "id": "P76",
+      "name": "Pan edge, 68 / 36 triangles",
+      "status": "PASS"
+    },
+    {
+      "id": "P77",
+      "name": "Pan front top, 26 / 14 triangles",
+      "status": "PASS"
+    },
+    {
+      "id": "P78",
+      "name": "Seat lower roll, 64 / 32 triangles",
+      "status": "PASS"
+    },
+    {
+      "id": "P79",
+      "name": "Seat stitched band, 32 / 16 triangles",
+      "status": "PASS"
+    },
+    {
+      "id": "P80",
+      "name": "Seat upper roll, 64 / 32 triangles",
+      "status": "PASS"
+    },
+    {
+      "id": "P81",
+      "name": "Seat shoulder, 64 / 32 triangles",
+      "status": "PASS"
+    },
+    {
+      "id": "P82",
+      "name": "Seat center, 16 / 8 triangles",
+      "status": "PASS"
+    },
+    {
+      "id": "P83",
+      "name": "Pan rear top, 26 / 14 triangles",
+      "status": "PASS"
+    },
+    {
+      "id": "P84",
+      "name": "Back shell, 342 / 166 triangles",
+      "status": "PASS"
+    },
+    {
+      "id": "P85",
+      "name": "Back crown, 16 / 8 triangles",
+      "status": "PASS"
+    },
+    {
+      "id": "P86",
+      "name": "Lumbar mounting patch, 24 / 16 triangles",
+      "status": "PASS"
+    },
+    {
+      "id": "P87",
+      "name": "Lumbar return, 64 / 32 triangles",
+      "status": "PASS"
+    },
+    {
+      "id": "P88",
+      "name": "Lumbar roll, 96 / 48 triangles",
+      "status": "PASS"
+    },
+    {
+      "id": "P89",
+      "name": "Lumbar face, 16 / 8 triangles",
+      "status": "PASS"
+    },
+    {
+      "id": "P90",
+      "name": "Right pan side, 20 / 12 triangles",
+      "status": "PASS"
+    },
+    {
+      "id": "P91",
+      "name": "Right arm upright, 224 / 112 triangles",
+      "status": "PASS"
+    },
+    {
+      "id": "P92",
+      "name": "Right arm pad, 192 / 96 triangles",
+      "status": "PASS"
+    },
+    {
+      "id": "P93",
+      "name": "Right rear bridge, 128 / 64 triangles",
+      "status": "PASS"
+    },
+    {
+      "id": "P94",
+      "name": "Right back anchor, 20 / 12 triangles",
+      "status": "PASS"
+    },
+    {
+      "id": "P95",
+      "name": "Left pan side, 20 / 12 triangles",
+      "status": "PASS"
+    },
+    {
+      "id": "P96",
+      "name": "Left arm upright, 224 / 112 triangles",
+      "status": "PASS"
+    },
+    {
+      "id": "P97",
+      "name": "Left arm pad, 192 / 96 triangles",
+      "status": "PASS"
+    },
+    {
+      "id": "P98",
+      "name": "Left rear bridge, 128 / 64 triangles",
+      "status": "PASS"
+    },
+    {
+      "id": "P99",
+      "name": "Left back anchor, 20 / 12 triangles",
+      "status": "PASS"
+    }
+  ],
+  "joints_checked": [
+    {
+      "id": "J01",
+      "pair": "P0 to P1",
+      "intent": "Hub underside to Front hub facet",
+      "status": "PASS",
+      "note": "Shared edges 1 / 1, length 62.31 / 62.31 mm. Height 79.00 to 79.00 mm."
+    },
+    {
+      "id": "J02",
+      "pair": "P0 to P15",
+      "intent": "Hub underside to Right front hub facet",
+      "status": "PASS",
+      "note": "Shared edges 1 / 1, length 62.31 / 62.31 mm. Height 79.00 to 79.00 mm."
+    },
+    {
+      "id": "J03",
+      "pair": "P0 to P29",
+      "intent": "Hub underside to Right rear hub facet",
+      "status": "PASS",
+      "note": "Shared edges 1 / 1, length 62.31 / 62.31 mm. Height 79.00 to 79.00 mm."
+    },
+    {
+      "id": "J04",
+      "pair": "P0 to P43",
+      "intent": "Hub underside to Left rear hub facet",
+      "status": "PASS",
+      "note": "Shared edges 1 / 1, length 62.31 / 62.31 mm. Height 79.00 to 79.00 mm."
+    },
+    {
+      "id": "J05",
+      "pair": "P0 to P57",
+      "intent": "Hub underside to Left front hub facet",
+      "status": "PASS",
+      "note": "Shared edges 1 / 1, length 62.31 / 62.31 mm. Height 79.00 to 79.00 mm."
+    },
+    {
+      "id": "J06",
+      "pair": "P1 to P2",
+      "intent": "Front hub facet to Front spoke",
+      "status": "PASS",
+      "note": "Shared edges 16 / 8, length 215.48 / 211.60 mm. Height 89.00 to 149.00 mm."
+    },
+    {
+      "id": "J07",
+      "pair": "P1 to P15",
+      "intent": "Front hub facet to Right front hub facet",
+      "status": "PASS",
+      "note": "Shared edges 1 / 1, length 76.00 / 76.00 mm. Height 79.00 to 155.00 mm."
+    },
+    {
+      "id": "J08",
+      "pair": "P1 to P57",
+      "intent": "Front hub facet to Left front hub facet",
+      "status": "PASS",
+      "note": "Shared edges 1 / 1, length 76.00 / 76.00 mm. Height 79.00 to 155.00 mm."
+    },
+    {
+      "id": "J09",
+      "pair": "P1 to P71",
+      "intent": "Front hub facet to Hub top",
+      "status": "PASS",
+      "note": "Shared edges 1 / 1, length 62.31 / 62.31 mm. Height 155.00 to 155.00 mm."
+    },
+    {
+      "id": "J10",
+      "pair": "P2 to P3",
+      "intent": "Front spoke to Front tip",
+      "status": "PASS",
+      "note": "Shared edges 16 / 8, length 96.85 / 94.63 mm. Height 78.00 to 98.00 mm."
+    },
+    {
+      "id": "J11",
+      "pair": "P2 to P6",
+      "intent": "Front spoke to Front stem and socket",
+      "status": "PASS",
+      "note": "Shared edges 4 / 4, length 108.00 / 108.00 mm. Height 75.00 to 75.00 mm."
+    },
+    {
+      "id": "J12",
+      "pair": "P4 to P5",
+      "intent": "Front axle housing to Front housing end",
+      "status": "PASS",
+      "note": "Shared edges 1 / 1, length 14.00 / 14.00 mm. Height 19.00 to 19.00 mm."
+    },
+    {
+      "id": "J13",
+      "pair": "P4 to P6",
+      "intent": "Front axle housing to Front stem and socket",
+      "status": "PASS",
+      "note": "Shared edges 1 / 1, length 14.00 / 14.00 mm. Height 48.00 to 48.00 mm."
+    },
+    {
+      "id": "J14",
+      "pair": "P4 to P7",
+      "intent": "Front axle housing to Front first inner wheel",
+      "status": "PASS",
+      "note": "Shared edges 11 / 5, length 65.29 / 63.21 mm. Height 14.00 to 48.00 mm."
+    },
+    {
+      "id": "J15",
+      "pair": "P4 to P11",
+      "intent": "Front axle housing to Front second inner wheel",
+      "status": "PASS",
+      "note": "Shared edges 11 / 5, length 65.29 / 63.21 mm. Height 14.00 to 48.00 mm."
+    },
+    {
+      "id": "J16",
+      "pair": "P5 to P6",
+      "intent": "Front housing end to Front stem and socket",
+      "status": "PASS",
+      "note": "Shared edges 1 / 1, length 14.00 / 14.00 mm. Height 48.00 to 48.00 mm."
+    },
+    {
+      "id": "J17",
+      "pair": "P5 to P7",
+      "intent": "Front housing end to Front first inner wheel",
+      "status": "PASS",
+      "note": "Shared edges 4 / 2, length 31.76 / 31.07 mm. Height 19.00 to 48.00 mm."
+    },
+    {
+      "id": "J18",
+      "pair": "P5 to P11",
+      "intent": "Front housing end to Front second inner wheel",
+      "status": "PASS",
+      "note": "Shared edges 4 / 2, length 31.76 / 31.07 mm. Height 19.00 to 48.00 mm."
+    },
+    {
+      "id": "J19",
+      "pair": "P6 to P7",
+      "intent": "Front stem and socket to Front first inner wheel",
+      "status": "PASS",
+      "note": "Shared edges 1 / 1, length 18.00 / 18.00 mm. Height 48.00 to 48.00 mm."
+    },
+    {
+      "id": "J20",
+      "pair": "P6 to P11",
+      "intent": "Front stem and socket to Front second inner wheel",
+      "status": "PASS",
+      "note": "Shared edges 1 / 1, length 18.00 / 18.00 mm. Height 48.00 to 48.00 mm."
+    },
+    {
+      "id": "J21",
+      "pair": "P7 to P8",
+      "intent": "Front first inner wheel to Front first tire",
+      "status": "PASS",
+      "note": "Shared edges 20 / 8, length 139.38 / 145.80 mm. Height 9.00 to 53.00 mm."
+    },
+    {
+      "id": "J22",
+      "pair": "P8 to P9",
+      "intent": "Front first tire to Front first rim",
+      "status": "PASS",
+      "note": "Shared edges 20 / 8, length 152.05 / 159.06 mm. Height 7.00 to 55.00 mm."
+    },
+    {
+      "id": "J23",
+      "pair": "P9 to P10",
+      "intent": "Front first rim to Front first hub cap",
+      "status": "PASS",
+      "note": "Shared edges 20 / 8, length 57.02 / 59.65 mm. Height 22.00 to 40.00 mm."
+    },
+    {
+      "id": "J24",
+      "pair": "P11 to P12",
+      "intent": "Front second inner wheel to Front second tire",
+      "status": "PASS",
+      "note": "Shared edges 20 / 8, length 139.38 / 145.80 mm. Height 9.00 to 53.00 mm."
+    },
+    {
+      "id": "J25",
+      "pair": "P12 to P13",
+      "intent": "Front second tire to Front second rim",
+      "status": "PASS",
+      "note": "Shared edges 20 / 8, length 152.05 / 159.06 mm. Height 7.00 to 55.00 mm."
+    },
+    {
+      "id": "J26",
+      "pair": "P13 to P14",
+      "intent": "Front second rim to Front second hub cap",
+      "status": "PASS",
+      "note": "Shared edges 20 / 8, length 57.02 / 59.65 mm. Height 22.00 to 40.00 mm."
+    },
+    {
+      "id": "J27",
+      "pair": "P15 to P16",
+      "intent": "Right front hub facet to Right front spoke",
+      "status": "PASS",
+      "note": "Shared edges 16 / 8, length 215.48 / 211.60 mm. Height 89.00 to 149.00 mm."
+    },
+    {
+      "id": "J28",
+      "pair": "P15 to P29",
+      "intent": "Right front hub facet to Right rear hub facet",
+      "status": "PASS",
+      "note": "Shared edges 1 / 1, length 76.00 / 76.00 mm. Height 79.00 to 155.00 mm."
+    },
+    {
+      "id": "J29",
+      "pair": "P15 to P71",
+      "intent": "Right front hub facet to Hub top",
+      "status": "PASS",
+      "note": "Shared edges 1 / 1, length 62.31 / 62.31 mm. Height 155.00 to 155.00 mm."
+    },
+    {
+      "id": "J30",
+      "pair": "P16 to P17",
+      "intent": "Right front spoke to Right front tip",
+      "status": "PASS",
+      "note": "Shared edges 16 / 8, length 96.85 / 94.63 mm. Height 78.00 to 98.00 mm."
+    },
+    {
+      "id": "J31",
+      "pair": "P16 to P20",
+      "intent": "Right front spoke to Right front stem and socket",
+      "status": "PASS",
+      "note": "Shared edges 4 / 4, length 108.00 / 108.00 mm. Height 75.00 to 75.00 mm."
+    },
+    {
+      "id": "J32",
+      "pair": "P18 to P19",
+      "intent": "Right front axle housing to Right front housing end",
+      "status": "PASS",
+      "note": "Shared edges 1 / 1, length 14.00 / 14.00 mm. Height 19.00 to 19.00 mm."
+    },
+    {
+      "id": "J33",
+      "pair": "P18 to P20",
+      "intent": "Right front axle housing to Right front stem and socket",
+      "status": "PASS",
+      "note": "Shared edges 1 / 1, length 14.00 / 14.00 mm. Height 48.00 to 48.00 mm."
+    },
+    {
+      "id": "J34",
+      "pair": "P18 to P21",
+      "intent": "Right front axle housing to Right front first inner wheel",
+      "status": "PASS",
+      "note": "Shared edges 11 / 5, length 65.29 / 63.21 mm. Height 14.00 to 48.00 mm."
+    },
+    {
+      "id": "J35",
+      "pair": "P18 to P25",
+      "intent": "Right front axle housing to Right front second inner wheel",
+      "status": "PASS",
+      "note": "Shared edges 11 / 5, length 65.29 / 63.21 mm. Height 14.00 to 48.00 mm."
+    },
+    {
+      "id": "J36",
+      "pair": "P19 to P20",
+      "intent": "Right front housing end to Right front stem and socket",
+      "status": "PASS",
+      "note": "Shared edges 1 / 1, length 14.00 / 14.00 mm. Height 48.00 to 48.00 mm."
+    },
+    {
+      "id": "J37",
+      "pair": "P19 to P21",
+      "intent": "Right front housing end to Right front first inner wheel",
+      "status": "PASS",
+      "note": "Shared edges 4 / 2, length 31.76 / 31.07 mm. Height 19.00 to 48.00 mm."
+    },
+    {
+      "id": "J38",
+      "pair": "P19 to P25",
+      "intent": "Right front housing end to Right front second inner wheel",
+      "status": "PASS",
+      "note": "Shared edges 4 / 2, length 31.76 / 31.07 mm. Height 19.00 to 48.00 mm."
+    },
+    {
+      "id": "J39",
+      "pair": "P20 to P21",
+      "intent": "Right front stem and socket to Right front first inner wheel",
+      "status": "PASS",
+      "note": "Shared edges 1 / 1, length 18.00 / 18.00 mm. Height 48.00 to 48.00 mm."
+    },
+    {
+      "id": "J40",
+      "pair": "P20 to P25",
+      "intent": "Right front stem and socket to Right front second inner wheel",
+      "status": "PASS",
+      "note": "Shared edges 1 / 1, length 18.00 / 18.00 mm. Height 48.00 to 48.00 mm."
+    },
+    {
+      "id": "J41",
+      "pair": "P21 to P22",
+      "intent": "Right front first inner wheel to Right front first tire",
+      "status": "PASS",
+      "note": "Shared edges 20 / 8, length 139.38 / 145.80 mm. Height 9.00 to 53.00 mm."
+    },
+    {
+      "id": "J42",
+      "pair": "P22 to P23",
+      "intent": "Right front first tire to Right front first rim",
+      "status": "PASS",
+      "note": "Shared edges 20 / 8, length 152.05 / 159.06 mm. Height 7.00 to 55.00 mm."
+    },
+    {
+      "id": "J43",
+      "pair": "P23 to P24",
+      "intent": "Right front first rim to Right front first hub cap",
+      "status": "PASS",
+      "note": "Shared edges 20 / 8, length 57.02 / 59.65 mm. Height 22.00 to 40.00 mm."
+    },
+    {
+      "id": "J44",
+      "pair": "P25 to P26",
+      "intent": "Right front second inner wheel to Right front second tire",
+      "status": "PASS",
+      "note": "Shared edges 20 / 8, length 139.38 / 145.80 mm. Height 9.00 to 53.00 mm."
+    },
+    {
+      "id": "J45",
+      "pair": "P26 to P27",
+      "intent": "Right front second tire to Right front second rim",
+      "status": "PASS",
+      "note": "Shared edges 20 / 8, length 152.05 / 159.06 mm. Height 7.00 to 55.00 mm."
+    },
+    {
+      "id": "J46",
+      "pair": "P27 to P28",
+      "intent": "Right front second rim to Right front second hub cap",
+      "status": "PASS",
+      "note": "Shared edges 20 / 8, length 57.02 / 59.65 mm. Height 22.00 to 40.00 mm."
+    },
+    {
+      "id": "J47",
+      "pair": "P29 to P30",
+      "intent": "Right rear hub facet to Right rear spoke",
+      "status": "PASS",
+      "note": "Shared edges 16 / 8, length 215.48 / 211.60 mm. Height 89.00 to 149.00 mm."
+    },
+    {
+      "id": "J48",
+      "pair": "P29 to P43",
+      "intent": "Right rear hub facet to Left rear hub facet",
+      "status": "PASS",
+      "note": "Shared edges 1 / 1, length 76.00 / 76.00 mm. Height 79.00 to 155.00 mm."
+    },
+    {
+      "id": "J49",
+      "pair": "P29 to P71",
+      "intent": "Right rear hub facet to Hub top",
+      "status": "PASS",
+      "note": "Shared edges 1 / 1, length 62.31 / 62.31 mm. Height 155.00 to 155.00 mm."
+    },
+    {
+      "id": "J50",
+      "pair": "P30 to P31",
+      "intent": "Right rear spoke to Right rear tip",
+      "status": "PASS",
+      "note": "Shared edges 16 / 8, length 96.85 / 94.63 mm. Height 78.00 to 98.00 mm."
+    },
+    {
+      "id": "J51",
+      "pair": "P30 to P34",
+      "intent": "Right rear spoke to Right rear stem and socket",
+      "status": "PASS",
+      "note": "Shared edges 4 / 4, length 108.00 / 108.00 mm. Height 75.00 to 75.00 mm."
+    },
+    {
+      "id": "J52",
+      "pair": "P32 to P33",
+      "intent": "Right rear axle housing to Right rear housing end",
+      "status": "PASS",
+      "note": "Shared edges 1 / 1, length 14.00 / 14.00 mm. Height 19.00 to 19.00 mm."
+    },
+    {
+      "id": "J53",
+      "pair": "P32 to P34",
+      "intent": "Right rear axle housing to Right rear stem and socket",
+      "status": "PASS",
+      "note": "Shared edges 1 / 1, length 14.00 / 14.00 mm. Height 48.00 to 48.00 mm."
+    },
+    {
+      "id": "J54",
+      "pair": "P32 to P35",
+      "intent": "Right rear axle housing to Right rear first inner wheel",
+      "status": "PASS",
+      "note": "Shared edges 11 / 5, length 65.29 / 63.21 mm. Height 14.00 to 48.00 mm."
+    },
+    {
+      "id": "J55",
+      "pair": "P32 to P39",
+      "intent": "Right rear axle housing to Right rear second inner wheel",
+      "status": "PASS",
+      "note": "Shared edges 11 / 5, length 65.29 / 63.21 mm. Height 14.00 to 48.00 mm."
+    },
+    {
+      "id": "J56",
+      "pair": "P33 to P34",
+      "intent": "Right rear housing end to Right rear stem and socket",
+      "status": "PASS",
+      "note": "Shared edges 1 / 1, length 14.00 / 14.00 mm. Height 48.00 to 48.00 mm."
+    },
+    {
+      "id": "J57",
+      "pair": "P33 to P35",
+      "intent": "Right rear housing end to Right rear first inner wheel",
+      "status": "PASS",
+      "note": "Shared edges 4 / 2, length 31.76 / 31.07 mm. Height 19.00 to 48.00 mm."
+    },
+    {
+      "id": "J58",
+      "pair": "P33 to P39",
+      "intent": "Right rear housing end to Right rear second inner wheel",
+      "status": "PASS",
+      "note": "Shared edges 4 / 2, length 31.76 / 31.07 mm. Height 19.00 to 48.00 mm."
+    },
+    {
+      "id": "J59",
+      "pair": "P34 to P35",
+      "intent": "Right rear stem and socket to Right rear first inner wheel",
+      "status": "PASS",
+      "note": "Shared edges 1 / 1, length 18.00 / 18.00 mm. Height 48.00 to 48.00 mm."
+    },
+    {
+      "id": "J60",
+      "pair": "P34 to P39",
+      "intent": "Right rear stem and socket to Right rear second inner wheel",
+      "status": "PASS",
+      "note": "Shared edges 1 / 1, length 18.00 / 18.00 mm. Height 48.00 to 48.00 mm."
+    },
+    {
+      "id": "J61",
+      "pair": "P35 to P36",
+      "intent": "Right rear first inner wheel to Right rear first tire",
+      "status": "PASS",
+      "note": "Shared edges 20 / 8, length 139.38 / 145.80 mm. Height 9.00 to 53.00 mm."
+    },
+    {
+      "id": "J62",
+      "pair": "P36 to P37",
+      "intent": "Right rear first tire to Right rear first rim",
+      "status": "PASS",
+      "note": "Shared edges 20 / 8, length 152.05 / 159.06 mm. Height 7.00 to 55.00 mm."
+    },
+    {
+      "id": "J63",
+      "pair": "P37 to P38",
+      "intent": "Right rear first rim to Right rear first hub cap",
+      "status": "PASS",
+      "note": "Shared edges 20 / 8, length 57.02 / 59.65 mm. Height 22.00 to 40.00 mm."
+    },
+    {
+      "id": "J64",
+      "pair": "P39 to P40",
+      "intent": "Right rear second inner wheel to Right rear second tire",
+      "status": "PASS",
+      "note": "Shared edges 20 / 8, length 139.38 / 145.80 mm. Height 9.00 to 53.00 mm."
+    },
+    {
+      "id": "J65",
+      "pair": "P40 to P41",
+      "intent": "Right rear second tire to Right rear second rim",
+      "status": "PASS",
+      "note": "Shared edges 20 / 8, length 152.05 / 159.06 mm. Height 7.00 to 55.00 mm."
+    },
+    {
+      "id": "J66",
+      "pair": "P41 to P42",
+      "intent": "Right rear second rim to Right rear second hub cap",
+      "status": "PASS",
+      "note": "Shared edges 20 / 8, length 57.02 / 59.65 mm. Height 22.00 to 40.00 mm."
+    },
+    {
+      "id": "J67",
+      "pair": "P43 to P44",
+      "intent": "Left rear hub facet to Left rear spoke",
+      "status": "PASS",
+      "note": "Shared edges 16 / 8, length 215.48 / 211.60 mm. Height 89.00 to 149.00 mm."
+    },
+    {
+      "id": "J68",
+      "pair": "P43 to P57",
+      "intent": "Left rear hub facet to Left front hub facet",
+      "status": "PASS",
+      "note": "Shared edges 1 / 1, length 76.00 / 76.00 mm. Height 79.00 to 155.00 mm."
+    },
+    {
+      "id": "J69",
+      "pair": "P43 to P71",
+      "intent": "Left rear hub facet to Hub top",
+      "status": "PASS",
+      "note": "Shared edges 1 / 1, length 62.31 / 62.31 mm. Height 155.00 to 155.00 mm."
+    },
+    {
+      "id": "J70",
+      "pair": "P44 to P45",
+      "intent": "Left rear spoke to Left rear tip",
+      "status": "PASS",
+      "note": "Shared edges 16 / 8, length 96.85 / 94.63 mm. Height 78.00 to 98.00 mm."
+    },
+    {
+      "id": "J71",
+      "pair": "P44 to P48",
+      "intent": "Left rear spoke to Left rear stem and socket",
+      "status": "PASS",
+      "note": "Shared edges 4 / 4, length 108.00 / 108.00 mm. Height 75.00 to 75.00 mm."
+    },
+    {
+      "id": "J72",
+      "pair": "P46 to P47",
+      "intent": "Left rear axle housing to Left rear housing end",
+      "status": "PASS",
+      "note": "Shared edges 1 / 1, length 14.00 / 14.00 mm. Height 19.00 to 19.00 mm."
+    },
+    {
+      "id": "J73",
+      "pair": "P46 to P48",
+      "intent": "Left rear axle housing to Left rear stem and socket",
+      "status": "PASS",
+      "note": "Shared edges 1 / 1, length 14.00 / 14.00 mm. Height 48.00 to 48.00 mm."
+    },
+    {
+      "id": "J74",
+      "pair": "P46 to P49",
+      "intent": "Left rear axle housing to Left rear first inner wheel",
+      "status": "PASS",
+      "note": "Shared edges 11 / 5, length 65.29 / 63.21 mm. Height 14.00 to 48.00 mm."
+    },
+    {
+      "id": "J75",
+      "pair": "P46 to P53",
+      "intent": "Left rear axle housing to Left rear second inner wheel",
+      "status": "PASS",
+      "note": "Shared edges 11 / 5, length 65.29 / 63.21 mm. Height 14.00 to 48.00 mm."
+    },
+    {
+      "id": "J76",
+      "pair": "P47 to P48",
+      "intent": "Left rear housing end to Left rear stem and socket",
+      "status": "PASS",
+      "note": "Shared edges 1 / 1, length 14.00 / 14.00 mm. Height 48.00 to 48.00 mm."
+    },
+    {
+      "id": "J77",
+      "pair": "P47 to P49",
+      "intent": "Left rear housing end to Left rear first inner wheel",
+      "status": "PASS",
+      "note": "Shared edges 4 / 2, length 31.76 / 31.07 mm. Height 19.00 to 48.00 mm."
+    },
+    {
+      "id": "J78",
+      "pair": "P47 to P53",
+      "intent": "Left rear housing end to Left rear second inner wheel",
+      "status": "PASS",
+      "note": "Shared edges 4 / 2, length 31.76 / 31.07 mm. Height 19.00 to 48.00 mm."
+    },
+    {
+      "id": "J79",
+      "pair": "P48 to P49",
+      "intent": "Left rear stem and socket to Left rear first inner wheel",
+      "status": "PASS",
+      "note": "Shared edges 1 / 1, length 18.00 / 18.00 mm. Height 48.00 to 48.00 mm."
+    },
+    {
+      "id": "J80",
+      "pair": "P48 to P53",
+      "intent": "Left rear stem and socket to Left rear second inner wheel",
+      "status": "PASS",
+      "note": "Shared edges 1 / 1, length 18.00 / 18.00 mm. Height 48.00 to 48.00 mm."
+    },
+    {
+      "id": "J81",
+      "pair": "P49 to P50",
+      "intent": "Left rear first inner wheel to Left rear first tire",
+      "status": "PASS",
+      "note": "Shared edges 20 / 8, length 139.38 / 145.80 mm. Height 9.00 to 53.00 mm."
+    },
+    {
+      "id": "J82",
+      "pair": "P50 to P51",
+      "intent": "Left rear first tire to Left rear first rim",
+      "status": "PASS",
+      "note": "Shared edges 20 / 8, length 152.05 / 159.06 mm. Height 7.00 to 55.00 mm."
+    },
+    {
+      "id": "J83",
+      "pair": "P51 to P52",
+      "intent": "Left rear first rim to Left rear first hub cap",
+      "status": "PASS",
+      "note": "Shared edges 20 / 8, length 57.02 / 59.65 mm. Height 22.00 to 40.00 mm."
+    },
+    {
+      "id": "J84",
+      "pair": "P53 to P54",
+      "intent": "Left rear second inner wheel to Left rear second tire",
+      "status": "PASS",
+      "note": "Shared edges 20 / 8, length 139.38 / 145.80 mm. Height 9.00 to 53.00 mm."
+    },
+    {
+      "id": "J85",
+      "pair": "P54 to P55",
+      "intent": "Left rear second tire to Left rear second rim",
+      "status": "PASS",
+      "note": "Shared edges 20 / 8, length 152.05 / 159.06 mm. Height 7.00 to 55.00 mm."
+    },
+    {
+      "id": "J86",
+      "pair": "P55 to P56",
+      "intent": "Left rear second rim to Left rear second hub cap",
+      "status": "PASS",
+      "note": "Shared edges 20 / 8, length 57.02 / 59.65 mm. Height 22.00 to 40.00 mm."
+    },
+    {
+      "id": "J87",
+      "pair": "P57 to P58",
+      "intent": "Left front hub facet to Left front spoke",
+      "status": "PASS",
+      "note": "Shared edges 16 / 8, length 215.48 / 211.60 mm. Height 89.00 to 149.00 mm."
+    },
+    {
+      "id": "J88",
+      "pair": "P57 to P71",
+      "intent": "Left front hub facet to Hub top",
+      "status": "PASS",
+      "note": "Shared edges 1 / 1, length 62.31 / 62.31 mm. Height 155.00 to 155.00 mm."
+    },
+    {
+      "id": "J89",
+      "pair": "P58 to P59",
+      "intent": "Left front spoke to Left front tip",
+      "status": "PASS",
+      "note": "Shared edges 16 / 8, length 96.85 / 94.63 mm. Height 78.00 to 98.00 mm."
+    },
+    {
+      "id": "J90",
+      "pair": "P58 to P62",
+      "intent": "Left front spoke to Left front stem and socket",
+      "status": "PASS",
+      "note": "Shared edges 4 / 4, length 108.00 / 108.00 mm. Height 75.00 to 75.00 mm."
+    },
+    {
+      "id": "J91",
+      "pair": "P60 to P61",
+      "intent": "Left front axle housing to Left front housing end",
+      "status": "PASS",
+      "note": "Shared edges 1 / 1, length 14.00 / 14.00 mm. Height 19.00 to 19.00 mm."
+    },
+    {
+      "id": "J92",
+      "pair": "P60 to P62",
+      "intent": "Left front axle housing to Left front stem and socket",
+      "status": "PASS",
+      "note": "Shared edges 1 / 1, length 14.00 / 14.00 mm. Height 48.00 to 48.00 mm."
+    },
+    {
+      "id": "J93",
+      "pair": "P60 to P63",
+      "intent": "Left front axle housing to Left front first inner wheel",
+      "status": "PASS",
+      "note": "Shared edges 11 / 5, length 65.29 / 63.21 mm. Height 14.00 to 48.00 mm."
+    },
+    {
+      "id": "J94",
+      "pair": "P60 to P67",
+      "intent": "Left front axle housing to Left front second inner wheel",
+      "status": "PASS",
+      "note": "Shared edges 11 / 5, length 65.29 / 63.21 mm. Height 14.00 to 48.00 mm."
+    },
+    {
+      "id": "J95",
+      "pair": "P61 to P62",
+      "intent": "Left front housing end to Left front stem and socket",
+      "status": "PASS",
+      "note": "Shared edges 1 / 1, length 14.00 / 14.00 mm. Height 48.00 to 48.00 mm."
+    },
+    {
+      "id": "J96",
+      "pair": "P61 to P63",
+      "intent": "Left front housing end to Left front first inner wheel",
+      "status": "PASS",
+      "note": "Shared edges 4 / 2, length 31.76 / 31.07 mm. Height 19.00 to 48.00 mm."
+    },
+    {
+      "id": "J97",
+      "pair": "P61 to P67",
+      "intent": "Left front housing end to Left front second inner wheel",
+      "status": "PASS",
+      "note": "Shared edges 4 / 2, length 31.76 / 31.07 mm. Height 19.00 to 48.00 mm."
+    },
+    {
+      "id": "J98",
+      "pair": "P62 to P63",
+      "intent": "Left front stem and socket to Left front first inner wheel",
+      "status": "PASS",
+      "note": "Shared edges 1 / 1, length 18.00 / 18.00 mm. Height 48.00 to 48.00 mm."
+    },
+    {
+      "id": "J99",
+      "pair": "P62 to P67",
+      "intent": "Left front stem and socket to Left front second inner wheel",
+      "status": "PASS",
+      "note": "Shared edges 1 / 1, length 18.00 / 18.00 mm. Height 48.00 to 48.00 mm."
+    },
+    {
+      "id": "J100",
+      "pair": "P63 to P64",
+      "intent": "Left front first inner wheel to Left front first tire",
+      "status": "PASS",
+      "note": "Shared edges 20 / 8, length 139.38 / 145.80 mm. Height 9.00 to 53.00 mm."
+    },
+    {
+      "id": "J101",
+      "pair": "P64 to P65",
+      "intent": "Left front first tire to Left front first rim",
+      "status": "PASS",
+      "note": "Shared edges 20 / 8, length 152.05 / 159.06 mm. Height 7.00 to 55.00 mm."
+    },
+    {
+      "id": "J102",
+      "pair": "P65 to P66",
+      "intent": "Left front first rim to Left front first hub cap",
+      "status": "PASS",
+      "note": "Shared edges 20 / 8, length 57.02 / 59.65 mm. Height 22.00 to 40.00 mm."
+    },
+    {
+      "id": "J103",
+      "pair": "P67 to P68",
+      "intent": "Left front second inner wheel to Left front second tire",
+      "status": "PASS",
+      "note": "Shared edges 20 / 8, length 139.38 / 145.80 mm. Height 9.00 to 53.00 mm."
+    },
+    {
+      "id": "J104",
+      "pair": "P68 to P69",
+      "intent": "Left front second tire to Left front second rim",
+      "status": "PASS",
+      "note": "Shared edges 20 / 8, length 152.05 / 159.06 mm. Height 7.00 to 55.00 mm."
+    },
+    {
+      "id": "J105",
+      "pair": "P69 to P70",
+      "intent": "Left front second rim to Left front second hub cap",
+      "status": "PASS",
+      "note": "Shared edges 20 / 8, length 57.02 / 59.65 mm. Height 22.00 to 40.00 mm."
+    },
+    {
+      "id": "J106",
+      "pair": "P71 to P72",
+      "intent": "Hub top to Lift sleeve",
+      "status": "PASS",
+      "note": "Shared edges 24 / 12, length 244.35 / 242.25 mm. Height 155.00 to 155.00 mm."
+    },
+    {
+      "id": "J107",
+      "pair": "P72 to P73",
+      "intent": "Lift sleeve to Piston",
+      "status": "PASS",
+      "note": "Shared edges 24 / 12, length 150.37 / 149.08 mm. Height 232.00 to 232.00 mm."
+    },
+    {
+      "id": "J108",
+      "pair": "P73 to P74",
+      "intent": "Piston to Pan mount and collar",
+      "status": "PASS",
+      "note": "Shared edges 24 / 12, length 150.37 / 149.08 mm. Height 285.00 to 285.00 mm."
+    },
+    {
+      "id": "J109",
+      "pair": "P74 to P75",
+      "intent": "Pan mount and collar to Pan underside",
+      "status": "PASS",
+      "note": "Shared edges 24 / 12, length 507.49 / 503.14 mm. Height 333.00 to 333.00 mm."
+    },
+    {
+      "id": "J110",
+      "pair": "P75 to P76",
+      "intent": "Pan underside to Pan edge",
+      "status": "PASS",
+      "note": "Shared edges 18 / 10, length 1363.01 / 1334.16 mm. Height 333.00 to 333.00 mm."
+    },
+    {
+      "id": "J111",
+      "pair": "P76 to P77",
+      "intent": "Pan edge to Pan front top",
+      "status": "PASS",
+      "note": "Shared edges 7 / 3, length 535.41 / 515.99 mm. Height 368.00 to 368.00 mm."
+    },
+    {
+      "id": "J112",
+      "pair": "P76 to P83",
+      "intent": "Pan edge to Pan rear top",
+      "status": "PASS",
+      "note": "Shared edges 9 / 5, length 619.41 / 599.99 mm. Height 368.00 to 368.00 mm."
+    },
+    {
+      "id": "J113",
+      "pair": "P76 to P90",
+      "intent": "Pan edge to Right pan side",
+      "status": "PASS",
+      "note": "Shared edges 3 / 3, length 308.00 / 308.00 mm. Height 341.00 to 368.00 mm."
+    },
+    {
+      "id": "J114",
+      "pair": "P76 to P95",
+      "intent": "Pan edge to Left pan side",
+      "status": "PASS",
+      "note": "Shared edges 3 / 3, length 308.00 / 308.00 mm. Height 341.00 to 368.00 mm."
+    },
+    {
+      "id": "J115",
+      "pair": "P77 to P78",
+      "intent": "Pan front top to Seat lower roll",
+      "status": "PASS",
+      "note": "Shared edges 16 / 8, length 1355.01 / 1326.16 mm. Height 368.00 to 368.00 mm."
+    },
+    {
+      "id": "J116",
+      "pair": "P77 to P83",
+      "intent": "Pan front top to Pan rear top",
+      "status": "PASS",
+      "note": "Shared edges 1 / 1, length 458.00 / 458.00 mm. Height 368.00 to 368.00 mm."
+    },
+    {
+      "id": "J117",
+      "pair": "P77 to P90",
+      "intent": "Pan front top to Right pan side",
+      "status": "PASS",
+      "note": "Shared edges 1 / 1, length 254.00 / 254.00 mm. Height 368.00 to 368.00 mm."
+    },
+    {
+      "id": "J118",
+      "pair": "P77 to P95",
+      "intent": "Pan front top to Left pan side",
+      "status": "PASS",
+      "note": "Shared edges 1 / 1, length 254.00 / 254.00 mm. Height 368.00 to 368.00 mm."
+    },
+    {
+      "id": "J119",
+      "pair": "P78 to P79",
+      "intent": "Seat lower roll to Seat stitched band",
+      "status": "PASS",
+      "note": "Shared edges 16 / 8, length 1565.87 / 1524.26 mm. Height 397.00 to 397.00 mm."
+    },
+    {
+      "id": "J120",
+      "pair": "P79 to P80",
+      "intent": "Seat stitched band to Seat upper roll",
+      "status": "PASS",
+      "note": "Shared edges 16 / 8, length 1565.87 / 1524.26 mm. Height 415.00 to 415.00 mm."
+    },
+    {
+      "id": "J121",
+      "pair": "P80 to P81",
+      "intent": "Seat upper roll to Seat shoulder",
+      "status": "PASS",
+      "note": "Shared edges 16 / 8, length 1405.12 / 1370.72 mm. Height 448.00 to 448.00 mm."
+    },
+    {
+      "id": "J122",
+      "pair": "P81 to P82",
+      "intent": "Seat shoulder to Seat center",
+      "status": "PASS",
+      "note": "Shared edges 16 / 8, length 602.25 / 580.62 mm. Height 460.00 to 460.00 mm."
+    },
+    {
+      "id": "J123",
+      "pair": "P83 to P84",
+      "intent": "Pan rear top to Back shell",
+      "status": "PASS",
+      "note": "Shared edges 16 / 8, length 631.81 / 621.82 mm. Height 368.00 to 368.00 mm."
+    },
+    {
+      "id": "J124",
+      "pair": "P84 to P85",
+      "intent": "Back shell to Back crown",
+      "status": "PASS",
+      "note": "Shared edges 16 / 8, length 653.60 / 644.17 mm. Height 1020.00 to 1020.00 mm."
+    },
+    {
+      "id": "J125",
+      "pair": "P84 to P86",
+      "intent": "Back shell to Lumbar mounting patch",
+      "status": "PASS",
+      "note": "Shared edges 8 / 8, length 1316.20 / 1316.20 mm. Height 447.00 to 708.00 mm."
+    },
+    {
+      "id": "J126",
+      "pair": "P84 to P94",
+      "intent": "Back shell to Right back anchor",
+      "status": "PASS",
+      "note": "Shared edges 4 / 4, length 296.20 / 296.20 mm. Height 567.00 to 676.00 mm."
+    },
+    {
+      "id": "J127",
+      "pair": "P84 to P99",
+      "intent": "Back shell to Left back anchor",
+      "status": "PASS",
+      "note": "Shared edges 4 / 4, length 296.20 / 296.20 mm. Height 567.00 to 676.00 mm."
+    },
+    {
+      "id": "J128",
+      "pair": "P86 to P87",
+      "intent": "Lumbar mounting patch to Lumbar return",
+      "status": "PASS",
+      "note": "Shared edges 16 / 8, length 970.69 / 941.50 mm. Height 486.00 to 674.00 mm."
+    },
+    {
+      "id": "J129",
+      "pair": "P87 to P88",
+      "intent": "Lumbar return to Lumbar roll",
+      "status": "PASS",
+      "note": "Shared edges 16 / 8, length 1082.60 / 1049.44 mm. Height 476.00 to 684.00 mm."
+    },
+    {
+      "id": "J130",
+      "pair": "P88 to P89",
+      "intent": "Lumbar roll to Lumbar face",
+      "status": "PASS",
+      "note": "Shared edges 16 / 8, length 643.31 / 624.86 mm. Height 519.00 to 641.00 mm."
+    },
+    {
+      "id": "J131",
+      "pair": "P90 to P91",
+      "intent": "Right pan side to Right arm upright",
+      "status": "PASS",
+      "note": "Shared edges 16 / 8, length 127.48 / 123.60 mm. Height 344.00 to 366.00 mm."
+    },
+    {
+      "id": "J132",
+      "pair": "P91 to P92",
+      "intent": "Right arm upright to Right arm pad",
+      "status": "PASS",
+      "note": "Shared edges 16 / 8, length 158.12 / 152.57 mm. Height 626.00 to 626.00 mm."
+    },
+    {
+      "id": "J133",
+      "pair": "P92 to P93",
+      "intent": "Right arm pad to Right rear bridge",
+      "status": "PASS",
+      "note": "Shared edges 16 / 8, length 139.90 / 134.91 mm. Height 638.00 to 664.00 mm."
+    },
+    {
+      "id": "J134",
+      "pair": "P93 to P94",
+      "intent": "Right rear bridge to Right back anchor",
+      "status": "PASS",
+      "note": "Shared edges 16 / 8, length 91.90 / 86.91 mm. Height 626.00 to 652.00 mm."
+    },
+    {
+      "id": "J135",
+      "pair": "P95 to P96",
+      "intent": "Left pan side to Left arm upright",
+      "status": "PASS",
+      "note": "Shared edges 16 / 8, length 127.48 / 123.60 mm. Height 344.00 to 366.00 mm."
+    },
+    {
+      "id": "J136",
+      "pair": "P96 to P97",
+      "intent": "Left arm upright to Left arm pad",
+      "status": "PASS",
+      "note": "Shared edges 16 / 8, length 158.12 / 152.57 mm. Height 626.00 to 626.00 mm."
+    },
+    {
+      "id": "J137",
+      "pair": "P97 to P98",
+      "intent": "Left arm pad to Left rear bridge",
+      "status": "PASS",
+      "note": "Shared edges 16 / 8, length 139.90 / 134.91 mm. Height 638.00 to 664.00 mm."
+    },
+    {
+      "id": "J138",
+      "pair": "P98 to P99",
+      "intent": "Left rear bridge to Left back anchor",
+      "status": "PASS",
+      "note": "Shared edges 16 / 8, length 91.90 / 86.91 mm. Height 626.00 to 652.00 mm."
+    },
+    {
+      "id": "J139",
+      "pair": "P8 to floor",
+      "intent": "Front first tire",
+      "status": "PASS",
+      "note": "Z 0, footprint 147.298 / 385.219 mm2, covered by box 11."
+    },
+    {
+      "id": "J140",
+      "pair": "P12 to floor",
+      "intent": "Front second tire",
+      "status": "PASS",
+      "note": "Z 0, footprint 147.298 / 385.219 mm2, covered by box 11."
+    },
+    {
+      "id": "J141",
+      "pair": "P22 to floor",
+      "intent": "Right front first tire",
+      "status": "PASS",
+      "note": "Z 0, footprint 147.298 / 385.219 mm2, covered by box 15."
+    },
+    {
+      "id": "J142",
+      "pair": "P26 to floor",
+      "intent": "Right front second tire",
+      "status": "PASS",
+      "note": "Z 0, footprint 147.298 / 385.219 mm2, covered by box 15."
+    },
+    {
+      "id": "J143",
+      "pair": "P36 to floor",
+      "intent": "Right rear first tire",
+      "status": "PASS",
+      "note": "Z 0, footprint 147.297 / 385.219 mm2, covered by box 19."
+    },
+    {
+      "id": "J144",
+      "pair": "P40 to floor",
+      "intent": "Right rear second tire",
+      "status": "PASS",
+      "note": "Z 0, footprint 147.297 / 385.219 mm2, covered by box 19."
+    },
+    {
+      "id": "J145",
+      "pair": "P50 to floor",
+      "intent": "Left rear first tire",
+      "status": "PASS",
+      "note": "Z 0, footprint 147.297 / 385.219 mm2, covered by box 23."
+    },
+    {
+      "id": "J146",
+      "pair": "P54 to floor",
+      "intent": "Left rear second tire",
+      "status": "PASS",
+      "note": "Z 0, footprint 147.297 / 385.219 mm2, covered by box 23."
+    },
+    {
+      "id": "J147",
+      "pair": "P64 to floor",
+      "intent": "Left front first tire",
+      "status": "PASS",
+      "note": "Z 0, footprint 147.298 / 385.219 mm2, covered by box 27."
+    },
+    {
+      "id": "J148",
+      "pair": "P68 to floor",
+      "intent": "Left front second tire",
+      "status": "PASS",
+      "note": "Z 0, footprint 147.298 / 385.219 mm2, covered by box 27."
+    }
+  ],
+  "findings": [],
+  "summary": "High-backed swivel chair with a five-spoke base, paired casters, a continuous dark frame, upholstered seat and lumbar insert. The color break at the piston follows its two collars. The seam around the seat continues around the corners. Reduced geometry makes the wheels and pads visibly more angular up close but retains all supports and the silhouette in the ten reduced-size views, including grayscale.",
+  "structural_review": {
+    "fastening": "One watertight visual mesh per level. Part numbers below identify surface regions in UV chart order. All 138 neighboring pairs share indexed edges at both levels. No strict triangle crossings, coincident faces or reversed contacts. This is a static representation of the swivel, lift and casters. The 272 x 60 back root and the broad 414 x 310 cushion root both join the pan at Z 368. The lumbar patch meets the back around a 342 x 188 opening. Arm ends on both sides have continuous 48 x 22 front and 28 x 26 rear attachment loops.",
+    "load_path": "Seat, lumbar pad and armrests transfer to the back and pan. The 162 diameter mount joins the pan at Z 333. Its 48 diameter piston is exposed from Z 232 to 285 and enters a lower sleeve seated at Z 155. The central hub feeds five spoke roots with 54 x 60 spans, then 28 x 26 sockets at Z 75, narrow stems and paired wheels. Direct rays through the hub at X 0.1, Y 25 stay inside the mesh from Z 79 to 460. Through the front axle center the connected solid runs from Z 14 to 101.",
+    "stability": "All ten treads touch Z 0 on four vertices each. Full / reduced floor hulls 258120.90 / 270750.85 mm2. Uniform solid centroids (0.00254,89.38377,514.50805) / (0.00334,89.90198,514.27617), support margins 203.36 / 209.26 mm. All 40 contact vertices of both levels fit their respective caster proxies. No unsupported wheel, float or floor penetration.",
+    "material_grain_direction": "Fine woven seat and lumbar surfaces, centered stitching around the cushion side band, closely patterned dark back, smooth molded arms and base, lighter piston and wheel centers. Close views from inside and outside both arms show mild stretch under the front bend on dark molded material with no interrupted motif. At the inner rims the round dark tire transition remains near radius 22 mm on both levels, most evident at the corners of the reduced octagon. The inner faces retain the gray hub color out to radius 20.5 mm in the sampled front wheel. No unrelated color on treads or fabric."
+  },
+  "measurements": {
+    "sha256": {
+      "swivel-task-chair.glb": "37755189eaf83a9df392eb9fb7e3f24c966d5385e15054b14adf17f6cea25b0a",
+      "swivel-task-chair.fbx": "64d7be733abcd4945a523c240818c97475d45d2a796c9a3f7b357c7ef23a73f9",
+      "swivel-task-chair_lod1.fbx": "53fb0f5ec9330f98f0116746afe473964c52d627a3cf8695757a2cec818c92fb",
+      "swivel-task-chair_collider.fbx": "f82b40b56fb6acf81624824e68df8c314368c00946a4ac6b5018e25f97894af9"
+    },
+    "method": "Six raw views and supplemental magnified projections, sections and bilinear map samples from the exports. Dimensions in mm, Y-up source metres converted by (X,-Z,Y) x 1000. Component indices are zero-based in FBX connectivity order. Triangle indices use polygon order and fan diagonals unless specified. Static mesh and texture assessment only.",
+    "geometry": "Bounds 660.00003 x 627.69729 x 1019.99998. GLB and main FBX positions and triangle order equal, UV error <=2.99e-8 and corner normal error <=5.99e-5. Main / reduced 3863 / 1799 connected mesh vertices and 7730 / 3602 triangles. Volumes 54838051.79 / 53414894.00 mm3. Minimum face area 2.01587 / 5.27203 mm2. Minimum geometric to corner normal dot above 0.58775 / 0.55825. Each edge paired with opposite direction. Shared UV-region boundary counts below identify surface joins and texture transitions, including edges internal to a single physical part.",
+    "sections": "Both levels at X 0.1 have seat rear Y 145.01 and back front Y 172.03 at Z 398, a clear 27.02 mm recess. At Z 480 a 10.94 mm recess under the lumbar bulge closes into the attachment above. Combined lumbar and back depth 174.753 at Z 580. Back depth 74.118 at Z 920. At X 275 the lower arm depth is 45.131 at Z 500. At Y -44 and Z 420 the clearance between cushion and upright is 24.991 / 26.915 mm per side. Occlusion minima on the rear edge of the seat face the actual recess. The large difference across the front underside seam sits at the cushion to pan boundary.",
+    "uv": "UV0 and UV1 both cover 41.551 / 41.514 percent with 100 separate regions, no overlap, zero flips or degenerate faces. Min separation 12.20 / 12.50 texels at 2048. Peak aspect distortion 26.614 / 25.321 on inner arm triangles 6789 and 7373 / 3125 and 3421. Sampled RGB stays in the dark molded range 37 to 51 on these faces. Tangent handedness consistent on all faces and maximum absolute normal to tangent dot below 0.000110.",
+    "maps": "All three GLB images match the respective 2048 square source channels. Metallic and inverse roughness match the packed smoothness texture. Both FBX reference all four textures by relative path. Cloth face centers are nonmetallic, the exposed piston is 199/255 metallic with roughness near 61 to 70/255. Peak seam differences in RGB 148.51 and metallic 175 fall at the piston collar. AO peaks 192.22 / 235.09 at the seat attachment. Inspected magnified under oblique light with AO and tangent normal, with individual regions hidden to expose the inside of each wheel pair and both arms.",
+    "collider": "31 closed convex boxes, each with 8 vertices and 12 triangles. Five caster boxes 11, 15, 19, 23 and 27 run from Z 0 to 84 on 56 x 56 bases. Joint floor hull of 20 points 292463.27 mm2, visible main centroid clearance 212.69 mm. Proxy maximum Z 1019.99998 and seat top Z 460 agree with the visible model. Separate boxes approximate the curved structure. There is 0.5 mm between shaft and mount boxes, 8 mm from mount box to seat, 15.5 mm between seat and back boxes and 25.5 mm between seat and arm uprights. Largest sampled vertex to box distance is 43.5 mm under the rear pan. On the cushion it is 8.5 mm. These gaps limit precise small-object collision at junctions. The broad support faces, leg contact and resting elevations remain intact."
+  },
+  "verdict": "PASS",
+  "severity_counts": {
+    "S0": 0,
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+  }
+}

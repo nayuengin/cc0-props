@@ -1,0 +1,392 @@
+{
+  "prop_id": "oni-horn-headband",
+  "round": 2,
+  "reviewed_at": "2026-12-26T07:00:49.049373+00:00",
+  "verdict": "PASS",
+  "severity_counts": {
+    "S0": 0,
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+  },
+  "findings": [],
+  "blind_identification": "A black open hairband with two outward-leaning yellow horns, each wrapped in a pair of black stripes. It reads as an oni or tiger-striped costume accessory.",
+  "summary": "The two striped horns share solid roots with the open band. Each side retains a rounded end, a clear opening and two continuous dark stripes in both detail levels. The six evidence views, previews and reload agree with the 158 x 48 x 160.18 mm geometry. The main FBX and GLB have 1856 triangles and the reduced FBX has 1184. Each has a single closed outward surface after welding export seams, no nonadjacent crossings and no zero-area triangles or positive-area overlap on either UV set.",
+  "structural_review": {
+    "fastening": "The horn bases flare around the band with uninterrupted cross sections. The yellow border follows the outside of each shoulder. No detached ornament, embedded back face or separate stripe geometry appears at the join.",
+    "load_path": "The broad shoulders feed a 14.25 mm crown and two curved arms that taper into rounded end caps. The inner arc and sides distribute contact when worn. The horns stay outside the opening.",
+    "stability": "The lowest vertices are at X=+/-54.965 mm and Y=0 in both detail levels. The uniform-density center projects between them with zero fore-aft margin. Upright placement needs support. The collision tips each use a 17.17 mm contact edge centered on the corresponding display contact at Z=0.",
+    "material_grain_direction": "The dark band carries a fine diagonal weave around the arch. The yellow horns have a softer nap and median roughness near 200/255 against 130/255 on the sides. Both are nonmetallic. All six 1024-square maps match the embedded channels and their packing."
+  },
+  "parts_checked": [
+    {
+      "id": "P001",
+      "name": "Central crown and lining",
+      "status": "PASS"
+    },
+    {
+      "id": "P002",
+      "name": "Left arched shoulder",
+      "status": "PASS"
+    },
+    {
+      "id": "P003",
+      "name": "Left curved side",
+      "status": "PASS"
+    },
+    {
+      "id": "P004",
+      "name": "Left rounded temple end",
+      "status": "PASS"
+    },
+    {
+      "id": "P005",
+      "name": "Left flared yellow root",
+      "status": "PASS"
+    },
+    {
+      "id": "P006",
+      "name": "Left horn body",
+      "status": "PASS"
+    },
+    {
+      "id": "P007",
+      "name": "Left lower dark stripe",
+      "status": "PASS"
+    },
+    {
+      "id": "P008",
+      "name": "Left upper dark stripe",
+      "status": "PASS"
+    },
+    {
+      "id": "P009",
+      "name": "Left rounded horn tip",
+      "status": "PASS"
+    },
+    {
+      "id": "P010",
+      "name": "Collision hull 01 for left upper arc",
+      "status": "PASS"
+    },
+    {
+      "id": "P011",
+      "name": "Collision hull 02 for left side arc",
+      "status": "PASS"
+    },
+    {
+      "id": "P012",
+      "name": "Collision hull 03 for left end",
+      "status": "PASS"
+    },
+    {
+      "id": "P013",
+      "name": "Collision hull 04 for left horn",
+      "status": "PASS"
+    },
+    {
+      "id": "P014",
+      "name": "Right arched shoulder",
+      "status": "PASS"
+    },
+    {
+      "id": "P015",
+      "name": "Right curved side",
+      "status": "PASS"
+    },
+    {
+      "id": "P016",
+      "name": "Right rounded temple end",
+      "status": "PASS"
+    },
+    {
+      "id": "P017",
+      "name": "Right flared yellow root",
+      "status": "PASS"
+    },
+    {
+      "id": "P018",
+      "name": "Right horn body",
+      "status": "PASS"
+    },
+    {
+      "id": "P019",
+      "name": "Right lower dark stripe",
+      "status": "PASS"
+    },
+    {
+      "id": "P020",
+      "name": "Right upper dark stripe",
+      "status": "PASS"
+    },
+    {
+      "id": "P021",
+      "name": "Right rounded horn tip",
+      "status": "PASS"
+    },
+    {
+      "id": "P022",
+      "name": "Collision hull 05 for right upper arc",
+      "status": "PASS"
+    },
+    {
+      "id": "P023",
+      "name": "Collision hull 06 for right side arc",
+      "status": "PASS"
+    },
+    {
+      "id": "P024",
+      "name": "Collision hull 07 for right end",
+      "status": "PASS"
+    },
+    {
+      "id": "P025",
+      "name": "Collision hull 08 for right horn",
+      "status": "PASS"
+    }
+  ],
+  "joints_checked": [
+    {
+      "id": "J001",
+      "pair": "Crown / inner surface",
+      "intent": "Preserve the opening",
+      "status": "PASS",
+      "note": "Central rays meet only Z=112.70 and 126.95 mm. The inside remains smooth and closed in both levels."
+    },
+    {
+      "id": "J002",
+      "pair": "Left shoulder / crown",
+      "intent": "Spread the ornament load",
+      "status": "PASS",
+      "note": "The shoulder merges with the crown in a continuous section at Z=116.5 mm. The span at 25 mm from center retains over 14 mm of thickness."
+    },
+    {
+      "id": "J003",
+      "pair": "Left curved side / shoulder",
+      "intent": "Carry the arch",
+      "status": "PASS",
+      "note": "The body remains solid at Z=88.8 mm with more than 410 square mm of section. The side is 10 mm thick at Z=51.9 mm."
+    },
+    {
+      "id": "J004",
+      "pair": "Left end / side",
+      "intent": "Avoid an open or sharp end",
+      "status": "PASS",
+      "note": "The rounded section grows from about 10.47 square mm at Z=0.41 mm to over 92 square mm at Z=2.1 mm."
+    },
+    {
+      "id": "J005",
+      "pair": "Left end / ground",
+      "intent": "Check actual minimum height",
+      "status": "PASS",
+      "note": "One tip vertex lies at X=-54.965 mm and Z=0. The surrounding surface curves upward in both levels."
+    },
+    {
+      "id": "J006",
+      "pair": "Left horn root / shoulder",
+      "intent": "Prevent a floating attachment",
+      "status": "PASS",
+      "note": "A single section through the base normal to the horn axis measures about 1318 square mm in the main mesh and 1275 in reduced detail."
+    },
+    {
+      "id": "J007",
+      "pair": "Left horn / root",
+      "intent": "Carry the taper",
+      "status": "PASS",
+      "note": "The section remains filled through the outward slope and exceeds 940 square mm at Z=127.1 mm."
+    },
+    {
+      "id": "J008",
+      "pair": "Left lower stripe / horn",
+      "intent": "Maintain the wrapped fabric pattern",
+      "status": "PASS",
+      "note": "Along 24 azimuths sampled every 0.25 mm up the horn, the stripe starts and ends once on every path in both meshes. The stripe boundary follows the nap."
+    },
+    {
+      "id": "J009",
+      "pair": "Left upper stripe / horn",
+      "intent": "Maintain the wrapped fabric pattern",
+      "status": "PASS",
+      "note": "Along 24 azimuths sampled every 0.25 mm up the horn, the stripe starts and ends once on every path in both meshes. The stripe boundary follows the nap."
+    },
+    {
+      "id": "J010",
+      "pair": "Left tip / horn",
+      "intent": "Round off the crest",
+      "status": "PASS",
+      "note": "The tip still has 21.64 square mm of section at Z=159.11 mm before closing at Z=160.18 mm."
+    },
+    {
+      "id": "J011",
+      "pair": "Left collision upper arc / side arc",
+      "intent": "Join the proxy curves",
+      "status": "PASS",
+      "note": "The shared oblique face measures 424.28 square mm."
+    },
+    {
+      "id": "J012",
+      "pair": "Left collision side / end",
+      "intent": "Keep the lower arc connected",
+      "status": "PASS",
+      "note": "The contact face spans 250.39 square mm at Z=51.90 mm."
+    },
+    {
+      "id": "J013",
+      "pair": "Left collision horn / upper arc",
+      "intent": "Connect horn volume to the band",
+      "status": "PASS",
+      "note": "Overlapping sections reach about 204 square mm. The simplified horn ends 0.72 mm below the visible crest."
+    },
+    {
+      "id": "J014",
+      "pair": "Left collision horn / side arc",
+      "intent": "Bridge the shoulder",
+      "status": "PASS",
+      "note": "Sampled horizontal sections share up to 151.5 square mm around the base."
+    },
+    {
+      "id": "J015",
+      "pair": "Left collision end / floor",
+      "intent": "Align the contact edge",
+      "status": "PASS",
+      "note": "The edge at X=-54.965 mm and Z=0 runs between Y=-8.586 and +8.586 mm."
+    },
+    {
+      "id": "J016",
+      "pair": "Right shoulder / crown",
+      "intent": "Spread the ornament load",
+      "status": "PASS",
+      "note": "The shoulder merges with the crown in a continuous section at Z=116.5 mm. The span at 25 mm from center retains over 14 mm of thickness."
+    },
+    {
+      "id": "J017",
+      "pair": "Right curved side / shoulder",
+      "intent": "Carry the arch",
+      "status": "PASS",
+      "note": "The body remains solid at Z=88.8 mm with more than 410 square mm of section. The side is 10 mm thick at Z=51.9 mm."
+    },
+    {
+      "id": "J018",
+      "pair": "Right end / side",
+      "intent": "Avoid an open or sharp end",
+      "status": "PASS",
+      "note": "The rounded section grows from about 10.47 square mm at Z=0.41 mm to over 92 square mm at Z=2.1 mm."
+    },
+    {
+      "id": "J019",
+      "pair": "Right end / ground",
+      "intent": "Check actual minimum height",
+      "status": "PASS",
+      "note": "One tip vertex lies at X=54.965 mm and Z=0. The surrounding surface curves upward in both levels."
+    },
+    {
+      "id": "J020",
+      "pair": "Right horn root / shoulder",
+      "intent": "Prevent a floating attachment",
+      "status": "PASS",
+      "note": "A single section through the base normal to the horn axis measures about 1318 square mm in the main mesh and 1275 in reduced detail."
+    },
+    {
+      "id": "J021",
+      "pair": "Right horn / root",
+      "intent": "Carry the taper",
+      "status": "PASS",
+      "note": "The section remains filled through the outward slope and exceeds 940 square mm at Z=127.1 mm."
+    },
+    {
+      "id": "J022",
+      "pair": "Right lower stripe / horn",
+      "intent": "Maintain the wrapped fabric pattern",
+      "status": "PASS",
+      "note": "Along 24 azimuths sampled every 0.25 mm up the horn, the stripe starts and ends once on every path in both meshes. The stripe boundary follows the nap."
+    },
+    {
+      "id": "J023",
+      "pair": "Right upper stripe / horn",
+      "intent": "Maintain the wrapped fabric pattern",
+      "status": "PASS",
+      "note": "Along 24 azimuths sampled every 0.25 mm up the horn, the stripe starts and ends once on every path in both meshes. The stripe boundary follows the nap."
+    },
+    {
+      "id": "J024",
+      "pair": "Right tip / horn",
+      "intent": "Round off the crest",
+      "status": "PASS",
+      "note": "The tip still has 21.64 square mm of section at Z=159.11 mm before closing at Z=160.18 mm."
+    },
+    {
+      "id": "J025",
+      "pair": "Right collision upper arc / side arc",
+      "intent": "Join the proxy curves",
+      "status": "PASS",
+      "note": "The shared oblique face measures 424.28 square mm."
+    },
+    {
+      "id": "J026",
+      "pair": "Right collision side / end",
+      "intent": "Keep the lower arc connected",
+      "status": "PASS",
+      "note": "The contact face spans 250.39 square mm at Z=51.90 mm."
+    },
+    {
+      "id": "J027",
+      "pair": "Right collision horn / upper arc",
+      "intent": "Connect horn volume to the band",
+      "status": "PASS",
+      "note": "Overlapping sections reach about 204 square mm. The simplified horn ends 0.72 mm below the visible crest."
+    },
+    {
+      "id": "J028",
+      "pair": "Right collision horn / side arc",
+      "intent": "Bridge the shoulder",
+      "status": "PASS",
+      "note": "Sampled horizontal sections share up to 151.5 square mm around the base."
+    },
+    {
+      "id": "J029",
+      "pair": "Right collision end / floor",
+      "intent": "Align the contact edge",
+      "status": "PASS",
+      "note": "The edge at X=54.965 mm and Z=0 runs between Y=-8.586 and +8.586 mm."
+    },
+    {
+      "id": "J030",
+      "pair": "Left / right collision halves",
+      "intent": "Preserve a single open arch",
+      "status": "PASS",
+      "note": "The two crown faces meet over 554.04 square mm. The gap matches the display mesh at 100.19 mm near the tips and 138 mm at mid-height. Flat proxy facets narrow it by about 5.2 mm per side at Z=85.2 mm without closing the arch."
+    }
+  ],
+  "evidence_inspected": [
+    "01_hero_blind.png",
+    "02_multiview_sheet.png",
+    "03_clay_wire_sheet.png",
+    "04_closeup_joints.png",
+    "05_cross_section.png",
+    "06_export_reimport_compare.png",
+    "reimport_metrics.json",
+    "metrics.json",
+    "oni-horn-headband.glb",
+    "oni-horn-headband.fbx",
+    "oni-horn-headband_lod1.fbx",
+    "oni-horn-headband_collider.fbx",
+    "textures/albedo.png",
+    "textures/normal.png",
+    "textures/ao.png",
+    "textures/roughness.png",
+    "textures/metallic.png",
+    "textures/metallic_smoothness.png",
+    "previews/hero.webp",
+    "previews/closeup.webp",
+    "previews/front.webp",
+    "previews/back.webp",
+    "previews/side.webp",
+    "previews/top.webp"
+  ],
+  "artifact_sha256": {
+    "oni-horn-headband.fbx": "53b3cee79fb28735b1d92d1a1ae0ab8d9e0bd7c42e6b89dd09cacaab699454cc",
+    "oni-horn-headband.glb": "1de1a45797349d110ddca074f09f59ccd4b13f9a9068d8c00f1d3dce278041ee",
+    "oni-horn-headband_collider.fbx": "7e34de24efb46e532cecd9520ef737ff5abb29133565b63c7c8aabeb08b9de7a",
+    "oni-horn-headband_lod1.fbx": "ec29c8da7587d64e3124ce076f11e5972f4e369641d956ff066b74524c48aeac"
+  }
+}

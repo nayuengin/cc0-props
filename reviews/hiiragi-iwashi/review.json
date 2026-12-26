@@ -1,0 +1,441 @@
+{
+  "prop_id": "hiiragi-iwashi",
+  "round": 4,
+  "blind_identification": "A Setsubun decoration with a fish head on a holly sprig. Six toothed leaves surround the head, and straw holds three stems together near their cut ends.",
+  "evidence_inspected": [
+    "01_hero_blind.png",
+    "02_multiview_sheet.png",
+    "03_clay_wire_sheet.png",
+    "04_closeup_joints.png",
+    "05_cross_section.png",
+    "06_export_reimport_compare.png"
+  ],
+  "summary": "The sardine head, six spiny holly leaves and bound cut stems form a recognizable Setsubun ornament. Both levels of detail keep the twig ends inside the leaves, the eyes on opposite cheeks and the dark tips on the open jaws. The cut stems need a slot or other external support for upright display.",
+  "structural_review": {
+    "fastening": "A central stick enters the underside of the fish. Four branches grow from this shaft. A closed straw wrap and a front knot hold the two lower sprigs against it. Each twig tapers into a thickened leaf base. The six loose straw ends start inside the knot and wrap.",
+    "load_path": "The fish bears on the central shaft. The four upper and middle branches transfer their loads directly to the shaft. The two lower sprigs bear against the shaft under the wrap. The cut bundle transfers the load to the host fixture.",
+    "stability": "The center stick has a 70.71 square mm octagonal footprint at Y = 0. The two flanking cuts clear that plane by 2.64 mm and remain bound to the shaft. An equal-density estimate from the closed parts, including small joint overlaps, places the projected center of mass about 7.97 mm beyond the footprint in the full FBX, 7.98 mm in the GLB and 7.75 mm in LOD1. Upright use requires insertion or fastening to a support. No freestanding base is present.",
+    "material_grain_direction": "The central ribs follow each pointed blade from its root to its tip, with finer lateral veins on both faces. Stem grain follows the cut sticks. Straw fibers follow the wrap and the individual ends. The fish has mottled skin, a darker back, pale cheeks and a darker mouth interior."
+  },
+  "parts_checked": [
+    {
+      "id": "P01",
+      "name": "Lower left leaf",
+      "status": "A closed serrated blade with a visible return edge. The twig ends 2.203 mm from the midpoint of the blade's basal edge. Both surfaces cover the twig end in all three exports."
+    },
+    {
+      "id": "P02",
+      "name": "Lower right leaf",
+      "status": "A closed serrated blade with a visible return edge. The twig ends 2.203 mm from the midpoint of the blade's basal edge. Both surfaces cover the twig end in all three exports."
+    },
+    {
+      "id": "P03",
+      "name": "Middle left leaf",
+      "status": "A closed serrated blade with a visible return edge. The twig ends 2.759 mm from the midpoint of the blade's basal edge. Both surfaces cover the twig end in all three exports."
+    },
+    {
+      "id": "P04",
+      "name": "Middle right leaf",
+      "status": "A closed serrated blade with a visible return edge. The twig ends 2.759 mm from the midpoint of the blade's basal edge. Both surfaces cover the twig end in all three exports."
+    },
+    {
+      "id": "P05",
+      "name": "Upper left leaf",
+      "status": "A closed serrated blade with a visible return edge. The twig ends 2.790 mm from the midpoint of the blade's basal edge. Both surfaces cover the twig end in all three exports."
+    },
+    {
+      "id": "P06",
+      "name": "Upper right leaf",
+      "status": "A closed serrated blade with a visible return edge. The twig ends 2.790 mm from the midpoint of the blade's basal edge. Both surfaces cover the twig end in all three exports."
+    },
+    {
+      "id": "P07",
+      "name": "Sardine head and upper lip",
+      "status": "The tapered head has one eye and one gill arc per side. The center of the upper lip ends at (1.046, 246.000, 20.237) mm. The final ring narrows to a rounded dark point."
+    },
+    {
+      "id": "P08",
+      "name": "Lower jaw",
+      "status": "The open jaw extends forward from the head. Its tip reaches (0.006, 227.188, 33.258) mm in both levels of detail. The shallow offset follows the jaw along its length."
+    },
+    {
+      "id": "P09",
+      "name": "Central shaft",
+      "status": "The octagonal cut bottom and the eight vertices at the upper end remain intact. The tip reaches Y = 175 mm inside the fish."
+    },
+    {
+      "id": "P10",
+      "name": "Lower left sprig",
+      "status": "The left bound stem tapers toward the leaf at Y = 67.15 mm. Its end has six vertices at full detail and four in LOD1."
+    },
+    {
+      "id": "P11",
+      "name": "Lower right sprig",
+      "status": "The right bound stem tapers toward the leaf at Y = 67.24 mm. Its end has six vertices at full detail and four in LOD1."
+    },
+    {
+      "id": "P12",
+      "name": "Middle left sprig",
+      "status": "The left branch at 92 mm tapers toward the leaf at Y = 106.38 mm. Its end has six vertices at full detail and four in LOD1."
+    },
+    {
+      "id": "P13",
+      "name": "Middle right sprig",
+      "status": "The right branch at 92 mm tapers toward the leaf at Y = 106.50 mm. Its end has six vertices at full detail and four in LOD1."
+    },
+    {
+      "id": "P14",
+      "name": "Upper left sprig",
+      "status": "The left branch at 122 mm tapers toward the leaf at Y = 143.44 mm. Its end has six vertices at full detail and four in LOD1."
+    },
+    {
+      "id": "P15",
+      "name": "Upper right sprig",
+      "status": "The right branch at 122 mm tapers toward the leaf at Y = 143.50 mm. Its end has six vertices at full detail and four in LOD1."
+    },
+    {
+      "id": "P16",
+      "name": "Long left straw end",
+      "status": "A closed strand runs from the knot to a cut end centered at (-34.95, 44.00, -11.25) mm. Its free end stays distinct in both meshes."
+    },
+    {
+      "id": "P17",
+      "name": "Downward left straw end",
+      "status": "A closed strand runs from the knot to a cut end centered at (-31.95, 35.00, -13.25) mm. Its free end stays distinct in both meshes."
+    },
+    {
+      "id": "P18",
+      "name": "Forward left straw end",
+      "status": "A closed strand runs from the knot to a cut end centered at (-31.95, 39.20, -9.29) mm. Its free end stays distinct in both meshes."
+    },
+    {
+      "id": "P19",
+      "name": "Long right straw end",
+      "status": "A closed strand runs from the knot to a cut end centered at (37.05, 50.00, -11.25) mm. Its free end stays distinct in both meshes."
+    },
+    {
+      "id": "P20",
+      "name": "Upward right straw end",
+      "status": "A closed strand runs from the knot to a cut end centered at (34.05, 59.00, -13.25) mm. Its free end stays distinct in both meshes."
+    },
+    {
+      "id": "P21",
+      "name": "Forward right straw end",
+      "status": "A closed strand runs from the knot to a cut end centered at (34.05, 54.80, -9.29) mm. Its free end stays distinct in both meshes."
+    },
+    {
+      "id": "P22",
+      "name": "Straw wrap",
+      "status": "The continuous band surrounds the three stems from Y = 40.8 to 53.2 mm. It retains a central opening and a rounded edge at reduced detail."
+    },
+    {
+      "id": "P23",
+      "name": "Front knot",
+      "status": "The knot covers the ends of the binding and anchors all six loose strands. Its face sits forward of the wrap."
+    }
+  ],
+  "joints_checked": [
+    {
+      "id": "J01",
+      "pair": "Lower left sprig to lower left leaf",
+      "intent": "Carry the midrib into the leaf base.",
+      "note": "The center of the final ring lies 2.203 mm from the midpoint of the basal edge, inside a 1.25 mm section. Sampled minimum front / back cover in mm is 0.264 / 0.306 in the full FBX and GLB and 0.252 / 0.259 in LOD1. The tip remains concealed on both sides.",
+      "status": "Continuous"
+    },
+    {
+      "id": "J02",
+      "pair": "Lower right sprig to lower right leaf",
+      "intent": "Carry the midrib into the leaf base.",
+      "note": "The center of the final ring lies 2.203 mm from the midpoint of the basal edge, inside a 1.25 mm section. Sampled minimum front / back cover in mm is 0.245 / 0.306 in the full FBX and GLB and 0.246 / 0.264 in LOD1. The tip remains concealed on both sides.",
+      "status": "Continuous"
+    },
+    {
+      "id": "J03",
+      "pair": "Middle left sprig to middle left leaf",
+      "intent": "Carry the midrib into the leaf base.",
+      "note": "The center of the final ring lies 2.759 mm from the midpoint of the basal edge, inside a 1.25 mm section. Sampled minimum front / back cover in mm is 0.257 / 0.305 in the full FBX and GLB and 0.252 / 0.258 in LOD1. The tip remains concealed on both sides.",
+      "status": "Continuous"
+    },
+    {
+      "id": "J04",
+      "pair": "Middle right sprig to middle right leaf",
+      "intent": "Carry the midrib into the leaf base.",
+      "note": "The center of the final ring lies 2.759 mm from the midpoint of the basal edge, inside a 1.25 mm section. Sampled minimum front / back cover in mm is 0.252 / 0.307 in the full FBX and GLB and 0.247 / 0.263 in LOD1. The tip remains concealed on both sides.",
+      "status": "Continuous"
+    },
+    {
+      "id": "J05",
+      "pair": "Upper left sprig to upper left leaf",
+      "intent": "Carry the midrib into the leaf base.",
+      "note": "The center of the final ring lies 2.790 mm from the midpoint of the basal edge, inside a 1.25 mm section. Sampled minimum front / back cover in mm is 0.258 / 0.305 in the full FBX and GLB and 0.253 / 0.257 in LOD1. The tip remains concealed on both sides.",
+      "status": "Continuous"
+    },
+    {
+      "id": "J06",
+      "pair": "Upper right sprig to upper right leaf",
+      "intent": "Carry the midrib into the leaf base.",
+      "note": "The center of the final ring lies 2.790 mm from the midpoint of the basal edge, inside a 1.25 mm section. Sampled minimum front / back cover in mm is 0.254 / 0.306 in the full FBX and GLB and 0.249 / 0.261 in LOD1. The tip remains concealed on both sides.",
+      "status": "Continuous"
+    },
+    {
+      "id": "J07",
+      "pair": "Head to lower jaw",
+      "intent": "Form an open mouth about a transverse root.",
+      "note": "The centers share X = 1.046 mm at the jaw root. The lower tip shifts 1.04 mm sideways and 14.32 mm forward from this root. Fifteen lower jaw vertices sit inside the head at full detail and seven in LOD1. The two outer folds of the reduced root extend 0.062 mm forward at the natural start of the jaw. The side and underside views show a continuous cheek with a short crease and no loose cut edge.",
+      "status": "Continuous"
+    },
+    {
+      "id": "J08",
+      "pair": "Shaft to sardine head",
+      "intent": "Support the head from the underside.",
+      "note": "The entire eight-point upper ring lies inside the head at Y = 175 mm in all three exports. The shaft terminates well below the eyes and clears the open mouth.",
+      "status": "Continuous"
+    },
+    {
+      "id": "J09",
+      "pair": "Lower left sprig to central shaft",
+      "intent": "Bind the lower sprig against the center stick.",
+      "note": "The inner side of the stem bears against the shaft inside the binding. One stem vertex lies within the shaft at both detail levels.",
+      "status": "Continuous"
+    },
+    {
+      "id": "J10",
+      "pair": "Lower right sprig to central shaft",
+      "intent": "Bind the lower sprig against the center stick.",
+      "note": "The inner side of the stem bears against the shaft inside the binding. One stem vertex lies within the shaft at both detail levels.",
+      "status": "Continuous"
+    },
+    {
+      "id": "J11",
+      "pair": "Middle left sprig to central shaft",
+      "intent": "Seat the branch root in the center stick.",
+      "note": "The branch root reaches the shaft around Y = 92 mm. The shaft contains 3 branch vertices at full detail and 3 in LOD1.",
+      "status": "Continuous"
+    },
+    {
+      "id": "J12",
+      "pair": "Middle right sprig to central shaft",
+      "intent": "Seat the branch root in the center stick.",
+      "note": "The branch root reaches the shaft around Y = 92 mm. The shaft contains 7 branch vertices at full detail and 5 in LOD1.",
+      "status": "Continuous"
+    },
+    {
+      "id": "J13",
+      "pair": "Upper left sprig to central shaft",
+      "intent": "Seat the branch root in the center stick.",
+      "note": "The branch root reaches the shaft around Y = 122 mm. The shaft contains 4 branch vertices at full detail and 3 in LOD1.",
+      "status": "Continuous"
+    },
+    {
+      "id": "J14",
+      "pair": "Upper right sprig to central shaft",
+      "intent": "Seat the branch root in the center stick.",
+      "note": "The branch root reaches the shaft around Y = 122 mm. The shaft contains 5 branch vertices at full detail and 3 in LOD1.",
+      "status": "Continuous"
+    },
+    {
+      "id": "J15",
+      "pair": "Wrap to central shaft",
+      "intent": "Hold the center of the bundle.",
+      "note": "The closed band surrounds the shaft. Two vertices of the band lie inside the shaft and one shaft vertex sits in the band in each export.",
+      "status": "Continuous"
+    },
+    {
+      "id": "J16",
+      "pair": "Knot to central shaft",
+      "intent": "Tighten the binding across the front.",
+      "note": "The knot seats against the central stick beneath the crossing strands. Two knot vertices lie inside the stick in each mesh.",
+      "status": "Continuous"
+    },
+    {
+      "id": "J17",
+      "pair": "Lower left sprig to wrap",
+      "intent": "Secure the short stem above its cut end.",
+      "note": "Three stem vertices enter the band volume in each mesh. Ten band vertices lie within the stem at full detail and six in LOD1.",
+      "status": "Continuous"
+    },
+    {
+      "id": "J18",
+      "pair": "Lower right sprig to wrap",
+      "intent": "Secure the short stem above its cut end.",
+      "note": "Three stem vertices enter the band volume in each mesh. Ten band vertices lie within the stem at full detail and six in LOD1.",
+      "status": "Continuous"
+    },
+    {
+      "id": "J19",
+      "pair": "Wrap to knot",
+      "intent": "Close the wrap around all three stems.",
+      "note": "Eight knot vertices sit within the band. Five wrap vertices enter the knot at full detail and three at reduced detail. The front and underside show continuous binding.",
+      "status": "Continuous"
+    },
+    {
+      "id": "J20",
+      "pair": "Long left straw end to knot",
+      "intent": "Anchor the free strand.",
+      "note": "4 strand vertices lie within the knot in each export. The free length leaves the knot without an exposed root.",
+      "status": "Continuous"
+    },
+    {
+      "id": "J21",
+      "pair": "Long left straw end to wrap",
+      "intent": "Lead the strand through the binding.",
+      "note": "The band encloses 3 strand vertices at full detail and 3 in LOD1. The strand emerges from the outer surface of the binding.",
+      "status": "Continuous"
+    },
+    {
+      "id": "J22",
+      "pair": "Downward left straw end to knot",
+      "intent": "Anchor the free strand.",
+      "note": "3 strand vertices lie within the knot in each export. The free length leaves the knot without an exposed root.",
+      "status": "Continuous"
+    },
+    {
+      "id": "J23",
+      "pair": "Downward left straw end to wrap",
+      "intent": "Lead the strand through the binding.",
+      "note": "The band encloses 2 strand vertices at full detail and 3 in LOD1. The strand emerges from the outer surface of the binding.",
+      "status": "Continuous"
+    },
+    {
+      "id": "J24",
+      "pair": "Forward left straw end to knot",
+      "intent": "Anchor the free strand.",
+      "note": "4 strand vertices lie within the knot in each export. The free length leaves the knot without an exposed root.",
+      "status": "Continuous"
+    },
+    {
+      "id": "J25",
+      "pair": "Forward left straw end to wrap",
+      "intent": "Lead the strand through the binding.",
+      "note": "The band encloses 1 strand vertex at full detail and 1 in LOD1. The strand emerges from the outer surface of the binding.",
+      "status": "Continuous"
+    },
+    {
+      "id": "J26",
+      "pair": "Long right straw end to knot",
+      "intent": "Anchor the free strand.",
+      "note": "4 strand vertices lie within the knot in each export. The free length leaves the knot without an exposed root.",
+      "status": "Continuous"
+    },
+    {
+      "id": "J27",
+      "pair": "Long right straw end to wrap",
+      "intent": "Lead the strand through the binding.",
+      "note": "The band encloses 3 strand vertices at full detail and 3 in LOD1. The strand emerges from the outer surface of the binding.",
+      "status": "Continuous"
+    },
+    {
+      "id": "J28",
+      "pair": "Upward right straw end to knot",
+      "intent": "Anchor the free strand.",
+      "note": "2 strand vertices lie within the knot in each export. The free length leaves the knot without an exposed root.",
+      "status": "Continuous"
+    },
+    {
+      "id": "J29",
+      "pair": "Upward right straw end to wrap",
+      "intent": "Lead the strand through the binding.",
+      "note": "The band encloses 2 strand vertices at full detail and 3 in LOD1. The strand emerges from the outer surface of the binding.",
+      "status": "Continuous"
+    },
+    {
+      "id": "J30",
+      "pair": "Forward right straw end to knot",
+      "intent": "Anchor the free strand.",
+      "note": "4 strand vertices lie within the knot in each export. The free length leaves the knot without an exposed root.",
+      "status": "Continuous"
+    },
+    {
+      "id": "J31",
+      "pair": "Forward right straw end to wrap",
+      "intent": "Lead the strand through the binding.",
+      "note": "The band encloses 1 strand vertex at full detail and 1 in LOD1. The strand emerges from the outer surface of the binding.",
+      "status": "Continuous"
+    },
+    {
+      "id": "J32",
+      "pair": "Long left straw end to downward left straw end",
+      "intent": "Gather the fibers at the knot.",
+      "note": "The two strands overlap where they leave the left side of the knot. Their cut ends separate at Y = 44 and 35 mm.",
+      "status": "Continuous"
+    },
+    {
+      "id": "J33",
+      "pair": "Long left straw end to forward left straw end",
+      "intent": "Gather the fibers at the knot.",
+      "note": "The two strands overlap where they leave the left side of the knot. Their cut ends separate at Y = 44 and 39.2 mm.",
+      "status": "Continuous"
+    },
+    {
+      "id": "J34",
+      "pair": "Long right straw end to upward right straw end",
+      "intent": "Gather the fibers at the knot.",
+      "note": "The two strands overlap where they leave the right side of the knot. Their cut ends separate at Y = 50 and 59 mm.",
+      "status": "Continuous"
+    },
+    {
+      "id": "J35",
+      "pair": "Long right straw end to forward right straw end",
+      "intent": "Gather the fibers at the knot.",
+      "note": "The two strands overlap where they leave the right side of the knot. Their cut ends separate at Y = 50 and 54.8 mm.",
+      "status": "Continuous"
+    },
+    {
+      "id": "J36",
+      "pair": "Lower left sprig to downward left straw end",
+      "intent": "Route the strand across the bound stem.",
+      "note": "Triangle intersections place this crossing at the binding in both detail levels. The free length remains outside the wood and leads to a visible cut end.",
+      "status": "Continuous"
+    },
+    {
+      "id": "J37",
+      "pair": "Lower right sprig to upward right straw end",
+      "intent": "Route the strand across the bound stem.",
+      "note": "Triangle intersections place this crossing at the binding in both detail levels. The free length remains outside the wood and leads to a visible cut end.",
+      "status": "Continuous"
+    },
+    {
+      "id": "J38",
+      "pair": "Central shaft to placement plane",
+      "intent": "Place the lowest cut at zero height.",
+      "note": "The octagon at Y = 0 is centered at X = 1.046 and Z = -17.846 mm. The lowest part of the simplified collision mesh meets the same plane. The supported display uses the bound bundle.",
+      "status": "Seated when mounted"
+    }
+  ],
+  "export_checks": {
+    "geometry": "The full FBX and GLB each have 1,996 triangles and 1,042 distinct positions. LOD1 has 1,652 triangles and 870 positions. Each export spans 237.33 by 246.00 by 68.30 mm along X, Y and Z with the origin at bottom center. All 23 parts form closed, consistently wound solids with positive volume. All 37 intersecting part pairs correspond to the joints or strand crossings described here. No individual shell crosses itself. The minimum face to corner normal dot product exceeds 0.54 in all three meshes.",
+    "views": "Examined the six supplied images and additional projections of the exported triangles from both sides, front, rear, above and below. Close views cover both faces of each twig insertion, the binding, the head mount, the jaw root and both mouth tips. Backface culling leaves the blade thickness and reverse faces visible.",
+    "surface": "Both UV sets on all three meshes have 61 islands with a minimum separation of 10 pixels at 1024. Exact triangle polygon intersections give zero positive-area overlaps and zero collapsed triangles. The full FBX and GLB agree at the corners in position, UV coordinates and normals within 0.000078 in the combined comparison using mm and unit coordinates. The maximum absolute tangent to normal dot product in the GLB is below 0.000115.",
+    "materials": "Both FBX files refer to the albedo, normal, roughness and metallic maps. The 1024 square color, normal, occlusion, roughness and metallic pixels match their channels in the GLB. Metallic is zero throughout. The packed alpha equals 255 minus roughness. The lower roughness of the eyes distinguishes them from the drier mottled skin, stems and straw.",
+    "eyes_and_gills": "The two pupil centers map to opposite cheeks at about X = -22.7 and +24.8 mm, Y = 201 mm and Z = 9 mm in the full mesh. The corresponding gill arcs cross the same longitudinal lines around Y = 174.5 mm. The eyes and gill marks retain this order in LOD1. Both pupil interiors have uniform RGB (136, 110, 78) and roughness 55 of 255. No fixed white glint appears in the color map.",
+    "mouth": "The dark mouth stripe follows the front of the head between the two lips. The upper and lower tips project 1.400 and 1.251 mm past their final rings. Their apex positions stay fixed as the rings change from 16 and 12 sides to 12 and 8. Both tip surfaces use RGB (82, 52, 34). The adjacent rim samples differ by at most seven channel values at the upper lip and two at the lower lip. The dark ends blend into the skin without a bright disk or an open seam.",
+    "collision": "The separate FBX contains eight closed 20-triangle shapes for the bundle, head and six leaves. The 26 by 9 mm bottom face at Y = 0 covers 69.46 square mm of the visible 70.71 square mm stem footprint. Neither mesh drops below zero. This simplified envelope supports static placement and omits small gaps between the serrations and loose fibers."
+  },
+  "findings": [],
+  "verdict": "PASS",
+  "severity_counts": {
+    "S0": 0,
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+  },
+  "sha256": {
+    "assets/props/hiiragi-iwashi/hiiragi-iwashi.fbx": "8ba1195f8021e09e3ebc2099ee04edb623ce12c7e43761983ec6dddce4872572",
+    "assets/props/hiiragi-iwashi/hiiragi-iwashi.glb": "ce844cdb3ff191e105c9882f66c5206f41abbbc1d642c8cfe31e4c0a22d2406c",
+    "assets/props/hiiragi-iwashi/hiiragi-iwashi_collider.fbx": "7f892593c1d4b7b3f9f5f3cc0b013728e675ae8993ee57ff681accd538db3105",
+    "assets/props/hiiragi-iwashi/hiiragi-iwashi_lod1.fbx": "d5dd8d3e17a8c1cf52525d83135eb87bf284d64544e0e209980afe53c1bf6539",
+    "assets/props/hiiragi-iwashi/textures/albedo.png": "588797e3e9bf58e55cc50cb1504646a51d4c1586f684d0579382b0395fe96bd3",
+    "assets/props/hiiragi-iwashi/textures/ao.png": "455cee967b622894b42222eb3a80045983b200858f15f92b5dbf34d1d5b5e1ff",
+    "assets/props/hiiragi-iwashi/textures/metallic.png": "1eb50a3ee3fcac0adc60c0e90baa6d051c642f3a930330ac9aec9dd92996f3f7",
+    "assets/props/hiiragi-iwashi/textures/metallic_smoothness.png": "4c3e5818b6ebd420f10e0661fc5b59635592a543cef9a5d1573a05fcc93a8fd6",
+    "assets/props/hiiragi-iwashi/textures/normal.png": "fe4fd2dc3490ba5cb20e7076152854c44225d40e7c229e00ad7a8600b8c71968",
+    "assets/props/hiiragi-iwashi/textures/roughness.png": "b0ea5cc6e92686b3f698576eeeb2ed7f4415f1e6334a88b05f2fb869f5768e2b",
+    "reviews/hiiragi-iwashi/evidence_raw/r4/01_hero_blind.png": "124951718756b05d6a8da58fbdea14d007a7c27c2dad1b4c0b87f1c38a19dc89",
+    "reviews/hiiragi-iwashi/evidence_raw/r4/02_multiview_sheet.png": "06c203ca8d7d9a5ed6b9024a2d12993aeeaaf3b486894b6379f7e7b8688371e7",
+    "reviews/hiiragi-iwashi/evidence_raw/r4/03_clay_wire_sheet.png": "87fec719fad3f0f4d0628f6d3e4415ba581712379eb6e604ca2c583094fa3193",
+    "reviews/hiiragi-iwashi/evidence_raw/r4/04_closeup_joints.png": "eb55b6c969883f4d7cd9e378ff6c860b96e39956a9b4d317c3a7bc405bd8057f",
+    "reviews/hiiragi-iwashi/evidence_raw/r4/05_cross_section.png": "96336481e78441337a0a6c65b500e4fb4aca904cb9ed65c2145e14f57e7c7826",
+    "reviews/hiiragi-iwashi/evidence_raw/r4/06_export_reimport_compare.png": "a00ccbbc4ae8b49ffb019b189e480068379fe861a91efcbc051863dbf1244948"
+  },
+  "reviewed_at": "2026-12-26T16:59:04+09:00"
+}

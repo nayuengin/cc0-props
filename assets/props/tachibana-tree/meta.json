@@ -1,0 +1,55 @@
+{
+  "id": "tachibana-tree",
+  "name_ja": "雛飾りの右近の橘",
+  "name_en": "Hina Festival Tachibana Tree",
+  "category": "hinamatsuri",
+  "budget_tier": "small",
+  "tags": [
+    "ひな祭り",
+    "雛飾り",
+    "ひな道具",
+    "hinamatsuri",
+    "doll festival",
+    "橘",
+    "みかん",
+    "花",
+    "植物",
+    "tachibana",
+    "citrus",
+    "tree"
+  ],
+  "description_ja": "木の格子に植えた雛飾りの橘です。濃緑の葉の間に白い五弁の花が咲き、橙色の実が三つなっています。",
+  "description_en": "A miniature tachibana citrus tree with three orange fruits and five-petalled white flowers in a slatted wooden planter.",
+  "license": "CC0-1.0",
+  "triangles": 2000,
+  "lod1_triangles": 1512,
+  "collider_triangles": 96,
+  "dimensions_m": [
+    0.134,
+    0.09595,
+    0.157
+  ],
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "has_glass": false,
+  "has_emission": false,
+  "formats": [
+    "fbx",
+    "glb",
+    "collider",
+    "lod1",
+    "unitypackage"
+  ],
+  "pbr_maps": [
+    "albedo",
+    "ao",
+    "metallic",
+    "metallic_smoothness",
+    "normal",
+    "roughness"
+  ],
+  "script_path": "scripts/props/hinamatsuri/tachibana-tree.py",
+  "hard_gate_pass": true,
+  "unity_verified": true,
+  "unity_version": "2022.3.22f1"
+}

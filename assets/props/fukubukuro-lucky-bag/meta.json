@@ -1,0 +1,61 @@
+{
+  "id": "fukubukuro-lucky-bag",
+  "name_ja": "扇と梅の紅い福袋",
+  "name_en": "New Year Lucky Bag with Fan and Plum Blossoms",
+  "category": "new-year",
+  "budget_tier": "small",
+  "tags": [
+    "正月",
+    "お正月",
+    "福袋",
+    "初売り",
+    "紙袋",
+    "買い物",
+    "扇",
+    "梅",
+    "金箔",
+    "紅白",
+    "新春",
+    "new year",
+    "lucky bag",
+    "fukubukuro",
+    "shopping bag",
+    "gift",
+    "plum blossom",
+    "fan"
+  ],
+  "description_ja": "金の扇と白梅をあしらった初売りの福袋です。紅い紙のマチは底に向かって広がります。幅27cmで、背面は無地です。",
+  "description_en": "A red paper lucky bag for the first sale of the New Year, decorated with a gold fan and white plum blossoms. The 27 cm wide bag has a plain back, folded sides and two braided handles.",
+  "license": "CC0-1.0",
+  "triangles": 1972,
+  "lod1_triangles": 1348,
+  "collider_triangles": 172,
+  "dimensions_m": [
+    0.27,
+    0.12,
+    0.36478
+  ],
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "has_glass": false,
+  "has_emission": false,
+  "formats": [
+    "fbx",
+    "glb",
+    "collider",
+    "lod1",
+    "unitypackage"
+  ],
+  "pbr_maps": [
+    "albedo",
+    "ao",
+    "metallic",
+    "metallic_smoothness",
+    "normal",
+    "roughness"
+  ],
+  "script_path": "scripts/props/new-year/fukubukuro-lucky-bag.py",
+  "hard_gate_pass": true,
+  "unity_verified": true,
+  "unity_version": "2022.3.22f1"
+}

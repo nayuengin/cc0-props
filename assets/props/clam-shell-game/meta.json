@@ -1,0 +1,60 @@
+{
+  "id": "clam-shell-game",
+  "name_ja": "松と桜の貝合わせ",
+  "name_en": "Painted Shell Pair with Pine and Cherry",
+  "category": "hinamatsuri",
+  "budget_tier": "small",
+  "tags": [
+    "貝合わせ",
+    "貝覆い",
+    "雛道具",
+    "ひな祭り",
+    "桃の節句",
+    "桜",
+    "蛤",
+    "はまぐり",
+    "松",
+    "金箔",
+    "hinamatsuri",
+    "kaiawase",
+    "clam",
+    "shells",
+    "cherry blossom",
+    "pine",
+    "bridge"
+  ],
+  "description_ja": "幅約6.6cmのはまぐりの貝殻を内側が見えるように並べました。金地の左に松と朱の橋、右に桜と御殿を描いています。",
+  "description_en": "Two open clam shells for a Hina display. A pine and a red bridge on one half face a flowering cherry and a palace on the other. Each shell is about 6.6 cm wide.",
+  "license": "CC0-1.0",
+  "triangles": 1904,
+  "lod1_triangles": 1232,
+  "collider_triangles": 980,
+  "dimensions_m": [
+    0.13535,
+    0.05302,
+    0.02956
+  ],
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "has_glass": false,
+  "has_emission": false,
+  "formats": [
+    "fbx",
+    "glb",
+    "collider",
+    "lod1",
+    "unitypackage"
+  ],
+  "pbr_maps": [
+    "albedo",
+    "ao",
+    "metallic",
+    "metallic_smoothness",
+    "normal",
+    "roughness"
+  ],
+  "script_path": "scripts/props/hinamatsuri/clam-shell-game.py",
+  "hard_gate_pass": true,
+  "unity_verified": true,
+  "unity_version": "2022.3.22f1"
+}

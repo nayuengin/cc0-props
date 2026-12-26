@@ -368,6 +368,7 @@ def render_prop_showcase_and_evidence(
     closeup_targets: Sequence[tuple[str, tuple[float, float, float], tuple[float, float, float]]] | None = None,
     cross_sections: Sequence[tuple[str, str, float]] | None = None,
     backdrop: tuple[float, float, float] | None = None,
+    reflection_card: bool = False,
 ) -> dict[str, str]:
     """Render both WebP showcase previews and full PNG adversarial-review evidence pack."""
     configure_cycles_gpu()
@@ -397,7 +398,22 @@ def render_prop_showcase_and_evidence(
     hero_loc = center + Vector((0.72, -0.88, 0.42)).normalized() * dist
     _aim_camera(cam, hero_loc, center, lens=55.0)
     hero_webp = preview_dir / "hero.webp"
+    if reflection_card:
+        # A long softbox reflected by a front-facing mirror. Keep the neutral inspection views unchanged.
+        light = bpy.data.lights.new("ReflectionCard", type="AREA")
+        light.shape = "RECTANGLE"
+        light.size, light.size_y = radius*.94, radius*2.4
+        light.energy = radius**2*14
+        light.color = (.88, .94, 1.0)
+        card = bpy.data.objects.new("ReflectionCard", light)
+        scene.collection.objects.link(card)
+        card.location = center + Vector((-1.57, -1.72, -.14))*radius
+        card.rotation_euler = (math.pi/2, -.35, 0)
+        card.visible_diffuse = False
     _render_to(scene, hero_webp, 960, 720, samples=32)
+    if reflection_card:
+        bpy.data.objects.remove(card, do_unlink=True)
+        bpy.data.lights.remove(light)
     hero_png = evidence_dir / "01_hero_blind.png"
     Image.open(hero_webp).convert("RGB").save(hero_png, format="PNG", optimize=True)
 

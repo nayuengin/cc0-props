@@ -1,0 +1,1566 @@
+{
+  "prop_id": "park-bench-cast-iron",
+  "round": 3,
+  "reviewed_at": "2026-12-26T06:24:10.898501+00:00",
+  "verdict": "PASS",
+  "severity_counts": {
+    "S0": 0,
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+  },
+  "findings": [],
+  "blind_identification": "An outdoor park bench with horizontal wooden seat and back slats, dark curved metal armrests, curled side braces and four mounting plates.",
+  "summary": "The slats, stepped iron end frames, curved arms, four drilled feet and center brace remain recognizable from front, rear, above and below. The GLB and main FBX each have 7,994 triangles and the lighter FBX has 5,170. All three retain 91 closed shells after position welding, with no reversed face normals, intra-shell crossings, collapsed UV faces or positive-area overlaps on either UV set. Reimported proportions and all six preview crops agree. The 47 convex collision pieces approximate the support surfaces and preserve the space under the seat.",
+  "structural_review": {
+    "fastening": "Each of the nine planks has three distinct domed heads and 39 mm shanks. I traced every shank through its 23 mm plank and a side or center bearer. The square ends appear on the opposite side. Ends fitted into the iron stay confined to the end frames. The curl joints meet their uprights in both levels of detail.",
+    "load_path": "The two end frames carry both sets of planks. Midspan seat and back straps join at the bend, and the seat strap meets a center strut on a through rod. The rod seats in bosses at both lower scrolls. Each scroll bridges both legs of its end frame.",
+    "stability": "The four 14 mm plates have two open holes each. Each rests on 11,844 square mm of net surface at zero elevation, entirely inside the corresponding 120 by 105 mm proxy base. At 10 mm height the front and rear leg sections engage about 3,035 and 2,691 square mm respectively. The projected uniform-density centroid clears the support boundary by over 265 mm in both meshes.",
+    "material_grain_direction": "The brown fibers run along the 1,386 mm length of the slats. Their metallic value is zero, against about 224 of 255 on the dark castings and 255 on the brighter bolt heads. The embedded images agree with the six 2048-square texture files including packed channels."
+  },
+  "parts_checked": [
+    {
+      "id": "P001",
+      "name": "Left front leg, seat rail and back upright",
+      "status": "PASS"
+    },
+    {
+      "id": "P002",
+      "name": "Left rear leg",
+      "status": "PASS"
+    },
+    {
+      "id": "P003",
+      "name": "Left rolled arm",
+      "status": "PASS"
+    },
+    {
+      "id": "P004",
+      "name": "Left arm post",
+      "status": "PASS"
+    },
+    {
+      "id": "P005",
+      "name": "Left upper scroll",
+      "status": "PASS"
+    },
+    {
+      "id": "P006",
+      "name": "Left lower scroll",
+      "status": "PASS"
+    },
+    {
+      "id": "P007",
+      "name": "Left seat bearer",
+      "status": "PASS"
+    },
+    {
+      "id": "P008",
+      "name": "Left back bearer",
+      "status": "PASS"
+    },
+    {
+      "id": "P009",
+      "name": "Left front footplate",
+      "status": "PASS"
+    },
+    {
+      "id": "P010",
+      "name": "Left rear footplate",
+      "status": "PASS"
+    },
+    {
+      "id": "P011",
+      "name": "Left rod boss",
+      "status": "PASS"
+    },
+    {
+      "id": "P012",
+      "name": "Right front leg, seat rail and back upright",
+      "status": "PASS"
+    },
+    {
+      "id": "P013",
+      "name": "Right rear leg",
+      "status": "PASS"
+    },
+    {
+      "id": "P014",
+      "name": "Right rolled arm",
+      "status": "PASS"
+    },
+    {
+      "id": "P015",
+      "name": "Right arm post",
+      "status": "PASS"
+    },
+    {
+      "id": "P016",
+      "name": "Right upper scroll",
+      "status": "PASS"
+    },
+    {
+      "id": "P017",
+      "name": "Right lower scroll",
+      "status": "PASS"
+    },
+    {
+      "id": "P018",
+      "name": "Right seat bearer",
+      "status": "PASS"
+    },
+    {
+      "id": "P019",
+      "name": "Right back bearer",
+      "status": "PASS"
+    },
+    {
+      "id": "P020",
+      "name": "Right front footplate",
+      "status": "PASS"
+    },
+    {
+      "id": "P021",
+      "name": "Right rear footplate",
+      "status": "PASS"
+    },
+    {
+      "id": "P022",
+      "name": "Right rod boss",
+      "status": "PASS"
+    },
+    {
+      "id": "P023",
+      "name": "Seat plank 1",
+      "status": "PASS"
+    },
+    {
+      "id": "P024",
+      "name": "Seat plank 2",
+      "status": "PASS"
+    },
+    {
+      "id": "P025",
+      "name": "Seat plank 3",
+      "status": "PASS"
+    },
+    {
+      "id": "P026",
+      "name": "Seat plank 4",
+      "status": "PASS"
+    },
+    {
+      "id": "P027",
+      "name": "Seat plank 5",
+      "status": "PASS"
+    },
+    {
+      "id": "P028",
+      "name": "Seat plank 1 left dome",
+      "status": "PASS"
+    },
+    {
+      "id": "P029",
+      "name": "Seat plank 1 left shank",
+      "status": "PASS"
+    },
+    {
+      "id": "P030",
+      "name": "Seat plank 1 center dome",
+      "status": "PASS"
+    },
+    {
+      "id": "P031",
+      "name": "Seat plank 1 center shank",
+      "status": "PASS"
+    },
+    {
+      "id": "P032",
+      "name": "Seat plank 1 right dome",
+      "status": "PASS"
+    },
+    {
+      "id": "P033",
+      "name": "Seat plank 1 right shank",
+      "status": "PASS"
+    },
+    {
+      "id": "P034",
+      "name": "Seat plank 2 left dome",
+      "status": "PASS"
+    },
+    {
+      "id": "P035",
+      "name": "Seat plank 2 left shank",
+      "status": "PASS"
+    },
+    {
+      "id": "P036",
+      "name": "Seat plank 2 center dome",
+      "status": "PASS"
+    },
+    {
+      "id": "P037",
+      "name": "Seat plank 2 center shank",
+      "status": "PASS"
+    },
+    {
+      "id": "P038",
+      "name": "Seat plank 2 right dome",
+      "status": "PASS"
+    },
+    {
+      "id": "P039",
+      "name": "Seat plank 2 right shank",
+      "status": "PASS"
+    },
+    {
+      "id": "P040",
+      "name": "Seat plank 3 left dome",
+      "status": "PASS"
+    },
+    {
+      "id": "P041",
+      "name": "Seat plank 3 left shank",
+      "status": "PASS"
+    },
+    {
+      "id": "P042",
+      "name": "Seat plank 3 center dome",
+      "status": "PASS"
+    },
+    {
+      "id": "P043",
+      "name": "Seat plank 3 center shank",
+      "status": "PASS"
+    },
+    {
+      "id": "P044",
+      "name": "Seat plank 3 right dome",
+      "status": "PASS"
+    },
+    {
+      "id": "P045",
+      "name": "Seat plank 3 right shank",
+      "status": "PASS"
+    },
+    {
+      "id": "P046",
+      "name": "Seat plank 4 left dome",
+      "status": "PASS"
+    },
+    {
+      "id": "P047",
+      "name": "Seat plank 4 left shank",
+      "status": "PASS"
+    },
+    {
+      "id": "P048",
+      "name": "Seat plank 4 center dome",
+      "status": "PASS"
+    },
+    {
+      "id": "P049",
+      "name": "Seat plank 4 center shank",
+      "status": "PASS"
+    },
+    {
+      "id": "P050",
+      "name": "Seat plank 4 right dome",
+      "status": "PASS"
+    },
+    {
+      "id": "P051",
+      "name": "Seat plank 4 right shank",
+      "status": "PASS"
+    },
+    {
+      "id": "P052",
+      "name": "Seat plank 5 left dome",
+      "status": "PASS"
+    },
+    {
+      "id": "P053",
+      "name": "Seat plank 5 left shank",
+      "status": "PASS"
+    },
+    {
+      "id": "P054",
+      "name": "Seat plank 5 center dome",
+      "status": "PASS"
+    },
+    {
+      "id": "P055",
+      "name": "Seat plank 5 center shank",
+      "status": "PASS"
+    },
+    {
+      "id": "P056",
+      "name": "Seat plank 5 right dome",
+      "status": "PASS"
+    },
+    {
+      "id": "P057",
+      "name": "Seat plank 5 right shank",
+      "status": "PASS"
+    },
+    {
+      "id": "P058",
+      "name": "Back plank 1",
+      "status": "PASS"
+    },
+    {
+      "id": "P059",
+      "name": "Back plank 2",
+      "status": "PASS"
+    },
+    {
+      "id": "P060",
+      "name": "Back plank 3",
+      "status": "PASS"
+    },
+    {
+      "id": "P061",
+      "name": "Back plank 4",
+      "status": "PASS"
+    },
+    {
+      "id": "P062",
+      "name": "Back plank 1 left dome",
+      "status": "PASS"
+    },
+    {
+      "id": "P063",
+      "name": "Back plank 1 left shank",
+      "status": "PASS"
+    },
+    {
+      "id": "P064",
+      "name": "Back plank 1 center dome",
+      "status": "PASS"
+    },
+    {
+      "id": "P065",
+      "name": "Back plank 1 center shank",
+      "status": "PASS"
+    },
+    {
+      "id": "P066",
+      "name": "Back plank 1 right dome",
+      "status": "PASS"
+    },
+    {
+      "id": "P067",
+      "name": "Back plank 1 right shank",
+      "status": "PASS"
+    },
+    {
+      "id": "P068",
+      "name": "Back plank 2 left dome",
+      "status": "PASS"
+    },
+    {
+      "id": "P069",
+      "name": "Back plank 2 left shank",
+      "status": "PASS"
+    },
+    {
+      "id": "P070",
+      "name": "Back plank 2 center dome",
+      "status": "PASS"
+    },
+    {
+      "id": "P071",
+      "name": "Back plank 2 center shank",
+      "status": "PASS"
+    },
+    {
+      "id": "P072",
+      "name": "Back plank 2 right dome",
+      "status": "PASS"
+    },
+    {
+      "id": "P073",
+      "name": "Back plank 2 right shank",
+      "status": "PASS"
+    },
+    {
+      "id": "P074",
+      "name": "Back plank 3 left dome",
+      "status": "PASS"
+    },
+    {
+      "id": "P075",
+      "name": "Back plank 3 left shank",
+      "status": "PASS"
+    },
+    {
+      "id": "P076",
+      "name": "Back plank 3 center dome",
+      "status": "PASS"
+    },
+    {
+      "id": "P077",
+      "name": "Back plank 3 center shank",
+      "status": "PASS"
+    },
+    {
+      "id": "P078",
+      "name": "Back plank 3 right dome",
+      "status": "PASS"
+    },
+    {
+      "id": "P079",
+      "name": "Back plank 3 right shank",
+      "status": "PASS"
+    },
+    {
+      "id": "P080",
+      "name": "Back plank 4 left dome",
+      "status": "PASS"
+    },
+    {
+      "id": "P081",
+      "name": "Back plank 4 left shank",
+      "status": "PASS"
+    },
+    {
+      "id": "P082",
+      "name": "Back plank 4 center dome",
+      "status": "PASS"
+    },
+    {
+      "id": "P083",
+      "name": "Back plank 4 center shank",
+      "status": "PASS"
+    },
+    {
+      "id": "P084",
+      "name": "Back plank 4 right dome",
+      "status": "PASS"
+    },
+    {
+      "id": "P085",
+      "name": "Back plank 4 right shank",
+      "status": "PASS"
+    },
+    {
+      "id": "P086",
+      "name": "Center seat strap",
+      "status": "PASS"
+    },
+    {
+      "id": "P087",
+      "name": "Center back strap",
+      "status": "PASS"
+    },
+    {
+      "id": "P088",
+      "name": "Through rod",
+      "status": "PASS"
+    },
+    {
+      "id": "P089",
+      "name": "Left cap",
+      "status": "PASS"
+    },
+    {
+      "id": "P090",
+      "name": "Right cap",
+      "status": "PASS"
+    },
+    {
+      "id": "P091",
+      "name": "Center strut",
+      "status": "PASS"
+    },
+    {
+      "id": "P092",
+      "name": "Collision 00 front seat",
+      "status": "PASS"
+    },
+    {
+      "id": "P093",
+      "name": "Collision 01 main seat",
+      "status": "PASS"
+    },
+    {
+      "id": "P094",
+      "name": "Collision 02 rear transition",
+      "status": "PASS"
+    },
+    {
+      "id": "P095",
+      "name": "Collision 03 lower back",
+      "status": "PASS"
+    },
+    {
+      "id": "P096",
+      "name": "Collision 04 upper back",
+      "status": "PASS"
+    },
+    {
+      "id": "P097",
+      "name": "Collision 05 Left front foot",
+      "status": "PASS"
+    },
+    {
+      "id": "P098",
+      "name": "Collision 06 Left rear foot",
+      "status": "PASS"
+    },
+    {
+      "id": "P099",
+      "name": "Collision 07 Left front leg 1",
+      "status": "PASS"
+    },
+    {
+      "id": "P100",
+      "name": "Collision 08 Left front leg 2",
+      "status": "PASS"
+    },
+    {
+      "id": "P101",
+      "name": "Collision 09 Left front leg 3",
+      "status": "PASS"
+    },
+    {
+      "id": "P102",
+      "name": "Collision 10 Left front leg 4",
+      "status": "PASS"
+    },
+    {
+      "id": "P103",
+      "name": "Collision 11 Left front leg 5",
+      "status": "PASS"
+    },
+    {
+      "id": "P104",
+      "name": "Collision 12 Left rear leg 1",
+      "status": "PASS"
+    },
+    {
+      "id": "P105",
+      "name": "Collision 13 Left rear leg 2",
+      "status": "PASS"
+    },
+    {
+      "id": "P106",
+      "name": "Collision 14 Left rear leg 3",
+      "status": "PASS"
+    },
+    {
+      "id": "P107",
+      "name": "Collision 15 Left rear leg 4",
+      "status": "PASS"
+    },
+    {
+      "id": "P108",
+      "name": "Collision 16 Left arm post 1",
+      "status": "PASS"
+    },
+    {
+      "id": "P109",
+      "name": "Collision 17 Left arm post 2",
+      "status": "PASS"
+    },
+    {
+      "id": "P110",
+      "name": "Collision 18 Left arm post 3",
+      "status": "PASS"
+    },
+    {
+      "id": "P111",
+      "name": "Collision 19 Left curl 1",
+      "status": "PASS"
+    },
+    {
+      "id": "P112",
+      "name": "Collision 20 Left curl 2",
+      "status": "PASS"
+    },
+    {
+      "id": "P113",
+      "name": "Collision 21 Left curl 3",
+      "status": "PASS"
+    },
+    {
+      "id": "P114",
+      "name": "Collision 22 Left arm rail 1",
+      "status": "PASS"
+    },
+    {
+      "id": "P115",
+      "name": "Collision 23 Left arm rail 2",
+      "status": "PASS"
+    },
+    {
+      "id": "P116",
+      "name": "Collision 24 Left arm rail 3",
+      "status": "PASS"
+    },
+    {
+      "id": "P117",
+      "name": "Collision 25 Right front foot",
+      "status": "PASS"
+    },
+    {
+      "id": "P118",
+      "name": "Collision 26 Right rear foot",
+      "status": "PASS"
+    },
+    {
+      "id": "P119",
+      "name": "Collision 27 Right front leg 1",
+      "status": "PASS"
+    },
+    {
+      "id": "P120",
+      "name": "Collision 28 Right front leg 2",
+      "status": "PASS"
+    },
+    {
+      "id": "P121",
+      "name": "Collision 29 Right front leg 3",
+      "status": "PASS"
+    },
+    {
+      "id": "P122",
+      "name": "Collision 30 Right front leg 4",
+      "status": "PASS"
+    },
+    {
+      "id": "P123",
+      "name": "Collision 31 Right front leg 5",
+      "status": "PASS"
+    },
+    {
+      "id": "P124",
+      "name": "Collision 32 Right rear leg 1",
+      "status": "PASS"
+    },
+    {
+      "id": "P125",
+      "name": "Collision 33 Right rear leg 2",
+      "status": "PASS"
+    },
+    {
+      "id": "P126",
+      "name": "Collision 34 Right rear leg 3",
+      "status": "PASS"
+    },
+    {
+      "id": "P127",
+      "name": "Collision 35 Right rear leg 4",
+      "status": "PASS"
+    },
+    {
+      "id": "P128",
+      "name": "Collision 36 Right arm post 1",
+      "status": "PASS"
+    },
+    {
+      "id": "P129",
+      "name": "Collision 37 Right arm post 2",
+      "status": "PASS"
+    },
+    {
+      "id": "P130",
+      "name": "Collision 38 Right arm post 3",
+      "status": "PASS"
+    },
+    {
+      "id": "P131",
+      "name": "Collision 39 Right curl 1",
+      "status": "PASS"
+    },
+    {
+      "id": "P132",
+      "name": "Collision 40 Right curl 2",
+      "status": "PASS"
+    },
+    {
+      "id": "P133",
+      "name": "Collision 41 Right curl 3",
+      "status": "PASS"
+    },
+    {
+      "id": "P134",
+      "name": "Collision 42 Right arm rail 1",
+      "status": "PASS"
+    },
+    {
+      "id": "P135",
+      "name": "Collision 43 Right arm rail 2",
+      "status": "PASS"
+    },
+    {
+      "id": "P136",
+      "name": "Collision 44 Right arm rail 3",
+      "status": "PASS"
+    },
+    {
+      "id": "P137",
+      "name": "Collision 45 tie rod",
+      "status": "PASS"
+    },
+    {
+      "id": "P138",
+      "name": "Collision 46 center strut",
+      "status": "PASS"
+    }
+  ],
+  "joints_checked": [
+    {
+      "id": "J001",
+      "pair": "Left rear leg / rail",
+      "intent": "brace the seat",
+      "status": "PASS",
+      "note": "The flared rear leg joins the continuous end frame beneath the two rear planks."
+    },
+    {
+      "id": "J002",
+      "pair": "Left rolled arm / back upright",
+      "intent": "tie the arm into the back",
+      "status": "PASS",
+      "note": "The terminal meets the casting near 626 to 650 mm height. The third back plank ends inside this junction."
+    },
+    {
+      "id": "J003",
+      "pair": "Left post / frame",
+      "intent": "carry the front of the arm",
+      "status": "PASS",
+      "note": "A broad root intersects the front leg around the seat bend."
+    },
+    {
+      "id": "J004",
+      "pair": "Left post / front curl",
+      "intent": "support the rolled end",
+      "status": "PASS",
+      "note": "The curl fits onto the post over a band at about 553 to 564 mm. Close views show a stepped seam with no open gap."
+    },
+    {
+      "id": "J005",
+      "pair": "Left upper scroll / arm",
+      "intent": "brace the arm",
+      "status": "PASS",
+      "note": "The curved rib joins the underside near its rear third."
+    },
+    {
+      "id": "J006",
+      "pair": "Left upper scroll / frame",
+      "intent": "close the scroll root",
+      "status": "PASS",
+      "note": "The casting meets the frame. Contacts at the second seat and second back planks fall within the outermost 2.5 mm of their ends."
+    },
+    {
+      "id": "J007",
+      "pair": "Left lower scroll / front leg",
+      "intent": "carry the rod load forward",
+      "status": "PASS",
+      "note": "The lower scroll joins the front casting below the seat."
+    },
+    {
+      "id": "J008",
+      "pair": "Left lower scroll / rear leg",
+      "intent": "carry the rod load aft",
+      "status": "PASS",
+      "note": "The rear return engages the leg above its foot."
+    },
+    {
+      "id": "J009",
+      "pair": "Left seat bearer / frame, rear leg and lower scroll",
+      "intent": "support the planks",
+      "status": "PASS",
+      "note": "The inner flange connects to all three iron members."
+    },
+    {
+      "id": "J010",
+      "pair": "Left back bearer / upright",
+      "intent": "support the back rails",
+      "status": "PASS",
+      "note": "The inclined return meets the upright behind the boards."
+    },
+    {
+      "id": "J011",
+      "pair": "Left front leg / front plate",
+      "intent": "spread the load",
+      "status": "PASS",
+      "note": "The flared base seats 8 mm into the footplate with both anchor holes clear."
+    },
+    {
+      "id": "J012",
+      "pair": "Left rear leg / rear plate",
+      "intent": "spread the load",
+      "status": "PASS",
+      "note": "The rear leg enters the plate from above and ends 6 mm clear of the floor."
+    },
+    {
+      "id": "J013",
+      "pair": "Left front plate / floor",
+      "intent": "establish contact",
+      "status": "PASS",
+      "note": "The entire net bottom face lies at the base plane."
+    },
+    {
+      "id": "J014",
+      "pair": "Left rear plate / floor",
+      "intent": "establish contact",
+      "status": "PASS",
+      "note": "The entire net bottom face lies at the same height as the front."
+    },
+    {
+      "id": "J015",
+      "pair": "Left rod boss / lower scroll",
+      "intent": "reinforce the socket",
+      "status": "PASS",
+      "note": "A thickened ring centers the tie on the brace at 275 mm."
+    },
+    {
+      "id": "J016",
+      "pair": "Left rod / boss and scroll",
+      "intent": "join the end frames",
+      "status": "PASS",
+      "note": "The rod penetrates the boss and scroll and projects 2 mm beyond the boss into its cap."
+    },
+    {
+      "id": "J017",
+      "pair": "Left cap / rod and boss",
+      "intent": "secure the tie",
+      "status": "PASS",
+      "note": "The terminal overlaps the rod by 4 mm and returns onto the boss."
+    },
+    {
+      "id": "J018",
+      "pair": "Right rear leg / rail",
+      "intent": "brace the seat",
+      "status": "PASS",
+      "note": "The flared rear leg joins the continuous end frame beneath the two rear planks."
+    },
+    {
+      "id": "J019",
+      "pair": "Right rolled arm / back upright",
+      "intent": "tie the arm into the back",
+      "status": "PASS",
+      "note": "The terminal meets the casting near 626 to 650 mm height. The third back plank ends inside this junction."
+    },
+    {
+      "id": "J020",
+      "pair": "Right post / frame",
+      "intent": "carry the front of the arm",
+      "status": "PASS",
+      "note": "A broad root intersects the front leg around the seat bend."
+    },
+    {
+      "id": "J021",
+      "pair": "Right post / front curl",
+      "intent": "support the rolled end",
+      "status": "PASS",
+      "note": "The curl fits onto the post over a band at about 553 to 564 mm. Close views show a stepped seam with no open gap."
+    },
+    {
+      "id": "J022",
+      "pair": "Right upper scroll / arm",
+      "intent": "brace the arm",
+      "status": "PASS",
+      "note": "The curved rib joins the underside near its rear third."
+    },
+    {
+      "id": "J023",
+      "pair": "Right upper scroll / frame",
+      "intent": "close the scroll root",
+      "status": "PASS",
+      "note": "The casting meets the frame. Contacts at the second seat and second back planks fall within the outermost 2.5 mm of their ends."
+    },
+    {
+      "id": "J024",
+      "pair": "Right lower scroll / front leg",
+      "intent": "carry the rod load forward",
+      "status": "PASS",
+      "note": "The lower scroll joins the front casting below the seat."
+    },
+    {
+      "id": "J025",
+      "pair": "Right lower scroll / rear leg",
+      "intent": "carry the rod load aft",
+      "status": "PASS",
+      "note": "The rear return engages the leg above its foot."
+    },
+    {
+      "id": "J026",
+      "pair": "Right seat bearer / frame, rear leg and lower scroll",
+      "intent": "support the planks",
+      "status": "PASS",
+      "note": "The inner flange connects to all three iron members."
+    },
+    {
+      "id": "J027",
+      "pair": "Right back bearer / upright",
+      "intent": "support the back rails",
+      "status": "PASS",
+      "note": "The inclined return meets the upright behind the boards."
+    },
+    {
+      "id": "J028",
+      "pair": "Right front leg / front plate",
+      "intent": "spread the load",
+      "status": "PASS",
+      "note": "The flared base seats 8 mm into the footplate with both anchor holes clear."
+    },
+    {
+      "id": "J029",
+      "pair": "Right rear leg / rear plate",
+      "intent": "spread the load",
+      "status": "PASS",
+      "note": "The rear leg enters the plate from above and ends 6 mm clear of the floor."
+    },
+    {
+      "id": "J030",
+      "pair": "Right front plate / floor",
+      "intent": "establish contact",
+      "status": "PASS",
+      "note": "The entire net bottom face lies at the base plane."
+    },
+    {
+      "id": "J031",
+      "pair": "Right rear plate / floor",
+      "intent": "establish contact",
+      "status": "PASS",
+      "note": "The entire net bottom face lies at the same height as the front."
+    },
+    {
+      "id": "J032",
+      "pair": "Right rod boss / lower scroll",
+      "intent": "reinforce the socket",
+      "status": "PASS",
+      "note": "A thickened ring centers the tie on the brace at 275 mm."
+    },
+    {
+      "id": "J033",
+      "pair": "Right rod / boss and scroll",
+      "intent": "join the end frames",
+      "status": "PASS",
+      "note": "The rod penetrates the boss and scroll and projects 2 mm beyond the boss into its cap."
+    },
+    {
+      "id": "J034",
+      "pair": "Right cap / rod and boss",
+      "intent": "secure the tie",
+      "status": "PASS",
+      "note": "The terminal overlaps the rod by 4 mm and returns onto the boss."
+    },
+    {
+      "id": "J035",
+      "pair": "Seat plank 1 / left frame",
+      "intent": "locate the end",
+      "status": "PASS",
+      "note": "The board end seats behind the inner lip at about 686 mm from center and stops at 693 mm."
+    },
+    {
+      "id": "J036",
+      "pair": "Seat plank 1 / right frame",
+      "intent": "locate the end",
+      "status": "PASS",
+      "note": "The board end seats behind the inner lip at about 686 mm from center and stops at 693 mm."
+    },
+    {
+      "id": "J037",
+      "pair": "Seat plank 2 / left frame",
+      "intent": "locate the end",
+      "status": "PASS",
+      "note": "The board end seats behind the inner lip at about 686 mm from center and stops at 693 mm."
+    },
+    {
+      "id": "J038",
+      "pair": "Seat plank 2 / right frame",
+      "intent": "locate the end",
+      "status": "PASS",
+      "note": "The board end seats behind the inner lip at about 686 mm from center and stops at 693 mm."
+    },
+    {
+      "id": "J039",
+      "pair": "Seat plank 3 / left frame",
+      "intent": "locate the end",
+      "status": "PASS",
+      "note": "The board end seats behind the inner lip at about 686 mm from center and stops at 693 mm."
+    },
+    {
+      "id": "J040",
+      "pair": "Seat plank 3 / right frame",
+      "intent": "locate the end",
+      "status": "PASS",
+      "note": "The board end seats behind the inner lip at about 686 mm from center and stops at 693 mm."
+    },
+    {
+      "id": "J041",
+      "pair": "Seat plank 4 / left frame",
+      "intent": "locate the end",
+      "status": "PASS",
+      "note": "The board end seats behind the inner lip at about 686 mm from center and stops at 693 mm."
+    },
+    {
+      "id": "J042",
+      "pair": "Seat plank 4 / right frame",
+      "intent": "locate the end",
+      "status": "PASS",
+      "note": "The board end seats behind the inner lip at about 686 mm from center and stops at 693 mm."
+    },
+    {
+      "id": "J043",
+      "pair": "Seat plank 5 / left frame",
+      "intent": "locate the end",
+      "status": "PASS",
+      "note": "The board end seats behind the inner lip at about 686 mm from center and stops at 693 mm."
+    },
+    {
+      "id": "J044",
+      "pair": "Seat plank 5 / right frame",
+      "intent": "locate the end",
+      "status": "PASS",
+      "note": "The board end seats behind the inner lip at about 686 mm from center and stops at 693 mm."
+    },
+    {
+      "id": "J045",
+      "pair": "Seat plank 1 left dome / plank and shank",
+      "intent": "retain the face",
+      "status": "PASS",
+      "note": "The head seats about 1 mm into the wood and overlaps its shank by 2 mm."
+    },
+    {
+      "id": "J046",
+      "pair": "Seat plank 1 left shank / plank / left bearer",
+      "intent": "clamp the board",
+      "status": "PASS",
+      "note": "The shank crosses the full board and metal support and emerges on the far side in both meshes."
+    },
+    {
+      "id": "J047",
+      "pair": "Seat plank 1 center dome / plank and shank",
+      "intent": "retain the face",
+      "status": "PASS",
+      "note": "The head seats about 1 mm into the wood and overlaps its shank by 2 mm."
+    },
+    {
+      "id": "J048",
+      "pair": "Seat plank 1 center shank / plank / center bearer",
+      "intent": "clamp the board",
+      "status": "PASS",
+      "note": "The shank crosses the full board and metal support and emerges on the far side in both meshes."
+    },
+    {
+      "id": "J049",
+      "pair": "Seat plank 1 right dome / plank and shank",
+      "intent": "retain the face",
+      "status": "PASS",
+      "note": "The head seats about 1 mm into the wood and overlaps its shank by 2 mm."
+    },
+    {
+      "id": "J050",
+      "pair": "Seat plank 1 right shank / plank / right bearer",
+      "intent": "clamp the board",
+      "status": "PASS",
+      "note": "The shank crosses the full board and metal support and emerges on the far side in both meshes."
+    },
+    {
+      "id": "J051",
+      "pair": "Seat plank 2 left dome / plank and shank",
+      "intent": "retain the face",
+      "status": "PASS",
+      "note": "The head seats about 1 mm into the wood and overlaps its shank by 2 mm."
+    },
+    {
+      "id": "J052",
+      "pair": "Seat plank 2 left shank / plank / left bearer",
+      "intent": "clamp the board",
+      "status": "PASS",
+      "note": "The shank crosses the full board and metal support and emerges on the far side in both meshes."
+    },
+    {
+      "id": "J053",
+      "pair": "Seat plank 2 center dome / plank and shank",
+      "intent": "retain the face",
+      "status": "PASS",
+      "note": "The head seats about 1 mm into the wood and overlaps its shank by 2 mm."
+    },
+    {
+      "id": "J054",
+      "pair": "Seat plank 2 center shank / plank / center bearer",
+      "intent": "clamp the board",
+      "status": "PASS",
+      "note": "The shank crosses the full board and metal support and emerges on the far side in both meshes."
+    },
+    {
+      "id": "J055",
+      "pair": "Seat plank 2 right dome / plank and shank",
+      "intent": "retain the face",
+      "status": "PASS",
+      "note": "The head seats about 1 mm into the wood and overlaps its shank by 2 mm."
+    },
+    {
+      "id": "J056",
+      "pair": "Seat plank 2 right shank / plank / right bearer",
+      "intent": "clamp the board",
+      "status": "PASS",
+      "note": "The shank crosses the full board and metal support and emerges on the far side in both meshes."
+    },
+    {
+      "id": "J057",
+      "pair": "Seat plank 3 left dome / plank and shank",
+      "intent": "retain the face",
+      "status": "PASS",
+      "note": "The head seats about 1 mm into the wood and overlaps its shank by 2 mm."
+    },
+    {
+      "id": "J058",
+      "pair": "Seat plank 3 left shank / plank / left bearer",
+      "intent": "clamp the board",
+      "status": "PASS",
+      "note": "The shank crosses the full board and metal support and emerges on the far side in both meshes."
+    },
+    {
+      "id": "J059",
+      "pair": "Seat plank 3 center dome / plank and shank",
+      "intent": "retain the face",
+      "status": "PASS",
+      "note": "The head seats about 1 mm into the wood and overlaps its shank by 2 mm."
+    },
+    {
+      "id": "J060",
+      "pair": "Seat plank 3 center shank / plank / center bearer",
+      "intent": "clamp the board",
+      "status": "PASS",
+      "note": "The shank crosses the full board and metal support and emerges on the far side in both meshes."
+    },
+    {
+      "id": "J061",
+      "pair": "Seat plank 3 right dome / plank and shank",
+      "intent": "retain the face",
+      "status": "PASS",
+      "note": "The head seats about 1 mm into the wood and overlaps its shank by 2 mm."
+    },
+    {
+      "id": "J062",
+      "pair": "Seat plank 3 right shank / plank / right bearer",
+      "intent": "clamp the board",
+      "status": "PASS",
+      "note": "The shank crosses the full board and metal support and emerges on the far side in both meshes."
+    },
+    {
+      "id": "J063",
+      "pair": "Seat plank 4 left dome / plank and shank",
+      "intent": "retain the face",
+      "status": "PASS",
+      "note": "The head seats about 1 mm into the wood and overlaps its shank by 2 mm."
+    },
+    {
+      "id": "J064",
+      "pair": "Seat plank 4 left shank / plank / left bearer",
+      "intent": "clamp the board",
+      "status": "PASS",
+      "note": "The shank crosses the full board and metal support and emerges on the far side in both meshes."
+    },
+    {
+      "id": "J065",
+      "pair": "Seat plank 4 center dome / plank and shank",
+      "intent": "retain the face",
+      "status": "PASS",
+      "note": "The head seats about 1 mm into the wood and overlaps its shank by 2 mm."
+    },
+    {
+      "id": "J066",
+      "pair": "Seat plank 4 center shank / plank / center bearer",
+      "intent": "clamp the board",
+      "status": "PASS",
+      "note": "The shank crosses the full board and metal support and emerges on the far side in both meshes."
+    },
+    {
+      "id": "J067",
+      "pair": "Seat plank 4 right dome / plank and shank",
+      "intent": "retain the face",
+      "status": "PASS",
+      "note": "The head seats about 1 mm into the wood and overlaps its shank by 2 mm."
+    },
+    {
+      "id": "J068",
+      "pair": "Seat plank 4 right shank / plank / right bearer",
+      "intent": "clamp the board",
+      "status": "PASS",
+      "note": "The shank crosses the full board and metal support and emerges on the far side in both meshes."
+    },
+    {
+      "id": "J069",
+      "pair": "Seat plank 5 left dome / plank and shank",
+      "intent": "retain the face",
+      "status": "PASS",
+      "note": "The head seats about 1 mm into the wood and overlaps its shank by 2 mm."
+    },
+    {
+      "id": "J070",
+      "pair": "Seat plank 5 left shank / plank / left bearer",
+      "intent": "clamp the board",
+      "status": "PASS",
+      "note": "The shank crosses the full board and metal support and emerges on the far side in both meshes."
+    },
+    {
+      "id": "J071",
+      "pair": "Seat plank 5 center dome / plank and shank",
+      "intent": "retain the face",
+      "status": "PASS",
+      "note": "The head seats about 1 mm into the wood and overlaps its shank by 2 mm."
+    },
+    {
+      "id": "J072",
+      "pair": "Seat plank 5 center shank / plank / center bearer",
+      "intent": "clamp the board",
+      "status": "PASS",
+      "note": "The shank crosses the full board and metal support and emerges on the far side in both meshes."
+    },
+    {
+      "id": "J073",
+      "pair": "Seat plank 5 right dome / plank and shank",
+      "intent": "retain the face",
+      "status": "PASS",
+      "note": "The head seats about 1 mm into the wood and overlaps its shank by 2 mm."
+    },
+    {
+      "id": "J074",
+      "pair": "Seat plank 5 right shank / plank / right bearer",
+      "intent": "clamp the board",
+      "status": "PASS",
+      "note": "The shank crosses the full board and metal support and emerges on the far side in both meshes."
+    },
+    {
+      "id": "J075",
+      "pair": "Back plank 1 / left frame",
+      "intent": "locate the end",
+      "status": "PASS",
+      "note": "The board end seats behind the inner lip at about 686 mm from center and stops at 693 mm."
+    },
+    {
+      "id": "J076",
+      "pair": "Back plank 1 / right frame",
+      "intent": "locate the end",
+      "status": "PASS",
+      "note": "The board end seats behind the inner lip at about 686 mm from center and stops at 693 mm."
+    },
+    {
+      "id": "J077",
+      "pair": "Back plank 2 / left frame",
+      "intent": "locate the end",
+      "status": "PASS",
+      "note": "The board end seats behind the inner lip at about 686 mm from center and stops at 693 mm."
+    },
+    {
+      "id": "J078",
+      "pair": "Back plank 2 / right frame",
+      "intent": "locate the end",
+      "status": "PASS",
+      "note": "The board end seats behind the inner lip at about 686 mm from center and stops at 693 mm."
+    },
+    {
+      "id": "J079",
+      "pair": "Back plank 3 / left frame",
+      "intent": "locate the end",
+      "status": "PASS",
+      "note": "The board end seats behind the inner lip at about 686 mm from center and stops at 693 mm."
+    },
+    {
+      "id": "J080",
+      "pair": "Back plank 3 / right frame",
+      "intent": "locate the end",
+      "status": "PASS",
+      "note": "The board end seats behind the inner lip at about 686 mm from center and stops at 693 mm."
+    },
+    {
+      "id": "J081",
+      "pair": "Back plank 4 / left frame",
+      "intent": "locate the end",
+      "status": "PASS",
+      "note": "The board end seats behind the inner lip at about 686 mm from center and stops at 693 mm."
+    },
+    {
+      "id": "J082",
+      "pair": "Back plank 4 / right frame",
+      "intent": "locate the end",
+      "status": "PASS",
+      "note": "The board end seats behind the inner lip at about 686 mm from center and stops at 693 mm."
+    },
+    {
+      "id": "J083",
+      "pair": "Back plank 1 left dome / plank and shank",
+      "intent": "retain the face",
+      "status": "PASS",
+      "note": "The head seats about 1 mm into the wood and overlaps its shank by 2 mm."
+    },
+    {
+      "id": "J084",
+      "pair": "Back plank 1 left shank / plank / left bearer",
+      "intent": "clamp the board",
+      "status": "PASS",
+      "note": "The shank crosses the full board and metal support and emerges on the far side in both meshes."
+    },
+    {
+      "id": "J085",
+      "pair": "Back plank 1 center dome / plank and shank",
+      "intent": "retain the face",
+      "status": "PASS",
+      "note": "The head seats about 1 mm into the wood and overlaps its shank by 2 mm."
+    },
+    {
+      "id": "J086",
+      "pair": "Back plank 1 center shank / plank / center bearer",
+      "intent": "clamp the board",
+      "status": "PASS",
+      "note": "The shank crosses the full board and metal support and emerges on the far side in both meshes."
+    },
+    {
+      "id": "J087",
+      "pair": "Back plank 1 right dome / plank and shank",
+      "intent": "retain the face",
+      "status": "PASS",
+      "note": "The head seats about 1 mm into the wood and overlaps its shank by 2 mm."
+    },
+    {
+      "id": "J088",
+      "pair": "Back plank 1 right shank / plank / right bearer",
+      "intent": "clamp the board",
+      "status": "PASS",
+      "note": "The shank crosses the full board and metal support and emerges on the far side in both meshes."
+    },
+    {
+      "id": "J089",
+      "pair": "Back plank 2 left dome / plank and shank",
+      "intent": "retain the face",
+      "status": "PASS",
+      "note": "The head seats about 1 mm into the wood and overlaps its shank by 2 mm."
+    },
+    {
+      "id": "J090",
+      "pair": "Back plank 2 left shank / plank / left bearer",
+      "intent": "clamp the board",
+      "status": "PASS",
+      "note": "The shank crosses the full board and metal support and emerges on the far side in both meshes."
+    },
+    {
+      "id": "J091",
+      "pair": "Back plank 2 center dome / plank and shank",
+      "intent": "retain the face",
+      "status": "PASS",
+      "note": "The head seats about 1 mm into the wood and overlaps its shank by 2 mm."
+    },
+    {
+      "id": "J092",
+      "pair": "Back plank 2 center shank / plank / center bearer",
+      "intent": "clamp the board",
+      "status": "PASS",
+      "note": "The shank crosses the full board and metal support and emerges on the far side in both meshes."
+    },
+    {
+      "id": "J093",
+      "pair": "Back plank 2 right dome / plank and shank",
+      "intent": "retain the face",
+      "status": "PASS",
+      "note": "The head seats about 1 mm into the wood and overlaps its shank by 2 mm."
+    },
+    {
+      "id": "J094",
+      "pair": "Back plank 2 right shank / plank / right bearer",
+      "intent": "clamp the board",
+      "status": "PASS",
+      "note": "The shank crosses the full board and metal support and emerges on the far side in both meshes."
+    },
+    {
+      "id": "J095",
+      "pair": "Back plank 3 left dome / plank and shank",
+      "intent": "retain the face",
+      "status": "PASS",
+      "note": "The head seats about 1 mm into the wood and overlaps its shank by 2 mm."
+    },
+    {
+      "id": "J096",
+      "pair": "Back plank 3 left shank / plank / left bearer",
+      "intent": "clamp the board",
+      "status": "PASS",
+      "note": "The shank crosses the full board and metal support and emerges on the far side in both meshes."
+    },
+    {
+      "id": "J097",
+      "pair": "Back plank 3 center dome / plank and shank",
+      "intent": "retain the face",
+      "status": "PASS",
+      "note": "The head seats about 1 mm into the wood and overlaps its shank by 2 mm."
+    },
+    {
+      "id": "J098",
+      "pair": "Back plank 3 center shank / plank / center bearer",
+      "intent": "clamp the board",
+      "status": "PASS",
+      "note": "The shank crosses the full board and metal support and emerges on the far side in both meshes."
+    },
+    {
+      "id": "J099",
+      "pair": "Back plank 3 right dome / plank and shank",
+      "intent": "retain the face",
+      "status": "PASS",
+      "note": "The head seats about 1 mm into the wood and overlaps its shank by 2 mm."
+    },
+    {
+      "id": "J100",
+      "pair": "Back plank 3 right shank / plank / right bearer",
+      "intent": "clamp the board",
+      "status": "PASS",
+      "note": "The shank crosses the full board and metal support and emerges on the far side in both meshes."
+    },
+    {
+      "id": "J101",
+      "pair": "Back plank 4 left dome / plank and shank",
+      "intent": "retain the face",
+      "status": "PASS",
+      "note": "The head seats about 1 mm into the wood and overlaps its shank by 2 mm."
+    },
+    {
+      "id": "J102",
+      "pair": "Back plank 4 left shank / plank / left bearer",
+      "intent": "clamp the board",
+      "status": "PASS",
+      "note": "The shank crosses the full board and metal support and emerges on the far side in both meshes."
+    },
+    {
+      "id": "J103",
+      "pair": "Back plank 4 center dome / plank and shank",
+      "intent": "retain the face",
+      "status": "PASS",
+      "note": "The head seats about 1 mm into the wood and overlaps its shank by 2 mm."
+    },
+    {
+      "id": "J104",
+      "pair": "Back plank 4 center shank / plank / center bearer",
+      "intent": "clamp the board",
+      "status": "PASS",
+      "note": "The shank crosses the full board and metal support and emerges on the far side in both meshes."
+    },
+    {
+      "id": "J105",
+      "pair": "Back plank 4 right dome / plank and shank",
+      "intent": "retain the face",
+      "status": "PASS",
+      "note": "The head seats about 1 mm into the wood and overlaps its shank by 2 mm."
+    },
+    {
+      "id": "J106",
+      "pair": "Back plank 4 right shank / plank / right bearer",
+      "intent": "clamp the board",
+      "status": "PASS",
+      "note": "The shank crosses the full board and metal support and emerges on the far side in both meshes."
+    },
+    {
+      "id": "J107",
+      "pair": "Center back strap / seat strap",
+      "intent": "close the bend",
+      "status": "PASS",
+      "note": "The two straps overlap over a 37 mm span at the turn."
+    },
+    {
+      "id": "J108",
+      "pair": "Center strut / seat strap",
+      "intent": "carry midspan load",
+      "status": "PASS",
+      "note": "The flared head engages the strap between the two middle bolt positions."
+    },
+    {
+      "id": "J109",
+      "pair": "Center strut / through rod",
+      "intent": "transfer load to the end scrolls",
+      "status": "PASS",
+      "note": "The lower boss surrounds the rod at midspan."
+    },
+    {
+      "id": "J110",
+      "pair": "Collision seat / transitioned back",
+      "intent": "follow the plank envelope",
+      "status": "PASS",
+      "note": "Five convex pieces join along the slope changes and bridge the board gaps."
+    },
+    {
+      "id": "J111",
+      "pair": "Left front collision plate / floor and leg",
+      "intent": "keep the bench grounded",
+      "status": "PASS",
+      "note": "The proxy foot reaches zero, overlaps the first leg section and carries the chain of five pieces to the seat."
+    },
+    {
+      "id": "J112",
+      "pair": "Left rear collision plate / floor and leg",
+      "intent": "keep the bench grounded",
+      "status": "PASS",
+      "note": "The proxy foot reaches zero, overlaps the first leg section and carries the chain of four pieces to the seat."
+    },
+    {
+      "id": "J113",
+      "pair": "Left collision post / curl / arm / back",
+      "intent": "follow the arm",
+      "status": "PASS",
+      "note": "The segments meet from the front frame up to the rolled end and along the arm to the back."
+    },
+    {
+      "id": "J114",
+      "pair": "Right front collision plate / floor and leg",
+      "intent": "keep the bench grounded",
+      "status": "PASS",
+      "note": "The proxy foot reaches zero, overlaps the first leg section and carries the chain of five pieces to the seat."
+    },
+    {
+      "id": "J115",
+      "pair": "Right rear collision plate / floor and leg",
+      "intent": "keep the bench grounded",
+      "status": "PASS",
+      "note": "The proxy foot reaches zero, overlaps the first leg section and carries the chain of four pieces to the seat."
+    },
+    {
+      "id": "J116",
+      "pair": "Right collision post / curl / arm / back",
+      "intent": "follow the arm",
+      "status": "PASS",
+      "note": "The segments meet from the front frame up to the rolled end and along the arm to the back."
+    },
+    {
+      "id": "J117",
+      "pair": "Collision crossbar / center link / seat",
+      "intent": "represent the underframe",
+      "status": "PASS",
+      "note": "The link joins the horizontal bar to the seat. Fine scrollwork is omitted from the simplified envelope."
+    }
+  ],
+  "evidence_inspected": [
+    "01_hero_blind.png",
+    "02_multiview_sheet.png",
+    "03_clay_wire_sheet.png",
+    "04_closeup_joints.png",
+    "05_cross_section.png",
+    "06_export_reimport_compare.png",
+    "reimport_metrics.json",
+    "metrics.json",
+    "park-bench-cast-iron.glb",
+    "park-bench-cast-iron.fbx",
+    "park-bench-cast-iron_lod1.fbx",
+    "park-bench-cast-iron_collider.fbx",
+    "textures/albedo.png",
+    "textures/normal.png",
+    "textures/ao.png",
+    "textures/roughness.png",
+    "textures/metallic.png",
+    "textures/metallic_smoothness.png",
+    "previews/hero.webp",
+    "previews/closeup.webp",
+    "previews/front.webp",
+    "previews/back.webp",
+    "previews/side.webp",
+    "previews/top.webp"
+  ],
+  "artifact_sha256": {
+    "park-bench-cast-iron.fbx": "c79cea68ee622128b2de16fba28118820af60299205b6099566be0887f4ce327",
+    "park-bench-cast-iron.glb": "b26d51c5f05d7d154b0d09b8fd0814a4c354df44e4aa7e226e7d4324cde8a561",
+    "park-bench-cast-iron_collider.fbx": "e569aba4d66f4bbe82a04ffc7afdec4a0a05161f2ea7dadea29fe6bda3445156",
+    "park-bench-cast-iron_lod1.fbx": "b2331acf2e814e4893963ff9d3ef8d6236345e5db2b235695a693215bb49821b"
+  }
+}

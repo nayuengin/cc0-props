@@ -1,0 +1,62 @@
+{
+  "id": "bathroom-stool",
+  "name_ja": "ひのきの風呂椅子",
+  "name_en": "Hinoki Bath Stool",
+  "category": "wellness",
+  "budget_tier": "furniture",
+  "tags": [
+    "風呂椅子",
+    "風呂いす",
+    "腰掛け",
+    "ひのき",
+    "檜",
+    "木製",
+    "洗い場",
+    "浴室",
+    "銭湯",
+    "温泉",
+    "旅館",
+    "bath",
+    "stool",
+    "seat",
+    "bathhouse",
+    "wood",
+    "onsen",
+    "Japanese",
+    "spa"
+  ],
+  "description_ja": "銭湯や旅館の洗い場に置く、高さ18.4cmのひのきの風呂椅子です。厚い座板の角を丸く仕上げ、裾の広がった二枚の板脚に貫を通しました。",
+  "description_en": "An 18.4 cm Japanese cypress stool for a bathhouse or shower. A thick, rounded seat rests on splayed wooden legs with arched feet and a through-tenoned stretcher.",
+  "license": "CC0-1.0",
+  "triangles": 4558,
+  "lod1_triangles": 2126,
+  "collider_triangles": 112,
+  "dimensions_m": [
+    0.33,
+    0.194,
+    0.184
+  ],
+  "texture_resolution": 2048,
+  "has_lod1": true,
+  "has_glass": false,
+  "has_emission": false,
+  "formats": [
+    "fbx",
+    "glb",
+    "collider",
+    "lod1",
+    "unitypackage"
+  ],
+  "pbr_maps": [
+    "albedo",
+    "ao",
+    "metallic",
+    "metallic_smoothness",
+    "normal",
+    "roughness"
+  ],
+  "script_path": "scripts/props/wellness/bathroom-stool.py",
+  "hard_gate_pass": true,
+  "unity_verified": true,
+  "unity_version": "2022.3.22f1"
+}

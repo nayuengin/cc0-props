@@ -1,0 +1,53 @@
+{
+  "id": "hina-ox-cart",
+  "name_ja": "雛飾りの御所車",
+  "name_en": "Hina Festival Ox Cart",
+  "category": "hinamatsuri",
+  "budget_tier": "small",
+  "tags": [
+    "ひな祭り",
+    "雛飾り",
+    "ひな道具",
+    "hinamatsuri",
+    "doll festival",
+    "御所車",
+    "牛車",
+    "蒔絵",
+    "ox cart",
+    "lacquer"
+  ],
+  "description_ja": "反り屋根と黒漆の車体に金の梅を描いた雛飾りの御所車です。透かしの車輪と二本の長柄を支える脚が付いています。",
+  "description_en": "A miniature court carriage for the Doll Festival, with gilded plum boughs, spoked wheels and a pair of propped shafts.",
+  "license": "CC0-1.0",
+  "triangles": 1972,
+  "lod1_triangles": 1360,
+  "collider_triangles": 108,
+  "dimensions_m": [
+    0.238,
+    0.135,
+    0.174
+  ],
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "has_glass": false,
+  "has_emission": false,
+  "formats": [
+    "fbx",
+    "glb",
+    "collider",
+    "lod1",
+    "unitypackage"
+  ],
+  "pbr_maps": [
+    "albedo",
+    "ao",
+    "metallic",
+    "metallic_smoothness",
+    "normal",
+    "roughness"
+  ],
+  "script_path": "scripts/props/hinamatsuri/hina-ox-cart.py",
+  "hard_gate_pass": true,
+  "unity_verified": true,
+  "unity_version": "2022.3.22f1"
+}

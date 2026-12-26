@@ -1,0 +1,215 @@
+{
+  "prop_id": "oni-festival-mask",
+  "budget_tier": "small",
+  "budget_range_tris": [
+    150,
+    2000
+  ],
+  "triangles": 1996,
+  "polygons": 1632,
+  "vertices": 992,
+  "invalid_vertices": 0,
+  "degenerate_faces": 0,
+  "zero_length_edges": 0,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "loose_vertices": 0,
+  "missing_material_faces": 0,
+  "uv_layers_min": 2,
+  "bbox_min_m": [
+    -0.091,
+    -0.04168,
+    0.0
+  ],
+  "bbox_max_m": [
+    0.091,
+    0.04168,
+    0.22493
+  ],
+  "dimensions_m": [
+    0.182,
+    0.08335,
+    0.22493
+  ],
+  "center_of_mass_m": [
+    0.0,
+    0.0102,
+    0.10617
+  ],
+  "stability_margin_m": -0.02337,
+  "wall_mounted": true,
+  "grounded_ok": true,
+  "centered_ok": true,
+  "stable_ok": true,
+  "within_budget": true,
+  "hard_gate_pass": true,
+  "hard_gate_errors": [],
+  "parts": [
+    {
+      "name": "Oni mask",
+      "triangles": 1996,
+      "vertices": 992,
+      "uv_layers": 2,
+      "smooth_ratio": 0.9853,
+      "materials": [
+        "M_oni-festival-mask"
+      ],
+      "bbox_min_m": [
+        -0.091,
+        -0.0417,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.091,
+        0.0417,
+        0.2249
+      ]
+    }
+  ],
+  "built_at_utc": "2026-12-26T06:24:31.348741+00:00",
+  "blender_version": "4.5.13 LTS",
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "lod1_triangles": 1220,
+  "collider_triangles": 60,
+  "collider_mode": "compound",
+  "has_glass": false,
+  "has_emission": false,
+  "files": {
+    "fbx": {
+      "name": "oni-festival-mask.fbx",
+      "bytes": 199756,
+      "sha256": "a2768ed9f02e93e6c4dda6c9f2c8ffe12f95983c2983f9eb16c580ffcfec9674"
+    },
+    "glb": {
+      "name": "oni-festival-mask.glb",
+      "bytes": 2776876,
+      "sha256": "a6e38785cf5d136906b9ea995178ddfe9b4cdc2ee068edbecfe075f330062cf7"
+    },
+    "collider": {
+      "name": "oni-festival-mask_collider.fbx",
+      "bytes": 20396,
+      "sha256": "481be6309b0749b04c8f4588c6c199cc246aeada36904a6f9e394ef764abfee7"
+    },
+    "lod1": {
+      "name": "oni-festival-mask_lod1.fbx",
+      "bytes": 133612,
+      "sha256": "5c69e7f5d44bc5d9e03bffd89b28b698b565690c4294997ed4ee602d84425a1b"
+    }
+  },
+  "textures": {
+    "albedo": {
+      "name": "albedo.png",
+      "bytes": 832675
+    },
+    "roughness": {
+      "name": "roughness.png",
+      "bytes": 412186
+    },
+    "metallic": {
+      "name": "metallic.png",
+      "bytes": 1097
+    },
+    "normal": {
+      "name": "normal.png",
+      "bytes": 820361
+    },
+    "ao": {
+      "name": "ao.png",
+      "bytes": 252690
+    },
+    "metallic_smoothness": {
+      "name": "metallic_smoothness.png",
+      "bytes": 579080
+    }
+  },
+  "reimport": {
+    "fbx": {
+      "ok": true,
+      "file": "oni-festival-mask.fbx",
+      "file_bytes": 199756,
+      "mesh_objects": 1,
+      "vertices": 992,
+      "triangles": 1996,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_oni-festival-mask"
+      ],
+      "bbox_min_m": [
+        -0.091,
+        -0.04168,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.091,
+        0.04168,
+        0.22493
+      ],
+      "dimensions_m": [
+        0.182,
+        0.08335,
+        0.22493
+      ]
+    },
+    "lod1": {
+      "ok": true,
+      "file": "oni-festival-mask_lod1.fbx",
+      "file_bytes": 133612,
+      "mesh_objects": 1,
+      "vertices": 604,
+      "triangles": 1220,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_oni-festival-mask"
+      ],
+      "bbox_min_m": [
+        -0.091,
+        -0.0416,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.091,
+        0.0416,
+        0.22493
+      ],
+      "dimensions_m": [
+        0.182,
+        0.0832,
+        0.22493
+      ]
+    },
+    "glb": {
+      "ok": true,
+      "file": "oni-festival-mask.glb",
+      "file_bytes": 2776876,
+      "mesh_objects": 1,
+      "vertices": 1361,
+      "triangles": 1996,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_oni-festival-mask"
+      ],
+      "bbox_min_m": [
+        -0.091,
+        -0.04168,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.091,
+        0.04168,
+        0.22493
+      ],
+      "dimensions_m": [
+        0.182,
+        0.08335,
+        0.22493
+      ]
+    }
+  }
+}

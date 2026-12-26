@@ -1,0 +1,216 @@
+{
+  "prop_id": "sardine-platter",
+  "round": 2,
+  "reviewed_at": "2026-12-26T16:55:16+09:00",
+  "blind_identification": "Two grilled whole fish served side by side on a long grey ceramic plate. A green citrus wedge rests on a saw-edged leaf at the right end.",
+  "evidence_inspected": [
+    "01_hero_blind.png",
+    "02_multiview_sheet.png",
+    "03_clay_wire_sheet.png",
+    "04_closeup_joints.png",
+    "05_cross_section.png",
+    "06_export_reimport_compare.png"
+  ],
+  "parts_checked": [
+    {
+      "id": "0a",
+      "name": "Ceramic well and turned rim",
+      "status": "PASS"
+    },
+    {
+      "id": "0b",
+      "name": "Integral ring foot and underside recess",
+      "status": "PASS"
+    },
+    {
+      "id": "1a",
+      "name": "Near fish body, skin and gill",
+      "status": "PASS"
+    },
+    {
+      "id": "1b",
+      "name": "Near pupil, iris and projecting mouth",
+      "status": "PASS"
+    },
+    {
+      "id": "2",
+      "name": "Near forked tail",
+      "status": "PASS"
+    },
+    {
+      "id": "3",
+      "name": "Near dorsal fin",
+      "status": "PASS"
+    },
+    {
+      "id": "4a",
+      "name": "Far fish body, skin and gill",
+      "status": "PASS"
+    },
+    {
+      "id": "4b",
+      "name": "Far pupil, iris and projecting mouth",
+      "status": "PASS"
+    },
+    {
+      "id": "5",
+      "name": "Far forked tail",
+      "status": "PASS"
+    },
+    {
+      "id": "6",
+      "name": "Far dorsal fin",
+      "status": "PASS"
+    },
+    {
+      "id": "7",
+      "name": "Leaf, stem and serrations",
+      "status": "PASS"
+    },
+    {
+      "id": "8a",
+      "name": "Citrus peel and pith",
+      "status": "PASS"
+    },
+    {
+      "id": "8b",
+      "name": "Vertical and radial cut faces",
+      "status": "PASS"
+    }
+  ],
+  "joints_checked": [
+    {
+      "id": "J01",
+      "pair": "0b to ground",
+      "intent": "Planar ring seat",
+      "status": "PASS",
+      "note": "Contact at Z 0 spans X +/-113 and Y +/-36 outside and X +/-108 and Y +/-31 inside. Measured footprint 2851.999 and 2847.195 mm2, without a lower protrusion."
+    },
+    {
+      "id": "J02",
+      "pair": "0b to 0a",
+      "intent": "Foot rises into well",
+      "status": "PASS",
+      "note": "Underside recess Z 6.1 and well Z 17.4 leave 11.3 of solid ceramic. The foot and floor share continuous geometry."
+    },
+    {
+      "id": "J03",
+      "pair": "0a well to lip",
+      "intent": "Continuous thick return",
+      "status": "PASS",
+      "note": "Vertical sections at Y 41.7, 45.5, 49.2 and 52.5 span 9.2545, 8.1077, 7.7719 and 2.7583. The last spans Z 23.775 to 26.533 below the Z 27 lip."
+    },
+    {
+      "id": "J04",
+      "pair": "0a to 1a",
+      "intent": "Seat near fish",
+      "status": "PASS",
+      "note": "Belly Z 17.28 enters the well by 0.12 over X -89.179 to -14.050. Projected clipped area 1003.95 and 1279.59 mm2. Loaded centroid margins 6.976 and 8.809."
+    },
+    {
+      "id": "J05",
+      "pair": "1a to 1b",
+      "intent": "Continuous head surface",
+      "status": "PASS",
+      "note": "Pigment and iris meet skin without a separate floating disk. The mouth line reaches the apex at X -127.24 in both levels."
+    },
+    {
+      "id": "J06",
+      "pair": "1a to 2",
+      "intent": "Buried tail root",
+      "status": "PASS",
+      "note": "Intersection X 37.243 to 42.2 at full and 37.321 to 42.2 reduced. Tail thickness 1.372 to 2.860, with at least 5.47 clearance over the well beyond the root."
+    },
+    {
+      "id": "J07",
+      "pair": "1a to 3",
+      "intent": "Set dorsal root",
+      "status": "PASS",
+      "note": "Intersection X -56.84 to -29.18 and -57.126 to -29.033. Thickness 1.294 to 1.8592. The fin ends at Y 0.689 before the far fish starts at 2.2605."
+    },
+    {
+      "id": "J08",
+      "pair": "0a to 4a",
+      "intent": "Seat far fish",
+      "status": "PASS",
+      "note": "Belly Z 17.28 enters the well by 0.12 over X -85.579 to -10.45. Projected clipped area 1003.95 and 1279.59 mm2. Loaded centroid margins 6.145 and 8.022."
+    },
+    {
+      "id": "J09",
+      "pair": "4a to 4b",
+      "intent": "Continuous head surface",
+      "status": "PASS",
+      "note": "The gold iris meets the mottled cheek. The dark mouth wraps the apex at X -123.64 with no flat colour cap in either level."
+    },
+    {
+      "id": "J10",
+      "pair": "4a to 5",
+      "intent": "Buried tail root",
+      "status": "PASS",
+      "note": "Intersection X 40.844 to 45.8 and 40.921 to 45.8. Tail thickness 1.372 to 2.860. Tail ends at X 64.8 before leaf begins at 69.3744."
+    },
+    {
+      "id": "J11",
+      "pair": "4a to 6",
+      "intent": "Set dorsal root",
+      "status": "PASS",
+      "note": "Intersection X -53.248 to -25.710 and -53.54 to -25.56. Thickness 1.294 to 1.8592. No exposed inner stub or contact with the other fish."
+    },
+    {
+      "id": "J12",
+      "pair": "0a to 7",
+      "intent": "Broad leaf seat",
+      "status": "PASS",
+      "note": "Leaf base Z 17.296 enters the well by 0.104. Paired leaf surfaces are 1.590 apart with raised tips to 22.541. Projected clipped area 1253.584 and 1235.644 mm2. Loaded margins 14.60 and 14.43."
+    },
+    {
+      "id": "J13",
+      "pair": "7 to 8",
+      "intent": "Wedge compresses leaf surface",
+      "status": "PASS",
+      "note": "Base Z 18.78 meets the Z 18.886 leaf with 0.106 overlap at X 85.430 to 107.106. Contact areas 193.516 and 192.548 mm2. Centroid margins 3.011 and 3.020. No penetration through the leaf."
+    },
+    {
+      "id": "J14",
+      "pair": "8a to 8b",
+      "intent": "Peel surrounds both cut faces",
+      "status": "PASS",
+      "note": "Green outer rind, white pith and flesh follow both vertical edges into the radial top. The bottom bevel shows the same order on both levels."
+    }
+  ],
+  "findings": [],
+  "summary": "Both exported levels retain two fish, their forked tails and raised fins, a serrated leaf and a citrus wedge on a footed dish. The pupils respond to the light without painted white dots, the mouth lines run over the pointed snouts and both edges of the vertical cut carry peel and pith. No S0, S1 or S2 defect found.",
+  "structural_review": {
+    "fastening": "One continuous ceramic shell incorporates the foot, well and lip. Each tail and dorsal fin has a buried root. Gravity seats both fish and the leaf in the well, with the citrus resting on the leaf. The eight intersecting component pairs are confined to those seats and roots.",
+    "load_path": "The fish and garnish bear separately on the ceramic floor. The citrus bears on the broad part of the leaf, clear of the serrations. Sections through X 95, Y -10.35 cross the recessed underside, leaf base, well, citrus base, leaf top and upper cut at Z 6.10, 17.296, 17.40, 18.78, 18.886 and 34.30 respectively. The annular foot transfers the load to Z 0.",
+    "stability": "Uniform-volume centroid estimates are (-10.341,-0.094,16.689) and (-10.158,-0.088,16.605) at full and reduced detail, with projected margins of 35.906 and 35.912 inside the foot hull. Each fish including fins, the loaded leaf and the wedge also project inside their own support hulls.",
+    "material_grain_direction": "Grill streaks cross the length of the fish against a dark back and pale belly. Fin rays follow the fins. Veins branch from the leaf midrib. The wedge partitions radiate to the pith. Glaze pools at the dish edge and the foot has a matte granular finish. The patterns follow their surfaces in both levels."
+  },
+  "measurements": {
+    "sha256": {
+      "sardine-platter.glb": "ed7768b68b32a169c5bff90571d47e8e02fa4834deeb58de515eae2ac929759e",
+      "sardine-platter.fbx": "959432676f4ee8b523acf34ce352cecd03e86d30c8a623be4b28641c9aec8dfa",
+      "sardine-platter_lod1.fbx": "d88126219d163494e8f6691f9d92ee1be667a0351fb0c66b54cf1dd0680a029e",
+      "sardine-platter_collider.fbx": "8a00136442d028875539c554955be263ca6788714d4955f4d84daf4d5fb1536d"
+    },
+    "method": "Six raw views and supplemental magnified projections, sections and bilinear map samples from the exports. Dimensions in mm, Y-up source metres converted by (X,-Z,Y) x 1000. Component indices are zero-based in FBX connectivity order. Triangle indices use polygon order and fan diagonals unless specified. Static mesh and texture assessment only.",
+    "geometry": "Extent 285 x 106 x 38.13. Full and reduced meshes have 1002 and 718 welded vertices, 1968 and 1400 triangles, and nine closed positive-volume components each. Opposing edges pair throughout. Minimum triangle areas 0.24609 and 0.38517 mm2. No strict self-crossings or positive-area coplanar overlaps. The 564 and 496 strict edge crossings span the same eight deliberate pairs. Full GLB and FBX positions and triangles agree, maximum UV and normal deltas 2.98e-8 and 5.836e-5.",
+    "normals": "Minimum geometric face to vertex normal dot 0.74772 and 0.70801. Handedness checked at 5904 and 4200 corners. Using the normal map at 45 barycentric samples per triangle gives minimum face dots 0.72937 in GLB, 0.72938 in full FBX and 0.69216 in reduced FBX, with 88560, 88560 and 63000 samples respectively.",
+    "uv": "UV0 and UV1 coincide on each export. Each has 27 charts within 0.013671875 to 0.988008 and a 10 texel inter-chart gap at 1024. Coverage 65.168 and 65.158 percent, no positive-area overlap. The 377 and 321 reversed triangles belong to whole mirrored charts, with no local folds. Maximum directional ratios 9.788 and 10.001 on tapering skin show no contamination in the tip views.",
+    "maps": "One material. The 1024 base colour, normal and ORM pixels match the embedded GLB images. Both FBX files reference four maps. The packed metallic and smoothness map has M in red and 255 minus roughness in alpha. Sample roughness bytes include 74 to 92 on glaze, up to 198 on the foot, 55 to 152 on skin, 132 on fins, 99 to 114 on the leaf and about 72 to 97 on citrus. No unrelated colour bands at roots, cut edges or bevels.",
+    "collider": "Four closed convex FBX hulls, vertices/triangles 24/44, 24/44, 23/42 and 10/16, with no inward or degenerate faces. Only the plate hull touches Z 0. Its eight contact vertices span X +/-113 and Y +/-36 with clipped corners and 16144 mm2 filled area. The proxy fills the recessed base and well, with lip height 26.3 versus 27 visible. Both body proxies span Z 17.28 to 38.13 and the citrus proxy 18.78 to 34.30. All meet the plate hull. Fine tails and the leaf have no separate hull. The simplified base preserves the resting plane.",
+    "close_checks": "Inspected all six raw views and both levels in isolated and assembled projections, including top, back, underside, low grazing views, close crops, unlit colour, opposing light directions, occlusion, greyscale and repeated placement. The lower cheeks carry mottled skin. At the opposing eye positions the cheek is about Z 20.55 over the Z 17.4 well. Across 21 rays per lip edge clearing the rim by 0.05, the widest grazing angles to those positions are about 3.98 and 1.10 degrees at full detail, 5.90 and 2.49 reduced. No blank cheek is apparent as a missing eye in ordinary assembled views.",
+    "corrections": [
+      "Exposed pupils on charts 4 and 13 have 698 and 694 roughness-55 texels inside the faces on each level. None have all RGB channels above 200. Channel maxima are (192,138,65) and (183,131,62). The central six-texel-radius samples, 113 and 111 texels, are uniformly (101,70,42). The gold rims remain continuous. Switching light directions moves the reflection without a fixed white fleck.",
+      "On both edges of the vertical citrus face, chart 25, at Z 25 and 32.5, offsets 0.4 and 1.2 from the edge sample green peel (163-172,170-179,36-39). Offsets 2.3 and 3.1 sample pith near (254,250,206-207), then 4.75 and 7 sample yellow flesh (222-236,207-221,76-82). Both layers continue around the lower bevel and meet the radial cut on chart 26.",
+      "Charts 3 and 12 carry the mouth markings onto the rounded tips. The 16 and 12 segment rings at full and reduced detail end in apices 0.940 ahead of the rings, at X -127.24 and -123.64, Z 25.50. Scans over Z 24.08 to 26.92 and the 2.9 wide profiles show dark line samples (68,53,37) and (72,57,41) at Y -16.85082 and 24.51082, with nearby red maxima 244 and 238. The UV boundary does not interrupt the mouth or leave a flat tan disc in unlit or relit views."
+    ]
+  },
+  "verdict": "PASS",
+  "severity_counts": {
+    "S0": 0,
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+  }
+}

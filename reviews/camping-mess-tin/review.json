@@ -1,0 +1,194 @@
+{
+  "prop_id": "camping-mess-tin",
+  "round": 3,
+  "reviewed_at": "2026-12-26T16:13:58+09:00",
+  "blind_identification": "A closed rectangular brushed aluminium camping mess tin, with a black-sleeved folding wire handle tucked over the lid and attached to a pivot on the short side.",
+  "evidence_inspected": [
+    "01_hero_blind.png",
+    "02_multiview_sheet.png",
+    "03_clay_wire_sheet.png",
+    "04_closeup_joints.png",
+    "05_cross_section.png",
+    "06_export_reimport_compare.png"
+  ],
+  "parts_checked": [
+    {
+      "id": "0a",
+      "name": "Flat sole and rounded lower shoulders",
+      "status": "PASS"
+    },
+    {
+      "id": "0b",
+      "name": "Four side walls and corners",
+      "status": "PASS"
+    },
+    {
+      "id": "0c",
+      "name": "Neck recess, rolled lid edge and skirt",
+      "status": "PASS"
+    },
+    {
+      "id": "0d",
+      "name": "Lid shoulder and top",
+      "status": "PASS"
+    },
+    {
+      "id": "1a",
+      "name": "Negative Y wire leg and elbows",
+      "status": "PASS"
+    },
+    {
+      "id": "1b",
+      "name": "Positive Y wire leg and elbows",
+      "status": "PASS"
+    },
+    {
+      "id": "1c",
+      "name": "Grip, both end bevels and curved return",
+      "status": "PASS"
+    },
+    {
+      "id": "1d",
+      "name": "Transverse wire pin",
+      "status": "PASS"
+    },
+    {
+      "id": "2",
+      "name": "Mounting lug, bore and flared root",
+      "status": "PASS"
+    },
+    {
+      "id": "C0-C2",
+      "name": "Body, folded grip and pivot collision hulls",
+      "status": "PASS"
+    }
+  ],
+  "joints_checked": [
+    {
+      "id": "J01",
+      "pair": "0a to floor",
+      "intent": "Stable ground contact",
+      "status": "PASS",
+      "note": "24 full and 16 reduced sole vertices bound the same flat footprint extents at Z0, with no point below the sole."
+    },
+    {
+      "id": "J02",
+      "pair": "0a to 0b",
+      "intent": "Formed lower corners",
+      "status": "PASS",
+      "note": "Four successive rises at Z0.5, 2, 4 and 6.5 expand from Y45 to 50.9. Shared sole perimeter 471.60 full and 470.96 reduced."
+    },
+    {
+      "id": "J03",
+      "pair": "0b to 0c",
+      "intent": "Closed rim joint",
+      "status": "PASS",
+      "note": "Wall recedes 1.0 to the throat at Z42, then turns outward 1.5 at Z42.8. Minimum underside ledge at corners 1.482 full and 1.449 reduced. No line of sight through the joint."
+    },
+    {
+      "id": "J04",
+      "pair": "0c to 0d",
+      "intent": "Skirt to closed top",
+      "status": "PASS",
+      "note": "Rolled edge spans Z43.6 to 45 at Y +/-52.5. Skirt steps to 51.7 and rounds inward to meet the top at 47.2 and Z62. All cap edges shared."
+    },
+    {
+      "id": "J05",
+      "pair": "2 to 0b",
+      "intent": "Embedded fixed lug",
+      "status": "PASS",
+      "note": "X79.15 to 80.4 is embedded. Actual wall crossings at Y within +/-9 and Z25.40 to 34.60 full, 25.92 to 34.08 reduced. Bore starts at X83.4, giving 3.0 from the wall."
+    },
+    {
+      "id": "J06",
+      "pair": "1d to 2",
+      "intent": "Captive pivot",
+      "status": "PASS",
+      "note": "At X85.8 the bore is 4.8 across, pin 4.2. Pin is 0.3 below centre, bottom flush and top clearance 0.6 with zero polygon area outside bore. Opposed bearing contact 20.26 / 31.31 square mm. End rim minimum gauge 2.20. With slack centred the pin circumscribed radius clears the bore by 0.226 / 0.127."
+    },
+    {
+      "id": "J07",
+      "pair": "1d to 1a",
+      "intent": "Bent return past lug mouth",
+      "status": "PASS",
+      "note": "Shared 12/8-edge ring at Y-10.5, 1.5 past the lug face, followed by a radius 7 bend to Y-17.5. No contact with the lug ends."
+    },
+    {
+      "id": "J08",
+      "pair": "1a to 0c",
+      "intent": "Clear rolled edge",
+      "status": "PASS",
+      "note": "Complete wire projection along Y leaves 1.70 to the maximum body profile including the lip at both LODs. Upper elbow rises from Z60.5 to centre height 67.5."
+    },
+    {
+      "id": "J09",
+      "pair": "1a to 1c",
+      "intent": "Coating ends on wire",
+      "status": "PASS",
+      "note": "12/8 shared edges at X69 and Y-17.5. Diameter 4.2 enters a bevel rising to 11 at X68.25. The metallic switch is confined to the circular shoulder."
+    },
+    {
+      "id": "J10",
+      "pair": "1d to 1b",
+      "intent": "Bent return past lug mouth",
+      "status": "PASS",
+      "note": "Shared 12/8-edge ring at Y+10.5, 1.5 past the lug face, followed by a radius 7 bend to Y+17.5. No contact with the lug ends."
+    },
+    {
+      "id": "J11",
+      "pair": "1b to 0c",
+      "intent": "Clear rolled edge",
+      "status": "PASS",
+      "note": "Complete wire projection along Y leaves 1.70 to the maximum body profile including the lip at both LODs. Upper elbow rises from Z60.5 to centre height 67.5."
+    },
+    {
+      "id": "J12",
+      "pair": "1b to 1c",
+      "intent": "Coating ends on wire",
+      "status": "PASS",
+      "note": "12/8 shared edges at X69 and Y+17.5. Diameter 4.2 enters a bevel rising to 11 at X68.25. The metallic switch is confined to the circular shoulder."
+    },
+    {
+      "id": "J13",
+      "pair": "1c to 0d",
+      "intent": "Grip support",
+      "status": "PASS",
+      "note": "Folded grip bottom at Z62. Opposed actual contact 880.04 / 1353.24 square mm, no same-facing overlap or penetrations. The curved end at X-77 lies within the lid."
+    },
+    {
+      "id": "J14",
+      "pair": "C0 to C1, C2 and floor",
+      "intent": "Coarse contact volume",
+      "status": "PASS",
+      "note": "Connected proxy spans from the 12-vertex sole at Z0 to the grip top at Z73. Only the body touches the floor."
+    }
+  ],
+  "findings": [],
+  "summary": "PASS for the closed static mess tin. Both bare wire legs clear the rolled rim, the sleeved return lies on the lid and the pin seats in a real through-bore. The broad sole and collision proxy agree on the support plane. All six views, magnified joints and the two exported detail levels show the same assembly.",
+  "structural_review": {
+    "fastening": "The folded handle is a single continuous loop. Its transverse segment runs through the lug, with the outward bends retaining it on both sides. The rear of the lug is set into the short wall by 1.25. The lid seam is a stepped exterior profile, not an operable lid or a claim about an unseen internal cavity.",
+    "load_path": "The pin rests on the bore floor at Z27.6. The two straight runs and the return of the black grip transfer weight to the lid at Z62. The surrounding rolled shoulders and side wall lead to the flat sole. No separate end discs or floating collars.",
+    "stability": "The solid-envelope centroid projects to (-4.24,0) at both detail levels, 45 inside the nearest straight sole edge. Actual horizontal contact areas are 14041.67 and 14024.00 square mm, with 14928.08 on the proxy. All at Z0.",
+    "material_grain_direction": "Fine horizontal brushing wraps the long walls. Flat caps and linearly brushed wires retain distinct direction at the turn. The dark return has a softer, non-metal finish with clean boundaries on both end faces. No cross-material flecks on either side. The narrow darkened rebate follows a real undercut. AO lies under the folded grip and behind the lug when they are hidden, consistent with this fixed pose."
+  },
+  "measurements": {
+    "sha256": {
+      "camping-mess-tin.glb": "2b1dd6b14fe2d1419f6875178b4f6b107d500bd3e51c54e993caaa5d2390e8f6",
+      "camping-mess-tin.fbx": "d718e944fd7327a3b7fe0c503aa328338bdaafacb299176ff17477685b5687d6",
+      "camping-mess-tin_lod1.fbx": "5fe2810e9d01c999b7d3e250ad5e06ce0b517192587b5a3fd213526827da940a",
+      "camping-mess-tin_collider.fbx": "4e50d8712669eadd45a2e7996e9828a8716b57ae11a74b35f4204a20e0f6676d"
+    },
+    "method": "Six raw views and supplemental magnified projections, sections and bilinear map samples from the exports. Dimensions in mm, Y-up source metres converted by (X,-Z,Y) x 1000. Component indices are zero-based in FBX connectivity order. Triangle indices use polygon order and fan diagonals unless specified. Static mesh and texture assessment only.",
+    "geometry": "GLB and full FBX have 1892 triangles. LOD1 has 1100. All are 182 x 105 x 73 with three closed consistently oriented components and no repeated directed edges. Minimum geometric face to vertex normal dot 0.84627 full and 0.76750 reduced. Full positions match exactly, converted UV and normal errors at most 2.99e-8 and 5.72e-5 respectively. Both 17-ring outlines keep the rebate even around the four corners. Triangle crossings confined to lug insertion. Opposed coplanar faces are internal contacts at the pin and the underside of the handle.",
+    "uv": "Each export has two matching non-overlapping UV layers, 8 islands, positive areas, 0.015625 to 0.984375 with minimum chart gap 33.95 texels at 1024. Maximum principal stretch ratio on the bent wires 5.60 full and 5.73 reduced. No conspicuous pulled markings. Handedness follows island orientation. Full FBX carries tangent and binormal sets. Derived the reduced basis from UV gradients for inspection.",
+    "maps": "All 1024 square. Embedded albedo, normal and packed AO/roughness/metal match the separate images. Smoothness alpha is inverse roughness, red equals metallic. Both FBX files reference the four loose albedo, normal, roughness and metallic maps. Bilinear samples on chart vertices and face centres give metallic 236 on all bare metal and 0 on the grip. Minimum mapped normal to face dot 0.82901 GLB, 0.82899 full FBX, 0.76750 LOD1 over 85140, 85140 and 49500 samples. Alternate light, greyscale, ten small projections and enlarged views show a stable rim and folded silhouette.",
+    "collider": "Three closed convex FBX pieces, 44/12/12 triangles. Main Z0 to 61.8 with sole X -85.5 to 76.5 and Y +/-47, versus visual sole X -83.5 to 74.5 and Y +/-45. Grip box Z57 to 73, pivot box Z25 to 68. Both overlap the main hull, simplifying the loop opening and clearances without changing floor or top height."
+  },
+  "verdict": "PASS",
+  "severity_counts": {
+    "S0": 0,
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+  }
+}

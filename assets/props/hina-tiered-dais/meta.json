@@ -1,0 +1,58 @@
+{
+  "id": "hina-tiered-dais",
+  "name_ja": "緋毛氈の三段雛壇",
+  "name_en": "Three-Tier Hina Doll Stand",
+  "category": "hinamatsuri",
+  "budget_tier": "small",
+  "tags": [
+    "雛壇",
+    "三段飾り",
+    "ひな祭り",
+    "桃の節句",
+    "緋毛氈",
+    "房飾り",
+    "台",
+    "雛人形",
+    "hinamatsuri",
+    "stand",
+    "festival",
+    "hina dolls",
+    "tiers",
+    "felt",
+    "fringe"
+  ],
+  "description_ja": "幅46.5cmの黒塗りの雛壇です。高さ6.1cmずつの三段に緋毛氈を敷き、縁に金糸と五色の房をあしらいました。",
+  "description_en": "A black lacquer stand for Hina dolls. Each of its three steps rises 6.1 cm and is covered in red felt with a five-colour fringe and gold thread.",
+  "license": "CC0-1.0",
+  "triangles": 1976,
+  "lod1_triangles": 1016,
+  "collider_triangles": 36,
+  "dimensions_m": [
+    0.465,
+    0.315,
+    0.183
+  ],
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "has_glass": false,
+  "has_emission": false,
+  "formats": [
+    "fbx",
+    "glb",
+    "collider",
+    "lod1",
+    "unitypackage"
+  ],
+  "pbr_maps": [
+    "albedo",
+    "ao",
+    "metallic",
+    "metallic_smoothness",
+    "normal",
+    "roughness"
+  ],
+  "script_path": "scripts/props/hinamatsuri/hina-tiered-dais.py",
+  "hard_gate_pass": true,
+  "unity_verified": true,
+  "unity_version": "2022.3.22f1"
+}

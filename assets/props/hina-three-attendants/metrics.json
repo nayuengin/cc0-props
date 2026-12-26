@@ -1,0 +1,215 @@
+{
+  "prop_id": "hina-three-attendants",
+  "budget_tier": "small",
+  "budget_range_tris": [
+    150,
+    2000
+  ],
+  "triangles": 1996,
+  "polygons": 1082,
+  "vertices": 1002,
+  "invalid_vertices": 0,
+  "degenerate_faces": 0,
+  "zero_length_edges": 0,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "loose_vertices": 0,
+  "missing_material_faces": 0,
+  "uv_layers_min": 2,
+  "bbox_min_m": [
+    -0.125,
+    -0.0375,
+    0.0
+  ],
+  "bbox_max_m": [
+    0.125,
+    0.0375,
+    0.11
+  ],
+  "dimensions_m": [
+    0.25,
+    0.075,
+    0.11
+  ],
+  "center_of_mass_m": [
+    -0.00071,
+    0.00365,
+    0.04153
+  ],
+  "stability_margin_m": 0.02012,
+  "wall_mounted": false,
+  "grounded_ok": true,
+  "centered_ok": true,
+  "stable_ok": true,
+  "within_budget": true,
+  "hard_gate_pass": true,
+  "hard_gate_errors": [],
+  "parts": [
+    {
+      "name": "Hina dolls",
+      "triangles": 1996,
+      "vertices": 1002,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_hina-three-attendants"
+      ],
+      "bbox_min_m": [
+        -0.125,
+        -0.0375,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.125,
+        0.0375,
+        0.11
+      ]
+    }
+  ],
+  "built_at_utc": "2026-12-26T06:52:49.826698+00:00",
+  "blender_version": "4.5.13 LTS",
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "lod1_triangles": 1612,
+  "collider_triangles": 108,
+  "collider_mode": "convex",
+  "has_glass": false,
+  "has_emission": false,
+  "files": {
+    "fbx": {
+      "name": "hina-three-attendants.fbx",
+      "bytes": 176764,
+      "sha256": "271dee162df38c0abd19547a2892dbab3313968a8c3f2afe9270fa5f76822fb1"
+    },
+    "glb": {
+      "name": "hina-three-attendants.glb",
+      "bytes": 2038416,
+      "sha256": "71517f72b8a30c82da9fc87d9349a0caaf9b717d0ce3d0037e39c2f4c6c6f67c"
+    },
+    "collider": {
+      "name": "hina-three-attendants_collider.fbx",
+      "bytes": 17404,
+      "sha256": "33c90a8dc4c047585eace702edbcc392a09bc52d02e680029a08a4ee441dacba"
+    },
+    "lod1": {
+      "name": "hina-three-attendants_lod1.fbx",
+      "bytes": 149708,
+      "sha256": "8ea1f6f233892e744301f31ebd7f0bb02da0ff991458a19eae41bea4f8efe813"
+    }
+  },
+  "textures": {
+    "albedo": {
+      "name": "albedo.png",
+      "bytes": 472966
+    },
+    "roughness": {
+      "name": "roughness.png",
+      "bytes": 309606
+    },
+    "metallic": {
+      "name": "metallic.png",
+      "bytes": 64518
+    },
+    "normal": {
+      "name": "normal.png",
+      "bytes": 510790
+    },
+    "ao": {
+      "name": "ao.png",
+      "bytes": 262932
+    },
+    "metallic_smoothness": {
+      "name": "metallic_smoothness.png",
+      "bytes": 554912
+    }
+  },
+  "reimport": {
+    "fbx": {
+      "ok": true,
+      "file": "hina-three-attendants.fbx",
+      "file_bytes": 176764,
+      "mesh_objects": 1,
+      "vertices": 1002,
+      "triangles": 1996,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_hina-three-attendants"
+      ],
+      "bbox_min_m": [
+        -0.125,
+        -0.0375,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.125,
+        0.0375,
+        0.11
+      ],
+      "dimensions_m": [
+        0.25,
+        0.075,
+        0.11
+      ]
+    },
+    "lod1": {
+      "ok": true,
+      "file": "hina-three-attendants_lod1.fbx",
+      "file_bytes": 149708,
+      "mesh_objects": 1,
+      "vertices": 810,
+      "triangles": 1612,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_hina-three-attendants"
+      ],
+      "bbox_min_m": [
+        -0.125,
+        -0.0375,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.125,
+        0.0375,
+        0.11
+      ],
+      "dimensions_m": [
+        0.25,
+        0.075,
+        0.11
+      ]
+    },
+    "glb": {
+      "ok": true,
+      "file": "hina-three-attendants.glb",
+      "file_bytes": 2038416,
+      "mesh_objects": 1,
+      "vertices": 1607,
+      "triangles": 1996,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_hina-three-attendants"
+      ],
+      "bbox_min_m": [
+        -0.125,
+        -0.0375,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.125,
+        0.0375,
+        0.11
+      ],
+      "dimensions_m": [
+        0.25,
+        0.075,
+        0.11
+      ]
+    }
+  }
+}

@@ -1,0 +1,215 @@
+{
+  "prop_id": "dual-monitor-arm",
+  "budget_tier": "furniture",
+  "budget_range_tris": [
+    600,
+    8000
+  ],
+  "triangles": 7856,
+  "polygons": 4790,
+  "vertices": 3898,
+  "invalid_vertices": 0,
+  "degenerate_faces": 0,
+  "zero_length_edges": 0,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "loose_vertices": 0,
+  "missing_material_faces": 0,
+  "uv_layers_min": 2,
+  "bbox_min_m": [
+    -0.445,
+    -0.118,
+    0.0
+  ],
+  "bbox_max_m": [
+    0.445,
+    0.118,
+    0.49
+  ],
+  "dimensions_m": [
+    0.89,
+    0.236,
+    0.49
+  ],
+  "center_of_mass_m": [
+    0.0,
+    0.0022,
+    0.26732
+  ],
+  "stability_margin_m": 0.0142,
+  "wall_mounted": false,
+  "grounded_ok": true,
+  "centered_ok": true,
+  "stable_ok": true,
+  "within_budget": true,
+  "hard_gate_pass": true,
+  "hard_gate_errors": [],
+  "parts": [
+    {
+      "name": "Monitor bracket",
+      "triangles": 7856,
+      "vertices": 3898,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_dual-monitor-arm"
+      ],
+      "bbox_min_m": [
+        -0.445,
+        -0.118,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.445,
+        0.118,
+        0.49
+      ]
+    }
+  ],
+  "built_at_utc": "2026-12-26T06:35:42.499875+00:00",
+  "blender_version": "4.5.13 LTS",
+  "texture_resolution": 2048,
+  "has_lod1": true,
+  "lod1_triangles": 4296,
+  "collider_triangles": 312,
+  "collider_mode": "boxes",
+  "has_glass": false,
+  "has_emission": false,
+  "files": {
+    "fbx": {
+      "name": "dual-monitor-arm.fbx",
+      "bytes": 655948,
+      "sha256": "744d32386eb8b82550ad8eca917f85940b4757404534b19677ac2dc47301219c"
+    },
+    "glb": {
+      "name": "dual-monitor-arm.glb",
+      "bytes": 8035544,
+      "sha256": "5e92f38e09efac554902a93f5a8d49073ae65b616b70f94fd774bda1b44f0cd4"
+    },
+    "collider": {
+      "name": "dual-monitor-arm_collider.fbx",
+      "bytes": 58492,
+      "sha256": "ac5a308828cdccf0479f9ae121f8a4aafa7d59290f9b75df07691924eb9f3c8d"
+    },
+    "lod1": {
+      "name": "dual-monitor-arm_lod1.fbx",
+      "bytes": 366236,
+      "sha256": "8c31e534daa903ddf7fb1fec81ff8c6d4b0462c0465a2b0eee1ab2633cfe9ec6"
+    }
+  },
+  "textures": {
+    "albedo": {
+      "name": "albedo.png",
+      "bytes": 2328006
+    },
+    "roughness": {
+      "name": "roughness.png",
+      "bytes": 1234791
+    },
+    "metallic": {
+      "name": "metallic.png",
+      "bytes": 62939
+    },
+    "normal": {
+      "name": "normal.png",
+      "bytes": 1848571
+    },
+    "ao": {
+      "name": "ao.png",
+      "bytes": 959259
+    },
+    "metallic_smoothness": {
+      "name": "metallic_smoothness.png",
+      "bytes": 1848489
+    }
+  },
+  "reimport": {
+    "fbx": {
+      "ok": true,
+      "file": "dual-monitor-arm.fbx",
+      "file_bytes": 655948,
+      "mesh_objects": 1,
+      "vertices": 3898,
+      "triangles": 7856,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_dual-monitor-arm"
+      ],
+      "bbox_min_m": [
+        -0.445,
+        -0.118,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.445,
+        0.118,
+        0.49
+      ],
+      "dimensions_m": [
+        0.89,
+        0.236,
+        0.49
+      ]
+    },
+    "lod1": {
+      "ok": true,
+      "file": "dual-monitor-arm_lod1.fbx",
+      "file_bytes": 366236,
+      "mesh_objects": 1,
+      "vertices": 2118,
+      "triangles": 4296,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_dual-monitor-arm"
+      ],
+      "bbox_min_m": [
+        -0.445,
+        -0.118,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.445,
+        0.118,
+        0.49
+      ],
+      "dimensions_m": [
+        0.89,
+        0.236,
+        0.49
+      ]
+    },
+    "glb": {
+      "ok": true,
+      "file": "dual-monitor-arm.glb",
+      "file_bytes": 8035544,
+      "mesh_objects": 1,
+      "vertices": 7203,
+      "triangles": 7856,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_dual-monitor-arm"
+      ],
+      "bbox_min_m": [
+        -0.445,
+        -0.118,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.445,
+        0.118,
+        0.49
+      ],
+      "dimensions_m": [
+        0.89,
+        0.236,
+        0.49
+      ]
+    }
+  }
+}

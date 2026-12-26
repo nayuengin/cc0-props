@@ -1,0 +1,215 @@
+{
+  "prop_id": "cast-iron-bollard",
+  "budget_tier": "medium",
+  "budget_range_tris": [
+    400,
+    5000
+  ],
+  "triangles": 4480,
+  "polygons": 2368,
+  "vertices": 2242,
+  "invalid_vertices": 0,
+  "degenerate_faces": 0,
+  "zero_length_edges": 0,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "loose_vertices": 0,
+  "missing_material_faces": 0,
+  "uv_layers_min": 2,
+  "bbox_min_m": [
+    -0.17,
+    -0.17,
+    0.0
+  ],
+  "bbox_max_m": [
+    0.17,
+    0.17,
+    0.766
+  ],
+  "dimensions_m": [
+    0.34,
+    0.34,
+    0.766
+  ],
+  "center_of_mass_m": [
+    -0.0,
+    0.0,
+    0.27003
+  ],
+  "stability_margin_m": 0.16918,
+  "wall_mounted": false,
+  "grounded_ok": true,
+  "centered_ok": true,
+  "stable_ok": true,
+  "within_budget": true,
+  "hard_gate_pass": true,
+  "hard_gate_errors": [],
+  "parts": [
+    {
+      "name": "Cast iron",
+      "triangles": 4480,
+      "vertices": 2242,
+      "uv_layers": 2,
+      "smooth_ratio": 0.973,
+      "materials": [
+        "M_cast-iron-bollard"
+      ],
+      "bbox_min_m": [
+        -0.17,
+        -0.17,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.17,
+        0.17,
+        0.766
+      ]
+    }
+  ],
+  "built_at_utc": "2026-12-26T04:05:36.912244+00:00",
+  "blender_version": "4.5.13 LTS",
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "lod1_triangles": 1664,
+  "collider_triangles": 116,
+  "collider_mode": "convex",
+  "has_glass": false,
+  "has_emission": false,
+  "files": {
+    "fbx": {
+      "name": "cast-iron-bollard.fbx",
+      "bytes": 295580,
+      "sha256": "aef19cb8629291c498bf3087c174ff47d3656eeae4b24407cf08db6a61a83035"
+    },
+    "glb": {
+      "name": "cast-iron-bollard.glb",
+      "bytes": 4121164,
+      "sha256": "f17be6dc74f414b2eb55ffe4ffbd2accf39239be6ecbf08f3578f7fe982ff4d6"
+    },
+    "collider": {
+      "name": "cast-iron-bollard_collider.fbx",
+      "bytes": 16476,
+      "sha256": "221a6bae2942febc9a4919a0ff870f2e77d0af7019f86995afba92fb288109ae"
+    },
+    "lod1": {
+      "name": "cast-iron-bollard_lod1.fbx",
+      "bytes": 136124,
+      "sha256": "e1d7716f969618ba89be6a138a3291441bc19018da46877dd8717c241d68c6dd"
+    }
+  },
+  "textures": {
+    "albedo": {
+      "name": "albedo.png",
+      "bytes": 869565
+    },
+    "roughness": {
+      "name": "roughness.png",
+      "bytes": 502352
+    },
+    "metallic": {
+      "name": "metallic.png",
+      "bytes": 10556
+    },
+    "normal": {
+      "name": "normal.png",
+      "bytes": 1704631
+    },
+    "ao": {
+      "name": "ao.png",
+      "bytes": 440737
+    },
+    "metallic_smoothness": {
+      "name": "metallic_smoothness.png",
+      "bytes": 723669
+    }
+  },
+  "reimport": {
+    "fbx": {
+      "ok": true,
+      "file": "cast-iron-bollard.fbx",
+      "file_bytes": 295580,
+      "mesh_objects": 1,
+      "vertices": 2242,
+      "triangles": 4480,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_cast-iron-bollard"
+      ],
+      "bbox_min_m": [
+        -0.17,
+        -0.17,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.17,
+        0.17,
+        0.766
+      ],
+      "dimensions_m": [
+        0.34,
+        0.34,
+        0.766
+      ]
+    },
+    "lod1": {
+      "ok": true,
+      "file": "cast-iron-bollard_lod1.fbx",
+      "file_bytes": 136124,
+      "mesh_objects": 1,
+      "vertices": 834,
+      "triangles": 1664,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_cast-iron-bollard"
+      ],
+      "bbox_min_m": [
+        -0.17,
+        -0.17,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.17,
+        0.17,
+        0.766
+      ],
+      "dimensions_m": [
+        0.34,
+        0.34,
+        0.766
+      ]
+    },
+    "glb": {
+      "ok": true,
+      "file": "cast-iron-bollard.glb",
+      "file_bytes": 4121164,
+      "mesh_objects": 1,
+      "vertices": 2939,
+      "triangles": 4480,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_cast-iron-bollard"
+      ],
+      "bbox_min_m": [
+        -0.17,
+        -0.17,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.17,
+        0.17,
+        0.766
+      ],
+      "dimensions_m": [
+        0.34,
+        0.34,
+        0.766
+      ]
+    }
+  }
+}

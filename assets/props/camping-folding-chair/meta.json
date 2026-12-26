@@ -1,0 +1,54 @@
+{
+  "id": "camping-folding-chair",
+  "name_ja": "木の肘掛け付きキャンプチェア",
+  "name_en": "Folding Camp Chair",
+  "category": "outdoors",
+  "budget_tier": "furniture",
+  "tags": [
+    "アウトドア",
+    "キャンプ",
+    "椅子",
+    "折りたたみ椅子",
+    "キャンバス",
+    "木製肘掛け",
+    "outdoors",
+    "camping",
+    "folding chair",
+    "canvas",
+    "armrest"
+  ],
+  "description_ja": "オリーブ色の帆布を交差した金属フレームで支えるキャンプチェアです。左右の肘掛けは明るい木目で、座面の手前は革と真鍮の鋲で補強されています。",
+  "description_en": "A low camp chair with an olive canvas sling, beech armrests and crossed metal supports. Brass rivets secure leather reinforcements at the front corners.",
+  "license": "CC0-1.0",
+  "triangles": 6530,
+  "lod1_triangles": 3946,
+  "collider_triangles": 1400,
+  "dimensions_m": [
+    0.56,
+    0.52,
+    0.66
+  ],
+  "texture_resolution": 2048,
+  "has_lod1": true,
+  "has_glass": false,
+  "has_emission": false,
+  "formats": [
+    "fbx",
+    "glb",
+    "collider",
+    "lod1",
+    "unitypackage"
+  ],
+  "pbr_maps": [
+    "albedo",
+    "ao",
+    "metallic",
+    "metallic_smoothness",
+    "normal",
+    "roughness"
+  ],
+  "script_path": "scripts/props/outdoors/camping-folding-chair.py",
+  "hard_gate_pass": true,
+  "unity_verified": true,
+  "unity_version": "2022.3.22f1"
+}

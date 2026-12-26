@@ -1,8 +1,8 @@
 {
   "unityVersion": "2022.3.22f1",
-  "verifiedAtUtc": "2026-12-26T04:14:57.5546563Z",
-  "totalProps": 116,
-  "passedProps": 116,
+  "verifiedAtUtc": "2026-12-26T07:59:58.7102370Z",
+  "totalProps": 166,
+  "passedProps": 166,
   "results": [
     {
       "propId": "acoustic-desk-divider",
@@ -78,7 +78,8 @@
       "hasLod1": true,
       "hasCollider": true,
       "unityPackageExported": true,
-      "unityPackageBytes": 3098114
+      "unityPackageBytes": 3098114,
+      "materialsBound": true
     },
     {
       "propId": "airpot-coffee-server",
@@ -154,7 +155,8 @@
       "hasLod1": true,
       "hasCollider": true,
       "unityPackageExported": true,
-      "unityPackageBytes": 2402450
+      "unityPackageBytes": 2402450,
+      "materialsBound": true
     },
     {
       "propId": "andon-floor-lantern",
@@ -186,7 +188,8 @@
       "hasLod1": true,
       "hasCollider": true,
       "unityPackageExported": true,
-      "unityPackageBytes": 2217517
+      "unityPackageBytes": 2217517,
+      "materialsBound": true
     },
     {
       "propId": "bath-water-bucket",
@@ -233,6 +236,50 @@
       "unityPackageBytes": 2055022
     },
     {
+      "propId": "bathroom-stool",
+      "category": "wellness",
+      "ok": true,
+      "error": "",
+      "vertexCount": 2937,
+      "triangleCount": 4558,
+      "subMeshCount": 1,
+      "hasUV0": true,
+      "hasUV2": true,
+      "hasValidNormals": true,
+      "boundsMin": [
+        -0.16500000655651093,
+        0.0,
+        -0.09700000286102295
+      ],
+      "boundsMax": [
+        0.16500000655651093,
+        0.18400000035762787,
+        0.09700000286102295
+      ],
+      "dimensionsM": [
+        0.33000001311302185,
+        0.18400000035762787,
+        0.1940000057220459
+      ],
+      "groundedOk": true,
+      "hasLod1": true,
+      "hasCollider": true,
+      "colliderCount": 8,
+      "colliderMin": [
+        -0.16500000655651093,
+        0.0,
+        -0.09700000286102295
+      ],
+      "colliderMax": [
+        0.16500000655651093,
+        0.18400000035762787,
+        0.09700000286102295
+      ],
+      "materialsBound": true,
+      "unityPackageExported": true,
+      "unityPackageBytes": 3452606
+    },
+    {
       "propId": "beach-parasol-striped",
       "category": "seasonal",
       "ok": true,
@@ -262,7 +309,8 @@
       "hasLod1": true,
       "hasCollider": true,
       "unityPackageExported": true,
-      "unityPackageBytes": 5271567
+      "unityPackageBytes": 5271567,
+      "materialsBound": true
     },
     {
       "propId": "bean-roasting-pan",
@@ -338,7 +386,8 @@
       "hasLod1": true,
       "hasCollider": true,
       "unityPackageExported": true,
-      "unityPackageBytes": 712932
+      "unityPackageBytes": 712932,
+      "materialsBound": true
     },
     {
       "propId": "bonbori-lantern",
@@ -383,6 +432,50 @@
       "materialsBound": true,
       "unityPackageExported": true,
       "unityPackageBytes": 2124224
+    },
+    {
+      "propId": "bongo-drums",
+      "category": "leisure",
+      "ok": true,
+      "error": "",
+      "vertexCount": 2164,
+      "triangleCount": 1916,
+      "subMeshCount": 1,
+      "hasUV0": true,
+      "hasUV2": true,
+      "hasValidNormals": true,
+      "boundsMin": [
+        -0.16899999976158142,
+        0.0,
+        -0.08399999886751175
+      ],
+      "boundsMax": [
+        0.16899999976158142,
+        0.16899999976158142,
+        0.08399999886751175
+      ],
+      "dimensionsM": [
+        0.33799999952316284,
+        0.16899999976158142,
+        0.1679999977350235
+      ],
+      "groundedOk": true,
+      "hasLod1": true,
+      "hasCollider": true,
+      "colliderCount": 3,
+      "colliderMin": [
+        -0.16899999976158142,
+        0.0,
+        -0.08399999886751175
+      ],
+      "colliderMax": [
+        0.1690000295639038,
+        0.16899999976158142,
+        0.08399998396635056
+      ],
+      "materialsBound": true,
+      "unityPackageExported": true,
+      "unityPackageBytes": 2942955
     },
     {
       "propId": "bowling-pin",
@@ -458,7 +551,8 @@
       "hasLod1": true,
       "hasCollider": true,
       "unityPackageExported": true,
-      "unityPackageBytes": 2886529
+      "unityPackageBytes": 2886529,
+      "materialsBound": true
     },
     {
       "propId": "calligraphy-inkstone",
@@ -505,6 +599,50 @@
       "unityPackageBytes": 1403469
     },
     {
+      "propId": "camping-folding-chair",
+      "category": "outdoors",
+      "ok": true,
+      "error": "",
+      "vertexCount": 5355,
+      "triangleCount": 6530,
+      "subMeshCount": 1,
+      "hasUV0": true,
+      "hasUV2": true,
+      "hasValidNormals": true,
+      "boundsMin": [
+        -0.2800000011920929,
+        0.0,
+        -0.25999999046325684
+      ],
+      "boundsMax": [
+        0.2800000011920929,
+        0.6600000262260437,
+        0.25999999046325684
+      ],
+      "dimensionsM": [
+        0.5600000023841858,
+        0.6600000262260437,
+        0.5199999809265137
+      ],
+      "groundedOk": true,
+      "hasLod1": true,
+      "hasCollider": true,
+      "colliderCount": 44,
+      "colliderMin": [
+        -0.27900001406669617,
+        0.0,
+        -0.25999999046325684
+      ],
+      "colliderMax": [
+        0.2789999544620514,
+        0.6600000262260437,
+        0.25999999046325684
+      ],
+      "materialsBound": true,
+      "unityPackageExported": true,
+      "unityPackageBytes": 11451659
+    },
+    {
       "propId": "camping-led-lantern",
       "category": "lighting",
       "ok": true,
@@ -534,7 +672,140 @@
       "hasLod1": true,
       "hasCollider": true,
       "unityPackageExported": true,
-      "unityPackageBytes": 2453666
+      "unityPackageBytes": 2454671,
+      "materialsBound": true
+    },
+    {
+      "propId": "camping-mess-tin",
+      "category": "outdoors",
+      "ok": true,
+      "error": "",
+      "vertexCount": 1835,
+      "triangleCount": 1892,
+      "subMeshCount": 1,
+      "hasUV0": true,
+      "hasUV2": true,
+      "hasValidNormals": true,
+      "boundsMin": [
+        -0.09099999815225601,
+        0.0,
+        -0.05249999836087227
+      ],
+      "boundsMax": [
+        0.09099999815225601,
+        0.0729999989271164,
+        0.05249999836087227
+      ],
+      "dimensionsM": [
+        0.18199999630451202,
+        0.0729999989271164,
+        0.10499999672174454
+      ],
+      "groundedOk": true,
+      "hasLod1": true,
+      "hasCollider": true,
+      "colliderCount": 3,
+      "colliderMin": [
+        -0.09099999815225601,
+        0.0,
+        -0.05169999971985817
+      ],
+      "colliderMax": [
+        0.09019999951124191,
+        0.0729999989271164,
+        0.05169999971985817
+      ],
+      "materialsBound": true,
+      "unityPackageExported": true,
+      "unityPackageBytes": 2919036
+    },
+    {
+      "propId": "camping-tent-peg",
+      "category": "outdoors",
+      "ok": true,
+      "error": "",
+      "vertexCount": 1418,
+      "triangleCount": 1902,
+      "subMeshCount": 1,
+      "hasUV0": true,
+      "hasUV2": true,
+      "hasValidNormals": true,
+      "boundsMin": [
+        -0.02637000009417534,
+        0.0,
+        -0.10899999737739563
+      ],
+      "boundsMax": [
+        0.02637000009417534,
+        0.01600000075995922,
+        0.10899999737739563
+      ],
+      "dimensionsM": [
+        0.05274999886751175,
+        0.01600000075995922,
+        0.21799999475479126
+      ],
+      "groundedOk": true,
+      "hasLod1": true,
+      "hasCollider": true,
+      "colliderCount": 8,
+      "colliderMin": [
+        -0.026374999433755875,
+        0.0,
+        -0.10899999737739563
+      ],
+      "colliderMax": [
+        0.02562500163912773,
+        0.01600000075995922,
+        0.10599999129772186
+      ],
+      "materialsBound": true,
+      "unityPackageExported": true,
+      "unityPackageBytes": 3071240
+    },
+    {
+      "propId": "cast-iron-bollard",
+      "category": "outdoors",
+      "ok": true,
+      "error": "",
+      "vertexCount": 2939,
+      "triangleCount": 4480,
+      "subMeshCount": 1,
+      "hasUV0": true,
+      "hasUV2": true,
+      "hasValidNormals": true,
+      "boundsMin": [
+        -0.17000000178813934,
+        0.0,
+        -0.17000000178813934
+      ],
+      "boundsMax": [
+        0.17000000178813934,
+        0.765999972820282,
+        0.17000000178813934
+      ],
+      "dimensionsM": [
+        0.3400000035762787,
+        0.765999972820282,
+        0.3400000035762787
+      ],
+      "groundedOk": true,
+      "hasLod1": true,
+      "hasCollider": true,
+      "colliderCount": 3,
+      "colliderMin": [
+        -0.17000000178813934,
+        0.0,
+        -0.17000000178813934
+      ],
+      "colliderMax": [
+        0.17000000178813934,
+        0.765999972820282,
+        0.17000000178813934
+      ],
+      "materialsBound": true,
+      "unityPackageExported": true,
+      "unityPackageBytes": 4076070
     },
     {
       "propId": "cast-iron-skillet",
@@ -566,7 +837,8 @@
       "hasLod1": true,
       "hasCollider": true,
       "unityPackageExported": true,
-      "unityPackageBytes": 900182
+      "unityPackageBytes": 900182,
+      "materialsBound": true
     },
     {
       "propId": "cast-iron-skillet-enameled",
@@ -598,7 +870,8 @@
       "hasLod1": true,
       "hasCollider": true,
       "unityPackageExported": true,
-      "unityPackageBytes": 4144935
+      "unityPackageBytes": 4144935,
+      "materialsBound": true
     },
     {
       "propId": "ceramic-mug-speckled",
@@ -630,7 +903,8 @@
       "hasLod1": true,
       "hasCollider": true,
       "unityPackageExported": true,
-      "unityPackageBytes": 2161970
+      "unityPackageBytes": 2161970,
+      "materialsBound": true
     },
     {
       "propId": "chabudai-low-table",
@@ -662,7 +936,8 @@
       "hasLod1": true,
       "hasCollider": true,
       "unityPackageExported": true,
-      "unityPackageBytes": 10057939
+      "unityPackageBytes": 10057939,
+      "materialsBound": true
     },
     {
       "propId": "cheese-wheel-board",
@@ -694,7 +969,8 @@
       "hasLod1": true,
       "hasCollider": true,
       "unityPackageExported": true,
-      "unityPackageBytes": 4549638
+      "unityPackageBytes": 4549638,
+      "materialsBound": true
     },
     {
       "propId": "christmas-gift-boxes",
@@ -726,7 +1002,52 @@
       "hasLod1": true,
       "hasCollider": true,
       "unityPackageExported": true,
-      "unityPackageBytes": 3772585
+      "unityPackageBytes": 3772585,
+      "materialsBound": true
+    },
+    {
+      "propId": "clam-shell-game",
+      "category": "hinamatsuri",
+      "ok": true,
+      "error": "",
+      "vertexCount": 1202,
+      "triangleCount": 1904,
+      "subMeshCount": 1,
+      "hasUV0": true,
+      "hasUV2": true,
+      "hasValidNormals": true,
+      "boundsMin": [
+        -0.06767000257968903,
+        0.0,
+        -0.026510000228881836
+      ],
+      "boundsMax": [
+        0.06767000257968903,
+        0.029559999704360962,
+        0.026510000228881836
+      ],
+      "dimensionsM": [
+        0.13535000383853912,
+        0.029559999704360962,
+        0.05302000045776367
+      ],
+      "groundedOk": true,
+      "hasLod1": true,
+      "hasCollider": true,
+      "colliderCount": 30,
+      "colliderMin": [
+        -0.06767262518405914,
+        0.0,
+        -0.026509154587984085
+      ],
+      "colliderMax": [
+        0.06767261028289795,
+        0.0291423462331295,
+        0.026509154587984085
+      ],
+      "materialsBound": true,
+      "unityPackageExported": true,
+      "unityPackageBytes": 2431314
     },
     {
       "propId": "claw-hammer-hickory",
@@ -758,7 +1079,8 @@
       "hasLod1": true,
       "hasCollider": true,
       "unityPackageExported": true,
-      "unityPackageBytes": 1798494
+      "unityPackageBytes": 1798494,
+      "materialsBound": true
     },
     {
       "propId": "clipboard-notes",
@@ -790,7 +1112,8 @@
       "hasLod1": true,
       "hasCollider": true,
       "unityPackageExported": true,
-      "unityPackageBytes": 6574186
+      "unityPackageBytes": 6574186,
+      "materialsBound": true
     },
     {
       "propId": "conference-speakerphone",
@@ -866,7 +1189,8 @@
       "hasLod1": true,
       "hasCollider": true,
       "unityPackageExported": true,
-      "unityPackageBytes": 4400287
+      "unityPackageBytes": 4400287,
+      "materialsBound": true
     },
     {
       "propId": "daruma-wooden-stand",
@@ -913,6 +1237,50 @@
       "unityPackageBytes": 3398454
     },
     {
+      "propId": "demon-target-board",
+      "category": "setsubun",
+      "ok": true,
+      "error": "",
+      "vertexCount": 1590,
+      "triangleCount": 1700,
+      "subMeshCount": 1,
+      "hasUV0": true,
+      "hasUV2": true,
+      "hasValidNormals": true,
+      "boundsMin": [
+        -0.15000000596046448,
+        0.0,
+        -0.11208999902009964
+      ],
+      "boundsMax": [
+        0.15000000596046448,
+        0.36041998863220215,
+        0.11208999902009964
+      ],
+      "dimensionsM": [
+        0.30000001192092896,
+        0.36041998863220215,
+        0.22418999671936035
+      ],
+      "groundedOk": true,
+      "hasLod1": true,
+      "hasCollider": true,
+      "colliderCount": 7,
+      "colliderMin": [
+        -0.15000000596046448,
+        0.0,
+        -0.11209280788898468
+      ],
+      "colliderMax": [
+        0.15000000596046448,
+        0.36100804805755615,
+        0.11002121865749359
+      ],
+      "materialsBound": true,
+      "unityPackageExported": true,
+      "unityPackageBytes": 2383395
+    },
+    {
       "propId": "desk-fan-retro",
       "category": "electronics",
       "ok": true,
@@ -942,7 +1310,8 @@
       "hasLod1": true,
       "hasCollider": true,
       "unityPackageExported": true,
-      "unityPackageBytes": 5252958
+      "unityPackageBytes": 5252958,
+      "materialsBound": true
     },
     {
       "propId": "desktop-tape-dispenser",
@@ -1062,7 +1431,52 @@
       "hasLod1": true,
       "hasCollider": true,
       "unityPackageExported": true,
-      "unityPackageBytes": 5823341
+      "unityPackageBytes": 5823341,
+      "materialsBound": true
+    },
+    {
+      "propId": "dual-monitor-arm",
+      "category": "office",
+      "ok": true,
+      "error": "",
+      "vertexCount": 7121,
+      "triangleCount": 7856,
+      "subMeshCount": 1,
+      "hasUV0": true,
+      "hasUV2": true,
+      "hasValidNormals": true,
+      "boundsMin": [
+        -0.4449999928474426,
+        0.0,
+        -0.11800000071525574
+      ],
+      "boundsMax": [
+        0.4449999928474426,
+        0.49000000953674316,
+        0.11800000071525574
+      ],
+      "dimensionsM": [
+        0.8899999856948853,
+        0.49000000953674316,
+        0.23600000143051147
+      ],
+      "groundedOk": true,
+      "hasLod1": true,
+      "hasCollider": true,
+      "colliderCount": 26,
+      "colliderMin": [
+        -0.4429999887943268,
+        0.0,
+        -0.11550000309944153
+      ],
+      "colliderMax": [
+        0.4429999887943268,
+        0.49000000953674316,
+        0.11800000071525574
+      ],
+      "materialsBound": true,
+      "unityPackageExported": true,
+      "unityPackageBytes": 7887838
     },
     {
       "propId": "dumbbell-rubber",
@@ -1153,6 +1567,50 @@
       "unityPackageBytes": 3154399
     },
     {
+      "propId": "enamel-canteen",
+      "category": "outdoors",
+      "ok": true,
+      "error": "",
+      "vertexCount": 1555,
+      "triangleCount": 1960,
+      "subMeshCount": 1,
+      "hasUV0": true,
+      "hasUV2": true,
+      "hasValidNormals": true,
+      "boundsMin": [
+        -0.09600000083446503,
+        0.0,
+        -0.035999998450279236
+      ],
+      "boundsMax": [
+        0.09600000083446503,
+        0.15199999511241913,
+        0.035999998450279236
+      ],
+      "dimensionsM": [
+        0.19200000166893005,
+        0.15199999511241913,
+        0.07199999690055847
+      ],
+      "groundedOk": true,
+      "hasLod1": true,
+      "hasCollider": true,
+      "colliderCount": 2,
+      "colliderMin": [
+        -0.09600000083446503,
+        0.0,
+        -0.035999998450279236
+      ],
+      "colliderMax": [
+        0.09600000083446503,
+        0.15199999511241913,
+        0.035999998450279236
+      ],
+      "materialsBound": true,
+      "unityPackageExported": true,
+      "unityPackageBytes": 2519724
+    },
+    {
       "propId": "espresso-machine-compact",
       "category": "electronics",
       "ok": true,
@@ -1182,7 +1640,8 @@
       "hasLod1": true,
       "hasCollider": true,
       "unityPackageExported": true,
-      "unityPackageBytes": 6396035
+      "unityPackageBytes": 6396035,
+      "materialsBound": true
     },
     {
       "propId": "espresso-machine-compact-cream",
@@ -1214,7 +1673,52 @@
       "hasLod1": true,
       "hasCollider": true,
       "unityPackageExported": true,
-      "unityPackageBytes": 5153427
+      "unityPackageBytes": 5153427,
+      "materialsBound": true
+    },
+    {
+      "propId": "fiddle-leaf-planter",
+      "category": "plants",
+      "ok": true,
+      "error": "",
+      "vertexCount": 4662,
+      "triangleCount": 4930,
+      "subMeshCount": 1,
+      "hasUV0": true,
+      "hasUV2": true,
+      "hasValidNormals": true,
+      "boundsMin": [
+        -0.25953999161720276,
+        0.0,
+        -0.24794000387191772
+      ],
+      "boundsMax": [
+        0.25953999161720276,
+        1.0756900310516357,
+        0.24794000387191772
+      ],
+      "dimensionsM": [
+        0.519070029258728,
+        1.0756900310516357,
+        0.49588000774383545
+      ],
+      "groundedOk": true,
+      "hasLod1": true,
+      "hasCollider": true,
+      "colliderCount": 10,
+      "colliderMin": [
+        -0.2595369219779968,
+        0.0,
+        -0.24793943762779236
+      ],
+      "colliderMax": [
+        0.2595369219779968,
+        1.0756944417953491,
+        0.24793943762779236
+      ],
+      "materialsBound": true,
+      "unityPackageExported": true,
+      "unityPackageBytes": 10917636
     },
     {
       "propId": "file-magazine-holder",
@@ -1437,6 +1941,50 @@
       "unityPackageBytes": 6917941
     },
     {
+      "propId": "fukubukuro-lucky-bag",
+      "category": "new-year",
+      "ok": true,
+      "error": "",
+      "vertexCount": 2112,
+      "triangleCount": 1972,
+      "subMeshCount": 1,
+      "hasUV0": true,
+      "hasUV2": true,
+      "hasValidNormals": true,
+      "boundsMin": [
+        -0.13500000536441803,
+        0.0,
+        -0.05999999865889549
+      ],
+      "boundsMax": [
+        0.13500000536441803,
+        0.3647800087928772,
+        0.05999999865889549
+      ],
+      "dimensionsM": [
+        0.27000001072883606,
+        0.3647800087928772,
+        0.11999999731779099
+      ],
+      "groundedOk": true,
+      "hasLod1": true,
+      "hasCollider": true,
+      "colliderCount": 15,
+      "colliderMin": [
+        -0.134863018989563,
+        0.0,
+        -0.05973226577043533
+      ],
+      "colliderMax": [
+        0.134863018989563,
+        0.36478084325790405,
+        0.05973226577043533
+      ],
+      "materialsBound": true,
+      "unityPackageExported": true,
+      "unityPackageBytes": 2556608
+    },
+    {
       "propId": "gold-byobu-screen",
       "category": "hinamatsuri",
       "ok": true,
@@ -1569,6 +2117,94 @@
       "unityPackageBytes": 1738004
     },
     {
+      "propId": "hamaya-arrow",
+      "category": "new-year",
+      "ok": true,
+      "error": "",
+      "vertexCount": 1646,
+      "triangleCount": 1992,
+      "subMeshCount": 1,
+      "hasUV0": true,
+      "hasUV2": true,
+      "hasValidNormals": true,
+      "boundsMin": [
+        -0.04349999874830246,
+        0.0,
+        -0.02199999988079071
+      ],
+      "boundsMax": [
+        0.04349999874830246,
+        0.4650000035762787,
+        0.02199999988079071
+      ],
+      "dimensionsM": [
+        0.08699999749660492,
+        0.4650000035762787,
+        0.04399999976158142
+      ],
+      "groundedOk": true,
+      "hasLod1": true,
+      "hasCollider": true,
+      "colliderCount": 6,
+      "colliderMin": [
+        -0.04349999874830246,
+        0.0,
+        -0.0201602540910244
+      ],
+      "colliderMax": [
+        0.04349999874830246,
+        0.4650000035762787,
+        0.021500002592802048
+      ],
+      "materialsBound": true,
+      "unityPackageExported": true,
+      "unityPackageBytes": 3249414
+    },
+    {
+      "propId": "hand-mirror",
+      "category": "wellness",
+      "ok": true,
+      "error": "",
+      "vertexCount": 1888,
+      "triangleCount": 1840,
+      "subMeshCount": 1,
+      "hasUV0": true,
+      "hasUV2": true,
+      "hasValidNormals": true,
+      "boundsMin": [
+        -0.06599999964237213,
+        0.0,
+        -0.007000000216066837
+      ],
+      "boundsMax": [
+        0.06599999964237213,
+        0.24199999868869781,
+        0.007000000216066837
+      ],
+      "dimensionsM": [
+        0.13199999928474426,
+        0.24199999868869781,
+        0.014000000432133675
+      ],
+      "groundedOk": true,
+      "hasLod1": true,
+      "hasCollider": true,
+      "colliderCount": 4,
+      "colliderMin": [
+        -0.06599999964237213,
+        0.0,
+        -0.007000000216066837
+      ],
+      "colliderMax": [
+        0.06599999964237213,
+        0.24199998378753662,
+        0.007000000216066837
+      ],
+      "materialsBound": true,
+      "unityPackageExported": true,
+      "unityPackageBytes": 1084498
+    },
+    {
       "propId": "hardcover-book-stack",
       "category": "books-stationery",
       "ok": true,
@@ -1598,7 +2234,52 @@
       "hasLod1": true,
       "hasCollider": true,
       "unityPackageExported": true,
-      "unityPackageBytes": 8781256
+      "unityPackageBytes": 8781256,
+      "materialsBound": true
+    },
+    {
+      "propId": "hiiragi-iwashi",
+      "category": "setsubun",
+      "ok": true,
+      "error": "",
+      "vertexCount": 2053,
+      "triangleCount": 1996,
+      "subMeshCount": 1,
+      "hasUV0": true,
+      "hasUV2": true,
+      "hasValidNormals": true,
+      "boundsMin": [
+        -0.11866000294685364,
+        0.0,
+        -0.03415000066161156
+      ],
+      "boundsMax": [
+        0.11866000294685364,
+        0.2460000067949295,
+        0.03415000066161156
+      ],
+      "dimensionsM": [
+        0.23733000457286835,
+        0.2460000067949295,
+        0.06830000132322311
+      ],
+      "groundedOk": true,
+      "hasLod1": true,
+      "hasCollider": true,
+      "colliderCount": 8,
+      "colliderMin": [
+        -0.11881173402070999,
+        0.0,
+        -0.03321882337331772
+      ],
+      "colliderMax": [
+        0.11879297345876694,
+        0.24588048458099365,
+        0.03263102471828461
+      ],
+      "materialsBound": true,
+      "unityPackageExported": true,
+      "unityPackageBytes": 2914213
     },
     {
       "propId": "hina-arare-bowl",
@@ -1643,6 +2324,270 @@
       "materialsBound": true,
       "unityPackageExported": true,
       "unityPackageBytes": 2884711
+    },
+    {
+      "propId": "hina-five-musicians",
+      "category": "hinamatsuri",
+      "ok": true,
+      "error": "",
+      "vertexCount": 1713,
+      "triangleCount": 1972,
+      "subMeshCount": 1,
+      "hasUV0": true,
+      "hasUV2": true,
+      "hasValidNormals": true,
+      "boundsMin": [
+        -0.1850000023841858,
+        0.0,
+        -0.036249998956918716
+      ],
+      "boundsMax": [
+        0.1850000023841858,
+        0.10999999940395355,
+        0.036249998956918716
+      ],
+      "dimensionsM": [
+        0.3700000047683716,
+        0.10999999940395355,
+        0.07249999791383743
+      ],
+      "groundedOk": true,
+      "hasLod1": true,
+      "hasCollider": true,
+      "colliderCount": 5,
+      "colliderMin": [
+        -0.18299999833106995,
+        0.0,
+        -0.03474999964237213
+      ],
+      "colliderMax": [
+        0.18299999833106995,
+        0.10999999940395355,
+        0.03424999862909317
+      ],
+      "materialsBound": true,
+      "unityPackageExported": true,
+      "unityPackageBytes": 2537728
+    },
+    {
+      "propId": "hina-imperial-pair",
+      "category": "hinamatsuri",
+      "ok": true,
+      "error": "",
+      "vertexCount": 1519,
+      "triangleCount": 1888,
+      "subMeshCount": 1,
+      "hasUV0": true,
+      "hasUV2": true,
+      "hasValidNormals": true,
+      "boundsMin": [
+        -0.1120000034570694,
+        0.0,
+        -0.04349999874830246
+      ],
+      "boundsMax": [
+        0.1120000034570694,
+        0.15399999916553497,
+        0.04349999874830246
+      ],
+      "dimensionsM": [
+        0.2240000069141388,
+        0.15399999916553497,
+        0.08699999749660492
+      ],
+      "groundedOk": true,
+      "hasLod1": true,
+      "hasCollider": true,
+      "colliderCount": 2,
+      "colliderMin": [
+        -0.11100000143051147,
+        0.0,
+        -0.04230000078678131
+      ],
+      "colliderMax": [
+        0.11100000143051147,
+        0.15399999916553497,
+        0.04230000078678131
+      ],
+      "materialsBound": true,
+      "unityPackageExported": true,
+      "unityPackageBytes": 2123814
+    },
+    {
+      "propId": "hina-ox-cart",
+      "category": "hinamatsuri",
+      "ok": true,
+      "error": "",
+      "vertexCount": 2132,
+      "triangleCount": 1972,
+      "subMeshCount": 1,
+      "hasUV0": true,
+      "hasUV2": true,
+      "hasValidNormals": true,
+      "boundsMin": [
+        -0.11900000274181366,
+        0.0,
+        -0.06750000268220901
+      ],
+      "boundsMax": [
+        0.11900000274181366,
+        0.17399999499320984,
+        0.06750000268220901
+      ],
+      "dimensionsM": [
+        0.23800000548362732,
+        0.17399999499320984,
+        0.13500000536441803
+      ],
+      "groundedOk": true,
+      "hasLod1": true,
+      "hasCollider": true,
+      "colliderCount": 9,
+      "colliderMin": [
+        -0.11900000274181366,
+        0.0,
+        -0.06750000268220901
+      ],
+      "colliderMax": [
+        0.11900000274181366,
+        0.17400000989437103,
+        0.06749998778104782
+      ],
+      "materialsBound": true,
+      "unityPackageExported": true,
+      "unityPackageBytes": 1773166
+    },
+    {
+      "propId": "hina-palanquin",
+      "category": "hinamatsuri",
+      "ok": true,
+      "error": "",
+      "vertexCount": 1939,
+      "triangleCount": 1760,
+      "subMeshCount": 1,
+      "hasUV0": true,
+      "hasUV2": true,
+      "hasValidNormals": true,
+      "boundsMin": [
+        -0.10249999910593033,
+        0.0,
+        -0.04100000113248825
+      ],
+      "boundsMax": [
+        0.10249999910593033,
+        0.15600000321865082,
+        0.04100000113248825
+      ],
+      "dimensionsM": [
+        0.20499999821186066,
+        0.15600000321865082,
+        0.0820000022649765
+      ],
+      "groundedOk": true,
+      "hasLod1": true,
+      "hasCollider": true,
+      "colliderCount": 11,
+      "colliderMin": [
+        -0.10249999910593033,
+        0.0,
+        -0.04100000113248825
+      ],
+      "colliderMax": [
+        0.10249999910593033,
+        0.15600000321865082,
+        0.04100000113248825
+      ],
+      "materialsBound": true,
+      "unityPackageExported": true,
+      "unityPackageBytes": 1577972
+    },
+    {
+      "propId": "hina-three-attendants",
+      "category": "hinamatsuri",
+      "ok": true,
+      "error": "",
+      "vertexCount": 1607,
+      "triangleCount": 1996,
+      "subMeshCount": 1,
+      "hasUV0": true,
+      "hasUV2": true,
+      "hasValidNormals": true,
+      "boundsMin": [
+        -0.125,
+        0.0,
+        -0.03750000149011612
+      ],
+      "boundsMax": [
+        0.125,
+        0.10999999940395355,
+        0.03750000149011612
+      ],
+      "dimensionsM": [
+        0.25,
+        0.10999999940395355,
+        0.07500000298023224
+      ],
+      "groundedOk": true,
+      "hasLod1": true,
+      "hasCollider": true,
+      "colliderCount": 3,
+      "colliderMin": [
+        -0.12399999797344208,
+        0.0,
+        -0.030500000342726707
+      ],
+      "colliderMax": [
+        0.12399998307228088,
+        0.10999999940395355,
+        0.0364999994635582
+      ],
+      "materialsBound": true,
+      "unityPackageExported": true,
+      "unityPackageBytes": 2070710
+    },
+    {
+      "propId": "hina-tiered-dais",
+      "category": "hinamatsuri",
+      "ok": true,
+      "error": "",
+      "vertexCount": 2040,
+      "triangleCount": 1976,
+      "subMeshCount": 1,
+      "hasUV0": true,
+      "hasUV2": true,
+      "hasValidNormals": true,
+      "boundsMin": [
+        -0.23250000178813934,
+        0.0,
+        -0.1574999988079071
+      ],
+      "boundsMax": [
+        0.23250000178813934,
+        0.18299999833106995,
+        0.1574999988079071
+      ],
+      "dimensionsM": [
+        0.4650000035762787,
+        0.18299999833106995,
+        0.3149999976158142
+      ],
+      "groundedOk": true,
+      "hasLod1": true,
+      "hasCollider": true,
+      "colliderCount": 3,
+      "colliderMin": [
+        -0.23250000178813934,
+        0.0,
+        -0.1574999988079071
+      ],
+      "colliderMax": [
+        0.23250000178813934,
+        0.18299999833106995,
+        0.15449997782707214
+      ],
+      "materialsBound": true,
+      "unityPackageExported": true,
+      "unityPackageBytes": 2357284
     },
     {
       "propId": "hishi-mochi",
@@ -1718,7 +2663,8 @@
       "hasLod1": true,
       "hasCollider": true,
       "unityPackageExported": true,
-      "unityPackageBytes": 8702570
+      "unityPackageBytes": 8702570,
+      "materialsBound": true
     },
     {
       "propId": "industrial-pendant-light",
@@ -1750,7 +2696,8 @@
       "hasLod1": true,
       "hasCollider": true,
       "unityPackageExported": true,
-      "unityPackageBytes": 7070296
+      "unityPackageBytes": 7070296,
+      "materialsBound": true
     },
     {
       "propId": "industrial-pendant-light-copper",
@@ -1782,7 +2729,8 @@
       "hasLod1": true,
       "hasCollider": true,
       "unityPackageExported": true,
-      "unityPackageBytes": 5217873
+      "unityPackageBytes": 5217873,
+      "materialsBound": true
     },
     {
       "propId": "iron-bound-treasure-chest",
@@ -1814,7 +2762,8 @@
       "hasLod1": true,
       "hasCollider": true,
       "unityPackageExported": true,
-      "unityPackageBytes": 9659151
+      "unityPackageBytes": 9659151,
+      "materialsBound": true
     },
     {
       "propId": "jack-o-lantern-carved",
@@ -1846,7 +2795,8 @@
       "hasLod1": true,
       "hasCollider": true,
       "unityPackageExported": true,
-      "unityPackageBytes": 7798984
+      "unityPackageBytes": 7798984,
+      "materialsBound": true
     },
     {
       "propId": "japanese-wind-chime-furin",
@@ -1878,7 +2828,8 @@
       "hasLod1": true,
       "hasCollider": true,
       "unityPackageExported": true,
-      "unityPackageBytes": 2887715
+      "unityPackageBytes": 2887715,
+      "materialsBound": true
     },
     {
       "propId": "jerrycan-steel-olive",
@@ -1910,7 +2861,8 @@
       "hasLod1": true,
       "hasCollider": true,
       "unityPackageExported": true,
-      "unityPackageBytes": 2410774
+      "unityPackageBytes": 2410774,
+      "materialsBound": true
     },
     {
       "propId": "jerrycan-steel-red",
@@ -1942,7 +2894,8 @@
       "hasLod1": true,
       "hasCollider": true,
       "unityPackageExported": true,
-      "unityPackageBytes": 5006813
+      "unityPackageBytes": 5006813,
+      "materialsBound": true
     },
     {
       "propId": "jubako-boxes",
@@ -2209,6 +3162,94 @@
       "unityPackageBytes": 1369521
     },
     {
+      "propId": "landline-office-phone",
+      "category": "office",
+      "ok": true,
+      "error": "",
+      "vertexCount": 2342,
+      "triangleCount": 1928,
+      "subMeshCount": 1,
+      "hasUV0": true,
+      "hasUV2": true,
+      "hasValidNormals": true,
+      "boundsMin": [
+        -0.10499999672174454,
+        0.0,
+        -0.09200000017881393
+      ],
+      "boundsMax": [
+        0.10499999672174454,
+        0.11800000071525574,
+        0.09200000017881393
+      ],
+      "dimensionsM": [
+        0.20999999344348907,
+        0.11800000071525574,
+        0.18400000035762787
+      ],
+      "groundedOk": true,
+      "hasLod1": true,
+      "hasCollider": true,
+      "colliderCount": 21,
+      "colliderMin": [
+        -0.10500000417232513,
+        0.0,
+        -0.09200000017881393
+      ],
+      "colliderMax": [
+        0.10199999809265137,
+        0.11800000071525574,
+        0.08999999612569809
+      ],
+      "materialsBound": true,
+      "unityPackageExported": true,
+      "unityPackageBytes": 2544833
+    },
+    {
+      "propId": "laser-printer",
+      "category": "office",
+      "ok": true,
+      "error": "",
+      "vertexCount": 2388,
+      "triangleCount": 1966,
+      "subMeshCount": 1,
+      "hasUV0": true,
+      "hasUV2": true,
+      "hasValidNormals": true,
+      "boundsMin": [
+        -0.20499999821186066,
+        0.0,
+        -0.1599999964237213
+      ],
+      "boundsMax": [
+        0.20499999821186066,
+        0.21799999475479126,
+        0.1599999964237213
+      ],
+      "dimensionsM": [
+        0.4099999964237213,
+        0.21799999475479126,
+        0.3199999928474426
+      ],
+      "groundedOk": true,
+      "hasLod1": true,
+      "hasCollider": true,
+      "colliderCount": 13,
+      "colliderMin": [
+        -0.20499999821186066,
+        0.0,
+        -0.1599999964237213
+      ],
+      "colliderMax": [
+        0.20500002801418304,
+        0.21700000762939453,
+        0.1599999964237213
+      ],
+      "materialsBound": true,
+      "unityPackageExported": true,
+      "unityPackageBytes": 2460209
+    },
+    {
       "propId": "letter-inbox-trays",
       "category": "office",
       "ok": true,
@@ -2282,7 +3323,8 @@
       "hasLod1": true,
       "hasCollider": true,
       "unityPackageExported": true,
-      "unityPackageBytes": 8341146
+      "unityPackageBytes": 8341146,
+      "materialsBound": true
     },
     {
       "propId": "maracas-pair",
@@ -2358,7 +3400,8 @@
       "hasLod1": true,
       "hasCollider": true,
       "unityPackageExported": true,
-      "unityPackageBytes": 6647066
+      "unityPackageBytes": 6647066,
+      "materialsBound": true
     },
     {
       "propId": "mechanical-keyboard-65",
@@ -2390,7 +3433,8 @@
       "hasLod1": true,
       "hasCollider": true,
       "unityPackageExported": true,
-      "unityPackageBytes": 5509225
+      "unityPackageBytes": 5509225,
+      "materialsBound": true
     },
     {
       "propId": "mechanical-keyboard-65-retro",
@@ -2422,7 +3466,8 @@
       "hasLod1": true,
       "hasCollider": true,
       "unityPackageExported": true,
-      "unityPackageBytes": 4927437
+      "unityPackageBytes": 4927437,
+      "materialsBound": true
     },
     {
       "propId": "medieval-wall-torch",
@@ -2454,7 +3499,8 @@
       "hasLod1": true,
       "hasCollider": true,
       "unityPackageExported": true,
-      "unityPackageBytes": 7942525
+      "unityPackageBytes": 7942525,
+      "materialsBound": true
     },
     {
       "propId": "midcentury-sideboard",
@@ -2501,6 +3547,138 @@
       "unityPackageBytes": 4012498
     },
     {
+      "propId": "miniature-hina-chest",
+      "category": "hinamatsuri",
+      "ok": true,
+      "error": "",
+      "vertexCount": 1969,
+      "triangleCount": 1996,
+      "subMeshCount": 1,
+      "hasUV0": true,
+      "hasUV2": true,
+      "hasValidNormals": true,
+      "boundsMin": [
+        -0.05999999865889549,
+        0.0,
+        -0.027000000700354576
+      ],
+      "boundsMax": [
+        0.05999999865889549,
+        0.07500000298023224,
+        0.027000000700354576
+      ],
+      "dimensionsM": [
+        0.11999999731779099,
+        0.07500000298023224,
+        0.05400000140070915
+      ],
+      "groundedOk": true,
+      "hasLod1": true,
+      "hasCollider": true,
+      "colliderCount": 7,
+      "colliderMin": [
+        -0.05999999865889549,
+        0.0,
+        -0.027000000700354576
+      ],
+      "colliderMax": [
+        0.05999999865889549,
+        0.07500000298023224,
+        0.026899999007582664
+      ],
+      "materialsBound": true,
+      "unityPackageExported": true,
+      "unityPackageBytes": 1886024
+    },
+    {
+      "propId": "new-year-kite",
+      "category": "new-year",
+      "ok": true,
+      "error": "",
+      "vertexCount": 3009,
+      "triangleCount": 1936,
+      "subMeshCount": 1,
+      "hasUV0": true,
+      "hasUV2": true,
+      "hasValidNormals": true,
+      "boundsMin": [
+        -0.20499999821186066,
+        0.0,
+        -0.010280000045895576
+      ],
+      "boundsMax": [
+        0.20499999821186066,
+        0.5350000262260437,
+        0.010280000045895576
+      ],
+      "dimensionsM": [
+        0.4099999964237213,
+        0.5350000262260437,
+        0.020560000091791153
+      ],
+      "groundedOk": true,
+      "hasLod1": true,
+      "hasCollider": true,
+      "colliderCount": 8,
+      "colliderMin": [
+        -0.20499999821186066,
+        0.0,
+        -0.007369999773800373
+      ],
+      "colliderMax": [
+        0.20499999821186066,
+        0.5350000262260437,
+        0.008450000546872616
+      ],
+      "materialsBound": true,
+      "unityPackageExported": true,
+      "unityPackageBytes": 2908279
+    },
+    {
+      "propId": "new-year-soba-bowl",
+      "category": "new-year",
+      "ok": true,
+      "error": "",
+      "vertexCount": 1810,
+      "triangleCount": 1964,
+      "subMeshCount": 1,
+      "hasUV0": true,
+      "hasUV2": true,
+      "hasValidNormals": true,
+      "boundsMin": [
+        -0.0949999988079071,
+        0.0,
+        -0.0949999988079071
+      ],
+      "boundsMax": [
+        0.0949999988079071,
+        0.1526000052690506,
+        0.0949999988079071
+      ],
+      "dimensionsM": [
+        0.1899999976158142,
+        0.1526000052690506,
+        0.1899999976158142
+      ],
+      "groundedOk": true,
+      "hasLod1": true,
+      "hasCollider": true,
+      "colliderCount": 3,
+      "colliderMin": [
+        -0.0949999988079071,
+        0.0,
+        -0.0949999988079071
+      ],
+      "colliderMax": [
+        0.0949999988079071,
+        0.15199999511241913,
+        0.0949999988079071
+      ],
+      "materialsBound": true,
+      "unityPackageExported": true,
+      "unityPackageBytes": 2938668
+    },
+    {
       "propId": "nordic-dining-table",
       "category": "furniture",
       "ok": true,
@@ -2530,7 +3708,8 @@
       "hasLod1": true,
       "hasCollider": true,
       "unityPackageExported": true,
-      "unityPackageBytes": 10200663
+      "unityPackageBytes": 10200663,
+      "materialsBound": true
     },
     {
       "propId": "nordic-dining-table-walnut",
@@ -2562,7 +3741,8 @@
       "hasLod1": true,
       "hasCollider": true,
       "unityPackageExported": true,
-      "unityPackageBytes": 10041264
+      "unityPackageBytes": 10041264,
+      "materialsBound": true
     },
     {
       "propId": "oak-cafe-chair",
@@ -2594,7 +3774,8 @@
       "hasLod1": true,
       "hasCollider": true,
       "unityPackageExported": true,
-      "unityPackageBytes": 8998457
+      "unityPackageBytes": 8998457,
+      "materialsBound": true
     },
     {
       "propId": "oak-cafe-chair-walnut",
@@ -2626,7 +3807,8 @@
       "hasLod1": true,
       "hasCollider": true,
       "unityPackageExported": true,
-      "unityPackageBytes": 8224328
+      "unityPackageBytes": 8224328,
+      "materialsBound": true
     },
     {
       "propId": "oak-cutting-board-knife",
@@ -2658,7 +3840,8 @@
       "hasLod1": true,
       "hasCollider": true,
       "unityPackageExported": true,
-      "unityPackageBytes": 7338456
+      "unityPackageBytes": 7338456,
+      "materialsBound": true
     },
     {
       "propId": "oak-cutting-board-walnut",
@@ -2690,7 +3873,8 @@
       "hasLod1": true,
       "hasCollider": true,
       "unityPackageExported": true,
-      "unityPackageBytes": 4577205
+      "unityPackageBytes": 4577205,
+      "materialsBound": true
     },
     {
       "propId": "office-footrest",
@@ -2735,6 +3919,50 @@
       "materialsBound": true,
       "unityPackageExported": true,
       "unityPackageBytes": 7436694
+    },
+    {
+      "propId": "office-paper-shredder",
+      "category": "office",
+      "ok": true,
+      "error": "",
+      "vertexCount": 2260,
+      "triangleCount": 1916,
+      "subMeshCount": 1,
+      "hasUV0": true,
+      "hasUV2": true,
+      "hasValidNormals": true,
+      "boundsMin": [
+        -0.17000000178813934,
+        0.0,
+        -0.08500000089406967
+      ],
+      "boundsMax": [
+        0.17000000178813934,
+        0.25,
+        0.08500000089406967
+      ],
+      "dimensionsM": [
+        0.3400000035762787,
+        0.25,
+        0.17000000178813934
+      ],
+      "groundedOk": true,
+      "hasLod1": true,
+      "hasCollider": true,
+      "colliderCount": 10,
+      "colliderMin": [
+        -0.1679999977350235,
+        0.0,
+        -0.08399999886751175
+      ],
+      "colliderMax": [
+        0.1679999977350235,
+        0.25,
+        0.08399999886751175
+      ],
+      "materialsBound": true,
+      "unityPackageExported": true,
+      "unityPackageBytes": 2428510
     },
     {
       "propId": "office-stapler",
@@ -2869,6 +4097,50 @@
       "unityPackageBytes": 9333851
     },
     {
+      "propId": "okame-mask",
+      "category": "setsubun",
+      "ok": true,
+      "error": "",
+      "vertexCount": 1415,
+      "triangleCount": 1988,
+      "subMeshCount": 1,
+      "hasUV0": true,
+      "hasUV2": true,
+      "hasValidNormals": true,
+      "boundsMin": [
+        -0.09099999815225601,
+        0.0,
+        -0.040780000388622284
+      ],
+      "boundsMax": [
+        0.09099999815225601,
+        0.20600000023841858,
+        0.040780000388622284
+      ],
+      "dimensionsM": [
+        0.18199999630451202,
+        0.20600000023841858,
+        0.08156000077724457
+      ],
+      "groundedOk": true,
+      "hasLod1": true,
+      "hasCollider": true,
+      "colliderCount": 3,
+      "colliderMin": [
+        -0.09099999815225601,
+        0.0,
+        -0.03999999910593033
+      ],
+      "colliderMax": [
+        0.09099998325109482,
+        0.20600000023841858,
+        0.038999997079372406
+      ],
+      "materialsBound": true,
+      "unityPackageExported": true,
+      "unityPackageBytes": 2342933
+    },
+    {
       "propId": "omikuji-cylinder",
       "category": "new-year",
       "ok": true,
@@ -2957,6 +4229,94 @@
       "unityPackageBytes": 1970853
     },
     {
+      "propId": "oni-festival-mask",
+      "category": "setsubun",
+      "ok": true,
+      "error": "",
+      "vertexCount": 1361,
+      "triangleCount": 1996,
+      "subMeshCount": 1,
+      "hasUV0": true,
+      "hasUV2": true,
+      "hasValidNormals": true,
+      "boundsMin": [
+        -0.09099999815225601,
+        0.0,
+        -0.041680000722408295
+      ],
+      "boundsMax": [
+        0.09099999815225601,
+        0.22493000328540802,
+        0.041680000722408295
+      ],
+      "dimensionsM": [
+        0.18199999630451202,
+        0.22493000328540802,
+        0.08335000276565552
+      ],
+      "groundedOk": true,
+      "hasLod1": true,
+      "hasCollider": true,
+      "colliderCount": 5,
+      "colliderMin": [
+        -0.09099999815225601,
+        0.0,
+        -0.03999999910593033
+      ],
+      "colliderMax": [
+        0.0910000130534172,
+        0.2240000069141388,
+        0.037999995052814484
+      ],
+      "materialsBound": true,
+      "unityPackageExported": true,
+      "unityPackageBytes": 2771469
+    },
+    {
+      "propId": "oni-horn-headband",
+      "category": "setsubun",
+      "ok": true,
+      "error": "",
+      "vertexCount": 1105,
+      "triangleCount": 1856,
+      "subMeshCount": 1,
+      "hasUV0": true,
+      "hasUV2": true,
+      "hasValidNormals": true,
+      "boundsMin": [
+        -0.07900000363588333,
+        0.0,
+        -0.024000000208616257
+      ],
+      "boundsMax": [
+        0.07900000363588333,
+        0.160180002450943,
+        0.024000000208616257
+      ],
+      "dimensionsM": [
+        0.15800000727176666,
+        0.160180002450943,
+        0.04800000041723251
+      ],
+      "groundedOk": true,
+      "hasLod1": true,
+      "hasCollider": true,
+      "colliderCount": 8,
+      "colliderMin": [
+        -0.07900000363588333,
+        0.0,
+        -0.023345600813627243
+      ],
+      "colliderMax": [
+        0.07899998873472214,
+        0.15946246683597565,
+        0.023345600813627243
+      ],
+      "materialsBound": true,
+      "unityPackageExported": true,
+      "unityPackageBytes": 2825087
+    },
+    {
       "propId": "open-leather-journal",
       "category": "books-stationery",
       "ok": true,
@@ -2986,7 +4346,8 @@
       "hasLod1": true,
       "hasCollider": true,
       "unityPackageExported": true,
-      "unityPackageBytes": 12112876
+      "unityPackageBytes": 12112876,
+      "materialsBound": true
     },
     {
       "propId": "otoshidama-envelope",
@@ -3062,7 +4423,8 @@
       "hasLod1": true,
       "hasCollider": true,
       "unityPackageExported": true,
-      "unityPackageBytes": 9601473
+      "unityPackageBytes": 9601473,
+      "materialsBound": true
     },
     {
       "propId": "paper-floor-lamp",
@@ -3094,7 +4456,8 @@
       "hasLod1": true,
       "hasCollider": true,
       "unityPackageExported": true,
-      "unityPackageBytes": 8050514
+      "unityPackageBytes": 8050514,
+      "materialsBound": true
     },
     {
       "propId": "paper-floor-lamp-walnut",
@@ -3126,7 +4489,96 @@
       "hasLod1": true,
       "hasCollider": true,
       "unityPackageExported": true,
-      "unityPackageBytes": 11084538
+      "unityPackageBytes": 11084538,
+      "materialsBound": true
+    },
+    {
+      "propId": "park-bench-cast-iron",
+      "category": "furniture",
+      "ok": true,
+      "error": "",
+      "vertexCount": 9044,
+      "triangleCount": 7994,
+      "subMeshCount": 1,
+      "hasUV0": true,
+      "hasUV2": true,
+      "hasValidNormals": true,
+      "boundsMin": [
+        -0.7599999904632568,
+        0.0,
+        -0.3100000023841858
+      ],
+      "boundsMax": [
+        0.7599999904632568,
+        0.8003799915313721,
+        0.3100000023841858
+      ],
+      "dimensionsM": [
+        1.5199999809265137,
+        0.8003799915313721,
+        0.6200000047683716
+      ],
+      "groundedOk": true,
+      "hasLod1": true,
+      "hasCollider": true,
+      "colliderCount": 47,
+      "colliderMin": [
+        -0.7599999904632568,
+        0.0,
+        -0.3100000023841858
+      ],
+      "colliderMax": [
+        0.7599999904632568,
+        0.7816668748855591,
+        0.3100000023841858
+      ],
+      "materialsBound": true,
+      "unityPackageExported": true,
+      "unityPackageBytes": 11012336
+    },
+    {
+      "propId": "peach-blossom-sprig",
+      "category": "hinamatsuri",
+      "ok": true,
+      "error": "",
+      "vertexCount": 1594,
+      "triangleCount": 1906,
+      "subMeshCount": 1,
+      "hasUV0": true,
+      "hasUV2": true,
+      "hasValidNormals": true,
+      "boundsMin": [
+        -0.08693999797105789,
+        0.0,
+        -0.11750999838113785
+      ],
+      "boundsMax": [
+        0.08693999797105789,
+        0.019500000402331352,
+        0.11750999838113785
+      ],
+      "dimensionsM": [
+        0.17388999462127686,
+        0.019500000402331352,
+        0.2350199967622757
+      ],
+      "groundedOk": true,
+      "hasLod1": true,
+      "hasCollider": true,
+      "colliderCount": 37,
+      "colliderMin": [
+        -0.0869438499212265,
+        0.0,
+        -0.11750784516334534
+      ],
+      "colliderMax": [
+        0.0869438499212265,
+        0.019500000402331352,
+        0.11750783026218414
+      ],
+      "materialsBound": true,
+      "unityPackageExported": true,
+      "unityPackageBytes": 1553253
     },
     {
       "propId": "pine-chopstick-rest",
@@ -3202,7 +4654,8 @@
       "hasLod1": true,
       "hasCollider": true,
       "unityPackageExported": true,
-      "unityPackageBytes": 3533608
+      "unityPackageBytes": 3533608,
+      "materialsBound": true
     },
     {
       "propId": "pour-over-kettle",
@@ -3234,7 +4687,8 @@
       "hasLod1": true,
       "hasCollider": true,
       "unityPackageExported": true,
-      "unityPackageBytes": 7251171
+      "unityPackageBytes": 7251171,
+      "materialsBound": true
     },
     {
       "propId": "pour-over-kettle-copper",
@@ -3266,7 +4720,52 @@
       "hasLod1": true,
       "hasCollider": true,
       "unityPackageExported": true,
-      "unityPackageBytes": 6925833
+      "unityPackageBytes": 6925833,
+      "materialsBound": true
+    },
+    {
+      "propId": "rainbow-xylophone",
+      "category": "leisure",
+      "ok": true,
+      "error": "",
+      "vertexCount": 3034,
+      "triangleCount": 1988,
+      "subMeshCount": 1,
+      "hasUV0": true,
+      "hasUV2": true,
+      "hasValidNormals": true,
+      "boundsMin": [
+        -0.13249999284744263,
+        0.0,
+        -0.0949999988079071
+      ],
+      "boundsMax": [
+        0.13249999284744263,
+        0.10021000355482101,
+        0.0949999988079071
+      ],
+      "dimensionsM": [
+        0.26499998569488525,
+        0.10021000355482101,
+        0.1899999976158142
+      ],
+      "groundedOk": true,
+      "hasLod1": true,
+      "hasCollider": true,
+      "colliderCount": 15,
+      "colliderMin": [
+        -0.13249999284744263,
+        0.0,
+        -0.0949999988079071
+      ],
+      "colliderMax": [
+        0.13249999284744263,
+        0.10059306770563126,
+        0.0949999988079071
+      ],
+      "materialsBound": true,
+      "unityPackageExported": true,
+      "unityPackageBytes": 2196240
     },
     {
       "propId": "reception-call-bell",
@@ -3342,7 +4841,8 @@
       "hasLod1": true,
       "hasCollider": true,
       "unityPackageExported": true,
-      "unityPackageBytes": 1528802
+      "unityPackageBytes": 1528802,
+      "materialsBound": true
     },
     {
       "propId": "roasted-bean-masu",
@@ -3387,6 +4887,314 @@
       "materialsBound": true,
       "unityPackageExported": true,
       "unityPackageBytes": 3001003
+    },
+    {
+      "propId": "sardine-platter",
+      "category": "setsubun",
+      "ok": true,
+      "error": "",
+      "vertexCount": 1538,
+      "triangleCount": 1968,
+      "subMeshCount": 1,
+      "hasUV0": true,
+      "hasUV2": true,
+      "hasValidNormals": true,
+      "boundsMin": [
+        -0.14249999821186066,
+        0.0,
+        -0.05299999937415123
+      ],
+      "boundsMax": [
+        0.14249999821186066,
+        0.03813000023365021,
+        0.05299999937415123
+      ],
+      "dimensionsM": [
+        0.2849999964237213,
+        0.03813000023365021,
+        0.10599999874830246
+      ],
+      "groundedOk": true,
+      "hasLod1": true,
+      "hasCollider": true,
+      "colliderCount": 4,
+      "colliderMin": [
+        -0.14249999821186066,
+        0.0,
+        -0.05290000140666962
+      ],
+      "colliderMax": [
+        0.14249999821186066,
+        0.03813000023365021,
+        0.05290000140666962
+      ],
+      "materialsBound": true,
+      "unityPackageExported": true,
+      "unityPackageBytes": 3754216
+    },
+    {
+      "propId": "setsubun-door-plaque",
+      "category": "setsubun",
+      "ok": true,
+      "error": "",
+      "vertexCount": 1446,
+      "triangleCount": 1860,
+      "subMeshCount": 1,
+      "hasUV0": true,
+      "hasUV2": true,
+      "hasValidNormals": true,
+      "boundsMin": [
+        -0.054999999701976776,
+        0.0,
+        -0.013199999928474426
+      ],
+      "boundsMax": [
+        0.054999999701976776,
+        0.17440000176429749,
+        0.013199999928474426
+      ],
+      "dimensionsM": [
+        0.10999999940395355,
+        0.17440000176429749,
+        0.026399999856948853
+      ],
+      "groundedOk": true,
+      "hasLod1": true,
+      "hasCollider": true,
+      "colliderCount": 4,
+      "colliderMin": [
+        -0.054999999701976776,
+        0.0,
+        -0.013199318200349808
+      ],
+      "colliderMax": [
+        0.054999999701976776,
+        0.17440000176429749,
+        0.013199318200349808
+      ],
+      "materialsBound": true,
+      "unityPackageExported": true,
+      "unityPackageBytes": 2637181
+    },
+    {
+      "propId": "setsubun-garland",
+      "category": "setsubun",
+      "ok": true,
+      "error": "",
+      "vertexCount": 1893,
+      "triangleCount": 1972,
+      "subMeshCount": 1,
+      "hasUV0": true,
+      "hasUV2": true,
+      "hasValidNormals": true,
+      "boundsMin": [
+        -0.20999999344348907,
+        0.0,
+        -0.014220000244677067
+      ],
+      "boundsMax": [
+        0.20999999344348907,
+        0.2150000035762787,
+        0.014220000244677067
+      ],
+      "dimensionsM": [
+        0.41999998688697815,
+        0.2150000035762787,
+        0.028449999168515205
+      ],
+      "groundedOk": true,
+      "hasLod1": true,
+      "hasCollider": true,
+      "colliderCount": 9,
+      "colliderMin": [
+        -0.20399999618530273,
+        0.0,
+        -0.014024999924004078
+      ],
+      "colliderMax": [
+        0.20399999618530273,
+        0.2150000035762787,
+        0.014024999924004078
+      ],
+      "materialsBound": true,
+      "unityPackageExported": true,
+      "unityPackageBytes": 2623561
+    },
+    {
+      "propId": "setsubun-soybeans",
+      "category": "setsubun",
+      "ok": true,
+      "error": "",
+      "vertexCount": 1512,
+      "triangleCount": 1920,
+      "subMeshCount": 1,
+      "hasUV0": true,
+      "hasUV2": true,
+      "hasValidNormals": true,
+      "boundsMin": [
+        -0.029400000348687172,
+        0.0,
+        -0.015420000068843365
+      ],
+      "boundsMax": [
+        0.029400000348687172,
+        0.01721999980509281,
+        0.015420000068843365
+      ],
+      "dimensionsM": [
+        0.058809999376535416,
+        0.01721999980509281,
+        0.03084000013768673
+      ],
+      "groundedOk": true,
+      "hasLod1": true,
+      "hasCollider": true,
+      "colliderCount": 1,
+      "colliderMin": [
+        -0.028584159910678864,
+        0.0,
+        -0.014725363813340664
+      ],
+      "colliderMax": [
+        0.0284980870783329,
+        0.017219441011548042,
+        0.014695215038955212
+      ],
+      "materialsBound": true,
+      "unityPackageExported": true,
+      "unityPackageBytes": 3285877
+    },
+    {
+      "propId": "shimenawa-wreath",
+      "category": "new-year",
+      "ok": true,
+      "error": "",
+      "vertexCount": 2076,
+      "triangleCount": 2000,
+      "subMeshCount": 1,
+      "hasUV0": true,
+      "hasUV2": true,
+      "hasValidNormals": true,
+      "boundsMin": [
+        -0.12549999356269836,
+        0.0,
+        -0.04678000137209892
+      ],
+      "boundsMax": [
+        0.12549999356269836,
+        0.3423599898815155,
+        0.04678000137209892
+      ],
+      "dimensionsM": [
+        0.25099998712539673,
+        0.3423599898815155,
+        0.09356000274419785
+      ],
+      "groundedOk": true,
+      "hasLod1": true,
+      "hasCollider": true,
+      "colliderCount": 11,
+      "colliderMin": [
+        -0.12549999356269836,
+        0.0,
+        -0.04222000017762184
+      ],
+      "colliderMax": [
+        0.12549999356269836,
+        0.3422999978065491,
+        0.04678000137209892
+      ],
+      "materialsBound": true,
+      "unityPackageExported": true,
+      "unityPackageBytes": 3043240
+    },
+    {
+      "propId": "shirozake-service",
+      "category": "hinamatsuri",
+      "ok": true,
+      "error": "",
+      "vertexCount": 1586,
+      "triangleCount": 1936,
+      "subMeshCount": 1,
+      "hasUV0": true,
+      "hasUV2": true,
+      "hasValidNormals": true,
+      "boundsMin": [
+        -0.061000000685453415,
+        0.0,
+        -0.06400000303983688
+      ],
+      "boundsMax": [
+        0.061000000685453415,
+        0.10300000011920929,
+        0.06400000303983688
+      ],
+      "dimensionsM": [
+        0.12200000137090683,
+        0.10300000011920929,
+        0.12800000607967377
+      ],
+      "groundedOk": true,
+      "hasLod1": true,
+      "hasCollider": true,
+      "colliderCount": 5,
+      "colliderMin": [
+        -0.061000000685453415,
+        0.0,
+        -0.06400000303983688
+      ],
+      "colliderMax": [
+        0.06099999323487282,
+        0.10300000011920929,
+        0.06399998813867569
+      ],
+      "materialsBound": true,
+      "unityPackageExported": true,
+      "unityPackageBytes": 2222020
+    },
+    {
+      "propId": "soap-pump-bottle",
+      "category": "wellness",
+      "ok": true,
+      "error": "",
+      "vertexCount": 1487,
+      "triangleCount": 1984,
+      "subMeshCount": 1,
+      "hasUV0": true,
+      "hasUV2": true,
+      "hasValidNormals": true,
+      "boundsMin": [
+        -0.049479998648166656,
+        0.0,
+        -0.0430000014603138
+      ],
+      "boundsMax": [
+        0.049479998648166656,
+        0.15600000321865082,
+        0.0430000014603138
+      ],
+      "dimensionsM": [
+        0.09894999861717224,
+        0.15600000321865082,
+        0.0860000029206276
+      ],
+      "groundedOk": true,
+      "hasLod1": true,
+      "hasCollider": true,
+      "colliderCount": 3,
+      "colliderMin": [
+        -0.04947637766599655,
+        0.0,
+        -0.0430000014603138
+      ],
+      "colliderMax": [
+        0.04959682375192642,
+        0.15600000321865082,
+        0.0430000014603138
+      ],
+      "materialsBound": true,
+      "unityPackageExported": true,
+      "unityPackageBytes": 1757867
     },
     {
       "propId": "specimen-jar",
@@ -3462,7 +5270,8 @@
       "hasLod1": true,
       "hasCollider": true,
       "unityPackageExported": true,
-      "unityPackageBytes": 6138481
+      "unityPackageBytes": 6138481,
+      "materialsBound": true
     },
     {
       "propId": "spinning-koma",
@@ -3507,6 +5316,50 @@
       "materialsBound": true,
       "unityPackageExported": true,
       "unityPackageBytes": 1578189
+    },
+    {
+      "propId": "stacking-ring-tower",
+      "category": "leisure",
+      "ok": true,
+      "error": "",
+      "vertexCount": 1891,
+      "triangleCount": 1984,
+      "subMeshCount": 1,
+      "hasUV0": true,
+      "hasUV2": true,
+      "hasValidNormals": true,
+      "boundsMin": [
+        -0.07999999821186066,
+        0.0,
+        -0.07999999821186066
+      ],
+      "boundsMax": [
+        0.07999999821186066,
+        0.1940000057220459,
+        0.07999999821186066
+      ],
+      "dimensionsM": [
+        0.1599999964237213,
+        0.1940000057220459,
+        0.1599999964237213
+      ],
+      "groundedOk": true,
+      "hasLod1": true,
+      "hasCollider": true,
+      "colliderCount": 1,
+      "colliderMin": [
+        -0.07900000363588333,
+        0.0,
+        -0.07513346523046494
+      ],
+      "colliderMax": [
+        0.07900000363588333,
+        0.1940000057220459,
+        0.07513346523046494
+      ],
+      "materialsBound": true,
+      "unityPackageExported": true,
+      "unityPackageBytes": 2308732
     },
     {
       "propId": "standing-nameplate",
@@ -3626,7 +5479,8 @@
       "hasLod1": true,
       "hasCollider": true,
       "unityPackageExported": true,
-      "unityPackageBytes": 6322678
+      "unityPackageBytes": 6322678,
+      "materialsBound": true
     },
     {
       "propId": "steel-toolbox-red",
@@ -3658,7 +5512,8 @@
       "hasLod1": true,
       "hasCollider": true,
       "unityPackageExported": true,
-      "unityPackageBytes": 2436307
+      "unityPackageBytes": 2436307,
+      "materialsBound": true
     },
     {
       "propId": "stone-toro-lantern",
@@ -3690,7 +5545,8 @@
       "hasLod1": true,
       "hasCollider": true,
       "unityPackageExported": true,
-      "unityPackageBytes": 12697001
+      "unityPackageBytes": 12697001,
+      "materialsBound": true
     },
     {
       "propId": "strawberry-shortcake-slice",
@@ -3722,7 +5578,8 @@
       "hasLod1": true,
       "hasCollider": true,
       "unityPackageExported": true,
-      "unityPackageBytes": 3915816
+      "unityPackageBytes": 3915816,
+      "materialsBound": true
     },
     {
       "propId": "succulent-trio-tray",
@@ -3754,7 +5611,140 @@
       "hasLod1": true,
       "hasCollider": true,
       "unityPackageExported": true,
-      "unityPackageBytes": 6586260
+      "unityPackageBytes": 6586260,
+      "materialsBound": true
+    },
+    {
+      "propId": "swivel-task-chair",
+      "category": "office",
+      "ok": true,
+      "error": "",
+      "vertexCount": 5951,
+      "triangleCount": 7730,
+      "subMeshCount": 1,
+      "hasUV0": true,
+      "hasUV2": true,
+      "hasValidNormals": true,
+      "boundsMin": [
+        -0.33000001311302185,
+        0.0,
+        -0.3138499855995178
+      ],
+      "boundsMax": [
+        0.33000001311302185,
+        1.0199999809265137,
+        0.3138499855995178
+      ],
+      "dimensionsM": [
+        0.6600000262260437,
+        1.0199999809265137,
+        0.6276999711990356
+      ],
+      "groundedOk": true,
+      "hasLod1": true,
+      "hasCollider": true,
+      "colliderCount": 31,
+      "colliderMin": [
+        -0.3207918107509613,
+        0.0,
+        -0.306010901927948
+      ],
+      "colliderMax": [
+        0.3207918107509613,
+        1.0199999809265137,
+        0.3108486533164978
+      ],
+      "materialsBound": true,
+      "unityPackageExported": true,
+      "unityPackageBytes": 8496558
+    },
+    {
+      "propId": "table-tennis-paddle",
+      "category": "leisure",
+      "ok": true,
+      "error": "",
+      "vertexCount": 1436,
+      "triangleCount": 1644,
+      "subMeshCount": 1,
+      "hasUV0": true,
+      "hasUV2": true,
+      "hasValidNormals": true,
+      "boundsMin": [
+        -0.0754999965429306,
+        0.0,
+        -0.12801000475883484
+      ],
+      "boundsMax": [
+        0.0754999965429306,
+        0.02858000062406063,
+        0.12801000475883484
+      ],
+      "dimensionsM": [
+        0.1509999930858612,
+        0.02858000062406063,
+        0.2560200095176697
+      ],
+      "groundedOk": true,
+      "hasLod1": true,
+      "hasCollider": true,
+      "colliderCount": 2,
+      "colliderMin": [
+        -0.0746537372469902,
+        0.0,
+        -0.12724518775939941
+      ],
+      "colliderMax": [
+        0.0746537372469902,
+        0.028583941981196404,
+        0.1251705288887024
+      ],
+      "materialsBound": true,
+      "unityPackageExported": true,
+      "unityPackageBytes": 1849400
+    },
+    {
+      "propId": "tachibana-tree",
+      "category": "hinamatsuri",
+      "ok": true,
+      "error": "",
+      "vertexCount": 2683,
+      "triangleCount": 2000,
+      "subMeshCount": 1,
+      "hasUV0": true,
+      "hasUV2": true,
+      "hasValidNormals": true,
+      "boundsMin": [
+        -0.06700000166893005,
+        0.0,
+        -0.04797999933362007
+      ],
+      "boundsMax": [
+        0.06700000166893005,
+        0.15700000524520874,
+        0.04797999933362007
+      ],
+      "dimensionsM": [
+        0.1340000033378601,
+        0.15700000524520874,
+        0.09594999998807907
+      ],
+      "groundedOk": true,
+      "hasLod1": true,
+      "hasCollider": true,
+      "colliderCount": 8,
+      "colliderMin": [
+        -0.05249999836087227,
+        0.0,
+        -0.035999998450279236
+      ],
+      "colliderMax": [
+        0.05249999836087227,
+        0.14350000023841858,
+        0.035999998450279236
+      ],
+      "materialsBound": true,
+      "unityPackageExported": true,
+      "unityPackageBytes": 2205586
     },
     {
       "propId": "tatami-zaisu-chair",
@@ -3786,7 +5776,52 @@
       "hasLod1": true,
       "hasCollider": true,
       "unityPackageExported": true,
-      "unityPackageBytes": 7096120
+      "unityPackageBytes": 7096120,
+      "materialsBound": true
+    },
+    {
+      "propId": "tiger-stripe-pouch",
+      "category": "setsubun",
+      "ok": true,
+      "error": "",
+      "vertexCount": 1316,
+      "triangleCount": 1968,
+      "subMeshCount": 1,
+      "hasUV0": true,
+      "hasUV2": true,
+      "hasValidNormals": true,
+      "boundsMin": [
+        -0.08128999918699265,
+        0.0,
+        -0.04927000030875206
+      ],
+      "boundsMax": [
+        0.08128999918699265,
+        0.1557299941778183,
+        0.04927000030875206
+      ],
+      "dimensionsM": [
+        0.16256999969482422,
+        0.1557299941778183,
+        0.09854999929666519
+      ],
+      "groundedOk": true,
+      "hasLod1": true,
+      "hasCollider": true,
+      "colliderCount": 2,
+      "colliderMin": [
+        -0.08105579763650894,
+        0.0,
+        -0.04844169691205025
+      ],
+      "colliderMax": [
+        0.08094420284032822,
+        0.15399999916553497,
+        0.04355830326676369
+      ],
+      "materialsBound": true,
+      "unityPackageExported": true,
+      "unityPackageBytes": 3927960
     },
     {
       "propId": "toothbrush-holder",
@@ -3833,6 +5868,50 @@
       "unityPackageBytes": 629331
     },
     {
+      "propId": "toso-sake-set",
+      "category": "new-year",
+      "ok": true,
+      "error": "",
+      "vertexCount": 1601,
+      "triangleCount": 2000,
+      "subMeshCount": 1,
+      "hasUV0": true,
+      "hasUV2": true,
+      "hasValidNormals": true,
+      "boundsMin": [
+        -0.07999999821186066,
+        0.0,
+        -0.05249999836087227
+      ],
+      "boundsMax": [
+        0.07999999821186066,
+        0.15700000524520874,
+        0.05249999836087227
+      ],
+      "dimensionsM": [
+        0.1599999964237213,
+        0.15700000524520874,
+        0.10499999672174454
+      ],
+      "groundedOk": true,
+      "hasLod1": true,
+      "hasCollider": true,
+      "colliderCount": 14,
+      "colliderMin": [
+        -0.07999999821186066,
+        0.0,
+        -0.05250000208616257
+      ],
+      "colliderMax": [
+        0.07999999821186066,
+        0.15700000524520874,
+        0.05250000208616257
+      ],
+      "materialsBound": true,
+      "unityPackageExported": true,
+      "unityPackageBytes": 1312216
+    },
+    {
       "propId": "traffic-cone-reflective",
       "category": "vehicle-props",
       "ok": true,
@@ -3862,7 +5941,96 @@
       "hasLod1": true,
       "hasCollider": true,
       "unityPackageExported": true,
-      "unityPackageBytes": 4868270
+      "unityPackageBytes": 4868270,
+      "materialsBound": true
+    },
+    {
+      "propId": "two-hole-punch",
+      "category": "office",
+      "ok": true,
+      "error": "",
+      "vertexCount": 1700,
+      "triangleCount": 1978,
+      "subMeshCount": 1,
+      "hasUV0": true,
+      "hasUV2": true,
+      "hasValidNormals": true,
+      "boundsMin": [
+        -0.06750000268220901,
+        0.0,
+        -0.03799999877810478
+      ],
+      "boundsMax": [
+        0.06750000268220901,
+        0.0860000029206276,
+        0.03799999877810478
+      ],
+      "dimensionsM": [
+        0.13500000536441803,
+        0.0860000029206276,
+        0.07599999755620956
+      ],
+      "groundedOk": true,
+      "hasLod1": true,
+      "hasCollider": true,
+      "colliderCount": 15,
+      "colliderMin": [
+        -0.06750000268220901,
+        0.0,
+        -0.03799999877810478
+      ],
+      "colliderMax": [
+        0.06750000268220901,
+        0.085999995470047,
+        0.03799999877810478
+      ],
+      "materialsBound": true,
+      "unityPackageExported": true,
+      "unityPackageBytes": 1825190
+    },
+    {
+      "propId": "vial-rack",
+      "category": "laboratory",
+      "ok": true,
+      "error": "",
+      "vertexCount": 1934,
+      "triangleCount": 1884,
+      "subMeshCount": 1,
+      "hasUV0": true,
+      "hasUV2": true,
+      "hasValidNormals": true,
+      "boundsMin": [
+        -0.05550000071525574,
+        0.0,
+        -0.01549999974668026
+      ],
+      "boundsMax": [
+        0.05550000071525574,
+        0.09700000286102295,
+        0.01549999974668026
+      ],
+      "dimensionsM": [
+        0.11100000143051147,
+        0.09700000286102295,
+        0.03099999949336052
+      ],
+      "groundedOk": true,
+      "hasLod1": true,
+      "hasCollider": true,
+      "colliderCount": 17,
+      "colliderMin": [
+        -0.0551999993622303,
+        0.0,
+        -0.015200000256299973
+      ],
+      "colliderMax": [
+        0.055199991911649704,
+        0.09700000286102295,
+        0.015200000256299973
+      ],
+      "materialsBound": true,
+      "unityPackageExported": true,
+      "unityPackageBytes": 1556410
     },
     {
       "propId": "vintage-cassette-radio",
@@ -3894,7 +6062,8 @@
       "hasLod1": true,
       "hasCollider": true,
       "unityPackageExported": true,
-      "unityPackageBytes": 1865526
+      "unityPackageBytes": 1865580,
+      "materialsBound": true
     },
     {
       "propId": "vintage-globe-brass",
@@ -3926,7 +6095,8 @@
       "hasLod1": true,
       "hasCollider": true,
       "unityPackageExported": true,
-      "unityPackageBytes": 7606420
+      "unityPackageBytes": 7606420,
+      "materialsBound": true
     },
     {
       "propId": "wall-clock-office",
@@ -4046,7 +6216,8 @@
       "hasLod1": true,
       "hasCollider": true,
       "unityPackageExported": true,
-      "unityPackageBytes": 6280730
+      "unityPackageBytes": 6280730,
+      "materialsBound": true
     },
     {
       "propId": "wall-sconce-matte-black",
@@ -4078,7 +6249,52 @@
       "hasLod1": true,
       "hasCollider": true,
       "unityPackageExported": true,
-      "unityPackageBytes": 6485347
+      "unityPackageBytes": 6485347,
+      "materialsBound": true
+    },
+    {
+      "propId": "watermelon-wedge",
+      "category": "food",
+      "ok": true,
+      "error": "",
+      "vertexCount": 1067,
+      "triangleCount": 1784,
+      "subMeshCount": 1,
+      "hasUV0": true,
+      "hasUV2": true,
+      "hasValidNormals": true,
+      "boundsMin": [
+        -0.10000000149011612,
+        0.0,
+        -0.04100000113248825
+      ],
+      "boundsMax": [
+        0.10000000149011612,
+        0.12600000202655792,
+        0.04100000113248825
+      ],
+      "dimensionsM": [
+        0.20000000298023224,
+        0.12600000202655792,
+        0.0820000022649765
+      ],
+      "groundedOk": true,
+      "hasLod1": true,
+      "hasCollider": true,
+      "colliderCount": 1,
+      "colliderMin": [
+        -0.10000000149011612,
+        0.0,
+        -0.04100000113248825
+      ],
+      "colliderMax": [
+        0.10000000149011612,
+        0.12600000202655792,
+        0.04100000113248825
+      ],
+      "materialsBound": true,
+      "unityPackageExported": true,
+      "unityPackageBytes": 2230844
     },
     {
       "propId": "wooden-bar-stool",
@@ -4110,7 +6326,8 @@
       "hasLod1": true,
       "hasCollider": true,
       "unityPackageExported": true,
-      "unityPackageBytes": 9732979
+      "unityPackageBytes": 9732979,
+      "materialsBound": true
     },
     {
       "propId": "wooden-bar-stool-espresso",
@@ -4142,7 +6359,8 @@
       "hasLod1": true,
       "hasCollider": true,
       "unityPackageExported": true,
-      "unityPackageBytes": 9318798
+      "unityPackageBytes": 9318798,
+      "materialsBound": true
     },
     {
       "propId": "wooden-desk-organizer",
@@ -4174,7 +6392,8 @@
       "hasLod1": true,
       "hasCollider": true,
       "unityPackageExported": true,
-      "unityPackageBytes": 4212722
+      "unityPackageBytes": 4212722,
+      "materialsBound": true
     },
     {
       "propId": "wooden-ema-board",
@@ -4250,7 +6469,8 @@
       "hasLod1": true,
       "hasCollider": true,
       "unityPackageExported": true,
-      "unityPackageBytes": 2474985
+      "unityPackageBytes": 2474985,
+      "materialsBound": true
     },
     {
       "propId": "work-sawhorse",
@@ -4282,7 +6502,8 @@
       "hasLod1": true,
       "hasCollider": true,
       "unityPackageExported": true,
-      "unityPackageBytes": 7186070
+      "unityPackageBytes": 7186070,
+      "materialsBound": true
     },
     {
       "propId": "woven-basket-pothos",
@@ -4314,7 +6535,52 @@
       "hasLod1": true,
       "hasCollider": true,
       "unityPackageExported": true,
-      "unityPackageBytes": 7261018
+      "unityPackageBytes": 7261018,
+      "materialsBound": true
+    },
+    {
+      "propId": "zodiac-sheep-figurine",
+      "category": "new-year",
+      "ok": true,
+      "error": "",
+      "vertexCount": 1466,
+      "triangleCount": 1928,
+      "subMeshCount": 1,
+      "hasUV0": true,
+      "hasUV2": true,
+      "hasValidNormals": true,
+      "boundsMin": [
+        -0.0689999982714653,
+        0.0,
+        -0.07800000160932541
+      ],
+      "boundsMax": [
+        0.0689999982714653,
+        0.15014000236988068,
+        0.07800000160932541
+      ],
+      "dimensionsM": [
+        0.1379999965429306,
+        0.15014000236988068,
+        0.15600000321865082
+      ],
+      "groundedOk": true,
+      "hasLod1": true,
+      "hasCollider": true,
+      "colliderCount": 6,
+      "colliderMin": [
+        -0.0689999982714653,
+        0.0,
+        -0.07800000160932541
+      ],
+      "colliderMax": [
+        0.0689999982714653,
+        0.14800000190734863,
+        0.07800000160932541
+      ],
+      "materialsBound": true,
+      "unityPackageExported": true,
+      "unityPackageBytes": 1768876
     }
   ]
 }

@@ -1,0 +1,215 @@
+{
+  "prop_id": "hina-ox-cart",
+  "budget_tier": "small",
+  "budget_range_tris": [
+    150,
+    2000
+  ],
+  "triangles": 1972,
+  "polygons": 1172,
+  "vertices": 940,
+  "invalid_vertices": 0,
+  "degenerate_faces": 0,
+  "zero_length_edges": 0,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "loose_vertices": 0,
+  "missing_material_faces": 0,
+  "uv_layers_min": 2,
+  "bbox_min_m": [
+    -0.119,
+    -0.0675,
+    0.0
+  ],
+  "bbox_max_m": [
+    0.119,
+    0.0675,
+    0.174
+  ],
+  "dimensions_m": [
+    0.238,
+    0.135,
+    0.174
+  ],
+  "center_of_mass_m": [
+    -0.0417,
+    -0.00109,
+    0.08365
+  ],
+  "stability_margin_m": 0.01688,
+  "wall_mounted": false,
+  "grounded_ok": true,
+  "centered_ok": true,
+  "stable_ok": true,
+  "within_budget": true,
+  "hard_gate_pass": true,
+  "hard_gate_errors": [],
+  "parts": [
+    {
+      "name": "Ox cart",
+      "triangles": 1972,
+      "vertices": 940,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_hina-ox-cart"
+      ],
+      "bbox_min_m": [
+        -0.119,
+        -0.0675,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.119,
+        0.0675,
+        0.174
+      ]
+    }
+  ],
+  "built_at_utc": "2026-12-26T06:39:49.868896+00:00",
+  "blender_version": "4.5.13 LTS",
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "lod1_triangles": 1360,
+  "collider_triangles": 108,
+  "collider_mode": "boxes",
+  "has_glass": false,
+  "has_emission": false,
+  "files": {
+    "fbx": {
+      "name": "hina-ox-cart.fbx",
+      "bytes": 159964,
+      "sha256": "492cde352f3d4b3cb8124e96b4394477bf28bed167ab9b3590b92c8f9b76cf83"
+    },
+    "glb": {
+      "name": "hina-ox-cart.glb",
+      "bytes": 1762948,
+      "sha256": "dedaa26c74d8dfcfb8eb6a6607b1e0dfad4e640adae2a0517f1f373061642877"
+    },
+    "collider": {
+      "name": "hina-ox-cart_collider.fbx",
+      "bytes": 26524,
+      "sha256": "d15491be9b411e8ba2967be123b144b25f8c523c00f49c5179c64d0dd9641809"
+    },
+    "lod1": {
+      "name": "hina-ox-cart_lod1.fbx",
+      "bytes": 119052,
+      "sha256": "9e86d7e8f76e2c3ddc4790732425ae550d4fa4d9ca22901984eebafbe8e5d80d"
+    }
+  },
+  "textures": {
+    "albedo": {
+      "name": "albedo.png",
+      "bytes": 464112
+    },
+    "roughness": {
+      "name": "roughness.png",
+      "bytes": 320151
+    },
+    "metallic": {
+      "name": "metallic.png",
+      "bytes": 119370
+    },
+    "normal": {
+      "name": "normal.png",
+      "bytes": 163014
+    },
+    "ao": {
+      "name": "ao.png",
+      "bytes": 247176
+    },
+    "metallic_smoothness": {
+      "name": "metallic_smoothness.png",
+      "bytes": 710565
+    }
+  },
+  "reimport": {
+    "fbx": {
+      "ok": true,
+      "file": "hina-ox-cart.fbx",
+      "file_bytes": 159964,
+      "mesh_objects": 1,
+      "vertices": 940,
+      "triangles": 1972,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_hina-ox-cart"
+      ],
+      "bbox_min_m": [
+        -0.119,
+        -0.0675,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.119,
+        0.0675,
+        0.174
+      ],
+      "dimensions_m": [
+        0.238,
+        0.135,
+        0.174
+      ]
+    },
+    "lod1": {
+      "ok": true,
+      "file": "hina-ox-cart_lod1.fbx",
+      "file_bytes": 119052,
+      "mesh_objects": 1,
+      "vertices": 634,
+      "triangles": 1360,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_hina-ox-cart"
+      ],
+      "bbox_min_m": [
+        -0.119,
+        -0.0675,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.119,
+        0.0675,
+        0.174
+      ],
+      "dimensions_m": [
+        0.238,
+        0.135,
+        0.174
+      ]
+    },
+    "glb": {
+      "ok": true,
+      "file": "hina-ox-cart.glb",
+      "file_bytes": 1762948,
+      "mesh_objects": 1,
+      "vertices": 2132,
+      "triangles": 1972,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_hina-ox-cart"
+      ],
+      "bbox_min_m": [
+        -0.119,
+        -0.0675,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.119,
+        0.0675,
+        0.174
+      ],
+      "dimensions_m": [
+        0.238,
+        0.135,
+        0.174
+      ]
+    }
+  }
+}

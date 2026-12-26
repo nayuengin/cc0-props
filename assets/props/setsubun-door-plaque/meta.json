@@ -1,0 +1,60 @@
+{
+  "id": "setsubun-door-plaque",
+  "name_ja": "柊鰯の戸口札",
+  "name_en": "Holly and Sardine Door Charm",
+  "category": "setsubun",
+  "budget_tier": "small",
+  "tags": [
+    "柊鰯",
+    "節分",
+    "戸口",
+    "木札",
+    "厄除け",
+    "柊",
+    "いわし",
+    "魔除け",
+    "組紐",
+    "setsubun",
+    "holly",
+    "sardine",
+    "plaque",
+    "charm",
+    "wood",
+    "door",
+    "braid"
+  ],
+  "description_ja": "一尾の鰯と赤い実のついた柊を描いた節分の木札です。幅11cmの板の上に穴を開け、赤い組紐を通しました。",
+  "description_en": "A painted sardine and a sprig of holly decorate a wooden charm for the doorway at Setsubun. A red cord runs through a hole in the 11 cm wide board.",
+  "license": "CC0-1.0",
+  "triangles": 1860,
+  "lod1_triangles": 1292,
+  "collider_triangles": 482,
+  "dimensions_m": [
+    0.11,
+    0.0264,
+    0.1744
+  ],
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "has_glass": false,
+  "has_emission": false,
+  "formats": [
+    "fbx",
+    "glb",
+    "collider",
+    "lod1",
+    "unitypackage"
+  ],
+  "pbr_maps": [
+    "albedo",
+    "ao",
+    "metallic",
+    "metallic_smoothness",
+    "normal",
+    "roughness"
+  ],
+  "script_path": "scripts/props/setsubun/setsubun-door-plaque.py",
+  "hard_gate_pass": true,
+  "unity_verified": true,
+  "unity_version": "2022.3.22f1"
+}

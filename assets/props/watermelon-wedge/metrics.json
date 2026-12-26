@@ -1,0 +1,215 @@
+{
+  "prop_id": "watermelon-wedge",
+  "budget_tier": "small",
+  "budget_range_tris": [
+    150,
+    2000
+  ],
+  "triangles": 1784,
+  "polygons": 1784,
+  "vertices": 894,
+  "invalid_vertices": 0,
+  "degenerate_faces": 0,
+  "zero_length_edges": 0,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "loose_vertices": 0,
+  "missing_material_faces": 0,
+  "uv_layers_min": 2,
+  "bbox_min_m": [
+    -0.1,
+    -0.041,
+    0.0
+  ],
+  "bbox_max_m": [
+    0.1,
+    0.041,
+    0.126
+  ],
+  "dimensions_m": [
+    0.2,
+    0.082,
+    0.126
+  ],
+  "center_of_mass_m": [
+    -0.0,
+    0.0,
+    0.04088
+  ],
+  "stability_margin_m": 0.041,
+  "wall_mounted": false,
+  "grounded_ok": true,
+  "centered_ok": true,
+  "stable_ok": true,
+  "within_budget": true,
+  "hard_gate_pass": true,
+  "hard_gate_errors": [],
+  "parts": [
+    {
+      "name": "Watermelon",
+      "triangles": 1784,
+      "vertices": 894,
+      "uv_layers": 2,
+      "smooth_ratio": 0.9081,
+      "materials": [
+        "M_watermelon-wedge"
+      ],
+      "bbox_min_m": [
+        -0.1,
+        -0.041,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.1,
+        0.041,
+        0.126
+      ]
+    }
+  ],
+  "built_at_utc": "2026-12-26T04:15:16.719553+00:00",
+  "blender_version": "4.5.13 LTS",
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "lod1_triangles": 548,
+  "collider_triangles": 42,
+  "collider_mode": "grounded_convex",
+  "has_glass": false,
+  "has_emission": false,
+  "files": {
+    "fbx": {
+      "name": "watermelon-wedge.fbx",
+      "bytes": 169132,
+      "sha256": "760371b2c2d66c1b132dd83498d94e79c6a96e845fcbbe2556d67fc2de9318ef"
+    },
+    "glb": {
+      "name": "watermelon-wedge.glb",
+      "bytes": 2287904,
+      "sha256": "729929341b362d0d6fe2b6e73b74458fd1db1576b3c462b36e5a4e0ce612f109"
+    },
+    "collider": {
+      "name": "watermelon-wedge_collider.fbx",
+      "bytes": 12332,
+      "sha256": "08b1a79fc86257c1a82cdd1925c09a8cc697c81dd68e3048cca8cae8e6aac927"
+    },
+    "lod1": {
+      "name": "watermelon-wedge_lod1.fbx",
+      "bytes": 69500,
+      "sha256": "a4f39e0455a1cf9fb763791bcad226b81f13b9f5e4646d253b4c74394007bbf1"
+    }
+  },
+  "textures": {
+    "albedo": {
+      "name": "albedo.png",
+      "bytes": 713528
+    },
+    "roughness": {
+      "name": "roughness.png",
+      "bytes": 297354
+    },
+    "metallic": {
+      "name": "metallic.png",
+      "bytes": 1097
+    },
+    "normal": {
+      "name": "normal.png",
+      "bytes": 863372
+    },
+    "ao": {
+      "name": "ao.png",
+      "bytes": 52844
+    },
+    "metallic_smoothness": {
+      "name": "metallic_smoothness.png",
+      "bytes": 434558
+    }
+  },
+  "reimport": {
+    "fbx": {
+      "ok": true,
+      "file": "watermelon-wedge.fbx",
+      "file_bytes": 169132,
+      "mesh_objects": 1,
+      "vertices": 894,
+      "triangles": 1784,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_watermelon-wedge"
+      ],
+      "bbox_min_m": [
+        -0.1,
+        -0.041,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.1,
+        0.041,
+        0.126
+      ],
+      "dimensions_m": [
+        0.2,
+        0.082,
+        0.126
+      ]
+    },
+    "lod1": {
+      "ok": true,
+      "file": "watermelon-wedge_lod1.fbx",
+      "file_bytes": 69500,
+      "mesh_objects": 1,
+      "vertices": 276,
+      "triangles": 548,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_watermelon-wedge"
+      ],
+      "bbox_min_m": [
+        -0.1,
+        -0.041,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.1,
+        0.041,
+        0.126
+      ],
+      "dimensions_m": [
+        0.2,
+        0.082,
+        0.126
+      ]
+    },
+    "glb": {
+      "ok": true,
+      "file": "watermelon-wedge.glb",
+      "file_bytes": 2287904,
+      "mesh_objects": 1,
+      "vertices": 1067,
+      "triangles": 1784,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_watermelon-wedge"
+      ],
+      "bbox_min_m": [
+        -0.1,
+        -0.041,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.1,
+        0.041,
+        0.126
+      ],
+      "dimensions_m": [
+        0.2,
+        0.082,
+        0.126
+      ]
+    }
+  }
+}

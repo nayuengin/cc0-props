@@ -1,0 +1,63 @@
+{
+  "id": "hina-five-musicians",
+  "name_ja": "金の松をあしらった五人囃子",
+  "name_en": "Five Hina Musicians in Gold Pine Brocade",
+  "category": "hinamatsuri",
+  "budget_tier": "small",
+  "tags": [
+    "ひな祭り",
+    "桃の節句",
+    "五人囃子",
+    "雛人形",
+    "ひな人形",
+    "太鼓",
+    "大鼓",
+    "小鼓",
+    "笛",
+    "謡",
+    "扇",
+    "烏帽子",
+    "松",
+    "hina dolls",
+    "hinamatsuri",
+    "Japan",
+    "drum",
+    "flute",
+    "fan",
+    "musicians"
+  ],
+  "description_ja": "金の松と梅をあしらった赤い衣に黒い烏帽子をかぶった五人囃子です。向かって左から太鼓、大鼓、小鼓、笛、扇を持つ謡の順に並びます。両端の二人が立ち、間の三人は座っています。全幅は37cmです。",
+  "description_en": "Five Hina musicians wear black court caps and red robes embroidered with gold pine and plum blossoms. From left to right they play the taiko drum, two hand drums and a flute, with a singer holding an open fan. The group measures 37 cm across.",
+  "license": "CC0-1.0",
+  "triangles": 1972,
+  "lod1_triangles": 1692,
+  "collider_triangles": 132,
+  "dimensions_m": [
+    0.37,
+    0.0725,
+    0.11
+  ],
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "has_glass": false,
+  "has_emission": false,
+  "formats": [
+    "fbx",
+    "glb",
+    "collider",
+    "lod1",
+    "unitypackage"
+  ],
+  "pbr_maps": [
+    "albedo",
+    "ao",
+    "metallic",
+    "metallic_smoothness",
+    "normal",
+    "roughness"
+  ],
+  "script_path": "scripts/props/hinamatsuri/hina-five-musicians.py",
+  "hard_gate_pass": true,
+  "unity_verified": true,
+  "unity_version": "2022.3.22f1"
+}

@@ -1,0 +1,175 @@
+{
+  "prop_id": "setsubun-door-plaque",
+  "round": 3,
+  "reviewed_at": "2026-12-26T16:23:28+09:00",
+  "blind_identification": "A house-shaped wooden Setsubun charm plaque with a sardine, holly sprig and knotted red suspension cord.",
+  "evidence_inspected": [
+    "01_hero_blind.png",
+    "02_multiview_sheet.png",
+    "03_clay_wire_sheet.png",
+    "04_closeup_joints.png",
+    "05_cross_section.png",
+    "06_export_reimport_compare.png"
+  ],
+  "parts_checked": [
+    {
+      "id": "0.body",
+      "name": "12 mm thick board with two roof slopes and rounded corners",
+      "status": "PASS"
+    },
+    {
+      "id": "0.bore",
+      "name": "Through hole, rim bevels and bridge",
+      "status": "PASS"
+    },
+    {
+      "id": "0.front.fish",
+      "name": "Printed blue sardine and outline",
+      "status": "PASS"
+    },
+    {
+      "id": "0.front.holly",
+      "name": "Three holly leaves, veins, twig and berries",
+      "status": "PASS"
+    },
+    {
+      "id": "0.back",
+      "name": "Unprinted back",
+      "status": "PASS"
+    },
+    {
+      "id": "0.foot",
+      "name": "Beveled bottom edge",
+      "status": "PASS"
+    },
+    {
+      "id": "1",
+      "name": "Lower red loop threaded through board",
+      "status": "PASS"
+    },
+    {
+      "id": "2",
+      "name": "Upper red hanging loop",
+      "status": "PASS"
+    },
+    {
+      "id": "3",
+      "name": "Double-ridged binding around both pairs of ends",
+      "status": "PASS"
+    }
+  ],
+  "joints_checked": [
+    {
+      "id": "J01",
+      "pair": "front face to side wrap",
+      "intent": "Seal the wood perimeter",
+      "status": "PASS",
+      "note": "38 continuous edges, perimeter 448.721 at Y -6. No detached corner or color transfer to the side."
+    },
+    {
+      "id": "J02",
+      "pair": "front rim to 0.bore",
+      "intent": "Keep a real aperture",
+      "status": "PASS",
+      "note": "38 shared edges along a 40.654 perimeter. The bevel transitions to the inner wall at Y -5. Inside width at Z 121.62 is 10.982."
+    },
+    {
+      "id": "J03",
+      "pair": "1 front bend to 3",
+      "intent": "Hold the lower strand",
+      "status": "PASS",
+      "note": "From the transverse run at Y -6.7 to the bend at Y -10.8 and the end center at Y -3.1, Z 142. At Z 129 the inner bend clears the face by over 2.40. At least 3.208 mm vertical enclosure at every end vertex."
+    },
+    {
+      "id": "J04",
+      "pair": "2 left end to 3",
+      "intent": "Retain the hanging loop",
+      "status": "PASS",
+      "note": "End center X -3.6, Z 145. End vertices are enclosed by at least 2.676 mm vertically. Exit at the top shoulder leaves a real opening 13.16 / 13.20 wide near Z 163."
+    },
+    {
+      "id": "J05",
+      "pair": "rear face to side wrap",
+      "intent": "Seal the wood perimeter",
+      "status": "PASS",
+      "note": "38 continuous edges, perimeter 448.721 at Y 6. No detached corner or color transfer to the side."
+    },
+    {
+      "id": "J06",
+      "pair": "rear rim to 0.bore",
+      "intent": "Keep a real aperture",
+      "status": "PASS",
+      "note": "38 shared edges along a 40.654 perimeter. The bevel transitions to the inner wall at Y 5. Inside width at Z 121.62 is 10.982."
+    },
+    {
+      "id": "J07",
+      "pair": "1 rear bend to 3",
+      "intent": "Hold the lower strand",
+      "status": "PASS",
+      "note": "From the transverse run at Y 6.7 to the bend at Y 10.8 and the end center at Y 3.1, Z 142. At Z 129 the inner bend clears the face by over 2.40. At least 3.208 mm vertical enclosure at every end vertex."
+    },
+    {
+      "id": "J08",
+      "pair": "2 right end to 3",
+      "intent": "Retain the hanging loop",
+      "status": "PASS",
+      "note": "End center X 3.6, Z 145. End vertices are enclosed by at least 2.676 mm vertically. Exit at the top shoulder leaves a real opening 13.16 / 13.20 wide near Z 163."
+    },
+    {
+      "id": "J09",
+      "pair": "1 to 0.bore",
+      "intent": "Seat the lower loop beneath the bridge",
+      "status": "PASS",
+      "note": "Crown Z 126.99988 / 126.99948 against 127.00000, gaps about 0.00012 / 0.00052. Cord underside Z 122.20011 / 122.20052 clears the lower bore at Z 116.30. No wood crossings."
+    },
+    {
+      "id": "J10",
+      "pair": "3 to roof",
+      "intent": "Avoid unintended support through the binding",
+      "status": "PASS",
+      "note": "Binding starts at Z 136.99999, about 2 above the crest. Both strand paths account for the separation."
+    },
+    {
+      "id": "J11",
+      "pair": "0.front.fish and 0.front.holly to face",
+      "intent": "Keep ink on the planar front",
+      "status": "PASS",
+      "note": "Fish fins, leaf points, berry rims and twig remain within the same front chart. Side, rim and back projections are bare wood. No offset overlay or flicker."
+    },
+    {
+      "id": "J12",
+      "pair": "0.foot to floor and proxy",
+      "intent": "Keep placement flush",
+      "status": "PASS",
+      "note": "Display and proxy bottom faces coincide over X +/-53, Y +/-5 at Z 0. Neither bevel lifts the flat support."
+    }
+  ],
+  "findings": [],
+  "summary": "The pierced wooden plaque, printed fish and holly, and two red loops read clearly. The lower loop bears on the upper wall of the hole within a micron, and all four strand ends are enclosed. Magnified views support the grain direction and show no exposed cord cuts, ink spill or damaging seams.",
+  "structural_review": {
+    "fastening": "Four closed components. Removing the lower strand reveals the full passage. Removing the red binding exposes two ends from each loop. Crossings only occur at the four entries into the binding, with both end pairs buried.",
+    "load_path": "The 4.8 diameter lower cord traverses the entire board between its bends. Its crown nearly touches the flat central seat at Z 127. At the central section the bridge carries the plaque through 8 mm of wood. Both loops enter the same solid binding.",
+    "stability": "The centered suspension and the base align with X and Y near zero. Uniform solid centroid Z 64.69929 / 64.60142. Base, LOD1 and collider all provide 1059.99996 square mm of actual ground contact, with 5 mm minimum support margin.",
+    "material_grain_direction": "Vertical grain on both broad faces continues lengthwise on the left and right. At approximately 0.5 mm increments over 210 by 21 samples per straight side, mean absolute red change through the thickness versus vertically was 3.85/1.73 and 4.40/1.74. Transverse cut marks occur at the sloping ends and sole. Strand fibers follow the two bends and the binding wraps across them."
+  },
+  "measurements": {
+    "sha256": {
+      "setsubun-door-plaque.glb": "6c47076a8b3932c7b2d225e2716deee6bf604b63245a39323eeb7fdf1b37b405",
+      "setsubun-door-plaque.fbx": "e5453e595fedcbe37b143091360463120b2d699e4b47b059e939bd1c2854aac6",
+      "setsubun-door-plaque_lod1.fbx": "f6136d4d459d9cc8f61132f354a796400ead09fae36069bef69dc946d091a3b4",
+      "setsubun-door-plaque_collider.fbx": "b8606bca853143d023d561b88a353be4bd3b890c51512594cd19044c22bbf08d"
+    },
+    "method": "Six raw views and supplemental magnified projections, sections and bilinear map samples from the exports. Dimensions in mm, Y-up source metres converted by (X,-Z,Y) x 1000. Component indices are zero-based in FBX connectivity order. Triangle indices use polygon order and fan diagonals unless specified. Static mesh and texture assessment only.",
+    "geometry": "110 x 26.39864 x 174.4 full and 110 x 26.39425 x 174.4 reduced. FBX 936 / 652 vertices and 1860 / 1292 triangles. Edge multiplicity two throughout, no reversed shared edges, improper crossings, duplicate surfaces or collapsed faces. Smallest face 0.032914 square mm. Full GLB and FBX position difference 0, UV and normal differences at most 2.981e-8 and 5.837e-5.",
+    "uv": "Both channels agree. All three files have 13 charts in 0.015625 to 0.984375, 7 px minimum separation and zero positive overlap or internal sign breaks. Both broad print charts are isotropic. The cord charts peak at ratios 20.59 / 20.92 along fine longitudinal fibers. No displaced markings or transverse breaks in the isolated and assembled projections.",
+    "maps": "External 1024 images match GLB RGB, tangent normal and packed AO/roughness/metallic. Metallic zero, smoothness alpha equals 255 minus roughness. Four references per FBX. Checked both full FBX tangent layers, GLB handedness and reduced UV-derived frame. Minimum mapped face dots 0.90741 / 0.90739 / 0.89531 in 83700 / 83700 / 58140 samples. Unlit, AO, shifted illumination, desaturated and ten small projections retain the motif and loop. The binding seam varies within the red fibers.",
+    "collider": "Four closed simplified shells, 64 / 36 / 196 / 186 triangles. The plate proxy spans Y +/-5 versus the visible +/-6 and the convex approximations fill the passage and hanging loop. Probes at X 0.001, Z 121.62 and 163 cross the solid proxies at +/-5 and +/-2.4. Suitable for static outer collisions. No physical threading assumed. Top Z 174.4 and floor Z 0 match."
+  },
+  "verdict": "PASS",
+  "severity_counts": {
+    "S0": 0,
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+  }
+}

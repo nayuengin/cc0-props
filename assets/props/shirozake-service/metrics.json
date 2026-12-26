@@ -1,0 +1,255 @@
+{
+  "prop_id": "shirozake-service",
+  "budget_tier": "small",
+  "budget_range_tris": [
+    150,
+    2000
+  ],
+  "triangles": 1936,
+  "polygons": 1024,
+  "vertices": 974,
+  "invalid_vertices": 0,
+  "degenerate_faces": 0,
+  "zero_length_edges": 0,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "loose_vertices": 0,
+  "missing_material_faces": 0,
+  "uv_layers_min": 2,
+  "bbox_min_m": [
+    -0.061,
+    -0.064,
+    0.0
+  ],
+  "bbox_max_m": [
+    0.061,
+    0.064,
+    0.103
+  ],
+  "dimensions_m": [
+    0.122,
+    0.128,
+    0.103
+  ],
+  "center_of_mass_m": [
+    -0.0,
+    0.00587,
+    0.03519
+  ],
+  "stability_margin_m": 0.03002,
+  "wall_mounted": false,
+  "grounded_ok": true,
+  "centered_ok": true,
+  "stable_ok": true,
+  "within_budget": true,
+  "hard_gate_pass": true,
+  "hard_gate_errors": [],
+  "parts": [
+    {
+      "name": "Tokkuri",
+      "triangles": 1104,
+      "vertices": 554,
+      "uv_layers": 2,
+      "smooth_ratio": 0.8333,
+      "materials": [
+        "M_shirozake-service"
+      ],
+      "bbox_min_m": [
+        -0.041,
+        -0.018,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.041,
+        0.064,
+        0.103
+      ]
+    },
+    {
+      "name": "Left cup",
+      "triangles": 416,
+      "vertices": 210,
+      "uv_layers": 2,
+      "smooth_ratio": 0.7143,
+      "materials": [
+        "M_shirozake-service"
+      ],
+      "bbox_min_m": [
+        -0.061,
+        -0.064,
+        0.0
+      ],
+      "bbox_max_m": [
+        -0.013,
+        -0.016,
+        0.03
+      ]
+    },
+    {
+      "name": "Right cup",
+      "triangles": 416,
+      "vertices": 210,
+      "uv_layers": 2,
+      "smooth_ratio": 0.7143,
+      "materials": [
+        "M_shirozake-service"
+      ],
+      "bbox_min_m": [
+        0.013,
+        -0.064,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.061,
+        -0.016,
+        0.03
+      ]
+    }
+  ],
+  "built_at_utc": "2026-12-26T04:11:19.631959+00:00",
+  "blender_version": "4.5.13 LTS",
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "lod1_triangles": 1360,
+  "collider_triangles": 236,
+  "collider_mode": "convex",
+  "has_glass": false,
+  "has_emission": false,
+  "files": {
+    "fbx": {
+      "name": "shirozake-service.fbx",
+      "bytes": 147916,
+      "sha256": "87a6b848b18fa633ee74ce2175a5462789f60704cc7a326a03c94969d9e6cf62"
+    },
+    "glb": {
+      "name": "shirozake-service.glb",
+      "bytes": 2346444,
+      "sha256": "120d7e3d27e6c7f30e0d7b56e7ba78da9b146a668469c97df2101b5c11ac5086"
+    },
+    "collider": {
+      "name": "shirozake-service_collider.fbx",
+      "bytes": 21916,
+      "sha256": "8b23220ce3601b21bb763814f6224ff7e4527adc6923b884a72d4d7c6adf074e"
+    },
+    "lod1": {
+      "name": "shirozake-service_lod1.fbx",
+      "bytes": 111724,
+      "sha256": "9bb0f7aa3c00a2acf784506bf393743d62e7bb03583f6b4bf081b5f1555131bc"
+    }
+  },
+  "textures": {
+    "albedo": {
+      "name": "albedo.png",
+      "bytes": 721398
+    },
+    "roughness": {
+      "name": "roughness.png",
+      "bytes": 386793
+    },
+    "metallic": {
+      "name": "metallic.png",
+      "bytes": 21021
+    },
+    "normal": {
+      "name": "normal.png",
+      "bytes": 473202
+    },
+    "ao": {
+      "name": "ao.png",
+      "bytes": 264995
+    },
+    "metallic_smoothness": {
+      "name": "metallic_smoothness.png",
+      "bytes": 577431
+    }
+  },
+  "reimport": {
+    "fbx": {
+      "ok": true,
+      "file": "shirozake-service.fbx",
+      "file_bytes": 147916,
+      "mesh_objects": 1,
+      "vertices": 974,
+      "triangles": 1936,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_shirozake-service"
+      ],
+      "bbox_min_m": [
+        -0.061,
+        -0.064,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.061,
+        0.064,
+        0.103
+      ],
+      "dimensions_m": [
+        0.122,
+        0.128,
+        0.103
+      ]
+    },
+    "lod1": {
+      "ok": true,
+      "file": "shirozake-service_lod1.fbx",
+      "file_bytes": 111724,
+      "mesh_objects": 1,
+      "vertices": 686,
+      "triangles": 1360,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_shirozake-service"
+      ],
+      "bbox_min_m": [
+        -0.061,
+        -0.064,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.061,
+        0.064,
+        0.103
+      ],
+      "dimensions_m": [
+        0.122,
+        0.128,
+        0.103
+      ]
+    },
+    "glb": {
+      "ok": true,
+      "file": "shirozake-service.glb",
+      "file_bytes": 2346444,
+      "mesh_objects": 1,
+      "vertices": 1586,
+      "triangles": 1936,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_shirozake-service"
+      ],
+      "bbox_min_m": [
+        -0.061,
+        -0.064,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.061,
+        0.064,
+        0.103
+      ],
+      "dimensions_m": [
+        0.122,
+        0.128,
+        0.103
+      ]
+    }
+  }
+}

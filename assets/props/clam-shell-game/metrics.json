@@ -1,0 +1,215 @@
+{
+  "prop_id": "clam-shell-game",
+  "budget_tier": "small",
+  "budget_range_tris": [
+    150,
+    2000
+  ],
+  "triangles": 1904,
+  "polygons": 1008,
+  "vertices": 956,
+  "invalid_vertices": 0,
+  "degenerate_faces": 0,
+  "zero_length_edges": 0,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "loose_vertices": 0,
+  "missing_material_faces": 0,
+  "uv_layers_min": 2,
+  "bbox_min_m": [
+    -0.06767,
+    -0.02651,
+    0.0
+  ],
+  "bbox_max_m": [
+    0.06767,
+    0.02651,
+    0.02956
+  ],
+  "dimensions_m": [
+    0.13535,
+    0.05302,
+    0.02956
+  ],
+  "center_of_mass_m": [
+    -0.0,
+    -0.00134,
+    0.01103
+  ],
+  "stability_margin_m": 0.00729,
+  "wall_mounted": false,
+  "grounded_ok": true,
+  "centered_ok": true,
+  "stable_ok": true,
+  "within_budget": true,
+  "hard_gate_pass": true,
+  "hard_gate_errors": [],
+  "parts": [
+    {
+      "name": "Hamaguri",
+      "triangles": 1904,
+      "vertices": 956,
+      "uv_layers": 2,
+      "smooth_ratio": 0.9444,
+      "materials": [
+        "M_clam-shell-game"
+      ],
+      "bbox_min_m": [
+        -0.0677,
+        -0.0265,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.0677,
+        0.0265,
+        0.0296
+      ]
+    }
+  ],
+  "built_at_utc": "2026-12-26T07:42:24.263128+00:00",
+  "blender_version": "4.5.13 LTS",
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "lod1_triangles": 1232,
+  "collider_triangles": 980,
+  "collider_mode": "convex",
+  "has_glass": false,
+  "has_emission": false,
+  "files": {
+    "fbx": {
+      "name": "clam-shell-game.fbx",
+      "bytes": 166972,
+      "sha256": "8dceaa1baf9e18d1a95d301209fce5cf2c7276967e779ad0780bf02942b67ead"
+    },
+    "glb": {
+      "name": "clam-shell-game.glb",
+      "bytes": 2426268,
+      "sha256": "d32b13a5e9661d3575b78a06b5575458c04aaac765e04dbe655d0ae13c456ebc"
+    },
+    "collider": {
+      "name": "clam-shell-game_collider.fbx",
+      "bytes": 96364,
+      "sha256": "ba49f4155c989a2cb03c3fb3202ac72bcb921691ab46afbe6c38837fada151da"
+    },
+    "lod1": {
+      "name": "clam-shell-game_lod1.fbx",
+      "bytes": 119148,
+      "sha256": "4750109a9c5689accefa0bbbd9fc0589ab7a0712e90e1434538f4d7e02079803"
+    }
+  },
+  "textures": {
+    "albedo": {
+      "name": "albedo.png",
+      "bytes": 962087
+    },
+    "roughness": {
+      "name": "roughness.png",
+      "bytes": 295973
+    },
+    "metallic": {
+      "name": "metallic.png",
+      "bytes": 33153
+    },
+    "normal": {
+      "name": "normal.png",
+      "bytes": 553994
+    },
+    "ao": {
+      "name": "ao.png",
+      "bytes": 186664
+    },
+    "metallic_smoothness": {
+      "name": "metallic_smoothness.png",
+      "bytes": 485533
+    }
+  },
+  "reimport": {
+    "fbx": {
+      "ok": true,
+      "file": "clam-shell-game.fbx",
+      "file_bytes": 166972,
+      "mesh_objects": 1,
+      "vertices": 956,
+      "triangles": 1904,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_clam-shell-game"
+      ],
+      "bbox_min_m": [
+        -0.06767,
+        -0.02651,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.06767,
+        0.02651,
+        0.02956
+      ],
+      "dimensions_m": [
+        0.13535,
+        0.05302,
+        0.02956
+      ]
+    },
+    "lod1": {
+      "ok": true,
+      "file": "clam-shell-game_lod1.fbx",
+      "file_bytes": 119148,
+      "mesh_objects": 1,
+      "vertices": 620,
+      "triangles": 1232,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_clam-shell-game"
+      ],
+      "bbox_min_m": [
+        -0.06767,
+        -0.02651,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.06767,
+        0.02651,
+        0.02914
+      ],
+      "dimensions_m": [
+        0.13535,
+        0.05302,
+        0.02914
+      ]
+    },
+    "glb": {
+      "ok": true,
+      "file": "clam-shell-game.glb",
+      "file_bytes": 2426268,
+      "mesh_objects": 1,
+      "vertices": 1202,
+      "triangles": 1904,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_clam-shell-game"
+      ],
+      "bbox_min_m": [
+        -0.06767,
+        -0.02651,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.06767,
+        0.02651,
+        0.02956
+      ],
+      "dimensions_m": [
+        0.13535,
+        0.05302,
+        0.02956
+      ]
+    }
+  }
+}

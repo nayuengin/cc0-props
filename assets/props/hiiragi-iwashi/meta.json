@@ -1,0 +1,58 @@
+{
+  "id": "hiiragi-iwashi",
+  "name_ja": "柊鰯",
+  "name_en": "Hiiragi Iwashi Door Charm",
+  "category": "setsubun",
+  "budget_tier": "small",
+  "tags": [
+    "節分",
+    "柊鰯",
+    "ひいらぎいわし",
+    "柊",
+    "鰯",
+    "焼き鰯",
+    "魔除け",
+    "厄除け",
+    "玄関飾り",
+    "setsubun",
+    "hiiragi iwashi",
+    "holly",
+    "grilled sardine",
+    "charm",
+    "door decoration"
+  ],
+  "description_ja": "焼いた鰯の頭を柊の枝に挿し、根元を藁でくくった節分の魔除けです。高さ24.6cmで、戸口などに固定して飾ります。とげのある葉が左右に3枚ずつ広がり、鰯の口先が斜め上を向いています。",
+  "description_en": "A Setsubun doorway charm with a grilled sardine head on a sprig of holly. Three pairs of prickly leaves fan out above a straw binding. Mount it to a doorpost. Height 24.6 cm.",
+  "license": "CC0-1.0",
+  "triangles": 1996,
+  "lod1_triangles": 1652,
+  "collider_triangles": 160,
+  "dimensions_m": [
+    0.23733,
+    0.0683,
+    0.246
+  ],
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "has_glass": false,
+  "has_emission": false,
+  "formats": [
+    "fbx",
+    "glb",
+    "collider",
+    "lod1",
+    "unitypackage"
+  ],
+  "pbr_maps": [
+    "albedo",
+    "ao",
+    "metallic",
+    "metallic_smoothness",
+    "normal",
+    "roughness"
+  ],
+  "script_path": "scripts/props/setsubun/hiiragi-iwashi.py",
+  "hard_gate_pass": true,
+  "unity_verified": true,
+  "unity_version": "2022.3.22f1"
+}

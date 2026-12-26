@@ -1,0 +1,505 @@
+{
+  "prop_id": "camping-folding-chair",
+  "round": 3,
+  "reviewed_at": "2026-12-26T06:44:29.304922+00:00",
+  "verdict": "PASS",
+  "severity_counts": {
+    "S0": 0,
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+  },
+  "findings": [],
+  "blind_identification": "A folding camp chair with an olive stitched sling, wooden armrests, crossed silver legs, pivoting braces, brown corner reinforcements and black feet.",
+  "summary": "Both sides of the chair have real connections at the front reinforcement, lower back, upper sling and scissor pivot. All four feet and their collision shapes reach the floor. The 560 by 520 by 660 mm envelope survives reimport. The 6530-triangle FBX and GLB agree in vertex positions. Both and the 3946-triangle reduced FBX have a closed, outward-facing surface without nonadjacent intersections, collapsed UV faces or positive-area overlap in either UV set.",
+  "structural_review": {
+    "fastening": "Each front reinforcement wraps around the sling edge above a bent brace and carries two raised studs. In the lower back a pin 18 mm across spans the clearance from the sling to each inner frame sleeve. An upper stay hooks into each thick side hem. The offset side rails meet at 20 mm pivot shafts and the front diagonals terminate at a common bolted hub.",
+    "load_path": "The slung seat transfers weight at the front through the corner braces and center hub to the two inner legs. The side pins and upper stays connect the back to the side frames. The wooden rests bear on two rail ends per side. The front and rear tubes splay to four broad rubber soles.",
+    "stability": "Each sole has a level area of 945.1 square mm at full detail and 878.0 at reduced detail. All are contained in the four 1120 square mm collision contacts at zero height. Both uniform-solid centroids project more than 228 mm inside the support hull. The 44 closed convex collision pieces use 1400 triangles in total and follow the open frame and the seat depression.",
+    "material_grain_direction": "Wood fibers run lengthwise along both armrests. The stitched hems follow the sling edges and the leather reinforcement wraps over the front lip. Fine canvas weave, smooth metal, bright studs and dark rubber remain separable in the close views. The 2048-pixel texture set agrees with the embedded color, normal and packed surface channels."
+  },
+  "parts_checked": [
+    {
+      "id": "P001",
+      "name": "Sling seat and front hem",
+      "status": "PASS"
+    },
+    {
+      "id": "P002",
+      "name": "Seat bend and stitched back panel",
+      "status": "PASS"
+    },
+    {
+      "id": "P003",
+      "name": "Front cross-brace hub",
+      "status": "PASS"
+    },
+    {
+      "id": "P004",
+      "name": "Hub washer and bolt",
+      "status": "PASS"
+    },
+    {
+      "id": "P005",
+      "name": "Segmented seat and back collision surface",
+      "status": "PASS"
+    },
+    {
+      "id": "P006",
+      "name": "Left corner reinforcement",
+      "status": "PASS"
+    },
+    {
+      "id": "P007",
+      "name": "Left front stud",
+      "status": "PASS"
+    },
+    {
+      "id": "P008",
+      "name": "Left rear stud",
+      "status": "PASS"
+    },
+    {
+      "id": "P009",
+      "name": "Left curved upper front brace",
+      "status": "PASS"
+    },
+    {
+      "id": "P010",
+      "name": "Left lower front diagonal",
+      "status": "PASS"
+    },
+    {
+      "id": "P011",
+      "name": "Left inner rail and sleeves",
+      "status": "PASS"
+    },
+    {
+      "id": "P012",
+      "name": "Left outer rail and sleeves",
+      "status": "PASS"
+    },
+    {
+      "id": "P013",
+      "name": "Left scissor pin and head",
+      "status": "PASS"
+    },
+    {
+      "id": "P014",
+      "name": "Left lower back attachment pin",
+      "status": "PASS"
+    },
+    {
+      "id": "P015",
+      "name": "Left curved back stay",
+      "status": "PASS"
+    },
+    {
+      "id": "P016",
+      "name": "Left wooden armrest",
+      "status": "PASS"
+    },
+    {
+      "id": "P017",
+      "name": "Left front rubber foot",
+      "status": "PASS"
+    },
+    {
+      "id": "P018",
+      "name": "Left rear rubber foot",
+      "status": "PASS"
+    },
+    {
+      "id": "P019",
+      "name": "Left rail and armrest collision shapes",
+      "status": "PASS"
+    },
+    {
+      "id": "P020",
+      "name": "Left front and rear collision soles",
+      "status": "PASS"
+    },
+    {
+      "id": "P021",
+      "name": "Right corner reinforcement",
+      "status": "PASS"
+    },
+    {
+      "id": "P022",
+      "name": "Right front stud",
+      "status": "PASS"
+    },
+    {
+      "id": "P023",
+      "name": "Right rear stud",
+      "status": "PASS"
+    },
+    {
+      "id": "P024",
+      "name": "Right curved upper front brace",
+      "status": "PASS"
+    },
+    {
+      "id": "P025",
+      "name": "Right lower front diagonal",
+      "status": "PASS"
+    },
+    {
+      "id": "P026",
+      "name": "Right inner rail and sleeves",
+      "status": "PASS"
+    },
+    {
+      "id": "P027",
+      "name": "Right outer rail and sleeves",
+      "status": "PASS"
+    },
+    {
+      "id": "P028",
+      "name": "Right scissor pin and head",
+      "status": "PASS"
+    },
+    {
+      "id": "P029",
+      "name": "Right lower back attachment pin",
+      "status": "PASS"
+    },
+    {
+      "id": "P030",
+      "name": "Right curved back stay",
+      "status": "PASS"
+    },
+    {
+      "id": "P031",
+      "name": "Right wooden armrest",
+      "status": "PASS"
+    },
+    {
+      "id": "P032",
+      "name": "Right front rubber foot",
+      "status": "PASS"
+    },
+    {
+      "id": "P033",
+      "name": "Right rear rubber foot",
+      "status": "PASS"
+    },
+    {
+      "id": "P034",
+      "name": "Right rail and armrest collision shapes",
+      "status": "PASS"
+    },
+    {
+      "id": "P035",
+      "name": "Right front and rear collision soles",
+      "status": "PASS"
+    }
+  ],
+  "joints_checked": [
+    {
+      "id": "J001",
+      "pair": "Left corner reinforcement / sling",
+      "intent": "Spread tension across the seat edge",
+      "status": "PASS",
+      "note": "The brown patch continues around the curved edge to the underside. Both lower and upper faces meet the side panel."
+    },
+    {
+      "id": "J002",
+      "pair": "Left front stud / corner reinforcement",
+      "intent": "Hold the folded corner",
+      "status": "PASS",
+      "note": "At 197 mm forward of center the stud rises 3.7 mm past the 208 mm side plane and joins the patch without an exposed gap."
+    },
+    {
+      "id": "J003",
+      "pair": "Left rear stud / corner reinforcement",
+      "intent": "Hold the folded corner",
+      "status": "PASS",
+      "note": "At 155 mm forward of center the stud rises 3.7 mm past the 208 mm side plane and joins the patch without an exposed gap."
+    },
+    {
+      "id": "J004",
+      "pair": "Left reinforcement / bent upper brace",
+      "intent": "Support the front corner",
+      "status": "PASS",
+      "note": "The brace rises directly into the thick underside. Its horizontal section at 242 mm height covers 158.7 square mm at full detail and 146.6 at reduced detail."
+    },
+    {
+      "id": "J005",
+      "pair": "Left upper brace / center hub",
+      "intent": "Transfer the front seat load",
+      "status": "PASS",
+      "note": "The upper branch enters the side of the hub above the lower branch. Both branches are distinct at 135 mm from center."
+    },
+    {
+      "id": "J006",
+      "pair": "Left center hub / lower diagonal",
+      "intent": "Carry the hub to the leg",
+      "status": "PASS",
+      "note": "The lower branch runs continuously down and out from the hub. At 135 mm from center its section exceeds 147 square mm in both meshes."
+    },
+    {
+      "id": "J007",
+      "pair": "Left lower diagonal / front sleeve",
+      "intent": "Anchor the cross brace",
+      "status": "PASS",
+      "note": "The rod meets the sleeve near 62 mm height. The section through the rod at 209 mm from center spans 13 by 16 mm."
+    },
+    {
+      "id": "J008",
+      "pair": "Left inner and outer rails / side pivot",
+      "intent": "Connect the offset rails",
+      "status": "PASS",
+      "note": "The shaft spans the gap between the two sleeves at 240 mm height. At 239 mm from center its cross section measures 306.2 square mm at full detail and 282.8 at reduced detail."
+    },
+    {
+      "id": "J009",
+      "pair": "Left lower back / inner rail sleeve",
+      "intent": "Anchor the sling below the arm",
+      "status": "PASS",
+      "note": "The 4 mm side clearance is bridged at 357 mm height by a pin with a measured section of 248.0 or 229.1 square mm in the two meshes."
+    },
+    {
+      "id": "J010",
+      "pair": "Left outside rail / stay base",
+      "intent": "Brace the upper back",
+      "status": "PASS",
+      "note": "The stay rises from the sleeve around 147 mm above the floor and reaches the rear end of the armrest."
+    },
+    {
+      "id": "J011",
+      "pair": "Left stay / rear of armrest",
+      "intent": "Locate the upright through the wood",
+      "status": "PASS",
+      "note": "The stay aligns across the 26 mm thick armrest. Its section just above and below the wood is 172.2 square mm at full detail and 159.1 at reduced detail."
+    },
+    {
+      "id": "J012",
+      "pair": "Left curved stay / upper hem",
+      "intent": "Support the top of the sling",
+      "status": "PASS",
+      "note": "A bent tube turns inward into the widened side of the back near 562 mm height. Both meshes preserve a solid connection."
+    },
+    {
+      "id": "J013",
+      "pair": "Left outer rail / front armrest underside",
+      "intent": "Support the wooden rest",
+      "status": "PASS",
+      "note": "The rail end meets the underside at 397 mm with a section of 502.8 square mm at full detail and 462.2 at reduced detail."
+    },
+    {
+      "id": "J014",
+      "pair": "Left inner rail / rear armrest underside",
+      "intent": "Support the wooden rest",
+      "status": "PASS",
+      "note": "The rail end meets the underside at 397 mm with a section of 502.8 square mm at full detail and 462.2 at reduced detail."
+    },
+    {
+      "id": "J015",
+      "pair": "Left inner rail / front foot",
+      "intent": "Seat the sloping rail in the rubber",
+      "status": "PASS",
+      "note": "The rubber surrounds the bottom of the tube and broadens to a flat sole. At 27.95 mm its section exceeds 758 square mm in each mesh."
+    },
+    {
+      "id": "J016",
+      "pair": "Left front sole / floor and collision sole",
+      "intent": "Maintain a level footing",
+      "status": "PASS",
+      "note": "The 26 by 40 mm contact envelope sits entirely on the corresponding 28 by 40 mm collision footprint at zero height."
+    },
+    {
+      "id": "J017",
+      "pair": "Left outer rail / rear foot",
+      "intent": "Seat the sloping rail in the rubber",
+      "status": "PASS",
+      "note": "The rubber surrounds the bottom of the tube and broadens to a flat sole. At 27.95 mm its section exceeds 758 square mm in each mesh."
+    },
+    {
+      "id": "J018",
+      "pair": "Left rear sole / floor and collision sole",
+      "intent": "Maintain a level footing",
+      "status": "PASS",
+      "note": "The 26 by 40 mm contact envelope sits entirely on the corresponding 28 by 40 mm collision footprint at zero height."
+    },
+    {
+      "id": "J019",
+      "pair": "Right corner reinforcement / sling",
+      "intent": "Spread tension across the seat edge",
+      "status": "PASS",
+      "note": "The brown patch continues around the curved edge to the underside. Both lower and upper faces meet the side panel."
+    },
+    {
+      "id": "J020",
+      "pair": "Right front stud / corner reinforcement",
+      "intent": "Hold the folded corner",
+      "status": "PASS",
+      "note": "At 197 mm forward of center the stud rises 3.7 mm past the 208 mm side plane and joins the patch without an exposed gap."
+    },
+    {
+      "id": "J021",
+      "pair": "Right rear stud / corner reinforcement",
+      "intent": "Hold the folded corner",
+      "status": "PASS",
+      "note": "At 155 mm forward of center the stud rises 3.7 mm past the 208 mm side plane and joins the patch without an exposed gap."
+    },
+    {
+      "id": "J022",
+      "pair": "Right reinforcement / bent upper brace",
+      "intent": "Support the front corner",
+      "status": "PASS",
+      "note": "The brace rises directly into the thick underside. Its horizontal section at 242 mm height covers 158.7 square mm at full detail and 146.6 at reduced detail."
+    },
+    {
+      "id": "J023",
+      "pair": "Right upper brace / center hub",
+      "intent": "Transfer the front seat load",
+      "status": "PASS",
+      "note": "The upper branch enters the side of the hub above the lower branch. Both branches are distinct at 135 mm from center."
+    },
+    {
+      "id": "J024",
+      "pair": "Right center hub / lower diagonal",
+      "intent": "Carry the hub to the leg",
+      "status": "PASS",
+      "note": "The lower branch runs continuously down and out from the hub. At 135 mm from center its section exceeds 147 square mm in both meshes."
+    },
+    {
+      "id": "J025",
+      "pair": "Right lower diagonal / front sleeve",
+      "intent": "Anchor the cross brace",
+      "status": "PASS",
+      "note": "The rod meets the sleeve near 62 mm height. The section through the rod at 209 mm from center spans 13 by 16 mm."
+    },
+    {
+      "id": "J026",
+      "pair": "Right inner and outer rails / side pivot",
+      "intent": "Connect the offset rails",
+      "status": "PASS",
+      "note": "The shaft spans the gap between the two sleeves at 240 mm height. At 239 mm from center its cross section measures 306.2 square mm at full detail and 282.8 at reduced detail."
+    },
+    {
+      "id": "J027",
+      "pair": "Right lower back / inner rail sleeve",
+      "intent": "Anchor the sling below the arm",
+      "status": "PASS",
+      "note": "The 4 mm side clearance is bridged at 357 mm height by a pin with a measured section of 248.0 or 229.1 square mm in the two meshes."
+    },
+    {
+      "id": "J028",
+      "pair": "Right outside rail / stay base",
+      "intent": "Brace the upper back",
+      "status": "PASS",
+      "note": "The stay rises from the sleeve around 147 mm above the floor and reaches the rear end of the armrest."
+    },
+    {
+      "id": "J029",
+      "pair": "Right stay / rear of armrest",
+      "intent": "Locate the upright through the wood",
+      "status": "PASS",
+      "note": "The stay aligns across the 26 mm thick armrest. Its section just above and below the wood is 172.2 square mm at full detail and 159.1 at reduced detail."
+    },
+    {
+      "id": "J030",
+      "pair": "Right curved stay / upper hem",
+      "intent": "Support the top of the sling",
+      "status": "PASS",
+      "note": "A bent tube turns inward into the widened side of the back near 562 mm height. Both meshes preserve a solid connection."
+    },
+    {
+      "id": "J031",
+      "pair": "Right outer rail / front armrest underside",
+      "intent": "Support the wooden rest",
+      "status": "PASS",
+      "note": "The rail end meets the underside at 397 mm with a section of 502.8 square mm at full detail and 462.2 at reduced detail."
+    },
+    {
+      "id": "J032",
+      "pair": "Right inner rail / rear armrest underside",
+      "intent": "Support the wooden rest",
+      "status": "PASS",
+      "note": "The rail end meets the underside at 397 mm with a section of 502.8 square mm at full detail and 462.2 at reduced detail."
+    },
+    {
+      "id": "J033",
+      "pair": "Right inner rail / front foot",
+      "intent": "Seat the sloping rail in the rubber",
+      "status": "PASS",
+      "note": "The rubber surrounds the bottom of the tube and broadens to a flat sole. At 27.95 mm its section exceeds 758 square mm in each mesh."
+    },
+    {
+      "id": "J034",
+      "pair": "Right front sole / floor and collision sole",
+      "intent": "Maintain a level footing",
+      "status": "PASS",
+      "note": "The 26 by 40 mm contact envelope sits entirely on the corresponding 28 by 40 mm collision footprint at zero height."
+    },
+    {
+      "id": "J035",
+      "pair": "Right outer rail / rear foot",
+      "intent": "Seat the sloping rail in the rubber",
+      "status": "PASS",
+      "note": "The rubber surrounds the bottom of the tube and broadens to a flat sole. At 27.95 mm its section exceeds 758 square mm in each mesh."
+    },
+    {
+      "id": "J036",
+      "pair": "Right rear sole / floor and collision sole",
+      "intent": "Maintain a level footing",
+      "status": "PASS",
+      "note": "The 26 by 40 mm contact envelope sits entirely on the corresponding 28 by 40 mm collision footprint at zero height."
+    },
+    {
+      "id": "J037",
+      "pair": "Seat / curved back",
+      "intent": "Maintain a continuous sling",
+      "status": "PASS",
+      "note": "At center the seat is about 13 mm thick. A front-to-back ray through the upper panel at 568 mm crosses about 15.3 mm of material. The bend is continuous in both sections."
+    },
+    {
+      "id": "J038",
+      "pair": "Hub / washer / bolt",
+      "intent": "Locate the brace crossing",
+      "status": "PASS",
+      "note": "The cap and washer project from the front of the hub in the close view. A depth section at 146 mm spans 30 mm without a gap."
+    },
+    {
+      "id": "J039",
+      "pair": "Seat / segmented collision surface",
+      "intent": "Follow the curved sitting surface",
+      "status": "PASS",
+      "note": "At the center line 15 mm behind the origin the visual surface is at 229.18 mm and the collision surface at 230.19 mm. The under-seat void remains open."
+    }
+  ],
+  "evidence_inspected": [
+    "01_hero_blind.png",
+    "02_multiview_sheet.png",
+    "03_clay_wire_sheet.png",
+    "04_closeup_joints.png",
+    "05_cross_section.png",
+    "06_export_reimport_compare.png",
+    "reimport_metrics.json",
+    "metrics.json",
+    "camping-folding-chair.glb",
+    "camping-folding-chair.fbx",
+    "camping-folding-chair_lod1.fbx",
+    "camping-folding-chair_collider.fbx",
+    "textures/albedo.png",
+    "textures/normal.png",
+    "textures/ao.png",
+    "textures/roughness.png",
+    "textures/metallic.png",
+    "textures/metallic_smoothness.png",
+    "previews/hero.webp",
+    "previews/closeup.webp",
+    "previews/front.webp",
+    "previews/back.webp",
+    "previews/side.webp",
+    "previews/top.webp"
+  ],
+  "artifact_sha256": {
+    "camping-folding-chair.fbx": "e7219e482a6ac1315406d073c06d2079b2a5ba16f2ec671f5585bfebb7f7c4b8",
+    "camping-folding-chair.glb": "eeb6c5bfd0ed62d96f35b429c99136f6b8b7a0cd7ef5785871e1f15a4e4f3047",
+    "camping-folding-chair_collider.fbx": "c1a2900b3129d013bce4a9ce805d92cc5a4aea475807b02b6e214c228c9729f5",
+    "camping-folding-chair_lod1.fbx": "62e5dcb3fc24ed9bedca3e320d5f9c19afbd40f1c113fb78333da2a3e52e9aba"
+  }
+}

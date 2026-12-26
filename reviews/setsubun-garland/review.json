@@ -1,0 +1,440 @@
+{
+  "prop_id": "setsubun-garland",
+  "round": 3,
+  "reviewed_at": "2026-12-26T07:33:37.963305+00:00",
+  "verdict": "PASS",
+  "severity_counts": {
+    "S0": 0,
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+  },
+  "findings": [],
+  "blind_identification": "A hanging Setsubun garland with a sagging twisted straw rope, two hanging loops, red and dark blue oni faces, a central bean pod and two zigzag paper streamers.",
+  "summary": "The twisted hanging rope, two open eyes, folded paper, red and blue oni and a curved central pod remain distinct in the full set of views. The two thin hangers now enter only the top edges of the folded paper. Close views from both sides agree with the sections at both levels. FBX and GLB have 1972 triangles and LOD1 has 1508. All have 20 closed solids with outward faces and 26 interacting pairs. Both UV channels pass the area and overlap tests. The six maps, packed material, previews and reimported dimensions agree.",
+  "structural_review": {
+    "fastening": "Both end loops are sunk into the main braid and held by wide wraps. Five smaller ties each capture one drop and also meet the main rope. The two tapered outer cords seat inside the 2.50 mm thick paper. The two inner cords enter the 5.8 mm thick faces between their horns. The centre drop is rooted in the neck of the pod.",
+    "load_path": "Each of the five ornaments transfers to a separate cord, then to its own wrap and the common sagging rope. The end loops take support at either side. The smallest gap between ornaments is at the pod and blue face, 19.83 mm on the full model and 19.03 mm on LOD1.",
+    "stability": "This is suspended from both ends. The projected uniform-density centre is within 0.48 mm of midspan. Only the tapered pod reaches Z0 and its base is offset from the centre of mass. The nine convex proxies share the same low point. Their broad rope segments fill part of the small loop openings and the slender cords have no separate proxy.",
+    "material_grain_direction": "Golden helical fibres turn with the rope and continue around the loops. Short wraps turn across the main braid. The folded, matte paper is distinct from the speckled pod and the two painted faces. The enlarged eyes are soft at the paint edges, with aligned highlights, eyebrows and horns at viewing scale. The reverse sides are plain and consistently coloured."
+  },
+  "parts_checked": [
+    {
+      "id": "P001",
+      "name": "Sagging main rope",
+      "status": "PASS"
+    },
+    {
+      "id": "P002",
+      "name": "Left loop",
+      "status": "PASS"
+    },
+    {
+      "id": "P003",
+      "name": "Right loop",
+      "status": "PASS"
+    },
+    {
+      "id": "P004",
+      "name": "Left end wrap",
+      "status": "PASS"
+    },
+    {
+      "id": "P005",
+      "name": "Left paper wrap",
+      "status": "PASS"
+    },
+    {
+      "id": "P006",
+      "name": "Red face wrap",
+      "status": "PASS"
+    },
+    {
+      "id": "P007",
+      "name": "Pod wrap",
+      "status": "PASS"
+    },
+    {
+      "id": "P008",
+      "name": "Blue face wrap",
+      "status": "PASS"
+    },
+    {
+      "id": "P009",
+      "name": "Right paper wrap",
+      "status": "PASS"
+    },
+    {
+      "id": "P010",
+      "name": "Right end wrap",
+      "status": "PASS"
+    },
+    {
+      "id": "P011",
+      "name": "Left paper cord",
+      "status": "PASS"
+    },
+    {
+      "id": "P012",
+      "name": "Red face cord",
+      "status": "PASS"
+    },
+    {
+      "id": "P013",
+      "name": "Pod cord",
+      "status": "PASS"
+    },
+    {
+      "id": "P014",
+      "name": "Blue face cord",
+      "status": "PASS"
+    },
+    {
+      "id": "P015",
+      "name": "Right paper cord",
+      "status": "PASS"
+    },
+    {
+      "id": "P016",
+      "name": "Red oni face",
+      "status": "PASS"
+    },
+    {
+      "id": "P017",
+      "name": "Left paper",
+      "status": "PASS"
+    },
+    {
+      "id": "P018",
+      "name": "Blue oni face",
+      "status": "PASS"
+    },
+    {
+      "id": "P019",
+      "name": "Right paper",
+      "status": "PASS"
+    },
+    {
+      "id": "P020",
+      "name": "Bean pod",
+      "status": "PASS"
+    },
+    {
+      "id": "P021",
+      "name": "Left inner rope convex proxy",
+      "status": "PASS"
+    },
+    {
+      "id": "P022",
+      "name": "Left outer rope and loop convex proxy",
+      "status": "PASS"
+    },
+    {
+      "id": "P023",
+      "name": "Red face convex proxy",
+      "status": "PASS"
+    },
+    {
+      "id": "P024",
+      "name": "Left paper convex proxy",
+      "status": "PASS"
+    },
+    {
+      "id": "P025",
+      "name": "Right inner rope convex proxy",
+      "status": "PASS"
+    },
+    {
+      "id": "P026",
+      "name": "Right outer rope and loop convex proxy",
+      "status": "PASS"
+    },
+    {
+      "id": "P027",
+      "name": "Blue face convex proxy",
+      "status": "PASS"
+    },
+    {
+      "id": "P028",
+      "name": "Right paper convex proxy",
+      "status": "PASS"
+    },
+    {
+      "id": "P029",
+      "name": "Bean pod convex proxy",
+      "status": "PASS"
+    }
+  ],
+  "joints_checked": [
+    {
+      "id": "J001",
+      "pair": "Sagging main rope / Left loop",
+      "intent": "Support through a hanging eye",
+      "status": "PASS",
+      "note": "The root enters the rope above Z174 mm. The clear front opening remains 12.8 mm wide, with an area of 214.84 and 219.09 square mm at the two levels."
+    },
+    {
+      "id": "J002",
+      "pair": "Left loop / Left end wrap",
+      "intent": "Bind the loop root",
+      "status": "PASS",
+      "note": "The loop meets its wrap from Z175.64 to 187.67 mm on the full model and to 186.30 mm on LOD1."
+    },
+    {
+      "id": "J003",
+      "pair": "Sagging main rope / Right loop",
+      "intent": "Support through a hanging eye",
+      "status": "PASS",
+      "note": "The root enters the rope above Z174 mm. The clear front opening remains 12.8 mm wide, with an area of 214.84 and 219.09 square mm at the two levels."
+    },
+    {
+      "id": "J004",
+      "pair": "Right loop / Right end wrap",
+      "intent": "Bind the loop root",
+      "status": "PASS",
+      "note": "The loop meets its wrap from Z175.64 to 187.67 mm on the full model and to 186.30 mm on LOD1."
+    },
+    {
+      "id": "J005",
+      "pair": "Sagging main rope / Left end wrap",
+      "intent": "Seat the wrap across the braid",
+      "status": "PASS",
+      "note": "At the wrap near X-193 mm, a horizontal slice through the joint shares about 186.1 and 180.4 square mm at the two levels."
+    },
+    {
+      "id": "J006",
+      "pair": "Sagging main rope / Left paper wrap",
+      "intent": "Seat the wrap across the braid",
+      "status": "PASS",
+      "note": "At the wrap near X-150 mm, a horizontal slice through the joint shares about 140.3 and 138.5 square mm at the two levels."
+    },
+    {
+      "id": "J007",
+      "pair": "Sagging main rope / Red face wrap",
+      "intent": "Seat the wrap across the braid",
+      "status": "PASS",
+      "note": "At the wrap near X-77 mm, a horizontal slice through the joint shares about 136.1 and 134.9 square mm at the two levels."
+    },
+    {
+      "id": "J008",
+      "pair": "Sagging main rope / Pod wrap",
+      "intent": "Seat the wrap across the braid",
+      "status": "PASS",
+      "note": "At the wrap near X0 mm, a horizontal slice through the joint shares about 135.5 and 135.3 square mm at the two levels."
+    },
+    {
+      "id": "J009",
+      "pair": "Sagging main rope / Blue face wrap",
+      "intent": "Seat the wrap across the braid",
+      "status": "PASS",
+      "note": "At the wrap near X77 mm, a horizontal slice through the joint shares about 135.8 and 134.9 square mm at the two levels."
+    },
+    {
+      "id": "J010",
+      "pair": "Sagging main rope / Right paper wrap",
+      "intent": "Seat the wrap across the braid",
+      "status": "PASS",
+      "note": "At the wrap near X150 mm, a horizontal slice through the joint shares about 140.3 and 138.4 square mm at the two levels."
+    },
+    {
+      "id": "J011",
+      "pair": "Sagging main rope / Right end wrap",
+      "intent": "Seat the wrap across the braid",
+      "status": "PASS",
+      "note": "At the wrap near X193 mm, a horizontal slice through the joint shares about 193.2 and 184.0 square mm at the two levels."
+    },
+    {
+      "id": "J012",
+      "pair": "Sagging main rope / Left paper cord",
+      "intent": "Anchor the drop to the main rope",
+      "status": "PASS",
+      "note": "Intersections span Z146.75 to 148.92 mm on the full mesh and 147.97 to 149.11 mm on LOD1."
+    },
+    {
+      "id": "J013",
+      "pair": "Left paper wrap / Left paper cord",
+      "intent": "Catch the cord at its wrap",
+      "status": "PASS",
+      "note": "The drop emerges from the lower face of the wrap and seats within the rope at both levels, with no daylight at the root."
+    },
+    {
+      "id": "J014",
+      "pair": "Sagging main rope / Red face cord",
+      "intent": "Anchor the drop to the main rope",
+      "status": "PASS",
+      "note": "Intersections span Z126.38 to 127.82 mm on the full mesh and 127.85 to 128.41 mm on LOD1."
+    },
+    {
+      "id": "J015",
+      "pair": "Red face wrap / Red face cord",
+      "intent": "Catch the cord at its wrap",
+      "status": "PASS",
+      "note": "The drop emerges from the lower face of the wrap and seats within the rope at both levels, with no daylight at the root."
+    },
+    {
+      "id": "J016",
+      "pair": "Sagging main rope / Pod cord",
+      "intent": "Anchor the drop to the main rope",
+      "status": "PASS",
+      "note": "Intersections span Z119.67 to 120.74 mm on the full mesh and 120.66 to 121.00 mm on LOD1."
+    },
+    {
+      "id": "J017",
+      "pair": "Pod wrap / Pod cord",
+      "intent": "Catch the cord at its wrap",
+      "status": "PASS",
+      "note": "A Z119.2 mm section shares 13.58 and 11.42 square mm on the full and reduced levels."
+    },
+    {
+      "id": "J018",
+      "pair": "Sagging main rope / Blue face cord",
+      "intent": "Anchor the drop to the main rope",
+      "status": "PASS",
+      "note": "Intersections span Z126.73 to 128.41 mm on the full mesh and 127.69 to 128.41 mm on LOD1."
+    },
+    {
+      "id": "J019",
+      "pair": "Blue face wrap / Blue face cord",
+      "intent": "Catch the cord at its wrap",
+      "status": "PASS",
+      "note": "The drop emerges from the lower face of the wrap and seats within the rope at both levels, with no daylight at the root."
+    },
+    {
+      "id": "J020",
+      "pair": "Sagging main rope / Right paper cord",
+      "intent": "Anchor the drop to the main rope",
+      "status": "PASS",
+      "note": "Intersections span Z146.10 to 148.43 mm on the full mesh and 147.72 to 149.02 mm on LOD1."
+    },
+    {
+      "id": "J021",
+      "pair": "Right paper wrap / Right paper cord",
+      "intent": "Catch the cord at its wrap",
+      "status": "PASS",
+      "note": "The drop emerges from the lower face of the wrap and seats within the rope at both levels, with no daylight at the root."
+    },
+    {
+      "id": "J022",
+      "pair": "Left paper cord / Left paper",
+      "intent": "Embed the tapered drop without crossing either face",
+      "status": "PASS",
+      "note": "Only the two top rim triangles intersect the cord. At X-150 and Z132.55 mm the paper back lies at Y1.2488 mm and the cord reaches Y1.0070 mm on the full mesh and Y0.8371 mm on LOD1. Neither side shows a line below the rim."
+    },
+    {
+      "id": "J023",
+      "pair": "Right paper cord / Right paper",
+      "intent": "Embed the tapered drop without crossing either face",
+      "status": "PASS",
+      "note": "Only the two top rim triangles intersect the cord. At X150 and Z132.55 mm the paper back lies at Y1.2488 mm and the cord reaches Y1.0070 mm on the full mesh and Y0.8371 mm on LOD1. Neither side shows a line below the rim."
+    },
+    {
+      "id": "J024",
+      "pair": "Red face cord / Red oni face",
+      "intent": "Seat the cord between the horns",
+      "status": "PASS",
+      "note": "The drop passes through the Z93 mm upper edge and ends inside at 90.5 mm, clear of the painted and plain surfaces."
+    },
+    {
+      "id": "J025",
+      "pair": "Blue face cord / Blue oni face",
+      "intent": "Seat the cord between the horns",
+      "status": "PASS",
+      "note": "The drop passes through the Z93 mm upper edge and ends inside at 90.5 mm, clear of the painted and plain surfaces."
+    },
+    {
+      "id": "J026",
+      "pair": "Pod cord / Bean pod",
+      "intent": "Suspend the pod at the neck",
+      "status": "PASS",
+      "note": "The cord enters at Z115 mm and extends to Z113.2 mm. The pod covers the lower cap at both levels."
+    },
+    {
+      "id": "J027",
+      "pair": "Left outer rope proxy / left inner rope proxy",
+      "intent": "Join adjacent rope hulls",
+      "status": "PASS",
+      "note": "The matching end faces share 342 square mm with zero separation."
+    },
+    {
+      "id": "J028",
+      "pair": "Left inner rope proxy / right inner rope proxy",
+      "intent": "Join adjacent rope hulls",
+      "status": "PASS",
+      "note": "The matching end faces share 342 square mm with zero separation."
+    },
+    {
+      "id": "J029",
+      "pair": "Right inner rope proxy / right outer rope proxy",
+      "intent": "Join adjacent rope hulls",
+      "status": "PASS",
+      "note": "The matching end faces share 342 square mm with zero separation."
+    },
+    {
+      "id": "J030",
+      "pair": "Red face / convex proxy",
+      "intent": "Register the ornament",
+      "status": "PASS",
+      "note": "The hull intersects the corresponding visible part and covers 94.47% of its full front projection. The simplified contour stays apart from the neighbouring ornaments."
+    },
+    {
+      "id": "J031",
+      "pair": "Blue face / convex proxy",
+      "intent": "Register the ornament",
+      "status": "PASS",
+      "note": "The hull intersects the corresponding visible part and covers 94.47% of its full front projection. The simplified contour stays apart from the neighbouring ornaments."
+    },
+    {
+      "id": "J032",
+      "pair": "Left paper / convex proxy",
+      "intent": "Register the ornament",
+      "status": "PASS",
+      "note": "The hull intersects the corresponding visible part and covers 83.68% of its full front projection. The simplified contour stays apart from the neighbouring ornaments."
+    },
+    {
+      "id": "J033",
+      "pair": "Right paper / convex proxy",
+      "intent": "Register the ornament",
+      "status": "PASS",
+      "note": "The hull intersects the corresponding visible part and covers 83.68% of its full front projection. The simplified contour stays apart from the neighbouring ornaments."
+    },
+    {
+      "id": "J034",
+      "pair": "Pod / convex proxy at Z0",
+      "intent": "Align the lowest point",
+      "status": "PASS",
+      "note": "Only the pod hull reaches Z0. Its 3.825 square mm end shares 3.816 square mm with the full tip and 3.825 square mm with LOD1."
+    }
+  ],
+  "evidence_inspected": [
+    "01_hero_blind.png",
+    "02_multiview_sheet.png",
+    "03_clay_wire_sheet.png",
+    "04_closeup_joints.png",
+    "05_cross_section.png",
+    "06_export_reimport_compare.png",
+    "reimport_metrics.json",
+    "metrics.json",
+    "setsubun-garland.glb",
+    "setsubun-garland.fbx",
+    "setsubun-garland_lod1.fbx",
+    "setsubun-garland_collider.fbx",
+    "textures/albedo.png",
+    "textures/normal.png",
+    "textures/ao.png",
+    "textures/roughness.png",
+    "textures/metallic.png",
+    "textures/metallic_smoothness.png",
+    "previews/hero.webp",
+    "previews/closeup.webp",
+    "previews/front.webp",
+    "previews/back.webp",
+    "previews/side.webp",
+    "previews/top.webp"
+  ],
+  "artifact_sha256": {
+    "setsubun-garland.fbx": "5c88ef103dbbbb6b7973508bf5fb6354b64f6b441c4b50a226450486f6b71246",
+    "setsubun-garland.glb": "d5a5523e5e5cdb6c64863555cd40e95d072cdc252caf75148f51021af87621a5",
+    "setsubun-garland_collider.fbx": "cf34cdeb3d728ff72844c97e1ec46bcbd0251fb51008e1409672e28a553799b7",
+    "setsubun-garland_lod1.fbx": "87900096706fbd9fd0be7e6ac024f039580340b2cbd748bd91fbbdd7ba860ae5"
+  }
+}

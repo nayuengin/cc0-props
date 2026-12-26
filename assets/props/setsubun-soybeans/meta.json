@@ -1,0 +1,55 @@
+{
+  "id": "setsubun-soybeans",
+  "name_ja": "豆まきの福豆",
+  "name_en": "Loose Roasted Soybeans",
+  "category": "setsubun",
+  "budget_tier": "small",
+  "tags": [
+    "節分",
+    "豆まき",
+    "福豆",
+    "炒り豆",
+    "大豆",
+    "豆",
+    "食べ物",
+    "setsubun",
+    "roasted soybeans",
+    "beans",
+    "food",
+    "mamemaki"
+  ],
+  "description_ja": "豆まき用の炒り大豆をひとつかみ。24粒の福豆を小さな山に盛りました。粒ごとに焼き色や皮のしわ、へその形が違います。",
+  "description_en": "A handful of 24 roasted soybeans for Setsubun. Each golden seed has its own fine wrinkles, toast marks and a small brown hilum.",
+  "license": "CC0-1.0",
+  "triangles": 1920,
+  "lod1_triangles": 1536,
+  "collider_triangles": 58,
+  "dimensions_m": [
+    0.05881,
+    0.03084,
+    0.01722
+  ],
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "has_glass": false,
+  "has_emission": false,
+  "formats": [
+    "fbx",
+    "glb",
+    "collider",
+    "lod1",
+    "unitypackage"
+  ],
+  "pbr_maps": [
+    "albedo",
+    "ao",
+    "metallic",
+    "metallic_smoothness",
+    "normal",
+    "roughness"
+  ],
+  "script_path": "scripts/props/setsubun/setsubun-soybeans.py",
+  "hard_gate_pass": true,
+  "unity_verified": true,
+  "unity_version": "2022.3.22f1"
+}

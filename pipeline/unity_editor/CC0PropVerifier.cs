@@ -228,25 +228,7 @@ public static class CC0PropVerifier
 
             foreach (var mr in renderers0)
             {
-                var origMats = mr.sharedMaterials;
-                var newMats = new Material[origMats.Length];
-                for (int i = 0; i < origMats.Length; i++)
-                {
-                    string mn = origMats[i] != null ? origMats[i].name.ToLowerInvariant() : "";
-                    if (mn.Contains("glass") || mn.Contains("clear") || mn.Contains("lens"))
-                    {
-                        if (glassMat == null)
-                        {
-                            glassMat = CreateGlassMaterial(glassMatPath, propId);
-                        }
-                        newMats[i] = glassMat;
-                    }
-                    else
-                    {
-                        newMats[i] = mainMat;
-                    }
-                }
-                mr.sharedMaterials = newMats;
+                BindMaterials(mr, mainMat, ref glassMat, glassMatPath, propId);
 
                 if (!boundsInit)
                 {
@@ -271,14 +253,7 @@ public static class CC0PropVerifier
                     var renderers1 = lod1Inst.GetComponentsInChildren<MeshRenderer>(true);
                     foreach (var mr in renderers1)
                     {
-                        var origMats = mr.sharedMaterials;
-                        var newMats = new Material[origMats.Length];
-                        for (int i = 0; i < origMats.Length; i++)
-                        {
-                            string mn = origMats[i] != null ? origMats[i].name.ToLowerInvariant() : "";
-                            newMats[i] = (mn.Contains("glass") && glassMat != null) ? glassMat : mainMat;
-                        }
-                        mr.sharedMaterials = newMats;
+                        BindMaterials(mr, mainMat, ref glassMat, glassMatPath, propId);
                     }
                     LODGroup lg = root.AddComponent<LODGroup>();
                     lg.SetLODs(new[]
@@ -328,9 +303,16 @@ public static class CC0PropVerifier
                 surface.GetTexture("_MetallicGlossMap") && surface.GetTexture("_OcclusionMap");
             foreach (var renderer in renderers)
             {
-                res.materialsBound &= renderer.sharedMaterials.Length > 0;
-                foreach (var material in renderer.sharedMaterials)
-                    res.materialsBound &= material != null && (material == surface || material == glassMat);
+                var source = PrefabUtility.GetCorrespondingObjectFromOriginalSource(renderer);
+                var slots = renderer.sharedMaterials;
+                var original = source ? source.sharedMaterials : Array.Empty<Material>();
+                if (slots.Length == 0 || slots.Length != original.Length)
+                {
+                    res.materialsBound = false;
+                    continue;
+                }
+                for (int i = 0; i < slots.Length; i++)
+                    res.materialsBound &= slots[i] && slots[i] == (UsesGlass(original[i]) ? glassMat : surface);
             }
             var lodGroup = saved.GetComponent<LODGroup>();
             res.hasLod1 = lodGroup != null && lodGroup.lodCount == 2 &&
@@ -384,6 +366,25 @@ public static class CC0PropVerifier
             res.error = ex.Message;
         }
         return res;
+    }
+
+    private static bool UsesGlass(Material material)
+    {
+        string name = material ? material.name.ToLowerInvariant() : "";
+        return name.Contains("glass") || name.Contains("clear") || name.Contains("lens") ||
+            name == "lantern_polycarbonate";
+    }
+
+    internal static void BindMaterials(MeshRenderer renderer, Material surface, ref Material glass, string path, string propId)
+    {
+        var slots = renderer.sharedMaterials;
+        for (int i = 0; i < slots.Length; i++)
+        {
+            bool transparent = UsesGlass(slots[i]);
+            if (transparent && !glass) glass = CreateGlassMaterial(path, propId);
+            slots[i] = transparent ? glass : surface;
+        }
+        renderer.sharedMaterials = slots;
     }
 
     private static Material CreateGlassMaterial(string path, string propId)

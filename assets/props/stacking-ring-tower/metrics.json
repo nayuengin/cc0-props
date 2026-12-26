@@ -1,0 +1,215 @@
+{
+  "prop_id": "stacking-ring-tower",
+  "budget_tier": "small",
+  "budget_range_tris": [
+    150,
+    2000
+  ],
+  "triangles": 1984,
+  "polygons": 1024,
+  "vertices": 996,
+  "invalid_vertices": 0,
+  "degenerate_faces": 0,
+  "zero_length_edges": 0,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "loose_vertices": 0,
+  "missing_material_faces": 0,
+  "uv_layers_min": 2,
+  "bbox_min_m": [
+    -0.08,
+    -0.08,
+    0.0
+  ],
+  "bbox_max_m": [
+    0.08,
+    0.08,
+    0.194
+  ],
+  "dimensions_m": [
+    0.16,
+    0.16,
+    0.194
+  ],
+  "center_of_mass_m": [
+    -0.0,
+    -0.0,
+    0.06637
+  ],
+  "stability_margin_m": 0.0765,
+  "wall_mounted": false,
+  "grounded_ok": true,
+  "centered_ok": true,
+  "stable_ok": true,
+  "within_budget": true,
+  "hard_gate_pass": true,
+  "hard_gate_errors": [],
+  "parts": [
+    {
+      "name": "Stacking rings",
+      "triangles": 1984,
+      "vertices": 996,
+      "uv_layers": 2,
+      "smooth_ratio": 0.7656,
+      "materials": [
+        "M_stacking-ring-tower"
+      ],
+      "bbox_min_m": [
+        -0.08,
+        -0.08,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.08,
+        0.08,
+        0.194
+      ]
+    }
+  ],
+  "built_at_utc": "2026-12-26T04:48:50.855271+00:00",
+  "blender_version": "4.5.13 LTS",
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "lod1_triangles": 1272,
+  "collider_triangles": 96,
+  "collider_mode": "convex",
+  "has_glass": false,
+  "has_emission": false,
+  "files": {
+    "fbx": {
+      "name": "stacking-ring-tower.fbx",
+      "bytes": 144572,
+      "sha256": "89217eb402748fabc01bfe4ccea28e9677d698407c78bf86b4ddefba668a7617"
+    },
+    "glb": {
+      "name": "stacking-ring-tower.glb",
+      "bytes": 2459328,
+      "sha256": "c72696f38cdbb491112c91853793a547778a1d3c48445e978b69c52819074cd2"
+    },
+    "collider": {
+      "name": "stacking-ring-tower_collider.fbx",
+      "bytes": 12700,
+      "sha256": "35659667bc1326e6dfd66db0b6ff4f08cca4bfe9317fe9bf4518e06fea6ea8aa"
+    },
+    "lod1": {
+      "name": "stacking-ring-tower_lod1.fbx",
+      "bytes": 101516,
+      "sha256": "193599f04f3386a7f570fb5da21e8ec53cf149ba4f2b9a9d87c923352a9436c9"
+    }
+  },
+  "textures": {
+    "albedo": {
+      "name": "albedo.png",
+      "bytes": 730825
+    },
+    "roughness": {
+      "name": "roughness.png",
+      "bytes": 383516
+    },
+    "metallic": {
+      "name": "metallic.png",
+      "bytes": 1097
+    },
+    "normal": {
+      "name": "normal.png",
+      "bytes": 740600
+    },
+    "ao": {
+      "name": "ao.png",
+      "bytes": 137157
+    },
+    "metallic_smoothness": {
+      "name": "metallic_smoothness.png",
+      "bytes": 531345
+    }
+  },
+  "reimport": {
+    "fbx": {
+      "ok": true,
+      "file": "stacking-ring-tower.fbx",
+      "file_bytes": 144572,
+      "mesh_objects": 1,
+      "vertices": 996,
+      "triangles": 1984,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_stacking-ring-tower"
+      ],
+      "bbox_min_m": [
+        -0.08,
+        -0.08,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.08,
+        0.08,
+        0.194
+      ],
+      "dimensions_m": [
+        0.16,
+        0.16,
+        0.194
+      ]
+    },
+    "lod1": {
+      "ok": true,
+      "file": "stacking-ring-tower_lod1.fbx",
+      "file_bytes": 101516,
+      "mesh_objects": 1,
+      "vertices": 640,
+      "triangles": 1272,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_stacking-ring-tower"
+      ],
+      "bbox_min_m": [
+        -0.08,
+        -0.08,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.08,
+        0.08,
+        0.194
+      ],
+      "dimensions_m": [
+        0.16,
+        0.16,
+        0.194
+      ]
+    },
+    "glb": {
+      "ok": true,
+      "file": "stacking-ring-tower.glb",
+      "file_bytes": 2459328,
+      "mesh_objects": 1,
+      "vertices": 1891,
+      "triangles": 1984,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_stacking-ring-tower"
+      ],
+      "bbox_min_m": [
+        -0.08,
+        -0.08,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.08,
+        0.08,
+        0.194
+      ],
+      "dimensions_m": [
+        0.16,
+        0.16,
+        0.194
+      ]
+    }
+  }
+}

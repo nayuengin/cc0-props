@@ -1,0 +1,215 @@
+{
+  "prop_id": "vial-rack",
+  "budget_tier": "small",
+  "budget_range_tris": [
+    150,
+    2000
+  ],
+  "triangles": 1884,
+  "polygons": 1052,
+  "vertices": 968,
+  "invalid_vertices": 0,
+  "degenerate_faces": 0,
+  "zero_length_edges": 0,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "loose_vertices": 0,
+  "missing_material_faces": 0,
+  "uv_layers_min": 2,
+  "bbox_min_m": [
+    -0.0555,
+    -0.0155,
+    0.0
+  ],
+  "bbox_max_m": [
+    0.0555,
+    0.0155,
+    0.097
+  ],
+  "dimensions_m": [
+    0.111,
+    0.031,
+    0.097
+  ],
+  "center_of_mass_m": [
+    0.0,
+    -0.0,
+    0.0431
+  ],
+  "stability_margin_m": 0.01488,
+  "wall_mounted": false,
+  "grounded_ok": true,
+  "centered_ok": true,
+  "stable_ok": true,
+  "within_budget": true,
+  "hard_gate_pass": true,
+  "hard_gate_errors": [],
+  "parts": [
+    {
+      "name": "Laboratory stand",
+      "triangles": 1884,
+      "vertices": 968,
+      "uv_layers": 2,
+      "smooth_ratio": 0.7072,
+      "materials": [
+        "M_vial-rack"
+      ],
+      "bbox_min_m": [
+        -0.0555,
+        -0.0155,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.0555,
+        0.0155,
+        0.097
+      ]
+    }
+  ],
+  "built_at_utc": "2026-12-26T06:18:10.113862+00:00",
+  "blender_version": "4.5.13 LTS",
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "lod1_triangles": 1180,
+  "collider_triangles": 332,
+  "collider_mode": "convex",
+  "has_glass": false,
+  "has_emission": false,
+  "files": {
+    "fbx": {
+      "name": "vial-rack.fbx",
+      "bytes": 144764,
+      "sha256": "f570b32d47c63b074da4e0804c397a591f642bb31f094181bb584bcd57c4f953"
+    },
+    "glb": {
+      "name": "vial-rack.glb",
+      "bytes": 1748188,
+      "sha256": "0d5ff473718ed889bd9f5635c84669f8a8184c991b3dbc53d8423bca500c7a3a"
+    },
+    "collider": {
+      "name": "vial-rack_collider.fbx",
+      "bytes": 41788,
+      "sha256": "78c8ebde0cea153e0461fb94aafe8f5eb2adbef2a26b59b43a63a1dd7640a92e"
+    },
+    "lod1": {
+      "name": "vial-rack_lod1.fbx",
+      "bytes": 49996,
+      "sha256": "e2cf11d6f62826451ed4b8ecb9a87cd5be507a5a6c72b61d96386bb4acc097bd"
+    }
+  },
+  "textures": {
+    "albedo": {
+      "name": "albedo.png",
+      "bytes": 286337
+    },
+    "roughness": {
+      "name": "roughness.png",
+      "bytes": 235149
+    },
+    "metallic": {
+      "name": "metallic.png",
+      "bytes": 1097
+    },
+    "normal": {
+      "name": "normal.png",
+      "bytes": 525522
+    },
+    "ao": {
+      "name": "ao.png",
+      "bytes": 261135
+    },
+    "metallic_smoothness": {
+      "name": "metallic_smoothness.png",
+      "bytes": 335421
+    }
+  },
+  "reimport": {
+    "fbx": {
+      "ok": true,
+      "file": "vial-rack.fbx",
+      "file_bytes": 144764,
+      "mesh_objects": 1,
+      "vertices": 968,
+      "triangles": 1884,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_vial-rack"
+      ],
+      "bbox_min_m": [
+        -0.0555,
+        -0.0155,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.0555,
+        0.0155,
+        0.097
+      ],
+      "dimensions_m": [
+        0.111,
+        0.031,
+        0.097
+      ]
+    },
+    "lod1": {
+      "ok": true,
+      "file": "vial-rack_lod1.fbx",
+      "file_bytes": 49996,
+      "mesh_objects": 1,
+      "vertices": 616,
+      "triangles": 1180,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_vial-rack"
+      ],
+      "bbox_min_m": [
+        -0.0555,
+        -0.0155,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.0555,
+        0.0155,
+        0.097
+      ],
+      "dimensions_m": [
+        0.111,
+        0.031,
+        0.097
+      ]
+    },
+    "glb": {
+      "ok": true,
+      "file": "vial-rack.glb",
+      "file_bytes": 1748188,
+      "mesh_objects": 1,
+      "vertices": 1963,
+      "triangles": 1884,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_vial-rack"
+      ],
+      "bbox_min_m": [
+        -0.0555,
+        -0.0155,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.0555,
+        0.0155,
+        0.097
+      ],
+      "dimensions_m": [
+        0.111,
+        0.031,
+        0.097
+      ]
+    }
+  }
+}

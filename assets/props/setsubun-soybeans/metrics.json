@@ -1,0 +1,215 @@
+{
+  "prop_id": "setsubun-soybeans",
+  "budget_tier": "small",
+  "budget_range_tris": [
+    150,
+    2000
+  ],
+  "triangles": 1920,
+  "polygons": 1152,
+  "vertices": 1008,
+  "invalid_vertices": 0,
+  "degenerate_faces": 0,
+  "zero_length_edges": 0,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "loose_vertices": 0,
+  "missing_material_faces": 0,
+  "uv_layers_min": 2,
+  "bbox_min_m": [
+    -0.0294,
+    -0.01542,
+    0.0
+  ],
+  "bbox_max_m": [
+    0.0294,
+    0.01542,
+    0.01722
+  ],
+  "dimensions_m": [
+    0.05881,
+    0.03084,
+    0.01722
+  ],
+  "center_of_mass_m": [
+    -0.00196,
+    -0.00039,
+    0.00594
+  ],
+  "stability_margin_m": 0.01257,
+  "wall_mounted": false,
+  "grounded_ok": true,
+  "centered_ok": true,
+  "stable_ok": true,
+  "within_budget": true,
+  "hard_gate_pass": true,
+  "hard_gate_errors": [],
+  "parts": [
+    {
+      "name": "Roasted soybeans",
+      "triangles": 1920,
+      "vertices": 1008,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_setsubun-soybeans"
+      ],
+      "bbox_min_m": [
+        -0.0294,
+        -0.0154,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.0294,
+        0.0154,
+        0.0172
+      ]
+    }
+  ],
+  "built_at_utc": "2026-12-26T05:15:09.209753+00:00",
+  "blender_version": "4.5.13 LTS",
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "lod1_triangles": 1536,
+  "collider_triangles": 58,
+  "collider_mode": "grounded_convex",
+  "has_glass": false,
+  "has_emission": false,
+  "files": {
+    "fbx": {
+      "name": "setsubun-soybeans.fbx",
+      "bytes": 187324,
+      "sha256": "1549921c849ef804cc05facfc0160c09917e79560e6338d4d61d14f4fd068f86"
+    },
+    "glb": {
+      "name": "setsubun-soybeans.glb",
+      "bytes": 3283428,
+      "sha256": "a8a98dcb0680ed38debe9afac07becae311c9406671ca41214c484fe10acf954"
+    },
+    "collider": {
+      "name": "setsubun-soybeans_collider.fbx",
+      "bytes": 13596,
+      "sha256": "b7cb2d54c2a6dbe40ab9379003d6577cb6ecd2429f0205e6b3a612c250bdaafc"
+    },
+    "lod1": {
+      "name": "setsubun-soybeans_lod1.fbx",
+      "bytes": 154828,
+      "sha256": "5c8afc57647909a3cfbb4157b3321226756aac1108d82d4969dc4e46caa66562"
+    }
+  },
+  "textures": {
+    "albedo": {
+      "name": "albedo.png",
+      "bytes": 967090
+    },
+    "roughness": {
+      "name": "roughness.png",
+      "bytes": 494568
+    },
+    "metallic": {
+      "name": "metallic.png",
+      "bytes": 1097
+    },
+    "normal": {
+      "name": "normal.png",
+      "bytes": 944513
+    },
+    "ao": {
+      "name": "ao.png",
+      "bytes": 389530
+    },
+    "metallic_smoothness": {
+      "name": "metallic_smoothness.png",
+      "bytes": 690069
+    }
+  },
+  "reimport": {
+    "fbx": {
+      "ok": true,
+      "file": "setsubun-soybeans.fbx",
+      "file_bytes": 187324,
+      "mesh_objects": 1,
+      "vertices": 1008,
+      "triangles": 1920,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_setsubun-soybeans"
+      ],
+      "bbox_min_m": [
+        -0.0294,
+        -0.01542,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.0294,
+        0.01542,
+        0.01722
+      ],
+      "dimensions_m": [
+        0.05881,
+        0.03084,
+        0.01722
+      ]
+    },
+    "lod1": {
+      "ok": true,
+      "file": "setsubun-soybeans_lod1.fbx",
+      "file_bytes": 154828,
+      "mesh_objects": 1,
+      "vertices": 816,
+      "triangles": 1536,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_setsubun-soybeans"
+      ],
+      "bbox_min_m": [
+        -0.0294,
+        -0.01542,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.0294,
+        0.01542,
+        0.01721
+      ],
+      "dimensions_m": [
+        0.05881,
+        0.03084,
+        0.01721
+      ]
+    },
+    "glb": {
+      "ok": true,
+      "file": "setsubun-soybeans.glb",
+      "file_bytes": 3283428,
+      "mesh_objects": 1,
+      "vertices": 1512,
+      "triangles": 1920,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_setsubun-soybeans"
+      ],
+      "bbox_min_m": [
+        -0.0294,
+        -0.01542,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.0294,
+        0.01542,
+        0.01722
+      ],
+      "dimensions_m": [
+        0.05881,
+        0.03084,
+        0.01722
+      ]
+    }
+  }
+}

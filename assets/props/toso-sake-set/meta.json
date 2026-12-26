@@ -1,0 +1,62 @@
+{
+  "id": "toso-sake-set",
+  "name_ja": "松と梅の朱塗りの屠蘇器",
+  "name_en": "Pine and Plum Lacquer Toso Pot",
+  "category": "new-year",
+  "budget_tier": "small",
+  "tags": [
+    "正月",
+    "お正月",
+    "屠蘇器",
+    "お屠蘇",
+    "銚子",
+    "酒器",
+    "朱塗り",
+    "漆器",
+    "松",
+    "梅",
+    "蒔絵",
+    "new year",
+    "toso",
+    "sake pot",
+    "choshi",
+    "lacquerware",
+    "pine",
+    "plum blossom",
+    "japanese"
+  ],
+  "description_ja": "お正月にお屠蘇を注ぐ、朱塗りの銚子です。丸い胴に松と梅をあしらい、注ぎ口と蓋の縁を金色で仕上げました。お好みの盃と組み合わせてお使いください。",
+  "description_en": "A vermilion lacquer pot for pouring toso at New Year. Pine boughs and plum blossoms decorate the rounded body, with gold trim at the spout and lid. Pair it with your own sake cups.",
+  "license": "CC0-1.0",
+  "triangles": 2000,
+  "lod1_triangles": 1308,
+  "collider_triangles": 194,
+  "dimensions_m": [
+    0.16,
+    0.105,
+    0.157
+  ],
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "has_glass": false,
+  "has_emission": false,
+  "formats": [
+    "fbx",
+    "glb",
+    "collider",
+    "lod1",
+    "unitypackage"
+  ],
+  "pbr_maps": [
+    "albedo",
+    "ao",
+    "metallic",
+    "metallic_smoothness",
+    "normal",
+    "roughness"
+  ],
+  "script_path": "scripts/props/new-year/toso-sake-set.py",
+  "hard_gate_pass": true,
+  "unity_verified": true,
+  "unity_version": "2022.3.22f1"
+}

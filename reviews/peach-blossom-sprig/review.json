@@ -1,0 +1,849 @@
+{
+  "prop_id": "peach-blossom-sprig",
+  "round": 3,
+  "reviewed_at": "2026-12-26T07:39:16.896286+00:00",
+  "verdict": "PASS",
+  "severity_counts": {
+    "S0": 0,
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+  },
+  "findings": [],
+  "blind_identification": "A small cut branch lying flat, with four open five-petal pink peach or plum blossoms and seven darker rounded buds along the twigs.",
+  "summary": "The bud view now includes its sepal, stem and silhouette. The public closeup and the flower panel show a full five-petal outline with a readable yellow center. The FBX and GLB have 1906 triangles each and the reduced FBX has 1394. All three resolve to 20 closed, consistently wound solids and the same 19 attachment pairs. Both UV sets retain positive, disjoint triangle areas on all three outputs. The normal directions, packed texture channels, dimensions and reimport records agree. I also inspected the fronts and backs of every flower, bud and fork on both levels.",
+  "structural_review": {
+    "fastening": "Eight forked wood joints, four flower seats and seven bud seats form a connected tree. Each stem ends in a calyx or continues under a flower. The upper faces have no exposed branch ends. The four flower centers are about 10.0 mm thick at full detail and 9.56 to 9.75 mm at reduced detail.",
+    "load_path": "The left and middle flowers load the main stem directly or via short shoots. The lower right flower has its own shoot and the right fork carries three terminal buds and one side bud. Loads reach the broad cut-end section plus the left and right bearing edges.",
+    "stability": "The sprig rests flat. The projected uniform-density center lies 23.47 mm and 23.52 mm inside the support hull for the two levels. The 37 convex collision pieces reach the same zero-height plane and preserve the bearing edges. Filled areas between petal tips are visible in the simplified collision outline.",
+    "material_grain_direction": "The bark texture follows each branch with small crosswise marks. Rings face out at the cut end. The petals have a radial pink gradient around the yellow anthers, with darker sepal shapes beneath. All six 1024-square maps match the embedded image channels, including the roughness inversion used for smoothness."
+  },
+  "parts_checked": [
+    {
+      "id": "P001",
+      "name": "Main stem to left tip",
+      "status": "PASS"
+    },
+    {
+      "id": "P002",
+      "name": "Right fork",
+      "status": "PASS"
+    },
+    {
+      "id": "P003",
+      "name": "Left flower shoot",
+      "status": "PASS"
+    },
+    {
+      "id": "P004",
+      "name": "Lower right flower shoot",
+      "status": "PASS"
+    },
+    {
+      "id": "P005",
+      "name": "Upper center flower shoot",
+      "status": "PASS"
+    },
+    {
+      "id": "P006",
+      "name": "Outer left bud shoot",
+      "status": "PASS"
+    },
+    {
+      "id": "P007",
+      "name": "Outer right bud shoot",
+      "status": "PASS"
+    },
+    {
+      "id": "P008",
+      "name": "Inner right bud shoot",
+      "status": "PASS"
+    },
+    {
+      "id": "P009",
+      "name": "Upper left bud shoot",
+      "status": "PASS"
+    },
+    {
+      "id": "P010",
+      "name": "Central flower",
+      "status": "PASS"
+    },
+    {
+      "id": "P011",
+      "name": "Lower right flower",
+      "status": "PASS"
+    },
+    {
+      "id": "P012",
+      "name": "Upper center flower",
+      "status": "PASS"
+    },
+    {
+      "id": "P013",
+      "name": "Small left flower",
+      "status": "PASS"
+    },
+    {
+      "id": "P014",
+      "name": "Left terminal bud",
+      "status": "PASS"
+    },
+    {
+      "id": "P015",
+      "name": "Right terminal bud",
+      "status": "PASS"
+    },
+    {
+      "id": "P016",
+      "name": "Right side bud",
+      "status": "PASS"
+    },
+    {
+      "id": "P017",
+      "name": "Outer left bud",
+      "status": "PASS"
+    },
+    {
+      "id": "P018",
+      "name": "Outer right bud",
+      "status": "PASS"
+    },
+    {
+      "id": "P019",
+      "name": "Inner right bud",
+      "status": "PASS"
+    },
+    {
+      "id": "P020",
+      "name": "Upper left bud",
+      "status": "PASS"
+    },
+    {
+      "id": "P021",
+      "name": "Collision proxy 01 for Main stem to left tip",
+      "status": "PASS"
+    },
+    {
+      "id": "P022",
+      "name": "Collision proxy 02 for Main stem to left tip",
+      "status": "PASS"
+    },
+    {
+      "id": "P023",
+      "name": "Collision proxy 03 for Main stem to left tip",
+      "status": "PASS"
+    },
+    {
+      "id": "P024",
+      "name": "Collision proxy 04 for Main stem to left tip",
+      "status": "PASS"
+    },
+    {
+      "id": "P025",
+      "name": "Collision proxy 05 for Main stem to left tip",
+      "status": "PASS"
+    },
+    {
+      "id": "P026",
+      "name": "Collision proxy 06 for Main stem to left tip",
+      "status": "PASS"
+    },
+    {
+      "id": "P027",
+      "name": "Collision proxy 07 for Main stem to left tip",
+      "status": "PASS"
+    },
+    {
+      "id": "P028",
+      "name": "Collision proxy 08 for Main stem to left tip",
+      "status": "PASS"
+    },
+    {
+      "id": "P029",
+      "name": "Collision proxy 09 for Main stem to left tip",
+      "status": "PASS"
+    },
+    {
+      "id": "P030",
+      "name": "Collision proxy 10 for Main stem to left tip",
+      "status": "PASS"
+    },
+    {
+      "id": "P031",
+      "name": "Collision proxy 11 for Right fork",
+      "status": "PASS"
+    },
+    {
+      "id": "P032",
+      "name": "Collision proxy 12 for Right fork",
+      "status": "PASS"
+    },
+    {
+      "id": "P033",
+      "name": "Collision proxy 13 for Right fork",
+      "status": "PASS"
+    },
+    {
+      "id": "P034",
+      "name": "Collision proxy 14 for Right fork",
+      "status": "PASS"
+    },
+    {
+      "id": "P035",
+      "name": "Collision proxy 15 for Right fork",
+      "status": "PASS"
+    },
+    {
+      "id": "P036",
+      "name": "Collision proxy 16 for Right fork",
+      "status": "PASS"
+    },
+    {
+      "id": "P037",
+      "name": "Collision proxy 17 for Left flower shoot",
+      "status": "PASS"
+    },
+    {
+      "id": "P038",
+      "name": "Collision proxy 18 for Left flower shoot",
+      "status": "PASS"
+    },
+    {
+      "id": "P039",
+      "name": "Collision proxy 19 for Lower right flower shoot",
+      "status": "PASS"
+    },
+    {
+      "id": "P040",
+      "name": "Collision proxy 20 for Lower right flower shoot",
+      "status": "PASS"
+    },
+    {
+      "id": "P041",
+      "name": "Collision proxy 21 for Upper center flower shoot",
+      "status": "PASS"
+    },
+    {
+      "id": "P042",
+      "name": "Collision proxy 22 for Upper center flower shoot",
+      "status": "PASS"
+    },
+    {
+      "id": "P043",
+      "name": "Collision proxy 23 for Outer left bud shoot",
+      "status": "PASS"
+    },
+    {
+      "id": "P044",
+      "name": "Collision proxy 24 for Outer right bud shoot",
+      "status": "PASS"
+    },
+    {
+      "id": "P045",
+      "name": "Collision proxy 25 for Inner right bud shoot",
+      "status": "PASS"
+    },
+    {
+      "id": "P046",
+      "name": "Collision proxy 26 for Upper left bud shoot",
+      "status": "PASS"
+    },
+    {
+      "id": "P047",
+      "name": "Collision proxy 27 for Central flower",
+      "status": "PASS"
+    },
+    {
+      "id": "P048",
+      "name": "Collision proxy 28 for Lower right flower",
+      "status": "PASS"
+    },
+    {
+      "id": "P049",
+      "name": "Collision proxy 29 for Upper center flower",
+      "status": "PASS"
+    },
+    {
+      "id": "P050",
+      "name": "Collision proxy 30 for Small left flower",
+      "status": "PASS"
+    },
+    {
+      "id": "P051",
+      "name": "Collision proxy 31 for Left terminal bud",
+      "status": "PASS"
+    },
+    {
+      "id": "P052",
+      "name": "Collision proxy 32 for Right terminal bud",
+      "status": "PASS"
+    },
+    {
+      "id": "P053",
+      "name": "Collision proxy 33 for Right side bud",
+      "status": "PASS"
+    },
+    {
+      "id": "P054",
+      "name": "Collision proxy 34 for Outer left bud",
+      "status": "PASS"
+    },
+    {
+      "id": "P055",
+      "name": "Collision proxy 35 for Outer right bud",
+      "status": "PASS"
+    },
+    {
+      "id": "P056",
+      "name": "Collision proxy 36 for Inner right bud",
+      "status": "PASS"
+    },
+    {
+      "id": "P057",
+      "name": "Collision proxy 37 for Upper left bud",
+      "status": "PASS"
+    },
+    {
+      "id": "P058",
+      "name": "Flower and stamen closeup",
+      "status": "PASS"
+    },
+    {
+      "id": "P059",
+      "name": "Bud and twig closeup",
+      "status": "PASS"
+    }
+  ],
+  "joints_checked": [
+    {
+      "id": "J001",
+      "pair": "Main stem to left tip / Right fork",
+      "intent": "Grow a fork",
+      "status": "PASS",
+      "note": "Horizontal slices at the mean intersection height give common areas of 46.18 and 56.14 square mm on the full mesh and LOD1."
+    },
+    {
+      "id": "J002",
+      "pair": "Main stem to left tip / Left flower shoot",
+      "intent": "Grow a fork",
+      "status": "PASS",
+      "note": "Horizontal slices at the mean intersection height give common areas of 46.65 and 51.61 square mm on the full mesh and LOD1."
+    },
+    {
+      "id": "J003",
+      "pair": "Main stem to left tip / Lower right flower shoot",
+      "intent": "Grow a fork",
+      "status": "PASS",
+      "note": "Horizontal slices at the mean intersection height give common areas of 29.22 and 34.61 square mm on the full mesh and LOD1."
+    },
+    {
+      "id": "J004",
+      "pair": "Main stem to left tip / Upper center flower shoot",
+      "intent": "Grow a fork",
+      "status": "PASS",
+      "note": "Horizontal slices at the mean intersection height give common areas of 20.94 and 24.52 square mm on the full mesh and LOD1."
+    },
+    {
+      "id": "J005",
+      "pair": "Main stem to left tip / Outer left bud shoot",
+      "intent": "Grow a fork",
+      "status": "PASS",
+      "note": "Horizontal slices at the mean intersection height give common areas of 17.54 and 20.59 square mm on the full mesh and LOD1."
+    },
+    {
+      "id": "J006",
+      "pair": "Main stem to left tip / Upper left bud shoot",
+      "intent": "Grow a fork",
+      "status": "PASS",
+      "note": "Horizontal slices at the mean intersection height give common areas of 6.21 and 7.42 square mm on the full mesh and LOD1."
+    },
+    {
+      "id": "J007",
+      "pair": "Main stem to left tip / Central flower",
+      "intent": "Seat blossom",
+      "status": "PASS",
+      "note": "Horizontal slices at the mean intersection height give common areas of 108.62 and 98.79 square mm on the full mesh and LOD1."
+    },
+    {
+      "id": "J008",
+      "pair": "Main stem to left tip / Left terminal bud",
+      "intent": "Seat bud",
+      "status": "PASS",
+      "note": "Horizontal slices at the mean intersection height give common areas of 9.97 and 10.16 square mm on the full mesh and LOD1."
+    },
+    {
+      "id": "J009",
+      "pair": "Right fork / Outer right bud shoot",
+      "intent": "Grow a fork",
+      "status": "PASS",
+      "note": "Horizontal slices at the mean intersection height give common areas of 13.99 and 16.38 square mm on the full mesh and LOD1."
+    },
+    {
+      "id": "J010",
+      "pair": "Right fork / Inner right bud shoot",
+      "intent": "Grow a fork",
+      "status": "PASS",
+      "note": "Horizontal slices at the mean intersection height give common areas of 9.21 and 10.45 square mm on the full mesh and LOD1."
+    },
+    {
+      "id": "J011",
+      "pair": "Right fork / Right terminal bud",
+      "intent": "Seat bud",
+      "status": "PASS",
+      "note": "Horizontal slices at the mean intersection height give common areas of 11.77 and 12.14 square mm on the full mesh and LOD1."
+    },
+    {
+      "id": "J012",
+      "pair": "Right fork / Right side bud",
+      "intent": "Seat bud",
+      "status": "PASS",
+      "note": "Horizontal slices at the mean intersection height give common areas of 41.99 and 34.52 square mm on the full mesh and LOD1."
+    },
+    {
+      "id": "J013",
+      "pair": "Left flower shoot / Small left flower",
+      "intent": "Seat blossom",
+      "status": "PASS",
+      "note": "Horizontal slices at the mean intersection height give common areas of 12.10 and 12.75 square mm on the full mesh and LOD1."
+    },
+    {
+      "id": "J014",
+      "pair": "Lower right flower shoot / Lower right flower",
+      "intent": "Seat blossom",
+      "status": "PASS",
+      "note": "Horizontal slices at the mean intersection height give common areas of 23.06 and 24.06 square mm on the full mesh and LOD1."
+    },
+    {
+      "id": "J015",
+      "pair": "Upper center flower shoot / Upper center flower",
+      "intent": "Seat blossom",
+      "status": "PASS",
+      "note": "Horizontal slices at the mean intersection height give common areas of 22.80 and 24.01 square mm on the full mesh and LOD1."
+    },
+    {
+      "id": "J016",
+      "pair": "Outer left bud shoot / Outer left bud",
+      "intent": "Seat bud",
+      "status": "PASS",
+      "note": "Horizontal slices at the mean intersection height give common areas of 11.80 and 11.80 square mm on the full mesh and LOD1."
+    },
+    {
+      "id": "J017",
+      "pair": "Outer right bud shoot / Outer right bud",
+      "intent": "Seat bud",
+      "status": "PASS",
+      "note": "Horizontal slices at the mean intersection height give common areas of 11.36 and 11.17 square mm on the full mesh and LOD1."
+    },
+    {
+      "id": "J018",
+      "pair": "Inner right bud shoot / Inner right bud",
+      "intent": "Seat bud",
+      "status": "PASS",
+      "note": "Horizontal slices at the mean intersection height give common areas of 7.31 and 7.14 square mm on the full mesh and LOD1."
+    },
+    {
+      "id": "J019",
+      "pair": "Upper left bud shoot / Upper left bud",
+      "intent": "Seat bud",
+      "status": "PASS",
+      "note": "Horizontal slices at the mean intersection height give common areas of 7.27 and 7.04 square mm on the full mesh and LOD1."
+    },
+    {
+      "id": "J020",
+      "pair": "Proxy 01 / 02",
+      "intent": "Share a convex end cap",
+      "status": "PASS",
+      "note": "112.154 square mm in direct surface contact."
+    },
+    {
+      "id": "J021",
+      "pair": "Proxy 02 / 03",
+      "intent": "Share a convex end cap",
+      "status": "PASS",
+      "note": "88.217 square mm in direct surface contact."
+    },
+    {
+      "id": "J022",
+      "pair": "Proxy 03 / 04",
+      "intent": "Share a convex end cap",
+      "status": "PASS",
+      "note": "94.522 square mm in direct surface contact."
+    },
+    {
+      "id": "J023",
+      "pair": "Proxy 04 / 05",
+      "intent": "Share a convex end cap",
+      "status": "PASS",
+      "note": "72.368 square mm in direct surface contact."
+    },
+    {
+      "id": "J024",
+      "pair": "Proxy 05 / 06",
+      "intent": "Share a convex end cap",
+      "status": "PASS",
+      "note": "72.368 square mm in direct surface contact."
+    },
+    {
+      "id": "J025",
+      "pair": "Proxy 06 / 07",
+      "intent": "Share a convex end cap",
+      "status": "PASS",
+      "note": "45.844 square mm in direct surface contact."
+    },
+    {
+      "id": "J026",
+      "pair": "Proxy 07 / 08",
+      "intent": "Share a convex end cap",
+      "status": "PASS",
+      "note": "37.985 square mm in direct surface contact."
+    },
+    {
+      "id": "J027",
+      "pair": "Proxy 08 / 09",
+      "intent": "Share a convex end cap",
+      "status": "PASS",
+      "note": "34.843 square mm in direct surface contact."
+    },
+    {
+      "id": "J028",
+      "pair": "Proxy 09 / 10",
+      "intent": "Share a convex end cap",
+      "status": "PASS",
+      "note": "18.092 square mm in direct surface contact."
+    },
+    {
+      "id": "J029",
+      "pair": "Proxy 11 / 12",
+      "intent": "Share a convex end cap",
+      "status": "PASS",
+      "note": "50.667 square mm in direct surface contact."
+    },
+    {
+      "id": "J030",
+      "pair": "Proxy 12 / 13",
+      "intent": "Share a convex end cap",
+      "status": "PASS",
+      "note": "36.923 square mm in direct surface contact."
+    },
+    {
+      "id": "J031",
+      "pair": "Proxy 13 / 14",
+      "intent": "Share a convex end cap",
+      "status": "PASS",
+      "note": "36.923 square mm in direct surface contact."
+    },
+    {
+      "id": "J032",
+      "pair": "Proxy 14 / 15",
+      "intent": "Share a convex end cap",
+      "status": "PASS",
+      "note": "28.965 square mm in direct surface contact."
+    },
+    {
+      "id": "J033",
+      "pair": "Proxy 15 / 16",
+      "intent": "Share a convex end cap",
+      "status": "PASS",
+      "note": "18.838 square mm in direct surface contact."
+    },
+    {
+      "id": "J034",
+      "pair": "Proxy 17 / 18",
+      "intent": "Share a convex end cap",
+      "status": "PASS",
+      "note": "25.349 square mm in direct surface contact."
+    },
+    {
+      "id": "J035",
+      "pair": "Proxy 19 / 20",
+      "intent": "Share a convex end cap",
+      "status": "PASS",
+      "note": "28.965 square mm in direct surface contact."
+    },
+    {
+      "id": "J036",
+      "pair": "Proxy 21 / 22",
+      "intent": "Share a convex end cap",
+      "status": "PASS",
+      "note": "21.973 square mm in direct surface contact."
+    },
+    {
+      "id": "J037",
+      "pair": "Proxy 03 / 11",
+      "intent": "Overlap at a branch, blossom or bud seat",
+      "status": "PASS",
+      "note": "Found 20 distinct surface intersection samples in the collision FBX."
+    },
+    {
+      "id": "J038",
+      "pair": "Proxy 04 / 11",
+      "intent": "Overlap at a branch, blossom or bud seat",
+      "status": "PASS",
+      "note": "Found 30 distinct surface intersection samples in the collision FBX."
+    },
+    {
+      "id": "J039",
+      "pair": "Proxy 04 / 17",
+      "intent": "Overlap at a branch, blossom or bud seat",
+      "status": "PASS",
+      "note": "Found 15 distinct surface intersection samples in the collision FBX."
+    },
+    {
+      "id": "J040",
+      "pair": "Proxy 05 / 17",
+      "intent": "Overlap at a branch, blossom or bud seat",
+      "status": "PASS",
+      "note": "Found 35 distinct surface intersection samples in the collision FBX."
+    },
+    {
+      "id": "J041",
+      "pair": "Proxy 02 / 19",
+      "intent": "Overlap at a branch, blossom or bud seat",
+      "status": "PASS",
+      "note": "Found 18 distinct surface intersection samples in the collision FBX."
+    },
+    {
+      "id": "J042",
+      "pair": "Proxy 03 / 19",
+      "intent": "Overlap at a branch, blossom or bud seat",
+      "status": "PASS",
+      "note": "Found 23 distinct surface intersection samples in the collision FBX."
+    },
+    {
+      "id": "J043",
+      "pair": "Proxy 07 / 21",
+      "intent": "Overlap at a branch, blossom or bud seat",
+      "status": "PASS",
+      "note": "Found 25 distinct surface intersection samples in the collision FBX."
+    },
+    {
+      "id": "J044",
+      "pair": "Proxy 08 / 21",
+      "intent": "Overlap at a branch, blossom or bud seat",
+      "status": "PASS",
+      "note": "Found 21 distinct surface intersection samples in the collision FBX."
+    },
+    {
+      "id": "J045",
+      "pair": "Proxy 08 / 23",
+      "intent": "Overlap at a branch, blossom or bud seat",
+      "status": "PASS",
+      "note": "Found 18 distinct surface intersection samples in the collision FBX."
+    },
+    {
+      "id": "J046",
+      "pair": "Proxy 09 / 23",
+      "intent": "Overlap at a branch, blossom or bud seat",
+      "status": "PASS",
+      "note": "Found 32 distinct surface intersection samples in the collision FBX."
+    },
+    {
+      "id": "J047",
+      "pair": "Proxy 14 / 24",
+      "intent": "Overlap at a branch, blossom or bud seat",
+      "status": "PASS",
+      "note": "Found 15 distinct surface intersection samples in the collision FBX."
+    },
+    {
+      "id": "J048",
+      "pair": "Proxy 15 / 24",
+      "intent": "Overlap at a branch, blossom or bud seat",
+      "status": "PASS",
+      "note": "Found 37 distinct surface intersection samples in the collision FBX."
+    },
+    {
+      "id": "J049",
+      "pair": "Proxy 15 / 25",
+      "intent": "Overlap at a branch, blossom or bud seat",
+      "status": "PASS",
+      "note": "Found 22 distinct surface intersection samples in the collision FBX."
+    },
+    {
+      "id": "J050",
+      "pair": "Proxy 16 / 25",
+      "intent": "Overlap at a branch, blossom or bud seat",
+      "status": "PASS",
+      "note": "Found 28 distinct surface intersection samples in the collision FBX."
+    },
+    {
+      "id": "J051",
+      "pair": "Proxy 09 / 26",
+      "intent": "Overlap at a branch, blossom or bud seat",
+      "status": "PASS",
+      "note": "Found 19 distinct surface intersection samples in the collision FBX."
+    },
+    {
+      "id": "J052",
+      "pair": "Proxy 10 / 26",
+      "intent": "Overlap at a branch, blossom or bud seat",
+      "status": "PASS",
+      "note": "Found 27 distinct surface intersection samples in the collision FBX."
+    },
+    {
+      "id": "J053",
+      "pair": "Proxy 05 / 27",
+      "intent": "Overlap at a branch, blossom or bud seat",
+      "status": "PASS",
+      "note": "Found 37 distinct surface intersection samples in the collision FBX."
+    },
+    {
+      "id": "J054",
+      "pair": "Proxy 06 / 27",
+      "intent": "Overlap at a branch, blossom or bud seat",
+      "status": "PASS",
+      "note": "Found 37 distinct surface intersection samples in the collision FBX."
+    },
+    {
+      "id": "J055",
+      "pair": "Proxy 20 / 28",
+      "intent": "Overlap at a branch, blossom or bud seat",
+      "status": "PASS",
+      "note": "Found 38 distinct surface intersection samples in the collision FBX."
+    },
+    {
+      "id": "J056",
+      "pair": "Proxy 22 / 29",
+      "intent": "Overlap at a branch, blossom or bud seat",
+      "status": "PASS",
+      "note": "Found 39 distinct surface intersection samples in the collision FBX."
+    },
+    {
+      "id": "J057",
+      "pair": "Proxy 18 / 30",
+      "intent": "Overlap at a branch, blossom or bud seat",
+      "status": "PASS",
+      "note": "Found 44 distinct surface intersection samples in the collision FBX."
+    },
+    {
+      "id": "J058",
+      "pair": "Proxy 10 / 31",
+      "intent": "Overlap at a branch, blossom or bud seat",
+      "status": "PASS",
+      "note": "Found 26 distinct surface intersection samples in the collision FBX."
+    },
+    {
+      "id": "J059",
+      "pair": "Proxy 16 / 32",
+      "intent": "Overlap at a branch, blossom or bud seat",
+      "status": "PASS",
+      "note": "Found 22 distinct surface intersection samples in the collision FBX."
+    },
+    {
+      "id": "J060",
+      "pair": "Proxy 13 / 33",
+      "intent": "Overlap at a branch, blossom or bud seat",
+      "status": "PASS",
+      "note": "Found 20 distinct surface intersection samples in the collision FBX."
+    },
+    {
+      "id": "J061",
+      "pair": "Proxy 14 / 33",
+      "intent": "Overlap at a branch, blossom or bud seat",
+      "status": "PASS",
+      "note": "Found 22 distinct surface intersection samples in the collision FBX."
+    },
+    {
+      "id": "J062",
+      "pair": "Proxy 23 / 34",
+      "intent": "Overlap at a branch, blossom or bud seat",
+      "status": "PASS",
+      "note": "Found 25 distinct surface intersection samples in the collision FBX."
+    },
+    {
+      "id": "J063",
+      "pair": "Proxy 24 / 35",
+      "intent": "Overlap at a branch, blossom or bud seat",
+      "status": "PASS",
+      "note": "Found 24 distinct surface intersection samples in the collision FBX."
+    },
+    {
+      "id": "J064",
+      "pair": "Proxy 25 / 36",
+      "intent": "Overlap at a branch, blossom or bud seat",
+      "status": "PASS",
+      "note": "Found 22 distinct surface intersection samples in the collision FBX."
+    },
+    {
+      "id": "J065",
+      "pair": "Proxy 26 / 37",
+      "intent": "Overlap at a branch, blossom or bud seat",
+      "status": "PASS",
+      "note": "Found 25 distinct surface intersection samples in the collision FBX."
+    },
+    {
+      "id": "J066",
+      "pair": "Main stem / support plane",
+      "intent": "Bear the cut end",
+      "status": "PASS",
+      "note": "The flat lower section shares 276.02 square mm with the collision footprint at full detail and 275.61 square mm at LOD1."
+    },
+    {
+      "id": "J067",
+      "pair": "Left branch / support plane",
+      "intent": "Brace the long fork",
+      "status": "PASS",
+      "note": "Edge at X -44.71 and Y 70.82 mm coincides with proxies 08 and 09 at zero height. The LOD1 edge shifts less than 1 mm."
+    },
+    {
+      "id": "J068",
+      "pair": "Right branch / support plane",
+      "intent": "Brace the right fork",
+      "status": "PASS",
+      "note": "Edge at X 33.29 and Y 2.82 mm coincides with proxies 13 and 14 at zero height. The LOD1 edge shifts less than 1 mm."
+    },
+    {
+      "id": "J069",
+      "pair": "Central flower / small left flower",
+      "intent": "Keep neighboring petals separate",
+      "status": "PASS",
+      "note": "Minimum visible shell clearance 3.74 mm and 3.89 mm at the two levels."
+    },
+    {
+      "id": "J070",
+      "pair": "Flower center / petal tips",
+      "intent": "Show the radial pattern and petal outline",
+      "status": "PASS",
+      "note": "The principal connected pink area in the public closeup spans 422 by 384 pixels. The five tips fit inside the frame and individual yellow dots and stems are readable."
+    },
+    {
+      "id": "J071",
+      "pair": "Outer right bud / supporting twig",
+      "intent": "Show the attachment in macro panel 3",
+      "status": "PASS",
+      "note": "A 296 by 311 pixel pink region sits above the darker base and the branch. Both the contour and attachment are visible."
+    }
+  ],
+  "evidence_inspected": [
+    "01_hero_blind.png",
+    "02_multiview_sheet.png",
+    "03_clay_wire_sheet.png",
+    "04_closeup_joints.png",
+    "05_cross_section.png",
+    "06_export_reimport_compare.png",
+    "reimport_metrics.json",
+    "metrics.json",
+    "peach-blossom-sprig.glb",
+    "peach-blossom-sprig.fbx",
+    "peach-blossom-sprig_lod1.fbx",
+    "peach-blossom-sprig_collider.fbx",
+    "textures/albedo.png",
+    "textures/normal.png",
+    "textures/ao.png",
+    "textures/roughness.png",
+    "textures/metallic.png",
+    "textures/metallic_smoothness.png",
+    "previews/hero.webp",
+    "previews/closeup.webp",
+    "previews/front.webp",
+    "previews/back.webp",
+    "previews/side.webp",
+    "previews/top.webp"
+  ],
+  "artifact_sha256": {
+    "peach-blossom-sprig.fbx": "834d505115972af7b4c0272b6a6c1a388374589023a9447b5296382f92fb74ee",
+    "peach-blossom-sprig.glb": "4181d3e54ea5ad9008bdf32db928bb640e8ab163d010b2a3b146f77f0b9ce5f3",
+    "peach-blossom-sprig_collider.fbx": "cfb2bd11421298066ac0750f9421741b89a09ec7f5d9e5e4d0ded9194545eec9",
+    "peach-blossom-sprig_lod1.fbx": "5eb984daa41391a390803ec7e29b85c8f7026a7f481e3dfba9cb756df0a8aed2"
+  }
+}

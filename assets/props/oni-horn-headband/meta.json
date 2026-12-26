@@ -1,0 +1,60 @@
+{
+  "id": "oni-horn-headband",
+  "name_ja": "鬼の角のカチューシャ",
+  "name_en": "Oni Horn Headband",
+  "category": "setsubun",
+  "budget_tier": "small",
+  "tags": [
+    "節分",
+    "鬼",
+    "鬼の角",
+    "カチューシャ",
+    "髪飾り",
+    "豆まき",
+    "虎柄",
+    "フェルト",
+    "仮装",
+    "setsubun",
+    "oni",
+    "horns",
+    "headband",
+    "tiger stripes",
+    "felt",
+    "costume",
+    "hair accessory"
+  ],
+  "description_ja": "黄色と黒の虎柄の角を2本あしらった、節分用のカチューシャです。幅は15.8cm、黒い帯の両端の間隔は10cm。豆まきの鬼役にどうぞ。",
+  "description_en": "Two yellow felt horns with black tiger stripes curve out from a fabric headband. This Setsubun costume piece is 15.8 cm wide with a 10 cm gap between the ends.",
+  "license": "CC0-1.0",
+  "triangles": 1856,
+  "lod1_triangles": 1184,
+  "collider_triangles": 132,
+  "dimensions_m": [
+    0.158,
+    0.048,
+    0.16018
+  ],
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "has_glass": false,
+  "has_emission": false,
+  "formats": [
+    "fbx",
+    "glb",
+    "collider",
+    "lod1",
+    "unitypackage"
+  ],
+  "pbr_maps": [
+    "albedo",
+    "ao",
+    "metallic",
+    "metallic_smoothness",
+    "normal",
+    "roughness"
+  ],
+  "script_path": "scripts/props/setsubun/oni-horn-headband.py",
+  "hard_gate_pass": true,
+  "unity_verified": true,
+  "unity_version": "2022.3.22f1"
+}

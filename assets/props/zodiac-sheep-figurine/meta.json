@@ -1,0 +1,61 @@
+{
+  "id": "zodiac-sheep-figurine",
+  "name_ja": "干支の置物・未",
+  "name_en": "Year of the Sheep Figurine",
+  "category": "new-year",
+  "budget_tier": "small",
+  "tags": [
+    "正月",
+    "お正月",
+    "干支",
+    "未",
+    "ひつじ",
+    "羊",
+    "置物",
+    "白磁",
+    "金彩",
+    "漆塗り",
+    "new year",
+    "zodiac",
+    "sheep",
+    "ram",
+    "porcelain",
+    "figurine",
+    "gilt",
+    "lacquer"
+  ],
+  "description_ja": "金彩の巻き角と小さな黒い目が特徴の、白磁の羊です。朱塗りの台は幅13.8cm。未年のお正月に玄関や床の間に飾れます。",
+  "description_en": "A white porcelain sheep with gilded curls and tiny black eyes on a vermilion stand. This New Year ornament for the Year of the Sheep measures 13.8 cm across.",
+  "license": "CC0-1.0",
+  "triangles": 1928,
+  "lod1_triangles": 1208,
+  "collider_triangles": 92,
+  "dimensions_m": [
+    0.138,
+    0.156,
+    0.15014
+  ],
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "has_glass": false,
+  "has_emission": false,
+  "formats": [
+    "fbx",
+    "glb",
+    "collider",
+    "lod1",
+    "unitypackage"
+  ],
+  "pbr_maps": [
+    "albedo",
+    "ao",
+    "metallic",
+    "metallic_smoothness",
+    "normal",
+    "roughness"
+  ],
+  "script_path": "scripts/props/new-year/zodiac-sheep-figurine.py",
+  "hard_gate_pass": true,
+  "unity_verified": true,
+  "unity_version": "2022.3.22f1"
+}

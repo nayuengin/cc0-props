@@ -1,0 +1,61 @@
+{
+  "id": "shirozake-service",
+  "name_ja": "桃の花の白酒セット",
+  "name_en": "Peach Blossom Shirozake Set",
+  "category": "hinamatsuri",
+  "budget_tier": "small",
+  "tags": [
+    "ひな祭り",
+    "雛祭り",
+    "桃の節句",
+    "白酒",
+    "酒器",
+    "徳利",
+    "盃",
+    "桃の花",
+    "白磁",
+    "金彩",
+    "hinamatsuri",
+    "peach blossom",
+    "shirozake",
+    "sake",
+    "flask",
+    "cup",
+    "porcelain",
+    "tokkuri"
+  ],
+  "description_ja": "桃の枝を描いた白磁の徳利と、小さな盃二つの組み合わせです。高さ10.3cmの徳利も、おそろいの盃も、口元を細い金の線で縁取りました。",
+  "description_en": "A 10.3 cm porcelain flask and two small sake cups for the Doll Festival. Peach branches wind around the white glaze, with fine gold lines along all three rims.",
+  "license": "CC0-1.0",
+  "triangles": 1936,
+  "lod1_triangles": 1360,
+  "collider_triangles": 236,
+  "dimensions_m": [
+    0.122,
+    0.128,
+    0.103
+  ],
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "has_glass": false,
+  "has_emission": false,
+  "formats": [
+    "fbx",
+    "glb",
+    "collider",
+    "lod1",
+    "unitypackage"
+  ],
+  "pbr_maps": [
+    "albedo",
+    "ao",
+    "metallic",
+    "metallic_smoothness",
+    "normal",
+    "roughness"
+  ],
+  "script_path": "scripts/props/hinamatsuri/shirozake-service.py",
+  "hard_gate_pass": true,
+  "unity_verified": true,
+  "unity_version": "2022.3.22f1"
+}

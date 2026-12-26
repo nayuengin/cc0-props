@@ -1,0 +1,149 @@
+{
+  "prop_id": "new-year-kite",
+  "round": 2,
+  "reviewed_at": "2026-12-26T13:16:58+09:00",
+  "blind_identification": "An upright rectangular Japanese kite or display panel with a red sun above a snow-capped Mount Fuji, lashed to a projecting bamboo lattice.",
+  "evidence_inspected": [
+    "01_hero_blind.png",
+    "02_multiview_sheet.png",
+    "03_clay_wire_sheet.png",
+    "04_closeup_joints.png",
+    "05_cross_section.png",
+    "06_export_reimport_compare.png"
+  ],
+  "parts_checked": [
+    {
+      "id": "0",
+      "name": "Printed sail, reverse and perimeter",
+      "status": "PASS"
+    },
+    {
+      "id": "1,2,3",
+      "name": "Three vertical spars with foot and crown ends",
+      "status": "PASS"
+    },
+    {
+      "id": "4,5,6,7",
+      "name": "Four full-width cross spars",
+      "status": "PASS"
+    },
+    {
+      "id": "8,9",
+      "name": "Opposite diagonal braces",
+      "status": "PASS"
+    },
+    {
+      "id": "11,14,16,18,20,22,24,27",
+      "name": "Eight spacer pegs",
+      "status": "PASS"
+    },
+    {
+      "id": "10,12,13,15,19,21,25,26,28,29",
+      "name": "Ten edge bindings",
+      "status": "PASS"
+    },
+    {
+      "id": "17,23,30",
+      "name": "Three internal bindings",
+      "status": "PASS"
+    },
+    {
+      "id": "C0-C7",
+      "name": "Static collision envelope, three verticals and four bars",
+      "status": "PASS"
+    }
+  ],
+  "joints_checked": [
+    {
+      "id": "J01",
+      "pair": "0 to 1,2,3",
+      "intent": "Sail backing",
+      "status": "PASS",
+      "note": "Sheet spans Y -8.45 to -7.17, thickness 1.28. The three fronts at -7.37 overlap the backing by 0.20, leaving 1.08 to the print. Lower sheet edges at Z12.5 or 12.81 clear the tips."
+    },
+    {
+      "id": "J02",
+      "pair": "1,2,3 to floor",
+      "intent": "Three point positions with flat end faces",
+      "status": "PASS",
+      "note": "X -190,0,190. Contact areas total 80.194 square mm with 27 ground vertices and hull 1569.53 full, 122.880 with 15 vertices and hull 1986.56 reduced. No lower cord or paper contact."
+    },
+    {
+      "id": "J03",
+      "pair": "1 and 3 to 4 and 7 via 8,9",
+      "intent": "Four bound corners",
+      "status": "PASS",
+      "note": "8 joins lower left to upper right, 9 joins lower right to upper left. Both meet the uprights and cross spars near the ends. The full bevel tapers free at the very tip and then seats to Y +/-2.37 against faces at +/-2.25. The reduced ends keep these seats."
+    },
+    {
+      "id": "J04",
+      "pair": "1,2,3 to 4,5,6,7 via pegs",
+      "intent": "Bridge the internal 4.5 gap",
+      "status": "PASS",
+      "note": "Pegs span Y -3.25 to 3.25, seating by 1 at each end. Bottom 11 and top 27 on the centre spar. Middle rows 14,16,18 at Z178 and 20,22,24 at Z345 link each upright. Both levels retain their pegs without breakthrough."
+    },
+    {
+      "id": "J05",
+      "pair": "10,12,13 and 26,28,29 to sheet and bars 4,7",
+      "intent": "Top and bottom lashings",
+      "status": "PASS",
+      "note": "All six loop over the outer face, including over the three lower supports. Front band inner face -8.29 seats 0.16 into the paper and rear inner face 7.26 seats 0.11 into the rail. Lowest wrap at Z6.779."
+    },
+    {
+      "id": "J06",
+      "pair": "15,19,21,25 to side edges and bars 5,6",
+      "intent": "Secure middle sides",
+      "status": "PASS",
+      "note": "All four turn around the sheet sides, straddle an upright and return over the crosspiece. Magnified views from both sides preserve the projecting tips and continuous closed bands."
+    },
+    {
+      "id": "J07",
+      "pair": "17,23 to 2 and 5,6",
+      "intent": "Internal grid lashings",
+      "status": "PASS",
+      "note": "The inner returns are between Y -8.06 and -7.25, beneath 0.39 of front sheet, seating into the upright by 0.12. Rear bands return against the crosspieces at Y7.26. No front bleed or detached end."
+    },
+    {
+      "id": "J08",
+      "pair": "8,9 to 5,6",
+      "intent": "Staggered crossing depths",
+      "status": "PASS",
+      "note": "At Z178.02 and 345.01, 9 reaches Y2.343 and 2.341 against the crosspieces at 2.25. The opposite brace 8 passes forward with gaps about 1.44 and 1.56 full, 1.45 and 1.57 reduced. That brace is fixed at its ends and centre."
+    },
+    {
+      "id": "J09",
+      "pair": "8,9 to 2 and 30",
+      "intent": "Bound central lap",
+      "status": "PASS",
+      "note": "Section X0.1 Z267.8 gives upright rear Y -2.25, brace 8 from -2.33 to 0.045, brace 9 from -0.045 to 2.33 and rear binding from 2.21 to 5.23. The lap overlap is 0.09. The 3.42-wide band continues under the sheet, without appearing in the print."
+    }
+  ],
+  "findings": [],
+  "summary": "The projecting ends, edge bindings and rear X frame distinguish a Japanese kite from a flat print. The red disc, dark slope and white peak retain separate values in a ten-view size and lighting check. All 31 components have a load path in both exports. The three spar ends and matching collision boxes share a flat placement plane.",
+  "structural_review": {
+    "fastening": "Each of twelve grid crossings has a closed wrap. Four corners have diagonal ends nested between the spars, and eight other crossings have short pegs bridging the depth offset. A thirteenth wrap retains the central lap. The sheet covers the returns of the three inner wraps.",
+    "load_path": "The sail bears on all three upright spars. Horizontal spars transfer load through eight pegs and the bound corners. Both diagonals reach the corners, cross at the central upright, and resist racking. Removing the sheet and individual wraps in magnified views exposed the underlying connections.",
+    "stability": "Full and reduced uniform-volume component sums put the centre at (0,-4.738,266.983) and (0,-4.655,266.972). Inside margins on the narrow three-tip support hull are 1.958 and 2.405. This is a thin static decorative kite. The collision file places the same three supports flat at Z0.",
+    "material_grain_direction": "Grain follows each upright, crosspiece and sloping brace. Pale fibres follow the bindings. The sail has subdued paper variation and a clear reverse. Magnified perimeter, front, back, greyscale and relit checks retain a clean print with no transfer onto the bamboo."
+  },
+  "measurements": {
+    "sha256": {
+      "new-year-kite.glb": "4acff882f8416a761eff8f8626827c20a2bba93ec6e9e342818b560e85bec9e2",
+      "new-year-kite.fbx": "affa195581ba7fc3177741ca97e824150f3ccf07dd2aad1c71c86aee2b36d407",
+      "new-year-kite_lod1.fbx": "4234c5f8ba60ba5a3c485419dce494c93f3213bccd2ddb32ea2e6bf2d44a2344",
+      "new-year-kite_collider.fbx": "57751f20fd334b29b26d455b3cbcec1ea94fa797bc73656f319316f1ba5a90f2"
+    },
+    "method": "Six raw views and supplemental magnified projections, sections and bilinear map samples from the exports. Dimensions in mm, Y-up source metres converted by (X,-Z,Y) x 1000. Component indices are zero-based in FBX connectivity order. Triangle indices use polygon order and fan diagonals unless specified. Static mesh and texture assessment only.",
+    "geometry": "410 x 20.56 x 535. Full GLB and FBX 1936 triangles with identical positions and diagonals. Peak absolute differences 0.0000601 on corner normals and 0.000000025 on UVs. LOD1 FBX 1168 triangles. All 31 shells closed, paired opposed edges and positive signed volumes. Minimum area 0.597 and 1.778 square mm, minimum normal dot to face 0.9645 and 0.9999998. No cofacial area or within-part crossing. The 2188 and 1788 directional edge/triangle hits occur at ties, pegs, sheet bonds and lapped bamboo.",
+    "uv": "Both UV layers coincide within each export. Range 0.008704 to 0.987305 with 66 charts and minimum separation 15 texels at 1024. Coverage 75.455 and 75.509 percent. No collapse, overlap or interior orientation break. Mirrored orientation on 1200 and 628 triangles with consistent tangent handedness at all 5808 and 3504 corners. Peak stretch 40.95 and 32.77. All ratios above 30 occur on 12 and 6 triangles of ties 17, 23 and 30, entirely embedded within sheet depth at Y -8.06 to -7.25. Exposed folds retain the fibre direction.",
+    "maps": "Embedded 1024 albedo, normal and packed AO, roughness and metal channels match the separate PNGs. Smoothness alpha equals inverse roughness, red equals metal. Both FBXs have relative map paths. Metallic zero. Roughness at sampled face centres ranges about 114-131 on bamboo, 164-198 on paper and 187-199 on wraps. Tangent normal dot magnitude below 0.000108 in GLB and 0.00000013 in FBX.",
+    "collider": "Eight closed convex boxes of 12 triangles each. Central envelope X +/-195 Y -8.45 to 7.37 Z12.5 to 522.5. Four bars extend to X +/-205. Three uprights X -190,0,190 each contact over 8 x 5.12 at Z0 spanning Y -7.37 to -2.25. Support hull 1986.56 square mm includes the full display estimate by 2.488. For static placement. The filled proxy volumes have a different uniform centroid, union Y -0.535 or additive Y -0.516, outside the narrow feet. They should not be interpreted as a freestanding dynamic mass model."
+  },
+  "verdict": "PASS",
+  "severity_counts": {
+    "S0": 0,
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+  }
+}
