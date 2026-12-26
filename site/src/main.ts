@@ -24,6 +24,10 @@ function resolveUrl(pathOrUrl: string): string {
   return `${BASE}${pathOrUrl}`;
 }
 
+function previewUrl(prop: PropItem, key: string): string {
+  return prop.preview_urls?.[key] ?? `${BASE}assets/props/${prop.id}/previews/${key}.webp`;
+}
+
 function propDedicatedPath(propId: string): string {
   return `${BASE}props/${propId}/`;
 }
@@ -253,8 +257,8 @@ async function updateHeroDisplay(reloadModel = true): Promise<void> {
     fallbackImg.alt = propImageAlt(prop, 'hero');
     if (reloadModel) {
       fallbackImg.classList.remove('is-hidden');
-      const targetSrc = `${BASE}assets/props/${prop.id}/previews/hero.webp`;
-      if (!fallbackImg.getAttribute('src')?.endsWith(`assets/props/${prop.id}/previews/hero.webp`)) {
+      const targetSrc = previewUrl(prop, 'hero');
+      if (fallbackImg.getAttribute('src') !== targetSrc) {
         fallbackImg.src = targetSrc;
       }
     }
@@ -486,9 +490,9 @@ function renderGrid(): void {
     const card = document.createElement('article');
     card.className = 'prop-card';
 
-    const heroSrc = `${BASE}assets/props/${prop.id}/previews/hero.webp`;
+    const heroSrc = previewUrl(prop, 'hero');
     const altKey = prop.previews.includes('closeup') ? 'closeup' : prop.previews.includes('side') ? 'side' : '';
-    const altSrc = altKey !== '' ? `${BASE}assets/props/${prop.id}/previews/${altKey}.webp` : '';
+    const altSrc = altKey !== '' ? previewUrl(prop, altKey) : '';
     const zipHref = resolveUrl(prop.bundle_zip_url ?? `downloads/props/${prop.id}.zip`);
     const zipSize = fmtBytes(prop.bundle_zip_bytes);
     const propHref = propDedicatedPath(prop.id);
@@ -571,7 +575,7 @@ function renderPacks(): void {
       .slice(0, 4)
       .map(
         (p) =>
-          `<img src="${BASE}assets/props/${p.id}/previews/hero.webp" alt="" loading="lazy" decoding="async" width="120" height="90" />`
+          `<img src="${previewUrl(p, 'hero')}" alt="" loading="lazy" decoding="async" width="120" height="90" />`
       )
       .join('');
     card.innerHTML = `
@@ -712,7 +716,7 @@ function populateDialogMeta(prop: PropItem): void {
       code: k.toUpperCase(),
       viewDesc: t(VIEW_LABEL_KEYS[k] ?? 'viewHero'),
       alt: propImageAlt(prop, k),
-      src: `${BASE}assets/props/${prop.id}/previews/${k}.webp`,
+      src: previewUrl(prop, k),
     }));
 
     const first = imgs[0];
@@ -772,7 +776,7 @@ async function openPropDialog(prop: PropItem): Promise<void> {
 
   const dlgStill = document.getElementById('dlgStill') as HTMLImageElement | null;
   if (dlgStill !== null) {
-    dlgStill.src = `${BASE}assets/props/${prop.id}/previews/hero.webp`;
+    dlgStill.src = previewUrl(prop, 'hero');
     dlgStill.alt = propImageAlt(prop, 'hero');
     dlgStill.classList.remove('is-hidden');
   }

@@ -103,9 +103,9 @@ FAQ_ITEMS: list[dict[str, str]] = [
     {
         "id": "faq-bulk",
         "q_ja": "カテゴリ単位での一括ダウンロードやAI・プログラムからのカタログ参照は可能ですか？",
-        "a_ja": "はい。各カテゴリの一括ZIPパック（cc0-props-<category>.zip）および個別モデルの全同梱ZIPを GitHub Releases から無料で取得できます。また、機械可読カタログ（data/catalog.json）、来歴台帳（data/cc0-provenance.json）、AI検索・LLM向け仕様要約（llms.txt / llms-full.txt）を同一ドメイン上で公開しています。",
+        "a_ja": "はい。各カテゴリの一括ZIPパック（cc0-props-<category>.zip）および個別モデルの全同梱ZIPを配布CDNから無料で取得できます。また、機械可読カタログ（data/catalog.json）、来歴台帳（data/cc0-provenance.json）、AI検索・LLM向け仕様要約（llms.txt / llms-full.txt）を同一ドメイン上で公開しています。",
         "q_en": "Are bulk category ZIP downloads and machine-readable catalogs available?",
-        "a_en": "Yes. Category ZIP packs (cc0-props-<category>.zip) and individual prop bundles are freely downloadable via GitHub Releases, alongside machine-readable endpoints at data/catalog.json, data/cc0-provenance.json, llms.txt, and llms-full.txt.",
+        "a_en": "Yes. Category ZIP packs (cc0-props-<category>.zip) and individual prop bundles are freely downloadable from the distribution CDN, alongside machine-readable endpoints at data/catalog.json, data/cc0-provenance.json, llms.txt, and llms-full.txt.",
     },
 ]
 
@@ -136,6 +136,43 @@ def resolve_base_href(path_or_url: str) -> str:
     if re.match(r"^https?://", path_or_url, flags=re.IGNORECASE):
         return path_or_url
     return f"{BASE_PATH}{path_or_url.lstrip('/')}"
+
+
+def preview_url(prop: dict, key: str = "hero") -> str:
+    """Public preview URL: R2 distribution URL when the catalog carries one."""
+    url = (prop.get("preview_urls") or {}).get(key)
+    if url:
+        return url
+    return f"{SITE_URL}assets/props/{prop['id']}/previews/{key}.webp"
+
+
+_PREVIEW_URL_MAP: dict[str, dict[str, str]] | None = None
+
+
+def preview_local_path(pid: str, key: str = "hero") -> Path | None:
+    """Local preview file for OGP composition; downloads from R2 when the
+    binary is not in the checkout (distribution files live outside Git)."""
+    local = ASSETS_PROPS_DIR / pid / "previews" / f"{key}.webp"
+    if local.is_file():
+        return local
+    global _PREVIEW_URL_MAP
+    if _PREVIEW_URL_MAP is None:
+        _PREVIEW_URL_MAP = {}
+        if CATALOG_JSON.is_file():
+            catalog = json.loads(CATALOG_JSON.read_text(encoding="utf-8"))
+            for prop in catalog.get("props", []):
+                _PREVIEW_URL_MAP[prop["id"]] = prop.get("preview_urls") or {}
+    url = (_PREVIEW_URL_MAP.get(pid) or {}).get(key)
+    if not url:
+        return None
+    cache = REPO_ROOT / ".tmp" / "preview-cache" / f"{pid}-{key}.webp"
+    if not cache.is_file():
+        cache.parent.mkdir(parents=True, exist_ok=True)
+        import urllib.request
+        req = urllib.request.Request(url, headers={"User-Agent": "cc0-props-pipeline/1.0"})
+        with urllib.request.urlopen(req, timeout=60) as resp:
+            cache.write_bytes(resp.read())
+    return cache
 
 
 def esc(text: object) -> str:
@@ -394,8 +431,8 @@ def compose_root_ogp(catalog: dict, fonts: FontPack, out_path: Path) -> None:
         r, c = divmod(i, cols)
         x0 = gx0 + c * (cw + gap)
         y0 = gy0 + r * (ch + gap)
-        hero_p = ASSETS_PROPS_DIR / pid / "previews" / "hero.webp"
-        if hero_p.is_file():
+        hero_p = preview_local_path(pid)
+        if hero_p is not None:
             paste_rounded_render(im, hero_p, (x0, y0, x0 + cw, y0 + ch), radius=28, border_px=3)
 
     save_downsampled_ogp(im, out_path)
@@ -465,26 +502,26 @@ def compose_category_ogp(cat: dict, cat_props: list[dict], fonts: FontPack, out_
     gap = 26
     picks = cat_props[:4]
     if len(picks) == 1:
-        hp = ASSETS_PROPS_DIR / picks[0]["id"] / "previews" / "hero.webp"
-        if hp.is_file():
+        hp = preview_local_path(picks[0]["id"])
+        if hp is not None:
             paste_rounded_render(im, hp, (gx0, gy0, gx0 + gw, gy0 + gh), radius=32)
     elif len(picks) == 2:
         ch = (gh - gap) // 2
         for idx, p in enumerate(picks):
-            hp = ASSETS_PROPS_DIR / p["id"] / "previews" / "hero.webp"
-            if hp.is_file():
+            hp = preview_local_path(p["id"])
+            if hp is not None:
                 y0 = gy0 + idx * (ch + gap)
                 paste_rounded_render(im, hp, (gx0, y0, gx0 + gw, y0 + ch), radius=30)
     elif len(picks) == 3:
         top_h = int((gh - gap) * 0.54)
         bot_h = gh - gap - top_h
         cw = (gw - gap) // 2
-        hp0 = ASSETS_PROPS_DIR / picks[0]["id"] / "previews" / "hero.webp"
-        if hp0.is_file():
+        hp0 = preview_local_path(picks[0]["id"])
+        if hp0 is not None:
             paste_rounded_render(im, hp0, (gx0, gy0, gx0 + gw, gy0 + top_h), radius=30)
         for idx, p in enumerate(picks[1:3]):
-            hp = ASSETS_PROPS_DIR / p["id"] / "previews" / "hero.webp"
-            if hp.is_file():
+            hp = preview_local_path(p["id"])
+            if hp is not None:
                 x0 = gx0 + idx * (cw + gap)
                 paste_rounded_render(im, hp, (x0, gy0 + top_h + gap, x0 + cw, gy0 + gh), radius=28)
     else:
@@ -492,8 +529,8 @@ def compose_category_ogp(cat: dict, cat_props: list[dict], fonts: FontPack, out_
         ch = (gh - gap) // 2
         for idx, p in enumerate(picks[:4]):
             r, c = divmod(idx, 2)
-            hp = ASSETS_PROPS_DIR / p["id"] / "previews" / "hero.webp"
-            if hp.is_file():
+            hp = preview_local_path(p["id"])
+            if hp is not None:
                 x0 = gx0 + c * (cw + gap)
                 y0 = gy0 + r * (ch + gap)
                 paste_rounded_render(im, hp, (x0, y0, x0 + cw, y0 + ch), radius=28)
@@ -579,25 +616,24 @@ def compose_prop_ogp(prop: dict, cat_map: dict[str, dict], fonts: FontPack, out_
 
     # Right column: Main hero studio render + inset closeup/front detail render
     pid = prop["id"]
-    pdir = ASSETS_PROPS_DIR / pid / "previews"
-    hero_p = pdir / "hero.webp"
-    detail_key = "closeup" if (pdir / "closeup.webp").is_file() else ("side" if (pdir / "side.webp").is_file() else "front")
-    detail_p = pdir / f"{detail_key}.webp"
+    hero_p = preview_local_path(pid)
+    detail_key = "closeup" if preview_local_path(pid, "closeup") else ("side" if preview_local_path(pid, "side") else "front")
+    detail_p = preview_local_path(pid, detail_key)
 
     gx0, gy0 = 1094, 88
     gw = W - gx0 - 88
     gh = H - gy0 * 2
-    if hero_p.is_file() and detail_p.is_file() and detail_p != hero_p:
+    if hero_p is not None and detail_p is not None and detail_p != hero_p:
         main_h = int((gh - 24) * 0.68)
         sub_h = gh - 24 - main_h
         sub_w = (gw - 24) // 2
         paste_rounded_render(im, hero_p, (gx0, gy0, gx0 + gw, gy0 + main_h), radius=32, border_px=3)
         paste_rounded_render(im, detail_p, (gx0, gy0 + main_h + 24, gx0 + sub_w, gy0 + gh), radius=26, border_px=3)
-        alt_key = "front" if detail_key != "front" and (pdir / "front.webp").is_file() else "top"
-        alt_p = pdir / f"{alt_key}.webp"
-        second_p = alt_p if alt_p.is_file() else detail_p
+        alt_key = "front" if detail_key != "front" and preview_local_path(pid, "front") else "top"
+        alt_p = preview_local_path(pid, alt_key)
+        second_p = alt_p if alt_p is not None else detail_p
         paste_rounded_render(im, second_p, (gx0 + sub_w + 24, gy0 + main_h + 24, gx0 + gw, gy0 + gh), radius=26, border_px=3)
-    elif hero_p.is_file():
+    elif hero_p is not None:
         paste_rounded_render(im, hero_p, (gx0, gy0, gx0 + gw, gy0 + gh), radius=32, border_px=3)
 
     save_downsampled_ogp(im, out_path)
@@ -699,7 +735,7 @@ def generate_sitemap_xml(catalog: dict, out_path: Path) -> None:
             "    <changefreq>monthly</changefreq>",
             "    <priority>0.7</priority>",
             "    <image:image>",
-            f"      <image:loc>{xml_escape(f'{SITE_URL}assets/props/{pid}/previews/hero.webp')}</image:loc>",
+            f"      <image:loc>{xml_escape(preview_url(p))}</image:loc>",
             f"      <image:title>{xml_escape(prop_img_title)}</image:title>",
             f"      <image:caption>{xml_escape(prop_img_caption)}</image:caption>",
             "    </image:image>",
@@ -845,7 +881,7 @@ def generate_llms_files(catalog: dict, llms_out: Path, llms_full_out: Path) -> N
             f"- **Dimensions (W × D × H)**: `{w:.3f} × {d:.3f} × {h:.3f} m` ({fmt_dims(p['dimensions_m'])})",
             f"- **PBR Textures**: `{p.get('texture_resolution', 1024)}px` ({', '.join(p.get('pbr_maps', []))})",
             f"- **Tags**: {', '.join(p.get('tags', []))}",
-            f"- **Preview Image**: {SITE_URL}assets/props/{pid}/previews/hero.webp",
+            f"- **Preview Image**: {preview_url(p)}",
             f"- **Download Complete ZIP ({fmt_bytes(p.get('bundle_zip_bytes'))})**: {zurl}",
         ])
         if upkg_url:
@@ -909,7 +945,7 @@ def build_root_json_ld(catalog: dict) -> dict:
                 "alternateName": p["name_en"],
                 "category": f"{cat['name_ja']} / {cat['name_en']}",
                 "url": f"{SITE_URL}props/{pid}/",
-                "image": f"{SITE_URL}assets/props/{pid}/previews/hero.webp",
+                "image": preview_url(p),
                 "license": CC0_URL,
                 "isAccessibleForFree": True,
             },
@@ -1007,7 +1043,7 @@ def build_category_json_ld(cat: dict, cat_props: list[dict]) -> dict:
                 "alternateName": p["name_en"],
                 "description": p.get("description_ja") or p.get("description_en") or "",
                 "url": f"{SITE_URL}props/{pid}/",
-                "image": f"{SITE_URL}assets/props/{pid}/previews/hero.webp",
+                "image": preview_url(p),
                 "license": CC0_URL,
                 "isAccessibleForFree": True,
             },
@@ -1097,7 +1133,7 @@ def build_prop_json_ld(prop: dict, cat: dict) -> dict:
                 "contentSize": str(finfo.get("bytes", "")),
             })
 
-    images = [f"{SITE_URL}assets/props/{pid}/previews/{pk}.webp" for pk in prop.get("previews", ["hero"])]
+    images = [preview_url(prop, pk) for pk in prop.get("previews", ["hero"])]
 
     return {
         "@context": "https://schema.org",
@@ -1168,10 +1204,10 @@ def sorted_curated_props(props: list[dict]) -> list[dict]:
 def render_prop_card_html(prop: dict, cat_map: dict[str, dict], interactive_modal: bool = False) -> str:
     pid = prop["id"]
     cat = cat_map.get(prop["category"], {"name_ja": prop["category"], "name_en": prop["category"]})
-    hero_src = f"{BASE_PATH}assets/props/{pid}/previews/hero.webp"
+    hero_src = preview_url(prop)
     previews = prop.get("previews", [])
     alt_key = "closeup" if "closeup" in previews else ("side" if "side" in previews else "")
-    alt_src = f"{BASE_PATH}assets/props/{pid}/previews/{alt_key}.webp" if alt_key else ""
+    alt_src = preview_url(prop, alt_key) if alt_key else ""
     zip_href = resolve_base_href(prop.get("bundle_zip_url") or f"downloads/props/{pid}.zip")
     zip_size = fmt_bytes(prop.get("bundle_zip_bytes"))
     prop_href = f"{BASE_PATH}props/{pid}/"
@@ -1226,7 +1262,7 @@ def render_prop_card_html(prop: dict, cat_map: dict[str, dict], interactive_moda
 def render_pack_card_html(cat: dict, cat_props: list[dict]) -> str:
     cid = cat["id"]
     thumbs = "".join(
-        f'<img src="{esc(BASE_PATH)}assets/props/{esc(p["id"])}/previews/hero.webp" alt="" loading="lazy" decoding="async" width="120" height="90" />'
+        f'<img src="{esc(preview_url(p))}" alt="" loading="lazy" decoding="async" width="120" height="90" />'
         for p in cat_props[:4]
     )
     pack_href = resolve_base_href(cat["pack_zip_file"])
@@ -1544,7 +1580,7 @@ def build_prop_page_html(prop: dict, cat: dict, sibling_props: list[dict], cat_m
     cid = cat["id"]
     w, d, h = prop["dimensions_m"]
     dims_str = fmt_dims(prop["dimensions_m"])
-    hero_href = f"{BASE_PATH}assets/props/{pid}/previews/hero.webp"
+    hero_href = preview_url(prop)
     glb_info = prop.get("files", {}).get("glb", {})
     glb_href = resolve_base_href(glb_info.get("url") or f"assets/props/{pid}/{pid}.glb")
 
@@ -1612,10 +1648,10 @@ def build_prop_page_html(prop: dict, cat: dict, sibling_props: list[dict], cat_m
     previews = prop.get("previews", ["hero"])
     thumbs_html = "\n".join(
         f'<button type="button" class="thumb-btn{" is-active" if idx == 0 else ""}" '
-        f'data-gallery-src="{esc(BASE_PATH)}assets/props/{esc(pid)}/previews/{esc(pk)}.webp" '
+        f'data-gallery-src="{esc(preview_url(prop, pk))}" '
         f'data-gallery-alt="{esc(prop["name_ja"])}（{esc(prop["name_en"])}）— {esc(PREVIEW_LABELS_JA.get(pk, pk))}" '
         f'data-gallery-caption="{esc(pk.upper())} — {esc(PREVIEW_LABELS_JA.get(pk, pk))} / {esc(PREVIEW_LABELS_EN.get(pk, pk))}">'
-        f'<img src="{esc(BASE_PATH)}assets/props/{esc(pid)}/previews/{esc(pk)}.webp" '
+        f'<img src="{esc(preview_url(prop, pk))}" '
         f'alt="{esc(prop["name_ja"])} {esc(PREVIEW_LABELS_JA.get(pk, pk))}" loading="lazy" decoding="async" width="120" height="90" /></button>'
         for idx, pk in enumerate(previews)
     )

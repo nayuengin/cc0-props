@@ -19,11 +19,16 @@ Staging a model recreates its Unity folder and can change asset GUIDs. For a mat
 
 ## Site and downloads
 
-Set the next unused version in `pipeline/release_config.json`. Keep the existing `pages_local_ids` to preserve earlier direct links. New direct downloads and the viewer use the same version tag as the ZIP files. Use a fresh local release directory for every version.
+Distribution files are served from Cloudflare R2 at `https://cc0-assets.nayuengin.dev/` under immutable per-model paths (`props/<id>/<hash>/<file>`, `packs/<category>/<hash>/cc0-props-<category>.zip`). Git keeps only scripts, the catalog, and the asset ledger (`pipeline/r2_assets.json`); model binaries are local masters and are gitignored. The GitHub Release `v1.5.0` and its tag are frozen for direct-link compatibility and are not updated.
+
+Publish flow, from the master checkout that holds `assets/`:
 
 ```shell
 python pipeline/update_ledger_and_catalog.py
-python pipeline/stage_site_assets.py --use-release-config --release-zips-dir .tmp/release-zips
+python pipeline/r2_publish.py --stage
+python pipeline/r2_publish.py --upload
+python pipeline/r2_publish.py --apply-catalog
+python pipeline/stage_site_assets.py --use-r2-config
 python pipeline/generate_seo_and_ogp.py --prebuild
 python pipeline/check_leaks.py
 pnpm --dir site install --frozen-lockfile --config.strictDepBuilds=false
@@ -31,6 +36,6 @@ pnpm --dir site run build
 python pipeline/generate_seo_and_ogp.py --postbuild
 ```
 
-Check every file under `site/dist`, including metadata, page counts, preview images, embedded textures and download destinations. Open every model and category ZIP, compare each entry with the source and inspect the nested Unity archives. Scan filenames, file contents, image text and binary metadata for private information, internal labels and unrelated branding. Review each match. Reconcile the totals with the catalog, license ledger and Unity records.
+`--stage` builds the individual and category ZIPs, computes SHA-256 hashes, and writes the ledger. `--upload` copies the staging tree to the bucket with rclone (`--ignore-existing`; nothing is deleted). It uses the rclone remote named by `R2_RCLONE_REMOTE` (default `r2-cc0:cc0-props-assets`) and the binary named by `RCLONE_BIN`. Upload credentials must be scoped to the single bucket without delete permission: create a bucket-scoped object read/write R2 API token in the dashboard, mint temporary credentials limited to put/get/head/list actions, configure them as the rclone remote, and delete the parent token after the upload. Never commit credentials.
 
-Push an annotated version tag first. The release workflow packages the committed models. Download and inspect all individual and category ZIPs from that release before updating `main` to the same commit. Once Pages serves that version, verify the live catalog, filters, category links, individual pages, viewer and all download links.
+Verify representative URLs return 200 with `cf-cache-status: HIT`, CORS headers, Range support, and matching SHA-256, and check every catalog URL for reachability before pushing. Pushing `main` deploys GitHub Pages, which serves only HTML, catalog data, OGP cards, and text indexes; downloads and previews come from the CDN. After the deploy, verify the live catalog, filters, category links, individual pages, viewer, and all download links.

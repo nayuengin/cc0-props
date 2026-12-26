@@ -24,3 +24,11 @@ dist-zips/
 .DS_Store
 Thumbs.db
 reviews/*/evidence_raw/
+
+# Distribution binaries live on R2 (see pipeline/r2_publish.py); local masters stay untracked
+.tmp/
+assets/props/**/*.glb
+assets/props/**/*.fbx
+assets/props/**/*.unitypackage
+assets/props/**/textures/*.png
+assets/props/**/previews/*.webp

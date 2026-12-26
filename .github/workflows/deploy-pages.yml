@@ -44,10 +44,9 @@ jobs:
           sudo apt-get install -y --no-install-recommends fonts-noto-cjk fonts-dejavu-core
           python3 -m pip install --upgrade pip Pillow
 
-      - name: Compile catalog, stage downloadable bundles, and generate OGP & SEO assets
+      - name: Stage catalog data (downloads served from R2) and generate OGP & SEO assets
         run: |
-          python3 pipeline/update_ledger_and_catalog.py
-          python3 pipeline/stage_site_assets.py --use-release-config
+          python3 pipeline/stage_site_assets.py --use-r2-config
           python3 pipeline/generate_seo_and_ogp.py --prebuild
           python3 pipeline/check_leaks.py
 

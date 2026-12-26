@@ -5,7 +5,8 @@
 A curated, Unity-ready 3D props library of **171 models across 21 categories**, authored procedurally in Blender 4.5 with Cycles-baked PBR textures, real-world metric scale, bottom-center origins, LOD1s for higher-poly meshes, and simplified colliders. Convex colliders span cavities. For objects that need to fit inside a vessel, replace the proxy with compound colliders.
 
 - **Live Interactive Catalog**: https://nayuengin.github.io/cc0-props/
-- **Release Bulk Packs (ZIP)**: https://github.com/nayuengin/cc0-props/releases/tag/v1.5.0
+- **Downloads (GLB / FBX / UnityPackage / ZIP / previews)**: served from the distribution CDN `https://cc0-assets.nayuengin.dev/` at immutable per-model paths (`props/<id>/<hash>/<file>`); the machine-readable index is [`data/catalog.json`](https://nayuengin.github.io/cc0-props/data/catalog.json) with a SHA-256 for every file
+- **Archived Release v1.5.0 (frozen)**: https://github.com/nayuengin/cc0-props/releases/tag/v1.5.0
 - **LLM / AI Retrieval Index (`llms.txt` / `llms-full.txt`)**: https://nayuengin.github.io/cc0-props/llms.txt / https://nayuengin.github.io/cc0-props/llms-full.txt
 - **XML Sitemap**: https://nayuengin.github.io/cc0-props/sitemap.xml
 - **Unity 2022.3 Import Record**: [`docs/unity-verification.md`](./docs/unity-verification.md) (**171 / 171**)
@@ -56,7 +57,7 @@ When importing FBX files manually, import the authored normals and calculate tan
 
 ## Repository Structure
 
-- `assets/props/<id>/` — Published CC0 prop deliverables (`.fbx`, `_lod1.fbx`, `_collider.fbx`, `.glb`, `.unitypackage`, PBR textures, WebP previews, `meta.json`, `metrics.json`)
+- `assets/props/<id>/` — Per-model records (`meta.json`, `metrics.json`, license/readme texts). Distribution binaries (`.fbx`, `.glb`, `.unitypackage`, PBR textures, WebP previews) are published to the CDN and are not stored in Git; `pipeline/r2_assets.json` is the ledger of published URLs and SHA-256 hashes
 - `scripts/props/<category>/<id>.py` — Reproducible Blender 4.5 procedural generator scripts
 - `reviews/<id>/` — Independent adversarial 3D review records (`review.json`, `review.md`, `contact_sheet.webp`)
 - `ledger/cc0-provenance.json` — Complete CC0 provenance & license verification ledger

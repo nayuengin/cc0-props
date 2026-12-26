@@ -2,6 +2,7 @@ export interface PropFileInfo {
   file: string;
   bytes: number;
   url?: string;
+  sha256?: string;
 }
 
 export interface PropItem {
@@ -26,8 +27,10 @@ export interface PropItem {
   formats: string[];
   files: Record<string, PropFileInfo>;
   previews: string[];
+  preview_urls?: Record<string, string>;
   bundle_zip_bytes?: number;
   bundle_zip_url?: string;
+  bundle_zip_sha256?: string;
   provenance: {
     origin: string;
     license: string;
@@ -44,6 +47,7 @@ export interface CategoryInfo {
   count: number;
   pack_zip_file?: string | null;
   pack_zip_bytes?: number;
+  pack_zip_sha256?: string;
 }
 
 export interface CatalogData {

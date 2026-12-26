@@ -92,11 +92,34 @@ def main() -> int:
     ap.add_argument("--zips-only", action="store_true", help="Only build release ZIP assets into --release-zips-dir (skip site/public staging)")
     ap.add_argument("--offload-direct-binaries", action="store_true", help="Point direct .fbx/.unitypackage links to raw GitHub when Pages approaches 1 GB")
     ap.add_argument("--offload-glb", action="store_true", help="Point .glb viewer/download links to CORS-enabled raw.githubusercontent.com for 100+ prop libraries")
+    ap.add_argument("--use-r2-config", action="store_true", help="R2 distribution mode: stage only data/ and point every download/preview URL at the R2 ledger (pipeline/r2_assets.json). No binaries are staged into site/public.")
     args = ap.parse_args()
 
     if not CATALOG_JSON.is_file():
         print("catalog.json not found; run update_ledger_and_catalog.py first.")
         return 1
+
+    if args.use_r2_config:
+        import r2_publish
+        rc = r2_publish.apply_catalog()
+        if rc != 0:
+            return rc
+        for sub in ("assets", "downloads", "reviews"):
+            d = PUBLIC_DIR / sub
+            if d.exists():
+                shutil.rmtree(d)
+        data_pub = PUBLIC_DIR / "data"
+        data_pub.mkdir(parents=True, exist_ok=True)
+        ledger = json.loads((REPO_ROOT / "ledger" / "cc0-provenance.json").read_text(encoding="utf-8"))
+        for entry in ledger["entries"]:
+            for field in ("trademark_ip_check", "adversarial_review_verdict", "adversarial_review_rounds"):
+                entry.pop(field, None)
+        (data_pub / "cc0-provenance.json").write_text(json.dumps(ledger, indent=2, ensure_ascii=False), encoding="utf-8")
+        shutil.copy2(REPO_ROOT / "docs" / "unity-verification.json", data_pub / "unity-verification.json")
+        shutil.copy2(CATALOG_JSON, data_pub / "catalog.json")
+        staged_bytes = sum(f.stat().st_size for f in PUBLIC_DIR.rglob("*") if f.is_file())
+        print(f"Staged R2 mode | site/public={staged_bytes / 1e6:.1f} MB | downloads served from R2 ledger")
+        return 0
 
     release_tag = args.release_tag.strip()
     offload_direct = args.offload_direct_binaries
