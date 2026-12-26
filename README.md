@@ -2,18 +2,18 @@
 
 **CC0 1.0 Public Domain** — Free forever. Commercial use OK. No attribution required.
 
-A curated, Unity-ready 3D props library of **166 models across 20 categories**, authored procedurally in Blender 4.5 with Cycles-baked PBR textures, real-world metric scale, bottom-center origins, LOD1s for higher-poly meshes, and simplified colliders. Convex colliders span cavities. For objects that need to fit inside a vessel, replace the proxy with compound colliders.
+A curated, Unity-ready 3D props library of **171 models across 21 categories**, authored procedurally in Blender 4.5 with Cycles-baked PBR textures, real-world metric scale, bottom-center origins, LOD1s for higher-poly meshes, and simplified colliders. Convex colliders span cavities. For objects that need to fit inside a vessel, replace the proxy with compound colliders.
 
 - **Live Interactive Catalog**: https://nayuengin.github.io/cc0-props/
-- **Release Bulk Packs (ZIP)**: https://github.com/nayuengin/cc0-props/releases/tag/v1.4.0
+- **Release Bulk Packs (ZIP)**: https://github.com/nayuengin/cc0-props/releases/tag/v1.5.0
 - **LLM / AI Retrieval Index (`llms.txt` / `llms-full.txt`)**: https://nayuengin.github.io/cc0-props/llms.txt / https://nayuengin.github.io/cc0-props/llms-full.txt
 - **XML Sitemap**: https://nayuengin.github.io/cc0-props/sitemap.xml
-- **Unity 2022.3 Import Record**: [`docs/unity-verification.md`](./docs/unity-verification.md) (**166 / 166**)
+- **Unity 2022.3 Import Record**: [`docs/unity-verification.md`](./docs/unity-verification.md) (**171 / 171**)
 - **CC0 Provenance Ledger**: [`ledger/cc0-provenance.json`](./ledger/cc0-provenance.json)
 - **License**: [CC0 1.0 Universal (Public Domain Dedication)](./LICENSE)
 - **Curator**: nayuengin
 
-## Included Categories (`v1.4.0` — 166 Props)
+## Included Categories (`v1.5.0` — 171 Props)
 
 | Category | 日本語 | Props | Release Pack |
 |---|---|---:|---|
@@ -37,6 +37,7 @@ A curated, Unity-ready 3D props library of **166 models across 20 categories**, 
 | Outdoors | アウトドア | 6 | `cc0-props-outdoors.zip` |
 | Sports & Music | スポーツ・楽器 | 7 | `cc0-props-leisure.zip` |
 | Laboratory | 実験器具 | 4 | `cc0-props-laboratory.zip` |
+| Poop | うんこ | 5 | `cc0-props-unko.zip` |
 
 ## Technical Specification
 

@@ -1,0 +1,61 @@
+{
+  "id": "unko-splat",
+  "name_ja": "ぺたんこうんこ",
+  "name_en": "Dizzy Splat Poop",
+  "category": "unko",
+  "budget_tier": "small",
+  "tags": [
+    "うんこ",
+    "うんち",
+    "ウンコ",
+    "ウンチ",
+    "poop",
+    "poo",
+    "unko",
+    "おもちゃ",
+    "toy",
+    "ぺたんこ",
+    "平たい",
+    "ぐるぐる",
+    "目回し",
+    "六つ葉",
+    "flat",
+    "splat",
+    "dizzy",
+    "spiral"
+  ],
+  "description_ja": "ぺたんと広がって目を回したうんこです。六つのふくらみに囲まれて、てっぺんに小さな巻きが残っています。",
+  "description_en": "A flattened swirl with six soft lobes, dizzy spiral eyes and a tiny curl on top.",
+  "license": "CC0-1.0",
+  "triangles": 1920,
+  "lod1_triangles": 960,
+  "collider_triangles": 72,
+  "dimensions_m": [
+    0.15979,
+    0.12616,
+    0.066
+  ],
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "has_glass": false,
+  "has_emission": false,
+  "formats": [
+    "fbx",
+    "glb",
+    "collider",
+    "lod1",
+    "unitypackage"
+  ],
+  "pbr_maps": [
+    "albedo",
+    "ao",
+    "metallic",
+    "metallic_smoothness",
+    "normal",
+    "roughness"
+  ],
+  "script_path": "scripts/props/unko/unko-splat.py",
+  "hard_gate_pass": true,
+  "unity_verified": true,
+  "unity_version": "2022.3.22f1"
+}

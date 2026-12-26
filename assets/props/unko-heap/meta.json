@@ -1,0 +1,60 @@
+{
+  "id": "unko-heap",
+  "name_ja": "ウインク山盛りうんこ",
+  "name_en": "Winking Heap Poop",
+  "category": "unko",
+  "budget_tier": "small",
+  "tags": [
+    "うんこ",
+    "うんち",
+    "ウンコ",
+    "ウンチ",
+    "poop",
+    "poo",
+    "unko",
+    "おもちゃ",
+    "toy",
+    "山盛り",
+    "大盛り",
+    "もこもこ",
+    "ウインク",
+    "wink",
+    "heap",
+    "pile",
+    "mound"
+  ],
+  "description_ja": "ぽこぽことしたふくらみを山盛りにした、高さ約14cmのうんこです。正面を向けると片目をつむって笑いかけます。",
+  "description_en": "A winking heap about 14 cm tall. Plump scallops alternate around the two lower tiers beneath a swept peak.",
+  "license": "CC0-1.0",
+  "triangles": 1920,
+  "lod1_triangles": 1344,
+  "collider_triangles": 78,
+  "dimensions_m": [
+    0.15677,
+    0.11606,
+    0.136
+  ],
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "has_glass": false,
+  "has_emission": false,
+  "formats": [
+    "fbx",
+    "glb",
+    "collider",
+    "lod1",
+    "unitypackage"
+  ],
+  "pbr_maps": [
+    "albedo",
+    "ao",
+    "metallic",
+    "metallic_smoothness",
+    "normal",
+    "roughness"
+  ],
+  "script_path": "scripts/props/unko/unko-heap.py",
+  "hard_gate_pass": true,
+  "unity_verified": true,
+  "unity_version": "2022.3.22f1"
+}

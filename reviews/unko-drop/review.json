@@ -1,0 +1,127 @@
+{
+  "prop_id": "unko-drop",
+  "round": 1,
+  "reviewed_at": "2026-12-26T11:27:29.931164+00:00",
+  "verdict": "PASS",
+  "severity_counts": {
+    "S0": 0,
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+  },
+  "findings": [],
+  "blind_identification": "A round brown droplet toy with a curved point and surprised face, blush and an open mouth. Resembles a chestnut or a chocolate drop.",
+  "summary": "The anonymous view reads as a surprised brown drop. The round silhouette is less specific than a coiled pile and could also suggest a chestnut, but its swept tip, O mouth and rounded body all read clearly at preview size. The clay profile and underside show a single freestanding toy.",
+  "structural_review": {
+    "fastening": "The rounded body narrows from 110 mm at its widest point to a 16 mm span at 97.5 mm above the base. The small inclined peak closes on a single point with no inserted spike.",
+    "load_path": "The peak loads the continuous shoulder and broad body above a flat 54 by 48.6 mm oval. The profile section stays solid through the bend.",
+    "stability": "Assuming uniform density, the center of volume is 42.71 mm high. Its projection lies 24.22 mm inside the actual contact boundary at full detail and 24.10 mm inside at LOD1.",
+    "material_grain_direction": "Two dark ovals carry small printed white dots. Both cheek ellipses and the complete dark ring around the pink mouth stay on the front. The rear and underside have a fine, uniform molded finish. The six 1024 square texture maps agree with the GLB color, normal and packed channels. Metalness is zero and smoothness alpha equals inverse roughness."
+  },
+  "parts_checked": [
+    {
+      "id": "P001",
+      "name": "Round body",
+      "status": "PASS"
+    },
+    {
+      "id": "P002",
+      "name": "Swept tip",
+      "status": "PASS"
+    },
+    {
+      "id": "P003",
+      "name": "Pair of printed eyes",
+      "status": "PASS"
+    },
+    {
+      "id": "P004",
+      "name": "O mouth and cheeks",
+      "status": "PASS"
+    },
+    {
+      "id": "P005",
+      "name": "Flat sole",
+      "status": "PASS"
+    },
+    {
+      "id": "P006",
+      "name": "Reduced mesh",
+      "status": "PASS"
+    },
+    {
+      "id": "P007",
+      "name": "Convex collision mesh",
+      "status": "PASS"
+    }
+  ],
+  "joints_checked": [
+    {
+      "id": "J001",
+      "pair": "Shoulder / peak",
+      "intent": "Carry the sloping tip",
+      "status": "PASS",
+      "note": "The final ring spans 3.2 by 2.88 mm at 107.7 mm high. Its fan closes at 108 mm, without a cut or a seam at the bend."
+    },
+    {
+      "id": "J002",
+      "pair": "Face / body",
+      "intent": "Keep the graphic flush with the curved surface",
+      "status": "PASS",
+      "note": "The face is confined to the front of the albedo map. The clay view shows uninterrupted volume beneath the print, and the reduced mesh carries the same expression."
+    },
+    {
+      "id": "J003",
+      "pair": "Sole / floor",
+      "intent": "Provide continuous bearing at zero height",
+      "status": "PASS",
+      "note": "The union of all coplanar ground triangles is a single polygon with no holes. Areas are 2052.73 and 2037.73 square mm at full and reduced detail."
+    },
+    {
+      "id": "J004",
+      "pair": "Collision mesh / floor",
+      "intent": "Keep collision support at the visible base",
+      "status": "PASS",
+      "note": "The closed 78-triangle convex proxy reaches the same floor and summit. Contact covers 1855.73 square mm with its center of volume projected 22.48 mm inside the boundary."
+    },
+    {
+      "id": "J005",
+      "pair": "FBX / GLB / LOD1",
+      "intent": "Preserve geometry and surface mapping",
+      "status": "PASS",
+      "note": "The full exports share all positions and have 1840 triangles each. LOD1 has 1104. Both levels span 110 by 99 by 108 mm. Both UV sets on all three meshes have zero collapsed triangles and zero positive-area intersections. Face and corner normal dot products exceed 0.940."
+    }
+  ],
+  "evidence_inspected": [
+    "01_hero_blind.png",
+    "02_multiview_sheet.png",
+    "03_clay_wire_sheet.png",
+    "04_closeup_joints.png",
+    "05_cross_section.png",
+    "06_export_reimport_compare.png",
+    "reimport_metrics.json",
+    "metrics.json",
+    "unko-drop.fbx",
+    "unko-drop.glb",
+    "unko-drop_collider.fbx",
+    "unko-drop_lod1.fbx",
+    "textures/albedo.png",
+    "textures/ao.png",
+    "textures/metallic.png",
+    "textures/metallic_smoothness.png",
+    "textures/normal.png",
+    "textures/roughness.png",
+    "previews/back.webp",
+    "previews/closeup.webp",
+    "previews/front.webp",
+    "previews/hero.webp",
+    "previews/side.webp",
+    "previews/top.webp"
+  ],
+  "artifact_sha256": {
+    "unko-drop.fbx": "c0b8d519fb96f466040a21191b726066e8b741b44a493d7bba73bbd241165cce",
+    "unko-drop.glb": "765e4b06e15165a415bb5a6025a9058e74f3877e1e07ea22a6bbd62d393b570d",
+    "unko-drop_collider.fbx": "c225c0ba76e6af89c855b4f12001862c7600b96b09969321417af0592ddbde7f",
+    "unko-drop_lod1.fbx": "2302c3d4275767c7e3d679aa4333241c55adf5728491b3d50fa448582a0b5cbd"
+  }
+}

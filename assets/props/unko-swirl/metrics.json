@@ -1,0 +1,215 @@
+{
+  "prop_id": "unko-swirl",
+  "budget_tier": "small",
+  "budget_range_tris": [
+    150,
+    2000
+  ],
+  "triangles": 1872,
+  "polygons": 972,
+  "vertices": 938,
+  "invalid_vertices": 0,
+  "degenerate_faces": 0,
+  "zero_length_edges": 0,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "loose_vertices": 0,
+  "missing_material_faces": 0,
+  "uv_layers_min": 2,
+  "bbox_min_m": [
+    -0.07,
+    -0.05145,
+    0.0
+  ],
+  "bbox_max_m": [
+    0.07,
+    0.05145,
+    0.119
+  ],
+  "dimensions_m": [
+    0.14,
+    0.1029,
+    0.119
+  ],
+  "center_of_mass_m": [
+    0.00076,
+    0.0,
+    0.04084
+  ],
+  "stability_margin_m": 0.04029,
+  "wall_mounted": false,
+  "grounded_ok": true,
+  "centered_ok": true,
+  "stable_ok": true,
+  "within_budget": true,
+  "hard_gate_pass": true,
+  "hard_gate_errors": [],
+  "parts": [
+    {
+      "name": "Swirl",
+      "triangles": 1872,
+      "vertices": 938,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_unko-swirl"
+      ],
+      "bbox_min_m": [
+        -0.07,
+        -0.0514,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.07,
+        0.0514,
+        0.119
+      ]
+    }
+  ],
+  "built_at_utc": "2026-12-26T11:19:33.541832+00:00",
+  "blender_version": "4.5.13 LTS",
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "lod1_triangles": 1040,
+  "collider_triangles": 78,
+  "collider_mode": "grounded_convex",
+  "has_glass": false,
+  "has_emission": false,
+  "files": {
+    "fbx": {
+      "name": "unko-swirl.fbx",
+      "bytes": 143420,
+      "sha256": "c400d048bbd9919d31200166344cc4d4fb8ea58f3cfaed1ac31d7bd2896e59b2"
+    },
+    "glb": {
+      "name": "unko-swirl.glb",
+      "bytes": 2441976,
+      "sha256": "faf4b594fffe48d13b6b423fab807d5fa29061ede820bca1e8f0b5587a39d58d"
+    },
+    "collider": {
+      "name": "unko-swirl_collider.fbx",
+      "bytes": 13740,
+      "sha256": "de9540aa05a9ed6cc7932fbdfa59309e1456e63d12d65939e4c6d5ec09519f15"
+    },
+    "lod1": {
+      "name": "unko-swirl_lod1.fbx",
+      "bytes": 90012,
+      "sha256": "6ef3cae1037662b8e64259bc6cfdca608d92da821fb75309737a26c8f4c4fe70"
+    }
+  },
+  "textures": {
+    "albedo": {
+      "name": "albedo.png",
+      "bytes": 632027
+    },
+    "roughness": {
+      "name": "roughness.png",
+      "bytes": 398866
+    },
+    "metallic": {
+      "name": "metallic.png",
+      "bytes": 1097
+    },
+    "normal": {
+      "name": "normal.png",
+      "bytes": 808811
+    },
+    "ao": {
+      "name": "ao.png",
+      "bytes": 151561
+    },
+    "metallic_smoothness": {
+      "name": "metallic_smoothness.png",
+      "bytes": 563786
+    }
+  },
+  "reimport": {
+    "fbx": {
+      "ok": true,
+      "file": "unko-swirl.fbx",
+      "file_bytes": 143420,
+      "mesh_objects": 1,
+      "vertices": 938,
+      "triangles": 1872,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_unko-swirl"
+      ],
+      "bbox_min_m": [
+        -0.07,
+        -0.05145,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.07,
+        0.05145,
+        0.119
+      ],
+      "dimensions_m": [
+        0.14,
+        0.1029,
+        0.119
+      ]
+    },
+    "lod1": {
+      "ok": true,
+      "file": "unko-swirl_lod1.fbx",
+      "file_bytes": 90012,
+      "mesh_objects": 1,
+      "vertices": 522,
+      "triangles": 1040,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_unko-swirl"
+      ],
+      "bbox_min_m": [
+        -0.07,
+        -0.05145,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.07,
+        0.05145,
+        0.119
+      ],
+      "dimensions_m": [
+        0.14,
+        0.1029,
+        0.119
+      ]
+    },
+    "glb": {
+      "ok": true,
+      "file": "unko-swirl.glb",
+      "file_bytes": 2441976,
+      "mesh_objects": 1,
+      "vertices": 1035,
+      "triangles": 1872,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_unko-swirl"
+      ],
+      "bbox_min_m": [
+        -0.07,
+        -0.05145,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.07,
+        0.05145,
+        0.119
+      ],
+      "dimensions_m": [
+        0.14,
+        0.1029,
+        0.119
+      ]
+    }
+  }
+}

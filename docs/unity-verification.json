@@ -1,8 +1,8 @@
 {
   "unityVersion": "2022.3.22f1",
-  "verifiedAtUtc": "2026-12-26T07:59:58.7102370Z",
-  "totalProps": 166,
-  "passedProps": 166,
+  "verifiedAtUtc": "2026-12-26T11:33:13.9552923Z",
+  "totalProps": 171,
+  "passedProps": 171,
   "results": [
     {
       "propId": "acoustic-desk-divider",
@@ -5987,6 +5987,226 @@
       "materialsBound": true,
       "unityPackageExported": true,
       "unityPackageBytes": 1825190
+    },
+    {
+      "propId": "unko-drop",
+      "category": "unko",
+      "ok": true,
+      "error": "",
+      "vertexCount": 1024,
+      "triangleCount": 1840,
+      "subMeshCount": 1,
+      "hasUV0": true,
+      "hasUV2": true,
+      "hasValidNormals": true,
+      "boundsMin": [
+        -0.054999999701976776,
+        0.0,
+        -0.0494999997317791
+      ],
+      "boundsMax": [
+        0.054999999701976776,
+        0.1080000028014183,
+        0.0494999997317791
+      ],
+      "dimensionsM": [
+        0.10999999940395355,
+        0.1080000028014183,
+        0.0989999994635582
+      ],
+      "groundedOk": true,
+      "hasLod1": true,
+      "hasCollider": true,
+      "colliderCount": 1,
+      "colliderMin": [
+        -0.052000001072883606,
+        0.0,
+        -0.046799998730421066
+      ],
+      "colliderMax": [
+        0.052000001072883606,
+        0.1080000102519989,
+        0.04680000618100166
+      ],
+      "materialsBound": true,
+      "unityPackageExported": true,
+      "unityPackageBytes": 2206650
+    },
+    {
+      "propId": "unko-heap",
+      "category": "unko",
+      "ok": true,
+      "error": "",
+      "vertexCount": 1065,
+      "triangleCount": 1920,
+      "subMeshCount": 1,
+      "hasUV0": true,
+      "hasUV2": true,
+      "hasValidNormals": true,
+      "boundsMin": [
+        -0.07839000225067139,
+        0.0,
+        -0.05803000181913376
+      ],
+      "boundsMax": [
+        0.07839000225067139,
+        0.13600000739097595,
+        0.05803000181913376
+      ],
+      "dimensionsM": [
+        0.1567700058221817,
+        0.13600000739097595,
+        0.11606000363826752
+      ],
+      "groundedOk": true,
+      "hasLod1": true,
+      "hasCollider": true,
+      "colliderCount": 1,
+      "colliderMin": [
+        -0.07542379200458527,
+        0.0,
+        -0.055124253034591675
+      ],
+      "colliderMax": [
+        0.07542379200458527,
+        0.13600000739097595,
+        0.0557512491941452
+      ],
+      "materialsBound": true,
+      "unityPackageExported": true,
+      "unityPackageBytes": 2335271
+    },
+    {
+      "propId": "unko-log",
+      "category": "unko",
+      "ok": true,
+      "error": "",
+      "vertexCount": 1079,
+      "triangleCount": 1936,
+      "subMeshCount": 1,
+      "hasUV0": true,
+      "hasUV2": true,
+      "hasValidNormals": true,
+      "boundsMin": [
+        -0.09000000357627869,
+        0.0,
+        -0.03400000184774399
+      ],
+      "boundsMax": [
+        0.09000000357627869,
+        0.07519999891519547,
+        0.03400000184774399
+      ],
+      "dimensionsM": [
+        0.18000000715255737,
+        0.07519999891519547,
+        0.06800000369548798
+      ],
+      "groundedOk": true,
+      "hasLod1": true,
+      "hasCollider": true,
+      "colliderCount": 1,
+      "colliderMin": [
+        -0.0860000029206276,
+        0.0,
+        -0.03151935711503029
+      ],
+      "colliderMax": [
+        0.0860000029206276,
+        0.07519999891519547,
+        0.03151935711503029
+      ],
+      "materialsBound": true,
+      "unityPackageExported": true,
+      "unityPackageBytes": 2265272
+    },
+    {
+      "propId": "unko-splat",
+      "category": "unko",
+      "ok": true,
+      "error": "",
+      "vertexCount": 1077,
+      "triangleCount": 1920,
+      "subMeshCount": 1,
+      "hasUV0": true,
+      "hasUV2": true,
+      "hasValidNormals": true,
+      "boundsMin": [
+        -0.07988999783992767,
+        0.0,
+        -0.06307999789714813
+      ],
+      "boundsMax": [
+        0.07988999783992767,
+        0.06599999964237213,
+        0.06307999789714813
+      ],
+      "dimensionsM": [
+        0.15978999435901642,
+        0.06599999964237213,
+        0.12615999579429626
+      ],
+      "groundedOk": true,
+      "hasLod1": true,
+      "hasCollider": true,
+      "colliderCount": 1,
+      "colliderMin": [
+        -0.07519739866256714,
+        0.0,
+        -0.05928000062704086
+      ],
+      "colliderMax": [
+        0.07519739866256714,
+        0.06599999964237213,
+        0.05928000062704086
+      ],
+      "materialsBound": true,
+      "unityPackageExported": true,
+      "unityPackageBytes": 2291764
+    },
+    {
+      "propId": "unko-swirl",
+      "category": "unko",
+      "ok": true,
+      "error": "",
+      "vertexCount": 1035,
+      "triangleCount": 1872,
+      "subMeshCount": 1,
+      "hasUV0": true,
+      "hasUV2": true,
+      "hasValidNormals": true,
+      "boundsMin": [
+        -0.07000000029802322,
+        0.0,
+        -0.05144999921321869
+      ],
+      "boundsMax": [
+        0.07000000029802322,
+        0.11900000274181366,
+        0.05144999921321869
+      ],
+      "dimensionsM": [
+        0.14000000059604645,
+        0.11900000274181366,
+        0.10289999842643738
+      ],
+      "groundedOk": true,
+      "hasLod1": true,
+      "hasCollider": true,
+      "colliderCount": 1,
+      "colliderMin": [
+        -0.06800000369548798,
+        0.0,
+        -0.04997999966144562
+      ],
+      "colliderMax": [
+        0.06800000369548798,
+        0.11900000274181366,
+        0.04997999966144562
+      ],
+      "materialsBound": true,
+      "unityPackageExported": true,
+      "unityPackageBytes": 2315590
     },
     {
       "propId": "vial-rack",

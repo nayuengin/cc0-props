@@ -1,0 +1,156 @@
+{
+  "prop_id": "unko-log",
+  "round": 1,
+  "reviewed_at": "2026-12-26T11:24:58.553626+00:00",
+  "verdict": "PASS",
+  "severity_counts": {
+    "S0": 0,
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+  },
+  "findings": [],
+  "blind_identification": "A sleeping brown poop log with closed eyes. In isolation it could also suggest a sausage or a bean. The short upturned end and the companion swirl helped identify it.",
+  "summary": "The long body rests on a flattened sole. Its single raised end is visible in profile and from behind. The three arcs of the sleeping face and both cheeks remain separate at reduced detail. The cut views show continuous material beneath the raised end.",
+  "structural_review": {
+    "fastening": "Both FBX levels and the GLB form one closed, outward-facing shell after matching identical positions. Each edge has two opposing uses. The face is printed onto the body and needs no separate fastener.",
+    "load_path": "The short crest blends into the right shoulder. At a height of 64.23 mm the section spans 31.52 by 17.14 mm. At 40.23 mm the body spans 178.08 by 63.35 mm.",
+    "stability": "The uniform-density center lies 28.31 mm above the floor and 2.72 mm to the right of center. Its projection falls 19.00 mm inside the contact edge at full detail and 18.99 mm inside at reduced detail.",
+    "material_grain_direction": "The smooth brown surface has a subtle, nondirectional grain. Broad highlights follow the upper curve in the side and oblique views. The face has no raised lines or openings. All six maps are 1024 pixels square. The embedded normal, albedo and packed occlusion, roughness and metalness channels match the source pixels. Smoothness alpha is inverse roughness. Metalness is zero."
+  },
+  "parts_checked": [
+    {
+      "id": "P001",
+      "name": "Rounded left end",
+      "status": "PASS"
+    },
+    {
+      "id": "P002",
+      "name": "Long central body",
+      "status": "PASS"
+    },
+    {
+      "id": "P003",
+      "name": "Raised right end",
+      "status": "PASS"
+    },
+    {
+      "id": "P004",
+      "name": "Left eyelid",
+      "status": "PASS"
+    },
+    {
+      "id": "P005",
+      "name": "Right eyelid",
+      "status": "PASS"
+    },
+    {
+      "id": "P006",
+      "name": "Curved smile",
+      "status": "PASS"
+    },
+    {
+      "id": "P007",
+      "name": "Left cheek",
+      "status": "PASS"
+    },
+    {
+      "id": "P008",
+      "name": "Right cheek",
+      "status": "PASS"
+    },
+    {
+      "id": "P009",
+      "name": "Flat sole",
+      "status": "PASS"
+    },
+    {
+      "id": "P010",
+      "name": "Reduced body",
+      "status": "PASS"
+    },
+    {
+      "id": "P011",
+      "name": "Convex proxy",
+      "status": "PASS"
+    }
+  ],
+  "joints_checked": [
+    {
+      "id": "J001",
+      "pair": "Left end / main body",
+      "intent": "Round off the horizontal end",
+      "status": "PASS",
+      "note": "Both the front and rear contours turn down to the sole. The end view shows one rounded cross section without a cap seam."
+    },
+    {
+      "id": "J002",
+      "pair": "Right shoulder / raised end",
+      "intent": "Keep the crest supported",
+      "status": "PASS",
+      "note": "The crest spans 10.64 by 10.34 mm at a height of 72.23 mm. Its high point sits 64 mm to the right of center at height 75.2 mm in both meshes."
+    },
+    {
+      "id": "J003",
+      "pair": "Face / long side",
+      "intent": "Retain the sleeping expression",
+      "status": "PASS",
+      "note": "All five high-contrast regions map to the front. The eyelid centers are about 44 mm apart. The largest shift in sampled print positions in LOD1 is below 0.356 mm. No print crosses to the opposite side."
+    },
+    {
+      "id": "J004",
+      "pair": "Sole / floor",
+      "intent": "Rest along the long axis",
+      "status": "PASS",
+      "note": "At height zero the union of all coplanar triangles gives one patch without holes, 3930.94 square mm at full detail and 3899.43 square mm on LOD1."
+    },
+    {
+      "id": "J005",
+      "pair": "Proxy / body",
+      "intent": "Keep a stable simplified volume",
+      "status": "PASS",
+      "note": "The 78-triangle convex proxy reaches the same 75.2 mm height and rests on 3565.10 square mm. Its center projects 18.67 mm inside the bearing edge."
+    },
+    {
+      "id": "J006",
+      "pair": "FBX / GLB / LOD1",
+      "intent": "Retain dimensions, normals and UV coverage",
+      "status": "PASS",
+      "note": "The exports measure 180 by 68 by 75.2 mm. Full detail has 1936 triangles and LOD1 has 1056. The lowest silhouette overlap across the three principal projections is 99.15 percent for LOD1. Both UV sets have zero collapsed triangles and zero positive-area intersections. No surface crossings were detected. All corner normals face out, with a minimum face dot product above 0.38."
+    }
+  ],
+  "evidence_inspected": [
+    "01_hero_blind.png",
+    "02_multiview_sheet.png",
+    "03_clay_wire_sheet.png",
+    "04_closeup_joints.png",
+    "05_cross_section.png",
+    "06_export_reimport_compare.png",
+    "reimport_metrics.json",
+    "metrics.json",
+    "meta.json",
+    "contact_sheet.webp",
+    "unko-log.fbx",
+    "unko-log.glb",
+    "unko-log_collider.fbx",
+    "unko-log_lod1.fbx",
+    "textures/albedo.png",
+    "textures/ao.png",
+    "textures/metallic.png",
+    "textures/metallic_smoothness.png",
+    "textures/normal.png",
+    "textures/roughness.png",
+    "previews/back.webp",
+    "previews/closeup.webp",
+    "previews/front.webp",
+    "previews/hero.webp",
+    "previews/side.webp",
+    "previews/top.webp"
+  ],
+  "artifact_sha256": {
+    "unko-log.fbx": "4e05ff726d25da0f55c3e4b40fa693c609a2e2df804662c1b102a3a3062d1464",
+    "unko-log.glb": "f105332cf352a272d06818b56eb9e65b0758bd7b9d2daeba478d74413146b553",
+    "unko-log_collider.fbx": "bd0a0228bc33218e492dccebba07fabf4759989d0fa943a61ef0ac929016acdc",
+    "unko-log_lod1.fbx": "efa4bc02e7ca0b9c1f8a2f4885ecbc1c1a748a74f3450963093f0b231c4992ba"
+  }
+}

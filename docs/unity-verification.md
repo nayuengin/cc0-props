@@ -1,8 +1,8 @@
 # Unity 2022.3 Real Import Verification Record
 
 - **Unity Version**: `2022.3.22f1`
-- **Verified At (UTC)**: `2026-12-26T07:59:58.7102370Z`
-- **Passed / Total**: `166 / 166`
+- **Verified At (UTC)**: `2026-12-26T11:33:13.9552923Z`
+- **Passed / Total**: `171 / 171`
 
 | Prop ID | Category | Tris | Dimensions (m) | Grounded (`min.y ≈ 0`) | UV0/UV2 | Normals | LOD1 | Collider | `.unitypackage` | Status |
 |---|---|---:|---|---|---|---|---|---|---|---|
@@ -156,6 +156,11 @@
 | `toso-sake-set` | new-year | 2,000 | 0.160×0.157×0.105 | PASS | Y/Y | PASS | Y | Y | 1281 KB | **PASS** |
 | `traffic-cone-reflective` | vehicle-props | 1,936 | 0.360×0.700×0.360 | PASS | Y/Y | PASS | Y | Y | 4754 KB | **PASS** |
 | `two-hole-punch` | office | 1,978 | 0.135×0.086×0.076 | PASS | Y/Y | PASS | Y | Y | 1782 KB | **PASS** |
+| `unko-drop` | unko | 1,840 | 0.110×0.108×0.099 | PASS | Y/Y | PASS | Y | Y | 2155 KB | **PASS** |
+| `unko-heap` | unko | 1,920 | 0.157×0.136×0.116 | PASS | Y/Y | PASS | Y | Y | 2281 KB | **PASS** |
+| `unko-log` | unko | 1,936 | 0.180×0.075×0.068 | PASS | Y/Y | PASS | Y | Y | 2212 KB | **PASS** |
+| `unko-splat` | unko | 1,920 | 0.160×0.066×0.126 | PASS | Y/Y | PASS | Y | Y | 2238 KB | **PASS** |
+| `unko-swirl` | unko | 1,872 | 0.140×0.119×0.103 | PASS | Y/Y | PASS | Y | Y | 2261 KB | **PASS** |
 | `vial-rack` | laboratory | 1,884 | 0.111×0.097×0.031 | PASS | Y/Y | PASS | Y | Y | 1520 KB | **PASS** |
 | `vintage-cassette-radio` | electronics | 4,989 | 0.420×0.240×0.128 | PASS | Y/Y | PASS | Y | Y | 1822 KB | **PASS** |
 | `vintage-globe-brass` | books-stationery | 4,990 | 0.221×0.340×0.206 | PASS | Y/Y | PASS | Y | Y | 7428 KB | **PASS** |

@@ -1,0 +1,215 @@
+{
+  "prop_id": "unko-splat",
+  "budget_tier": "small",
+  "budget_range_tris": [
+    150,
+    2000
+  ],
+  "triangles": 1920,
+  "polygons": 1008,
+  "vertices": 962,
+  "invalid_vertices": 0,
+  "degenerate_faces": 0,
+  "zero_length_edges": 0,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "loose_vertices": 0,
+  "missing_material_faces": 0,
+  "uv_layers_min": 2,
+  "bbox_min_m": [
+    -0.07989,
+    -0.06308,
+    0.0
+  ],
+  "bbox_max_m": [
+    0.07989,
+    0.06308,
+    0.066
+  ],
+  "dimensions_m": [
+    0.15979,
+    0.12616,
+    0.066
+  ],
+  "center_of_mass_m": [
+    5e-05,
+    -0.0,
+    0.02186
+  ],
+  "stability_margin_m": 0.04757,
+  "wall_mounted": false,
+  "grounded_ok": true,
+  "centered_ok": true,
+  "stable_ok": true,
+  "within_budget": true,
+  "hard_gate_pass": true,
+  "hard_gate_errors": [],
+  "parts": [
+    {
+      "name": "Splat",
+      "triangles": 1920,
+      "vertices": 962,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_unko-splat"
+      ],
+      "bbox_min_m": [
+        -0.0799,
+        -0.0631,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.0799,
+        0.0631,
+        0.066
+      ]
+    }
+  ],
+  "built_at_utc": "2026-12-26T11:22:05.176840+00:00",
+  "blender_version": "4.5.13 LTS",
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "lod1_triangles": 960,
+  "collider_triangles": 72,
+  "collider_mode": "grounded_convex",
+  "has_glass": false,
+  "has_emission": false,
+  "files": {
+    "fbx": {
+      "name": "unko-splat.fbx",
+      "bytes": 145052,
+      "sha256": "2d91bc4038757401fc17608734fa03d7a179b3f13f3840dffb142427e278d1e7"
+    },
+    "glb": {
+      "name": "unko-splat.glb",
+      "bytes": 2455808,
+      "sha256": "9b9956c1c380fc2dfd4a4b7e6d22bda50161123f6248586f419e2ac6a845e9c8"
+    },
+    "collider": {
+      "name": "unko-splat_collider.fbx",
+      "bytes": 13484,
+      "sha256": "7990c3c70bc398097d788d33d972cca548954290700c2bae2289e4d36cce4154"
+    },
+    "lod1": {
+      "name": "unko-splat_lod1.fbx",
+      "bytes": 81820,
+      "sha256": "171526142ca66bd752921d9850b6319002c4d3d567b13588d0801038e242627a"
+    }
+  },
+  "textures": {
+    "albedo": {
+      "name": "albedo.png",
+      "bytes": 635589
+    },
+    "roughness": {
+      "name": "roughness.png",
+      "bytes": 397900
+    },
+    "metallic": {
+      "name": "metallic.png",
+      "bytes": 1097
+    },
+    "normal": {
+      "name": "normal.png",
+      "bytes": 806382
+    },
+    "ao": {
+      "name": "ao.png",
+      "bytes": 134806
+    },
+    "metallic_smoothness": {
+      "name": "metallic_smoothness.png",
+      "bytes": 562499
+    }
+  },
+  "reimport": {
+    "fbx": {
+      "ok": true,
+      "file": "unko-splat.fbx",
+      "file_bytes": 145052,
+      "mesh_objects": 1,
+      "vertices": 962,
+      "triangles": 1920,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_unko-splat"
+      ],
+      "bbox_min_m": [
+        -0.07989,
+        -0.06308,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.07989,
+        0.06308,
+        0.066
+      ],
+      "dimensions_m": [
+        0.15979,
+        0.12616,
+        0.066
+      ]
+    },
+    "lod1": {
+      "ok": true,
+      "file": "unko-splat_lod1.fbx",
+      "file_bytes": 81820,
+      "mesh_objects": 1,
+      "vertices": 482,
+      "triangles": 960,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_unko-splat"
+      ],
+      "bbox_min_m": [
+        -0.07763,
+        -0.06308,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.07763,
+        0.06308,
+        0.066
+      ],
+      "dimensions_m": [
+        0.15526,
+        0.12616,
+        0.066
+      ]
+    },
+    "glb": {
+      "ok": true,
+      "file": "unko-splat.glb",
+      "file_bytes": 2455808,
+      "mesh_objects": 1,
+      "vertices": 1077,
+      "triangles": 1920,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_unko-splat"
+      ],
+      "bbox_min_m": [
+        -0.07989,
+        -0.06308,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.07989,
+        0.06308,
+        0.066
+      ],
+      "dimensions_m": [
+        0.15979,
+        0.12616,
+        0.066
+      ]
+    }
+  }
+}

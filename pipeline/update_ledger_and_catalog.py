@@ -29,6 +29,7 @@ CATEGORY_META = {
     "outdoors": {"ja": "アウトドア", "en": "Outdoors", "order": 18},
     "leisure": {"ja": "スポーツ・楽器", "en": "Sports & Music", "order": 19},
     "laboratory": {"ja": "実験器具", "en": "Laboratory", "order": 20},
+    "unko": {"ja": "うんこ", "en": "Poop", "order": 21},
 }
 
 

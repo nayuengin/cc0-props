@@ -1,0 +1,61 @@
+{
+  "id": "unko-log",
+  "name_ja": "すやすやうんこ",
+  "name_en": "Sleepy Log Poop",
+  "category": "unko",
+  "budget_tier": "small",
+  "tags": [
+    "うんこ",
+    "うんち",
+    "ウンコ",
+    "ウンチ",
+    "poop",
+    "poo",
+    "unko",
+    "おもちゃ",
+    "toy",
+    "寝顔",
+    "寝そべり",
+    "細長い",
+    "横長",
+    "おやすみ",
+    "log",
+    "sleeping",
+    "sleepy",
+    "long"
+  ],
+  "description_ja": "横にころんと寝そべった、長さ18cmのうんこです。両目を閉じて、片方の端だけをぴょこんと持ち上げています。",
+  "description_en": "This sleepy 18 cm log lies on its side with both eyes closed and one end curled up.",
+  "license": "CC0-1.0",
+  "triangles": 1936,
+  "lod1_triangles": 1056,
+  "collider_triangles": 78,
+  "dimensions_m": [
+    0.18,
+    0.068,
+    0.0752
+  ],
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "has_glass": false,
+  "has_emission": false,
+  "formats": [
+    "fbx",
+    "glb",
+    "collider",
+    "lod1",
+    "unitypackage"
+  ],
+  "pbr_maps": [
+    "albedo",
+    "ao",
+    "metallic",
+    "metallic_smoothness",
+    "normal",
+    "roughness"
+  ],
+  "script_path": "scripts/props/unko/unko-log.py",
+  "hard_gate_pass": true,
+  "unity_verified": true,
+  "unity_version": "2022.3.22f1"
+}

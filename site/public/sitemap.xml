@@ -212,6 +212,16 @@
     </image:image>
   </url>
   <url>
+    <loc>https://nayuengin.github.io/cc0-props/category/unko/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://nayuengin.github.io/cc0-props/og/categories/unko.png</image:loc>
+      <image:title>うんこ（Poop）— CC0 3Dモデル一覧（全5点）</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://nayuengin.github.io/cc0-props/props/acoustic-desk-divider/</loc>
     <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
@@ -1859,6 +1869,61 @@
       <image:loc>https://nayuengin.github.io/cc0-props/assets/props/two-hole-punch/previews/hero.webp</image:loc>
       <image:title>赤い二穴パンチ (Red Two-Hole Punch) — CC0 1.0 3D Model (オフィス)</image:title>
       <image:caption>赤いコの字形のレバーを持ち上げた状態の二穴パンチです。8cm間隔で並ぶ2本の抜き刃の下に、紙を差し込む隙間があります。黒い台座の底は抜きくずの受け皿です。</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nayuengin.github.io/cc0-props/props/unko-drop/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://nayuengin.github.io/cc0-props/assets/props/unko-drop/previews/hero.webp</image:loc>
+      <image:title>びっくりしずくうんこ (Surprised Drop Poop) — CC0 1.0 3D Model (うんこ)</image:title>
+      <image:caption>まんまるな体から先っぽが斜めに伸びた、しずく形のうんこです。小さな口をぽかんと開けています。</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nayuengin.github.io/cc0-props/props/unko-heap/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://nayuengin.github.io/cc0-props/assets/props/unko-heap/previews/hero.webp</image:loc>
+      <image:title>ウインク山盛りうんこ (Winking Heap Poop) — CC0 1.0 3D Model (うんこ)</image:title>
+      <image:caption>ぽこぽことしたふくらみを山盛りにした、高さ約14cmのうんこです。正面を向けると片目をつむって笑いかけます。</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nayuengin.github.io/cc0-props/props/unko-log/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://nayuengin.github.io/cc0-props/assets/props/unko-log/previews/hero.webp</image:loc>
+      <image:title>すやすやうんこ (Sleepy Log Poop) — CC0 1.0 3D Model (うんこ)</image:title>
+      <image:caption>横にころんと寝そべった、長さ18cmのうんこです。両目を閉じて、片方の端だけをぴょこんと持ち上げています。</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nayuengin.github.io/cc0-props/props/unko-splat/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://nayuengin.github.io/cc0-props/assets/props/unko-splat/previews/hero.webp</image:loc>
+      <image:title>ぺたんこうんこ (Dizzy Splat Poop) — CC0 1.0 3D Model (うんこ)</image:title>
+      <image:caption>ぺたんと広がって目を回したうんこです。六つのふくらみに囲まれて、てっぺんに小さな巻きが残っています。</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nayuengin.github.io/cc0-props/props/unko-swirl/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://nayuengin.github.io/cc0-props/assets/props/unko-swirl/previews/hero.webp</image:loc>
+      <image:title>にっこり巻きうんこ (Smiling Swirl Poop) — CC0 1.0 3D Model (うんこ)</image:title>
+      <image:caption>三段にくるんと巻いた、幅14cmのうんこです。ちょこんと曲がった先っぽと、舌をのぞかせた笑顔が目印です。</image:caption>
     </image:image>
   </url>
   <url>

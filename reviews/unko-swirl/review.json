@@ -1,0 +1,163 @@
+{
+  "prop_id": "unko-swirl",
+  "round": 1,
+  "reviewed_at": "2026-12-26T11:24:58.539510+00:00",
+  "verdict": "PASS",
+  "severity_counts": {
+    "S0": 0,
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+  },
+  "findings": [],
+  "blind_identification": "A brown three-tier poop toy with a wide open smile and a curled point.",
+  "summary": "Three stepped curves remain distinct from either side and the back. The open smile, tongue, eyes and cheeks sit on the broad lower tier. The underside and both cut views show a solid body with a flat base. Full and reduced meshes retain the curl and the face.",
+  "structural_review": {
+    "fastening": "Both FBX levels and the GLB form one closed, outward-facing shell after matching identical positions. Each edge has two opposing uses. The face is printed onto the body and needs no separate fastener.",
+    "load_path": "The top flows through two narrower bands into the base. The body spans 109.76 by 80.81 mm at a height of 51.23 mm and 73.31 by 56.75 mm at 80.23 mm.",
+    "stability": "The uniform-density center lies 39.51 mm above the floor. Its projection falls 35.90 mm inside the contact edge at full detail and 35.69 mm inside at reduced detail.",
+    "material_grain_direction": "Fine, nondirectional texture covers the rounded body. The two light dots are part of the eye print. The broad sheen varies across the shoulders in the front, rear and oblique views. All six maps are 1024 pixels square. The embedded normal, albedo and packed occlusion, roughness and metalness channels match the source pixels. Smoothness alpha is inverse roughness. Metalness is zero."
+  },
+  "parts_checked": [
+    {
+      "id": "P001",
+      "name": "Lower tier",
+      "status": "PASS"
+    },
+    {
+      "id": "P002",
+      "name": "Middle turn",
+      "status": "PASS"
+    },
+    {
+      "id": "P003",
+      "name": "Upper turn and curled point",
+      "status": "PASS"
+    },
+    {
+      "id": "P004",
+      "name": "Left eye and dot",
+      "status": "PASS"
+    },
+    {
+      "id": "P005",
+      "name": "Right eye and dot",
+      "status": "PASS"
+    },
+    {
+      "id": "P006",
+      "name": "Left cheek",
+      "status": "PASS"
+    },
+    {
+      "id": "P007",
+      "name": "Right cheek",
+      "status": "PASS"
+    },
+    {
+      "id": "P008",
+      "name": "Mouth and tongue",
+      "status": "PASS"
+    },
+    {
+      "id": "P009",
+      "name": "Oval sole",
+      "status": "PASS"
+    },
+    {
+      "id": "P010",
+      "name": "Reduced body",
+      "status": "PASS"
+    },
+    {
+      "id": "P011",
+      "name": "Convex proxy",
+      "status": "PASS"
+    }
+  ],
+  "joints_checked": [
+    {
+      "id": "J001",
+      "pair": "Lower tier / middle turn",
+      "intent": "Keep the lower step continuous",
+      "status": "PASS",
+      "note": "The sloping groove continues around the back. The center section shows solid material through the step."
+    },
+    {
+      "id": "J002",
+      "pair": "Middle turn / upper turn",
+      "intent": "Support the upper coil",
+      "status": "PASS",
+      "note": "The opposite views show a second shoulder. Neither side has a separate lip or an open rim."
+    },
+    {
+      "id": "J003",
+      "pair": "Upper turn / curl",
+      "intent": "Close the bent point",
+      "status": "PASS",
+      "note": "At a height of 115.23 mm the curl spans 10.66 by 7.83 mm. Both meshes end at a height of 119 mm, 18 mm to the right of center."
+    },
+    {
+      "id": "J004",
+      "pair": "Face / lower tier",
+      "intent": "Keep the print on the front",
+      "status": "PASS",
+      "note": "The sampled high-contrast ink lies between heights 12.42 and 41.88 mm. The largest shift of those samples in LOD1 is 0.591 mm or less. Both cheek patches and the tongue survive reimport."
+    },
+    {
+      "id": "J005",
+      "pair": "Sole / floor",
+      "intent": "Seat the entire flat patch",
+      "status": "PASS",
+      "note": "At height zero the union of all coplanar triangles gives one patch without holes, 5515.97 square mm on the full mesh and 5453.33 square mm on LOD1."
+    },
+    {
+      "id": "J006",
+      "pair": "Proxy / body",
+      "intent": "Match height and support",
+      "status": "PASS",
+      "note": "The closed 78-triangle convex hull reaches 119 mm and rests on 4972.43 square mm. Its center projects 33.46 mm inside the bearing edge."
+    },
+    {
+      "id": "J007",
+      "pair": "FBX / GLB / LOD1",
+      "intent": "Retain dimensions, normals and UV coverage",
+      "status": "PASS",
+      "note": "The exports measure 140 by 102.9 by 119 mm. Full detail has 1872 triangles and LOD1 has 1040. The lowest silhouette overlap across the three principal projections is 98.79 percent for LOD1. Both UV sets have zero collapsed triangles and zero positive-area intersections. No surface crossings were detected. All corner normals face out, with a minimum face dot product above 0.52."
+    }
+  ],
+  "evidence_inspected": [
+    "01_hero_blind.png",
+    "02_multiview_sheet.png",
+    "03_clay_wire_sheet.png",
+    "04_closeup_joints.png",
+    "05_cross_section.png",
+    "06_export_reimport_compare.png",
+    "reimport_metrics.json",
+    "metrics.json",
+    "meta.json",
+    "contact_sheet.webp",
+    "unko-swirl.fbx",
+    "unko-swirl.glb",
+    "unko-swirl_collider.fbx",
+    "unko-swirl_lod1.fbx",
+    "textures/albedo.png",
+    "textures/ao.png",
+    "textures/metallic.png",
+    "textures/metallic_smoothness.png",
+    "textures/normal.png",
+    "textures/roughness.png",
+    "previews/back.webp",
+    "previews/closeup.webp",
+    "previews/front.webp",
+    "previews/hero.webp",
+    "previews/side.webp",
+    "previews/top.webp"
+  ],
+  "artifact_sha256": {
+    "unko-swirl.fbx": "c400d048bbd9919d31200166344cc4d4fb8ea58f3cfaed1ac31d7bd2896e59b2",
+    "unko-swirl.glb": "faf4b594fffe48d13b6b423fab807d5fa29061ede820bca1e8f0b5587a39d58d",
+    "unko-swirl_collider.fbx": "de9540aa05a9ed6cc7932fbdfa59309e1456e63d12d65939e4c6d5ec09519f15",
+    "unko-swirl_lod1.fbx": "6ef3cae1037662b8e64259bc6cfdca608d92da821fb75309737a26c8f4c4fe70"
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "id": "unko-swirl",
+  "name_ja": "にっこり巻きうんこ",
+  "name_en": "Smiling Swirl Poop",
+  "category": "unko",
+  "budget_tier": "small",
+  "tags": [
+    "うんこ",
+    "うんち",
+    "ウンコ",
+    "ウンチ",
+    "poop",
+    "poo",
+    "unko",
+    "おもちゃ",
+    "toy",
+    "渦巻き",
+    "巻きうんこ",
+    "ソフトクリーム",
+    "笑顔",
+    "三段",
+    "swirl",
+    "coil",
+    "smile"
+  ],
+  "description_ja": "三段にくるんと巻いた、幅14cmのうんこです。ちょこんと曲がった先っぽと、舌をのぞかせた笑顔が目印です。",
+  "description_en": "A 14 cm wide swirl with three rounded tiers, a curled tip and a big open smile.",
+  "license": "CC0-1.0",
+  "triangles": 1872,
+  "lod1_triangles": 1040,
+  "collider_triangles": 78,
+  "dimensions_m": [
+    0.14,
+    0.1029,
+    0.119
+  ],
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "has_glass": false,
+  "has_emission": false,
+  "formats": [
+    "fbx",
+    "glb",
+    "collider",
+    "lod1",
+    "unitypackage"
+  ],
+  "pbr_maps": [
+    "albedo",
+    "ao",
+    "metallic",
+    "metallic_smoothness",
+    "normal",
+    "roughness"
+  ],
+  "script_path": "scripts/props/unko/unko-swirl.py",
+  "hard_gate_pass": true,
+  "unity_verified": true,
+  "unity_version": "2022.3.22f1"
+}

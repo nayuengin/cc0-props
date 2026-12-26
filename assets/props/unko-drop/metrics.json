@@ -1,0 +1,215 @@
+{
+  "prop_id": "unko-drop",
+  "budget_tier": "small",
+  "budget_range_tris": [
+    150,
+    2000
+  ],
+  "triangles": 1840,
+  "polygons": 960,
+  "vertices": 922,
+  "invalid_vertices": 0,
+  "degenerate_faces": 0,
+  "zero_length_edges": 0,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "loose_vertices": 0,
+  "missing_material_faces": 0,
+  "uv_layers_min": 2,
+  "bbox_min_m": [
+    -0.055,
+    -0.0495,
+    0.0
+  ],
+  "bbox_max_m": [
+    0.055,
+    0.0495,
+    0.108
+  ],
+  "dimensions_m": [
+    0.11,
+    0.099,
+    0.108
+  ],
+  "center_of_mass_m": [
+    0.00047,
+    0.0,
+    0.04302
+  ],
+  "stability_margin_m": 0.0287,
+  "wall_mounted": false,
+  "grounded_ok": true,
+  "centered_ok": true,
+  "stable_ok": true,
+  "within_budget": true,
+  "hard_gate_pass": true,
+  "hard_gate_errors": [],
+  "parts": [
+    {
+      "name": "Drop",
+      "triangles": 1840,
+      "vertices": 922,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_unko-drop"
+      ],
+      "bbox_min_m": [
+        -0.055,
+        -0.0495,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.055,
+        0.0495,
+        0.108
+      ]
+    }
+  ],
+  "built_at_utc": "2026-12-26T11:21:13.611386+00:00",
+  "blender_version": "4.5.13 LTS",
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "lod1_triangles": 1104,
+  "collider_triangles": 78,
+  "collider_mode": "grounded_convex",
+  "has_glass": false,
+  "has_emission": false,
+  "files": {
+    "fbx": {
+      "name": "unko-drop.fbx",
+      "bytes": 139868,
+      "sha256": "c0b8d519fb96f466040a21191b726066e8b741b44a493d7bba73bbd241165cce"
+    },
+    "glb": {
+      "name": "unko-drop.glb",
+      "bytes": 2327424,
+      "sha256": "765e4b06e15165a415bb5a6025a9058e74f3877e1e07ea22a6bbd62d393b570d"
+    },
+    "collider": {
+      "name": "unko-drop_collider.fbx",
+      "bytes": 13372,
+      "sha256": "c225c0ba76e6af89c855b4f12001862c7600b96b09969321417af0592ddbde7f"
+    },
+    "lod1": {
+      "name": "unko-drop_lod1.fbx",
+      "bytes": 91644,
+      "sha256": "2302c3d4275767c7e3d679aa4333241c55adf5728491b3d50fa448582a0b5cbd"
+    }
+  },
+  "textures": {
+    "albedo": {
+      "name": "albedo.png",
+      "bytes": 632505
+    },
+    "roughness": {
+      "name": "roughness.png",
+      "bytes": 397108
+    },
+    "metallic": {
+      "name": "metallic.png",
+      "bytes": 1097
+    },
+    "normal": {
+      "name": "normal.png",
+      "bytes": 805337
+    },
+    "ao": {
+      "name": "ao.png",
+      "bytes": 54289
+    },
+    "metallic_smoothness": {
+      "name": "metallic_smoothness.png",
+      "bytes": 561541
+    }
+  },
+  "reimport": {
+    "fbx": {
+      "ok": true,
+      "file": "unko-drop.fbx",
+      "file_bytes": 139868,
+      "mesh_objects": 1,
+      "vertices": 922,
+      "triangles": 1840,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_unko-drop"
+      ],
+      "bbox_min_m": [
+        -0.055,
+        -0.0495,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.055,
+        0.0495,
+        0.108
+      ],
+      "dimensions_m": [
+        0.11,
+        0.099,
+        0.108
+      ]
+    },
+    "lod1": {
+      "ok": true,
+      "file": "unko-drop_lod1.fbx",
+      "file_bytes": 91644,
+      "mesh_objects": 1,
+      "vertices": 554,
+      "triangles": 1104,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_unko-drop"
+      ],
+      "bbox_min_m": [
+        -0.055,
+        -0.0495,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.055,
+        0.0495,
+        0.108
+      ],
+      "dimensions_m": [
+        0.11,
+        0.099,
+        0.108
+      ]
+    },
+    "glb": {
+      "ok": true,
+      "file": "unko-drop.glb",
+      "file_bytes": 2327424,
+      "mesh_objects": 1,
+      "vertices": 1024,
+      "triangles": 1840,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_unko-drop"
+      ],
+      "bbox_min_m": [
+        -0.055,
+        -0.0495,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.055,
+        0.0495,
+        0.108
+      ],
+      "dimensions_m": [
+        0.11,
+        0.099,
+        0.108
+      ]
+    }
+  }
+}

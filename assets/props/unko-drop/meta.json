@@ -1,0 +1,61 @@
+{
+  "id": "unko-drop",
+  "name_ja": "びっくりしずくうんこ",
+  "name_en": "Surprised Drop Poop",
+  "category": "unko",
+  "budget_tier": "small",
+  "tags": [
+    "うんこ",
+    "うんち",
+    "ウンコ",
+    "ウンチ",
+    "poop",
+    "poo",
+    "unko",
+    "おもちゃ",
+    "toy",
+    "丸い",
+    "しずく",
+    "水滴",
+    "びっくり",
+    "驚き",
+    "round",
+    "drop",
+    "surprise",
+    "ball"
+  ],
+  "description_ja": "まんまるな体から先っぽが斜めに伸びた、しずく形のうんこです。小さな口をぽかんと開けています。",
+  "description_en": "A round little drop with a sideways peak and a surprised O-shaped mouth.",
+  "license": "CC0-1.0",
+  "triangles": 1840,
+  "lod1_triangles": 1104,
+  "collider_triangles": 78,
+  "dimensions_m": [
+    0.11,
+    0.099,
+    0.108
+  ],
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "has_glass": false,
+  "has_emission": false,
+  "formats": [
+    "fbx",
+    "glb",
+    "collider",
+    "lod1",
+    "unitypackage"
+  ],
+  "pbr_maps": [
+    "albedo",
+    "ao",
+    "metallic",
+    "metallic_smoothness",
+    "normal",
+    "roughness"
+  ],
+  "script_path": "scripts/props/unko/unko-drop.py",
+  "hard_gate_pass": true,
+  "unity_verified": true,
+  "unity_version": "2022.3.22f1"
+}
