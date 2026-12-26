@@ -1,0 +1,215 @@
+{
+  "prop_id": "acoustic-desk-divider",
+  "budget_tier": "furniture",
+  "budget_range_tris": [
+    600,
+    8000
+  ],
+  "triangles": 4016,
+  "polygons": 2282,
+  "vertices": 2010,
+  "invalid_vertices": 0,
+  "degenerate_faces": 0,
+  "zero_length_edges": 0,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "loose_vertices": 0,
+  "missing_material_faces": 0,
+  "uv_layers_min": 2,
+  "bbox_min_m": [
+    -0.6,
+    -0.11,
+    0.0
+  ],
+  "bbox_max_m": [
+    0.6,
+    0.11,
+    0.39
+  ],
+  "dimensions_m": [
+    1.2,
+    0.22,
+    0.39
+  ],
+  "center_of_mass_m": [
+    0.0,
+    -0.0,
+    0.17821
+  ],
+  "stability_margin_m": 0.1095,
+  "wall_mounted": false,
+  "grounded_ok": true,
+  "centered_ok": true,
+  "stable_ok": true,
+  "within_budget": true,
+  "hard_gate_pass": true,
+  "hard_gate_errors": [],
+  "parts": [
+    {
+      "name": "Desk screen",
+      "triangles": 4016,
+      "vertices": 2010,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_acoustic-desk-divider"
+      ],
+      "bbox_min_m": [
+        -0.6,
+        -0.11,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.6,
+        0.11,
+        0.39
+      ]
+    }
+  ],
+  "built_at_utc": "2026-12-26T03:14:30.883156+00:00",
+  "blender_version": "4.5.13 LTS",
+  "texture_resolution": 2048,
+  "has_lod1": true,
+  "lod1_triangles": 1856,
+  "collider_triangles": 132,
+  "collider_mode": "boxes",
+  "has_glass": false,
+  "has_emission": false,
+  "files": {
+    "fbx": {
+      "name": "acoustic-desk-divider.fbx",
+      "bytes": 306476,
+      "sha256": "ad966b4a94ed382f203d2863245849a08b0cb74587fe7a05d64d67adb35482b9"
+    },
+    "glb": {
+      "name": "acoustic-desk-divider.glb",
+      "bytes": 14370084,
+      "sha256": "f0ba8d30ad3f0b182a0939fb66b826de8bca2384550fa58886700e9eeedb32c1"
+    },
+    "collider": {
+      "name": "acoustic-desk-divider_collider.fbx",
+      "bytes": 30428,
+      "sha256": "e704e387546c09c0a168c635edc61604dcfe4a979bac77bbc64c4d37ca336e83"
+    },
+    "lod1": {
+      "name": "acoustic-desk-divider_lod1.fbx",
+      "bytes": 153260,
+      "sha256": "d4da43eb741178d238e8a5df0f50972d6f4b29bb4c7661ea136d1e029efa1a55"
+    }
+  },
+  "textures": {
+    "albedo": {
+      "name": "albedo.png",
+      "bytes": 3878836
+    },
+    "roughness": {
+      "name": "roughness.png",
+      "bytes": 1799523
+    },
+    "metallic": {
+      "name": "metallic.png",
+      "bytes": 12386
+    },
+    "normal": {
+      "name": "normal.png",
+      "bytes": 5521851
+    },
+    "ao": {
+      "name": "ao.png",
+      "bytes": 1417423
+    },
+    "metallic_smoothness": {
+      "name": "metallic_smoothness.png",
+      "bytes": 2526788
+    }
+  },
+  "reimport": {
+    "fbx": {
+      "ok": true,
+      "file": "acoustic-desk-divider.fbx",
+      "file_bytes": 306476,
+      "mesh_objects": 1,
+      "vertices": 2010,
+      "triangles": 4016,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_acoustic-desk-divider"
+      ],
+      "bbox_min_m": [
+        -0.6,
+        -0.11,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.6,
+        0.11,
+        0.39
+      ],
+      "dimensions_m": [
+        1.2,
+        0.22,
+        0.39
+      ]
+    },
+    "lod1": {
+      "ok": true,
+      "file": "acoustic-desk-divider_lod1.fbx",
+      "file_bytes": 153260,
+      "mesh_objects": 1,
+      "vertices": 930,
+      "triangles": 1856,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_acoustic-desk-divider"
+      ],
+      "bbox_min_m": [
+        -0.6,
+        -0.11,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.6,
+        0.11,
+        0.39
+      ],
+      "dimensions_m": [
+        1.2,
+        0.22,
+        0.39
+      ]
+    },
+    "glb": {
+      "ok": true,
+      "file": "acoustic-desk-divider.glb",
+      "file_bytes": 14370084,
+      "mesh_objects": 1,
+      "vertices": 3018,
+      "triangles": 4016,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_acoustic-desk-divider"
+      ],
+      "bbox_min_m": [
+        -0.6,
+        -0.11,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.6,
+        0.11,
+        0.39
+      ],
+      "dimensions_m": [
+        1.2,
+        0.22,
+        0.39
+      ]
+    }
+  }
+}

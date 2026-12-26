@@ -1,0 +1,59 @@
+{
+  "id": "roasted-bean-masu",
+  "name_ja": "福豆の枡",
+  "name_en": "Roasted Soybeans in a Masu",
+  "category": "setsubun",
+  "budget_tier": "small",
+  "tags": [
+    "節分",
+    "福豆",
+    "炒り豆",
+    "大豆",
+    "豆まき",
+    "枡",
+    "升",
+    "檜",
+    "ひのき",
+    "setsubun",
+    "soybeans",
+    "roasted beans",
+    "masu",
+    "hinoki",
+    "cypress",
+    "wooden box"
+  ],
+  "description_ja": "節分の豆まきに使う炒り大豆を、ひのきの枡に山盛りにしました。一辺は8.5cmで、四隅には交互に組んだ板の木口が見えます。",
+  "description_en": "An 8.5 cm square hinoki measure heaped with roasted soybeans for Setsubun. Alternating end grain marks the finger joints at each corner.",
+  "license": "CC0-1.0",
+  "triangles": 2000,
+  "lod1_triangles": 1578,
+  "collider_triangles": 52,
+  "dimensions_m": [
+    0.085,
+    0.085,
+    0.07
+  ],
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "has_glass": false,
+  "has_emission": false,
+  "formats": [
+    "fbx",
+    "glb",
+    "collider",
+    "lod1",
+    "unitypackage"
+  ],
+  "pbr_maps": [
+    "albedo",
+    "ao",
+    "metallic",
+    "metallic_smoothness",
+    "normal",
+    "roughness"
+  ],
+  "script_path": "scripts/props/setsubun/roasted-bean-masu.py",
+  "hard_gate_pass": true,
+  "unity_verified": true,
+  "unity_version": "2022.3.22f1"
+}

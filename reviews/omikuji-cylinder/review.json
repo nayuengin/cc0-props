@@ -1,0 +1,118 @@
+{
+  "prop_id": "omikuji-cylinder",
+  "round": 2,
+  "reviewed_at": "2026-12-26T12:16:55+09:00",
+  "blind_identification": "A vermilion octagonal omikuji fortune-stick dispenser with a small offset outlet in the lid, gold bands and plum blossoms.",
+  "evidence_inspected": [
+    "01_hero_blind.png",
+    "02_multiview_sheet.png",
+    "03_clay_wire_sheet.png",
+    "04_closeup_joints.png",
+    "05_cross_section.png",
+    "06_export_reimport_compare.png"
+  ],
+  "parts_checked": [
+    {
+      "id": "0a",
+      "name": "Octagonal shaft and chamber",
+      "status": "PASS"
+    },
+    {
+      "id": "0b",
+      "name": "Upper band and roof",
+      "status": "PASS"
+    },
+    {
+      "id": "0c",
+      "name": "Off-axis outlet with turned lip",
+      "status": "PASS"
+    },
+    {
+      "id": "0d",
+      "name": "Lower band, floor and red return",
+      "status": "PASS"
+    },
+    {
+      "id": "surface",
+      "name": "Front plum, rim masks and lacquer",
+      "status": "PASS"
+    },
+    {
+      "id": "proxy",
+      "name": "Octagonal convex collision solid",
+      "status": "PASS"
+    }
+  ],
+  "joints_checked": [
+    {
+      "id": "J01",
+      "pair": "0a to 0b",
+      "intent": "upper shoulder",
+      "status": "PASS",
+      "note": "The shaft flat at radius 42.949 widens from Z 170.96 to an outer flat at 44.555 by Z 173.11. All eight upper returns connect."
+    },
+    {
+      "id": "J02",
+      "pair": "0b to 0c",
+      "intent": "through-hole",
+      "status": "PASS",
+      "note": "Centered at (19,13). The 5.92 mm roof turns from radius 7.41 through 6.55 to the 6.18 throat, then flares to 7.12 inside. Minimum clear widths across the 24 and 16 sided throats are 12.25 and 12.12."
+    },
+    {
+      "id": "J03",
+      "pair": "0c to 0a",
+      "intent": "open chamber",
+      "status": "PASS",
+      "note": "The vertical ray at (18,12) intersects only the floor at Z 0 and 5.85. At (0.1,0) it also hits Z 180.08 and 186. Chamber height 174.23."
+    },
+    {
+      "id": "J04",
+      "pair": "0a to 0d",
+      "intent": "lower shoulder and floor",
+      "status": "PASS",
+      "note": "All eight lower band faces return to the body between Z 12.89 and 15.04. The inside corner rises from Z 5.85 to 6.92. No open sliver or internal overlap."
+    },
+    {
+      "id": "J05",
+      "pair": "surface to 0a",
+      "intent": "motif and finish registration",
+      "status": "PASS",
+      "note": "Metallic flower probes at Z 54.02 through 131.98 remain on the front. The other seven flats sample red at mid-height. Both levels preserve the branch and two blossoms."
+    },
+    {
+      "id": "J06",
+      "pair": "proxy to 0d",
+      "intent": "floor and corner support",
+      "status": "PASS",
+      "note": "Both footprints are horizontal at Z 0. Each of the eight diagonal supports remains under the corresponding rim corner and the simplified shoulder error stays below half a millimeter."
+    }
+  ],
+  "findings": [],
+  "summary": "The plum motif, octagonal body and offset through-hole identify the dispenser. The hollow chamber and rolled lips survive reduction. The collision solid supports all eight corners and rests flush on the same plane.",
+  "structural_review": {
+    "fastening": "Each level is one continuous watertight shell. Band shoulders, inset end plates, aperture lining and the inside corners all have returns with no open edges. The plum is surface decoration.",
+    "load_path": "The roof blends into all eight walls. Flat wall sections measure 4.84 mm at mid-height and transfer load through the lower shoulder into a 5.85 mm floor.",
+    "stability": "The full and reduced support footprints are 5765.74 and 5765.47 square mm. Both lie at zero. The solid centroid projects within 0.06 mm of center with at least 41.66 mm clearance to the support boundary.",
+    "material_grain_direction": "The plum runs up the front flat and stops before the arrises. The metallic masks follow the blossom strokes and the two bands. Plain lacquer has no timber grain or directional break."
+  },
+  "measurements": {
+    "sha256": {
+      "omikuji-cylinder.glb": "90f90f688f1f5da54c5169ffd4012b248e2d2e54eebdee1145c887fca9fc11ee",
+      "omikuji-cylinder.fbx": "e752d79b3256e9acf0ab20e6072f90a7169b76cbeb3c689c818ba8da49920057",
+      "omikuji-cylinder_lod1.fbx": "1048dc9ee9575443b0dc04241a9099199cf332490e5f1837b039a196a0c4fdfa",
+      "omikuji-cylinder_collider.fbx": "2e4fbebdc95a9496b573c7a1b06036ff572501aa34afc2fc9f2de944413979b1"
+    },
+    "method": "Six raw views and supplemental magnified projections, sections and bilinear map samples from the exports. Dimensions in mm, Y-up source metres converted by (X,-Z,Y) x 1000. Component indices are zero-based in FBX connectivity order. Triangle indices use polygon order and fan diagonals unless specified. Static mesh and texture assessment only.",
+    "geometry": "89.110 x 89.110 x 186. GLB and full FBX have 1872 triangles, reduced FBX 1152. No flipped normals, coincident triangles, strict crossings or coplanar overlaps. Main positions and UVs match exactly. Normal component differences below 0.000060. Checked repeated, grayscale, close and cutaway projections from both meshes.",
+    "uv": "Both UV layers match in each file, within 0.01465 to 0.98503. No positive-area overlap or collapsed triangles. Fill 79.529 and 79.530 percent. Peak stretch ratios 3.24 and 3.22 on the inside floor radius. No corresponding visible break on the exterior.",
+    "maps": "1024 square. GLB albedo, normal and packed channels match all separate maps. Metallic and inverse roughness match the smoothness texture. Sampling 153 points per triangle found metal 0 to 183 and roughness 57 to 115. Band faces read 183 on all eight sides. Blank body flats, underside and bore read 0. Compared the bore, gold rims and blossom with occlusion disabled and enabled. The dark well is consistent with the deep chamber.",
+    "collider": "Closed convex 32-vertex 60-triangle solid. Four rings of eight at Z 0, 2.43, 183.57, 186. All eight diagonal projections are 48.23 against 48.00 at the visible bands. Maximum positive plane excess 0.429 mm at the end bevels. All contact vertices are contained. Footprint 5768.37 square mm and support margin 41.67. The simplified solid spans the enclosed chamber and outlet."
+  },
+  "verdict": "PASS",
+  "severity_counts": {
+    "S0": 0,
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "id": "office-stapler",
+  "name_ja": "緑の卓上ホチキス",
+  "name_en": "Green Desk Stapler",
+  "category": "office",
+  "budget_tier": "small",
+  "tags": [
+    "オフィス",
+    "事務所",
+    "文具",
+    "ホチキス",
+    "ホッチキス",
+    "ステープラー",
+    "卓上",
+    "緑",
+    "office",
+    "stationery",
+    "desk",
+    "stapler",
+    "staples",
+    "green"
+  ],
+  "description_ja": "深緑のハンドルと黒いゴム足が付いた、長さ14cmのホチキスです。鋼製の針入れには残量を確認できる小窓があり、受け板には針を曲げる溝が2本あります。",
+  "description_en": "A 14 cm desk stapler with a forest-green handle, black rubber feet, a steel magazine with two inspection windows and a grooved anvil.",
+  "license": "CC0-1.0",
+  "triangles": 1602,
+  "lod1_triangles": 974,
+  "collider_triangles": 96,
+  "dimensions_m": [
+    0.14,
+    0.04,
+    0.066
+  ],
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "has_glass": false,
+  "has_emission": false,
+  "formats": [
+    "fbx",
+    "glb",
+    "collider",
+    "lod1",
+    "unitypackage"
+  ],
+  "pbr_maps": [
+    "albedo",
+    "ao",
+    "metallic",
+    "metallic_smoothness",
+    "normal",
+    "roughness"
+  ],
+  "script_path": "scripts/props/office/office-stapler.py",
+  "hard_gate_pass": true,
+  "unity_verified": true,
+  "unity_version": "2022.3.22f1"
+}

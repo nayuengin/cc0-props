@@ -1,0 +1,58 @@
+{
+  "id": "file-magazine-holder",
+  "name_ja": "指穴付きファイルボックス",
+  "name_en": "A4 Magazine File",
+  "category": "office",
+  "budget_tier": "small",
+  "tags": [
+    "オフィス",
+    "書類",
+    "本棚",
+    "ファイルボックス",
+    "収納",
+    "文房具",
+    "雑誌",
+    "仕切り",
+    "office",
+    "stationery",
+    "storage",
+    "magazine file",
+    "binder",
+    "A4",
+    "shelf"
+  ],
+  "description_ja": "A4の冊子を立てて収納できる、生成りのファイルボックス。背の低い手前側に指を掛けて引き出せる丸穴があります。簡易コライダーは指穴を覆います。",
+  "description_en": "An open ivory file for A4 magazines with rounded edges and a recessed circular pull. The simple collider spans the finger hole.",
+  "license": "CC0-1.0",
+  "triangles": 1708,
+  "lod1_triangles": 1244,
+  "collider_triangles": 92,
+  "dimensions_m": [
+    0.105,
+    0.255,
+    0.315
+  ],
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "has_glass": false,
+  "has_emission": false,
+  "formats": [
+    "fbx",
+    "glb",
+    "collider",
+    "lod1",
+    "unitypackage"
+  ],
+  "pbr_maps": [
+    "albedo",
+    "ao",
+    "metallic",
+    "metallic_smoothness",
+    "normal",
+    "roughness"
+  ],
+  "script_path": "scripts/props/office/file-magazine-holder.py",
+  "hard_gate_pass": true,
+  "unity_verified": true,
+  "unity_version": "2022.3.22f1"
+}

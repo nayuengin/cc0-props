@@ -1,0 +1,57 @@
+{
+  "id": "maracas-pair",
+  "name_ja": "木製マラカスのペア",
+  "name_en": "Sun and Diamond Maracas",
+  "category": "leisure",
+  "budget_tier": "small",
+  "tags": [
+    "マラカス",
+    "楽器",
+    "打楽器",
+    "パーカッション",
+    "リズム",
+    "シェイカー",
+    "音楽室",
+    "木製",
+    "maracas",
+    "percussion",
+    "shakers",
+    "instrument",
+    "rhythm",
+    "music"
+  ],
+  "description_ja": "太陽とひし形の模様を描いた、長さ23.5cmのマラカスです。カエデの柄と色鮮やかな胴がどちらも床に触れるように、2本を並べました。",
+  "description_en": "Two 23.5 cm wooden shakers painted with ochre suns and turquoise diamonds. Each rests on its maple grip and rounded shell.",
+  "license": "CC0-1.0",
+  "triangles": 1920,
+  "lod1_triangles": 1152,
+  "collider_triangles": 240,
+  "dimensions_m": [
+    0.204,
+    0.23018,
+    0.09781
+  ],
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "has_glass": false,
+  "has_emission": false,
+  "formats": [
+    "fbx",
+    "glb",
+    "collider",
+    "lod1",
+    "unitypackage"
+  ],
+  "pbr_maps": [
+    "albedo",
+    "ao",
+    "metallic",
+    "metallic_smoothness",
+    "normal",
+    "roughness"
+  ],
+  "script_path": "scripts/props/leisure/maracas-pair.py",
+  "hard_gate_pass": true,
+  "unity_verified": true,
+  "unity_version": "2022.3.22f1"
+}

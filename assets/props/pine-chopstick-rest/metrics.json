@@ -1,0 +1,215 @@
+{
+  "prop_id": "pine-chopstick-rest",
+  "budget_tier": "small",
+  "budget_range_tris": [
+    150,
+    2000
+  ],
+  "triangles": 1848,
+  "polygons": 952,
+  "vertices": 926,
+  "invalid_vertices": 0,
+  "degenerate_faces": 0,
+  "zero_length_edges": 0,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "loose_vertices": 0,
+  "missing_material_faces": 0,
+  "uv_layers_min": 2,
+  "bbox_min_m": [
+    -0.027,
+    -0.011,
+    0.0
+  ],
+  "bbox_max_m": [
+    0.027,
+    0.011,
+    0.018
+  ],
+  "dimensions_m": [
+    0.054,
+    0.022,
+    0.018
+  ],
+  "center_of_mass_m": [
+    -0.0,
+    -0.0,
+    0.00756
+  ],
+  "stability_margin_m": 0.011,
+  "wall_mounted": false,
+  "grounded_ok": true,
+  "centered_ok": true,
+  "stable_ok": true,
+  "within_budget": true,
+  "hard_gate_pass": true,
+  "hard_gate_errors": [],
+  "parts": [
+    {
+      "name": "Pine bridge",
+      "triangles": 1848,
+      "vertices": 926,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_pine-chopstick-rest"
+      ],
+      "bbox_min_m": [
+        -0.027,
+        -0.011,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.027,
+        0.011,
+        0.018
+      ]
+    }
+  ],
+  "built_at_utc": "2026-12-26T03:39:34.341541+00:00",
+  "blender_version": "4.5.13 LTS",
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "lod1_triangles": 920,
+  "collider_triangles": 60,
+  "collider_mode": "compound",
+  "has_glass": false,
+  "has_emission": false,
+  "files": {
+    "fbx": {
+      "name": "pine-chopstick-rest.fbx",
+      "bytes": 128076,
+      "sha256": "e14ad14a3b0e9f7dcb16a06899ac4c085b85619f5bf9f6584e5e723a2295a4b3"
+    },
+    "glb": {
+      "name": "pine-chopstick-rest.glb",
+      "bytes": 1303376,
+      "sha256": "e2c6e11369ffca880e93069426d47c6425b1a8b65017f065e928cb7d942ded12"
+    },
+    "collider": {
+      "name": "pine-chopstick-rest_collider.fbx",
+      "bytes": 16316,
+      "sha256": "0dc78eb6333195df55aa68d983d07b28d068bd7eeeca09b76822d2ad54e9b5cc"
+    },
+    "lod1": {
+      "name": "pine-chopstick-rest_lod1.fbx",
+      "bytes": 79580,
+      "sha256": "12d9b3b47b136d5af662c7c83541bfa172ae018761b01db4785fcdfe18aab614"
+    }
+  },
+  "textures": {
+    "albedo": {
+      "name": "albedo.png",
+      "bytes": 504353
+    },
+    "roughness": {
+      "name": "roughness.png",
+      "bytes": 358687
+    },
+    "metallic": {
+      "name": "metallic.png",
+      "bytes": 1097
+    },
+    "normal": {
+      "name": "normal.png",
+      "bytes": 15566
+    },
+    "ao": {
+      "name": "ao.png",
+      "bytes": 25847
+    },
+    "metallic_smoothness": {
+      "name": "metallic_smoothness.png",
+      "bytes": 501215
+    }
+  },
+  "reimport": {
+    "fbx": {
+      "ok": true,
+      "file": "pine-chopstick-rest.fbx",
+      "file_bytes": 128076,
+      "mesh_objects": 1,
+      "vertices": 926,
+      "triangles": 1848,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_pine-chopstick-rest"
+      ],
+      "bbox_min_m": [
+        -0.027,
+        -0.011,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.027,
+        0.011,
+        0.018
+      ],
+      "dimensions_m": [
+        0.054,
+        0.022,
+        0.018
+      ]
+    },
+    "lod1": {
+      "ok": true,
+      "file": "pine-chopstick-rest_lod1.fbx",
+      "file_bytes": 79580,
+      "mesh_objects": 1,
+      "vertices": 462,
+      "triangles": 920,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_pine-chopstick-rest"
+      ],
+      "bbox_min_m": [
+        -0.027,
+        -0.011,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.027,
+        0.011,
+        0.018
+      ],
+      "dimensions_m": [
+        0.054,
+        0.022,
+        0.018
+      ]
+    },
+    "glb": {
+      "ok": true,
+      "file": "pine-chopstick-rest.glb",
+      "file_bytes": 1303376,
+      "mesh_objects": 1,
+      "vertices": 1015,
+      "triangles": 1848,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_pine-chopstick-rest"
+      ],
+      "bbox_min_m": [
+        -0.027,
+        -0.011,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.027,
+        0.011,
+        0.018
+      ],
+      "dimensions_m": [
+        0.054,
+        0.022,
+        0.018
+      ]
+    }
+  }
+}

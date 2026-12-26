@@ -1,0 +1,60 @@
+{
+  "id": "specimen-jar",
+  "name_ja": "広口の標本瓶",
+  "name_en": "Wide-Mouth Specimen Jar",
+  "category": "laboratory",
+  "budget_tier": "small",
+  "tags": [
+    "瓶",
+    "ガラス",
+    "試料",
+    "理科室",
+    "標本",
+    "薬品棚",
+    "実験室",
+    "容器",
+    "ジャー",
+    "lab",
+    "biology",
+    "jar",
+    "glass",
+    "science",
+    "specimen",
+    "sample",
+    "container"
+  ],
+  "description_ja": "橙色のふたが付いた空の標本瓶です。広い口と厚いガラス底、正面に沿う無地のラベルを備えています。",
+  "description_en": "An empty glass specimen jar for a classroom or museum shelf. A ribbed orange cap closes the wide neck. The blank label follows the curve of the glass.",
+  "license": "CC0-1.0",
+  "triangles": 1812,
+  "lod1_triangles": 1332,
+  "collider_triangles": 76,
+  "dimensions_m": [
+    0.086,
+    0.08629,
+    0.108
+  ],
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "has_glass": true,
+  "has_emission": false,
+  "formats": [
+    "fbx",
+    "glb",
+    "collider",
+    "lod1",
+    "unitypackage"
+  ],
+  "pbr_maps": [
+    "albedo",
+    "ao",
+    "metallic",
+    "metallic_smoothness",
+    "normal",
+    "roughness"
+  ],
+  "script_path": "scripts/props/laboratory/specimen-jar.py",
+  "hard_gate_pass": true,
+  "unity_verified": true,
+  "unity_version": "2022.3.22f1"
+}

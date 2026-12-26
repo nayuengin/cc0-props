@@ -1,0 +1,59 @@
+{
+  "id": "wooden-ema-board",
+  "name_ja": "初日の出と梅の絵馬",
+  "name_en": "First Sunrise Ema Plaque",
+  "category": "new-year",
+  "budget_tier": "small",
+  "tags": [
+    "絵馬",
+    "初詣",
+    "正月",
+    "神社",
+    "梅",
+    "初日の出",
+    "祈願",
+    "木札",
+    "桧",
+    "ema",
+    "shrine",
+    "new year",
+    "plum blossom",
+    "sunrise",
+    "wooden plaque",
+    "cypress"
+  ],
+  "description_ja": "初日の出と紅白の梅を描いた幅14.8cmの絵馬です。裏は木目を生かした無地で、上部に直径1cmの紐通し穴があります。紐は付いていません。",
+  "description_en": "A 14.8 cm wide cypress prayer plaque with red and white plum blossoms and the first sunrise of the year. The back is blank. A 1 cm hole is ready for a cord.",
+  "license": "CC0-1.0",
+  "triangles": 1540,
+  "lod1_triangles": 540,
+  "collider_triangles": 64,
+  "dimensions_m": [
+    0.148,
+    0.009,
+    0.096
+  ],
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "has_glass": false,
+  "has_emission": false,
+  "formats": [
+    "fbx",
+    "glb",
+    "collider",
+    "lod1",
+    "unitypackage"
+  ],
+  "pbr_maps": [
+    "albedo",
+    "ao",
+    "metallic",
+    "metallic_smoothness",
+    "normal",
+    "roughness"
+  ],
+  "script_path": "scripts/props/new-year/wooden-ema-board.py",
+  "hard_gate_pass": true,
+  "unity_verified": true,
+  "unity_version": "2022.3.22f1"
+}

@@ -438,7 +438,8 @@ def main() -> int:
 
     # A separate reimport run reserves its own slot after this process exits.
     with acquire_gpu_slot(max_slots=1, with_reimport=not args.skip_reimport):
-        baked_maps = bake_prop_pbr(opaque_objs, prop_id, tex_dir, resolution=tex_res)
+        baked_maps = bake_prop_pbr(opaque_objs, prop_id, tex_dir, resolution=tex_res,
+                                   ao_samples=meta.get("ao_samples", 16))
 
         # 5. Measure authoritative LOD0 metrics
         metrics = compute_detailed_metrics(all_objs, meta)

@@ -1,0 +1,161 @@
+{
+  "prop_id": "steel-filing-cabinet",
+  "round": 2,
+  "reviewed_at": "2026-12-26T12:29:54+09:00",
+  "blind_identification": "A sage green three-drawer steel filing cabinet. Broad fronts carry blank card frames above recessed metal pulls. A sheet top slightly overhangs the casing, which rests on a dark inset kick plate.",
+  "evidence_inspected": [
+    "01_hero_blind.png",
+    "02_multiview_sheet.png",
+    "03_clay_wire_sheet.png",
+    "04_closeup_joints.png",
+    "05_cross_section.png",
+    "06_export_reimport_compare.png"
+  ],
+  "parts_checked": [
+    {
+      "id": "0a",
+      "name": "Plinth, side walls, overhanging cap and two internal shelves",
+      "status": "PASS"
+    },
+    {
+      "id": "0b",
+      "name": "Rear return and four recessed cross heads",
+      "status": "PASS"
+    },
+    {
+      "id": "1a",
+      "name": "Drawer 1, open tray, left and right ridges and front return",
+      "status": "PASS"
+    },
+    {
+      "id": "1b",
+      "name": "Drawer 1 finger cup, label rim and inset card",
+      "status": "PASS"
+    },
+    {
+      "id": "2a",
+      "name": "Drawer 2, open tray, left and right ridges and front return",
+      "status": "PASS"
+    },
+    {
+      "id": "2b",
+      "name": "Drawer 2 finger cup, label rim and inset card",
+      "status": "PASS"
+    },
+    {
+      "id": "3a",
+      "name": "Drawer 3, open tray, left and right ridges and front return",
+      "status": "PASS"
+    },
+    {
+      "id": "3b",
+      "name": "Drawer 3 finger cup, label rim and inset card",
+      "status": "PASS"
+    },
+    {
+      "id": "C0-C4",
+      "name": "Convex plinth, case and three pull volumes",
+      "status": "PASS"
+    }
+  ],
+  "joints_checked": [
+    {
+      "id": "J01",
+      "pair": "0a / floor",
+      "intent": "Carry the closed cabinet",
+      "status": "PASS",
+      "note": "Continuous bottom face to the rounded outline at Z=0. The 50 mm high recessed plinth connects through a 9 mm lower deck."
+    },
+    {
+      "id": "J02",
+      "pair": "0a / 0b",
+      "intent": "Box in the drawer pockets",
+      "status": "PASS",
+      "note": "Cavity half-width 281 and outer half-width 307.5 leave 26.5 mm side walls. Rear stops at Y=173 before the back skin at 225.8. Roof above Z=685 reaches 720."
+    },
+    {
+      "id": "J03",
+      "pair": "0b / screw details",
+      "intent": "Seat the four heads",
+      "status": "PASS",
+      "note": "Centers at X=+/-267 and Z=105,639. Each uses 113 local vertices on both levels. Face at Y=227.15 and cross floor at 225.65 give a 1.50 mm recess. All tied to the panel."
+    },
+    {
+      "id": "J04",
+      "pair": "0a / 1a",
+      "intent": "Two runners support one tray",
+      "status": "PASS",
+      "note": "At Z=59, left and right contact lines verified near both ends and mid-length on both levels. Probe separation under 0.00001 mm. Front spans Z=62-258, leaving 3 mm above and below and 5 mm per side. Side walls 11 mm thick. Rear at Y=167 leaves 6 mm."
+    },
+    {
+      "id": "J05",
+      "pair": "1a / 1b",
+      "intent": "Retain the pull and label",
+      "status": "PASS",
+      "note": "At Z=131 the pull returns from Y=-230 to -198, depth 32. At Y=-217 the opening is 34.2 mm high. The panel closes behind it to Y=-162. At Z=199 the card sits at Y=-197.3, recessed 1.95 behind the rim at -199.25."
+    },
+    {
+      "id": "J06",
+      "pair": "0a / 2a",
+      "intent": "Two runners support one tray",
+      "status": "PASS",
+      "note": "At Z=271, left and right contact lines verified near both ends and mid-length on both levels. Probe separation under 0.00001 mm. Front spans Z=274-470, leaving 3 mm above and below and 5 mm per side. Side walls 11 mm thick. Rear at Y=167 leaves 6 mm."
+    },
+    {
+      "id": "J07",
+      "pair": "2a / 2b",
+      "intent": "Retain the pull and label",
+      "status": "PASS",
+      "note": "At Z=343 the pull returns from Y=-230 to -198, depth 32. At Y=-217 the opening is 34.2 mm high. The panel closes behind it to Y=-162. At Z=411 the card sits at Y=-197.3, recessed 1.95 behind the rim at -199.25."
+    },
+    {
+      "id": "J08",
+      "pair": "0a / 3a",
+      "intent": "Two runners support one tray",
+      "status": "PASS",
+      "note": "At Z=483, left and right contact lines verified near both ends and mid-length on both levels. Probe separation under 0.00001 mm. Front spans Z=486-682, leaving 3 mm above and below and 5 mm per side. Side walls 11 mm thick. Rear at Y=167 leaves 6 mm."
+    },
+    {
+      "id": "J09",
+      "pair": "3a / 3b",
+      "intent": "Retain the pull and label",
+      "status": "PASS",
+      "note": "At Z=555 the pull returns from Y=-230 to -198, depth 32. At Y=-217 the opening is 34.2 mm high. The panel closes behind it to Y=-162. At Z=623 the card sits at Y=-197.3, recessed 1.95 behind the rim at -199.25."
+    },
+    {
+      "id": "J10",
+      "pair": "C0 / C1 / C2-C4",
+      "intent": "Match the resting pose and handle reach",
+      "status": "PASS",
+      "note": "Plinth and case meet at Z=50 to export precision. Pull blocks centered at Z=131,343,555 retain the foremost plane and leave the ground footprint unchanged."
+    }
+  ],
+  "findings": [],
+  "summary": "Three distinct drawers remain legible from the small monochrome and repeated views through close inspection. Six raw sheets and supplemental front, back, underside, isolated drawer and frame views show supported trays, open finger cups and inset labels at both levels. No stray geometry, interfering panels or conspicuous AO mottling.",
+  "structural_review": {
+    "fastening": "The cap, pocket walls, two partitions, inset rear with four screw reliefs and dark plinth share a continuous shell. Each tray has an integral front, two pressed runners, a rolled pull with a closed back and a shallow stepped label frame.",
+    "load_path": "Two 315 mm lines per drawer at X=+/-238, Y=-155 to 160 rest on the pocket floors at Z=59, 271 and 483. These ridges carry the 8 mm tray floors. The 10 mm shelves transfer the load through side walls into the plinth. No unsupported piece behind the faces.",
+    "stability": "For each drawer the uniform-volume center projects near (0,-67.84) or (0,-67.78) inside its runner rectangle. The closed assembly projects near (0,36.04). The beveled foot ends on a Z=0 footprint bounded by X=+/-299 and Y=-178.5 to 215.5. Area 235603.55 / 235601.45 square mm, support margin 179.46.",
+    "material_grain_direction": "Sage paint stays uniform across the rolled case and trays. Fine highlights follow the metal pull rims, card surrounds and screw heads. Cream inserts are matte. The graphite cups and black base remain distinct without streaks across the painted surfaces."
+  },
+  "measurements": {
+    "sha256": {
+      "steel-filing-cabinet.glb": "fcf9e14b74cc039e31214d42fa22bf0c16a4b62e180317114c2ae6764d3d2d05",
+      "steel-filing-cabinet.fbx": "261e2bcb969168c9b1c7d19bf0ef6907f7aa9cce6fb350cc8e0a0e4130bfb9cb",
+      "steel-filing-cabinet_lod1.fbx": "8f09f94f47a85c9dd101aa14daec39de338c0fd6f15ef7492a7cd897bd1c6a2f",
+      "steel-filing-cabinet_collider.fbx": "76efc2f23ffc6f8d67f64b72581fa8305b4cc319ecc7cfe5b4bacb52be2476f0"
+    },
+    "method": "Six raw views and supplemental magnified projections, sections and bilinear map samples from the exports. Dimensions in mm, Y-up source metres converted by (X,-Z,Y) x 1000. Component indices are zero-based in FBX connectivity order. Triangle indices use polygon order and fan diagonals unless specified. Static mesh and texture assessment only.",
+    "geometry": "620 x 460 x 720. GLB and FBX 5888 triangles, LOD1 4360. Four positive-volume, consistently paired closed components. No strict interpenetrations, coincident face area or inverted corner normals. Minimum normal dot 0.476 on a concealed runner return, with no open seam or reversed patch in isolated close-ups. GLB corner position difference zero, normals within 0.000066, absolute tangent-normal dot below 0.000117.",
+    "uv": "UV0 and UV1 match within each export. GLB to FBX maximum difference 2.99e-8 or less. Zero collapsed, off-atlas or overlapping triangles on either layer. Coverage 64.090 / 64.093 percent. Peak directional stretch 15.813 on the tiny rear screw detail near (267,226,106). Less than 0.004 percent of the area exceeds 10 on either level. Inspected all four crosses and collars under angled light and separate material channels. No displaced slot, missing border or transfer of green paint onto the head.",
+    "maps": "Six 2048 maps checked with GLB embedded albedo, normal and ORM plus metallic/smoothness pack. Sampled metal/roughness bytes on fascia 0/91-105, pull 236/60-73, recess 133/106-119, cards 0/174, base 0/122-138. At Z=131.1,343.1,555.1 on the finger cup backs both levels map to X=1896.23 and Y=366.48,234.48,102.48 in the image. Vertical adjacent difference SD over centered 15 by 15 windows is 1.25/1.31/1.19 for AO versus 1.45/1.68/1.48 for albedo. Albedo with a gamma-corrected 60 percent indirect AO factor gives 1.17/1.34/1.18. Clean dark wells and card undersides in off, 60 percent and full AO projections.",
+    "collider": "Five closed convex boxes. Base X=+/-302 and Y=-181.5 to 218.5 spans Z=0 to 50, area 241600 square mm with support margin 182.46. No missing ground vertices. The case extends to 720 and three 146 x 35 x 50 blocks meet its front at Y=-195 and reach the lip at -230. These fill the hand wells for static blocking. Only thin label trim and inserts project beyond the boxes, by up to 4.25 mm, without affecting support or the leading edge."
+  },
+  "verdict": "PASS",
+  "severity_counts": {
+    "S0": 0,
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+  }
+}

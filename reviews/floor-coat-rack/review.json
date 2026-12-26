@@ -1,0 +1,469 @@
+{
+  "prop_id": "floor-coat-rack",
+  "round": 2,
+  "reviewed_at": "2026-12-26T03:40:15.101220+00:00",
+  "verdict": "PASS",
+  "severity_counts": {
+    "S0": 0,
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+  },
+  "findings": [],
+  "blind_identification": "A freestanding wooden coat or accessory rack with four brass-colored upturned hooks at staggered heights and a dark circular foot.",
+  "summary": "The turned stand, four bent hooks and weighted foot read clearly from both sides. The large top annulus at 76 mm stays flat under raking light. The 590 by 590 by 1740 mm main exports contain 7944 triangles, and the reduced FBX has 4072. All three form one closed, outward facing solid without detached ends or crossings. Both UV layers have positive triangle area magnitude and no positive-area overlaps in each export. I checked all six evidence images, six public previews, the reimport measurements, texture channels and all ten convex collision pieces.",
+  "structural_review": {
+    "fastening": "The foot, recessed central socket, rounded bead and upper collars share a continuous turned profile. Each metal shoe follows its local post radius and grows into a substantial bent arm with a closed tip. The wood and metal meet on a continuous mesh. There is no open seam, protruding spine or unsupported tip.",
+    "load_path": "The two high hooks feed the same enlarged collar. The lower hooks load the middle collar and main post respectively. The continuous shaft transfers this load down through its flared seat into the broad disc and bearing pad.",
+    "stability": "The pad touches at zero height on a 278 mm radius. The equal-density centroid of the main mesh is about 397.5 mm above the ground and within 1 mm of the axis. The support margin is 276.7 mm in the main mesh and 276.1 mm in the reduced one. All four outer tip radii are below 249 mm. The simplified disc shares the floor and covers the footprint with an intersection over union of 0.935. This is a geometric check of the unloaded stand.",
+    "material_grain_direction": "Fine longitudinal wood grain follows the post and turns across its capped end. The shoe, elbow and tip retain a warm reflective finish with sampled metallic and roughness values near 234 and 71 of 255. The shaft reads as nonmetallic. The dark foot and softer lower pad remain distinct. The large horizontal disc face at radii 79 to 287 mm has level corner normals in both meshes, with no visible radial spokes."
+  },
+  "parts_checked": [
+    {
+      "id": "P001",
+      "name": "Bearing pad",
+      "status": "PASS"
+    },
+    {
+      "id": "P002",
+      "name": "Rounded dark base disc",
+      "status": "PASS"
+    },
+    {
+      "id": "P003",
+      "name": "Recessed central socket and lip",
+      "status": "PASS"
+    },
+    {
+      "id": "P004",
+      "name": "Lower wooden shaft",
+      "status": "PASS"
+    },
+    {
+      "id": "P005",
+      "name": "Turned bead",
+      "status": "PASS"
+    },
+    {
+      "id": "P006",
+      "name": "Central hook shaft",
+      "status": "PASS"
+    },
+    {
+      "id": "P007",
+      "name": "Middle reinforced collar",
+      "status": "PASS"
+    },
+    {
+      "id": "P008",
+      "name": "Upper shaft",
+      "status": "PASS"
+    },
+    {
+      "id": "P009",
+      "name": "Upper reinforced collar",
+      "status": "PASS"
+    },
+    {
+      "id": "P010",
+      "name": "Tapered neck and cap",
+      "status": "PASS"
+    },
+    {
+      "id": "P011",
+      "name": "Low stepped shoe",
+      "status": "PASS"
+    },
+    {
+      "id": "P012",
+      "name": "Low metal arm",
+      "status": "PASS"
+    },
+    {
+      "id": "P013",
+      "name": "Low upturned elbow and cap",
+      "status": "PASS"
+    },
+    {
+      "id": "P014",
+      "name": "Middle stepped shoe",
+      "status": "PASS"
+    },
+    {
+      "id": "P015",
+      "name": "Middle metal arm",
+      "status": "PASS"
+    },
+    {
+      "id": "P016",
+      "name": "Middle upturned elbow and cap",
+      "status": "PASS"
+    },
+    {
+      "id": "P017",
+      "name": "High left stepped shoe",
+      "status": "PASS"
+    },
+    {
+      "id": "P018",
+      "name": "High left metal arm",
+      "status": "PASS"
+    },
+    {
+      "id": "P019",
+      "name": "High left upturned elbow and cap",
+      "status": "PASS"
+    },
+    {
+      "id": "P020",
+      "name": "High right stepped shoe",
+      "status": "PASS"
+    },
+    {
+      "id": "P021",
+      "name": "High right metal arm",
+      "status": "PASS"
+    },
+    {
+      "id": "P022",
+      "name": "High right upturned elbow and cap",
+      "status": "PASS"
+    },
+    {
+      "id": "P023",
+      "name": "Convex disc proxy",
+      "status": "PASS"
+    },
+    {
+      "id": "P024",
+      "name": "Convex shaft proxy",
+      "status": "PASS"
+    },
+    {
+      "id": "P025",
+      "name": "Low arm proxy",
+      "status": "PASS"
+    },
+    {
+      "id": "P026",
+      "name": "Low return proxy",
+      "status": "PASS"
+    },
+    {
+      "id": "P027",
+      "name": "Middle arm proxy",
+      "status": "PASS"
+    },
+    {
+      "id": "P028",
+      "name": "Middle return proxy",
+      "status": "PASS"
+    },
+    {
+      "id": "P029",
+      "name": "High left arm proxy",
+      "status": "PASS"
+    },
+    {
+      "id": "P030",
+      "name": "High left return proxy",
+      "status": "PASS"
+    },
+    {
+      "id": "P031",
+      "name": "High right arm proxy",
+      "status": "PASS"
+    },
+    {
+      "id": "P032",
+      "name": "High right return proxy",
+      "status": "PASS"
+    }
+  ],
+  "joints_checked": [
+    {
+      "id": "J001",
+      "pair": "Bearing pad / floor",
+      "intent": "Broad flat bearing",
+      "status": "PASS",
+      "note": "The underside reaches zero over the centered 278 mm radius bearing face, then turns up to radius 280 mm at 2 mm height."
+    },
+    {
+      "id": "J002",
+      "pair": "Bearing pad / base disc",
+      "intent": "Integral stepped underside",
+      "status": "PASS",
+      "note": "The 4 mm high ledge blends into the bevel and reaches the full 295 mm radius at 10 mm. The lower strip remains closed."
+    },
+    {
+      "id": "J003",
+      "pair": "Base disc / socket",
+      "intent": "Seat in the top annulus",
+      "status": "PASS",
+      "note": "The flat top ends at radius 79 mm. A shallow recess at 74.5 mm leads to a turned ring at 77.5 mm with no doubled skin."
+    },
+    {
+      "id": "J004",
+      "pair": "Socket / lower shaft",
+      "intent": "Continuous central support",
+      "status": "PASS",
+      "note": "The raised lip at 54 to 64 mm radius curls into the 51 mm shaft root. Both levels preserve a positive section."
+    },
+    {
+      "id": "J005",
+      "pair": "Lower shaft / bead",
+      "intent": "Turned transition",
+      "status": "PASS",
+      "note": "The lower flare enters the bead at about 479 mm height and reaches 54.2 mm radius near 502 mm."
+    },
+    {
+      "id": "J006",
+      "pair": "Bead / central hook shaft",
+      "intent": "Neck and recovery",
+      "status": "PASS",
+      "note": "The rounded shoulder returns through the 43.5 mm neck and joins the central post without a split."
+    },
+    {
+      "id": "J007",
+      "pair": "Central hook shaft / middle collar",
+      "intent": "Reinforced hook seat",
+      "status": "PASS",
+      "note": "The post widens into the 53 mm radius band starting near 1158 mm."
+    },
+    {
+      "id": "J008",
+      "pair": "Middle collar / upper shaft",
+      "intent": "Carry the upper stem",
+      "status": "PASS",
+      "note": "The collar returns to the stem near 1222 mm. The axial section stays continuous."
+    },
+    {
+      "id": "J009",
+      "pair": "Upper shaft / upper collar",
+      "intent": "Paired arm support",
+      "status": "PASS",
+      "note": "The upper band begins at 1508 mm and reaches 53 mm radius under both shoes."
+    },
+    {
+      "id": "J010",
+      "pair": "Upper collar / neck and cap",
+      "intent": "Rounded termination",
+      "status": "PASS",
+      "note": "The band ends near 1572 mm. The 45 mm neck closes into the cap at 1740 mm and preserves its rim in the reduced mesh."
+    },
+    {
+      "id": "J011",
+      "pair": "Low shoe / wooden post",
+      "intent": "Conforming metal seat",
+      "status": "PASS",
+      "note": "At azimuth 15 degrees and height 930 mm the shoulder joins the 50 mm radius wood surface and extends to radius 58 mm. The seat follows the local curvature on both sides."
+    },
+    {
+      "id": "J012",
+      "pair": "Low shoe / arm",
+      "intent": "Positive shoulder",
+      "status": "PASS",
+      "note": "The roughly 48 mm tall shoe reduces to a shaft about 32 mm thick. The reduced profile retains about 45 and 31 mm respectively, without a gap."
+    },
+    {
+      "id": "J013",
+      "pair": "Low arm / elbow",
+      "intent": "Bent solid transition",
+      "status": "PASS",
+      "note": "The straight run reaches about 206 mm radius before the bend. The centerline rolls through 25 mm into a return at radius 231 mm."
+    },
+    {
+      "id": "J014",
+      "pair": "Low elbow / cap",
+      "intent": "Round off the raised end",
+      "status": "PASS",
+      "note": "The hook closes at height 1006 mm. Both levels preserve the upturn and keep the outer tip at about 247.1 mm radius inside the pad edge."
+    },
+    {
+      "id": "J015",
+      "pair": "Middle shoe / wooden post",
+      "intent": "Conforming metal seat",
+      "status": "PASS",
+      "note": "At azimuth 225 degrees and height 1190 mm the shoulder joins the 53 mm radius wood surface and extends to radius 61 mm. The seat follows the local curvature on both sides."
+    },
+    {
+      "id": "J016",
+      "pair": "Middle shoe / arm",
+      "intent": "Positive shoulder",
+      "status": "PASS",
+      "note": "The roughly 48 mm tall shoe reduces to a shaft about 32 mm thick. The reduced profile retains about 45 and 31 mm respectively, without a gap."
+    },
+    {
+      "id": "J017",
+      "pair": "Middle arm / elbow",
+      "intent": "Bent solid transition",
+      "status": "PASS",
+      "note": "The straight run reaches about 207 mm radius before the bend. The centerline rolls through 25 mm into a return at radius 232 mm."
+    },
+    {
+      "id": "J018",
+      "pair": "Middle elbow / cap",
+      "intent": "Round off the raised end",
+      "status": "PASS",
+      "note": "The hook closes at height 1266 mm. Both levels preserve the upturn and keep the outer tip at about 248.1 mm radius inside the pad edge."
+    },
+    {
+      "id": "J019",
+      "pair": "High left shoe / wooden post",
+      "intent": "Conforming metal seat",
+      "status": "PASS",
+      "note": "At azimuth 195 degrees and height 1540 mm the shoulder joins the 53 mm radius wood surface and extends to radius 61 mm. The seat follows the local curvature on both sides."
+    },
+    {
+      "id": "J020",
+      "pair": "High left shoe / arm",
+      "intent": "Positive shoulder",
+      "status": "PASS",
+      "note": "The roughly 48 mm tall shoe reduces to a shaft about 32 mm thick. The reduced profile retains about 45 and 31 mm respectively, without a gap."
+    },
+    {
+      "id": "J021",
+      "pair": "High left arm / elbow",
+      "intent": "Bent solid transition",
+      "status": "PASS",
+      "note": "The straight run reaches about 204 mm radius before the bend. The centerline rolls through 25 mm into a return at radius 229 mm."
+    },
+    {
+      "id": "J022",
+      "pair": "High left elbow / cap",
+      "intent": "Round off the raised end",
+      "status": "PASS",
+      "note": "The hook closes at height 1616 mm. Both levels preserve the upturn and keep the outer tip at about 245.1 mm radius inside the pad edge."
+    },
+    {
+      "id": "J023",
+      "pair": "High right shoe / wooden post",
+      "intent": "Conforming metal seat",
+      "status": "PASS",
+      "note": "At azimuth 345 degrees and height 1540 mm the shoulder joins the 53 mm radius wood surface and extends to radius 61 mm. The seat follows the local curvature on both sides."
+    },
+    {
+      "id": "J024",
+      "pair": "High right shoe / arm",
+      "intent": "Positive shoulder",
+      "status": "PASS",
+      "note": "The roughly 48 mm tall shoe reduces to a shaft about 32 mm thick. The reduced profile retains about 45 and 31 mm respectively, without a gap."
+    },
+    {
+      "id": "J025",
+      "pair": "High right arm / elbow",
+      "intent": "Bent solid transition",
+      "status": "PASS",
+      "note": "The straight run reaches about 204 mm radius before the bend. The centerline rolls through 25 mm into a return at radius 229 mm."
+    },
+    {
+      "id": "J026",
+      "pair": "High right elbow / cap",
+      "intent": "Round off the raised end",
+      "status": "PASS",
+      "note": "The hook closes at height 1616 mm. Both levels preserve the upturn and keep the outer tip at about 245.1 mm radius inside the pad edge."
+    },
+    {
+      "id": "J027",
+      "pair": "Disc proxy / floor",
+      "intent": "Match bearing level",
+      "status": "PASS",
+      "note": "The 16 sided proxy starts at zero, reaches 291 mm radius and ends at the disc top at 76 mm."
+    },
+    {
+      "id": "J028",
+      "pair": "Shaft proxy / disc proxy",
+      "intent": "Central seat",
+      "status": "PASS",
+      "note": "The octagonal 51 mm radius shaft starts at 76 mm over the disc and extends continuously to 1740 mm."
+    },
+    {
+      "id": "J029",
+      "pair": "Low arm proxy / shaft proxy",
+      "intent": "Approximate the shoe and arm",
+      "status": "PASS",
+      "note": "The radial box follows the arm at 930 mm. The octagonal shaft leaves about 1.48 mm relief on the center ray, but the full arm footprint intersects it at the shoulder by about 0.31 square mm."
+    },
+    {
+      "id": "J030",
+      "pair": "Low return proxy / arm proxy",
+      "intent": "Pick up the bend",
+      "status": "PASS",
+      "note": "The two boxes meet at the bend near the 231 mm radial station with about 27.5 mm of shared height and no intervening gap."
+    },
+    {
+      "id": "J031",
+      "pair": "Middle arm proxy / shaft proxy",
+      "intent": "Approximate the shoe and arm",
+      "status": "PASS",
+      "note": "The radial box follows the arm at 1190 mm. The center section intersects the shaft and the cross section shares about 9.66 square mm with it."
+    },
+    {
+      "id": "J032",
+      "pair": "Middle return proxy / arm proxy",
+      "intent": "Pick up the bend",
+      "status": "PASS",
+      "note": "The two boxes meet at the bend near the 232 mm radial station with about 27.5 mm of shared height and no intervening gap."
+    },
+    {
+      "id": "J033",
+      "pair": "High left arm proxy / shaft proxy",
+      "intent": "Approximate the shoe and arm",
+      "status": "PASS",
+      "note": "The radial box follows the arm at 1540 mm. The octagonal shaft leaves about 1.48 mm relief on the center ray, but the full arm footprint intersects it at the shoulder by about 0.31 square mm."
+    },
+    {
+      "id": "J034",
+      "pair": "High left return proxy / arm proxy",
+      "intent": "Pick up the bend",
+      "status": "PASS",
+      "note": "The two boxes meet at the bend near the 229 mm radial station with about 27.5 mm of shared height and no intervening gap."
+    },
+    {
+      "id": "J035",
+      "pair": "High right arm proxy / shaft proxy",
+      "intent": "Approximate the shoe and arm",
+      "status": "PASS",
+      "note": "The radial box follows the arm at 1540 mm. The octagonal shaft leaves about 1.48 mm relief on the center ray, but the full arm footprint intersects it at the shoulder by about 0.31 square mm."
+    },
+    {
+      "id": "J036",
+      "pair": "High right return proxy / arm proxy",
+      "intent": "Pick up the bend",
+      "status": "PASS",
+      "note": "The two boxes meet at the bend near the 229 mm radial station with about 27.5 mm of shared height and no intervening gap."
+    }
+  ],
+  "evidence_inspected": [
+    "01_hero_blind.png",
+    "02_multiview_sheet.png",
+    "03_clay_wire_sheet.png",
+    "04_closeup_joints.png",
+    "05_cross_section.png",
+    "06_export_reimport_compare.png",
+    "reimport_metrics.json",
+    "metrics.json",
+    "floor-coat-rack.glb",
+    "floor-coat-rack.fbx",
+    "floor-coat-rack_lod1.fbx",
+    "floor-coat-rack_collider.fbx",
+    "textures/albedo.png",
+    "textures/normal.png",
+    "textures/ao.png",
+    "textures/roughness.png",
+    "textures/metallic.png",
+    "textures/metallic_smoothness.png",
+    "previews/hero.webp",
+    "previews/closeup.webp",
+    "previews/front.webp",
+    "previews/back.webp",
+    "previews/side.webp",
+    "previews/top.webp"
+  ],
+  "artifact_sha256": {
+    "floor-coat-rack.fbx": "9d75b63d460da5fea69c5c7d1e95c1f3ca196eee999c541dec718a0a35d3e79a",
+    "floor-coat-rack.glb": "ce478c49ae5f81a857e0fc2740dfb3048668b9d07325c90b53220084b1823738",
+    "floor-coat-rack_collider.fbx": "48d17d2f71ba91fa5402cf625b4a4db3d1fc95dcffb4d452343b1ec5d68cf83c",
+    "floor-coat-rack_lod1.fbx": "26b48abb40ae409b26f1ce5812c022ec6489667647370c55b1151bc139c1c4dd"
+  }
+}

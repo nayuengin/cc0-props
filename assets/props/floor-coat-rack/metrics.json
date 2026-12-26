@@ -1,0 +1,215 @@
+{
+  "prop_id": "floor-coat-rack",
+  "budget_tier": "furniture",
+  "budget_range_tris": [
+    600,
+    8000
+  ],
+  "triangles": 7944,
+  "polygons": 4488,
+  "vertices": 3974,
+  "invalid_vertices": 0,
+  "degenerate_faces": 0,
+  "zero_length_edges": 0,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "loose_vertices": 0,
+  "missing_material_faces": 0,
+  "uv_layers_min": 2,
+  "bbox_min_m": [
+    -0.295,
+    -0.295,
+    0.0
+  ],
+  "bbox_max_m": [
+    0.295,
+    0.295,
+    1.74
+  ],
+  "dimensions_m": [
+    0.59,
+    0.59,
+    1.74
+  ],
+  "center_of_mass_m": [
+    0.00082,
+    -0.00307,
+    0.49792
+  ],
+  "stability_margin_m": 0.29146,
+  "wall_mounted": false,
+  "grounded_ok": true,
+  "centered_ok": true,
+  "stable_ok": true,
+  "within_budget": true,
+  "hard_gate_pass": true,
+  "hard_gate_errors": [],
+  "parts": [
+    {
+      "name": "Coat rack",
+      "triangles": 7944,
+      "vertices": 3974,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_floor-coat-rack"
+      ],
+      "bbox_min_m": [
+        -0.295,
+        -0.295,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.295,
+        0.295,
+        1.74
+      ]
+    }
+  ],
+  "built_at_utc": "2026-12-26T03:31:06.662671+00:00",
+  "blender_version": "4.5.13 LTS",
+  "texture_resolution": 2048,
+  "has_lod1": true,
+  "lod1_triangles": 4072,
+  "collider_triangles": 184,
+  "collider_mode": "compound",
+  "has_glass": false,
+  "has_emission": false,
+  "files": {
+    "fbx": {
+      "name": "floor-coat-rack.fbx",
+      "bytes": 558268,
+      "sha256": "9d75b63d460da5fea69c5c7d1e95c1f3ca196eee999c541dec718a0a35d3e79a"
+    },
+    "glb": {
+      "name": "floor-coat-rack.glb",
+      "bytes": 10126032,
+      "sha256": "ce478c49ae5f81a857e0fc2740dfb3048668b9d07325c90b53220084b1823738"
+    },
+    "collider": {
+      "name": "floor-coat-rack_collider.fbx",
+      "bytes": 29356,
+      "sha256": "48d17d2f71ba91fa5402cf625b4a4db3d1fc95dcffb4d452343b1ec5d68cf83c"
+    },
+    "lod1": {
+      "name": "floor-coat-rack_lod1.fbx",
+      "bytes": 298444,
+      "sha256": "26b48abb40ae409b26f1ce5812c022ec6489667647370c55b1151bc139c1c4dd"
+    }
+  },
+  "textures": {
+    "albedo": {
+      "name": "albedo.png",
+      "bytes": 2987856
+    },
+    "roughness": {
+      "name": "roughness.png",
+      "bytes": 1734612
+    },
+    "metallic": {
+      "name": "metallic.png",
+      "bytes": 17146
+    },
+    "normal": {
+      "name": "normal.png",
+      "bytes": 2370647
+    },
+    "ao": {
+      "name": "ao.png",
+      "bytes": 1185521
+    },
+    "metallic_smoothness": {
+      "name": "metallic_smoothness.png",
+      "bytes": 2479740
+    }
+  },
+  "reimport": {
+    "fbx": {
+      "ok": true,
+      "file": "floor-coat-rack.fbx",
+      "file_bytes": 558268,
+      "mesh_objects": 1,
+      "vertices": 3974,
+      "triangles": 7944,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_floor-coat-rack"
+      ],
+      "bbox_min_m": [
+        -0.295,
+        -0.295,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.295,
+        0.295,
+        1.74
+      ],
+      "dimensions_m": [
+        0.59,
+        0.59,
+        1.74
+      ]
+    },
+    "lod1": {
+      "ok": true,
+      "file": "floor-coat-rack_lod1.fbx",
+      "file_bytes": 298444,
+      "mesh_objects": 1,
+      "vertices": 2038,
+      "triangles": 4072,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_floor-coat-rack"
+      ],
+      "bbox_min_m": [
+        -0.295,
+        -0.295,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.295,
+        0.295,
+        1.74
+      ],
+      "dimensions_m": [
+        0.59,
+        0.59,
+        1.74
+      ]
+    },
+    "glb": {
+      "ok": true,
+      "file": "floor-coat-rack.glb",
+      "file_bytes": 10126032,
+      "mesh_objects": 1,
+      "vertices": 5307,
+      "triangles": 7944,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_floor-coat-rack"
+      ],
+      "bbox_min_m": [
+        -0.295,
+        -0.295,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.295,
+        0.295,
+        1.74
+      ],
+      "dimensions_m": [
+        0.59,
+        0.59,
+        1.74
+      ]
+    }
+  }
+}

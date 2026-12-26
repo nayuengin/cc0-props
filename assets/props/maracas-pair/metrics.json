@@ -1,0 +1,235 @@
+{
+  "prop_id": "maracas-pair",
+  "budget_tier": "small",
+  "budget_range_tris": [
+    150,
+    2000
+  ],
+  "triangles": 1920,
+  "polygons": 1000,
+  "vertices": 964,
+  "invalid_vertices": 0,
+  "degenerate_faces": 0,
+  "zero_length_edges": 0,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "loose_vertices": 0,
+  "missing_material_faces": 0,
+  "uv_layers_min": 2,
+  "bbox_min_m": [
+    -0.102,
+    -0.11509,
+    0.0
+  ],
+  "bbox_max_m": [
+    0.102,
+    0.11509,
+    0.09781
+  ],
+  "dimensions_m": [
+    0.204,
+    0.23018,
+    0.09781
+  ],
+  "center_of_mass_m": [
+    0.0,
+    0.02604,
+    0.044
+  ],
+  "stability_margin_m": 0.01581,
+  "wall_mounted": false,
+  "grounded_ok": true,
+  "centered_ok": true,
+  "stable_ok": true,
+  "within_budget": true,
+  "hard_gate_pass": true,
+  "hard_gate_errors": [],
+  "parts": [
+    {
+      "name": "Sun",
+      "triangles": 960,
+      "vertices": 482,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_maracas-pair"
+      ],
+      "bbox_min_m": [
+        -0.102,
+        -0.1151,
+        0.0
+      ],
+      "bbox_max_m": [
+        -0.006,
+        0.1151,
+        0.0978
+      ]
+    },
+    {
+      "name": "Lozenge",
+      "triangles": 960,
+      "vertices": 482,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_maracas-pair"
+      ],
+      "bbox_min_m": [
+        0.006,
+        -0.1151,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.102,
+        0.1151,
+        0.0978
+      ]
+    }
+  ],
+  "built_at_utc": "2026-12-26T03:48:46.932275+00:00",
+  "blender_version": "4.5.13 LTS",
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "lod1_triangles": 1152,
+  "collider_triangles": 240,
+  "collider_mode": "convex",
+  "has_glass": false,
+  "has_emission": false,
+  "files": {
+    "fbx": {
+      "name": "maracas-pair.fbx",
+      "bytes": 150060,
+      "sha256": "c2f82620fef8a81079529f026fadc1b127c5964b610ababf1127a3bb3506e82f"
+    },
+    "glb": {
+      "name": "maracas-pair.glb",
+      "bytes": 3356856,
+      "sha256": "75642a7d2321e0fc2c005c0f6e22c8397f4148d4d25e33bf83fc38b5efb4ad5a"
+    },
+    "collider": {
+      "name": "maracas-pair_collider.fbx",
+      "bytes": 20748,
+      "sha256": "9c3878e4015b97683da8bd34ea1997674b18ff98d65af18a04dbd72c312f50e2"
+    },
+    "lod1": {
+      "name": "maracas-pair_lod1.fbx",
+      "bytes": 96652,
+      "sha256": "3bd9c2c08e9dae3a41fb4ff5b52d36c26298cd831a781b91c66f7e678a2abf92"
+    }
+  },
+  "textures": {
+    "albedo": {
+      "name": "albedo.png",
+      "bytes": 1120925
+    },
+    "roughness": {
+      "name": "roughness.png",
+      "bytes": 417215
+    },
+    "metallic": {
+      "name": "metallic.png",
+      "bytes": 1097
+    },
+    "normal": {
+      "name": "normal.png",
+      "bytes": 1024908
+    },
+    "ao": {
+      "name": "ao.png",
+      "bytes": 296626
+    },
+    "metallic_smoothness": {
+      "name": "metallic_smoothness.png",
+      "bytes": 582158
+    }
+  },
+  "reimport": {
+    "fbx": {
+      "ok": true,
+      "file": "maracas-pair.fbx",
+      "file_bytes": 150060,
+      "mesh_objects": 1,
+      "vertices": 964,
+      "triangles": 1920,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_maracas-pair"
+      ],
+      "bbox_min_m": [
+        -0.102,
+        -0.11509,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.102,
+        0.11509,
+        0.09781
+      ],
+      "dimensions_m": [
+        0.204,
+        0.23018,
+        0.09781
+      ]
+    },
+    "lod1": {
+      "ok": true,
+      "file": "maracas-pair_lod1.fbx",
+      "file_bytes": 96652,
+      "mesh_objects": 1,
+      "vertices": 580,
+      "triangles": 1152,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_maracas-pair"
+      ],
+      "bbox_min_m": [
+        -0.102,
+        -0.11525,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.102,
+        0.11493,
+        0.09781
+      ],
+      "dimensions_m": [
+        0.204,
+        0.23018,
+        0.09781
+      ]
+    },
+    "glb": {
+      "ok": true,
+      "file": "maracas-pair.glb",
+      "file_bytes": 3356856,
+      "mesh_objects": 1,
+      "vertices": 1134,
+      "triangles": 1920,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_maracas-pair"
+      ],
+      "bbox_min_m": [
+        -0.102,
+        -0.11509,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.102,
+        0.11509,
+        0.09781
+      ],
+      "dimensions_m": [
+        0.204,
+        0.23018,
+        0.09781
+      ]
+    }
+  }
+}

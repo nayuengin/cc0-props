@@ -1,0 +1,215 @@
+{
+  "prop_id": "ehomaki-roll",
+  "budget_tier": "small",
+  "budget_range_tris": [
+    150,
+    2000
+  ],
+  "triangles": 1974,
+  "polygons": 1034,
+  "vertices": 989,
+  "invalid_vertices": 0,
+  "degenerate_faces": 0,
+  "zero_length_edges": 0,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "loose_vertices": 0,
+  "missing_material_faces": 0,
+  "uv_layers_min": 2,
+  "bbox_min_m": [
+    -0.0275,
+    -0.0275,
+    0.0
+  ],
+  "bbox_max_m": [
+    0.0275,
+    0.0275,
+    0.1
+  ],
+  "dimensions_m": [
+    0.055,
+    0.055,
+    0.1
+  ],
+  "center_of_mass_m": [
+    0.0,
+    5e-05,
+    0.04998
+  ],
+  "stability_margin_m": 0.027,
+  "wall_mounted": false,
+  "grounded_ok": true,
+  "centered_ok": true,
+  "stable_ok": true,
+  "within_budget": true,
+  "hard_gate_pass": true,
+  "hard_gate_errors": [],
+  "parts": [
+    {
+      "name": "Ehomaki",
+      "triangles": 1974,
+      "vertices": 989,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_ehomaki-roll"
+      ],
+      "bbox_min_m": [
+        -0.0275,
+        -0.0275,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.0275,
+        0.0275,
+        0.1
+      ]
+    }
+  ],
+  "built_at_utc": "2026-12-26T02:35:33.072369+00:00",
+  "blender_version": "4.5.13 LTS",
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "lod1_triangles": 918,
+  "collider_triangles": 82,
+  "collider_mode": "grounded_convex",
+  "has_glass": false,
+  "has_emission": false,
+  "files": {
+    "fbx": {
+      "name": "ehomaki-roll.fbx",
+      "bytes": 171036,
+      "sha256": "d889f08f411f213802fcf93937a033d965b8415cee30cd211d4060388c146c57"
+    },
+    "glb": {
+      "name": "ehomaki-roll.glb",
+      "bytes": 3278804,
+      "sha256": "ac10c55dd6dd8459cdc3f872877d5867c2eb44d51c5f1039eabdcc88e1901155"
+    },
+    "collider": {
+      "name": "ehomaki-roll_collider.fbx",
+      "bytes": 14476,
+      "sha256": "4e974763713da7990829bf5a11719358da0cac03e44cea6aa37fbdea62387c97"
+    },
+    "lod1": {
+      "name": "ehomaki-roll_lod1.fbx",
+      "bytes": 93644,
+      "sha256": "e89541b99356dfd9861316eefe7b7040a7f86f0cf5928c2e8608cbaf164d3ebb"
+    }
+  },
+  "textures": {
+    "albedo": {
+      "name": "albedo.png",
+      "bytes": 965475
+    },
+    "roughness": {
+      "name": "roughness.png",
+      "bytes": 428366
+    },
+    "metallic": {
+      "name": "metallic.png",
+      "bytes": 1097
+    },
+    "normal": {
+      "name": "normal.png",
+      "bytes": 1258756
+    },
+    "ao": {
+      "name": "ao.png",
+      "bytes": 141627
+    },
+    "metallic_smoothness": {
+      "name": "metallic_smoothness.png",
+      "bytes": 596099
+    }
+  },
+  "reimport": {
+    "fbx": {
+      "ok": true,
+      "file": "ehomaki-roll.fbx",
+      "file_bytes": 171036,
+      "mesh_objects": 1,
+      "vertices": 989,
+      "triangles": 1974,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_ehomaki-roll"
+      ],
+      "bbox_min_m": [
+        -0.0275,
+        -0.0275,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.0275,
+        0.0275,
+        0.1
+      ],
+      "dimensions_m": [
+        0.055,
+        0.055,
+        0.1
+      ]
+    },
+    "lod1": {
+      "ok": true,
+      "file": "ehomaki-roll_lod1.fbx",
+      "file_bytes": 93644,
+      "mesh_objects": 1,
+      "vertices": 461,
+      "triangles": 918,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_ehomaki-roll"
+      ],
+      "bbox_min_m": [
+        -0.0275,
+        -0.0275,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.0275,
+        0.0275,
+        0.1
+      ],
+      "dimensions_m": [
+        0.055,
+        0.055,
+        0.1
+      ]
+    },
+    "glb": {
+      "ok": true,
+      "file": "ehomaki-roll.glb",
+      "file_bytes": 3278804,
+      "mesh_objects": 1,
+      "vertices": 1107,
+      "triangles": 1974,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_ehomaki-roll"
+      ],
+      "bbox_min_m": [
+        -0.0275,
+        -0.0275,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.0275,
+        0.0275,
+        0.1
+      ],
+      "dimensions_m": [
+        0.055,
+        0.055,
+        0.1
+      ]
+    }
+  }
+}

@@ -1,0 +1,215 @@
+{
+  "prop_id": "steel-filing-cabinet",
+  "budget_tier": "furniture",
+  "budget_range_tris": [
+    600,
+    8000
+  ],
+  "triangles": 5888,
+  "polygons": 3479,
+  "vertices": 2952,
+  "invalid_vertices": 0,
+  "degenerate_faces": 0,
+  "zero_length_edges": 0,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "loose_vertices": 0,
+  "missing_material_faces": 0,
+  "uv_layers_min": 2,
+  "bbox_min_m": [
+    -0.31,
+    -0.23,
+    0.0
+  ],
+  "bbox_max_m": [
+    0.31,
+    0.23,
+    0.72
+  ],
+  "dimensions_m": [
+    0.62,
+    0.46,
+    0.72
+  ],
+  "center_of_mass_m": [
+    0.0,
+    0.01216,
+    0.35497
+  ],
+  "stability_margin_m": 0.19366,
+  "wall_mounted": false,
+  "grounded_ok": true,
+  "centered_ok": true,
+  "stable_ok": true,
+  "within_budget": true,
+  "hard_gate_pass": true,
+  "hard_gate_errors": [],
+  "parts": [
+    {
+      "name": "File cabinet",
+      "triangles": 5888,
+      "vertices": 2952,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_steel-filing-cabinet"
+      ],
+      "bbox_min_m": [
+        -0.31,
+        -0.23,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.31,
+        0.23,
+        0.72
+      ]
+    }
+  ],
+  "built_at_utc": "2026-12-26T03:17:21.972295+00:00",
+  "blender_version": "4.5.13 LTS",
+  "texture_resolution": 2048,
+  "has_lod1": true,
+  "lod1_triangles": 4360,
+  "collider_triangles": 60,
+  "collider_mode": "boxes",
+  "has_glass": false,
+  "has_emission": false,
+  "files": {
+    "fbx": {
+      "name": "steel-filing-cabinet.fbx",
+      "bytes": 482524,
+      "sha256": "261e2bcb969168c9b1c7d19bf0ef6907f7aa9cce6fb350cc8e0a0e4130bfb9cb"
+    },
+    "glb": {
+      "name": "steel-filing-cabinet.glb",
+      "bytes": 8632984,
+      "sha256": "fcf9e14b74cc039e31214d42fa22bf0c16a4b62e180317114c2ae6764d3d2d05"
+    },
+    "collider": {
+      "name": "steel-filing-cabinet_collider.fbx",
+      "bytes": 19116,
+      "sha256": "76efc2f23ffc6f8d67f64b72581fa8305b4cc319ecc7cfe5b4bacb52be2476f0"
+    },
+    "lod1": {
+      "name": "steel-filing-cabinet_lod1.fbx",
+      "bytes": 370972,
+      "sha256": "8f09f94f47a85c9dd101aa14daec39de338c0fd6f15ef7492a7cd897bd1c6a2f"
+    }
+  },
+  "textures": {
+    "albedo": {
+      "name": "albedo.png",
+      "bytes": 2511523
+    },
+    "roughness": {
+      "name": "roughness.png",
+      "bytes": 1567652
+    },
+    "metallic": {
+      "name": "metallic.png",
+      "bytes": 17081
+    },
+    "normal": {
+      "name": "normal.png",
+      "bytes": 2295849
+    },
+    "ao": {
+      "name": "ao.png",
+      "bytes": 481249
+    },
+    "metallic_smoothness": {
+      "name": "metallic_smoothness.png",
+      "bytes": 2252863
+    }
+  },
+  "reimport": {
+    "fbx": {
+      "ok": true,
+      "file": "steel-filing-cabinet.fbx",
+      "file_bytes": 482524,
+      "mesh_objects": 1,
+      "vertices": 2952,
+      "triangles": 5888,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_steel-filing-cabinet"
+      ],
+      "bbox_min_m": [
+        -0.31,
+        -0.23,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.31,
+        0.23,
+        0.72
+      ],
+      "dimensions_m": [
+        0.62,
+        0.46,
+        0.72
+      ]
+    },
+    "lod1": {
+      "ok": true,
+      "file": "steel-filing-cabinet_lod1.fbx",
+      "file_bytes": 370972,
+      "mesh_objects": 1,
+      "vertices": 2188,
+      "triangles": 4360,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_steel-filing-cabinet"
+      ],
+      "bbox_min_m": [
+        -0.31,
+        -0.23,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.31,
+        0.23,
+        0.72
+      ],
+      "dimensions_m": [
+        0.62,
+        0.46,
+        0.72
+      ]
+    },
+    "glb": {
+      "ok": true,
+      "file": "steel-filing-cabinet.glb",
+      "file_bytes": 8632984,
+      "mesh_objects": 1,
+      "vertices": 4813,
+      "triangles": 5888,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_steel-filing-cabinet"
+      ],
+      "bbox_min_m": [
+        -0.31,
+        -0.23,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.31,
+        0.23,
+        0.72
+      ],
+      "dimensions_m": [
+        0.62,
+        0.46,
+        0.72
+      ]
+    }
+  }
+}

@@ -1,0 +1,261 @@
+{
+  "prop_id": "draining-soap-dish",
+  "round": 5,
+  "reviewed_at": "2026-12-26T03:11:08.751627+00:00",
+  "verdict": "PASS",
+  "severity_counts": {
+    "S0": 0,
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+  },
+  "findings": [],
+  "blind_identification": "A low, elongated white soap dish on a shallow foot, with a blue band just below the rim.",
+  "summary": "The raised runners and collecting channels are clear in transverse sections and in oblique views of the exported pieces. I inspected all six raw sheets and six previews. Both full exports have 1,944 triangles and the reduced FBX has 1,496. The dish remains one closed outward-oriented solid with no self-intersections. UV0 and UV1 have no collapsed triangles or positive-area overlaps under either FBX diagonal. The 138 by 72 by 27 mm envelope and the runner heights agree across the three reimport views and files.",
+  "structural_review": {
+    "fastening": "Foot, recessed underside, basin, three runners and turned rim share a single continuous ceramic shell. The exposed raised features taper back into the basin at both ends. There are no applied floating strips or separate feet.",
+    "load_path": "The three crests rise 6 mm above the water channels. Their roots spread the load into an approximately 8 mm central floor, which spans to the annular foot. The rim bridges the outer wall and inner return.",
+    "stability": "The 112 coplanar foot vertices define a centered 100 by 48 mm outer footprint. The uniform-volume center projects 23.94 mm inside the support boundary at both resolutions. The recessed field above the surface cannot rock the dish.",
+    "material_grain_direction": "The nonmetallic glaze has no directional grain. A narrow blue bevel tracks the whole rim. Interior samples across all 112 blue triangles on each export retain the band color, with red values 65 to 66. Normals agree at shared positions along the band, including its four turns. All six 1024 px maps match the embedded or derived channels."
+  },
+  "parts_checked": [
+    {
+      "id": "P001",
+      "name": "Recessed underside",
+      "status": "PASS"
+    },
+    {
+      "id": "P002",
+      "name": "Annular foot",
+      "status": "PASS"
+    },
+    {
+      "id": "P003",
+      "name": "Tapered outer wall",
+      "status": "PASS"
+    },
+    {
+      "id": "P004",
+      "name": "Rolled lip and blue line",
+      "status": "PASS"
+    },
+    {
+      "id": "P005",
+      "name": "Inner wall",
+      "status": "PASS"
+    },
+    {
+      "id": "P006",
+      "name": "Ridged basin floor",
+      "status": "PASS"
+    },
+    {
+      "id": "P007",
+      "name": "Front runner",
+      "status": "PASS"
+    },
+    {
+      "id": "P008",
+      "name": "Center runner",
+      "status": "PASS"
+    },
+    {
+      "id": "P009",
+      "name": "Back runner",
+      "status": "PASS"
+    },
+    {
+      "id": "P010",
+      "name": "Convex collision proxy",
+      "status": "PASS"
+    }
+  ],
+  "joints_checked": [
+    {
+      "id": "J001",
+      "pair": "Foot / supporting plane",
+      "intent": "support",
+      "status": "PASS",
+      "note": "Both transverse and longitudinal cuts show 3 mm wide contact flats, centered around the 3 mm high underside recess."
+    },
+    {
+      "id": "J002",
+      "pair": "Foot / underside",
+      "intent": "join",
+      "status": "PASS",
+      "note": "The inner edge rises continuously to the recessed floor without a loose ring. The simplified return preserves the gap."
+    },
+    {
+      "id": "J003",
+      "pair": "Foot / outer wall",
+      "intent": "join",
+      "status": "PASS",
+      "note": "A flared shoulder joins the base to the curved body at the 5 to 7 mm levels."
+    },
+    {
+      "id": "J004",
+      "pair": "Underside / basin floor",
+      "intent": "thickness",
+      "status": "PASS",
+      "note": "Channel bottoms at 11 mm sit above the 3 mm underside. There is no cut through the base."
+    },
+    {
+      "id": "J005",
+      "pair": "Front outer wall / rim",
+      "intent": "join",
+      "status": "PASS",
+      "note": "The outer edge at 25.3 mm turns into the 27 mm crown. The blue bevel is continuous through both adjoining corners in the full and reduced models."
+    },
+    {
+      "id": "J006",
+      "pair": "Front rim / inner wall",
+      "intent": "return",
+      "status": "PASS",
+      "note": "The lip returns inward to 26.2 mm before descending to the open basin. The 15 mm level lies well inside the outer profile."
+    },
+    {
+      "id": "J007",
+      "pair": "Rear outer wall / rim",
+      "intent": "join",
+      "status": "PASS",
+      "note": "The outer edge at 25.3 mm turns into the 27 mm crown. The blue bevel is continuous through both adjoining corners in the full and reduced models."
+    },
+    {
+      "id": "J008",
+      "pair": "Rear rim / inner wall",
+      "intent": "return",
+      "status": "PASS",
+      "note": "The lip returns inward to 26.2 mm before descending to the open basin. The 15 mm level lies well inside the outer profile."
+    },
+    {
+      "id": "J009",
+      "pair": "Left end outer wall / rim",
+      "intent": "join",
+      "status": "PASS",
+      "note": "The outer edge at 25.3 mm turns into the 27 mm crown. The blue bevel is continuous through both adjoining corners in the full and reduced models."
+    },
+    {
+      "id": "J010",
+      "pair": "Left end rim / inner wall",
+      "intent": "return",
+      "status": "PASS",
+      "note": "The lip returns inward to 26.2 mm before descending to the open basin. The 15 mm level lies well inside the outer profile."
+    },
+    {
+      "id": "J011",
+      "pair": "Right end outer wall / rim",
+      "intent": "join",
+      "status": "PASS",
+      "note": "The outer edge at 25.3 mm turns into the 27 mm crown. The blue bevel is continuous through both adjoining corners in the full and reduced models."
+    },
+    {
+      "id": "J012",
+      "pair": "Right end rim / inner wall",
+      "intent": "return",
+      "status": "PASS",
+      "note": "The lip returns inward to 26.2 mm before descending to the open basin. The 15 mm level lies well inside the outer profile."
+    },
+    {
+      "id": "J013",
+      "pair": "Front runner / floor",
+      "intent": "support",
+      "status": "PASS",
+      "note": "The 17 mm crest at transverse coordinate -13.2 mm blends down to the 11 mm basin through solid sloping flanks."
+    },
+    {
+      "id": "J014",
+      "pair": "Front runner / left end",
+      "intent": "transition",
+      "status": "PASS",
+      "note": "The crest slopes down through the approximately 16.94 and 13.43 mm end stations and merges with the collection surface. No exposed cap or intersecting strip."
+    },
+    {
+      "id": "J015",
+      "pair": "Front runner / right end",
+      "intent": "transition",
+      "status": "PASS",
+      "note": "The crest slopes down through the approximately 16.94 and 13.43 mm end stations and merges with the collection surface. No exposed cap or intersecting strip."
+    },
+    {
+      "id": "J016",
+      "pair": "Center runner / floor",
+      "intent": "support",
+      "status": "PASS",
+      "note": "The 17 mm crest at transverse coordinate 0 mm blends down to the 11 mm basin through solid sloping flanks."
+    },
+    {
+      "id": "J017",
+      "pair": "Center runner / left end",
+      "intent": "transition",
+      "status": "PASS",
+      "note": "The crest slopes down through the approximately 16.94 and 13.43 mm end stations and merges with the collection surface. No exposed cap or intersecting strip."
+    },
+    {
+      "id": "J018",
+      "pair": "Center runner / right end",
+      "intent": "transition",
+      "status": "PASS",
+      "note": "The crest slopes down through the approximately 16.94 and 13.43 mm end stations and merges with the collection surface. No exposed cap or intersecting strip."
+    },
+    {
+      "id": "J019",
+      "pair": "Back runner / floor",
+      "intent": "support",
+      "status": "PASS",
+      "note": "The 17 mm crest at transverse coordinate 13.2 mm blends down to the 11 mm basin through solid sloping flanks."
+    },
+    {
+      "id": "J020",
+      "pair": "Back runner / left end",
+      "intent": "transition",
+      "status": "PASS",
+      "note": "The crest slopes down through the approximately 16.94 and 13.43 mm end stations and merges with the collection surface. No exposed cap or intersecting strip."
+    },
+    {
+      "id": "J021",
+      "pair": "Back runner / right end",
+      "intent": "transition",
+      "status": "PASS",
+      "note": "The crest slopes down through the approximately 16.94 and 13.43 mm end stations and merges with the collection surface. No exposed cap or intersecting strip."
+    },
+    {
+      "id": "J022",
+      "pair": "Convex proxy / exterior",
+      "intent": "approximate envelope",
+      "status": "PASS",
+      "note": "One closed 36-triangle convex body has a 134 by 72 by 27 mm envelope and eight floor vertices. Ground hull overlap is 93.8 percent. The proxy spans the open basin and underside recess, with the largest inward approximation about 7.24 mm at the rounded shoulder."
+    }
+  ],
+  "evidence_inspected": [
+    "01_hero_blind.png",
+    "02_multiview_sheet.png",
+    "03_clay_wire_sheet.png",
+    "04_closeup_joints.png",
+    "05_cross_section.png",
+    "06_export_reimport_compare.png",
+    "reimport_metrics.json",
+    "metrics.json",
+    "draining-soap-dish.glb",
+    "draining-soap-dish.fbx",
+    "draining-soap-dish_lod1.fbx",
+    "draining-soap-dish_collider.fbx",
+    "textures/albedo.png",
+    "textures/normal.png",
+    "textures/ao.png",
+    "textures/roughness.png",
+    "textures/metallic.png",
+    "textures/metallic_smoothness.png",
+    "previews/hero.webp",
+    "previews/closeup.webp",
+    "previews/front.webp",
+    "previews/back.webp",
+    "previews/side.webp",
+    "previews/top.webp"
+  ],
+  "artifact_sha256": {
+    "draining-soap-dish.fbx": "eb11f2da22b7e8ccef00cebf909a746547cbb304eec171ea6a401d86becb2494",
+    "draining-soap-dish.glb": "8c6f8a3911b429e9bbda1808a472b6480ca4a29edfd7ef2d0ac3ca4b7db10b57",
+    "draining-soap-dish_collider.fbx": "78d45df467ae7242d9439531369f9db56e19c4306c4f1a73f439bc8b881edb8e",
+    "draining-soap-dish_lod1.fbx": "de525c8dce112c3b501450712d5edd5a996b07122e996a6174cef82326255928"
+  }
+}

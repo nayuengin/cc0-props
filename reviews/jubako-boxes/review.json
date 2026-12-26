@@ -1,0 +1,106 @@
+{
+  "prop_id": "jubako-boxes",
+  "round": 3,
+  "reviewed_at": "2026-12-26T11:53:10+09:00",
+  "blind_identification": "A three-tier Japanese jubako food box with a close-fitting lid, black lacquer, red rims and gold pine motifs.",
+  "evidence_inspected": [
+    "01_hero_blind.png",
+    "02_multiview_sheet.png",
+    "03_clay_wire_sheet.png",
+    "04_closeup_joints.png",
+    "05_cross_section.png",
+    "06_export_reimport_compare.png"
+  ],
+  "parts_checked": [
+    {
+      "id": "0",
+      "name": "Lower tray with flat red underside and black side wall, 0-56",
+      "status": "PASS"
+    },
+    {
+      "id": "1",
+      "name": "Middle tray with recessed foot and red interior, 53-112",
+      "status": "PASS"
+    },
+    {
+      "id": "2",
+      "name": "Upper tray with recessed foot and red interior, 109-168",
+      "status": "PASS"
+    },
+    {
+      "id": "3",
+      "name": "Lid with red underside and dark top, 165-180",
+      "status": "PASS"
+    },
+    {
+      "id": "C",
+      "name": "Convex proxy for the closed stack",
+      "status": "PASS"
+    }
+  ],
+  "joints_checked": [
+    {
+      "id": "J01",
+      "pair": "0 to floor",
+      "intent": "Seat the lower tray",
+      "status": "PASS",
+      "note": "Flat at zero over the full central sole at both levels. All four corners turn up evenly."
+    },
+    {
+      "id": "J02",
+      "pair": "0 to 1",
+      "intent": "Locate at 56 and carry the next piece",
+      "status": "PASS",
+      "note": "Section at (87.80,0.82) gives paired faces at 56 with zero gap. The register reaches 53. Projecting the entire bearing loop onto the rim leaves inner and outer margins of at least 0.927 and 1.255, or 0.886 and 1.201 at LOD1. No corner bypasses the seat."
+    },
+    {
+      "id": "J03",
+      "pair": "1 to 2",
+      "intent": "Locate at 112 and carry the next piece",
+      "status": "PASS",
+      "note": "Section at (87.80,0.82) gives paired faces at 112 with zero gap. The register reaches 109. Projecting the entire bearing loop onto the rim leaves inner and outer margins of at least 0.927 and 1.255, or 0.886 and 1.201 at LOD1. No corner bypasses the seat."
+    },
+    {
+      "id": "J04",
+      "pair": "2 to 3",
+      "intent": "Locate at 168 and carry the next piece",
+      "status": "PASS",
+      "note": "Section at (87.80,0.82) gives paired faces at 168 with zero gap. The register reaches 165. Projecting the entire bearing loop onto the rim leaves inner and outer margins of at least 0.927 and 1.255, or 0.886 and 1.201 at LOD1. No corner bypasses the seat."
+    },
+    {
+      "id": "J05",
+      "pair": "C to floor",
+      "intent": "Preserve table contact",
+      "status": "PASS",
+      "note": "Eight coplanar ground points at zero. Center well inside the projected rim."
+    }
+  ],
+  "findings": [],
+  "summary": "The stacked trays read separately under flat and grazing light. Removing each upper shell in turn reveals a complete red bowl and a stepped seat. The narrow shadow at each corner follows the return of that seat. Three closed bearing loops keep the stack grounded through all four corners in both meshes.",
+  "structural_review": {
+    "fastening": "Each upper piece locates on a 3 mm deep register. Its 87.80 half-width ridge bears continuously on the shoulder between 86.84 and 89.10. The inset below it expands from 84.90 to 85.62 inside the 86.20 half-width opening.",
+    "load_path": "The lid rests at 168, the upper bowl at 112 and the middle bowl at 56. Each joint carries load through a closed line of contact, 692.92 long at full detail and 692.45 at LOD1, into the 4.8 thick perimeter walls. A section at (5,0.82) crosses solid intervals 0-6.1, 53-62.1, 109-118.1 and 165-180 with three clear depths of 46.9.",
+    "stability": "The flat sole at 0 has 16 / 12 triangles covering 30187.08 / 30183.76 square mm. The volume centroid is on the central axis at height 100.78 / 100.72 with 86.9 of support margin.",
+    "material_grain_direction": "Gloss follows the rounded rims. Isolated shells show red returns and dark exteriors. Pine sprays follow the folded sides and end above the red rims. The rear remains largely plain. The gold mask stays on the three bowls including the side returns, off the lid. No wood direction is exposed."
+  },
+  "measurements": {
+    "sha256": {
+      "jubako-boxes.glb": "9e171dd1af5526b4049cda8380d6ef27aca1d1c55fe071f93cd66833ad21cf4e",
+      "jubako-boxes.fbx": "bdccbbe7379c2d8f5852a5685248a97d9c83eab46f2c99b651fbdb6a04fbbe49",
+      "jubako-boxes_lod1.fbx": "ee43625aa08f74bca0d6a7847ba8ef1e191aa14bb2627106b8c2b24f0db437c1",
+      "jubako-boxes_collider.fbx": "2be91b8018e2d838b1970d0807a13059af2e16453b059ab0b4878d9e867b4967"
+    },
+    "method": "Six raw views and supplemental magnified projections, sections and bilinear map samples from the exports. Dimensions in mm, Y-up source metres converted by (X,-Z,Y) x 1000. Component indices are zero-based in FBX connectivity order. Triangle indices use polygon order and fan diagonals unless specified. Static mesh and texture assessment only.",
+    "geometry": "182 x 182 x 180. GLB and FBX have 1952 triangles each and matching positions and UVs. Normal difference up to 0.000054. LOD1 has 1008 triangles. Each level consists of four closed outward shells. Minimum corner normal dot 0.710 / 0.688. No strict crossings, duplicate faces or positive-area coplanar overlays.",
+    "uv": "Both UV sets in range, no collapsed or overlapping triangles. Coverage 72.79 percent at each level. Median anisotropy 1.438 / 1.546. The maximum 5.494 / 5.574 is confined to the plain red inside corners, without pinched decoration.",
+    "maps": "Embedded base, normal and packed channels agree with the external maps. Across 153 samples per face at both levels the roughness spans 54-83, metal 0-184 on the bowls and zero on the lid, occlusion 0-255. Normal RGB stays within (122,118,254)-(132,141,255). Isolated views, opposing lights, grayscale and repeated distant placements keep a clean rim and readable three-tier silhouette.",
+    "collider": "Single convex shell with 48 vertices and 92 triangles, height 0-180. Eight base vertices enclose 29987.36 square mm with 86.61 center margin. Convex plane residual at most 0.000007. The proxy fills the enclosed trays and simplifies the rounded lid corners by up to 4.254 without shifting the base."
+  },
+  "verdict": "PASS",
+  "severity_counts": {
+    "S0": 0,
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+  }
+}

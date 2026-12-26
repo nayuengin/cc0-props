@@ -1,0 +1,379 @@
+{
+  "prop_id": "daruma-wooden-stand",
+  "round": 2,
+  "reviewed_at": "2026-12-26T04:00:43.380081+00:00",
+  "verdict": "PASS",
+  "severity_counts": {
+    "S0": 0,
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+  },
+  "findings": [],
+  "blind_identification": "A red Daruma doll on a low dark square display stand with clipped corners and a gold stripe. The cream face has large painted eyes, arched brows and swept moustache strokes, and the red belly bears a gold character.",
+  "summary": "The raised nose, recessed painted face, paired gold strokes and low clipped stand identify the Daruma from multiple angles. The dark marks beside the belly in the macro resolve into the beveled edges of the octagonal seat. Separate close views of the figure and stand support that reading. Main FBX and GLB contain 1,916 triangles each and the reduced FBX contains 1,340. Both shells are closed with outward winding and no self crossings. Both UV channels have positive triangle areas and no interior overlaps. I checked both quad diagonals and confirmed the reduced octagonal caps are planar and strictly convex in geometry and both UV sets.",
+  "structural_review": {
+    "fastening": "The figure sits by gravity in a 2.3 mm deep recess. The flat contact patches lie wholly inside the seat at 27.7 mm, with no surface piercing the side bevel. The center section shows a solid plinth under the recess and a single continuous figure from belly to crown. No separate mechanical fixing is visible.",
+    "load_path": "The flat underside transmits weight over 972.23 square mm on the main figure and 748.10 square mm on the reduced one. The seat floor carries it through the solid narrow waist and lower step to a 19,798.86 square mm floor contact.",
+    "stability": "For uniform solids the figure projects 11.15 mm inside its own contact boundary at full detail and 5.95 mm inside at reduced detail. The whole assembly retains over 67.58 mm of margin. The 28-triangle stand proxy matches the floor polygon exactly. The 96-triangle upper proxy follows the rounded volume with a maximum sampled inward plane offset of 8.03 mm near the lower curve. Both are closed and convex.",
+    "material_grain_direction": "The dark finish subdues the wood pattern. Fine streaks follow the broad planes without conspicuous grain breaks at the stepped edges. The red coating has finer, irregular texture and the face marks follow the relief. The six 1,024-square texture maps match the embedded channels or their unpacked values. The metallic stripe remains continuous over all eight faces in both detail levels."
+  },
+  "parts_checked": [
+    {
+      "id": "P001",
+      "name": "Red crown and back",
+      "status": "PASS"
+    },
+    {
+      "id": "P002",
+      "name": "Recessed cream face",
+      "status": "PASS"
+    },
+    {
+      "id": "P003",
+      "name": "Raised nose",
+      "status": "PASS"
+    },
+    {
+      "id": "P004",
+      "name": "Left eyebrow and eye",
+      "status": "PASS"
+    },
+    {
+      "id": "P005",
+      "name": "Right eyebrow and eye",
+      "status": "PASS"
+    },
+    {
+      "id": "P006",
+      "name": "Left moustache",
+      "status": "PASS"
+    },
+    {
+      "id": "P007",
+      "name": "Right moustache",
+      "status": "PASS"
+    },
+    {
+      "id": "P008",
+      "name": "Mouth",
+      "status": "PASS"
+    },
+    {
+      "id": "P009",
+      "name": "Gold belly character",
+      "status": "PASS"
+    },
+    {
+      "id": "P010",
+      "name": "Left gold flourishes",
+      "status": "PASS"
+    },
+    {
+      "id": "P011",
+      "name": "Right gold flourishes",
+      "status": "PASS"
+    },
+    {
+      "id": "P012",
+      "name": "Flattened figure foot",
+      "status": "PASS"
+    },
+    {
+      "id": "P013",
+      "name": "Octagonal seat floor",
+      "status": "PASS"
+    },
+    {
+      "id": "P014",
+      "name": "Seat bevel and top deck",
+      "status": "PASS"
+    },
+    {
+      "id": "P015",
+      "name": "Upper shoulder",
+      "status": "PASS"
+    },
+    {
+      "id": "P016",
+      "name": "Inset waist",
+      "status": "PASS"
+    },
+    {
+      "id": "P017",
+      "name": "Gold stripe",
+      "status": "PASS"
+    },
+    {
+      "id": "P018",
+      "name": "Lower shoulder and step",
+      "status": "PASS"
+    },
+    {
+      "id": "P019",
+      "name": "Floor bevel and underside",
+      "status": "PASS"
+    },
+    {
+      "id": "P020",
+      "name": "Stand collision hull",
+      "status": "PASS"
+    },
+    {
+      "id": "P021",
+      "name": "Figure collision hull",
+      "status": "PASS"
+    }
+  ],
+  "joints_checked": [
+    {
+      "id": "J001",
+      "pair": "Crown / back and lower body",
+      "intent": "continuous outer wall",
+      "status": "PASS",
+      "note": "A closed solid runs from the 173.717 mm crown through the rounded back to the foot. No inside faces show at the sides."
+    },
+    {
+      "id": "J002",
+      "pair": "Red rim / cream face",
+      "intent": "recess",
+      "status": "PASS",
+      "note": "The lower lip projects to about Y = -64.09 mm. The inset face returns to about Y = -57.98 mm before the nose. The upper return closes cleanly."
+    },
+    {
+      "id": "J003",
+      "pair": "Nose / face",
+      "intent": "modeled relief",
+      "status": "PASS",
+      "note": "The center section projects to Y = -61.99 mm near 115.6 mm height. Both oblique views show a continuous rise into the nose."
+    },
+    {
+      "id": "J004",
+      "pair": "Left eyebrow and eye / cream face",
+      "intent": "paint registration",
+      "status": "PASS",
+      "note": "The arched gold accent, dark brow, pupil and single catchlight stay on the recessed face across both levels."
+    },
+    {
+      "id": "J005",
+      "pair": "Left moustache / lower cheek",
+      "intent": "paint registration",
+      "status": "PASS",
+      "note": "The paired dark sweeps follow the cheek below the eye and taper without exposed background seams."
+    },
+    {
+      "id": "J006",
+      "pair": "Left flourishes / red belly",
+      "intent": "paint registration",
+      "status": "PASS",
+      "note": "Both tapered strokes retain their gap and point toward the face without crossing the character."
+    },
+    {
+      "id": "J007",
+      "pair": "Right eyebrow and eye / cream face",
+      "intent": "paint registration",
+      "status": "PASS",
+      "note": "The arched gold accent, dark brow, pupil and single catchlight stay on the recessed face across both levels."
+    },
+    {
+      "id": "J008",
+      "pair": "Right moustache / lower cheek",
+      "intent": "paint registration",
+      "status": "PASS",
+      "note": "The paired dark sweeps follow the cheek below the eye and taper without exposed background seams."
+    },
+    {
+      "id": "J009",
+      "pair": "Right flourishes / red belly",
+      "intent": "paint registration",
+      "status": "PASS",
+      "note": "Both tapered strokes retain their gap and point toward the face without crossing the character."
+    },
+    {
+      "id": "J010",
+      "pair": "Mouth / lower face",
+      "intent": "paint registration",
+      "status": "PASS",
+      "note": "A single red arc sits under the nose and between the moustache tips."
+    },
+    {
+      "id": "J011",
+      "pair": "Gold character / belly",
+      "intent": "paint registration",
+      "status": "PASS",
+      "note": "Both bars, vertical stem and the enclosed lower stroke remain clearly legible from the front and oblique angles."
+    },
+    {
+      "id": "J012",
+      "pair": "Belly / figure foot",
+      "intent": "flattened bearing",
+      "status": "PASS",
+      "note": "The curved underside terminates in a finite planar patch on both levels. The underside normals face the seat."
+    },
+    {
+      "id": "J013",
+      "pair": "Figure foot / seat floor",
+      "intent": "gravity contact",
+      "status": "PASS",
+      "note": "Identical minimum and floor heights of 27.7 mm. The contact patches fit completely inside the 4,084.25 square mm seat and remain at least 13.52 mm from its boundary."
+    },
+    {
+      "id": "J014",
+      "pair": "Figure flank / seat rim",
+      "intent": "clearance",
+      "status": "PASS",
+      "note": "At deck height the figure radius is at most 31.84 mm on the main mesh and 31.70 mm on the reduced mesh. Even the narrower seat floor has an inradius of 35.11 mm."
+    },
+    {
+      "id": "J015",
+      "pair": "Seat floor / deck",
+      "intent": "beveled transition",
+      "status": "PASS",
+      "note": "The floor rises via 28.9 mm to the 30 mm deck. The eight sloping facets account for the alternating highlights and dark edges around the figure."
+    },
+    {
+      "id": "J016",
+      "pair": "Deck / upper shoulder",
+      "intent": "integral step",
+      "status": "PASS",
+      "note": "The flat top has vertical normals. A 3.2 mm bevel turns down to the upper wall and keeps the clipped corners intact."
+    },
+    {
+      "id": "J017",
+      "pair": "Upper shoulder / waist",
+      "intent": "integral transition",
+      "status": "PASS",
+      "note": "The upper step contracts from 19.5 to 18 mm height into a continuous 5 mm tall inset waist."
+    },
+    {
+      "id": "J018",
+      "pair": "Front gold stripe / inset waist",
+      "intent": "paint registration",
+      "status": "PASS",
+      "note": "The stripe spans about 2.4 mm vertically at this facet. At 15.5 mm height all 45 interior samples measured metallic 199 of 255 across both levels and both FBX diagonal choices."
+    },
+    {
+      "id": "J019",
+      "pair": "Front right gold stripe / inset waist",
+      "intent": "paint registration",
+      "status": "PASS",
+      "note": "The stripe spans about 2.4 mm vertically at this facet. At 15.5 mm height all 45 interior samples measured metallic 199 of 255 across both levels and both FBX diagonal choices."
+    },
+    {
+      "id": "J020",
+      "pair": "Right gold stripe / inset waist",
+      "intent": "paint registration",
+      "status": "PASS",
+      "note": "The stripe spans about 2.4 mm vertically at this facet. At 15.5 mm height all 45 interior samples measured metallic 199 of 255 across both levels and both FBX diagonal choices."
+    },
+    {
+      "id": "J021",
+      "pair": "Rear right gold stripe / inset waist",
+      "intent": "paint registration",
+      "status": "PASS",
+      "note": "The stripe spans about 2.4 mm vertically at this facet. At 15.5 mm height all 45 interior samples measured metallic 199 of 255 across both levels and both FBX diagonal choices."
+    },
+    {
+      "id": "J022",
+      "pair": "Rear gold stripe / inset waist",
+      "intent": "paint registration",
+      "status": "PASS",
+      "note": "The stripe spans about 2.4 mm vertically at this facet. At 15.5 mm height all 45 interior samples measured metallic 199 of 255 across both levels and both FBX diagonal choices."
+    },
+    {
+      "id": "J023",
+      "pair": "Rear left gold stripe / inset waist",
+      "intent": "paint registration",
+      "status": "PASS",
+      "note": "The stripe spans about 2.4 mm vertically at this facet. At 15.5 mm height all 45 interior samples measured metallic 199 of 255 across both levels and both FBX diagonal choices."
+    },
+    {
+      "id": "J024",
+      "pair": "Left gold stripe / inset waist",
+      "intent": "paint registration",
+      "status": "PASS",
+      "note": "The stripe spans about 2.4 mm vertically at this facet. At 15.5 mm height all 45 interior samples measured metallic 199 of 255 across both levels and both FBX diagonal choices."
+    },
+    {
+      "id": "J025",
+      "pair": "Front left gold stripe / inset waist",
+      "intent": "paint registration",
+      "status": "PASS",
+      "note": "The stripe spans about 2.4 mm vertically at this facet. At 15.5 mm height all 45 interior samples measured metallic 199 of 255 across both levels and both FBX diagonal choices."
+    },
+    {
+      "id": "J026",
+      "pair": "Waist / lower shoulder",
+      "intent": "integral transition",
+      "status": "PASS",
+      "note": "The waist widens below 13 mm height into the lower step. There is no disconnected spacer or hollow slot."
+    },
+    {
+      "id": "J027",
+      "pair": "Lower step / floor bevel",
+      "intent": "edge break",
+      "status": "PASS",
+      "note": "The step reaches 152 by 140 mm above a 2 mm bevel returning to the 148 by 136 mm floor bounds."
+    },
+    {
+      "id": "J028",
+      "pair": "Underside / floor",
+      "intent": "flat support",
+      "status": "PASS",
+      "note": "All eight clipped corners meet zero height. Bottom normals face directly downward and the center of volume projects well within the footprint."
+    },
+    {
+      "id": "J029",
+      "pair": "Stand proxy / stand",
+      "intent": "outer support",
+      "status": "PASS",
+      "note": "The convex base spans 0 to 30 mm with the exact footprint and simplifies the shallow decorative steps."
+    },
+    {
+      "id": "J030",
+      "pair": "Figure proxy / body",
+      "intent": "rounded envelope",
+      "status": "PASS",
+      "note": "The upper hull extends from 28 to 174 mm. It rounds over the shallow face recess and simplifies the belly. Its top is 0.283 mm above the visual crown."
+    },
+    {
+      "id": "J031",
+      "pair": "Upper proxy / stand proxy",
+      "intent": "continuous collision",
+      "status": "PASS",
+      "note": "The two convex volumes overlap through the central seat from 28 to 30 mm without a gap between them."
+    }
+  ],
+  "evidence_inspected": [
+    "01_hero_blind.png",
+    "02_multiview_sheet.png",
+    "03_clay_wire_sheet.png",
+    "04_closeup_joints.png",
+    "05_cross_section.png",
+    "06_export_reimport_compare.png",
+    "reimport_metrics.json",
+    "metrics.json",
+    "daruma-wooden-stand.glb",
+    "daruma-wooden-stand.fbx",
+    "daruma-wooden-stand_lod1.fbx",
+    "daruma-wooden-stand_collider.fbx",
+    "textures/albedo.png",
+    "textures/normal.png",
+    "textures/ao.png",
+    "textures/roughness.png",
+    "textures/metallic.png",
+    "textures/metallic_smoothness.png",
+    "previews/hero.webp",
+    "previews/closeup.webp",
+    "previews/front.webp",
+    "previews/back.webp",
+    "previews/side.webp",
+    "previews/top.webp"
+  ],
+  "artifact_sha256": {
+    "daruma-wooden-stand.fbx": "3abbcdd811a485db4c6ad7ce619ebf20c64e63369e5bb7b7758fcf4475356c15",
+    "daruma-wooden-stand.glb": "57763eecfe9a3cb10f83211ef241c2aa92e33c258be4ba8dc2856179f8023b59",
+    "daruma-wooden-stand_collider.fbx": "8ded230b630a27485d82d261877406299d0fe69c177c4fce85d08502d6838c05",
+    "daruma-wooden-stand_lod1.fbx": "3ed8cbe8b212a196b55029fed4af2ae5783f676577ce2c354d5b562d54391ed2"
+  }
+}

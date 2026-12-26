@@ -1,0 +1,215 @@
+{
+  "prop_id": "office-writing-desk",
+  "budget_tier": "furniture",
+  "budget_range_tris": [
+    600,
+    8000
+  ],
+  "triangles": 6868,
+  "polygons": 4000,
+  "vertices": 3428,
+  "invalid_vertices": 0,
+  "degenerate_faces": 0,
+  "zero_length_edges": 0,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "loose_vertices": 0,
+  "missing_material_faces": 0,
+  "uv_layers_min": 2,
+  "bbox_min_m": [
+    -0.63,
+    -0.3325,
+    0.0
+  ],
+  "bbox_max_m": [
+    0.63,
+    0.3325,
+    0.72
+  ],
+  "dimensions_m": [
+    1.26,
+    0.665,
+    0.72
+  ],
+  "center_of_mass_m": [
+    -0.08471,
+    -0.0004,
+    0.60546
+  ],
+  "stability_margin_m": 0.32634,
+  "wall_mounted": false,
+  "grounded_ok": true,
+  "centered_ok": true,
+  "stable_ok": true,
+  "within_budget": true,
+  "hard_gate_pass": true,
+  "hard_gate_errors": [],
+  "parts": [
+    {
+      "name": "Writing desk",
+      "triangles": 6868,
+      "vertices": 3428,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_office-writing-desk"
+      ],
+      "bbox_min_m": [
+        -0.63,
+        -0.3325,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.63,
+        0.3325,
+        0.72
+      ]
+    }
+  ],
+  "built_at_utc": "2026-12-26T02:58:53.950171+00:00",
+  "blender_version": "4.5.13 LTS",
+  "texture_resolution": 2048,
+  "has_lod1": true,
+  "lod1_triangles": 3652,
+  "collider_triangles": 108,
+  "collider_mode": "boxes",
+  "has_glass": false,
+  "has_emission": false,
+  "files": {
+    "fbx": {
+      "name": "office-writing-desk.fbx",
+      "bytes": 564300,
+      "sha256": "bbf348cfea7f3fffdce3a97bee7e0df6a9be7bc767fd735a552d5698dc63b67a"
+    },
+    "glb": {
+      "name": "office-writing-desk.glb",
+      "bytes": 9804096,
+      "sha256": "b7462b51def83042ee78901f00c469a59cb3a181679d51746e381de8d4ea5153"
+    },
+    "collider": {
+      "name": "office-writing-desk_collider.fbx",
+      "bytes": 26796,
+      "sha256": "9ca26ab0cb5844554a95e453506d0d5916fb09f4a7269342c0cb879ac4d653cb"
+    },
+    "lod1": {
+      "name": "office-writing-desk_lod1.fbx",
+      "bytes": 330204,
+      "sha256": "faec3a42f9fc47f89da6a1ae484b8548207ee21f3ea2836a944e2bf99965b758"
+    }
+  },
+  "textures": {
+    "albedo": {
+      "name": "albedo.png",
+      "bytes": 3049101
+    },
+    "roughness": {
+      "name": "roughness.png",
+      "bytes": 1855956
+    },
+    "metallic": {
+      "name": "metallic.png",
+      "bytes": 6194
+    },
+    "normal": {
+      "name": "normal.png",
+      "bytes": 1965599
+    },
+    "ao": {
+      "name": "ao.png",
+      "bytes": 911530
+    },
+    "metallic_smoothness": {
+      "name": "metallic_smoothness.png",
+      "bytes": 2614143
+    }
+  },
+  "reimport": {
+    "fbx": {
+      "ok": true,
+      "file": "office-writing-desk.fbx",
+      "file_bytes": 564300,
+      "mesh_objects": 1,
+      "vertices": 3428,
+      "triangles": 6868,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_office-writing-desk"
+      ],
+      "bbox_min_m": [
+        -0.63,
+        -0.3325,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.63,
+        0.3325,
+        0.72
+      ],
+      "dimensions_m": [
+        1.26,
+        0.665,
+        0.72
+      ]
+    },
+    "lod1": {
+      "ok": true,
+      "file": "office-writing-desk_lod1.fbx",
+      "file_bytes": 330204,
+      "mesh_objects": 1,
+      "vertices": 1820,
+      "triangles": 3652,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_office-writing-desk"
+      ],
+      "bbox_min_m": [
+        -0.63,
+        -0.3325,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.63,
+        0.3325,
+        0.72
+      ],
+      "dimensions_m": [
+        1.26,
+        0.665,
+        0.72
+      ]
+    },
+    "glb": {
+      "ok": true,
+      "file": "office-writing-desk.glb",
+      "file_bytes": 9804096,
+      "mesh_objects": 1,
+      "vertices": 5143,
+      "triangles": 6868,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_office-writing-desk"
+      ],
+      "bbox_min_m": [
+        -0.63,
+        -0.3325,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.63,
+        0.3325,
+        0.72
+      ],
+      "dimensions_m": [
+        1.26,
+        0.665,
+        0.72
+      ]
+    }
+  }
+}

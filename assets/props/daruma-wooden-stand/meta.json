@@ -1,0 +1,59 @@
+{
+  "id": "daruma-wooden-stand",
+  "name_ja": "黒漆の台座とだるま",
+  "name_en": "Traditional Lacquered Daruma on Stand",
+  "category": "new-year",
+  "budget_tier": "small",
+  "tags": [
+    "だるま",
+    "達磨",
+    "張り子",
+    "縁起物",
+    "置物",
+    "漆",
+    "金彩",
+    "正月",
+    "必勝祈願",
+    "daruma",
+    "figurine",
+    "lucky charm",
+    "papier-mache",
+    "lacquer",
+    "japanese",
+    "decor"
+  ],
+  "description_ja": "丸い胴を朱色に塗った、張り子のだるまです。顔は胴から一段くぼませ、眉やひげを墨で描き、お腹には金色で「吉」の字を入れました。両目の入った姿で、四隅を落とした黒漆の台座に載っています。",
+  "description_en": "A vermilion papier-mache daruma with both eyes painted in. The face sits in a real recess below a rolled hood edge, with ink brows and whiskers, a gilt good-luck character on the belly and a carved seat in a black lacquer plinth with cut corners.",
+  "license": "CC0-1.0",
+  "triangles": 1916,
+  "lod1_triangles": 1340,
+  "collider_triangles": 124,
+  "dimensions_m": [
+    0.152,
+    0.14,
+    0.17372
+  ],
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "has_glass": false,
+  "has_emission": false,
+  "formats": [
+    "fbx",
+    "glb",
+    "collider",
+    "lod1",
+    "unitypackage"
+  ],
+  "pbr_maps": [
+    "albedo",
+    "ao",
+    "metallic",
+    "metallic_smoothness",
+    "normal",
+    "roughness"
+  ],
+  "script_path": "scripts/props/japanese/daruma-wooden-stand.py",
+  "hard_gate_pass": true,
+  "unity_verified": true,
+  "unity_version": "2022.3.22f1"
+}

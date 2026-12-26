@@ -1,0 +1,113 @@
+{
+  "prop_id": "ehomaki-roll",
+  "round": 3,
+  "reviewed_at": "2026-12-26T11:49:09+09:00",
+  "blind_identification": "A whole upright maki sushi roll, likely ehomaki, with a dark seaweed wrapper and rice surrounding yellow, green and pink fillings.",
+  "evidence_inspected": [
+    "01_hero_blind.png",
+    "02_multiview_sheet.png",
+    "03_clay_wire_sheet.png",
+    "04_closeup_joints.png",
+    "05_cross_section.png",
+    "06_export_reimport_compare.png"
+  ],
+  "parts_checked": [
+    {
+      "id": "0a",
+      "name": "Seaweed wall and rear fold",
+      "status": "PASS"
+    },
+    {
+      "id": "0b",
+      "name": "Upper cut, rice and rolled lip",
+      "status": "PASS"
+    },
+    {
+      "id": "0c",
+      "name": "Lower cut, rice and bearing rim",
+      "status": "PASS"
+    },
+    {
+      "id": "0d-0j",
+      "name": "Seven filling regions on both end faces",
+      "status": "PASS"
+    },
+    {
+      "id": "C0",
+      "name": "Convex collision mesh",
+      "status": "PASS"
+    }
+  ],
+  "joints_checked": [
+    {
+      "id": "J01",
+      "pair": "0a / rear fold",
+      "intent": "Close the wrapper",
+      "status": "PASS",
+      "note": "At Z 50 the tips at Y 27.500 and 26.838 share a return. The dark line follows that recess to both lips, including on the reduced mesh."
+    },
+    {
+      "id": "J02",
+      "pair": "0a / 0b",
+      "intent": "Turn the wrapper over the top edge",
+      "status": "PASS",
+      "note": "At X 1.5, Y 26 and 26.5, the upper face samples change from rice RGB 249,244,231 to nori 32,38,23 on both levels."
+    },
+    {
+      "id": "J03",
+      "pair": "0a / 0c",
+      "intent": "Turn in the bottom edge",
+      "status": "PASS",
+      "note": "The same lower probes give 221,212,195 and 31,38,22. No broken edge under the fold or exposed interior."
+    },
+    {
+      "id": "J04",
+      "pair": "0b / 0c / 0d-0j",
+      "intent": "Align fillings through the length",
+      "status": "PASS",
+      "note": "Matched lower and upper samples and both levels at XY (-7,10) yellow, (7,11) leafy green, (13,1.2) pink and white, (2,-2.1) brown, (2,-12) gold, (-9,-10) pale green and (-12,1.3) dark brown. Separate striations remain inside those shapes."
+    },
+    {
+      "id": "J05",
+      "pair": "0c / floor",
+      "intent": "Support the roll",
+      "status": "PASS",
+      "note": "Radii 20.4 to 23.6 form the contact strip with 94 and 54 flat triangles. Lower center sample at (2,-2.1) clears the plane by 0.287 and 0.313."
+    },
+    {
+      "id": "J06",
+      "pair": "C0 / 0c / floor",
+      "intent": "Preserve resting height",
+      "status": "PASS",
+      "note": "Flat eight-point base agrees with Z 0 and encloses the projected mass center. The upper height is also retained."
+    }
+  ],
+  "findings": [],
+  "summary": "An upright whole sushi roll is clear in the blind view. The narrow lap in the dark wrapper, irregular cut edges and seven colored fillings survive reimport and reduction. In ten small views the cross section remains legible when exposed. A level side view naturally shows only the wrapper.",
+  "structural_review": {
+    "fastening": "The ends and wrapped wall form one closed volume. A relief fold along the back changes depth by 0.662 at mid-height. No loose wrapper plane. The rice and seven fillings are details on the two cut faces, without extra overlapping geometry.",
+    "load_path": "The interior extends continuously between the cuts. Axial probes through all seven filling regions return only a lower and upper surface, separated by more than 99.5. The lower rice rim carries the core on a continuous flat annulus.",
+    "stability": "Centroid (0.002,-0.009,49.962) and LOD1 (0.009,-0.016,49.973) lie 23.53 and 23.38 inside their support hulls. Ground area 440.865 and 437.413 mm2 respectively. The slightly recessed center leaves the perimeter bearing on Z 0.",
+    "material_grain_direction": "Nori shows fine crinkles and scattered flecks, with a separate line at its physical fold. Short rice grains surround distinct striped, leafy and solid colored fillings. Both ends register in world coordinates. No bright rice patches on the vertical wrap or directional smear at its ends."
+  },
+  "measurements": {
+    "sha256": {
+      "ehomaki-roll.glb": "ac10c55dd6dd8459cdc3f872877d5867c2eb44d51c5f1039eabdcc88e1901155",
+      "ehomaki-roll.fbx": "d889f08f411f213802fcf93937a033d965b8415cee30cd211d4060388c146c57",
+      "ehomaki-roll_lod1.fbx": "e89541b99356dfd9861316eefe7b7040a7f86f0cf5928c2e8608cbaf164d3ebb",
+      "ehomaki-roll_collider.fbx": "4e974763713da7990829bf5a11719358da0cac03e44cea6aa37fbdea62387c97"
+    },
+    "method": "Six raw views and supplemental magnified projections, sections and bilinear map samples from the exports. Dimensions in mm, Y-up source metres converted by (X,-Z,Y) x 1000. Component indices are zero-based in FBX connectivity order. Triangle indices use polygon order and fan diagonals unless specified. Static mesh and texture assessment only.",
+    "geometry": "55 x 55 x 100. Full GLB and FBX 1974 triangles with identical positions. LOD1 918. One positive volume per level, all edges paired, no strict crossings, coincident triangles, coplanar overlays or reversed corner normals. Minimum normal dot 0.712, full export normal difference under 0.000060.",
+    "uv": "Both channels separately in bounds with no collapsed triangles or positive-area overlaps in GLB, FBX and LOD1. Both cover 75.70 percent full, 75.51 reduced. Peak principal stretch ratio 2.54 at the small fold return, with less than 0.34 percent of area over 2 in either mesh.",
+    "maps": "Embedded color, normal and ORM agree with external maps and packed metallic and inverse roughness. 153 samples per triangle at each level give metallic zero, roughness 52-145 full and 58-142 reduced. At Z 1.6 to 98.4 maximum RGB on the wrapper is 79,76,44 full and 79,75,44 reduced.",
+    "collider": "One closed convex shell, 43 vertices and 82 triangles spanning Z 0 to 100. Eight floor vertices bound 1571.31 mm2 with 21.46 support margin. The coarse footprint fills the shallow central relief. Maximum display vertex distance beyond a hull plane 2.627 full and 2.475 reduced, consistent with the polygonal approximation."
+  },
+  "verdict": "PASS",
+  "severity_counts": {
+    "S0": 0,
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+  }
+}

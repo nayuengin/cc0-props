@@ -1,0 +1,57 @@
+{
+  "id": "bean-roasting-pan",
+  "name_ja": "木柄の豆炒り鍋",
+  "name_en": "Maple-Handled Bean Roaster",
+  "category": "setsubun",
+  "budget_tier": "small",
+  "tags": [
+    "節分",
+    "炒り豆",
+    "豆まき",
+    "福豆",
+    "鉄鍋",
+    "調理器具",
+    "豆炒り",
+    "setsubun",
+    "roaster",
+    "soybeans",
+    "iron pan",
+    "kitchen",
+    "maple",
+    "cooking"
+  ],
+  "description_ja": "節分の福豆を炒る直径20.2cmの鉄鍋です。豆がこぼれにくい深めの胴に、真鍮の鋲を打ったカエデの柄を取り付けました。",
+  "description_en": "A deep iron pan for roasting soybeans at Setsubun. Two brass rivets secure the turned maple handle in its socket.",
+  "license": "CC0-1.0",
+  "triangles": 1888,
+  "lod1_triangles": 1304,
+  "collider_triangles": 92,
+  "dimensions_m": [
+    0.38,
+    0.202,
+    0.048
+  ],
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "has_glass": false,
+  "has_emission": false,
+  "formats": [
+    "fbx",
+    "glb",
+    "collider",
+    "lod1",
+    "unitypackage"
+  ],
+  "pbr_maps": [
+    "albedo",
+    "ao",
+    "metallic",
+    "metallic_smoothness",
+    "normal",
+    "roughness"
+  ],
+  "script_path": "scripts/props/setsubun/bean-roasting-pan.py",
+  "hard_gate_pass": true,
+  "unity_verified": true,
+  "unity_version": "2022.3.22f1"
+}

@@ -1,0 +1,215 @@
+{
+  "prop_id": "bath-water-bucket",
+  "budget_tier": "small",
+  "budget_range_tris": [
+    150,
+    2000
+  ],
+  "triangles": 1920,
+  "polygons": 1008,
+  "vertices": 962,
+  "invalid_vertices": 0,
+  "degenerate_faces": 0,
+  "zero_length_edges": 0,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "loose_vertices": 0,
+  "missing_material_faces": 0,
+  "uv_layers_min": 2,
+  "bbox_min_m": [
+    -0.114,
+    -0.114,
+    0.0
+  ],
+  "bbox_max_m": [
+    0.114,
+    0.114,
+    0.145
+  ],
+  "dimensions_m": [
+    0.228,
+    0.228,
+    0.145
+  ],
+  "center_of_mass_m": [
+    0.0,
+    -0.0,
+    0.06063
+  ],
+  "stability_margin_m": 0.10477,
+  "wall_mounted": false,
+  "grounded_ok": true,
+  "centered_ok": true,
+  "stable_ok": true,
+  "within_budget": true,
+  "hard_gate_pass": true,
+  "hard_gate_errors": [],
+  "parts": [
+    {
+      "name": "Hinoki pail",
+      "triangles": 1920,
+      "vertices": 962,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_bath-water-bucket"
+      ],
+      "bbox_min_m": [
+        -0.114,
+        -0.114,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.114,
+        0.114,
+        0.145
+      ]
+    }
+  ],
+  "built_at_utc": "2026-12-26T03:04:17.538069+00:00",
+  "blender_version": "4.5.13 LTS",
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "lod1_triangles": 960,
+  "collider_triangles": 60,
+  "collider_mode": "grounded_convex",
+  "has_glass": false,
+  "has_emission": false,
+  "files": {
+    "fbx": {
+      "name": "bath-water-bucket.fbx",
+      "bytes": 147836,
+      "sha256": "fb71efd19ff15009192a583872774cef1c454c0a47f45899a0fafddc8bc6678c"
+    },
+    "glb": {
+      "name": "bath-water-bucket.glb",
+      "bytes": 2218504,
+      "sha256": "a56150abaf0021b349fb7d4f025a0aeb2ddfc75e79bf5c67f6df38adcc20ba66"
+    },
+    "collider": {
+      "name": "bath-water-bucket_collider.fbx",
+      "bytes": 12828,
+      "sha256": "c6d086a350df7b769d4e53d677a498d5b1ddcd1c307498fe70e33a27683385bb"
+    },
+    "lod1": {
+      "name": "bath-water-bucket_lod1.fbx",
+      "bytes": 84508,
+      "sha256": "b8d8e3c240f505a738119f4c2fa3d3d4d774842e3018f3edf1ada7edd2eaa0cf"
+    }
+  },
+  "textures": {
+    "albedo": {
+      "name": "albedo.png",
+      "bytes": 612696
+    },
+    "roughness": {
+      "name": "roughness.png",
+      "bytes": 261924
+    },
+    "metallic": {
+      "name": "metallic.png",
+      "bytes": 1205
+    },
+    "normal": {
+      "name": "normal.png",
+      "bytes": 751817
+    },
+    "ao": {
+      "name": "ao.png",
+      "bytes": 177256
+    },
+    "metallic_smoothness": {
+      "name": "metallic_smoothness.png",
+      "bytes": 349862
+    }
+  },
+  "reimport": {
+    "fbx": {
+      "ok": true,
+      "file": "bath-water-bucket.fbx",
+      "file_bytes": 147836,
+      "mesh_objects": 1,
+      "vertices": 962,
+      "triangles": 1920,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_bath-water-bucket"
+      ],
+      "bbox_min_m": [
+        -0.114,
+        -0.114,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.114,
+        0.114,
+        0.145
+      ],
+      "dimensions_m": [
+        0.228,
+        0.228,
+        0.145
+      ]
+    },
+    "lod1": {
+      "ok": true,
+      "file": "bath-water-bucket_lod1.fbx",
+      "file_bytes": 84508,
+      "mesh_objects": 1,
+      "vertices": 482,
+      "triangles": 960,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_bath-water-bucket"
+      ],
+      "bbox_min_m": [
+        -0.114,
+        -0.114,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.114,
+        0.114,
+        0.145
+      ],
+      "dimensions_m": [
+        0.228,
+        0.228,
+        0.145
+      ]
+    },
+    "glb": {
+      "ok": true,
+      "file": "bath-water-bucket.glb",
+      "file_bytes": 2218504,
+      "mesh_objects": 1,
+      "vertices": 1911,
+      "triangles": 1920,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_bath-water-bucket"
+      ],
+      "bbox_min_m": [
+        -0.114,
+        -0.114,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.114,
+        0.114,
+        0.145
+      ],
+      "dimensions_m": [
+        0.228,
+        0.228,
+        0.145
+      ]
+    }
+  }
+}

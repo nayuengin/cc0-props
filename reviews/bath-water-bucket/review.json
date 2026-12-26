@@ -1,0 +1,118 @@
+{
+  "prop_id": "bath-water-bucket",
+  "round": 4,
+  "reviewed_at": "2026-12-26T12:19:52+09:00",
+  "blind_identification": "An open wooden bathing bucket with pale upright staves, two brass-colored hoops and a gently flared rim.",
+  "evidence_inspected": [
+    "01_hero_blind.png",
+    "02_multiview_sheet.png",
+    "03_clay_wire_sheet.png",
+    "04_closeup_joints.png",
+    "05_cross_section.png",
+    "06_export_reimport_compare.png"
+  ],
+  "parts_checked": [
+    {
+      "id": "0a",
+      "name": "Tapered staved shell including 24 stave divisions",
+      "status": "PASS"
+    },
+    {
+      "id": "0b",
+      "name": "Double bevel and rim end grain",
+      "status": "PASS"
+    },
+    {
+      "id": "0c",
+      "name": "Upper and lower metal hoops",
+      "status": "PASS"
+    },
+    {
+      "id": "0d",
+      "name": "Inset floor and interior fillet",
+      "status": "PASS"
+    },
+    {
+      "id": "0e",
+      "name": "Annular foot and recessed underside",
+      "status": "PASS"
+    },
+    {
+      "id": "proxy",
+      "name": "Octagonal solid collider",
+      "status": "PASS"
+    }
+  ],
+  "joints_checked": [
+    {
+      "id": "J01",
+      "pair": "0a to 0b",
+      "intent": "rim closure",
+      "status": "PASS",
+      "note": "At Z 143.6 radii 104 and 114 give a 10 mm rim. Bevels turn into a 7 mm crown between radii 105.6 and 112.6 at Z 145. All stave seams continue over the crown."
+    },
+    {
+      "id": "J02",
+      "pair": "0a to 0c lower",
+      "intent": "hoop seat",
+      "status": "PASS",
+      "note": "Z 19 to 29. The lower return steps from radius 106 to 107.4 and the top returns from 108 to 106.6. No visible gap, misplaced metal or separate back face."
+    },
+    {
+      "id": "J03",
+      "pair": "0a to 0c upper",
+      "intent": "hoop seat",
+      "status": "PASS",
+      "note": "Z 113 to 123. Both radial steps measure 1.4, from 111.8 to 113.2 below and 113.82 to 112.42 above. Both levels preserve the continuous ring."
+    },
+    {
+      "id": "J04",
+      "pair": "0a to 0d",
+      "intent": "inner bottom turn",
+      "status": "PASS",
+      "note": "The floor extends to radius 92 at Z 14 then rises via radius 95 at Z 14.5 to 96.2 at Z 16.5. Both levels retain a continuous wood boundary."
+    },
+    {
+      "id": "J05",
+      "pair": "0d to 0e",
+      "intent": "floor and foot",
+      "status": "PASS",
+      "note": "The underside is 4 mm above ground under the central plate. The return through radius 95 at Z 3 reaches the annulus at radii 96 to 104. No unsupported insert or central protrusion."
+    },
+    {
+      "id": "J06",
+      "pair": "0e to proxy",
+      "intent": "static floor seating",
+      "status": "PASS",
+      "note": "The eight floor vertices lie at radius 104. In directions halfway between them the base reaches 96.083 mm, still within the full foot annulus. All sectors seat at the same height."
+    }
+  ],
+  "findings": [],
+  "summary": "The flared bath bucket reads clearly from above, at eye level and at a distance. The two raised hoops, inset bottom and all 24 stave divisions remain aligned on reduction. The inner wood retains its grain under occlusion with no fixed speckle field.",
+  "structural_review": {
+    "fastening": "A single closed shell forms the staved wall, both projecting bands, two beveled lip edges and a continuous bottom rebate. The stave divisions are material details. No unsupported plates or free strips.",
+    "load_path": "The 10 mm floor at the center spans to an inner shoulder, transferring load into the foot ring. The side wall at Z 88.1 is 9.66 mm thick at the radial vertices. Both 10 mm high bands project 1.4 mm and return into the wall.",
+    "stability": "The full and reduced volume centroids project at the axis at Z 58.42. Annular contact areas at Z 0 are 5012.21 and 4969.33 square mm with support hull margins 103.78 and 103.11. The collision solid also has a level base at zero and a 96.08 mm support margin.",
+    "material_grain_direction": "Long fibers run up the sides, short end grain crosses the lip and the inset floor and underside have transverse grain. At Z 11.5, 47.1, 100.2, 129.6 and 142.3 all 24 outer divisions were darker than their stave centers on both levels. The metallic mask stays on the hoops."
+  },
+  "measurements": {
+    "sha256": {
+      "bath-water-bucket.glb": "a56150abaf0021b349fb7d4f025a0aeb2ddfc75e79bf5c67f6df38adcc20ba66",
+      "bath-water-bucket.fbx": "fb71efd19ff15009192a583872774cef1c454c0a47f45899a0fafddc8bc6678c",
+      "bath-water-bucket_lod1.fbx": "b8d8e3c240f505a738119f4c2fa3d3d4d774842e3018f3edf1ada7edd2eaa0cf",
+      "bath-water-bucket_collider.fbx": "c6d086a350df7b769d4e53d677a498d5b1ddcd1c307498fe70e33a27683385bb"
+    },
+    "method": "Six raw views and supplemental magnified projections, sections and bilinear map samples from the exports. Dimensions in mm, Y-up source metres converted by (X,-Z,Y) x 1000. Component indices are zero-based in FBX connectivity order. Triangle indices use polygon order and fan diagonals unless specified. Static mesh and texture assessment only.",
+    "geometry": "228 x 228 x 145. GLB and FBX 1920 triangles with 48 sectors. Reduced FBX 960 with 24 sectors. All directed edges pair, no strict crossings, coincident triangles or face overlaps. Positive normal alignment above 0.963. Main position difference zero, UV difference below 0.00000003 and normal component difference below 0.000054. Inspected radial sections, all sides, rim and floor seams, repeated and desaturated views.",
+    "uv": "Both sets agree per export. Bounds 0.016 to 0.984. Coverage 76.25 and 76.17 percent with no overlap or collapsed triangles. Maximum stretch ratios 1.67 and 1.69 at the top hoop return.",
+    "maps": "1024 square. Base, normal, AO, metal and roughness match GLB, and packed smoothness is inverse roughness. At 153 probes per triangle roughness 56 to 158. Central wooden walls, rim and floor sample metal 0. Mid-hoop probes reach 255. In AO at x471..525 y104..158 and x741..795 y850..904, standard deviations of vertical neighbor differences are 0.806 and 0.963. The pair at x514 y109..110 reads 66 and 66. Checked both levels with occlusion disabled, 60 percent and full indirect contribution. The inner wall and floor show smooth falloff.",
+    "collider": "Closed convex solid with 32 vertices and 60 triangles. Four regular octagons at Z 0, 1.5, 143.6 and 145. Bounds match the exterior and contact area is 30592.27 square mm. The approximation fills the basin and recess and cuts across circular arcs symmetrically. Maximum face inset relative to mesh vertices is 9.687 mm full and 8.714 mm reduced at the upper hoop. The simple proxy preserves the stance and overall dimensions but cannot model nesting or exact rim contacts."
+  },
+  "verdict": "PASS",
+  "severity_counts": {
+    "S0": 0,
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+  }
+}

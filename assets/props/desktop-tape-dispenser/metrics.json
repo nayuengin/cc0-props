@@ -1,0 +1,215 @@
+{
+  "prop_id": "desktop-tape-dispenser",
+  "budget_tier": "small",
+  "budget_range_tris": [
+    150,
+    2000
+  ],
+  "triangles": 1962,
+  "polygons": 1166,
+  "vertices": 979,
+  "invalid_vertices": 0,
+  "degenerate_faces": 0,
+  "zero_length_edges": 0,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "loose_vertices": 0,
+  "missing_material_faces": 0,
+  "uv_layers_min": 2,
+  "bbox_min_m": [
+    -0.08,
+    -0.036,
+    0.0
+  ],
+  "bbox_max_m": [
+    0.08,
+    0.036,
+    0.104
+  ],
+  "dimensions_m": [
+    0.16,
+    0.072,
+    0.104
+  ],
+  "center_of_mass_m": [
+    0.00552,
+    -0.0,
+    0.0431
+  ],
+  "stability_margin_m": 0.033,
+  "wall_mounted": false,
+  "grounded_ok": true,
+  "centered_ok": true,
+  "stable_ok": true,
+  "within_budget": true,
+  "hard_gate_pass": true,
+  "hard_gate_errors": [],
+  "parts": [
+    {
+      "name": "Tape dispenser",
+      "triangles": 1962,
+      "vertices": 979,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_desktop-tape-dispenser"
+      ],
+      "bbox_min_m": [
+        -0.08,
+        -0.036,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.08,
+        0.036,
+        0.104
+      ]
+    }
+  ],
+  "built_at_utc": "2026-12-26T04:03:41.041368+00:00",
+  "blender_version": "4.5.13 LTS",
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "lod1_triangles": 1106,
+  "collider_triangles": 204,
+  "collider_mode": "boxes",
+  "has_glass": false,
+  "has_emission": false,
+  "files": {
+    "fbx": {
+      "name": "desktop-tape-dispenser.fbx",
+      "bytes": 172716,
+      "sha256": "25f92dc645421a22b41efb9cd89bd3c1a3a7655afbbf13734796b0d6dab1e138"
+    },
+    "glb": {
+      "name": "desktop-tape-dispenser.glb",
+      "bytes": 1848156,
+      "sha256": "c53ac262d2ad89aec48f1e2cfc4a73ed9ea1e8c2a98f1e5883d71df5003255e1"
+    },
+    "collider": {
+      "name": "desktop-tape-dispenser_collider.fbx",
+      "bytes": 41836,
+      "sha256": "a2c75c74ef4e6cd2249eef89117525a2b341023ddbce35649c84dce4c3da4a0a"
+    },
+    "lod1": {
+      "name": "desktop-tape-dispenser_lod1.fbx",
+      "bytes": 108700,
+      "sha256": "2c9ff1d93d0c1049cc44d24c172c3c78dd9e050481fb499fe16e5780d0aa4220"
+    }
+  },
+  "textures": {
+    "albedo": {
+      "name": "albedo.png",
+      "bytes": 487105
+    },
+    "roughness": {
+      "name": "roughness.png",
+      "bytes": 314421
+    },
+    "metallic": {
+      "name": "metallic.png",
+      "bytes": 13697
+    },
+    "normal": {
+      "name": "normal.png",
+      "bytes": 472541
+    },
+    "ao": {
+      "name": "ao.png",
+      "bytes": 147113
+    },
+    "metallic_smoothness": {
+      "name": "metallic_smoothness.png",
+      "bytes": 462608
+    }
+  },
+  "reimport": {
+    "fbx": {
+      "ok": true,
+      "file": "desktop-tape-dispenser.fbx",
+      "file_bytes": 172716,
+      "mesh_objects": 1,
+      "vertices": 979,
+      "triangles": 1962,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_desktop-tape-dispenser"
+      ],
+      "bbox_min_m": [
+        -0.08,
+        -0.036,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.08,
+        0.036,
+        0.104
+      ],
+      "dimensions_m": [
+        0.16,
+        0.072,
+        0.104
+      ]
+    },
+    "lod1": {
+      "ok": true,
+      "file": "desktop-tape-dispenser_lod1.fbx",
+      "file_bytes": 108700,
+      "mesh_objects": 1,
+      "vertices": 551,
+      "triangles": 1106,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_desktop-tape-dispenser"
+      ],
+      "bbox_min_m": [
+        -0.08,
+        -0.036,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.08,
+        0.036,
+        0.104
+      ],
+      "dimensions_m": [
+        0.16,
+        0.072,
+        0.104
+      ]
+    },
+    "glb": {
+      "ok": true,
+      "file": "desktop-tape-dispenser.glb",
+      "file_bytes": 1848156,
+      "mesh_objects": 1,
+      "vertices": 1773,
+      "triangles": 1962,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_desktop-tape-dispenser"
+      ],
+      "bbox_min_m": [
+        -0.08,
+        -0.036,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.08,
+        0.036,
+        0.104
+      ],
+      "dimensions_m": [
+        0.16,
+        0.072,
+        0.104
+      ]
+    }
+  }
+}

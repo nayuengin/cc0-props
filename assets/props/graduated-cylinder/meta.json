@@ -1,0 +1,57 @@
+{
+  "id": "graduated-cylinder",
+  "name_ja": "青い目盛りのメスシリンダー",
+  "name_en": "Graduated Glass Cylinder",
+  "category": "laboratory",
+  "budget_tier": "small",
+  "tags": [
+    "実験器具",
+    "理科室",
+    "メスシリンダー",
+    "計量",
+    "ガラス",
+    "目盛り",
+    "実験室",
+    "lab",
+    "glassware",
+    "science",
+    "measure",
+    "chemistry",
+    "laboratory",
+    "cylinder"
+  ],
+  "description_ja": "青い六角の台座に差し込んだガラス製のメスシリンダーです。口の左側を引き出して注ぎ口を作り、正面には長さの違う目盛りを26本入れました。",
+  "description_en": "A glass measuring cylinder with a blue hexagonal foot and a pouring lip on the left. Six long and twenty short blue graduations follow the curve of the barrel.",
+  "license": "CC0-1.0",
+  "triangles": 1960,
+  "lod1_triangles": 1768,
+  "collider_triangles": 64,
+  "dimensions_m": [
+    0.104,
+    0.09007,
+    0.3
+  ],
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "has_glass": true,
+  "has_emission": false,
+  "formats": [
+    "fbx",
+    "glb",
+    "collider",
+    "lod1",
+    "unitypackage"
+  ],
+  "pbr_maps": [
+    "albedo",
+    "ao",
+    "metallic",
+    "metallic_smoothness",
+    "normal",
+    "roughness"
+  ],
+  "script_path": "scripts/props/laboratory/graduated-cylinder.py",
+  "hard_gate_pass": true,
+  "unity_verified": true,
+  "unity_version": "2022.3.22f1"
+}

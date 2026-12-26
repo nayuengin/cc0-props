@@ -1,0 +1,548 @@
+{
+  "prop_id": "letter-inbox-trays",
+  "round": 1,
+  "reviewed_at": "2026-12-26T03:17:17.702553+00:00",
+  "verdict": "PASS",
+  "severity_counts": {
+    "S0": 0,
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+  },
+  "findings": [],
+  "blind_identification": "A two-tier desk letter tray with dark blue pans, lowered front edges for removing paper, and brass-colored corner posts.",
+  "summary": "Both pans have usable floors and a lowered central lip. The orange diagonal in the section sheet is absent from the exported solids. At z = 63.1 mm the only four contours are the corner posts. The 1,952-triangle GLB and FBX and 1,600-triangle LOD1 each form a closed, outward-facing shell. Both FBX quad splits retain positive corner normal agreement, with no nonincident triangle crossings, collapsed UV triangles or positive-area overlaps on either channel. The three export views, six previews and six maps agree on the construction and finish.",
+  "structural_review": {
+    "fastening": "Each 13.8 mm diameter upright flares to a 17.4 mm seat at both ends. The flanges join the lower floor and upper underside along continuous edge loops. Both native FBX meshes have paired edges throughout. There are no visible unsupported fasteners or exposed pins.",
+    "load_path": "Both upper sidewalls and the back return feed into a 4.5 mm floor carried by four short posts at x = +/-161.2 mm, y = +/-115 mm. The posts seat on the lower pan and its broad flat underside.",
+    "stability": "The 360 by 268 by 139 mm assembly rests at zero. A uniform-volume estimate puts the center 9.3 mm behind the plan center and about 121 mm inside the nearest support edge at both levels of detail. The 18 individual convex boxes preserve the central openings and plane of support. Their square corners give about 95.4 percent overlap of the support hulls by area of union.",
+    "material_grain_direction": "The blue surfaces have a fine low-contrast texture and a darker inset border with no required wood direction. The gold tone follows the shafts and their collars. Metalness at every sampled post triangle center is 236/255 and the tray surfaces sample zero on both levels. The exported base color, normal and packed channels match the supplied maps."
+  },
+  "parts_checked": [
+    {
+      "id": "P001",
+      "name": "Lower floor and underside",
+      "status": "PASS"
+    },
+    {
+      "id": "P002",
+      "name": "Lower inset surface detail",
+      "status": "PASS"
+    },
+    {
+      "id": "P003",
+      "name": "Lower left side",
+      "status": "PASS"
+    },
+    {
+      "id": "P004",
+      "name": "Lower right side",
+      "status": "PASS"
+    },
+    {
+      "id": "P005",
+      "name": "Lower back wall",
+      "status": "PASS"
+    },
+    {
+      "id": "P006",
+      "name": "Lower left front shoulder",
+      "status": "PASS"
+    },
+    {
+      "id": "P007",
+      "name": "Lower right front shoulder",
+      "status": "PASS"
+    },
+    {
+      "id": "P008",
+      "name": "Lower lowered front lip",
+      "status": "PASS"
+    },
+    {
+      "id": "P009",
+      "name": "Lower beveled rim",
+      "status": "PASS"
+    },
+    {
+      "id": "P010",
+      "name": "Upper floor and underside",
+      "status": "PASS"
+    },
+    {
+      "id": "P011",
+      "name": "Upper inset surface detail",
+      "status": "PASS"
+    },
+    {
+      "id": "P012",
+      "name": "Upper left side",
+      "status": "PASS"
+    },
+    {
+      "id": "P013",
+      "name": "Upper right side",
+      "status": "PASS"
+    },
+    {
+      "id": "P014",
+      "name": "Upper back wall",
+      "status": "PASS"
+    },
+    {
+      "id": "P015",
+      "name": "Upper left front shoulder",
+      "status": "PASS"
+    },
+    {
+      "id": "P016",
+      "name": "Upper right front shoulder",
+      "status": "PASS"
+    },
+    {
+      "id": "P017",
+      "name": "Upper lowered front lip",
+      "status": "PASS"
+    },
+    {
+      "id": "P018",
+      "name": "Upper beveled rim",
+      "status": "PASS"
+    },
+    {
+      "id": "P019",
+      "name": "Left front lower collar",
+      "status": "PASS"
+    },
+    {
+      "id": "P020",
+      "name": "Left front shaft",
+      "status": "PASS"
+    },
+    {
+      "id": "P021",
+      "name": "Left front upper collar",
+      "status": "PASS"
+    },
+    {
+      "id": "P022",
+      "name": "Right front lower collar",
+      "status": "PASS"
+    },
+    {
+      "id": "P023",
+      "name": "Right front shaft",
+      "status": "PASS"
+    },
+    {
+      "id": "P024",
+      "name": "Right front upper collar",
+      "status": "PASS"
+    },
+    {
+      "id": "P025",
+      "name": "Right rear lower collar",
+      "status": "PASS"
+    },
+    {
+      "id": "P026",
+      "name": "Right rear shaft",
+      "status": "PASS"
+    },
+    {
+      "id": "P027",
+      "name": "Right rear upper collar",
+      "status": "PASS"
+    },
+    {
+      "id": "P028",
+      "name": "Left rear lower collar",
+      "status": "PASS"
+    },
+    {
+      "id": "P029",
+      "name": "Left rear shaft",
+      "status": "PASS"
+    },
+    {
+      "id": "P030",
+      "name": "Left rear upper collar",
+      "status": "PASS"
+    },
+    {
+      "id": "P031",
+      "name": "Compound collision geometry",
+      "status": "PASS"
+    }
+  ],
+  "joints_checked": [
+    {
+      "id": "J001",
+      "pair": "Lower floor / inset border",
+      "intent": "surface treatment",
+      "status": "PASS",
+      "note": "The bed stays planar at 4.5 mm across the border. No superposed sheet appears in the center cuts."
+    },
+    {
+      "id": "J002",
+      "pair": "Lower bed / left wall",
+      "intent": "rounded return",
+      "status": "PASS",
+      "note": "The flat bed rises through a fillet to a 4.1 mm wall. Outer and inner faces have separate edges."
+    },
+    {
+      "id": "J003",
+      "pair": "Lower left wall / rear wall",
+      "intent": "wrap corner",
+      "status": "PASS",
+      "note": "The back corner follows the outside radius into the high back with a continuous inner return."
+    },
+    {
+      "id": "J004",
+      "pair": "Lower left wall / front shoulder",
+      "intent": "wrap corner",
+      "status": "PASS",
+      "note": "The side slopes toward the 34 mm shoulder. The corner and bevel stay closed through the change in height."
+    },
+    {
+      "id": "J005",
+      "pair": "Lower left shoulder / front lip",
+      "intent": "hand access",
+      "status": "PASS",
+      "note": "The transition between absolute x = 123 and 95 mm is preserved on the inner and outer faces at both mesh densities."
+    },
+    {
+      "id": "J006",
+      "pair": "Lower bed / right wall",
+      "intent": "rounded return",
+      "status": "PASS",
+      "note": "The flat bed rises through a fillet to a 4.1 mm wall. Outer and inner faces have separate edges."
+    },
+    {
+      "id": "J007",
+      "pair": "Lower right wall / rear wall",
+      "intent": "wrap corner",
+      "status": "PASS",
+      "note": "The back corner follows the outside radius into the high back with a continuous inner return."
+    },
+    {
+      "id": "J008",
+      "pair": "Lower right wall / front shoulder",
+      "intent": "wrap corner",
+      "status": "PASS",
+      "note": "The side slopes toward the 34 mm shoulder. The corner and bevel stay closed through the change in height."
+    },
+    {
+      "id": "J009",
+      "pair": "Lower right shoulder / front lip",
+      "intent": "hand access",
+      "status": "PASS",
+      "note": "The transition between absolute x = 123 and 95 mm is preserved on the inner and outer faces at both mesh densities."
+    },
+    {
+      "id": "J010",
+      "pair": "Lower bed / back wall",
+      "intent": "high stop",
+      "status": "PASS",
+      "note": "The rear inner fillet rises from 4.5 mm and the cap reaches 46 mm."
+    },
+    {
+      "id": "J011",
+      "pair": "Lower floor / front lip",
+      "intent": "low stop",
+      "status": "PASS",
+      "note": "The lip reaches 9.6 mm with 5.1 mm of rise above the paper bed."
+    },
+    {
+      "id": "J012",
+      "pair": "Lower walls / rim",
+      "intent": "close thickness",
+      "status": "PASS",
+      "note": "Both the lowered front and high rear retain a 1.5 mm crest between the two bevels in the center section."
+    },
+    {
+      "id": "J013",
+      "pair": "Upper floor / inset border",
+      "intent": "surface treatment",
+      "status": "PASS",
+      "note": "The bed stays planar at 97.5 mm across the border. No superposed sheet appears in the center cuts."
+    },
+    {
+      "id": "J014",
+      "pair": "Upper bed / left wall",
+      "intent": "rounded return",
+      "status": "PASS",
+      "note": "The flat bed rises through a fillet to a 4.1 mm wall. Outer and inner faces have separate edges."
+    },
+    {
+      "id": "J015",
+      "pair": "Upper left wall / rear wall",
+      "intent": "wrap corner",
+      "status": "PASS",
+      "note": "The back corner follows the outside radius into the high back with a continuous inner return."
+    },
+    {
+      "id": "J016",
+      "pair": "Upper left wall / front shoulder",
+      "intent": "wrap corner",
+      "status": "PASS",
+      "note": "The side slopes toward the 127 mm shoulder. The corner and bevel stay closed through the change in height."
+    },
+    {
+      "id": "J017",
+      "pair": "Upper left shoulder / front lip",
+      "intent": "hand access",
+      "status": "PASS",
+      "note": "The transition between absolute x = 123 and 95 mm is preserved on the inner and outer faces at both mesh densities."
+    },
+    {
+      "id": "J018",
+      "pair": "Upper bed / right wall",
+      "intent": "rounded return",
+      "status": "PASS",
+      "note": "The flat bed rises through a fillet to a 4.1 mm wall. Outer and inner faces have separate edges."
+    },
+    {
+      "id": "J019",
+      "pair": "Upper right wall / rear wall",
+      "intent": "wrap corner",
+      "status": "PASS",
+      "note": "The back corner follows the outside radius into the high back with a continuous inner return."
+    },
+    {
+      "id": "J020",
+      "pair": "Upper right wall / front shoulder",
+      "intent": "wrap corner",
+      "status": "PASS",
+      "note": "The side slopes toward the 127 mm shoulder. The corner and bevel stay closed through the change in height."
+    },
+    {
+      "id": "J021",
+      "pair": "Upper right shoulder / front lip",
+      "intent": "hand access",
+      "status": "PASS",
+      "note": "The transition between absolute x = 123 and 95 mm is preserved on the inner and outer faces at both mesh densities."
+    },
+    {
+      "id": "J022",
+      "pair": "Upper bed / back wall",
+      "intent": "high stop",
+      "status": "PASS",
+      "note": "The rear inner fillet rises from 97.5 mm and the cap reaches 139 mm."
+    },
+    {
+      "id": "J023",
+      "pair": "Upper floor / front lip",
+      "intent": "low stop",
+      "status": "PASS",
+      "note": "The lip reaches 102.6 mm with 5.1 mm of rise above the paper bed."
+    },
+    {
+      "id": "J024",
+      "pair": "Upper walls / rim",
+      "intent": "close thickness",
+      "status": "PASS",
+      "note": "Both the lowered front and high rear retain a 1.5 mm crest between the two bevels in the center section."
+    },
+    {
+      "id": "J025",
+      "pair": "Left front collar / lower floor",
+      "intent": "seat",
+      "status": "PASS",
+      "note": "At (-161.2, -115) mm the collar starts flush at z = 4.5 mm and remains clear of the side fillets."
+    },
+    {
+      "id": "J026",
+      "pair": "Left front lower collar / shaft",
+      "intent": "flare",
+      "status": "PASS",
+      "note": "The collar runs to 7 mm and tapers to shaft width at 8.8 mm. The lower ring has no open edge."
+    },
+    {
+      "id": "J027",
+      "pair": "Left front shaft / upper collar",
+      "intent": "flare",
+      "status": "PASS",
+      "note": "At 88.7 mm the shaft expands into the upper collar by 90.5 mm. The LOD changes the shaft from twelve to eight sides without displacing its center."
+    },
+    {
+      "id": "J028",
+      "pair": "Left front upper collar / upper underside",
+      "intent": "seat",
+      "status": "PASS",
+      "note": "The shoulder terminates flush at 93 mm with no visible breakthrough into the paper bed."
+    },
+    {
+      "id": "J029",
+      "pair": "Left front shaft / collision post",
+      "intent": "preserve separation",
+      "status": "PASS",
+      "note": "A 14 mm square box matches the upright center and both bearing planes. It leaves the passage clear."
+    },
+    {
+      "id": "J030",
+      "pair": "Right front collar / lower floor",
+      "intent": "seat",
+      "status": "PASS",
+      "note": "At (161.2, -115) mm the collar starts flush at z = 4.5 mm and remains clear of the side fillets."
+    },
+    {
+      "id": "J031",
+      "pair": "Right front lower collar / shaft",
+      "intent": "flare",
+      "status": "PASS",
+      "note": "The collar runs to 7 mm and tapers to shaft width at 8.8 mm. The lower ring has no open edge."
+    },
+    {
+      "id": "J032",
+      "pair": "Right front shaft / upper collar",
+      "intent": "flare",
+      "status": "PASS",
+      "note": "At 88.7 mm the shaft expands into the upper collar by 90.5 mm. The LOD changes the shaft from twelve to eight sides without displacing its center."
+    },
+    {
+      "id": "J033",
+      "pair": "Right front upper collar / upper underside",
+      "intent": "seat",
+      "status": "PASS",
+      "note": "The shoulder terminates flush at 93 mm with no visible breakthrough into the paper bed."
+    },
+    {
+      "id": "J034",
+      "pair": "Right front shaft / collision post",
+      "intent": "preserve separation",
+      "status": "PASS",
+      "note": "A 14 mm square box matches the upright center and both bearing planes. It leaves the passage clear."
+    },
+    {
+      "id": "J035",
+      "pair": "Right rear collar / lower floor",
+      "intent": "seat",
+      "status": "PASS",
+      "note": "At (161.2, 115) mm the collar starts flush at z = 4.5 mm and remains clear of the side fillets."
+    },
+    {
+      "id": "J036",
+      "pair": "Right rear lower collar / shaft",
+      "intent": "flare",
+      "status": "PASS",
+      "note": "The collar runs to 7 mm and tapers to shaft width at 8.8 mm. The lower ring has no open edge."
+    },
+    {
+      "id": "J037",
+      "pair": "Right rear shaft / upper collar",
+      "intent": "flare",
+      "status": "PASS",
+      "note": "At 88.7 mm the shaft expands into the upper collar by 90.5 mm. The LOD changes the shaft from twelve to eight sides without displacing its center."
+    },
+    {
+      "id": "J038",
+      "pair": "Right rear upper collar / upper underside",
+      "intent": "seat",
+      "status": "PASS",
+      "note": "The shoulder terminates flush at 93 mm with no visible breakthrough into the paper bed."
+    },
+    {
+      "id": "J039",
+      "pair": "Right rear shaft / collision post",
+      "intent": "preserve separation",
+      "status": "PASS",
+      "note": "A 14 mm square box matches the upright center and both bearing planes. It leaves the passage clear."
+    },
+    {
+      "id": "J040",
+      "pair": "Left rear collar / lower floor",
+      "intent": "seat",
+      "status": "PASS",
+      "note": "At (-161.2, 115) mm the collar starts flush at z = 4.5 mm and remains clear of the side fillets."
+    },
+    {
+      "id": "J041",
+      "pair": "Left rear lower collar / shaft",
+      "intent": "flare",
+      "status": "PASS",
+      "note": "The collar runs to 7 mm and tapers to shaft width at 8.8 mm. The lower ring has no open edge."
+    },
+    {
+      "id": "J042",
+      "pair": "Left rear shaft / upper collar",
+      "intent": "flare",
+      "status": "PASS",
+      "note": "At 88.7 mm the shaft expands into the upper collar by 90.5 mm. The LOD changes the shaft from twelve to eight sides without displacing its center."
+    },
+    {
+      "id": "J043",
+      "pair": "Left rear upper collar / upper underside",
+      "intent": "seat",
+      "status": "PASS",
+      "note": "The shoulder terminates flush at 93 mm with no visible breakthrough into the paper bed."
+    },
+    {
+      "id": "J044",
+      "pair": "Left rear shaft / collision post",
+      "intent": "preserve separation",
+      "status": "PASS",
+      "note": "A 14 mm square box matches the upright center and both bearing planes. It leaves the passage clear."
+    },
+    {
+      "id": "J045",
+      "pair": "Lower underside / support plane",
+      "intent": "stable contact",
+      "status": "PASS",
+      "note": "The lowest points sit at zero on a broad footprint with 35 base vertices on the main model and 31 on LOD1."
+    },
+    {
+      "id": "J046",
+      "pair": "Lower bed / upper underside",
+      "intent": "paper access",
+      "status": "PASS",
+      "note": "The center has 88.5 mm of vertical clearance. A centered 297 by 210 mm rectangle clears all four lower collars by over 7.5 mm on both meshes."
+    },
+    {
+      "id": "J047",
+      "pair": "Tray perimeters / collision floors and rails",
+      "intent": "retain cavity",
+      "status": "PASS",
+      "note": "Seven separate boxes per tray approximate the floor, sides, back and three front sections. The central front box is 220 mm wide. The simplified side rails fall 4.5 mm short of the high edge."
+    },
+    {
+      "id": "J048",
+      "pair": "Collision boxes / shared boundaries",
+      "intent": "convex assembly",
+      "status": "PASS",
+      "note": "All 18 mesh and model pairs are distinct and each box has eight vertices, twelve triangles, paired edges and positive volume equal to its convex hull. Shared corner coordinates occur between separate objects."
+    }
+  ],
+  "evidence_inspected": [
+    "01_hero_blind.png",
+    "02_multiview_sheet.png",
+    "03_clay_wire_sheet.png",
+    "04_closeup_joints.png",
+    "05_cross_section.png",
+    "06_export_reimport_compare.png",
+    "reimport_metrics.json",
+    "metrics.json",
+    "letter-inbox-trays.glb",
+    "letter-inbox-trays.fbx",
+    "letter-inbox-trays_lod1.fbx",
+    "letter-inbox-trays_collider.fbx",
+    "textures/albedo.png",
+    "textures/normal.png",
+    "textures/ao.png",
+    "textures/roughness.png",
+    "textures/metallic.png",
+    "textures/metallic_smoothness.png",
+    "previews/hero.webp",
+    "previews/closeup.webp",
+    "previews/front.webp",
+    "previews/back.webp",
+    "previews/side.webp",
+    "previews/top.webp"
+  ],
+  "artifact_sha256": {
+    "letter-inbox-trays.fbx": "d57709cfba1d8fee3129cb70e0f2c978ecc01c4c0962385a6c28e08774616c11",
+    "letter-inbox-trays.glb": "0d2806288e83b6d24babbba81d583386bb989fa05f327ffc2b324c3ace8babb5",
+    "letter-inbox-trays_collider.fbx": "b1affd7c6cfdedd39a0a9bda89330890e85d2ed08d03e7dccc9f675b29abf237",
+    "letter-inbox-trays_lod1.fbx": "1bd4aea22c0c7941123412dcb9c2acc3e665a771f48f93b1e5717f82f64ad35b"
+  }
+}

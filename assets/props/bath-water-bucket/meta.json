@@ -1,0 +1,61 @@
+{
+  "id": "bath-water-bucket",
+  "name_ja": "真鍮たがの湯桶",
+  "name_en": "Brass-Bound Wooden Bath Pail",
+  "category": "wellness",
+  "budget_tier": "small",
+  "tags": [
+    "湯桶",
+    "風呂桶",
+    "手桶",
+    "銭湯",
+    "浴室",
+    "温泉",
+    "旅館",
+    "木桶",
+    "真鍮",
+    "和風",
+    "bath",
+    "onsen",
+    "pail",
+    "barrel",
+    "spa",
+    "Japanese",
+    "wood",
+    "brass"
+  ],
+  "description_ja": "銭湯や旅館の洗い場に置く木の湯桶です。口に向かって少し広がる二十四枚の板を、上下二本の真鍮のたがで締めています。",
+  "description_en": "A traditional Japanese wash pail for a bathhouse or hot spring. Two raised brass hoops bind twenty-four pale wooden staves around a recessed base.",
+  "license": "CC0-1.0",
+  "triangles": 1920,
+  "lod1_triangles": 960,
+  "collider_triangles": 60,
+  "dimensions_m": [
+    0.228,
+    0.228,
+    0.145
+  ],
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "has_glass": false,
+  "has_emission": false,
+  "formats": [
+    "fbx",
+    "glb",
+    "collider",
+    "lod1",
+    "unitypackage"
+  ],
+  "pbr_maps": [
+    "albedo",
+    "ao",
+    "metallic",
+    "metallic_smoothness",
+    "normal",
+    "roughness"
+  ],
+  "script_path": "scripts/props/wellness/bath-water-bucket.py",
+  "hard_gate_pass": true,
+  "unity_verified": true,
+  "unity_version": "2022.3.22f1"
+}

@@ -1,0 +1,215 @@
+{
+  "prop_id": "wall-key-cabinet",
+  "budget_tier": "furniture",
+  "budget_range_tris": [
+    600,
+    8000
+  ],
+  "triangles": 6826,
+  "polygons": 3938,
+  "vertices": 3415,
+  "invalid_vertices": 0,
+  "degenerate_faces": 0,
+  "zero_length_edges": 0,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "loose_vertices": 0,
+  "missing_material_faces": 0,
+  "uv_layers_min": 2,
+  "bbox_min_m": [
+    -0.2,
+    -0.05,
+    0.0
+  ],
+  "bbox_max_m": [
+    0.2,
+    0.05,
+    0.28
+  ],
+  "dimensions_m": [
+    0.4,
+    0.1,
+    0.28
+  ],
+  "center_of_mass_m": [
+    -0.00168,
+    0.00384,
+    0.13963
+  ],
+  "stability_margin_m": 0.04041,
+  "wall_mounted": false,
+  "grounded_ok": true,
+  "centered_ok": true,
+  "stable_ok": true,
+  "within_budget": true,
+  "hard_gate_pass": true,
+  "hard_gate_errors": [],
+  "parts": [
+    {
+      "name": "Key cabinet",
+      "triangles": 6826,
+      "vertices": 3415,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_wall-key-cabinet"
+      ],
+      "bbox_min_m": [
+        -0.2,
+        -0.05,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.2,
+        0.05,
+        0.28
+      ]
+    }
+  ],
+  "built_at_utc": "2026-12-26T03:32:27.894744+00:00",
+  "blender_version": "4.5.13 LTS",
+  "texture_resolution": 2048,
+  "has_lod1": true,
+  "lod1_triangles": 3802,
+  "collider_triangles": 48,
+  "collider_mode": "boxes",
+  "has_glass": false,
+  "has_emission": false,
+  "files": {
+    "fbx": {
+      "name": "wall-key-cabinet.fbx",
+      "bytes": 564204,
+      "sha256": "e98455778e98d426dd26fd405ae7eb7dc271275fa044db5aad4f6cb053bec827"
+    },
+    "glb": {
+      "name": "wall-key-cabinet.glb",
+      "bytes": 7754196,
+      "sha256": "c44fd0fee882fdc42db35f43f021936a50040523f3f35f82e29fe8071723434c"
+    },
+    "collider": {
+      "name": "wall-key-cabinet_collider.fbx",
+      "bytes": 17212,
+      "sha256": "b36829a8e1f74ce136b39d8ca02c6a2042555a8ad3977c33c83d4cb66b52c819"
+    },
+    "lod1": {
+      "name": "wall-key-cabinet_lod1.fbx",
+      "bytes": 330604,
+      "sha256": "d27d507ab8d49c47e07984c52f3244f6844bb9432b251ed9b4d791c39f6d72b9"
+    }
+  },
+  "textures": {
+    "albedo": {
+      "name": "albedo.png",
+      "bytes": 2226866
+    },
+    "roughness": {
+      "name": "roughness.png",
+      "bytes": 1372917
+    },
+    "metallic": {
+      "name": "metallic.png",
+      "bytes": 32859
+    },
+    "normal": {
+      "name": "normal.png",
+      "bytes": 1701066
+    },
+    "ao": {
+      "name": "ao.png",
+      "bytes": 720910
+    },
+    "metallic_smoothness": {
+      "name": "metallic_smoothness.png",
+      "bytes": 2009453
+    }
+  },
+  "reimport": {
+    "fbx": {
+      "ok": true,
+      "file": "wall-key-cabinet.fbx",
+      "file_bytes": 564204,
+      "mesh_objects": 1,
+      "vertices": 3415,
+      "triangles": 6826,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_wall-key-cabinet"
+      ],
+      "bbox_min_m": [
+        -0.2,
+        -0.05,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.2,
+        0.05,
+        0.28
+      ],
+      "dimensions_m": [
+        0.4,
+        0.1,
+        0.28
+      ]
+    },
+    "lod1": {
+      "ok": true,
+      "file": "wall-key-cabinet_lod1.fbx",
+      "file_bytes": 330604,
+      "mesh_objects": 1,
+      "vertices": 1903,
+      "triangles": 3802,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_wall-key-cabinet"
+      ],
+      "bbox_min_m": [
+        -0.2,
+        -0.05,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.2,
+        0.05,
+        0.28
+      ],
+      "dimensions_m": [
+        0.4,
+        0.1,
+        0.28
+      ]
+    },
+    "glb": {
+      "ok": true,
+      "file": "wall-key-cabinet.glb",
+      "file_bytes": 7754196,
+      "mesh_objects": 1,
+      "vertices": 5820,
+      "triangles": 6826,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_wall-key-cabinet"
+      ],
+      "bbox_min_m": [
+        -0.2,
+        -0.05,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.2,
+        0.05,
+        0.28
+      ],
+      "dimensions_m": [
+        0.4,
+        0.1,
+        0.28
+      ]
+    }
+  }
+}

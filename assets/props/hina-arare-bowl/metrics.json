@@ -1,0 +1,215 @@
+{
+  "prop_id": "hina-arare-bowl",
+  "budget_tier": "small",
+  "budget_range_tris": [
+    150,
+    2000
+  ],
+  "triangles": 1982,
+  "polygons": 1590,
+  "vertices": 1069,
+  "invalid_vertices": 0,
+  "degenerate_faces": 0,
+  "zero_length_edges": 0,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "loose_vertices": 0,
+  "missing_material_faces": 0,
+  "uv_layers_min": 2,
+  "bbox_min_m": [
+    -0.07,
+    -0.07,
+    0.0
+  ],
+  "bbox_max_m": [
+    0.07,
+    0.07,
+    0.084
+  ],
+  "dimensions_m": [
+    0.14,
+    0.14,
+    0.084
+  ],
+  "center_of_mass_m": [
+    -0.0001,
+    -4e-05,
+    0.03836
+  ],
+  "stability_margin_m": 0.03225,
+  "wall_mounted": false,
+  "grounded_ok": true,
+  "centered_ok": true,
+  "stable_ok": true,
+  "within_budget": true,
+  "hard_gate_pass": true,
+  "hard_gate_errors": [],
+  "parts": [
+    {
+      "name": "Arare",
+      "triangles": 1982,
+      "vertices": 1069,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_hina-arare-bowl"
+      ],
+      "bbox_min_m": [
+        -0.07,
+        -0.07,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.07,
+        0.07,
+        0.084
+      ]
+    }
+  ],
+  "built_at_utc": "2026-12-26T02:51:57.849137+00:00",
+  "blender_version": "4.5.13 LTS",
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "lod1_triangles": 1560,
+  "collider_triangles": 56,
+  "collider_mode": "grounded_convex",
+  "has_glass": false,
+  "has_emission": false,
+  "files": {
+    "fbx": {
+      "name": "hina-arare-bowl.fbx",
+      "bytes": 196428,
+      "sha256": "84345a33c7eaa17ee2b0f403e04528972e3cbc84d17f6ae831aebf530d975757"
+    },
+    "glb": {
+      "name": "hina-arare-bowl.glb",
+      "bytes": 2888868,
+      "sha256": "f3339b9a2abcd6aab86de8452875144725848f5c13c724684724adb5238ebcf1"
+    },
+    "collider": {
+      "name": "hina-arare-bowl_collider.fbx",
+      "bytes": 13052,
+      "sha256": "3b32feed1a64d76af24fe8704cd9ad303e341723598912822104c8e726598163"
+    },
+    "lod1": {
+      "name": "hina-arare-bowl_lod1.fbx",
+      "bytes": 161084,
+      "sha256": "a89840f0afb967c7ebc0a01701e55093ae57fcf2e1edb87996b1829b2b2154e6"
+    }
+  },
+  "textures": {
+    "albedo": {
+      "name": "albedo.png",
+      "bytes": 964379
+    },
+    "roughness": {
+      "name": "roughness.png",
+      "bytes": 464897
+    },
+    "metallic": {
+      "name": "metallic.png",
+      "bytes": 15462
+    },
+    "normal": {
+      "name": "normal.png",
+      "bytes": 650860
+    },
+    "ao": {
+      "name": "ao.png",
+      "bytes": 295525
+    },
+    "metallic_smoothness": {
+      "name": "metallic_smoothness.png",
+      "bytes": 678722
+    }
+  },
+  "reimport": {
+    "fbx": {
+      "ok": true,
+      "file": "hina-arare-bowl.fbx",
+      "file_bytes": 196428,
+      "mesh_objects": 1,
+      "vertices": 1069,
+      "triangles": 1982,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_hina-arare-bowl"
+      ],
+      "bbox_min_m": [
+        -0.07,
+        -0.07,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.07,
+        0.07,
+        0.084
+      ],
+      "dimensions_m": [
+        0.14,
+        0.14,
+        0.084
+      ]
+    },
+    "lod1": {
+      "ok": true,
+      "file": "hina-arare-bowl_lod1.fbx",
+      "file_bytes": 161084,
+      "mesh_objects": 1,
+      "vertices": 858,
+      "triangles": 1560,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_hina-arare-bowl"
+      ],
+      "bbox_min_m": [
+        -0.07,
+        -0.07,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.07,
+        0.07,
+        0.084
+      ],
+      "dimensions_m": [
+        0.14,
+        0.14,
+        0.084
+      ]
+    },
+    "glb": {
+      "ok": true,
+      "file": "hina-arare-bowl.glb",
+      "file_bytes": 2888868,
+      "mesh_objects": 1,
+      "vertices": 1573,
+      "triangles": 1982,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_hina-arare-bowl"
+      ],
+      "bbox_min_m": [
+        -0.07,
+        -0.07,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.07,
+        0.07,
+        0.084
+      ],
+      "dimensions_m": [
+        0.14,
+        0.14,
+        0.084
+      ]
+    }
+  }
+}

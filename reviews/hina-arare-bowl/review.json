@@ -1,0 +1,575 @@
+{
+  "prop_id": "hina-arare-bowl",
+  "round": 1,
+  "reviewed_at": "2026-12-26T03:04:03.348005+00:00",
+  "verdict": "PASS",
+  "severity_counts": {
+    "S0": 0,
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+  },
+  "findings": [],
+  "blind_identification": "A dark lacquer footed bowl with a gold rim and gold blossom motifs, heaped with small pink, yellow, green and white rice puffs or festival sweets.",
+  "summary": "A footed lacquer bowl holds an illustrated mound and 37 separately modeled rice puffs. Every puff has a supporting triangular sole. All five mesh and triangulation checks preserve these seats. The six evidence panels and the six published views give a consistent account of the shape and finish.",
+  "structural_review": {
+    "fastening": "The foot, curved body and rolled lip form one continuous ceramic-like lacquered shell. Twelve bottom vertices of the mound bear on the flat interior at 17 mm. Each top puff lies on a flat triangular facet in contact with the mound. Two seats missed by a strict crossing query are within 0.000002 mm of the surface.",
+    "load_path": "A 9.4 mm central floor carries the mound to the annular base. The outer puffs bear on faces inclined by about 27 degrees. Their projected volume centers lie within the individual support triangles. Contact between the puffs is unnecessary for that support.",
+    "stability": "The projected volume center has a 31.72 mm margin in the main support hull, 31.24 mm in the reduced mesh. The 56-triangle solid exterior collider reaches the same 140 x 140 x 84 mm envelope, seats at zero and spans the contents. It simplifies the flanks by up to 6.61 mm. This is a static assembly with no simulation of loose grains.",
+    "material_grain_direction": "The plum flowers, reflective gold edging and smooth dark coating wrap around the bowl. Soft speckles on the four puff colors and the less reflective mound contrast with the polished body. No directional wood grain is exposed. The printed lower layer is visible through gaps between the raised pieces. The external maps match the embedded material channels."
+  },
+  "parts_checked": [
+    {
+      "id": "P001",
+      "name": "Annular foot",
+      "status": "PASS"
+    },
+    {
+      "id": "P002",
+      "name": "Bowl floor and curved wall",
+      "status": "PASS"
+    },
+    {
+      "id": "P003",
+      "name": "Gilded lip and plum decorations",
+      "status": "PASS"
+    },
+    {
+      "id": "P004",
+      "name": "Textured lower mound",
+      "status": "PASS"
+    },
+    {
+      "id": "P005",
+      "name": "Pink puff 01",
+      "status": "PASS"
+    },
+    {
+      "id": "P006",
+      "name": "Ivory puff 02",
+      "status": "PASS"
+    },
+    {
+      "id": "P007",
+      "name": "Yellow puff 03",
+      "status": "PASS"
+    },
+    {
+      "id": "P008",
+      "name": "Green puff 04",
+      "status": "PASS"
+    },
+    {
+      "id": "P009",
+      "name": "Pink puff 05",
+      "status": "PASS"
+    },
+    {
+      "id": "P010",
+      "name": "Ivory puff 06",
+      "status": "PASS"
+    },
+    {
+      "id": "P011",
+      "name": "Green puff 07",
+      "status": "PASS"
+    },
+    {
+      "id": "P012",
+      "name": "Green puff 08",
+      "status": "PASS"
+    },
+    {
+      "id": "P013",
+      "name": "Ivory puff 09",
+      "status": "PASS"
+    },
+    {
+      "id": "P014",
+      "name": "Pink puff 10",
+      "status": "PASS"
+    },
+    {
+      "id": "P015",
+      "name": "Yellow puff 11",
+      "status": "PASS"
+    },
+    {
+      "id": "P016",
+      "name": "Ivory puff 12",
+      "status": "PASS"
+    },
+    {
+      "id": "P017",
+      "name": "Green puff 13",
+      "status": "PASS"
+    },
+    {
+      "id": "P018",
+      "name": "Yellow puff 14",
+      "status": "PASS"
+    },
+    {
+      "id": "P019",
+      "name": "Pink puff 15",
+      "status": "PASS"
+    },
+    {
+      "id": "P020",
+      "name": "Ivory puff 16",
+      "status": "PASS"
+    },
+    {
+      "id": "P021",
+      "name": "Yellow puff 17",
+      "status": "PASS"
+    },
+    {
+      "id": "P022",
+      "name": "Green puff 18",
+      "status": "PASS"
+    },
+    {
+      "id": "P023",
+      "name": "Pink puff 19",
+      "status": "PASS"
+    },
+    {
+      "id": "P024",
+      "name": "Yellow puff 20",
+      "status": "PASS"
+    },
+    {
+      "id": "P025",
+      "name": "Pink puff 21",
+      "status": "PASS"
+    },
+    {
+      "id": "P026",
+      "name": "Green puff 22",
+      "status": "PASS"
+    },
+    {
+      "id": "P027",
+      "name": "Ivory puff 23",
+      "status": "PASS"
+    },
+    {
+      "id": "P028",
+      "name": "Pink puff 24",
+      "status": "PASS"
+    },
+    {
+      "id": "P029",
+      "name": "Ivory puff 25",
+      "status": "PASS"
+    },
+    {
+      "id": "P030",
+      "name": "Green puff 26",
+      "status": "PASS"
+    },
+    {
+      "id": "P031",
+      "name": "Yellow puff 27",
+      "status": "PASS"
+    },
+    {
+      "id": "P032",
+      "name": "Ivory puff 28",
+      "status": "PASS"
+    },
+    {
+      "id": "P033",
+      "name": "Pink puff 29",
+      "status": "PASS"
+    },
+    {
+      "id": "P034",
+      "name": "Green puff 30",
+      "status": "PASS"
+    },
+    {
+      "id": "P035",
+      "name": "Pink puff 31",
+      "status": "PASS"
+    },
+    {
+      "id": "P036",
+      "name": "Yellow puff 32",
+      "status": "PASS"
+    },
+    {
+      "id": "P037",
+      "name": "Ivory puff 33",
+      "status": "PASS"
+    },
+    {
+      "id": "P038",
+      "name": "Green puff 34",
+      "status": "PASS"
+    },
+    {
+      "id": "P039",
+      "name": "Ivory puff 35",
+      "status": "PASS"
+    },
+    {
+      "id": "P040",
+      "name": "Pink puff 36",
+      "status": "PASS"
+    },
+    {
+      "id": "P041",
+      "name": "Yellow puff 37",
+      "status": "PASS"
+    },
+    {
+      "id": "P042",
+      "name": "Exterior collision hull",
+      "status": "PASS"
+    }
+  ],
+  "joints_checked": [
+    {
+      "id": "J001",
+      "pair": "Foot / support plane",
+      "intent": "bear",
+      "status": "PASS",
+      "note": "The seat spans radii 28.65 to 32.40 mm at zero. The 7.6 mm central recess stays clear."
+    },
+    {
+      "id": "J002",
+      "pair": "Foot / floor",
+      "intent": "carry",
+      "status": "PASS",
+      "note": "The foot joins the shell at a 33 mm radius. The floor reaches 17 mm above the base."
+    },
+    {
+      "id": "J003",
+      "pair": "Outer wall / gilded lip / return",
+      "intent": "close",
+      "status": "PASS",
+      "note": "The return spans radii 66.25 to 69.21 mm across the crown at 53 mm height with an uninterrupted interior wall."
+    },
+    {
+      "id": "J004",
+      "pair": "Mound / floor",
+      "intent": "seat",
+      "status": "PASS",
+      "note": "The lower ring sits at a radius of 29.9 mm on the 32 mm inner flat. The center rises 0.42 mm from the ring."
+    },
+    {
+      "id": "J005",
+      "pair": "Mound / inner wall",
+      "intent": "clear",
+      "status": "PASS",
+      "note": "The widest section of the fill reaches a radius of 61.35 mm at 40 mm height and stays inside the wall."
+    },
+    {
+      "id": "J006",
+      "pair": "Pink puff 01 / mound",
+      "intent": "rest",
+      "status": "PASS",
+      "note": "At center XY (-0.14, 0.12) mm the projected seat area is 11.44 square mm with a 1.35 mm margin. The nearest other puff or wall is 1.693 mm away."
+    },
+    {
+      "id": "J007",
+      "pair": "Ivory puff 02 / mound",
+      "intent": "rest",
+      "status": "PASS",
+      "note": "At center XY (17.97, 4.88) mm the projected seat area is 11.18 square mm with a 1.35 mm margin. The nearest other puff or wall is 1.331 mm away."
+    },
+    {
+      "id": "J008",
+      "pair": "Yellow puff 03 / mound",
+      "intent": "rest",
+      "status": "PASS",
+      "note": "At center XY (4.85, 17.78) mm the projected seat area is 11.34 square mm with a 1.25 mm margin. The nearest other puff or wall is 0.941 mm away."
+    },
+    {
+      "id": "J009",
+      "pair": "Green puff 04 / mound",
+      "intent": "rest",
+      "status": "PASS",
+      "note": "At center XY (-13.38, 13.32) mm the projected seat area is 11.33 square mm with a 1.18 mm margin. The nearest other puff or wall is 0.941 mm away."
+    },
+    {
+      "id": "J010",
+      "pair": "Pink puff 05 / mound",
+      "intent": "rest",
+      "status": "PASS",
+      "note": "At center XY (-18.08, -5.08) mm the projected seat area is 12.28 square mm with a 1.31 mm margin. The nearest other puff or wall is 0.886 mm away."
+    },
+    {
+      "id": "J011",
+      "pair": "Ivory puff 06 / mound",
+      "intent": "rest",
+      "status": "PASS",
+      "note": "At center XY (-4.84, -18.13) mm the projected seat area is 11.67 square mm with a 1.28 mm margin. The nearest other puff or wall is 0.989 mm away."
+    },
+    {
+      "id": "J012",
+      "pair": "Green puff 07 / mound",
+      "intent": "rest",
+      "status": "PASS",
+      "note": "At center XY (12.85, -13.24) mm the projected seat area is 11.62 square mm with a 1.23 mm margin. The nearest other puff or wall is 0.989 mm away."
+    },
+    {
+      "id": "J013",
+      "pair": "Green puff 08 / mound",
+      "intent": "rest",
+      "status": "PASS",
+      "note": "At center XY (34.83, 9.16) mm the projected seat area is 11.52 square mm with a 1.44 mm margin. The nearest other puff or wall is 1.293 mm away."
+    },
+    {
+      "id": "J014",
+      "pair": "Ivory puff 09 / mound",
+      "intent": "rest",
+      "status": "PASS",
+      "note": "At center XY (25.66, 25.58) mm the projected seat area is 11.69 square mm with a 1.39 mm margin. The nearest other puff or wall is 1.409 mm away."
+    },
+    {
+      "id": "J015",
+      "pair": "Pink puff 10 / mound",
+      "intent": "rest",
+      "status": "PASS",
+      "note": "At center XY (9.26, 34.88) mm the projected seat area is 11.41 square mm with a 1.21 mm margin. The nearest other puff or wall is 1.432 mm away."
+    },
+    {
+      "id": "J016",
+      "pair": "Yellow puff 11 / mound",
+      "intent": "rest",
+      "status": "PASS",
+      "note": "At center XY (-9.28, 35.22) mm the projected seat area is 12.25 square mm with a 1.34 mm margin. The nearest other puff or wall is 1.432 mm away."
+    },
+    {
+      "id": "J017",
+      "pair": "Ivory puff 12 / mound",
+      "intent": "rest",
+      "status": "PASS",
+      "note": "At center XY (-25.84, 26.09) mm the projected seat area is 11.94 square mm with a 1.26 mm margin. The nearest other puff or wall is 0.702 mm away."
+    },
+    {
+      "id": "J018",
+      "pair": "Green puff 13 / mound",
+      "intent": "rest",
+      "status": "PASS",
+      "note": "At center XY (-35.06, 9.20) mm the projected seat area is 12.20 square mm with a 1.34 mm margin. The nearest other puff or wall is 0.702 mm away."
+    },
+    {
+      "id": "J019",
+      "pair": "Yellow puff 14 / mound",
+      "intent": "rest",
+      "status": "PASS",
+      "note": "At center XY (-35.13, -9.62) mm the projected seat area is 11.29 square mm with a 1.27 mm margin. The nearest other puff or wall is 0.886 mm away."
+    },
+    {
+      "id": "J020",
+      "pair": "Pink puff 15 / mound",
+      "intent": "rest",
+      "status": "PASS",
+      "note": "At center XY (-26.05, -25.64) mm the projected seat area is 11.89 square mm with a 1.32 mm margin. The nearest other puff or wall is 1.434 mm away."
+    },
+    {
+      "id": "J021",
+      "pair": "Ivory puff 16 / mound",
+      "intent": "rest",
+      "status": "PASS",
+      "note": "At center XY (-9.32, -34.83) mm the projected seat area is 11.95 square mm with a 1.24 mm margin. The nearest other puff or wall is 1.191 mm away."
+    },
+    {
+      "id": "J022",
+      "pair": "Yellow puff 17 / mound",
+      "intent": "rest",
+      "status": "PASS",
+      "note": "At center XY (9.36, -35.34) mm the projected seat area is 11.77 square mm with a 1.29 mm margin. The nearest other puff or wall is 1.191 mm away."
+    },
+    {
+      "id": "J023",
+      "pair": "Green puff 18 / mound",
+      "intent": "rest",
+      "status": "PASS",
+      "note": "At center XY (25.56, -25.82) mm the projected seat area is 11.69 square mm with a 1.42 mm margin. The nearest other puff or wall is 1.223 mm away."
+    },
+    {
+      "id": "J024",
+      "pair": "Pink puff 19 / mound",
+      "intent": "rest",
+      "status": "PASS",
+      "note": "At center XY (35.07, -9.46) mm the projected seat area is 11.40 square mm with a 1.44 mm margin. The nearest other puff or wall is 1.223 mm away."
+    },
+    {
+      "id": "J025",
+      "pair": "Yellow puff 20 / mound",
+      "intent": "rest",
+      "status": "PASS",
+      "note": "At center XY (54.11, 4.49) mm the projected seat area is 11.89 square mm with a 1.49 mm margin. The nearest other puff or wall is 0.958 mm away."
+    },
+    {
+      "id": "J026",
+      "pair": "Pink puff 21 / mound",
+      "intent": "rest",
+      "status": "PASS",
+      "note": "At center XY (49.40, 22.82) mm the projected seat area is 11.59 square mm with a 1.17 mm margin. The nearest other puff or wall is 0.958 mm away."
+    },
+    {
+      "id": "J027",
+      "pair": "Green puff 22 / mound",
+      "intent": "rest",
+      "status": "PASS",
+      "note": "At center XY (38.14, 38.19) mm the projected seat area is 11.51 square mm with a 1.18 mm margin. The nearest other puff or wall is 1.667 mm away."
+    },
+    {
+      "id": "J028",
+      "pair": "Ivory puff 23 / mound",
+      "intent": "rest",
+      "status": "PASS",
+      "note": "At center XY (22.68, 49.16) mm the projected seat area is 11.59 square mm with a 1.18 mm margin. The nearest other puff or wall is 1.470 mm away."
+    },
+    {
+      "id": "J029",
+      "pair": "Pink puff 24 / mound",
+      "intent": "rest",
+      "status": "PASS",
+      "note": "At center XY (4.60, 54.23) mm the projected seat area is 12.05 square mm with a 1.16 mm margin. The nearest other puff or wall is 1.292 mm away."
+    },
+    {
+      "id": "J030",
+      "pair": "Ivory puff 25 / mound",
+      "intent": "rest",
+      "status": "PASS",
+      "note": "At center XY (-13.83, 52.14) mm the projected seat area is 11.43 square mm with a 1.29 mm margin. The nearest other puff or wall is 1.330 mm away."
+    },
+    {
+      "id": "J031",
+      "pair": "Green puff 26 / mound",
+      "intent": "rest",
+      "status": "PASS",
+      "note": "At center XY (-31.02, 44.31) mm the projected seat area is 11.39 square mm with a 1.23 mm margin. The nearest other puff or wall is 1.864 mm away."
+    },
+    {
+      "id": "J032",
+      "pair": "Yellow puff 27 / mound",
+      "intent": "rest",
+      "status": "PASS",
+      "note": "At center XY (-44.53, 30.79) mm the projected seat area is 12.15 square mm with a 1.14 mm margin. The nearest other puff or wall is 0.061 mm away."
+    },
+    {
+      "id": "J033",
+      "pair": "Ivory puff 28 / mound",
+      "intent": "rest",
+      "status": "PASS",
+      "note": "At center XY (-52.83, 14.45) mm the projected seat area is 11.87 square mm with a 1.15 mm margin. The nearest other puff or wall is 0.061 mm away."
+    },
+    {
+      "id": "J034",
+      "pair": "Pink puff 29 / mound",
+      "intent": "rest",
+      "status": "PASS",
+      "note": "At center XY (-54.33, -4.88) mm the projected seat area is 12.08 square mm with a 1.32 mm margin. The nearest other puff or wall is 0.505 mm away."
+    },
+    {
+      "id": "J035",
+      "pair": "Green puff 30 / mound",
+      "intent": "rest",
+      "status": "PASS",
+      "note": "At center XY (-49.43, -22.54) mm the projected seat area is 12.03 square mm with a 1.15 mm margin. The nearest other puff or wall is 0.505 mm away."
+    },
+    {
+      "id": "J036",
+      "pair": "Pink puff 31 / mound",
+      "intent": "rest",
+      "status": "PASS",
+      "note": "At center XY (-38.22, -38.33) mm the projected seat area is 11.96 square mm with a 1.32 mm margin. The nearest other puff or wall is 0.936 mm away."
+    },
+    {
+      "id": "J037",
+      "pair": "Yellow puff 32 / mound",
+      "intent": "rest",
+      "status": "PASS",
+      "note": "At center XY (-22.93, -49.57) mm the projected seat area is 11.63 square mm with a 1.17 mm margin. The nearest other puff or wall is 0.936 mm away."
+    },
+    {
+      "id": "J038",
+      "pair": "Ivory puff 33 / mound",
+      "intent": "rest",
+      "status": "PASS",
+      "note": "At center XY (-4.76, -53.94) mm the projected seat area is 11.62 square mm with a 1.22 mm margin. The nearest other puff or wall is 1.211 mm away."
+    },
+    {
+      "id": "J039",
+      "pair": "Green puff 34 / mound",
+      "intent": "rest",
+      "status": "PASS",
+      "note": "At center XY (14.18, -52.14) mm the projected seat area is 11.37 square mm with a 1.39 mm margin. The nearest other puff or wall is 1.360 mm away."
+    },
+    {
+      "id": "J040",
+      "pair": "Ivory puff 35 / mound",
+      "intent": "rest",
+      "status": "PASS",
+      "note": "At center XY (30.70, -44.41) mm the projected seat area is 12.20 square mm with a 1.38 mm margin. The nearest other puff or wall is 1.351 mm away."
+    },
+    {
+      "id": "J041",
+      "pair": "Pink puff 36 / mound",
+      "intent": "rest",
+      "status": "PASS",
+      "note": "At center XY (44.06, -31.22) mm the projected seat area is 11.47 square mm with a 1.39 mm margin. The nearest other puff or wall is 1.351 mm away."
+    },
+    {
+      "id": "J042",
+      "pair": "Yellow puff 37 / mound",
+      "intent": "rest",
+      "status": "PASS",
+      "note": "At center XY (52.39, -14.19) mm the projected seat area is 11.40 square mm with a 1.29 mm margin. The nearest other puff or wall is 1.254 mm away."
+    },
+    {
+      "id": "J043",
+      "pair": "Collider / bowl and contents",
+      "intent": "register",
+      "status": "PASS",
+      "note": "Eight bottom points have a 29.93 mm support margin at the same ground plane. One convex hull covers the filled bowl."
+    },
+    {
+      "id": "J044",
+      "pair": "Main / reduced geometry",
+      "intent": "preserve",
+      "status": "PASS",
+      "note": "The 1982 and 1560 triangle meshes each contain 39 closed shells. There are no self-intersections or inverted normals. Both UV channels have zero collapsed or overlapping faces with either FBX diagonal. The worst seating discrepancy across the 37 soles is below 0.000004 mm."
+    }
+  ],
+  "evidence_inspected": [
+    "01_hero_blind.png",
+    "02_multiview_sheet.png",
+    "03_clay_wire_sheet.png",
+    "04_closeup_joints.png",
+    "05_cross_section.png",
+    "06_export_reimport_compare.png",
+    "reimport_metrics.json",
+    "metrics.json",
+    "hina-arare-bowl.glb",
+    "hina-arare-bowl.fbx",
+    "hina-arare-bowl_lod1.fbx",
+    "hina-arare-bowl_collider.fbx",
+    "textures/albedo.png",
+    "textures/normal.png",
+    "textures/ao.png",
+    "textures/roughness.png",
+    "textures/metallic.png",
+    "textures/metallic_smoothness.png",
+    "previews/hero.webp",
+    "previews/closeup.webp",
+    "previews/front.webp",
+    "previews/back.webp",
+    "previews/side.webp",
+    "previews/top.webp"
+  ],
+  "artifact_sha256": {
+    "hina-arare-bowl.fbx": "84345a33c7eaa17ee2b0f403e04528972e3cbc84d17f6ae831aebf530d975757",
+    "hina-arare-bowl.glb": "f3339b9a2abcd6aab86de8452875144725848f5c13c724684724adb5238ebcf1",
+    "hina-arare-bowl_collider.fbx": "3b32feed1a64d76af24fe8704cd9ad303e341723598912822104c8e726598163",
+    "hina-arare-bowl_lod1.fbx": "a89840f0afb967c7ebc0a01701e55093ae57fcf2e1edb87996b1829b2b2154e6"
+  }
+}

@@ -1,0 +1,295 @@
+{
+  "prop_id": "office-umbrella-stand",
+  "budget_tier": "medium",
+  "budget_range_tris": [
+    400,
+    5000
+  ],
+  "triangles": 4528,
+  "polygons": 2400,
+  "vertices": 2242,
+  "invalid_vertices": 0,
+  "degenerate_faces": 0,
+  "zero_length_edges": 0,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "loose_vertices": 0,
+  "missing_material_faces": 0,
+  "uv_layers_min": 2,
+  "bbox_min_m": [
+    -0.13089,
+    -0.13089,
+    0.0
+  ],
+  "bbox_max_m": [
+    0.13089,
+    0.13089,
+    0.46
+  ],
+  "dimensions_m": [
+    0.26178,
+    0.26178,
+    0.46
+  ],
+  "center_of_mass_m": [
+    0.0,
+    -0.0,
+    0.22189
+  ],
+  "stability_margin_m": 0.0876,
+  "wall_mounted": false,
+  "grounded_ok": true,
+  "centered_ok": true,
+  "stable_ok": true,
+  "within_budget": true,
+  "hard_gate_pass": true,
+  "hard_gate_errors": [],
+  "parts": [
+    {
+      "name": "Perforated body",
+      "triangles": 3744,
+      "vertices": 1842,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_office-umbrella-stand"
+      ],
+      "bbox_min_m": [
+        -0.1309,
+        -0.1309,
+        0.03
+      ],
+      "bbox_max_m": [
+        0.1309,
+        0.1309,
+        0.46
+      ]
+    },
+    {
+      "name": "Foot",
+      "triangles": 196,
+      "vertices": 100,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_office-umbrella-stand"
+      ],
+      "bbox_min_m": [
+        -0.091,
+        -0.0905,
+        0.0
+      ],
+      "bbox_max_m": [
+        -0.053,
+        -0.0535,
+        0.031
+      ]
+    },
+    {
+      "name": "Foot.001",
+      "triangles": 196,
+      "vertices": 100,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_office-umbrella-stand"
+      ],
+      "bbox_min_m": [
+        -0.091,
+        0.0535,
+        0.0
+      ],
+      "bbox_max_m": [
+        -0.053,
+        0.0905,
+        0.031
+      ]
+    },
+    {
+      "name": "Foot.002",
+      "triangles": 196,
+      "vertices": 100,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_office-umbrella-stand"
+      ],
+      "bbox_min_m": [
+        0.053,
+        -0.0905,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.091,
+        -0.0535,
+        0.031
+      ]
+    },
+    {
+      "name": "Foot.003",
+      "triangles": 196,
+      "vertices": 100,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_office-umbrella-stand"
+      ],
+      "bbox_min_m": [
+        0.053,
+        0.0535,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.091,
+        0.0905,
+        0.031
+      ]
+    }
+  ],
+  "built_at_utc": "2026-12-26T03:09:52.127030+00:00",
+  "blender_version": "4.5.13 LTS",
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "lod1_triangles": 2832,
+  "collider_triangles": 92,
+  "collider_mode": "compound",
+  "has_glass": false,
+  "has_emission": false,
+  "files": {
+    "fbx": {
+      "name": "office-umbrella-stand.fbx",
+      "bytes": 289212,
+      "sha256": "a6fbbd34981ba6d36c5c4799683d0a47b6b32bfa692b91afa7db95de32bb349a"
+    },
+    "glb": {
+      "name": "office-umbrella-stand.glb",
+      "bytes": 2863448,
+      "sha256": "85b06b897a8e2d4479aa635efc1448b3d8db51849a46dfeb5afdcc0095c565a3"
+    },
+    "collider": {
+      "name": "office-umbrella-stand_collider.fbx",
+      "bytes": 19436,
+      "sha256": "915c36dcc1a5079d444c6cc2c53f89d21a064a91d71f27d69d45f994b3eb997b"
+    },
+    "lod1": {
+      "name": "office-umbrella-stand_lod1.fbx",
+      "bytes": 191212,
+      "sha256": "b30cc40788b15dbc76adb129a26b0e4912103af35abccbf0af048d12b7248a2b"
+    }
+  },
+  "textures": {
+    "albedo": {
+      "name": "albedo.png",
+      "bytes": 820022
+    },
+    "roughness": {
+      "name": "roughness.png",
+      "bytes": 470256
+    },
+    "metallic": {
+      "name": "metallic.png",
+      "bytes": 5984
+    },
+    "normal": {
+      "name": "normal.png",
+      "bytes": 713234
+    },
+    "ao": {
+      "name": "ao.png",
+      "bytes": 205689
+    },
+    "metallic_smoothness": {
+      "name": "metallic_smoothness.png",
+      "bytes": 673797
+    }
+  },
+  "reimport": {
+    "fbx": {
+      "ok": true,
+      "file": "office-umbrella-stand.fbx",
+      "file_bytes": 289212,
+      "mesh_objects": 1,
+      "vertices": 2242,
+      "triangles": 4528,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_office-umbrella-stand"
+      ],
+      "bbox_min_m": [
+        -0.13089,
+        -0.13089,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.13089,
+        0.13089,
+        0.46
+      ],
+      "dimensions_m": [
+        0.26178,
+        0.26178,
+        0.46
+      ]
+    },
+    "lod1": {
+      "ok": true,
+      "file": "office-umbrella-stand_lod1.fbx",
+      "file_bytes": 191212,
+      "mesh_objects": 1,
+      "vertices": 1394,
+      "triangles": 2832,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_office-umbrella-stand"
+      ],
+      "bbox_min_m": [
+        -0.13089,
+        -0.13089,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.13089,
+        0.13089,
+        0.46
+      ],
+      "dimensions_m": [
+        0.26178,
+        0.26178,
+        0.46
+      ]
+    },
+    "glb": {
+      "ok": true,
+      "file": "office-umbrella-stand.glb",
+      "file_bytes": 2863448,
+      "mesh_objects": 1,
+      "vertices": 4195,
+      "triangles": 4528,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_office-umbrella-stand"
+      ],
+      "bbox_min_m": [
+        -0.13089,
+        -0.13089,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.13089,
+        0.13089,
+        0.46
+      ],
+      "dimensions_m": [
+        0.26178,
+        0.26178,
+        0.46
+      ]
+    }
+  }
+}

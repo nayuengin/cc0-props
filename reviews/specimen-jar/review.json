@@ -1,0 +1,172 @@
+{
+  "prop_id": "specimen-jar",
+  "round": 2,
+  "reviewed_at": "2026-12-26T02:55:15.357911+00:00",
+  "verdict": "PASS",
+  "severity_counts": {
+    "S0": 0,
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+  },
+  "findings": [],
+  "blind_identification": "A clear specimen or sample jar with a ribbed orange screw cap and a blank white label.",
+  "summary": "The transparent jar, ribbed orange cover and wrapped paper remain legible on reimport. GLB and FBX contain 1,812 triangles, with 1,332 in the reduced FBX. All three closed shells have consistent winding and outward normals. Both UV channels have positive triangle area and no overlapping interiors within each exported mesh under either FBX triangulation. The separate glass and opaque objects reuse atlas space. Each has its own material and UV layout. Independent horizontal cuts at 25.02, 42.015 and 55.97 mm find a hollow tube throughout the label height. The triangles visible across the diagnostic cut in sheet 05 do not occur in those mesh sections.",
+  "structural_review": {
+    "fastening": "The cover bears on the mouth under gravity and extends 12 mm down the neck. Its skirt has 1 mm nominal radial clearance and provides lateral capture. This is a seated cover. No screw thread or locking seal is modeled. The paper follows the wall facets with 0.29 mm exposed relief.",
+    "load_path": "The lid transfers through the 3.2 mm rim into the molded shoulder, 3.5 mm side wall and thick bottom. The raised central underside leaves the continuous outer foot on the ground.",
+    "stability": "The 36 to 39 mm annular foot has a 38.57 mm margin about the projected uniform-density centroid. The convex collision proxy has a 35.01 mm support margin and the same base and top heights. Its eight-sided footprint approximates the round wall, inset by up to 5.08 mm near the lower body.",
+    "material_grain_direction": "Both FBX files specify 0.22 glass opacity and the GLB has the same alpha with transmission. Paper roughness near 219/255 and cap roughness near 102/255 distinguish the surfaces. The packed image channels agree with the six separate maps. The molded ribs retain even spacing when reduced from forty to twenty."
+  },
+  "parts_checked": [
+    {
+      "id": "P001",
+      "name": "Annular foot",
+      "status": "PASS"
+    },
+    {
+      "id": "P002",
+      "name": "Recessed bottom",
+      "status": "PASS"
+    },
+    {
+      "id": "P003",
+      "name": "Clear side wall",
+      "status": "PASS"
+    },
+    {
+      "id": "P004",
+      "name": "Tapered shoulder",
+      "status": "PASS"
+    },
+    {
+      "id": "P005",
+      "name": "Neck and rim",
+      "status": "PASS"
+    },
+    {
+      "id": "P006",
+      "name": "Lid roof",
+      "status": "PASS"
+    },
+    {
+      "id": "P007",
+      "name": "Lid skirt and ribs",
+      "status": "PASS"
+    },
+    {
+      "id": "P008",
+      "name": "Paper label",
+      "status": "PASS"
+    },
+    {
+      "id": "P009",
+      "name": "Collision hull",
+      "status": "PASS"
+    }
+  ],
+  "joints_checked": [
+    {
+      "id": "J001",
+      "pair": "Foot / ground",
+      "intent": "bear",
+      "status": "PASS",
+      "note": "Both radial boundaries of the foot are at zero, with 56 ground vertices."
+    },
+    {
+      "id": "J002",
+      "pair": "Foot / bottom",
+      "intent": "integral transition",
+      "status": "PASS",
+      "note": "The underside recess rises to 1.8 mm. The cavity floor at 6.5 mm leaves 4.7 mm of central glass."
+    },
+    {
+      "id": "J003",
+      "pair": "Bottom / side",
+      "intent": "continuous glass",
+      "status": "PASS",
+      "note": "A sloped internal fillet leads into the cavity at 8 mm. The heel and outer wall are continuous."
+    },
+    {
+      "id": "J004",
+      "pair": "Side / shoulder",
+      "intent": "continuous glass",
+      "status": "PASS",
+      "note": "The outer taper starts at 74 mm. Independent inner and outer profiles preserve a clear cavity through the turn."
+    },
+    {
+      "id": "J005",
+      "pair": "Shoulder / neck",
+      "intent": "continuous glass",
+      "status": "PASS",
+      "note": "The inner radius reaches 33.8 mm as the exterior narrows to 37 mm. The neck ends at 100.1 mm."
+    },
+    {
+      "id": "J006",
+      "pair": "Mouth / lid roof",
+      "intent": "seat",
+      "status": "PASS",
+      "note": "The flat underside at 100 mm receives the rim with 0.10 mm of concealed overlap. The opening is covered and clear below the roof."
+    },
+    {
+      "id": "J007",
+      "pair": "Neck / skirt",
+      "intent": "lateral guide",
+      "status": "PASS",
+      "note": "The inside skirt radius of 38 mm clears the 37 mm neck. The lower edge stops 6 mm above the shoulder."
+    },
+    {
+      "id": "J008",
+      "pair": "Lid skirt / roof",
+      "intent": "molded joint",
+      "status": "PASS",
+      "note": "The ribbed profile at radii 41.65 to 43 mm rolls into a stepped top bevel without a separate thin sheet."
+    },
+    {
+      "id": "J009",
+      "pair": "Paper / side wall",
+      "intent": "bond",
+      "status": "PASS",
+      "note": "A 0.35 mm curved shell at radii 42.94 to 43.29 mm follows the wall between 25 and 56 mm. A hidden 0.06 mm inset avoids a coplanar front surface. Both vertical ends and both edges stay outside the cavity."
+    },
+    {
+      "id": "J010",
+      "pair": "Collision hull / jar",
+      "intent": "approximate outer envelope",
+      "status": "PASS",
+      "note": "One closed convex hull with 76 triangles begins at the support plane. Its support polygon has a 0.902 intersection over union with the visible support hull and bridges the shallow neck recess."
+    }
+  ],
+  "evidence_inspected": [
+    "01_hero_blind.png",
+    "02_multiview_sheet.png",
+    "03_clay_wire_sheet.png",
+    "04_closeup_joints.png",
+    "05_cross_section.png",
+    "06_export_reimport_compare.png",
+    "reimport_metrics.json",
+    "metrics.json",
+    "specimen-jar.glb",
+    "specimen-jar.fbx",
+    "specimen-jar_lod1.fbx",
+    "specimen-jar_collider.fbx",
+    "textures/albedo.png",
+    "textures/normal.png",
+    "textures/ao.png",
+    "textures/roughness.png",
+    "textures/metallic.png",
+    "textures/metallic_smoothness.png",
+    "previews/hero.webp",
+    "previews/closeup.webp",
+    "previews/front.webp",
+    "previews/back.webp",
+    "previews/side.webp",
+    "previews/top.webp"
+  ],
+  "artifact_sha256": {
+    "specimen-jar.fbx": "55bbf66b1ba4a96670e7c00fd73c4654a3ea03a57d704d71344db9b573e6ae5f",
+    "specimen-jar.glb": "aee766b426073f88995eece1786b7de46f7f822f481034baf9ec5557b97c2bd6",
+    "specimen-jar_collider.fbx": "4dc8a127b201e9449e1da0f0ae0c844e98aa820902438e9193bea0d10bd5e78c",
+    "specimen-jar_lod1.fbx": "c61b43ed85ec598803ddf6f512396675e729f5f5be59d429abf8dabc691207a3"
+  }
+}

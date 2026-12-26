@@ -1,0 +1,235 @@
+{
+  "prop_id": "daruma-wooden-stand",
+  "budget_tier": "small",
+  "budget_range_tris": [
+    150,
+    2000
+  ],
+  "triangles": 1916,
+  "polygons": 1000,
+  "vertices": 962,
+  "invalid_vertices": 0,
+  "degenerate_faces": 0,
+  "zero_length_edges": 0,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "loose_vertices": 0,
+  "missing_material_faces": 0,
+  "uv_layers_min": 2,
+  "bbox_min_m": [
+    -0.076,
+    -0.07,
+    0.0
+  ],
+  "bbox_max_m": [
+    0.076,
+    0.07,
+    0.17372
+  ],
+  "dimensions_m": [
+    0.152,
+    0.14,
+    0.17372
+  ],
+  "center_of_mass_m": [
+    0.0,
+    -4e-05,
+    0.05577
+  ],
+  "stability_margin_m": 0.06996,
+  "wall_mounted": false,
+  "grounded_ok": true,
+  "centered_ok": true,
+  "stable_ok": true,
+  "within_budget": true,
+  "hard_gate_pass": true,
+  "hard_gate_errors": [],
+  "parts": [
+    {
+      "name": "Daruma",
+      "triangles": 1728,
+      "vertices": 866,
+      "uv_layers": 2,
+      "smooth_ratio": 0.9911,
+      "materials": [
+        "M_daruma-wooden-stand"
+      ],
+      "bbox_min_m": [
+        -0.068,
+        -0.0641,
+        0.0277
+      ],
+      "bbox_max_m": [
+        0.068,
+        0.063,
+        0.1737
+      ]
+    },
+    {
+      "name": "Recessed plinth",
+      "triangles": 188,
+      "vertices": 96,
+      "uv_layers": 2,
+      "smooth_ratio": 0.0,
+      "materials": [
+        "M_daruma-wooden-stand"
+      ],
+      "bbox_min_m": [
+        -0.076,
+        -0.07,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.076,
+        0.07,
+        0.03
+      ]
+    }
+  ],
+  "built_at_utc": "2026-12-26T03:51:47.384770+00:00",
+  "blender_version": "4.5.13 LTS",
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "lod1_triangles": 1340,
+  "collider_triangles": 124,
+  "collider_mode": "convex",
+  "has_glass": false,
+  "has_emission": false,
+  "files": {
+    "fbx": {
+      "name": "daruma-wooden-stand.fbx",
+      "bytes": 156428,
+      "sha256": "3abbcdd811a485db4c6ad7ce619ebf20c64e63369e5bb7b7758fcf4475356c15"
+    },
+    "glb": {
+      "name": "daruma-wooden-stand.glb",
+      "bytes": 3511324,
+      "sha256": "57763eecfe9a3cb10f83211ef241c2aa92e33c258be4ba8dc2856179f8023b59"
+    },
+    "collider": {
+      "name": "daruma-wooden-stand_collider.fbx",
+      "bytes": 14908,
+      "sha256": "8ded230b630a27485d82d261877406299d0fe69c177c4fce85d08502d6838c05"
+    },
+    "lod1": {
+      "name": "daruma-wooden-stand_lod1.fbx",
+      "bytes": 58476,
+      "sha256": "3ed8cbe8b212a196b55029fed4af2ae5783f676577ce2c354d5b562d54391ed2"
+    }
+  },
+  "textures": {
+    "albedo": {
+      "name": "albedo.png",
+      "bytes": 937695
+    },
+    "roughness": {
+      "name": "roughness.png",
+      "bytes": 526546
+    },
+    "metallic": {
+      "name": "metallic.png",
+      "bytes": 16887
+    },
+    "normal": {
+      "name": "normal.png",
+      "bytes": 1199793
+    },
+    "ao": {
+      "name": "ao.png",
+      "bytes": 328305
+    },
+    "metallic_smoothness": {
+      "name": "metallic_smoothness.png",
+      "bytes": 771389
+    }
+  },
+  "reimport": {
+    "fbx": {
+      "ok": true,
+      "file": "daruma-wooden-stand.fbx",
+      "file_bytes": 156428,
+      "mesh_objects": 1,
+      "vertices": 962,
+      "triangles": 1916,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_daruma-wooden-stand"
+      ],
+      "bbox_min_m": [
+        -0.076,
+        -0.07,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.076,
+        0.07,
+        0.17372
+      ],
+      "dimensions_m": [
+        0.152,
+        0.14,
+        0.17372
+      ]
+    },
+    "lod1": {
+      "ok": true,
+      "file": "daruma-wooden-stand_lod1.fbx",
+      "file_bytes": 58476,
+      "mesh_objects": 1,
+      "vertices": 674,
+      "triangles": 1340,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_daruma-wooden-stand"
+      ],
+      "bbox_min_m": [
+        -0.076,
+        -0.07,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.076,
+        0.07,
+        0.17372
+      ],
+      "dimensions_m": [
+        0.152,
+        0.14,
+        0.17372
+      ]
+    },
+    "glb": {
+      "ok": true,
+      "file": "daruma-wooden-stand.glb",
+      "file_bytes": 3511324,
+      "mesh_objects": 1,
+      "vertices": 1369,
+      "triangles": 1916,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_daruma-wooden-stand"
+      ],
+      "bbox_min_m": [
+        -0.076,
+        -0.07,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.076,
+        0.07,
+        0.17372
+      ],
+      "dimensions_m": [
+        0.152,
+        0.14,
+        0.17372
+      ]
+    }
+  }
+}

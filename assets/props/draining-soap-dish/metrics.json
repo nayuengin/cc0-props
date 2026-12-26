@@ -1,0 +1,215 @@
+{
+  "prop_id": "draining-soap-dish",
+  "budget_tier": "small",
+  "budget_range_tris": [
+    150,
+    2000
+  ],
+  "triangles": 1944,
+  "polygons": 1056,
+  "vertices": 974,
+  "invalid_vertices": 0,
+  "degenerate_faces": 0,
+  "zero_length_edges": 0,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "loose_vertices": 0,
+  "missing_material_faces": 0,
+  "uv_layers_min": 2,
+  "bbox_min_m": [
+    -0.069,
+    -0.036,
+    0.0
+  ],
+  "bbox_max_m": [
+    0.069,
+    0.036,
+    0.027
+  ],
+  "dimensions_m": [
+    0.138,
+    0.072,
+    0.027
+  ],
+  "center_of_mass_m": [
+    0.0,
+    -0.0,
+    0.01316
+  ],
+  "stability_margin_m": 0.02493,
+  "wall_mounted": false,
+  "grounded_ok": true,
+  "centered_ok": true,
+  "stable_ok": true,
+  "within_budget": true,
+  "hard_gate_pass": true,
+  "hard_gate_errors": [],
+  "parts": [
+    {
+      "name": "Soap drainer",
+      "triangles": 1944,
+      "vertices": 974,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_draining-soap-dish"
+      ],
+      "bbox_min_m": [
+        -0.069,
+        -0.036,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.069,
+        0.036,
+        0.027
+      ]
+    }
+  ],
+  "built_at_utc": "2026-12-26T03:06:16.193484+00:00",
+  "blender_version": "4.5.13 LTS",
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "lod1_triangles": 1496,
+  "collider_triangles": 36,
+  "collider_mode": "grounded_convex",
+  "has_glass": false,
+  "has_emission": false,
+  "files": {
+    "fbx": {
+      "name": "draining-soap-dish.fbx",
+      "bytes": 160380,
+      "sha256": "eb11f2da22b7e8ccef00cebf909a746547cbb304eec171ea6a401d86becb2494"
+    },
+    "glb": {
+      "name": "draining-soap-dish.glb",
+      "bytes": 673584,
+      "sha256": "8c6f8a3911b429e9bbda1808a472b6480ca4a29edfd7ef2d0ac3ca4b7db10b57"
+    },
+    "collider": {
+      "name": "draining-soap-dish_collider.fbx",
+      "bytes": 12188,
+      "sha256": "78d45df467ae7242d9439531369f9db56e19c4306c4f1a73f439bc8b881edb8e"
+    },
+    "lod1": {
+      "name": "draining-soap-dish_lod1.fbx",
+      "bytes": 130732,
+      "sha256": "de525c8dce112c3b501450712d5edd5a996b07122e996a6174cef82326255928"
+    }
+  },
+  "textures": {
+    "albedo": {
+      "name": "albedo.png",
+      "bytes": 80977
+    },
+    "roughness": {
+      "name": "roughness.png",
+      "bytes": 5486
+    },
+    "metallic": {
+      "name": "metallic.png",
+      "bytes": 1097
+    },
+    "normal": {
+      "name": "normal.png",
+      "bytes": 27314
+    },
+    "ao": {
+      "name": "ao.png",
+      "bytes": 261455
+    },
+    "metallic_smoothness": {
+      "name": "metallic_smoothness.png",
+      "bytes": 9326
+    }
+  },
+  "reimport": {
+    "fbx": {
+      "ok": true,
+      "file": "draining-soap-dish.fbx",
+      "file_bytes": 160380,
+      "mesh_objects": 1,
+      "vertices": 974,
+      "triangles": 1944,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_draining-soap-dish"
+      ],
+      "bbox_min_m": [
+        -0.069,
+        -0.036,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.069,
+        0.036,
+        0.027
+      ],
+      "dimensions_m": [
+        0.138,
+        0.072,
+        0.027
+      ]
+    },
+    "lod1": {
+      "ok": true,
+      "file": "draining-soap-dish_lod1.fbx",
+      "file_bytes": 130732,
+      "mesh_objects": 1,
+      "vertices": 750,
+      "triangles": 1496,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_draining-soap-dish"
+      ],
+      "bbox_min_m": [
+        -0.069,
+        -0.036,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.069,
+        0.036,
+        0.027
+      ],
+      "dimensions_m": [
+        0.138,
+        0.072,
+        0.027
+      ]
+    },
+    "glb": {
+      "ok": true,
+      "file": "draining-soap-dish.glb",
+      "file_bytes": 673584,
+      "mesh_objects": 1,
+      "vertices": 1184,
+      "triangles": 1944,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_draining-soap-dish"
+      ],
+      "bbox_min_m": [
+        -0.069,
+        -0.036,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.069,
+        0.036,
+        0.027
+      ],
+      "dimensions_m": [
+        0.138,
+        0.072,
+        0.027
+      ]
+    }
+  }
+}

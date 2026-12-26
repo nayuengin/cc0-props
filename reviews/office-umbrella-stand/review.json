@@ -1,0 +1,142 @@
+{
+  "prop_id": "office-umbrella-stand",
+  "round": 3,
+  "reviewed_at": "2026-12-26T12:25:35+09:00",
+  "blind_identification": "A cylindrical umbrella stand or entryway cane holder. Long narrow open vents surround a tall gray metal sleeve with wood-grained collars at the mouth and base, raised on short round feet.",
+  "evidence_inspected": [
+    "01_hero_blind.png",
+    "02_multiview_sheet.png",
+    "03_clay_wire_sheet.png",
+    "04_closeup_joints.png",
+    "05_cross_section.png",
+    "06_export_reimport_compare.png"
+  ],
+  "parts_checked": [
+    {
+      "id": "0a",
+      "name": "Beveled annular mouth with inward return",
+      "status": "PASS"
+    },
+    {
+      "id": "0b",
+      "name": "Metal sleeve, sixteen vent surrounds and intervening webs",
+      "status": "PASS"
+    },
+    {
+      "id": "0c",
+      "name": "Closed catch pan, bottom disk and wood skirt",
+      "status": "PASS"
+    },
+    {
+      "id": "1",
+      "name": "Tapered leg and stepped dark pad at (-72,-72)",
+      "status": "PASS"
+    },
+    {
+      "id": "2",
+      "name": "Tapered leg and stepped dark pad at (-72,72)",
+      "status": "PASS"
+    },
+    {
+      "id": "3",
+      "name": "Tapered leg and stepped dark pad at (72,-72)",
+      "status": "PASS"
+    },
+    {
+      "id": "4",
+      "name": "Tapered leg and stepped dark pad at (72,72)",
+      "status": "PASS"
+    },
+    {
+      "id": "C0-C4",
+      "name": "Dodecagonal body and four foot collision solids",
+      "status": "PASS"
+    }
+  ],
+  "joints_checked": [
+    {
+      "id": "J01",
+      "pair": "0a / 0b",
+      "intent": "Capped sleeve",
+      "status": "PASS",
+      "note": "Outer radius 131, inner throat 113, flat top radii 115-129 at Z=460. The sloped inner face joins the 122 radius bore at Z=428, with no floating ring."
+    },
+    {
+      "id": "J02",
+      "pair": "0b / 16 vent reveals",
+      "intent": "Open through sheet",
+      "status": "PASS",
+      "note": "Probed each 22.5 degree station on both levels. Clear at Z=251. Rays just beyond both ends at Z=169.99 and 332.01 traverse 3.997 mm. At lateral offsets +/-5.5 the two sides traverse 4.010 / 4.016 mm."
+    },
+    {
+      "id": "J03",
+      "pair": "0b / 0c",
+      "intent": "Seat and seal the bottom",
+      "status": "PASS",
+      "note": "Bore radius 122 at Z=66, 119 at Z=60 and 113 at Z=57. Inside floor at Z=57 and underside at Z=30. The plate closes the full aperture."
+    },
+    {
+      "id": "J04",
+      "pair": "0c / 1 / ground",
+      "intent": "Carry the base without rocking",
+      "status": "PASS",
+      "note": "At (-71.76,-71.60) the post spans Z=0-31 and plate 30-57 in both exports. Intersection loop confined to Z=30. The integral 4 mm shoe ends in a flat 15 mm radius pad."
+    },
+    {
+      "id": "J05",
+      "pair": "0c / 2 / ground",
+      "intent": "Carry the base without rocking",
+      "status": "PASS",
+      "note": "At (-71.76,72.40) the post spans Z=0-31 and plate 30-57 in both exports. Intersection loop confined to Z=30. The integral 4 mm shoe ends in a flat 15 mm radius pad."
+    },
+    {
+      "id": "J06",
+      "pair": "0c / 3 / ground",
+      "intent": "Carry the base without rocking",
+      "status": "PASS",
+      "note": "At (72.24,-71.60) the post spans Z=0-31 and plate 30-57 in both exports. Intersection loop confined to Z=30. The integral 4 mm shoe ends in a flat 15 mm radius pad."
+    },
+    {
+      "id": "J07",
+      "pair": "0c / 4 / ground",
+      "intent": "Carry the base without rocking",
+      "status": "PASS",
+      "note": "At (72.24,72.40) the post spans Z=0-31 and plate 30-57 in both exports. Intersection loop confined to Z=30. The integral 4 mm shoe ends in a flat 15 mm radius pad."
+    },
+    {
+      "id": "J08",
+      "pair": "C0 / C1-C4 / ground",
+      "intent": "Match the static supports",
+      "status": "PASS",
+      "note": "The four convex top faces meet the drum at Z=30 above centered, coplanar Z=0 contacts. No raised or omitted foot."
+    }
+  ],
+  "findings": [],
+  "summary": "The vented drum, rounded open lip and recessed catch pan identify a freestanding umbrella holder. Six raw plates, individual vent and foot close-ups, isolated parts, changed light, monochrome and ten small views across both detail levels preserve the openings and four supports. No visible loose parts, broken vent edges, map patches or stippling on the tray.",
+  "structural_review": {
+    "fastening": "The sleeve, mouth trim, pan and lower bevel share a continuous profile. Four distinct foot heads enter the base by 1 mm. These are the only shell intersections. Each dark sole is a step in its own foot profile.",
+    "load_path": "Top rim to 16 solid webs, then a flared pan return and the 27 mm bottom plate. All four 19 mm radius heads seat under the plate, leaving 26 mm above them to the exposed pan floor.",
+    "stability": "Pads at (X,Y)=(+/-72,+/-72) all rest at Z=0. Pad areas 683.37 / 661.26 square mm each, support hull margins 86.62 / 86.27 mm around the centered uniform-volume estimate. Removing the feet exposes the intact underside at Z=30.",
+    "material_grain_direction": "Wood lines wrap around the top band, arc across the lower skirt, run across the flat underside and turn upright on the foot barrels. The dark pad is rougher, with a narrow filtered transition at its 4 mm shoulder. No wood streak crosses the vent reveals or exposed tray."
+  },
+  "measurements": {
+    "sha256": {
+      "office-umbrella-stand.glb": "85b06b897a8e2d4479aa635efc1448b3d8db51849a46dfeb5afdcc0095c565a3",
+      "office-umbrella-stand.fbx": "a6fbbd34981ba6d36c5c4799683d0a47b6b32bfa692b91afa7db95de32bb349a",
+      "office-umbrella-stand_lod1.fbx": "b30cc40788b15dbc76adb129a26b0e4912103af35abccbf0af048d12b7248a2b",
+      "office-umbrella-stand_collider.fbx": "915c36dcc1a5079d444c6cc2c53f89d21a064a91d71f27d69d45f994b3eb997b"
+    },
+    "method": "Six raw views and supplemental magnified projections, sections and bilinear map samples from the exports. Dimensions in mm, Y-up source metres converted by (X,-Z,Y) x 1000. Component indices are zero-based in FBX connectivity order. Triangle indices use polygon order and fan diagonals unless specified. Static mesh and texture assessment only.",
+    "geometry": "261.780 x 261.780 x 460.000. FBX and GLB 4528 triangles, reduced FBX 2832. Five closed positive-volume components at both levels. No open edges, strict self crossings or coincident face areas. Min face to corner normal dot 0.972 / 0.951. GLB matches FBX corner positions exactly, normals within 0.000055, maximum tangent-normal dot magnitude 0.000107.",
+    "uv": "UV0 and UV1 agree per export. Both in range with zero degenerate or positive-area overlapping triangles on all three meshes. Coverage 63.49 / 60.86 percent. GLB to FBX UV difference <= 3e-8. Peak directional stretch 4.05 / 4.01 on tapered foot barrels. Under 1 percent area exceeds 4 on either level. Vertical grain remains continuous.",
+    "maps": "Six 1024 maps checked against embedded albedo, normal, packed ORM and the metallic/smoothness pack. Metal byte 255 on sleeve and tray, 0 on exposed bands and feet. Sleeve roughness 70-107. Near Z=3.5 foot 1 reads RGB 75/78/80 and roughness 209, at Z=3.9 the join blends to 114/94/72 and at Z=4.1 the wood reads 172/126/78. AO vertical-neighbor difference SD 1.232 in tray center x592-636 y862-906, versus 0.867 for the albedo. Albedo times a 60 percent indirect AO blend gives 0.747 after gamma correction of the factor. No peppered dots in unoccluded, 60 percent or full occlusion views.",
+    "collider": "Five closed convex hulls. A 12-sided outer proxy extends Z=30-460 over four diamond footprints from Z=0 to 30. Ground area 648 square mm each, support margin 90 mm. Largest signed outward plane offsets for trim 6.386 / 6.285, pad contact outline 2.178 / 2.087. The symmetric approximation maintains four ground patches. It spans the mouth and vents, suitable for exterior static blocking only."
+  },
+  "verdict": "PASS",
+  "severity_counts": {
+    "S0": 0,
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+  }
+}

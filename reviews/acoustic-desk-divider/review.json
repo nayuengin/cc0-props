@@ -1,0 +1,386 @@
+{
+  "prop_id": "acoustic-desk-divider",
+  "round": 1,
+  "reviewed_at": "2026-12-26T03:19:25.072719+00:00",
+  "verdict": "PASS",
+  "severity_counts": {
+    "S0": 0,
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+  },
+  "findings": [],
+  "blind_identification": "A low freestanding desk divider with a blue fabric-like screen, four rounded corners, and two gray metal feet that grip its lower edge.",
+  "summary": "The panel has a complete underside between two independent support locations. The four cheek plates follow the faces without a daylight gap. Direct sections agree with the macro and reimport sheets. The 4,016-triangle GLB and FBX and 1,856-triangle LOD1 have one closed shell each. Across the GLB and both quad splits in both FBXs, no nonincident triangles intersect, corner normal agreement stays above 0.92 and UV0 and UV1 have no zero-area or overlapping triangles. The six previews also retain the visible distinction between felt, coated supports and sole pads.",
+  "structural_review": {
+    "fastening": "Two 72 mm wide saddles grip the panel on both faces. Each has a continuous bridge under the panel and a rounded 8 mm thick cheek on either side. Cross sections through both supports and native FBX edge pairing show a joined exterior without internal plates or a detached foot.",
+    "load_path": "The 24 mm thick screen lands on the bridges at x = +/-429 mm. Each bridge transmits the load to a 168 by 220 mm plate and the narrower pad underneath. The 30 mm clearance below the unbracketed span stays open.",
+    "stability": "Both pads sit on the same zero plane. The uniform-volume center projects onto the middle of the support hull, 105.8 mm from the nearer long edge on both mesh densities. The proxy feet sit at zero with the same spacing.",
+    "material_grain_direction": "The fine blue felt pattern follows the broad faces and soft radius consistently. I see no directional grain requirement. The panel samples high roughness and zero metalness. The gray cheeks are smoother, and the recessed underside is a separate dark finish. The six 2048 square maps match the GLB channels and inverse roughness packing."
+  },
+  "parts_checked": [
+    {
+      "id": "P001",
+      "name": "Blue front face",
+      "status": "PASS"
+    },
+    {
+      "id": "P002",
+      "name": "Blue rear face",
+      "status": "PASS"
+    },
+    {
+      "id": "P003",
+      "name": "Top edge",
+      "status": "PASS"
+    },
+    {
+      "id": "P004",
+      "name": "Lower free edge",
+      "status": "PASS"
+    },
+    {
+      "id": "P005",
+      "name": "Left end return",
+      "status": "PASS"
+    },
+    {
+      "id": "P006",
+      "name": "Right end return",
+      "status": "PASS"
+    },
+    {
+      "id": "P007",
+      "name": "Top left corner",
+      "status": "PASS"
+    },
+    {
+      "id": "P008",
+      "name": "Top right corner",
+      "status": "PASS"
+    },
+    {
+      "id": "P009",
+      "name": "Bottom left corner",
+      "status": "PASS"
+    },
+    {
+      "id": "P010",
+      "name": "Bottom right corner",
+      "status": "PASS"
+    },
+    {
+      "id": "P011",
+      "name": "Left front cheek",
+      "status": "PASS"
+    },
+    {
+      "id": "P012",
+      "name": "Left rear cheek",
+      "status": "PASS"
+    },
+    {
+      "id": "P013",
+      "name": "Left bridge",
+      "status": "PASS"
+    },
+    {
+      "id": "P014",
+      "name": "Left plate",
+      "status": "PASS"
+    },
+    {
+      "id": "P015",
+      "name": "Left inset pad",
+      "status": "PASS"
+    },
+    {
+      "id": "P016",
+      "name": "Right front cheek",
+      "status": "PASS"
+    },
+    {
+      "id": "P017",
+      "name": "Right rear cheek",
+      "status": "PASS"
+    },
+    {
+      "id": "P018",
+      "name": "Right bridge",
+      "status": "PASS"
+    },
+    {
+      "id": "P019",
+      "name": "Right plate",
+      "status": "PASS"
+    },
+    {
+      "id": "P020",
+      "name": "Right inset pad",
+      "status": "PASS"
+    },
+    {
+      "id": "P021",
+      "name": "Compound collision assembly",
+      "status": "PASS"
+    }
+  ],
+  "joints_checked": [
+    {
+      "id": "J001",
+      "pair": "Panel faces / top return",
+      "intent": "preserve thickness",
+      "status": "PASS",
+      "note": "Front and rear stop at y = +/-12 mm. The softened return closes the solid and retains the fabric appearance."
+    },
+    {
+      "id": "J002",
+      "pair": "Panel faces / bottom return",
+      "intent": "preserve thickness",
+      "status": "PASS",
+      "note": "Front and rear stop at y = +/-12 mm. The softened return closes the solid and retains the fabric appearance."
+    },
+    {
+      "id": "J003",
+      "pair": "Panel faces / left return",
+      "intent": "preserve thickness",
+      "status": "PASS",
+      "note": "Front and rear stop at y = +/-12 mm. The softened return closes the solid and retains the fabric appearance."
+    },
+    {
+      "id": "J004",
+      "pair": "Panel faces / right return",
+      "intent": "preserve thickness",
+      "status": "PASS",
+      "note": "Front and rear stop at y = +/-12 mm. The softened return closes the solid and retains the fabric appearance."
+    },
+    {
+      "id": "J005",
+      "pair": "Left end / top edge",
+      "intent": "rounded corner",
+      "status": "PASS",
+      "note": "The corner arc transitions into both straight edges and remains closed in the lower density model."
+    },
+    {
+      "id": "J006",
+      "pair": "Left end / bottom edge",
+      "intent": "rounded corner",
+      "status": "PASS",
+      "note": "The corner arc transitions into both straight edges and remains closed in the lower density model."
+    },
+    {
+      "id": "J007",
+      "pair": "Left front cheek / screen",
+      "intent": "hold face",
+      "status": "PASS",
+      "note": "At x = -429 mm this cheek extends from y = -12 to -20 mm. It reaches 106 mm at its rounded crown and stays seated on the face."
+    },
+    {
+      "id": "J008",
+      "pair": "Left front cheek / bridge",
+      "intent": "continuous saddle",
+      "status": "PASS",
+      "note": "The curved head drops to a straight upright at 82 mm. Its lower section joins the seat across the full bracket width."
+    },
+    {
+      "id": "J009",
+      "pair": "Left front cheek / corresponding collision box",
+      "intent": "local approximation",
+      "status": "PASS",
+      "note": "The box has the same 8 mm depth and stops at 100 mm, 6 mm below the crown."
+    },
+    {
+      "id": "J010",
+      "pair": "Left rear cheek / screen",
+      "intent": "hold face",
+      "status": "PASS",
+      "note": "At x = -429 mm this cheek extends from y = 12 to 20 mm. It reaches 106 mm at its rounded crown and stays seated on the face."
+    },
+    {
+      "id": "J011",
+      "pair": "Left rear cheek / bridge",
+      "intent": "continuous saddle",
+      "status": "PASS",
+      "note": "The curved head drops to a straight upright at 82 mm. Its lower section joins the seat across the full bracket width."
+    },
+    {
+      "id": "J012",
+      "pair": "Left rear cheek / corresponding collision box",
+      "intent": "local approximation",
+      "status": "PASS",
+      "note": "The box has the same 8 mm depth and stops at 100 mm, 6 mm below the crown."
+    },
+    {
+      "id": "J013",
+      "pair": "Left bridge / screen bottom",
+      "intent": "bearing surface",
+      "status": "PASS",
+      "note": "The bracket supports the bottom at z = 30 mm. The outer bevel resumes beyond the bracket without opening a seam."
+    },
+    {
+      "id": "J014",
+      "pair": "Left bridge / plate",
+      "intent": "load transfer",
+      "status": "PASS",
+      "note": "A 72 by 40 mm bridge rises from the plate at 10 mm. The foot is centered beneath it."
+    },
+    {
+      "id": "J015",
+      "pair": "Left plate / pad",
+      "intent": "underside step",
+      "status": "PASS",
+      "note": "A 1.9 mm dark pad sits inside the plated edge. Its outer shoulder and bottom bevel remain visible in the lower density mesh."
+    },
+    {
+      "id": "J016",
+      "pair": "Left pad / support plane",
+      "intent": "broad two-axis contact",
+      "status": "PASS",
+      "note": "The contact patch centered at x = -429 mm spans 159.6 by 211.6 mm across its flat underside and reaches zero."
+    },
+    {
+      "id": "J017",
+      "pair": "Left plate and bridge / collision boxes",
+      "intent": "preserve support",
+      "status": "PASS",
+      "note": "The plate box extends from 0 to 10 mm. The bridge runs from 10 to 30 mm between it and the lower panel proxy."
+    },
+    {
+      "id": "J018",
+      "pair": "Right end / top edge",
+      "intent": "rounded corner",
+      "status": "PASS",
+      "note": "The corner arc transitions into both straight edges and remains closed in the lower density model."
+    },
+    {
+      "id": "J019",
+      "pair": "Right end / bottom edge",
+      "intent": "rounded corner",
+      "status": "PASS",
+      "note": "The corner arc transitions into both straight edges and remains closed in the lower density model."
+    },
+    {
+      "id": "J020",
+      "pair": "Right front cheek / screen",
+      "intent": "hold face",
+      "status": "PASS",
+      "note": "At x = 429 mm this cheek extends from y = -12 to -20 mm. It reaches 106 mm at its rounded crown and stays seated on the face."
+    },
+    {
+      "id": "J021",
+      "pair": "Right front cheek / bridge",
+      "intent": "continuous saddle",
+      "status": "PASS",
+      "note": "The curved head drops to a straight upright at 82 mm. Its lower section joins the seat across the full bracket width."
+    },
+    {
+      "id": "J022",
+      "pair": "Right front cheek / corresponding collision box",
+      "intent": "local approximation",
+      "status": "PASS",
+      "note": "The box has the same 8 mm depth and stops at 100 mm, 6 mm below the crown."
+    },
+    {
+      "id": "J023",
+      "pair": "Right rear cheek / screen",
+      "intent": "hold face",
+      "status": "PASS",
+      "note": "At x = 429 mm this cheek extends from y = 12 to 20 mm. It reaches 106 mm at its rounded crown and stays seated on the face."
+    },
+    {
+      "id": "J024",
+      "pair": "Right rear cheek / bridge",
+      "intent": "continuous saddle",
+      "status": "PASS",
+      "note": "The curved head drops to a straight upright at 82 mm. Its lower section joins the seat across the full bracket width."
+    },
+    {
+      "id": "J025",
+      "pair": "Right rear cheek / corresponding collision box",
+      "intent": "local approximation",
+      "status": "PASS",
+      "note": "The box has the same 8 mm depth and stops at 100 mm, 6 mm below the crown."
+    },
+    {
+      "id": "J026",
+      "pair": "Right bridge / screen bottom",
+      "intent": "bearing surface",
+      "status": "PASS",
+      "note": "The bracket supports the bottom at z = 30 mm. The outer bevel resumes beyond the bracket without opening a seam."
+    },
+    {
+      "id": "J027",
+      "pair": "Right bridge / plate",
+      "intent": "load transfer",
+      "status": "PASS",
+      "note": "A 72 by 40 mm bridge rises from the plate at 10 mm. The foot is centered beneath it."
+    },
+    {
+      "id": "J028",
+      "pair": "Right plate / pad",
+      "intent": "underside step",
+      "status": "PASS",
+      "note": "A 1.9 mm dark pad sits inside the plated edge. Its outer shoulder and bottom bevel remain visible in the lower density mesh."
+    },
+    {
+      "id": "J029",
+      "pair": "Right pad / support plane",
+      "intent": "broad two-axis contact",
+      "status": "PASS",
+      "note": "The contact patch centered at x = 429 mm spans 159.6 by 211.6 mm across its flat underside and reaches zero."
+    },
+    {
+      "id": "J030",
+      "pair": "Right plate and bridge / collision boxes",
+      "intent": "preserve support",
+      "status": "PASS",
+      "note": "The plate box extends from 0 to 10 mm. The bridge runs from 10 to 30 mm between it and the lower panel proxy."
+    },
+    {
+      "id": "J031",
+      "pair": "Rounded panel / three collision boxes",
+      "intent": "approximate profile",
+      "status": "PASS",
+      "note": "All three boxes preserve 24 mm thickness. The high and low bands pull in 20 mm at either end to approximate the corners. At y = 0.17 mm the section overlap by area of union is 99.48 percent."
+    },
+    {
+      "id": "J032",
+      "pair": "Assembly / collision footprint",
+      "intent": "support and clearance",
+      "status": "PASS",
+      "note": "The eleven boxes are separate closed convex meshes. The support hulls overlap by 95.34 percent of their union and no proxy spans the free space beneath the middle of the panel."
+    }
+  ],
+  "evidence_inspected": [
+    "01_hero_blind.png",
+    "02_multiview_sheet.png",
+    "03_clay_wire_sheet.png",
+    "04_closeup_joints.png",
+    "05_cross_section.png",
+    "06_export_reimport_compare.png",
+    "reimport_metrics.json",
+    "metrics.json",
+    "acoustic-desk-divider.glb",
+    "acoustic-desk-divider.fbx",
+    "acoustic-desk-divider_lod1.fbx",
+    "acoustic-desk-divider_collider.fbx",
+    "textures/albedo.png",
+    "textures/normal.png",
+    "textures/ao.png",
+    "textures/roughness.png",
+    "textures/metallic.png",
+    "textures/metallic_smoothness.png",
+    "previews/hero.webp",
+    "previews/closeup.webp",
+    "previews/front.webp",
+    "previews/back.webp",
+    "previews/side.webp",
+    "previews/top.webp"
+  ],
+  "artifact_sha256": {
+    "acoustic-desk-divider.fbx": "ad966b4a94ed382f203d2863245849a08b0cb74587fe7a05d64d67adb35482b9",
+    "acoustic-desk-divider.glb": "f0ba8d30ad3f0b182a0939fb66b826de8bca2384550fa58886700e9eeedb32c1",
+    "acoustic-desk-divider_collider.fbx": "e704e387546c09c0a168c635edc61604dcfe4a979bac77bbc64c4d37ca336e83",
+    "acoustic-desk-divider_lod1.fbx": "d4da43eb741178d238e8a5df0f50972d6f4b29bb4c7661ea136d1e029efa1a55"
+  }
+}

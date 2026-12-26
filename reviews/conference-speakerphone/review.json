@@ -1,0 +1,301 @@
+{
+  "prop_id": "conference-speakerphone",
+  "round": 2,
+  "reviewed_at": "2026-12-26T03:45:42.978387+00:00",
+  "verdict": "PASS",
+  "severity_counts": {
+    "S0": 0,
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+  },
+  "findings": [],
+  "blind_identification": "A tabletop conference speakerphone with a perforated top, a green perimeter light and three front buttons for microphone, call and speaker volume.",
+  "summary": "The three front symbols and broad grille identify a conference speakerphone from the neutral view. Across the six evidence images, six public previews and independent close views, the symbols stay legible and the mint surround is continuous. The 1944 triangle main FBX and GLB and 1296 triangle lower FBX all have four closed outward shells. The only intersections are the three controlled switch seats. Both UV layers on both levels have zero collapsed triangles and zero positive-area overlaps. The 1024 square texture channels match the packed maps and the reimport data agrees with the exports.",
+  "structural_review": {
+    "fastening": "The broad pad, two faceted housing bands, recessed seam, colored rim and raised grille form one closed profile. Each button is a closed insert with a 15.7 mm wide base. I projected the insert geometry onto its own local housing facet and checked the section at each site. All three seats enter the housing by 1.70 mm with a consistent 2.20 mm face projection.",
+    "load_path": "The three switches bear separately on adjacent inclined flats, clear of the lip and lower seam. The circular top ledge transfers into the full tapered shoulder. Below the narrow belt, the lower housing spreads the load onto the continuous rubber-like pad.",
+    "stability": "The 142.96 by 142.96 by 56 mm enclosure bears at zero over 8780 square mm in the main mesh and 8724 square mm at the lower level. The main equal-density centroid is about 27.36 mm high and offset only 0.16 mm toward the controls. The measured support margins are 52.64 and 52.40 mm. The simple convex hull reaches the same floor plane.",
+    "material_grain_direction": "The dark molded housing has a roughness near 125 of 255. The darker pad and seam are rougher at about 171. The grille bevel samples near 189 metallic, while the mint strip and case are nonmetallic. Texture and normal detail carry the repeat of grille holes on a solid face. Its UV scale and registration are the same at both levels. No directional grain is expected on the molded parts."
+  },
+  "parts_checked": [
+    {
+      "id": "P001",
+      "name": "Bearing pad",
+      "status": "PASS"
+    },
+    {
+      "id": "P002",
+      "name": "Lower housing",
+      "status": "PASS"
+    },
+    {
+      "id": "P003",
+      "name": "Recessed seam",
+      "status": "PASS"
+    },
+    {
+      "id": "P004",
+      "name": "Upper housing",
+      "status": "PASS"
+    },
+    {
+      "id": "P005",
+      "name": "Rounded top shoulder",
+      "status": "PASS"
+    },
+    {
+      "id": "P006",
+      "name": "Mint surround",
+      "status": "PASS"
+    },
+    {
+      "id": "P007",
+      "name": "Metal grille lip",
+      "status": "PASS"
+    },
+    {
+      "id": "P008",
+      "name": "Grille face and perforation pattern",
+      "status": "PASS"
+    },
+    {
+      "id": "P009",
+      "name": "Microphone switch seat",
+      "status": "PASS"
+    },
+    {
+      "id": "P010",
+      "name": "Microphone beveled cap",
+      "status": "PASS"
+    },
+    {
+      "id": "P011",
+      "name": "Microphone face symbol",
+      "status": "PASS"
+    },
+    {
+      "id": "P012",
+      "name": "Call switch seat",
+      "status": "PASS"
+    },
+    {
+      "id": "P013",
+      "name": "Call beveled cap",
+      "status": "PASS"
+    },
+    {
+      "id": "P014",
+      "name": "Call face symbol",
+      "status": "PASS"
+    },
+    {
+      "id": "P015",
+      "name": "Volume switch seat",
+      "status": "PASS"
+    },
+    {
+      "id": "P016",
+      "name": "Volume beveled cap",
+      "status": "PASS"
+    },
+    {
+      "id": "P017",
+      "name": "Volume face symbol",
+      "status": "PASS"
+    },
+    {
+      "id": "P018",
+      "name": "Convex housing proxy",
+      "status": "PASS"
+    }
+  ],
+  "joints_checked": [
+    {
+      "id": "J001",
+      "pair": "Bearing pad / support",
+      "intent": "Flat contact",
+      "status": "PASS",
+      "note": "The base closes at zero on a 53 mm circumradius polygon and bevels to 54 mm at 0.65 mm height. Both levels keep the full contact surface."
+    },
+    {
+      "id": "J002",
+      "pair": "Pad / lower housing",
+      "intent": "Continuous stepped transition",
+      "status": "PASS",
+      "note": "At 2.8 mm the pad meets a positive ledge all around. The next chamfer rises to 4.3 mm without an open seam."
+    },
+    {
+      "id": "J003",
+      "pair": "Lower housing / seam",
+      "intent": "Define the lower edge",
+      "status": "PASS",
+      "note": "The lower taper reaches its shoulder at 21.8 mm and steps inward after 22.6 mm. The dark groove has a 0.5 mm high central wall."
+    },
+    {
+      "id": "J004",
+      "pair": "Seam / upper housing",
+      "intent": "Close the belt",
+      "status": "PASS",
+      "note": "The inner belt at 23 to 23.5 mm steps out into the broadest ridge at 23.9 to 24.7 mm. I sampled all 72 main and 48 reduced inner belt triangles. They retain the dark finish."
+    },
+    {
+      "id": "J005",
+      "pair": "Upper housing / top shoulder",
+      "intent": "Support the top assembly",
+      "status": "PASS",
+      "note": "The twelve facets taper to a 58 mm corner radius at 50.7 mm height, then turn into the circular shoulder. The control seats do not reach this edge."
+    },
+    {
+      "id": "J006",
+      "pair": "Top shoulder / surround",
+      "intent": "Thin raised trim",
+      "status": "PASS",
+      "note": "The shoulder meets the colored strip at 53.5 mm height. Its top spans radii 52 to 53.5 mm with continuous mint samples on every one of the 72 main and 48 reduced triangles."
+    },
+    {
+      "id": "J007",
+      "pair": "Surround / grille lip",
+      "intent": "Recessed separation",
+      "status": "PASS",
+      "note": "A small valley at 53.2 mm separates the colored ring and metallic rise. Both levels keep a clean material boundary."
+    },
+    {
+      "id": "J008",
+      "pair": "Grille lip / face",
+      "intent": "Close the grille",
+      "status": "PASS",
+      "note": "The metallic bevel reaches a flat top at 56 mm with a radius of 49.9 mm, leaving a narrow clean edge around the texture. All face normals are vertical. The radial fans share the same planar texture projection to within 0.001 texel."
+    },
+    {
+      "id": "J009",
+      "pair": "Microphone seat / case",
+      "intent": "Inset on matching facet",
+      "status": "PASS",
+      "note": "The radial section at -120 degrees from positive X shows a 1.70 mm insertion perpendicular to the face. There are 30 intersecting triangle pairs in the main mesh and 20 in the lower mesh, all at the seat. No adjacent switch contact occurs."
+    },
+    {
+      "id": "J010",
+      "pair": "Microphone cap / seat",
+      "intent": "Continuous raised edge",
+      "status": "PASS",
+      "note": "The outer skirt rises 0.78 mm above the housing and turns inward at 1.32 mm to carry the upper face at 2.20 mm. Its center stays at height 38.82 mm in both levels."
+    },
+    {
+      "id": "J011",
+      "pair": "Microphone icon / cap",
+      "intent": "Printed face detail",
+      "status": "PASS",
+      "note": "The U-shaped cradle and capsule remains centered and inside the bevel across the change from twelve sides to eight. No duplicate decal plane is present."
+    },
+    {
+      "id": "J012",
+      "pair": "Call seat / case",
+      "intent": "Inset on matching facet",
+      "status": "PASS",
+      "note": "The radial section at -90 degrees from positive X shows a 1.70 mm insertion perpendicular to the face. There are 30 intersecting triangle pairs in the main mesh and 20 in the lower mesh, all at the seat. No adjacent switch contact occurs."
+    },
+    {
+      "id": "J013",
+      "pair": "Call cap / seat",
+      "intent": "Continuous raised edge",
+      "status": "PASS",
+      "note": "The outer skirt rises 0.78 mm above the housing and turns inward at 1.32 mm to carry the upper face at 2.20 mm. Its center stays at height 38.82 mm in both levels."
+    },
+    {
+      "id": "J014",
+      "pair": "Call icon / cap",
+      "intent": "Printed face detail",
+      "status": "PASS",
+      "note": "The diagonal handset remains centered and inside the bevel across the change from twelve sides to eight. No duplicate decal plane is present."
+    },
+    {
+      "id": "J015",
+      "pair": "Volume seat / case",
+      "intent": "Inset on matching facet",
+      "status": "PASS",
+      "note": "The radial section at -60 degrees from positive X shows a 1.70 mm insertion perpendicular to the face. There are 30 intersecting triangle pairs in the main mesh and 20 in the lower mesh, all at the seat. No adjacent switch contact occurs."
+    },
+    {
+      "id": "J016",
+      "pair": "Volume cap / seat",
+      "intent": "Continuous raised edge",
+      "status": "PASS",
+      "note": "The outer skirt rises 0.78 mm above the housing and turns inward at 1.32 mm to carry the upper face at 2.20 mm. Its center stays at height 38.82 mm in both levels."
+    },
+    {
+      "id": "J017",
+      "pair": "Volume icon / cap",
+      "intent": "Printed face detail",
+      "status": "PASS",
+      "note": "The speaker and two arcs remains centered and inside the bevel across the change from twelve sides to eight. No duplicate decal plane is present."
+    },
+    {
+      "id": "J018",
+      "pair": "Proxy / support",
+      "intent": "Match contact",
+      "status": "PASS",
+      "note": "The single closed convex proxy has 68 triangles. Its twelve sided base starts at zero, with a footprint intersection over union of 0.981 and a 1 mm boundary difference against the main support."
+    },
+    {
+      "id": "J019",
+      "pair": "Proxy / housing",
+      "intent": "Follow two slopes",
+      "status": "PASS",
+      "note": "The hull reaches full width at 24 mm and closes at 56 mm. It matches the outer plan silhouette and bridges the fine seam and top bevel."
+    },
+    {
+      "id": "J020",
+      "pair": "Microphone cap / proxy",
+      "intent": "Simplify the small projection",
+      "status": "PASS",
+      "note": "The underlying hull follows the inclined housing facet. The raised key is omitted from collision and its furthest offset from the plane is approximately 2.4 mm."
+    },
+    {
+      "id": "J021",
+      "pair": "Call cap / proxy",
+      "intent": "Simplify the small projection",
+      "status": "PASS",
+      "note": "The underlying hull follows the inclined housing facet. The raised key is omitted from collision and its furthest offset from the plane is approximately 2.4 mm."
+    },
+    {
+      "id": "J022",
+      "pair": "Volume cap / proxy",
+      "intent": "Simplify the small projection",
+      "status": "PASS",
+      "note": "The underlying hull follows the inclined housing facet. The raised key is omitted from collision and its furthest offset from the plane is approximately 2.4 mm."
+    }
+  ],
+  "evidence_inspected": [
+    "01_hero_blind.png",
+    "02_multiview_sheet.png",
+    "03_clay_wire_sheet.png",
+    "04_closeup_joints.png",
+    "05_cross_section.png",
+    "06_export_reimport_compare.png",
+    "reimport_metrics.json",
+    "metrics.json",
+    "conference-speakerphone.glb",
+    "conference-speakerphone.fbx",
+    "conference-speakerphone_lod1.fbx",
+    "conference-speakerphone_collider.fbx",
+    "textures/albedo.png",
+    "textures/normal.png",
+    "textures/ao.png",
+    "textures/roughness.png",
+    "textures/metallic.png",
+    "textures/metallic_smoothness.png",
+    "previews/hero.webp",
+    "previews/closeup.webp",
+    "previews/front.webp",
+    "previews/back.webp",
+    "previews/side.webp",
+    "previews/top.webp"
+  ],
+  "artifact_sha256": {
+    "conference-speakerphone.fbx": "3eac17124d7d1e53324c0f406ebac157063f5e25d45025f6771fd1ba7d4e6d5b",
+    "conference-speakerphone.glb": "c75a6c1e1abb1814cbec330a78f46d3ed9d9fa6075df7ce8c54aa361903a5e68",
+    "conference-speakerphone_collider.fbx": "42d687cd7d8cb28ce12db9a2c311535c1b75f6a4846ad6125f3403cf75ff3550",
+    "conference-speakerphone_lod1.fbx": "9041b763d64b121c9ac60d3f2d6d13ba203a1cfad23fea9e70911fc8c73f3abc"
+  }
+}

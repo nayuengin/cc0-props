@@ -1,0 +1,275 @@
+{
+  "prop_id": "conference-speakerphone",
+  "budget_tier": "small",
+  "budget_range_tris": [
+    150,
+    2000
+  ],
+  "triangles": 1944,
+  "polygons": 1044,
+  "vertices": 980,
+  "invalid_vertices": 0,
+  "degenerate_faces": 0,
+  "zero_length_edges": 0,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "loose_vertices": 0,
+  "missing_material_faces": 0,
+  "uv_layers_min": 2,
+  "bbox_min_m": [
+    -0.07148,
+    -0.07148,
+    0.0
+  ],
+  "bbox_max_m": [
+    0.07148,
+    0.07148,
+    0.056
+  ],
+  "dimensions_m": [
+    0.14296,
+    0.14296,
+    0.056
+  ],
+  "center_of_mass_m": [
+    -0.0,
+    -0.00192,
+    0.02748
+  ],
+  "stability_margin_m": 0.05314,
+  "wall_mounted": false,
+  "grounded_ok": true,
+  "centered_ok": true,
+  "stable_ok": true,
+  "within_budget": true,
+  "hard_gate_pass": true,
+  "hard_gate_errors": [],
+  "parts": [
+    {
+      "name": "Speaker",
+      "triangles": 1440,
+      "vertices": 722,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_conference-speakerphone"
+      ],
+      "bbox_min_m": [
+        -0.0715,
+        -0.0715,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.0715,
+        0.0715,
+        0.056
+      ]
+    },
+    {
+      "name": "Push switch",
+      "triangles": 168,
+      "vertices": 86,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_conference-speakerphone"
+      ],
+      "bbox_min_m": [
+        -0.0391,
+        -0.0609,
+        0.0301
+      ],
+      "bbox_max_m": [
+        -0.0243,
+        -0.0488,
+        0.0448
+      ]
+    },
+    {
+      "name": "Push switch.001",
+      "triangles": 168,
+      "vertices": 86,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_conference-speakerphone"
+      ],
+      "bbox_min_m": [
+        -0.0078,
+        -0.0686,
+        0.0301
+      ],
+      "bbox_max_m": [
+        0.0078,
+        -0.0583,
+        0.0448
+      ]
+    },
+    {
+      "name": "Push switch.002",
+      "triangles": 168,
+      "vertices": 86,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_conference-speakerphone"
+      ],
+      "bbox_min_m": [
+        0.0243,
+        -0.0609,
+        0.0301
+      ],
+      "bbox_max_m": [
+        0.0391,
+        -0.0488,
+        0.0448
+      ]
+    }
+  ],
+  "built_at_utc": "2026-12-26T03:36:24.607266+00:00",
+  "blender_version": "4.5.13 LTS",
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "lod1_triangles": 1296,
+  "collider_triangles": 68,
+  "collider_mode": "convex",
+  "has_glass": false,
+  "has_emission": false,
+  "files": {
+    "fbx": {
+      "name": "conference-speakerphone.fbx",
+      "bytes": 153164,
+      "sha256": "3eac17124d7d1e53324c0f406ebac157063f5e25d45025f6771fd1ba7d4e6d5b"
+    },
+    "glb": {
+      "name": "conference-speakerphone.glb",
+      "bytes": 2828504,
+      "sha256": "c75a6c1e1abb1814cbec330a78f46d3ed9d9fa6075df7ce8c54aa361903a5e68"
+    },
+    "collider": {
+      "name": "conference-speakerphone_collider.fbx",
+      "bytes": 12364,
+      "sha256": "42d687cd7d8cb28ce12db9a2c311535c1b75f6a4846ad6125f3403cf75ff3550"
+    },
+    "lod1": {
+      "name": "conference-speakerphone_lod1.fbx",
+      "bytes": 109756,
+      "sha256": "9041b763d64b121c9ac60d3f2d6d13ba203a1cfad23fea9e70911fc8c73f3abc"
+    }
+  },
+  "textures": {
+    "albedo": {
+      "name": "albedo.png",
+      "bytes": 793203
+    },
+    "roughness": {
+      "name": "roughness.png",
+      "bytes": 389053
+    },
+    "metallic": {
+      "name": "metallic.png",
+      "bytes": 120597
+    },
+    "normal": {
+      "name": "normal.png",
+      "bytes": 887458
+    },
+    "ao": {
+      "name": "ao.png",
+      "bytes": 227301
+    },
+    "metallic_smoothness": {
+      "name": "metallic_smoothness.png",
+      "bytes": 736581
+    }
+  },
+  "reimport": {
+    "fbx": {
+      "ok": true,
+      "file": "conference-speakerphone.fbx",
+      "file_bytes": 153164,
+      "mesh_objects": 1,
+      "vertices": 980,
+      "triangles": 1944,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_conference-speakerphone"
+      ],
+      "bbox_min_m": [
+        -0.07148,
+        -0.07148,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.07148,
+        0.07148,
+        0.056
+      ],
+      "dimensions_m": [
+        0.14296,
+        0.14296,
+        0.056
+      ]
+    },
+    "lod1": {
+      "ok": true,
+      "file": "conference-speakerphone_lod1.fbx",
+      "file_bytes": 109756,
+      "mesh_objects": 1,
+      "vertices": 656,
+      "triangles": 1296,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_conference-speakerphone"
+      ],
+      "bbox_min_m": [
+        -0.07148,
+        -0.07148,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.07148,
+        0.07148,
+        0.056
+      ],
+      "dimensions_m": [
+        0.14296,
+        0.14296,
+        0.056
+      ]
+    },
+    "glb": {
+      "ok": true,
+      "file": "conference-speakerphone.glb",
+      "file_bytes": 2828504,
+      "mesh_objects": 1,
+      "vertices": 2207,
+      "triangles": 1944,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_conference-speakerphone"
+      ],
+      "bbox_min_m": [
+        -0.07148,
+        -0.07148,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.07148,
+        0.07148,
+        0.056
+      ],
+      "dimensions_m": [
+        0.14296,
+        0.14296,
+        0.056
+      ]
+    }
+  }
+}

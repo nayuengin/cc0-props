@@ -1,0 +1,60 @@
+{
+  "id": "wall-key-cabinet",
+  "name_ja": "壁掛けキーボックス",
+  "name_en": "Wall Key Cabinet",
+  "category": "office",
+  "budget_tier": "furniture",
+  "tags": [
+    "オフィス",
+    "事務所",
+    "玄関",
+    "鍵",
+    "鍵箱",
+    "壁掛け",
+    "収納",
+    "キーボックス",
+    "真鍮",
+    "office",
+    "key cabinet",
+    "key box",
+    "locker",
+    "lock",
+    "steel",
+    "brass",
+    "wall"
+  ],
+  "description_ja": "幅40cm、高さ28cmの壁掛け用の鍵箱です。グレージュの鋼板に真鍮の錠と蝶番を合わせました。扉は閉じた状態で固定しています。",
+  "description_en": "A wall-mounted steel key cabinet with a warm grey finish, a brass lock and two barrel hinges. The door is fixed shut. The case measures 40 by 28 cm.",
+  "license": "CC0-1.0",
+  "triangles": 6826,
+  "lod1_triangles": 3802,
+  "collider_triangles": 48,
+  "dimensions_m": [
+    0.4,
+    0.1,
+    0.28
+  ],
+  "texture_resolution": 2048,
+  "has_lod1": true,
+  "has_glass": false,
+  "has_emission": false,
+  "formats": [
+    "fbx",
+    "glb",
+    "collider",
+    "lod1",
+    "unitypackage"
+  ],
+  "pbr_maps": [
+    "albedo",
+    "ao",
+    "metallic",
+    "metallic_smoothness",
+    "normal",
+    "roughness"
+  ],
+  "script_path": "scripts/props/office/wall-key-cabinet.py",
+  "hard_gate_pass": true,
+  "unity_verified": true,
+  "unity_version": "2022.3.22f1"
+}

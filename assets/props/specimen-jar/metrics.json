@@ -1,0 +1,258 @@
+{
+  "prop_id": "specimen-jar",
+  "budget_tier": "small",
+  "budget_range_tris": [
+    150,
+    2000
+  ],
+  "triangles": 1812,
+  "polygons": 1014,
+  "vertices": 912,
+  "invalid_vertices": 0,
+  "degenerate_faces": 0,
+  "zero_length_edges": 0,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "loose_vertices": 0,
+  "missing_material_faces": 0,
+  "uv_layers_min": 2,
+  "bbox_min_m": [
+    -0.043,
+    -0.04315,
+    0.0
+  ],
+  "bbox_max_m": [
+    0.043,
+    0.04315,
+    0.108
+  ],
+  "dimensions_m": [
+    0.086,
+    0.08629,
+    0.108
+  ],
+  "center_of_mass_m": [
+    -0.0,
+    -0.002,
+    0.05659
+  ],
+  "stability_margin_m": 0.0396,
+  "wall_mounted": false,
+  "grounded_ok": true,
+  "centered_ok": true,
+  "stable_ok": true,
+  "within_budget": true,
+  "hard_gate_pass": true,
+  "hard_gate_errors": [],
+  "parts": [
+    {
+      "name": "Fluted cap",
+      "triangles": 960,
+      "vertices": 482,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_specimen-jar"
+      ],
+      "bbox_min_m": [
+        -0.043,
+        -0.0429,
+        0.088
+      ],
+      "bbox_max_m": [
+        0.043,
+        0.0431,
+        0.108
+      ]
+    },
+    {
+      "name": "Paper label",
+      "triangles": 68,
+      "vertices": 36,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_specimen-jar"
+      ],
+      "bbox_min_m": [
+        -0.0338,
+        -0.0431,
+        0.025
+      ],
+      "bbox_max_m": [
+        0.0338,
+        -0.0266,
+        0.056
+      ]
+    },
+    {
+      "name": "Wide mouth glass",
+      "triangles": 784,
+      "vertices": 394,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "Glass"
+      ],
+      "bbox_min_m": [
+        -0.043,
+        -0.0429,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.043,
+        0.0431,
+        0.1001
+      ]
+    }
+  ],
+  "built_at_utc": "2026-12-26T02:39:52.391310+00:00",
+  "blender_version": "4.5.13 LTS",
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "lod1_triangles": 1332,
+  "collider_triangles": 76,
+  "collider_mode": "grounded_convex",
+  "has_glass": true,
+  "has_emission": false,
+  "files": {
+    "fbx": {
+      "name": "specimen-jar.fbx",
+      "bytes": 147740,
+      "sha256": "55bbf66b1ba4a96670e7c00fd73c4654a3ea03a57d704d71344db9b573e6ae5f"
+    },
+    "glb": {
+      "name": "specimen-jar.glb",
+      "bytes": 1180076,
+      "sha256": "aee766b426073f88995eece1786b7de46f7f822f481034baf9ec5557b97c2bd6"
+    },
+    "collider": {
+      "name": "specimen-jar_collider.fbx",
+      "bytes": 13564,
+      "sha256": "4dc8a127b201e9449e1da0f0ae0c844e98aa820902438e9193bea0d10bd5e78c"
+    },
+    "lod1": {
+      "name": "specimen-jar_lod1.fbx",
+      "bytes": 111532,
+      "sha256": "c61b43ed85ec598803ddf6f512396675e729f5f5be59d429abf8dabc691207a3"
+    }
+  },
+  "textures": {
+    "albedo": {
+      "name": "albedo.png",
+      "bytes": 203594
+    },
+    "roughness": {
+      "name": "roughness.png",
+      "bytes": 9106
+    },
+    "metallic": {
+      "name": "metallic.png",
+      "bytes": 1097
+    },
+    "normal": {
+      "name": "normal.png",
+      "bytes": 216833
+    },
+    "ao": {
+      "name": "ao.png",
+      "bytes": 362270
+    },
+    "metallic_smoothness": {
+      "name": "metallic_smoothness.png",
+      "bytes": 13585
+    }
+  },
+  "reimport": {
+    "fbx": {
+      "ok": true,
+      "file": "specimen-jar.fbx",
+      "file_bytes": 147740,
+      "mesh_objects": 2,
+      "vertices": 912,
+      "triangles": 1812,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "Glass",
+        "M_specimen-jar"
+      ],
+      "bbox_min_m": [
+        -0.043,
+        -0.04314,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.043,
+        0.04315,
+        0.108
+      ],
+      "dimensions_m": [
+        0.086,
+        0.08629,
+        0.108
+      ]
+    },
+    "lod1": {
+      "ok": true,
+      "file": "specimen-jar_lod1.fbx",
+      "file_bytes": 111532,
+      "mesh_objects": 2,
+      "vertices": 672,
+      "triangles": 1332,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "Glass",
+        "M_specimen-jar"
+      ],
+      "bbox_min_m": [
+        -0.043,
+        -0.04314,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.043,
+        0.04315,
+        0.108
+      ],
+      "dimensions_m": [
+        0.086,
+        0.08629,
+        0.108
+      ]
+    },
+    "glb": {
+      "ok": true,
+      "file": "specimen-jar.glb",
+      "file_bytes": 1180076,
+      "mesh_objects": 2,
+      "vertices": 1892,
+      "triangles": 1812,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "Glass",
+        "M_specimen-jar"
+      ],
+      "bbox_min_m": [
+        -0.043,
+        -0.04315,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.043,
+        0.04315,
+        0.108
+      ],
+      "dimensions_m": [
+        0.086,
+        0.08629,
+        0.108
+      ]
+    }
+  }
+}

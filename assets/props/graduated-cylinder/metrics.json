@@ -1,0 +1,258 @@
+{
+  "prop_id": "graduated-cylinder",
+  "budget_tier": "small",
+  "budget_range_tris": [
+    150,
+    2000
+  ],
+  "triangles": 1960,
+  "polygons": 1036,
+  "vertices": 1036,
+  "invalid_vertices": 0,
+  "degenerate_faces": 0,
+  "zero_length_edges": 0,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "loose_vertices": 0,
+  "missing_material_faces": 0,
+  "uv_layers_min": 2,
+  "bbox_min_m": [
+    -0.052,
+    -0.04503,
+    0.0
+  ],
+  "bbox_max_m": [
+    0.052,
+    0.04503,
+    0.3
+  ],
+  "dimensions_m": [
+    0.104,
+    0.09007,
+    0.3
+  ],
+  "center_of_mass_m": [
+    -0.00013,
+    -0.00023,
+    0.12663
+  ],
+  "stability_margin_m": 0.0448,
+  "wall_mounted": false,
+  "grounded_ok": true,
+  "centered_ok": true,
+  "stable_ok": true,
+  "within_budget": true,
+  "hard_gate_pass": true,
+  "hard_gate_errors": [],
+  "parts": [
+    {
+      "name": "Hexagonal foot",
+      "triangles": 576,
+      "vertices": 290,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_graduated-cylinder"
+      ],
+      "bbox_min_m": [
+        -0.052,
+        -0.045,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.052,
+        0.045,
+        0.025
+      ]
+    },
+    {
+      "name": "Cobalt enamel",
+      "triangles": 616,
+      "vertices": 360,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_graduated-cylinder"
+      ],
+      "bbox_min_m": [
+        -0.011,
+        -0.0287,
+        0.0382
+      ],
+      "bbox_max_m": [
+        0.011,
+        -0.0263,
+        0.2648
+      ]
+    },
+    {
+      "name": "Borosilicate",
+      "triangles": 768,
+      "vertices": 386,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "Glass"
+      ],
+      "bbox_min_m": [
+        -0.0414,
+        -0.0304,
+        0.0099
+      ],
+      "bbox_max_m": [
+        0.0304,
+        0.0304,
+        0.3
+      ]
+    }
+  ],
+  "built_at_utc": "2026-12-26T02:46:15.376094+00:00",
+  "blender_version": "4.5.13 LTS",
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "lod1_triangles": 1768,
+  "collider_triangles": 64,
+  "collider_mode": "convex",
+  "has_glass": true,
+  "has_emission": false,
+  "files": {
+    "fbx": {
+      "name": "graduated-cylinder.fbx",
+      "bytes": 157436,
+      "sha256": "556bbe8a48cf5c24b2cfae6a76c04a45ea07513d92a2b5130e8323098e1440dc"
+    },
+    "glb": {
+      "name": "graduated-cylinder.glb",
+      "bytes": 852368,
+      "sha256": "924843449e08f2bd238fd66470809584e221b60a724513f365547d3e408d41bc"
+    },
+    "collider": {
+      "name": "graduated-cylinder_collider.fbx",
+      "bytes": 13804,
+      "sha256": "ba56fe2358f695c72a259ddf305dc65a77d72a749bfc676ccfc96c428e6cd1b6"
+    },
+    "lod1": {
+      "name": "graduated-cylinder_lod1.fbx",
+      "bytes": 131612,
+      "sha256": "a0c2f314a79b62eba10c28f14b43e293a04c5c87695a2751b0b7d7498a3ff2f0"
+    }
+  },
+  "textures": {
+    "albedo": {
+      "name": "albedo.png",
+      "bytes": 97213
+    },
+    "roughness": {
+      "name": "roughness.png",
+      "bytes": 14010
+    },
+    "metallic": {
+      "name": "metallic.png",
+      "bytes": 1097
+    },
+    "normal": {
+      "name": "normal.png",
+      "bytes": 4544
+    },
+    "ao": {
+      "name": "ao.png",
+      "bytes": 359300
+    },
+    "metallic_smoothness": {
+      "name": "metallic_smoothness.png",
+      "bytes": 19218
+    }
+  },
+  "reimport": {
+    "fbx": {
+      "ok": true,
+      "file": "graduated-cylinder.fbx",
+      "file_bytes": 157436,
+      "mesh_objects": 2,
+      "vertices": 1036,
+      "triangles": 1960,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "Glass",
+        "M_graduated-cylinder"
+      ],
+      "bbox_min_m": [
+        -0.052,
+        -0.04503,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.052,
+        0.04503,
+        0.3
+      ],
+      "dimensions_m": [
+        0.104,
+        0.09007,
+        0.3
+      ]
+    },
+    "lod1": {
+      "ok": true,
+      "file": "graduated-cylinder_lod1.fbx",
+      "file_bytes": 131612,
+      "mesh_objects": 2,
+      "vertices": 940,
+      "triangles": 1768,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "Glass",
+        "M_graduated-cylinder"
+      ],
+      "bbox_min_m": [
+        -0.052,
+        -0.04503,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.052,
+        0.04503,
+        0.3
+      ],
+      "dimensions_m": [
+        0.104,
+        0.09007,
+        0.3
+      ]
+    },
+    "glb": {
+      "ok": true,
+      "file": "graduated-cylinder.glb",
+      "file_bytes": 852368,
+      "mesh_objects": 2,
+      "vertices": 2145,
+      "triangles": 1960,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "Glass",
+        "M_graduated-cylinder"
+      ],
+      "bbox_min_m": [
+        -0.052,
+        -0.04503,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.052,
+        0.04503,
+        0.3
+      ],
+      "dimensions_m": [
+        0.104,
+        0.09007,
+        0.3
+      ]
+    }
+  }
+}

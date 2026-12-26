@@ -1,0 +1,352 @@
+{
+  "prop_id": "office-stapler",
+  "round": 2,
+  "reviewed_at": "2026-12-26T03:49:41.817559+00:00",
+  "verdict": "PASS",
+  "severity_counts": {
+    "S0": 0,
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+  },
+  "findings": [],
+  "blind_identification": "A compact desktop stapler with a green arched handle, steel magazine and anvil, a side pivot pin and a dark rubber base.",
+  "summary": "The paired clinching grooves, recessed outlet and side windows read clearly at close range. I checked all six evidence sheets and six previews, then sectioned the exported geometry through the nose, windows, pivot and both feet. Main FBX and GLB have 1,602 triangles each and LOD1 has 974. Each resolves to one closed outward shell without intersecting surfaces. Both UV sets on each export passed the area and overlap checks. The matching reimport data and images preserve the 140 by 40 by 66 mm envelope, surface breaks and open paper throat.",
+  "structural_review": {
+    "fastening": "The handle, rear bridge and magazine form a continuous static shell. Both pivot heads have an inset collar and a domed end. The deck meets the base through a stepped perimeter, and the anvil rises from a fully supported bed. The pin detail indicates a hinge but the geometry has no articulated joint.",
+    "load_path": "The handle transmits load through the rear bridge to the deck. At the opposite end, the anvil sits over the forward pad. The rear pad sits below the pivot side.",
+    "stability": "Two separate level patches at Z zero are centered at X minus and plus 55 mm. The uniform-volume centroid projects inside the support polygon by 13.2 mm on both levels. Eight closed convex boxes totaling 96 triangles preserve both pads, the external bounds and an 8.1 mm gap between the base and magazine boxes. These simple volumes approximate the upper curve with up to 4.9 mm of local undercoverage.",
+    "material_grain_direction": "The magazine shows lengthwise brushing and the pin heads have a radial finish. The metal channel samples near 221 of 255 on the anvil, magazine and heads versus 12 on the green shell and zero on the matte pads. Packed and separate map checks agree. No wood grain applies."
+  },
+  "parts_checked": [
+    {
+      "id": "P001",
+      "name": "Forward rubber pad",
+      "status": "PASS"
+    },
+    {
+      "id": "P002",
+      "name": "Rear rubber pad",
+      "status": "PASS"
+    },
+    {
+      "id": "P003",
+      "name": "Dark lower base",
+      "status": "PASS"
+    },
+    {
+      "id": "P004",
+      "name": "Green deck",
+      "status": "PASS"
+    },
+    {
+      "id": "P005",
+      "name": "Raised steel anvil",
+      "status": "PASS"
+    },
+    {
+      "id": "P006",
+      "name": "Near clinching groove",
+      "status": "PASS"
+    },
+    {
+      "id": "P007",
+      "name": "Far clinching groove",
+      "status": "PASS"
+    },
+    {
+      "id": "P008",
+      "name": "Tapered rear bridge",
+      "status": "PASS"
+    },
+    {
+      "id": "P009",
+      "name": "Arched handle and rounded nose",
+      "status": "PASS"
+    },
+    {
+      "id": "P010",
+      "name": "Near pivot collar and head",
+      "status": "PASS"
+    },
+    {
+      "id": "P011",
+      "name": "Far pivot collar and head",
+      "status": "PASS"
+    },
+    {
+      "id": "P012",
+      "name": "Steel magazine",
+      "status": "PASS"
+    },
+    {
+      "id": "P013",
+      "name": "Near inspection recess",
+      "status": "PASS"
+    },
+    {
+      "id": "P014",
+      "name": "Far inspection recess",
+      "status": "PASS"
+    },
+    {
+      "id": "P015",
+      "name": "Recessed discharge opening",
+      "status": "PASS"
+    },
+    {
+      "id": "P016",
+      "name": "Paper throat",
+      "status": "PASS"
+    },
+    {
+      "id": "P017",
+      "name": "Base proxy",
+      "status": "PASS"
+    },
+    {
+      "id": "P018",
+      "name": "Rear bridge proxy",
+      "status": "PASS"
+    },
+    {
+      "id": "P019",
+      "name": "Magazine proxy",
+      "status": "PASS"
+    },
+    {
+      "id": "P020",
+      "name": "Handle proxy",
+      "status": "PASS"
+    },
+    {
+      "id": "P021",
+      "name": "Crown proxy",
+      "status": "PASS"
+    },
+    {
+      "id": "P022",
+      "name": "Tail proxy",
+      "status": "PASS"
+    },
+    {
+      "id": "P023",
+      "name": "Forward foot proxy",
+      "status": "PASS"
+    },
+    {
+      "id": "P024",
+      "name": "Rear foot proxy",
+      "status": "PASS"
+    }
+  ],
+  "joints_checked": [
+    {
+      "id": "J001",
+      "pair": "Forward pad / base",
+      "intent": "Continuous seat",
+      "status": "PASS",
+      "note": "The bevel widens into the base at Z 1.6 mm above the patch centered at X -55 mm."
+    },
+    {
+      "id": "J002",
+      "pair": "Forward pad / ground",
+      "intent": "Flat contact",
+      "status": "PASS",
+      "note": "Both meshes retain an 11.6 by 26.4 mm contact envelope, with downward normals and no material below zero."
+    },
+    {
+      "id": "J003",
+      "pair": "Forward foot proxy / pad and base",
+      "intent": "Support register",
+      "status": "PASS",
+      "note": "The corresponding 12 by 26 mm box starts at the floor and reaches the base at 1.6 mm. The measured patch overlap ratio is 0.936 on the main mesh and 0.916 on LOD1."
+    },
+    {
+      "id": "J004",
+      "pair": "Rear pad / base",
+      "intent": "Continuous seat",
+      "status": "PASS",
+      "note": "The bevel widens into the base at Z 1.6 mm above the patch centered at X 55 mm."
+    },
+    {
+      "id": "J005",
+      "pair": "Rear pad / ground",
+      "intent": "Flat contact",
+      "status": "PASS",
+      "note": "Both meshes retain an 11.6 by 26.4 mm contact envelope, with downward normals and no material below zero."
+    },
+    {
+      "id": "J006",
+      "pair": "Rear foot proxy / pad and base",
+      "intent": "Support register",
+      "status": "PASS",
+      "note": "The corresponding 12 by 26 mm box starts at the floor and reaches the base at 1.6 mm. The measured patch overlap ratio is 0.936 on the main mesh and 0.916 on LOD1."
+    },
+    {
+      "id": "J007",
+      "pair": "Green deck / base",
+      "intent": "Perimeter shoulder",
+      "status": "PASS",
+      "note": "The green step sits within the dark base on the 11 mm shelf and rises to 12.9 mm. No detached edging appears under the lip."
+    },
+    {
+      "id": "J008",
+      "pair": "Anvil / deck",
+      "intent": "Seat",
+      "status": "PASS",
+      "note": "The beveled footprint at Z 12.9 mm rises to a level surface at 14 mm and remains inside the green perimeter."
+    },
+    {
+      "id": "J009",
+      "pair": "Near groove / anvil",
+      "intent": "Formed recess",
+      "status": "PASS",
+      "note": "The hollow descends to Z 13.12 mm and leaves material above the deck. The two mouths stay separated by a 1.6 mm land."
+    },
+    {
+      "id": "J010",
+      "pair": "Near inspection recess / magazine",
+      "intent": "Inset",
+      "status": "PASS",
+      "note": "A section at X minus 48 mm shows a 1.13 mm setback with a chamfer around the dark inset and no break through the opposite wall."
+    },
+    {
+      "id": "J011",
+      "pair": "Near pivot head / collar",
+      "intent": "Captive rim",
+      "status": "PASS",
+      "note": "The domed surface reaches 19.72 mm from the center plane. The return meets the recessed shoulder continuously."
+    },
+    {
+      "id": "J012",
+      "pair": "Near pivot collar / handle",
+      "intent": "Hinge seat",
+      "status": "PASS",
+      "note": "The seat steps inward from 17.65 to 17.07 mm at the handle side and shares the opposite head axis at X 49 and Z 35 mm."
+    },
+    {
+      "id": "J013",
+      "pair": "Far groove / anvil",
+      "intent": "Formed recess",
+      "status": "PASS",
+      "note": "The hollow descends to Z 13.12 mm and leaves material above the deck. The two mouths stay separated by a 1.6 mm land."
+    },
+    {
+      "id": "J014",
+      "pair": "Far inspection recess / magazine",
+      "intent": "Inset",
+      "status": "PASS",
+      "note": "A section at X minus 48 mm shows a 1.13 mm setback with a chamfer around the dark inset and no break through the opposite wall."
+    },
+    {
+      "id": "J015",
+      "pair": "Far pivot head / collar",
+      "intent": "Captive rim",
+      "status": "PASS",
+      "note": "The domed surface reaches 19.72 mm from the center plane. The return meets the recessed shoulder continuously."
+    },
+    {
+      "id": "J016",
+      "pair": "Far pivot collar / handle",
+      "intent": "Hinge seat",
+      "status": "PASS",
+      "note": "The seat steps inward from 17.65 to 17.07 mm at the handle side and shares the opposite head axis at X 49 and Z 35 mm."
+    },
+    {
+      "id": "J017",
+      "pair": "Rear bridge / deck",
+      "intent": "Support",
+      "status": "PASS",
+      "note": "The sloped root grows from the deck between X 8.7 and 62.5 mm in the median section. Its edges stay inside the deck."
+    },
+    {
+      "id": "J018",
+      "pair": "Rear bridge / handle",
+      "intent": "Bearing",
+      "status": "PASS",
+      "note": "The bridge contacts the underside from X 21 to 57 mm along the center plane. The taper stays below the pivot collars."
+    },
+    {
+      "id": "J019",
+      "pair": "Magazine / handle",
+      "intent": "Suspended body",
+      "status": "PASS",
+      "note": "Both 23 mm wide magazine shoulders terminate continuously in the wider green handle. No silver face cuts across the sides."
+    },
+    {
+      "id": "J020",
+      "pair": "Magazine / rear bridge",
+      "intent": "Clearance",
+      "status": "PASS",
+      "note": "A 9 mm gap separates their center profiles near Z 30 mm. The opening continues under the magazine."
+    },
+    {
+      "id": "J021",
+      "pair": "Outlet / magazine",
+      "intent": "Formed opening",
+      "status": "PASS",
+      "note": "The lip spans 15.48 mm across the nose and returns into the housing to Z 24.2 mm, about 3 mm deep."
+    },
+    {
+      "id": "J022",
+      "pair": "Outlet / anvil",
+      "intent": "Registration and clearance",
+      "status": "PASS",
+      "note": "At rest both features center on X minus 55 mm. The outlet is 7.19 mm above the anvil plane and spans both grooves. A geometric projection about the indicated pivot to that plane places the center at X minus 53.79 mm, inside the groove mouths. This is a static alignment check."
+    },
+    {
+      "id": "J023",
+      "pair": "Base and bridge proxies / lower body",
+      "intent": "Coverage",
+      "status": "PASS",
+      "note": "The two boxes overlap vertically by 0.4 mm and follow the raised rear support. Neither extends below the pads."
+    },
+    {
+      "id": "J024",
+      "pair": "Magazine proxy / paper throat",
+      "intent": "Clearance",
+      "status": "PASS",
+      "note": "The magazine box begins at Z 21 mm and the base box ends at Z 12.9 mm, leaving the throat open by 8.1 mm."
+    },
+    {
+      "id": "J025",
+      "pair": "Handle, crown and tail proxies / upper body",
+      "intent": "Coverage",
+      "status": "PASS",
+      "note": "The carrier box meets the crown at 58.5 mm and overlaps both the tail and the magazine. The top reaches 66 mm and the tail joins the bridge volume."
+    }
+  ],
+  "evidence_inspected": [
+    "01_hero_blind.png",
+    "02_multiview_sheet.png",
+    "03_clay_wire_sheet.png",
+    "04_closeup_joints.png",
+    "05_cross_section.png",
+    "06_export_reimport_compare.png",
+    "reimport_metrics.json",
+    "metrics.json",
+    "office-stapler.glb",
+    "office-stapler.fbx",
+    "office-stapler_lod1.fbx",
+    "office-stapler_collider.fbx",
+    "textures/albedo.png",
+    "textures/normal.png",
+    "textures/ao.png",
+    "textures/roughness.png",
+    "textures/metallic.png",
+    "textures/metallic_smoothness.png",
+    "previews/hero.webp",
+    "previews/closeup.webp",
+    "previews/front.webp",
+    "previews/back.webp",
+    "previews/side.webp",
+    "previews/top.webp"
+  ],
+  "artifact_sha256": {
+    "office-stapler.fbx": "06d460d84e33353d737085d96d89835ddeac73bb8629290e10a8656df9c52cda",
+    "office-stapler.glb": "b6e349007c3fbaceaf3ffda6fd4ff6e27bbd363b9e8131cc9eb6912bafd43e6e",
+    "office-stapler_collider.fbx": "61268c81949dc05cc20f1d1af543e0a0ebdd0a581eb58ccfb51e3b5553d76ef8",
+    "office-stapler_lod1.fbx": "909bea30748a887626cbe27302f6fb75ee3bc31d13c31238258c44ca578d2e16"
+  }
+}

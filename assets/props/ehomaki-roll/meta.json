@@ -1,0 +1,60 @@
+{
+  "id": "ehomaki-roll",
+  "name_ja": "七種の具の恵方巻き",
+  "name_en": "Seven-Filling Ehomaki",
+  "category": "setsubun",
+  "budget_tier": "small",
+  "tags": [
+    "節分",
+    "恵方巻き",
+    "恵方巻",
+    "太巻き",
+    "巻き寿司",
+    "寿司",
+    "海苔",
+    "米",
+    "和食",
+    "食べ物",
+    "setsubun",
+    "ehomaki",
+    "futomaki",
+    "sushi roll",
+    "nori",
+    "rice",
+    "japanese food"
+  ],
+  "description_ja": "卵焼き、ほうれん草、えび、しいたけ、きゅうり、たくあん、かんぴょうを巻いた、長さ10cmの恵方巻きです。両端に七種の具が見えます。",
+  "description_en": "A 10 cm Setsubun sushi roll wrapped in nori. Both ends show omelette, spinach, shrimp, shiitake, cucumber, pickled radish and simmered gourd.",
+  "license": "CC0-1.0",
+  "triangles": 1974,
+  "lod1_triangles": 918,
+  "collider_triangles": 82,
+  "dimensions_m": [
+    0.055,
+    0.055,
+    0.1
+  ],
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "has_glass": false,
+  "has_emission": false,
+  "formats": [
+    "fbx",
+    "glb",
+    "collider",
+    "lod1",
+    "unitypackage"
+  ],
+  "pbr_maps": [
+    "albedo",
+    "ao",
+    "metallic",
+    "metallic_smoothness",
+    "normal",
+    "roughness"
+  ],
+  "script_path": "scripts/props/setsubun/ehomaki-roll.py",
+  "hard_gate_pass": true,
+  "unity_verified": true,
+  "unity_version": "2022.3.22f1"
+}

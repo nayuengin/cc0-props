@@ -1,0 +1,489 @@
+{
+  "prop_id": "wall-key-cabinet",
+  "round": 2,
+  "reviewed_at": "2026-12-26T03:43:20.242140+00:00",
+  "verdict": "PASS",
+  "severity_counts": {
+    "S0": 0,
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+  },
+  "findings": [],
+  "blind_identification": "A shallow lockable metal cabinet or wall box with two brass hinges on the left, a keyhole at the lower right and four corner screws.",
+  "summary": "The shallow enclosure reads as a closed lockable cabinet. The hinges, recessed keyway, eight cross drives and panel reveal survive reduction from 6826 triangles in the FBX and GLB to 3802 in the lower FBX. I verified all six evidence images and the six previews, then inspected the exports at grazing incidence and through each hardware seat. Each level is a single closed exterior, including the door. There is no separate interior or moving mechanism. No self-intersection, inverted surface, zero-area UV triangle or positive-area UV overlap appeared on either channel. The reimport measurements and the six texture channels agree with the files.",
+  "structural_review": {
+    "fastening": "The frame, stepped door and rear pan form one enclosure. Both hinge barrels have a 3.2 mm wide web back to the hinge-side reveal. The lock is seated below the door face. Four front heads rise from the frame and four recessed rear heads sit clear of the mounting plane. They read as panel fasteners. Wall anchors and working lock internals are outside the visible assembly.",
+    "load_path": "The lock meets the door through its circular flange. The left edge ties into the frame along the full reveal with additional stock beneath both barrels. The side returns join the broad rear perimeter and bottom. The frame can sit flat against a vertical surface without balancing on a screw head.",
+    "stability": "The perimeter reaches the wall plane at Y 50 mm. The central back is recessed 1.05 mm and the rear heads are set back 0.32 mm. The 400 by 100 by 280 mm body also bears at Z zero over 30552 square mm. Its equal-density centroid falls 39.4 mm inside the support boundary in both levels. No installation hardware or load capacity was assumed.",
+    "material_grain_direction": "The warm gray enamel is smooth across the front and rear. The door has a median roughness near 99 of 255 and metallic value 19. Brass on both hinges and the lock is near 74 and 226 respectively. The cross cuts and keyway have visible depth. The subtle variation has no directional grain requirement or visible split at a seam."
+  },
+  "parts_checked": [
+    {
+      "id": "P001",
+      "name": "Rounded enclosure and side walls",
+      "status": "PASS"
+    },
+    {
+      "id": "P002",
+      "name": "Front perimeter frame",
+      "status": "PASS"
+    },
+    {
+      "id": "P003",
+      "name": "Inset back panel and mounting rim",
+      "status": "PASS"
+    },
+    {
+      "id": "P004",
+      "name": "Lower bearing face",
+      "status": "PASS"
+    },
+    {
+      "id": "P005",
+      "name": "Closed door",
+      "status": "PASS"
+    },
+    {
+      "id": "P006",
+      "name": "Dark perimeter reveal",
+      "status": "PASS"
+    },
+    {
+      "id": "P007",
+      "name": "Lock escutcheon",
+      "status": "PASS"
+    },
+    {
+      "id": "P008",
+      "name": "Lock cylinder face",
+      "status": "PASS"
+    },
+    {
+      "id": "P009",
+      "name": "Keyway and back wall",
+      "status": "PASS"
+    },
+    {
+      "id": "P010",
+      "name": "Lower hinge supporting web",
+      "status": "PASS"
+    },
+    {
+      "id": "P011",
+      "name": "Lower hinge lower knuckle",
+      "status": "PASS"
+    },
+    {
+      "id": "P012",
+      "name": "Lower hinge middle knuckle",
+      "status": "PASS"
+    },
+    {
+      "id": "P013",
+      "name": "Lower hinge upper knuckle",
+      "status": "PASS"
+    },
+    {
+      "id": "P014",
+      "name": "Upper hinge supporting web",
+      "status": "PASS"
+    },
+    {
+      "id": "P015",
+      "name": "Upper hinge lower knuckle",
+      "status": "PASS"
+    },
+    {
+      "id": "P016",
+      "name": "Upper hinge middle knuckle",
+      "status": "PASS"
+    },
+    {
+      "id": "P017",
+      "name": "Upper hinge upper knuckle",
+      "status": "PASS"
+    },
+    {
+      "id": "P018",
+      "name": "Front screw at X -183, Z 14.7 mm",
+      "status": "PASS"
+    },
+    {
+      "id": "P019",
+      "name": "Front screw at X 183, Z 14.7 mm",
+      "status": "PASS"
+    },
+    {
+      "id": "P020",
+      "name": "Front screw at X -183, Z 265.3 mm",
+      "status": "PASS"
+    },
+    {
+      "id": "P021",
+      "name": "Front screw at X 183, Z 265.3 mm",
+      "status": "PASS"
+    },
+    {
+      "id": "P022",
+      "name": "Rear screw at X -183, Z 14.7 mm",
+      "status": "PASS"
+    },
+    {
+      "id": "P023",
+      "name": "Rear screw at X 183, Z 14.7 mm",
+      "status": "PASS"
+    },
+    {
+      "id": "P024",
+      "name": "Rear screw at X -183, Z 265.3 mm",
+      "status": "PASS"
+    },
+    {
+      "id": "P025",
+      "name": "Rear screw at X 183, Z 265.3 mm",
+      "status": "PASS"
+    },
+    {
+      "id": "P026",
+      "name": "Case convex proxy",
+      "status": "PASS"
+    },
+    {
+      "id": "P027",
+      "name": "Lock convex proxy",
+      "status": "PASS"
+    },
+    {
+      "id": "P028",
+      "name": "Lower hinge convex proxy",
+      "status": "PASS"
+    },
+    {
+      "id": "P029",
+      "name": "Upper hinge convex proxy",
+      "status": "PASS"
+    }
+  ],
+  "joints_checked": [
+    {
+      "id": "J001",
+      "pair": "Bearing face / support",
+      "intent": "Bottom datum",
+      "status": "PASS",
+      "note": "The flat at zero spans Y -34 to 46.4 mm between the bevels. No projection drops below it."
+    },
+    {
+      "id": "J002",
+      "pair": "Bottom / side returns",
+      "intent": "Closed shell",
+      "status": "PASS",
+      "note": "The bottom turns through 3.6 mm at the front and rear edges. Both lateral edges round up to the full body width."
+    },
+    {
+      "id": "J003",
+      "pair": "Top / side returns",
+      "intent": "Close upper corners",
+      "status": "PASS",
+      "note": "The full 280 mm height is maintained across a flat top. The curved shoulders meet each side without an open seam."
+    },
+    {
+      "id": "J004",
+      "pair": "Frame / case",
+      "intent": "Continuous front flange",
+      "status": "PASS",
+      "note": "The two jambs and rails share the front plane at Y -37.6 mm and return to the case at the outside corners."
+    },
+    {
+      "id": "J005",
+      "pair": "Back panel / rim",
+      "intent": "Form a shallow recess",
+      "status": "PASS",
+      "note": "The pan lies at Y 48.95 mm with a continuous stepped perimeter extending to 50 mm."
+    },
+    {
+      "id": "J006",
+      "pair": "Mounting rim / wall plane",
+      "intent": "Planar contact",
+      "status": "PASS",
+      "note": "About 23000 square mm of rear rim reaches the outer plane on each level. All central relief and rear drive heads stay inside it."
+    },
+    {
+      "id": "J007",
+      "pair": "Bottom door edge / frame",
+      "intent": "Shadow line",
+      "status": "PASS",
+      "note": "Z 18.4 to 21.6 mm bounds the recessed strip at Y -33 mm. The transition steps out to the door at -38.6 mm and to the frame at -37.6 mm without an open cut."
+    },
+    {
+      "id": "J008",
+      "pair": "Top door edge / frame",
+      "intent": "Shadow line",
+      "status": "PASS",
+      "note": "Z 258.4 to 261.6 mm bounds the recessed strip at Y -33 mm. The transition steps out to the door at -38.6 mm and to the frame at -37.6 mm without an open cut."
+    },
+    {
+      "id": "J009",
+      "pair": "Left door edge / frame",
+      "intent": "Shadow line",
+      "status": "PASS",
+      "note": "X -169.6 to -166.4 mm bounds the recessed strip at Y -33 mm. The transition steps out to the door at -38.6 mm and to the frame at -37.6 mm without an open cut."
+    },
+    {
+      "id": "J010",
+      "pair": "Right door edge / frame",
+      "intent": "Shadow line",
+      "status": "PASS",
+      "note": "X 166.4 to 169.6 mm bounds the recessed strip at Y -33 mm. The transition steps out to the door at -38.6 mm and to the frame at -37.6 mm without an open cut."
+    },
+    {
+      "id": "J011",
+      "pair": "Lower hinge web / reveal",
+      "intent": "Solid barrel support",
+      "status": "PASS",
+      "note": "The web spans X -169.6 to -166.4 mm and rises from the reveal between Z 50 and 106 mm. It is continuous at both ends."
+    },
+    {
+      "id": "J012",
+      "pair": "Lower hinge barrel / web",
+      "intent": "Tangent seat",
+      "status": "PASS",
+      "note": "The transverse section at Z 78 mm joins the web at Y -39.44 mm to the barrel centered at X -168 and Y -44.6 mm. The 10.8 mm diameter clears the panel."
+    },
+    {
+      "id": "J013",
+      "pair": "Lower lower / middle knuckle",
+      "intent": "Pin relief",
+      "status": "PASS",
+      "note": "The circumferential groove near Z 68.3 mm removes about 0.68 mm at the crest and retains a solid core."
+    },
+    {
+      "id": "J014",
+      "pair": "Lower middle / upper knuckle",
+      "intent": "Pin relief",
+      "status": "PASS",
+      "note": "The second groove near Z 87.7 mm and the rounded closure at 106 mm remain aligned in both exports."
+    },
+    {
+      "id": "J015",
+      "pair": "Upper hinge web / reveal",
+      "intent": "Solid barrel support",
+      "status": "PASS",
+      "note": "The web spans X -169.6 to -166.4 mm and rises from the reveal between Z 174 and 230 mm. It is continuous at both ends."
+    },
+    {
+      "id": "J016",
+      "pair": "Upper hinge barrel / web",
+      "intent": "Tangent seat",
+      "status": "PASS",
+      "note": "The transverse section at Z 202 mm joins the web at Y -39.44 mm to the barrel centered at X -168 and Y -44.6 mm. The 10.8 mm diameter clears the panel."
+    },
+    {
+      "id": "J017",
+      "pair": "Upper lower / middle knuckle",
+      "intent": "Pin relief",
+      "status": "PASS",
+      "note": "The circumferential groove near Z 192.3 mm removes about 0.68 mm at the crest and retains a solid core."
+    },
+    {
+      "id": "J018",
+      "pair": "Upper middle / upper knuckle",
+      "intent": "Pin relief",
+      "status": "PASS",
+      "note": "The second groove near Z 211.7 mm and the rounded closure at 230 mm remain aligned in both exports."
+    },
+    {
+      "id": "J019",
+      "pair": "Escutcheon / door",
+      "intent": "Recessed flange",
+      "status": "PASS",
+      "note": "The seat at Y -37.7 mm lies about 0.9 mm below the door surface around X 122 and Z 72 mm. Its stepped lip follows the panel with no open seam."
+    },
+    {
+      "id": "J020",
+      "pair": "Cylinder / escutcheon",
+      "intent": "Concentric stepped boss",
+      "status": "PASS",
+      "note": "The recessed ring at Y -46.75 mm separates the flange from the smaller face projecting out to -50 mm."
+    },
+    {
+      "id": "J021",
+      "pair": "Keyway / cylinder",
+      "intent": "Cut through the raised face",
+      "status": "PASS",
+      "note": "The mouth narrows to a 3.94 mm slot and opens into a roughly 10.3 mm round bore. Both parts end at Y -39.4 mm, 10.6 mm behind the face. A closed back prevents a through-hole."
+    },
+    {
+      "id": "J022",
+      "pair": "Front screw at X -183, Z 14.7 mm / frame",
+      "intent": "Countersunk seat",
+      "status": "PASS",
+      "note": "The centered head reaches Y -40.12 mm. It steps up from an annular recess in the front frame."
+    },
+    {
+      "id": "J023",
+      "pair": "Front screw at X -183, Z 14.7 mm / drive",
+      "intent": "Recessed cross",
+      "status": "PASS",
+      "note": "All four arms of the drive cut into the head with a closed floor at Y -38.31 mm, retaining 1.81 mm of visible relief."
+    },
+    {
+      "id": "J024",
+      "pair": "Front screw at X 183, Z 14.7 mm / frame",
+      "intent": "Countersunk seat",
+      "status": "PASS",
+      "note": "The centered head reaches Y -40.12 mm. It steps up from an annular recess in the front frame."
+    },
+    {
+      "id": "J025",
+      "pair": "Front screw at X 183, Z 14.7 mm / drive",
+      "intent": "Recessed cross",
+      "status": "PASS",
+      "note": "All four arms of the drive cut into the head with a closed floor at Y -38.31 mm, retaining 1.81 mm of visible relief."
+    },
+    {
+      "id": "J026",
+      "pair": "Front screw at X -183, Z 265.3 mm / frame",
+      "intent": "Countersunk seat",
+      "status": "PASS",
+      "note": "The centered head reaches Y -40.12 mm. It steps up from an annular recess in the front frame."
+    },
+    {
+      "id": "J027",
+      "pair": "Front screw at X -183, Z 265.3 mm / drive",
+      "intent": "Recessed cross",
+      "status": "PASS",
+      "note": "All four arms of the drive cut into the head with a closed floor at Y -38.31 mm, retaining 1.81 mm of visible relief."
+    },
+    {
+      "id": "J028",
+      "pair": "Front screw at X 183, Z 265.3 mm / frame",
+      "intent": "Countersunk seat",
+      "status": "PASS",
+      "note": "The centered head reaches Y -40.12 mm. It steps up from an annular recess in the front frame."
+    },
+    {
+      "id": "J029",
+      "pair": "Front screw at X 183, Z 265.3 mm / drive",
+      "intent": "Recessed cross",
+      "status": "PASS",
+      "note": "All four arms of the drive cut into the head with a closed floor at Y -38.31 mm, retaining 1.81 mm of visible relief."
+    },
+    {
+      "id": "J030",
+      "pair": "Rear screw at X -183, Z 14.7 mm / frame",
+      "intent": "Countersunk seat",
+      "status": "PASS",
+      "note": "The centered head reaches Y 49.68 mm. It remains below the rear contact rim on both meshes."
+    },
+    {
+      "id": "J031",
+      "pair": "Rear screw at X -183, Z 14.7 mm / drive",
+      "intent": "Recessed cross",
+      "status": "PASS",
+      "note": "All four arms of the drive cut into the head with a closed floor at Y 47.87 mm, retaining 1.81 mm of visible relief."
+    },
+    {
+      "id": "J032",
+      "pair": "Rear screw at X 183, Z 14.7 mm / frame",
+      "intent": "Countersunk seat",
+      "status": "PASS",
+      "note": "The centered head reaches Y 49.68 mm. It remains below the rear contact rim on both meshes."
+    },
+    {
+      "id": "J033",
+      "pair": "Rear screw at X 183, Z 14.7 mm / drive",
+      "intent": "Recessed cross",
+      "status": "PASS",
+      "note": "All four arms of the drive cut into the head with a closed floor at Y 47.87 mm, retaining 1.81 mm of visible relief."
+    },
+    {
+      "id": "J034",
+      "pair": "Rear screw at X -183, Z 265.3 mm / frame",
+      "intent": "Countersunk seat",
+      "status": "PASS",
+      "note": "The centered head reaches Y 49.68 mm. It remains below the rear contact rim on both meshes."
+    },
+    {
+      "id": "J035",
+      "pair": "Rear screw at X -183, Z 265.3 mm / drive",
+      "intent": "Recessed cross",
+      "status": "PASS",
+      "note": "All four arms of the drive cut into the head with a closed floor at Y 47.87 mm, retaining 1.81 mm of visible relief."
+    },
+    {
+      "id": "J036",
+      "pair": "Rear screw at X 183, Z 265.3 mm / frame",
+      "intent": "Countersunk seat",
+      "status": "PASS",
+      "note": "The centered head reaches Y 49.68 mm. It remains below the rear contact rim on both meshes."
+    },
+    {
+      "id": "J037",
+      "pair": "Rear screw at X 183, Z 265.3 mm / drive",
+      "intent": "Recessed cross",
+      "status": "PASS",
+      "note": "All four arms of the drive cut into the head with a closed floor at Y 47.87 mm, retaining 1.81 mm of visible relief."
+    },
+    {
+      "id": "J038",
+      "pair": "Case proxy / cabinet",
+      "intent": "Simple body envelope",
+      "status": "PASS",
+      "note": "The closed box matches the floor, back plane and full width and height. Its flat base covers the rounded footprint with 0.867 intersection over union. The front plane at Y -38.1 mm splits the difference between door and frame."
+    },
+    {
+      "id": "J039",
+      "pair": "Lock proxy / case proxy",
+      "intent": "Capture projecting boss",
+      "status": "PASS",
+      "note": "The 41 mm square box meets the body at Y -38.1 mm and reaches -50 mm. It fills the small key cut and understates the widest part of the trim by about 2.2 mm."
+    },
+    {
+      "id": "J040",
+      "pair": "Lower hinge proxy / case proxy",
+      "intent": "Capture barrel projection",
+      "status": "PASS",
+      "note": "The box spans the full 10.8 mm barrel width and Z 50 to 106 mm. It meets the case at -38.1 mm without extending beyond the front datum."
+    },
+    {
+      "id": "J041",
+      "pair": "Upper hinge proxy / case proxy",
+      "intent": "Capture barrel projection",
+      "status": "PASS",
+      "note": "The box spans the full 10.8 mm barrel width and Z 174 to 230 mm. It meets the case at -38.1 mm without extending beyond the front datum."
+    }
+  ],
+  "evidence_inspected": [
+    "01_hero_blind.png",
+    "02_multiview_sheet.png",
+    "03_clay_wire_sheet.png",
+    "04_closeup_joints.png",
+    "05_cross_section.png",
+    "06_export_reimport_compare.png",
+    "reimport_metrics.json",
+    "metrics.json",
+    "wall-key-cabinet.glb",
+    "wall-key-cabinet.fbx",
+    "wall-key-cabinet_lod1.fbx",
+    "wall-key-cabinet_collider.fbx",
+    "textures/albedo.png",
+    "textures/normal.png",
+    "textures/ao.png",
+    "textures/roughness.png",
+    "textures/metallic.png",
+    "textures/metallic_smoothness.png",
+    "previews/hero.webp",
+    "previews/closeup.webp",
+    "previews/front.webp",
+    "previews/back.webp",
+    "previews/side.webp",
+    "previews/top.webp"
+  ],
+  "artifact_sha256": {
+    "wall-key-cabinet.fbx": "e98455778e98d426dd26fd405ae7eb7dc271275fa044db5aad4f6cb053bec827",
+    "wall-key-cabinet.glb": "c44fd0fee882fdc42db35f43f021936a50040523f3f35f82e29fe8071723434c",
+    "wall-key-cabinet_collider.fbx": "b36829a8e1f74ce136b39d8ca02c6a2042555a8ad3977c33c83d4cb66b52c819",
+    "wall-key-cabinet_lod1.fbx": "d27d507ab8d49c47e07984c52f3244f6844bb9432b251ed9b4d791c39f6d72b9"
+  }
+}

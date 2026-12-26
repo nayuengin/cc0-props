@@ -1,0 +1,215 @@
+{
+  "prop_id": "freestanding-whiteboard",
+  "budget_tier": "furniture",
+  "budget_range_tris": [
+    600,
+    8000
+  ],
+  "triangles": 7994,
+  "polygons": 4433,
+  "vertices": 3999,
+  "invalid_vertices": 0,
+  "degenerate_faces": 0,
+  "zero_length_edges": 0,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "loose_vertices": 0,
+  "missing_material_faces": 0,
+  "uv_layers_min": 2,
+  "bbox_min_m": [
+    -0.765,
+    -0.31,
+    0.0
+  ],
+  "bbox_max_m": [
+    0.765,
+    0.31,
+    1.41
+  ],
+  "dimensions_m": [
+    1.53,
+    0.62,
+    1.41
+  ],
+  "center_of_mass_m": [
+    0.0,
+    -0.00279,
+    0.85318
+  ],
+  "stability_margin_m": 0.28667,
+  "wall_mounted": false,
+  "grounded_ok": true,
+  "centered_ok": true,
+  "stable_ok": true,
+  "within_budget": true,
+  "hard_gate_pass": true,
+  "hard_gate_errors": [],
+  "parts": [
+    {
+      "name": "Whiteboard",
+      "triangles": 7994,
+      "vertices": 3999,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_freestanding-whiteboard"
+      ],
+      "bbox_min_m": [
+        -0.765,
+        -0.31,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.765,
+        0.31,
+        1.41
+      ]
+    }
+  ],
+  "built_at_utc": "2026-12-26T03:05:25.206180+00:00",
+  "blender_version": "4.5.13 LTS",
+  "texture_resolution": 2048,
+  "has_lod1": true,
+  "lod1_triangles": 5242,
+  "collider_triangles": 144,
+  "collider_mode": "boxes",
+  "has_glass": false,
+  "has_emission": false,
+  "files": {
+    "fbx": {
+      "name": "freestanding-whiteboard.fbx",
+      "bytes": 585116,
+      "sha256": "edd218a761a804462b3fe233212eedb246e0873aed0591305f22a0d1bc0358a4"
+    },
+    "glb": {
+      "name": "freestanding-whiteboard.glb",
+      "bytes": 7306524,
+      "sha256": "1487cda99ee75b8f6e3e80dc2f94d5dada39a26894c170e46d15fa6792a74370"
+    },
+    "collider": {
+      "name": "freestanding-whiteboard_collider.fbx",
+      "bytes": 32396,
+      "sha256": "ab9fe3442263f523b5a30c8c86435309fba816b52c20d6eb8c98adfb39c5f102"
+    },
+    "lod1": {
+      "name": "freestanding-whiteboard_lod1.fbx",
+      "bytes": 390620,
+      "sha256": "2de187481663bc9a7ec3cbb68feef3ab332653b4d3ceb5910da131e3a217dff8"
+    }
+  },
+  "textures": {
+    "albedo": {
+      "name": "albedo.png",
+      "bytes": 1945277
+    },
+    "roughness": {
+      "name": "roughness.png",
+      "bytes": 1528731
+    },
+    "metallic": {
+      "name": "metallic.png",
+      "bytes": 46435
+    },
+    "normal": {
+      "name": "normal.png",
+      "bytes": 832515
+    },
+    "ao": {
+      "name": "ao.png",
+      "bytes": 1040458
+    },
+    "metallic_smoothness": {
+      "name": "metallic_smoothness.png",
+      "bytes": 2265385
+    }
+  },
+  "reimport": {
+    "fbx": {
+      "ok": true,
+      "file": "freestanding-whiteboard.fbx",
+      "file_bytes": 585116,
+      "mesh_objects": 1,
+      "vertices": 3999,
+      "triangles": 7994,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_freestanding-whiteboard"
+      ],
+      "bbox_min_m": [
+        -0.765,
+        -0.31,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.765,
+        0.31,
+        1.41
+      ],
+      "dimensions_m": [
+        1.53,
+        0.62,
+        1.41
+      ]
+    },
+    "lod1": {
+      "ok": true,
+      "file": "freestanding-whiteboard_lod1.fbx",
+      "file_bytes": 390620,
+      "mesh_objects": 1,
+      "vertices": 2623,
+      "triangles": 5242,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_freestanding-whiteboard"
+      ],
+      "bbox_min_m": [
+        -0.765,
+        -0.31,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.765,
+        0.31,
+        1.41
+      ],
+      "dimensions_m": [
+        1.53,
+        0.62,
+        1.41
+      ]
+    },
+    "glb": {
+      "ok": true,
+      "file": "freestanding-whiteboard.glb",
+      "file_bytes": 7306524,
+      "mesh_objects": 1,
+      "vertices": 6242,
+      "triangles": 7994,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_freestanding-whiteboard"
+      ],
+      "bbox_min_m": [
+        -0.765,
+        -0.31,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.765,
+        0.31,
+        1.41
+      ],
+      "dimensions_m": [
+        1.53,
+        0.62,
+        1.41
+      ]
+    }
+  }
+}

@@ -1,0 +1,215 @@
+{
+  "prop_id": "wooden-ema-board",
+  "budget_tier": "small",
+  "budget_range_tris": [
+    150,
+    2000
+  ],
+  "triangles": 1540,
+  "polygons": 847,
+  "vertices": 770,
+  "invalid_vertices": 0,
+  "degenerate_faces": 0,
+  "zero_length_edges": 0,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "loose_vertices": 0,
+  "missing_material_faces": 0,
+  "uv_layers_min": 2,
+  "bbox_min_m": [
+    -0.074,
+    -0.0045,
+    0.0
+  ],
+  "bbox_max_m": [
+    0.074,
+    0.0045,
+    0.096
+  ],
+  "dimensions_m": [
+    0.148,
+    0.009,
+    0.096
+  ],
+  "center_of_mass_m": [
+    -0.0,
+    -0.0,
+    0.04203
+  ],
+  "stability_margin_m": 0.0045,
+  "wall_mounted": false,
+  "grounded_ok": true,
+  "centered_ok": true,
+  "stable_ok": true,
+  "within_budget": true,
+  "hard_gate_pass": true,
+  "hard_gate_errors": [],
+  "parts": [
+    {
+      "name": "Ema",
+      "triangles": 1540,
+      "vertices": 770,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_wooden-ema-board"
+      ],
+      "bbox_min_m": [
+        -0.074,
+        -0.0045,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.074,
+        0.0045,
+        0.096
+      ]
+    }
+  ],
+  "built_at_utc": "2026-12-26T02:40:44.165536+00:00",
+  "blender_version": "4.5.13 LTS",
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "lod1_triangles": 540,
+  "collider_triangles": 64,
+  "collider_mode": "grounded_convex",
+  "has_glass": false,
+  "has_emission": false,
+  "files": {
+    "fbx": {
+      "name": "wooden-ema-board.fbx",
+      "bytes": 137260,
+      "sha256": "55d8c03b5efda2ba9143f4e9381b9e04eddaa0127f279c4720ee0f4eaec8d9b9"
+    },
+    "glb": {
+      "name": "wooden-ema-board.glb",
+      "bytes": 2313024,
+      "sha256": "37ab57659bd4828546886b9afa19cce2e71a48d73fcccd7257ece6fb407499f3"
+    },
+    "collider": {
+      "name": "wooden-ema-board_collider.fbx",
+      "bytes": 13180,
+      "sha256": "e675c4b5eb3ccf09cf3b07913b528ded53a670c063365d8756cb819e2a3596d7"
+    },
+    "lod1": {
+      "name": "wooden-ema-board_lod1.fbx",
+      "bytes": 70412,
+      "sha256": "21703789b01cd014d9230739da7672079f21a0f05f4756e67387e6e580ca9102"
+    }
+  },
+  "textures": {
+    "albedo": {
+      "name": "albedo.png",
+      "bytes": 976567
+    },
+    "roughness": {
+      "name": "roughness.png",
+      "bytes": 351220
+    },
+    "metallic": {
+      "name": "metallic.png",
+      "bytes": 1097
+    },
+    "normal": {
+      "name": "normal.png",
+      "bytes": 594712
+    },
+    "ao": {
+      "name": "ao.png",
+      "bytes": 25047
+    },
+    "metallic_smoothness": {
+      "name": "metallic_smoothness.png",
+      "bytes": 485021
+    }
+  },
+  "reimport": {
+    "fbx": {
+      "ok": true,
+      "file": "wooden-ema-board.fbx",
+      "file_bytes": 137260,
+      "mesh_objects": 1,
+      "vertices": 770,
+      "triangles": 1540,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_wooden-ema-board"
+      ],
+      "bbox_min_m": [
+        -0.074,
+        -0.0045,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.074,
+        0.0045,
+        0.096
+      ],
+      "dimensions_m": [
+        0.148,
+        0.009,
+        0.096
+      ]
+    },
+    "lod1": {
+      "ok": true,
+      "file": "wooden-ema-board_lod1.fbx",
+      "file_bytes": 70412,
+      "mesh_objects": 1,
+      "vertices": 270,
+      "triangles": 540,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_wooden-ema-board"
+      ],
+      "bbox_min_m": [
+        -0.074,
+        -0.0045,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.074,
+        0.0045,
+        0.096
+      ],
+      "dimensions_m": [
+        0.148,
+        0.009,
+        0.096
+      ]
+    },
+    "glb": {
+      "ok": true,
+      "file": "wooden-ema-board.glb",
+      "file_bytes": 2313024,
+      "mesh_objects": 1,
+      "vertices": 936,
+      "triangles": 1540,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_wooden-ema-board"
+      ],
+      "bbox_min_m": [
+        -0.074,
+        -0.0045,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.074,
+        0.0045,
+        0.096
+      ],
+      "dimensions_m": [
+        0.148,
+        0.009,
+        0.096
+      ]
+    }
+  }
+}

@@ -1,0 +1,215 @@
+{
+  "prop_id": "office-stapler",
+  "budget_tier": "small",
+  "budget_range_tris": [
+    150,
+    2000
+  ],
+  "triangles": 1602,
+  "polygons": 1020,
+  "vertices": 803,
+  "invalid_vertices": 0,
+  "degenerate_faces": 0,
+  "zero_length_edges": 0,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "loose_vertices": 0,
+  "missing_material_faces": 0,
+  "uv_layers_min": 2,
+  "bbox_min_m": [
+    -0.07,
+    -0.02,
+    0.0
+  ],
+  "bbox_max_m": [
+    0.07,
+    0.02,
+    0.066
+  ],
+  "dimensions_m": [
+    0.14,
+    0.04,
+    0.066
+  ],
+  "center_of_mass_m": [
+    -0.00287,
+    0.0,
+    0.02765
+  ],
+  "stability_margin_m": 0.018,
+  "wall_mounted": false,
+  "grounded_ok": true,
+  "centered_ok": true,
+  "stable_ok": true,
+  "within_budget": true,
+  "hard_gate_pass": true,
+  "hard_gate_errors": [],
+  "parts": [
+    {
+      "name": "Stapler",
+      "triangles": 1602,
+      "vertices": 803,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_office-stapler"
+      ],
+      "bbox_min_m": [
+        -0.07,
+        -0.02,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.07,
+        0.02,
+        0.066
+      ]
+    }
+  ],
+  "built_at_utc": "2026-12-26T03:38:38.748516+00:00",
+  "blender_version": "4.5.13 LTS",
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "lod1_triangles": 974,
+  "collider_triangles": 96,
+  "collider_mode": "boxes",
+  "has_glass": false,
+  "has_emission": false,
+  "files": {
+    "fbx": {
+      "name": "office-stapler.fbx",
+      "bytes": 155868,
+      "sha256": "06d460d84e33353d737085d96d89835ddeac73bb8629290e10a8656df9c52cda"
+    },
+    "glb": {
+      "name": "office-stapler.glb",
+      "bytes": 1652456,
+      "sha256": "b6e349007c3fbaceaf3ffda6fd4ff6e27bbd363b9e8131cc9eb6912bafd43e6e"
+    },
+    "collider": {
+      "name": "office-stapler_collider.fbx",
+      "bytes": 24700,
+      "sha256": "61268c81949dc05cc20f1d1af543e0a0ebdd0a581eb58ccfb51e3b5553d76ef8"
+    },
+    "lod1": {
+      "name": "office-stapler_lod1.fbx",
+      "bytes": 105836,
+      "sha256": "909bea30748a887626cbe27302f6fb75ee3bc31d13c31238258c44ca578d2e16"
+    }
+  },
+  "textures": {
+    "albedo": {
+      "name": "albedo.png",
+      "bytes": 428731
+    },
+    "roughness": {
+      "name": "roughness.png",
+      "bytes": 286860
+    },
+    "metallic": {
+      "name": "metallic.png",
+      "bytes": 10345
+    },
+    "normal": {
+      "name": "normal.png",
+      "bytes": 395613
+    },
+    "ao": {
+      "name": "ao.png",
+      "bytes": 180093
+    },
+    "metallic_smoothness": {
+      "name": "metallic_smoothness.png",
+      "bytes": 416624
+    }
+  },
+  "reimport": {
+    "fbx": {
+      "ok": true,
+      "file": "office-stapler.fbx",
+      "file_bytes": 155868,
+      "mesh_objects": 1,
+      "vertices": 803,
+      "triangles": 1602,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_office-stapler"
+      ],
+      "bbox_min_m": [
+        -0.07,
+        -0.02,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.07,
+        0.02,
+        0.066
+      ],
+      "dimensions_m": [
+        0.14,
+        0.04,
+        0.066
+      ]
+    },
+    "lod1": {
+      "ok": true,
+      "file": "office-stapler_lod1.fbx",
+      "file_bytes": 105836,
+      "mesh_objects": 1,
+      "vertices": 489,
+      "triangles": 974,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_office-stapler"
+      ],
+      "bbox_min_m": [
+        -0.07,
+        -0.02,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.07,
+        0.02,
+        0.066
+      ],
+      "dimensions_m": [
+        0.14,
+        0.04,
+        0.066
+      ]
+    },
+    "glb": {
+      "ok": true,
+      "file": "office-stapler.glb",
+      "file_bytes": 1652456,
+      "mesh_objects": 1,
+      "vertices": 1345,
+      "triangles": 1602,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_office-stapler"
+      ],
+      "bbox_min_m": [
+        -0.07,
+        -0.02,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.07,
+        0.02,
+        0.066
+      ],
+      "dimensions_m": [
+        0.14,
+        0.04,
+        0.066
+      ]
+    }
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "id": "floor-coat-rack",
+  "name_ja": "木製のポールハンガー",
+  "name_en": "Walnut Coat Stand",
+  "category": "office",
+  "budget_tier": "furniture",
+  "tags": [
+    "オフィス",
+    "事務所",
+    "玄関",
+    "クローク",
+    "コート掛け",
+    "ハンガー",
+    "木製",
+    "真鍮",
+    "鉄",
+    "office",
+    "entrance",
+    "coat rack",
+    "hall tree",
+    "coat stand",
+    "walnut",
+    "brass",
+    "iron"
+  ],
+  "description_ja": "高さ174cmのポールハンガーです。直径59cmの黒い鉄製台座にくるみ材の丸柱を立て、真鍮のフック4本を3段に分けて取り付けました。",
+  "description_en": "A turned walnut coat stand with four curved brass hooks at three heights. It stands 174 cm tall on a black cast iron base 59 cm across.",
+  "license": "CC0-1.0",
+  "triangles": 7944,
+  "lod1_triangles": 4072,
+  "collider_triangles": 184,
+  "dimensions_m": [
+    0.59,
+    0.59,
+    1.74
+  ],
+  "texture_resolution": 2048,
+  "has_lod1": true,
+  "has_glass": false,
+  "has_emission": false,
+  "formats": [
+    "fbx",
+    "glb",
+    "collider",
+    "lod1",
+    "unitypackage"
+  ],
+  "pbr_maps": [
+    "albedo",
+    "ao",
+    "metallic",
+    "metallic_smoothness",
+    "normal",
+    "roughness"
+  ],
+  "script_path": "scripts/props/office/floor-coat-rack.py",
+  "hard_gate_pass": true,
+  "unity_verified": true,
+  "unity_version": "2022.3.22f1"
+}

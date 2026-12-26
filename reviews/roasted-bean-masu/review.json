@@ -1,0 +1,896 @@
+{
+  "prop_id": "roasted-bean-masu",
+  "round": 2,
+  "reviewed_at": "2026-12-26T02:53:09.226937+00:00",
+  "verdict": "PASS",
+  "severity_counts": {
+    "S0": 0,
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+  },
+  "findings": [],
+  "blind_identification": "A square Japanese wooden measuring box with interlocking corner joints and a mound of roasted soybeans.",
+  "summary": "The alternating end grain and small hilum marks make the box and beans recognizable at this scale. The 2,000-triangle GLB and FBX and the 1,578-triangle lower mesh retain 62 closed shells. Both triangulations of each FBX were checked. No reversed shading normals, zero-area UVs or positive-area overlaps in either channel were found. The reimport views preserve the raised mound, the lip and the corner pattern.",
+  "structural_review": {
+    "fastening": "The base, four walls and alternating corner fingers form one continuous solid. The fill rests on the inside floor. Sixty separate closed beans touch its profiled upper surface. The walls confine the contents without any bean extending through a wall.",
+    "load_path": "Each bean bears on the modeled fill. Intersecting the horizontal projections of the opposing triangles and evaluating vertical separation at the clipped vertices gives a maximum absolute seating error below 0.000003 mm in every export. The fill bears at 8 mm above the ground plane.",
+    "stability": "The flat base has a 41.63 mm support margin about the uniform-density centroid projection. The 52-triangle convex collision proxy also rests on the ground with 99.6 percent footprint overlap by intersection over union. It smooths the relief of the mound.",
+    "material_grain_direction": "Horizontal pale grain on all four long faces stops at darker end-grain tabs. The narrow exposed rim stays distinct from the warm speckled beans. The six 1024-pixel maps agree with the export packing, including the roughness conversion to smoothness."
+  },
+  "parts_checked": [
+    {
+      "id": "P001",
+      "name": "Inset floor and bevel",
+      "status": "PASS"
+    },
+    {
+      "id": "P002",
+      "name": "Front wall and rim",
+      "status": "PASS"
+    },
+    {
+      "id": "P003",
+      "name": "Right wall and rim",
+      "status": "PASS"
+    },
+    {
+      "id": "P004",
+      "name": "Rear wall and rim",
+      "status": "PASS"
+    },
+    {
+      "id": "P005",
+      "name": "Left wall and rim",
+      "status": "PASS"
+    },
+    {
+      "id": "P006",
+      "name": "Profiled interior bean bed",
+      "status": "PASS"
+    },
+    {
+      "id": "P007",
+      "name": "Bean 01",
+      "status": "PASS"
+    },
+    {
+      "id": "P008",
+      "name": "Bean 02",
+      "status": "PASS"
+    },
+    {
+      "id": "P009",
+      "name": "Bean 03",
+      "status": "PASS"
+    },
+    {
+      "id": "P010",
+      "name": "Bean 04",
+      "status": "PASS"
+    },
+    {
+      "id": "P011",
+      "name": "Bean 05",
+      "status": "PASS"
+    },
+    {
+      "id": "P012",
+      "name": "Bean 06",
+      "status": "PASS"
+    },
+    {
+      "id": "P013",
+      "name": "Bean 07",
+      "status": "PASS"
+    },
+    {
+      "id": "P014",
+      "name": "Bean 08",
+      "status": "PASS"
+    },
+    {
+      "id": "P015",
+      "name": "Bean 09",
+      "status": "PASS"
+    },
+    {
+      "id": "P016",
+      "name": "Bean 10",
+      "status": "PASS"
+    },
+    {
+      "id": "P017",
+      "name": "Bean 11",
+      "status": "PASS"
+    },
+    {
+      "id": "P018",
+      "name": "Bean 12",
+      "status": "PASS"
+    },
+    {
+      "id": "P019",
+      "name": "Bean 13",
+      "status": "PASS"
+    },
+    {
+      "id": "P020",
+      "name": "Bean 14",
+      "status": "PASS"
+    },
+    {
+      "id": "P021",
+      "name": "Bean 15",
+      "status": "PASS"
+    },
+    {
+      "id": "P022",
+      "name": "Bean 16",
+      "status": "PASS"
+    },
+    {
+      "id": "P023",
+      "name": "Bean 17",
+      "status": "PASS"
+    },
+    {
+      "id": "P024",
+      "name": "Bean 18",
+      "status": "PASS"
+    },
+    {
+      "id": "P025",
+      "name": "Bean 19",
+      "status": "PASS"
+    },
+    {
+      "id": "P026",
+      "name": "Bean 20",
+      "status": "PASS"
+    },
+    {
+      "id": "P027",
+      "name": "Bean 21",
+      "status": "PASS"
+    },
+    {
+      "id": "P028",
+      "name": "Bean 22",
+      "status": "PASS"
+    },
+    {
+      "id": "P029",
+      "name": "Bean 23",
+      "status": "PASS"
+    },
+    {
+      "id": "P030",
+      "name": "Bean 24",
+      "status": "PASS"
+    },
+    {
+      "id": "P031",
+      "name": "Bean 25",
+      "status": "PASS"
+    },
+    {
+      "id": "P032",
+      "name": "Bean 26",
+      "status": "PASS"
+    },
+    {
+      "id": "P033",
+      "name": "Bean 27",
+      "status": "PASS"
+    },
+    {
+      "id": "P034",
+      "name": "Bean 28",
+      "status": "PASS"
+    },
+    {
+      "id": "P035",
+      "name": "Bean 29",
+      "status": "PASS"
+    },
+    {
+      "id": "P036",
+      "name": "Bean 30",
+      "status": "PASS"
+    },
+    {
+      "id": "P037",
+      "name": "Bean 31",
+      "status": "PASS"
+    },
+    {
+      "id": "P038",
+      "name": "Bean 32",
+      "status": "PASS"
+    },
+    {
+      "id": "P039",
+      "name": "Bean 33",
+      "status": "PASS"
+    },
+    {
+      "id": "P040",
+      "name": "Bean 34",
+      "status": "PASS"
+    },
+    {
+      "id": "P041",
+      "name": "Bean 35",
+      "status": "PASS"
+    },
+    {
+      "id": "P042",
+      "name": "Bean 36",
+      "status": "PASS"
+    },
+    {
+      "id": "P043",
+      "name": "Bean 37",
+      "status": "PASS"
+    },
+    {
+      "id": "P044",
+      "name": "Bean 38",
+      "status": "PASS"
+    },
+    {
+      "id": "P045",
+      "name": "Bean 39",
+      "status": "PASS"
+    },
+    {
+      "id": "P046",
+      "name": "Bean 40",
+      "status": "PASS"
+    },
+    {
+      "id": "P047",
+      "name": "Bean 41",
+      "status": "PASS"
+    },
+    {
+      "id": "P048",
+      "name": "Bean 42",
+      "status": "PASS"
+    },
+    {
+      "id": "P049",
+      "name": "Bean 43",
+      "status": "PASS"
+    },
+    {
+      "id": "P050",
+      "name": "Bean 44",
+      "status": "PASS"
+    },
+    {
+      "id": "P051",
+      "name": "Bean 45",
+      "status": "PASS"
+    },
+    {
+      "id": "P052",
+      "name": "Bean 46",
+      "status": "PASS"
+    },
+    {
+      "id": "P053",
+      "name": "Bean 47",
+      "status": "PASS"
+    },
+    {
+      "id": "P054",
+      "name": "Bean 48",
+      "status": "PASS"
+    },
+    {
+      "id": "P055",
+      "name": "Bean 49",
+      "status": "PASS"
+    },
+    {
+      "id": "P056",
+      "name": "Bean 50",
+      "status": "PASS"
+    },
+    {
+      "id": "P057",
+      "name": "Bean 51",
+      "status": "PASS"
+    },
+    {
+      "id": "P058",
+      "name": "Bean 52",
+      "status": "PASS"
+    },
+    {
+      "id": "P059",
+      "name": "Bean 53",
+      "status": "PASS"
+    },
+    {
+      "id": "P060",
+      "name": "Bean 54",
+      "status": "PASS"
+    },
+    {
+      "id": "P061",
+      "name": "Bean 55",
+      "status": "PASS"
+    },
+    {
+      "id": "P062",
+      "name": "Bean 56",
+      "status": "PASS"
+    },
+    {
+      "id": "P063",
+      "name": "Bean 57",
+      "status": "PASS"
+    },
+    {
+      "id": "P064",
+      "name": "Bean 58",
+      "status": "PASS"
+    },
+    {
+      "id": "P065",
+      "name": "Bean 59",
+      "status": "PASS"
+    },
+    {
+      "id": "P066",
+      "name": "Bean 60",
+      "status": "PASS"
+    },
+    {
+      "id": "P067",
+      "name": "Convex collision proxy",
+      "status": "PASS"
+    }
+  ],
+  "joints_checked": [
+    {
+      "id": "J001",
+      "pair": "Front wall / floor",
+      "intent": "integral corner",
+      "status": "PASS",
+      "note": "Continuous transition to an 8 mm base with an inside chamfer at the floor."
+    },
+    {
+      "id": "J002",
+      "pair": "Right wall / floor",
+      "intent": "integral corner",
+      "status": "PASS",
+      "note": "Continuous transition to an 8 mm base with an inside chamfer at the floor."
+    },
+    {
+      "id": "J003",
+      "pair": "Rear wall / floor",
+      "intent": "integral corner",
+      "status": "PASS",
+      "note": "Continuous transition to an 8 mm base with an inside chamfer at the floor."
+    },
+    {
+      "id": "J004",
+      "pair": "Left wall / floor",
+      "intent": "integral corner",
+      "status": "PASS",
+      "note": "Continuous transition to an 8 mm base with an inside chamfer at the floor."
+    },
+    {
+      "id": "J005",
+      "pair": "Front right wall ends",
+      "intent": "finger joint",
+      "status": "PASS",
+      "note": "Seven alternating bands read through adjacent faces. The welded shell closes along the corner and cap."
+    },
+    {
+      "id": "J006",
+      "pair": "Rear right wall ends",
+      "intent": "finger joint",
+      "status": "PASS",
+      "note": "Seven alternating bands read through adjacent faces. The welded shell closes along the corner and cap."
+    },
+    {
+      "id": "J007",
+      "pair": "Rear left wall ends",
+      "intent": "finger joint",
+      "status": "PASS",
+      "note": "Seven alternating bands read through adjacent faces. The welded shell closes along the corner and cap."
+    },
+    {
+      "id": "J008",
+      "pair": "Front left wall ends",
+      "intent": "finger joint",
+      "status": "PASS",
+      "note": "Seven alternating bands read through adjacent faces. The welded shell closes along the corner and cap."
+    },
+    {
+      "id": "J009",
+      "pair": "Box / ground",
+      "intent": "support",
+      "status": "PASS",
+      "note": "The bottom face starts at zero. The outer bevel leaves a broad square landing."
+    },
+    {
+      "id": "J010",
+      "pair": "Fill / floor",
+      "intent": "seat",
+      "status": "PASS",
+      "note": "The lower perimeter rests at 8 mm. The center is relieved and does not occupy the floor."
+    },
+    {
+      "id": "J011",
+      "pair": "Fill / walls",
+      "intent": "contain",
+      "status": "PASS",
+      "note": "The fill reaches 34.08 mm from the center within walls at 34.50 mm."
+    },
+    {
+      "id": "J012",
+      "pair": "Bean 01 / fill",
+      "intent": "surface contact",
+      "status": "PASS",
+      "note": "Contact at (-27.41, -25.98, 50.08) mm in the full mesh. The reduced mesh retains the seat. No through-cut into adjacent beans."
+    },
+    {
+      "id": "J013",
+      "pair": "Bean 02 / fill",
+      "intent": "surface contact",
+      "status": "PASS",
+      "note": "Contact at (-21.17, -25.40, 53.09) mm in the full mesh. The reduced mesh retains the seat. No through-cut into adjacent beans."
+    },
+    {
+      "id": "J014",
+      "pair": "Bean 03 / fill",
+      "intent": "surface contact",
+      "status": "PASS",
+      "note": "Contact at (-11.07, -26.52, 55.77) mm in the full mesh. The reduced mesh retains the seat. No through-cut into adjacent beans."
+    },
+    {
+      "id": "J015",
+      "pair": "Bean 04 / fill",
+      "intent": "surface contact",
+      "status": "PASS",
+      "note": "Contact at (-3.12, -28.05, 55.27) mm in the full mesh. The reduced mesh retains the seat. No through-cut into adjacent beans."
+    },
+    {
+      "id": "J016",
+      "pair": "Bean 05 / fill",
+      "intent": "surface contact",
+      "status": "PASS",
+      "note": "Contact at (5.96, -27.26, 55.59) mm in the full mesh. The reduced mesh retains the seat. No through-cut into adjacent beans."
+    },
+    {
+      "id": "J017",
+      "pair": "Bean 06 / fill",
+      "intent": "surface contact",
+      "status": "PASS",
+      "note": "Contact at (10.74, -29.67, 54.59) mm in the full mesh. The reduced mesh retains the seat. No through-cut into adjacent beans."
+    },
+    {
+      "id": "J018",
+      "pair": "Bean 07 / fill",
+      "intent": "surface contact",
+      "status": "PASS",
+      "note": "Contact at (18.19, -27.72, 53.07) mm in the full mesh. The reduced mesh retains the seat. No through-cut into adjacent beans."
+    },
+    {
+      "id": "J019",
+      "pair": "Bean 08 / fill",
+      "intent": "surface contact",
+      "status": "PASS",
+      "note": "Contact at (28.65, -28.65, 48.34) mm in the full mesh. The reduced mesh retains the seat. No through-cut into adjacent beans."
+    },
+    {
+      "id": "J020",
+      "pair": "Bean 09 / fill",
+      "intent": "surface contact",
+      "status": "PASS",
+      "note": "Contact at (-26.65, -16.96, 54.16) mm in the full mesh. The reduced mesh retains the seat. No through-cut into adjacent beans."
+    },
+    {
+      "id": "J021",
+      "pair": "Bean 10 / fill",
+      "intent": "surface contact",
+      "status": "PASS",
+      "note": "Contact at (-16.74, -22.14, 55.80) mm in the full mesh. The reduced mesh retains the seat. No through-cut into adjacent beans."
+    },
+    {
+      "id": "J022",
+      "pair": "Bean 11 / fill",
+      "intent": "surface contact",
+      "status": "PASS",
+      "note": "Contact at (-10.09, -17.91, 59.40) mm in the full mesh. The reduced mesh retains the seat. No through-cut into adjacent beans."
+    },
+    {
+      "id": "J023",
+      "pair": "Bean 12 / fill",
+      "intent": "surface contact",
+      "status": "PASS",
+      "note": "Contact at (-0.92, -18.21, 59.28) mm in the full mesh. The reduced mesh retains the seat. No through-cut into adjacent beans."
+    },
+    {
+      "id": "J024",
+      "pair": "Bean 13 / fill",
+      "intent": "surface contact",
+      "status": "PASS",
+      "note": "Contact at (7.57, -18.92, 58.99) mm in the full mesh. The reduced mesh retains the seat. No through-cut into adjacent beans."
+    },
+    {
+      "id": "J025",
+      "pair": "Bean 14 / fill",
+      "intent": "surface contact",
+      "status": "PASS",
+      "note": "Contact at (17.17, -19.21, 56.86) mm in the full mesh. The reduced mesh retains the seat. No through-cut into adjacent beans."
+    },
+    {
+      "id": "J026",
+      "pair": "Bean 15 / fill",
+      "intent": "surface contact",
+      "status": "PASS",
+      "note": "Contact at (23.54, -19.20, 54.87) mm in the full mesh. The reduced mesh retains the seat. No through-cut into adjacent beans."
+    },
+    {
+      "id": "J027",
+      "pair": "Bean 16 / fill",
+      "intent": "surface contact",
+      "status": "PASS",
+      "note": "Contact at (-27.28, -10.34, 55.03) mm in the full mesh. The reduced mesh retains the seat. No through-cut into adjacent beans."
+    },
+    {
+      "id": "J028",
+      "pair": "Bean 17 / fill",
+      "intent": "surface contact",
+      "status": "PASS",
+      "note": "Contact at (-22.00, -13.59, 57.06) mm in the full mesh. The reduced mesh retains the seat. No through-cut into adjacent beans."
+    },
+    {
+      "id": "J029",
+      "pair": "Bean 18 / fill",
+      "intent": "surface contact",
+      "status": "PASS",
+      "note": "Contact at (-11.78, -10.65, 60.62) mm in the full mesh. The reduced mesh retains the seat. No through-cut into adjacent beans."
+    },
+    {
+      "id": "J030",
+      "pair": "Bean 19 / fill",
+      "intent": "surface contact",
+      "status": "PASS",
+      "note": "Contact at (-3.50, -11.66, 60.83) mm in the full mesh. The reduced mesh retains the seat. No through-cut into adjacent beans."
+    },
+    {
+      "id": "J031",
+      "pair": "Bean 20 / fill",
+      "intent": "surface contact",
+      "status": "PASS",
+      "note": "Contact at (2.72, -13.04, 60.65) mm in the full mesh. The reduced mesh retains the seat. No through-cut into adjacent beans."
+    },
+    {
+      "id": "J032",
+      "pair": "Bean 21 / fill",
+      "intent": "surface contact",
+      "status": "PASS",
+      "note": "Contact at (13.09, -9.24, 60.39) mm in the full mesh. The reduced mesh retains the seat. No through-cut into adjacent beans."
+    },
+    {
+      "id": "J033",
+      "pair": "Bean 22 / fill",
+      "intent": "surface contact",
+      "status": "PASS",
+      "note": "Contact at (21.42, -14.66, 57.11) mm in the full mesh. The reduced mesh retains the seat. No through-cut into adjacent beans."
+    },
+    {
+      "id": "J034",
+      "pair": "Bean 23 / fill",
+      "intent": "surface contact",
+      "status": "PASS",
+      "note": "Contact at (29.63, -8.63, 54.02) mm in the full mesh. The reduced mesh retains the seat. No through-cut into adjacent beans."
+    },
+    {
+      "id": "J035",
+      "pair": "Bean 24 / fill",
+      "intent": "surface contact",
+      "status": "PASS",
+      "note": "Contact at (-26.88, -1.52, 56.38) mm in the full mesh. The reduced mesh retains the seat. No through-cut into adjacent beans."
+    },
+    {
+      "id": "J036",
+      "pair": "Bean 25 / fill",
+      "intent": "surface contact",
+      "status": "PASS",
+      "note": "Contact at (-19.29, -3.03, 59.26) mm in the full mesh. The reduced mesh retains the seat. No through-cut into adjacent beans."
+    },
+    {
+      "id": "J037",
+      "pair": "Bean 26 / fill",
+      "intent": "surface contact",
+      "status": "PASS",
+      "note": "Contact at (-9.80, -6.70, 61.47) mm in the full mesh. The reduced mesh retains the seat. No through-cut into adjacent beans."
+    },
+    {
+      "id": "J038",
+      "pair": "Bean 27 / fill",
+      "intent": "surface contact",
+      "status": "PASS",
+      "note": "Contact at (-1.30, -4.31, 61.77) mm in the full mesh. The reduced mesh retains the seat. No through-cut into adjacent beans."
+    },
+    {
+      "id": "J039",
+      "pair": "Bean 28 / fill",
+      "intent": "surface contact",
+      "status": "PASS",
+      "note": "Contact at (8.72, -2.97, 61.95) mm in the full mesh. The reduced mesh retains the seat. No through-cut into adjacent beans."
+    },
+    {
+      "id": "J040",
+      "pair": "Bean 29 / fill",
+      "intent": "surface contact",
+      "status": "PASS",
+      "note": "Contact at (16.34, -1.85, 60.33) mm in the full mesh. The reduced mesh retains the seat. No through-cut into adjacent beans."
+    },
+    {
+      "id": "J041",
+      "pair": "Bean 30 / fill",
+      "intent": "surface contact",
+      "status": "PASS",
+      "note": "Contact at (26.05, -4.90, 56.38) mm in the full mesh. The reduced mesh retains the seat. No through-cut into adjacent beans."
+    },
+    {
+      "id": "J042",
+      "pair": "Bean 31 / fill",
+      "intent": "surface contact",
+      "status": "PASS",
+      "note": "Contact at (-27.83, 6.50, 55.24) mm in the full mesh. The reduced mesh retains the seat. No through-cut into adjacent beans."
+    },
+    {
+      "id": "J043",
+      "pair": "Bean 32 / fill",
+      "intent": "surface contact",
+      "status": "PASS",
+      "note": "Contact at (-22.40, 3.98, 58.17) mm in the full mesh. The reduced mesh retains the seat. No through-cut into adjacent beans."
+    },
+    {
+      "id": "J044",
+      "pair": "Bean 33 / fill",
+      "intent": "surface contact",
+      "status": "PASS",
+      "note": "Contact at (-10.85, 3.03, 61.89) mm in the full mesh. The reduced mesh retains the seat. No through-cut into adjacent beans."
+    },
+    {
+      "id": "J045",
+      "pair": "Bean 34 / fill",
+      "intent": "surface contact",
+      "status": "PASS",
+      "note": "Contact at (-2.77, 1.86, 62.09) mm in the full mesh. The reduced mesh retains the seat. No through-cut into adjacent beans."
+    },
+    {
+      "id": "J046",
+      "pair": "Bean 35 / fill",
+      "intent": "surface contact",
+      "status": "PASS",
+      "note": "Contact at (4.59, 1.07, 62.19) mm in the full mesh. The reduced mesh retains the seat. No through-cut into adjacent beans."
+    },
+    {
+      "id": "J047",
+      "pair": "Bean 36 / fill",
+      "intent": "surface contact",
+      "status": "PASS",
+      "note": "Contact at (14.80, 5.08, 60.40) mm in the full mesh. The reduced mesh retains the seat. No through-cut into adjacent beans."
+    },
+    {
+      "id": "J048",
+      "pair": "Bean 37 / fill",
+      "intent": "surface contact",
+      "status": "PASS",
+      "note": "Contact at (20.25, 1.72, 59.13) mm in the full mesh. The reduced mesh retains the seat. No through-cut into adjacent beans."
+    },
+    {
+      "id": "J049",
+      "pair": "Bean 38 / fill",
+      "intent": "surface contact",
+      "status": "PASS",
+      "note": "Contact at (27.42, 5.36, 55.60) mm in the full mesh. The reduced mesh retains the seat. No through-cut into adjacent beans."
+    },
+    {
+      "id": "J050",
+      "pair": "Bean 39 / fill",
+      "intent": "surface contact",
+      "status": "PASS",
+      "note": "Contact at (-25.20, 13.18, 55.76) mm in the full mesh. The reduced mesh retains the seat. No through-cut into adjacent beans."
+    },
+    {
+      "id": "J051",
+      "pair": "Bean 40 / fill",
+      "intent": "surface contact",
+      "status": "PASS",
+      "note": "Contact at (-19.23, 13.36, 57.95) mm in the full mesh. The reduced mesh retains the seat. No through-cut into adjacent beans."
+    },
+    {
+      "id": "J052",
+      "pair": "Bean 41 / fill",
+      "intent": "surface contact",
+      "status": "PASS",
+      "note": "Contact at (-6.77, 11.79, 60.81) mm in the full mesh. The reduced mesh retains the seat. No through-cut into adjacent beans."
+    },
+    {
+      "id": "J053",
+      "pair": "Bean 42 / fill",
+      "intent": "surface contact",
+      "status": "PASS",
+      "note": "Contact at (-0.35, 11.59, 60.84) mm in the full mesh. The reduced mesh retains the seat. No through-cut into adjacent beans."
+    },
+    {
+      "id": "J054",
+      "pair": "Bean 43 / fill",
+      "intent": "surface contact",
+      "status": "PASS",
+      "note": "Contact at (7.90, 10.90, 60.92) mm in the full mesh. The reduced mesh retains the seat. No through-cut into adjacent beans."
+    },
+    {
+      "id": "J055",
+      "pair": "Bean 44 / fill",
+      "intent": "surface contact",
+      "status": "PASS",
+      "note": "Contact at (19.01, 11.98, 58.20) mm in the full mesh. The reduced mesh retains the seat. No through-cut into adjacent beans."
+    },
+    {
+      "id": "J056",
+      "pair": "Bean 45 / fill",
+      "intent": "surface contact",
+      "status": "PASS",
+      "note": "Contact at (26.74, 13.42, 54.92) mm in the full mesh. The reduced mesh retains the seat. No through-cut into adjacent beans."
+    },
+    {
+      "id": "J057",
+      "pair": "Bean 46 / fill",
+      "intent": "surface contact",
+      "status": "PASS",
+      "note": "Contact at (-29.09, 21.62, 50.98) mm in the full mesh. The reduced mesh retains the seat. No through-cut into adjacent beans."
+    },
+    {
+      "id": "J058",
+      "pair": "Bean 47 / fill",
+      "intent": "surface contact",
+      "status": "PASS",
+      "note": "Contact at (-20.86, 21.37, 54.83) mm in the full mesh. The reduced mesh retains the seat. No through-cut into adjacent beans."
+    },
+    {
+      "id": "J059",
+      "pair": "Bean 48 / fill",
+      "intent": "surface contact",
+      "status": "PASS",
+      "note": "Contact at (-11.21, 20.94, 58.01) mm in the full mesh. The reduced mesh retains the seat. No through-cut into adjacent beans."
+    },
+    {
+      "id": "J060",
+      "pair": "Bean 49 / fill",
+      "intent": "surface contact",
+      "status": "PASS",
+      "note": "Contact at (-3.20, 18.71, 59.08) mm in the full mesh. The reduced mesh retains the seat. No through-cut into adjacent beans."
+    },
+    {
+      "id": "J061",
+      "pair": "Bean 50 / fill",
+      "intent": "surface contact",
+      "status": "PASS",
+      "note": "Contact at (4.76, 19.54, 58.74) mm in the full mesh. The reduced mesh retains the seat. No through-cut into adjacent beans."
+    },
+    {
+      "id": "J062",
+      "pair": "Bean 51 / fill",
+      "intent": "surface contact",
+      "status": "PASS",
+      "note": "Contact at (14.59, 18.67, 57.89) mm in the full mesh. The reduced mesh retains the seat. No through-cut into adjacent beans."
+    },
+    {
+      "id": "J063",
+      "pair": "Bean 52 / fill",
+      "intent": "surface contact",
+      "status": "PASS",
+      "note": "Contact at (18.52, 22.02, 55.29) mm in the full mesh. The reduced mesh retains the seat. No through-cut into adjacent beans."
+    },
+    {
+      "id": "J064",
+      "pair": "Bean 53 / fill",
+      "intent": "surface contact",
+      "status": "PASS",
+      "note": "Contact at (26.86, 17.82, 53.70) mm in the full mesh. The reduced mesh retains the seat. No through-cut into adjacent beans."
+    },
+    {
+      "id": "J065",
+      "pair": "Bean 54 / fill",
+      "intent": "surface contact",
+      "status": "PASS",
+      "note": "Contact at (-23.54, 27.64, 51.43) mm in the full mesh. The reduced mesh retains the seat. No through-cut into adjacent beans."
+    },
+    {
+      "id": "J066",
+      "pair": "Bean 55 / fill",
+      "intent": "surface contact",
+      "status": "PASS",
+      "note": "Contact at (-13.92, 30.45, 53.28) mm in the full mesh. The reduced mesh retains the seat. No through-cut into adjacent beans."
+    },
+    {
+      "id": "J067",
+      "pair": "Bean 56 / fill",
+      "intent": "surface contact",
+      "status": "PASS",
+      "note": "Contact at (-8.24, 28.62, 55.03) mm in the full mesh. The reduced mesh retains the seat. No through-cut into adjacent beans."
+    },
+    {
+      "id": "J068",
+      "pair": "Bean 57 / fill",
+      "intent": "surface contact",
+      "status": "PASS",
+      "note": "Contact at (-1.23, 29.27, 54.77) mm in the full mesh. The reduced mesh retains the seat. No through-cut into adjacent beans."
+    },
+    {
+      "id": "J069",
+      "pair": "Bean 58 / fill",
+      "intent": "surface contact",
+      "status": "PASS",
+      "note": "Contact at (8.62, 30.90, 54.10) mm in the full mesh. The reduced mesh retains the seat. No through-cut into adjacent beans."
+    },
+    {
+      "id": "J070",
+      "pair": "Bean 59 / fill",
+      "intent": "surface contact",
+      "status": "PASS",
+      "note": "Contact at (16.56, 27.39, 53.71) mm in the full mesh. The reduced mesh retains the seat. No through-cut into adjacent beans."
+    },
+    {
+      "id": "J071",
+      "pair": "Bean 60 / fill",
+      "intent": "surface contact",
+      "status": "PASS",
+      "note": "Contact at (26.15, 26.39, 50.57) mm in the full mesh. The reduced mesh retains the seat. No through-cut into adjacent beans."
+    },
+    {
+      "id": "J072",
+      "pair": "Proxy / footprint",
+      "intent": "match support",
+      "status": "PASS",
+      "note": "Co-grounded with the visible base. The footprint differs by less than 0.68 mm at the boundary."
+    }
+  ],
+  "evidence_inspected": [
+    "01_hero_blind.png",
+    "02_multiview_sheet.png",
+    "03_clay_wire_sheet.png",
+    "04_closeup_joints.png",
+    "05_cross_section.png",
+    "06_export_reimport_compare.png",
+    "reimport_metrics.json",
+    "metrics.json",
+    "roasted-bean-masu.glb",
+    "roasted-bean-masu.fbx",
+    "roasted-bean-masu_lod1.fbx",
+    "roasted-bean-masu_collider.fbx",
+    "textures/albedo.png",
+    "textures/normal.png",
+    "textures/ao.png",
+    "textures/roughness.png",
+    "textures/metallic.png",
+    "textures/metallic_smoothness.png",
+    "previews/hero.webp",
+    "previews/closeup.webp",
+    "previews/front.webp",
+    "previews/back.webp",
+    "previews/side.webp",
+    "previews/top.webp"
+  ],
+  "artifact_sha256": {
+    "roasted-bean-masu.fbx": "000dd3a6dbbf523febb5c9828702ca21c3f95b4420b0e21a063c10edd089e602",
+    "roasted-bean-masu.glb": "e7c6c964250ddd773b472f0a45752e81fc096aa1aba92baaa3703197dc7f74a3",
+    "roasted-bean-masu_collider.fbx": "f8d7f383985dd7c2a01ad8423de2363a219cff3d2158f938de8bc8d59ff118df",
+    "roasted-bean-masu_lod1.fbx": "32d3deee283925aa688a9f7b8703eb9dc9135c5a9112e7d7743f92f25472d154"
+  }
+}

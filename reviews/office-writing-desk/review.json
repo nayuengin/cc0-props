@@ -1,0 +1,500 @@
+{
+  "prop_id": "office-writing-desk",
+  "round": 1,
+  "reviewed_at": "2026-12-26T03:08:50.445992+00:00",
+  "verdict": "PASS",
+  "severity_counts": {
+    "S0": 0,
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+  },
+  "findings": [],
+  "blind_identification": "A pale wooden writing desk with four tapered legs, side stretchers, a shallow drawer on the left and a dark hanging pull.",
+  "summary": "The chamfered slab, splayed legs, rear bracing and offset pull drawer are identifiable at both scales. I inspected the six raw sheets, six WebPs, the texture set and the exported surfaces directly. The apparent diagonal fill in the section image is absent from the physical rear openings in perpendicular cuts and uncut views. GLB and FBX have 6,868 triangles, LOD1 has 3,652, with two closed shells in each. Both FBX quad diagonals retain positive normal agreement, and neither UV set has zero-area triangles or positive-area overlaps. Reimport evidence preserves the assembly.",
+  "structural_review": {
+    "fastening": "Leg shoulders and the drawer housing blend into the underside. All eight rail ends meet full-width leg faces. Small domed caps sit in recessed seats on the outward faces. No through-shafts are modeled. Both leather returns join the drawer panel, with the front stud seated in the strap itself. The box slides on its housing floor.",
+    "load_path": "The 46 mm top spans four splayed uprights. The two side rails and two rear members link the legs against racking. The drawer bears on the housing at 577.3 mm, and the housing has a broad upper flange integrated with the slab.",
+    "stability": "All four pads reach the same zero plane in the 1,260 by 665 by 720 mm assembly. A uniform-volume mass estimate projects about 320 mm inside the support boundary at both detail levels. The nine convex collision pieces retain all four feet and the open front.",
+    "material_grain_direction": "Long grain runs across the top and drawer front, along the rails and down the legs. The pale oval figure is regular and subdued in the lit views. Dark stitched pull, dark foot pads and metallic heads remain distinct. The six 2048 px maps and embedded channel packing agree."
+  },
+  "parts_checked": [
+    {
+      "id": "P001",
+      "name": "Rounded desktop",
+      "status": "PASS"
+    },
+    {
+      "id": "P002",
+      "name": "Left side stretcher",
+      "status": "PASS"
+    },
+    {
+      "id": "P003",
+      "name": "Right side stretcher",
+      "status": "PASS"
+    },
+    {
+      "id": "P004",
+      "name": "Rear stretcher",
+      "status": "PASS"
+    },
+    {
+      "id": "P005",
+      "name": "Raised rear apron",
+      "status": "PASS"
+    },
+    {
+      "id": "P006",
+      "name": "Drawer housing with flange",
+      "status": "PASS"
+    },
+    {
+      "id": "P007",
+      "name": "Drawer box and base",
+      "status": "PASS"
+    },
+    {
+      "id": "P008",
+      "name": "Drawer front",
+      "status": "PASS"
+    },
+    {
+      "id": "P009",
+      "name": "Folded stitched pull",
+      "status": "PASS"
+    },
+    {
+      "id": "P010",
+      "name": "Pull stud",
+      "status": "PASS"
+    },
+    {
+      "id": "P011",
+      "name": "Nine-piece collision assembly",
+      "status": "PASS"
+    },
+    {
+      "id": "P012",
+      "name": "Left front leg",
+      "status": "PASS"
+    },
+    {
+      "id": "P013",
+      "name": "Left front leg pad",
+      "status": "PASS"
+    },
+    {
+      "id": "P014",
+      "name": "Left front leg side-rail cap",
+      "status": "PASS"
+    },
+    {
+      "id": "P015",
+      "name": "Left rear leg",
+      "status": "PASS"
+    },
+    {
+      "id": "P016",
+      "name": "Left rear leg pad",
+      "status": "PASS"
+    },
+    {
+      "id": "P017",
+      "name": "Left rear leg side-rail cap",
+      "status": "PASS"
+    },
+    {
+      "id": "P018",
+      "name": "Left rear stretcher cap",
+      "status": "PASS"
+    },
+    {
+      "id": "P019",
+      "name": "Left raised rear apron cap",
+      "status": "PASS"
+    },
+    {
+      "id": "P020",
+      "name": "Right front leg",
+      "status": "PASS"
+    },
+    {
+      "id": "P021",
+      "name": "Right front leg pad",
+      "status": "PASS"
+    },
+    {
+      "id": "P022",
+      "name": "Right front leg side-rail cap",
+      "status": "PASS"
+    },
+    {
+      "id": "P023",
+      "name": "Right rear leg",
+      "status": "PASS"
+    },
+    {
+      "id": "P024",
+      "name": "Right rear leg pad",
+      "status": "PASS"
+    },
+    {
+      "id": "P025",
+      "name": "Right rear leg side-rail cap",
+      "status": "PASS"
+    },
+    {
+      "id": "P026",
+      "name": "Right rear stretcher cap",
+      "status": "PASS"
+    },
+    {
+      "id": "P027",
+      "name": "Right raised rear apron cap",
+      "status": "PASS"
+    }
+  ],
+  "joints_checked": [
+    {
+      "id": "J001",
+      "pair": "Left front leg / top",
+      "intent": "seat",
+      "status": "PASS",
+      "note": "A broadened shoulder blends into the underside at 674 mm, inside the slab perimeter."
+    },
+    {
+      "id": "J002",
+      "pair": "Left front leg / pad",
+      "intent": "attach",
+      "status": "PASS",
+      "note": "The tapered leg ends in a smaller inset pad without an open seam."
+    },
+    {
+      "id": "J003",
+      "pair": "Left front leg pad / ground",
+      "intent": "support",
+      "status": "PASS",
+      "note": "Flat base at zero, centered 604 mm laterally and 309 mm fore or aft of the origin."
+    },
+    {
+      "id": "J004",
+      "pair": "Left side stretcher / Left front leg",
+      "intent": "brace",
+      "status": "PASS",
+      "note": "The 38 by 34 mm section runs into the leg between heights 498 and 532 mm."
+    },
+    {
+      "id": "J005",
+      "pair": "Left front leg side-rail cap / leg",
+      "intent": "seat",
+      "status": "PASS",
+      "note": "The front or rear facing cap meets a recessed rim at the rail center height of 515 mm."
+    },
+    {
+      "id": "J006",
+      "pair": "Left rear leg / top",
+      "intent": "seat",
+      "status": "PASS",
+      "note": "A broadened shoulder blends into the underside at 674 mm, inside the slab perimeter."
+    },
+    {
+      "id": "J007",
+      "pair": "Left rear leg / pad",
+      "intent": "attach",
+      "status": "PASS",
+      "note": "The tapered leg ends in a smaller inset pad without an open seam."
+    },
+    {
+      "id": "J008",
+      "pair": "Left rear leg pad / ground",
+      "intent": "support",
+      "status": "PASS",
+      "note": "Flat base at zero, centered 604 mm laterally and 309 mm fore or aft of the origin."
+    },
+    {
+      "id": "J009",
+      "pair": "Left side stretcher / Left rear leg",
+      "intent": "brace",
+      "status": "PASS",
+      "note": "The 38 by 34 mm section runs into the leg between heights 498 and 532 mm."
+    },
+    {
+      "id": "J010",
+      "pair": "Left rear leg side-rail cap / leg",
+      "intent": "seat",
+      "status": "PASS",
+      "note": "The front or rear facing cap meets a recessed rim at the rail center height of 515 mm."
+    },
+    {
+      "id": "J011",
+      "pair": "Rear stretcher / Left rear leg",
+      "intent": "brace",
+      "status": "PASS",
+      "note": "36 by 34 mm member joins the inside face. A longitudinal section and the uncut rear view agree."
+    },
+    {
+      "id": "J012",
+      "pair": "Left rear stretcher cap / Left rear leg",
+      "intent": "seat",
+      "status": "PASS",
+      "note": "The outer cap is captured by a recess centered at 515 mm. Its dome has no exposed back."
+    },
+    {
+      "id": "J013",
+      "pair": "Raised rear apron / Left rear leg",
+      "intent": "brace",
+      "status": "PASS",
+      "note": "34 by 64 mm member joins the inside face. A longitudinal section and the uncut rear view agree."
+    },
+    {
+      "id": "J014",
+      "pair": "Left raised rear apron cap / Left rear leg",
+      "intent": "seat",
+      "status": "PASS",
+      "note": "The outer cap is captured by a recess centered at 625 mm. Its dome has no exposed back."
+    },
+    {
+      "id": "J015",
+      "pair": "Right front leg / top",
+      "intent": "seat",
+      "status": "PASS",
+      "note": "A broadened shoulder blends into the underside at 674 mm, inside the slab perimeter."
+    },
+    {
+      "id": "J016",
+      "pair": "Right front leg / pad",
+      "intent": "attach",
+      "status": "PASS",
+      "note": "The tapered leg ends in a smaller inset pad without an open seam."
+    },
+    {
+      "id": "J017",
+      "pair": "Right front leg pad / ground",
+      "intent": "support",
+      "status": "PASS",
+      "note": "Flat base at zero, centered 604 mm laterally and 309 mm fore or aft of the origin."
+    },
+    {
+      "id": "J018",
+      "pair": "Right side stretcher / Right front leg",
+      "intent": "brace",
+      "status": "PASS",
+      "note": "The 38 by 34 mm section runs into the leg between heights 498 and 532 mm."
+    },
+    {
+      "id": "J019",
+      "pair": "Right front leg side-rail cap / leg",
+      "intent": "seat",
+      "status": "PASS",
+      "note": "The front or rear facing cap meets a recessed rim at the rail center height of 515 mm."
+    },
+    {
+      "id": "J020",
+      "pair": "Right rear leg / top",
+      "intent": "seat",
+      "status": "PASS",
+      "note": "A broadened shoulder blends into the underside at 674 mm, inside the slab perimeter."
+    },
+    {
+      "id": "J021",
+      "pair": "Right rear leg / pad",
+      "intent": "attach",
+      "status": "PASS",
+      "note": "The tapered leg ends in a smaller inset pad without an open seam."
+    },
+    {
+      "id": "J022",
+      "pair": "Right rear leg pad / ground",
+      "intent": "support",
+      "status": "PASS",
+      "note": "Flat base at zero, centered 604 mm laterally and 309 mm fore or aft of the origin."
+    },
+    {
+      "id": "J023",
+      "pair": "Right side stretcher / Right rear leg",
+      "intent": "brace",
+      "status": "PASS",
+      "note": "The 38 by 34 mm section runs into the leg between heights 498 and 532 mm."
+    },
+    {
+      "id": "J024",
+      "pair": "Right rear leg side-rail cap / leg",
+      "intent": "seat",
+      "status": "PASS",
+      "note": "The front or rear facing cap meets a recessed rim at the rail center height of 515 mm."
+    },
+    {
+      "id": "J025",
+      "pair": "Rear stretcher / Right rear leg",
+      "intent": "brace",
+      "status": "PASS",
+      "note": "36 by 34 mm member joins the inside face. A longitudinal section and the uncut rear view agree."
+    },
+    {
+      "id": "J026",
+      "pair": "Right rear stretcher cap / Right rear leg",
+      "intent": "seat",
+      "status": "PASS",
+      "note": "The outer cap is captured by a recess centered at 515 mm. Its dome has no exposed back."
+    },
+    {
+      "id": "J027",
+      "pair": "Raised rear apron / Right rear leg",
+      "intent": "brace",
+      "status": "PASS",
+      "note": "34 by 64 mm member joins the inside face. A longitudinal section and the uncut rear view agree."
+    },
+    {
+      "id": "J028",
+      "pair": "Right raised rear apron cap / Right rear leg",
+      "intent": "seat",
+      "status": "PASS",
+      "note": "The outer cap is captured by a recess centered at 625 mm. Its dome has no exposed back."
+    },
+    {
+      "id": "J029",
+      "pair": "Raised rear apron / desktop",
+      "intent": "clearance",
+      "status": "PASS",
+      "note": "17 mm clear above the apron. The two legs carry it at the ends."
+    },
+    {
+      "id": "J030",
+      "pair": "Raised rear apron / rear stretcher",
+      "intent": "clearance",
+      "status": "PASS",
+      "note": "The central opening is 61 mm high without a diagonal face across it."
+    },
+    {
+      "id": "J031",
+      "pair": "Drawer housing / slab",
+      "intent": "attach",
+      "status": "PASS",
+      "note": "The flange meets the underside at 674 mm across the width of the housing."
+    },
+    {
+      "id": "J032",
+      "pair": "Housing floor / drawer bottom",
+      "intent": "support",
+      "status": "PASS",
+      "note": "Box floor thickness is 10.7 mm. The flat patch at 577.3 mm sits inside the housing floor. All touching triangle pairs resolve to the bearing plane."
+    },
+    {
+      "id": "J033",
+      "pair": "Left drawer wall / housing",
+      "intent": "clearance",
+      "status": "PASS",
+      "note": "The 12 mm side wall clears the straight side of the housing by 7 mm and the roof by 6.4 mm."
+    },
+    {
+      "id": "J034",
+      "pair": "Left drawer wall / floor and end walls",
+      "intent": "join",
+      "status": "PASS",
+      "note": "Continuous radiused inside corners join the base and both end walls."
+    },
+    {
+      "id": "J035",
+      "pair": "Right drawer wall / housing",
+      "intent": "clearance",
+      "status": "PASS",
+      "note": "The 12 mm side wall clears the straight side of the housing by 7 mm and the roof by 6.4 mm."
+    },
+    {
+      "id": "J036",
+      "pair": "Right drawer wall / floor and end walls",
+      "intent": "join",
+      "status": "PASS",
+      "note": "Continuous radiused inside corners join the base and both end walls."
+    },
+    {
+      "id": "J037",
+      "pair": "Drawer back / housing",
+      "intent": "clearance",
+      "status": "PASS",
+      "note": "The back stops at 125 mm, with 7 mm to the inside rear wall."
+    },
+    {
+      "id": "J038",
+      "pair": "Drawer front / box",
+      "intent": "join",
+      "status": "PASS",
+      "note": "The 21 mm panel joins the box at depth coordinate -284 mm and projects 3 mm past the housing."
+    },
+    {
+      "id": "J039",
+      "pair": "Drawer front / opening",
+      "intent": "clearance",
+      "status": "PASS",
+      "note": "The face leaves 2.8 mm vertically and 3 mm at each side. Tested forward offsets of 5, 40, 150 and 300 mm on the two detail levels. Contact remains on the floor, including the chamfer edges."
+    },
+    {
+      "id": "J040",
+      "pair": "Pull return at 621.75 to 626.25 mm / drawer front",
+      "intent": "anchor",
+      "status": "PASS",
+      "note": "A continuous 4.5 mm strap section connects to the front at depth coordinate -305 mm."
+    },
+    {
+      "id": "J041",
+      "pair": "Pull return at 647.25 to 651.75 mm / drawer front",
+      "intent": "anchor",
+      "status": "PASS",
+      "note": "A continuous 4.5 mm strap section connects to the front at depth coordinate -305 mm."
+    },
+    {
+      "id": "J042",
+      "pair": "Pull fold / lower edge",
+      "intent": "clearance",
+      "status": "PASS",
+      "note": "The bend descends to 568.25 mm in front of the case, with a visible open loop and no cut through the panel."
+    },
+    {
+      "id": "J043",
+      "pair": "Pull stud / strap",
+      "intent": "seat",
+      "status": "PASS",
+      "note": "The domed stud meets the front leather at -329.75 mm. Its visible face is clear of the inner return."
+    },
+    {
+      "id": "J044",
+      "pair": "Collision assembly / surface",
+      "intent": "approximate envelope",
+      "status": "PASS",
+      "note": "Nine closed convex pieces with 108 triangles cover the top, drawer, legs and rails. The rear proxy bridges the narrow rail slots and the drawer proxy omits the outer 2.4 mm of the stud. Footprint overlap is about 97.7 percent."
+    }
+  ],
+  "evidence_inspected": [
+    "01_hero_blind.png",
+    "02_multiview_sheet.png",
+    "03_clay_wire_sheet.png",
+    "04_closeup_joints.png",
+    "05_cross_section.png",
+    "06_export_reimport_compare.png",
+    "reimport_metrics.json",
+    "metrics.json",
+    "office-writing-desk.glb",
+    "office-writing-desk.fbx",
+    "office-writing-desk_lod1.fbx",
+    "office-writing-desk_collider.fbx",
+    "textures/albedo.png",
+    "textures/normal.png",
+    "textures/ao.png",
+    "textures/roughness.png",
+    "textures/metallic.png",
+    "textures/metallic_smoothness.png",
+    "previews/hero.webp",
+    "previews/closeup.webp",
+    "previews/front.webp",
+    "previews/back.webp",
+    "previews/side.webp",
+    "previews/top.webp"
+  ],
+  "artifact_sha256": {
+    "office-writing-desk.fbx": "bbf348cfea7f3fffdce3a97bee7e0df6a9be7bc767fd735a552d5698dc63b67a",
+    "office-writing-desk.glb": "b7462b51def83042ee78901f00c469a59cb3a181679d51746e381de8d4ea5153",
+    "office-writing-desk_collider.fbx": "9ca26ab0cb5844554a95e453506d0d5916fb09f4a7269342c0cb879ac4d653cb",
+    "office-writing-desk_lod1.fbx": "faec3a42f9fc47f89da6a1ae484b8548207ee21f3ea2836a944e2bf99965b758"
+  }
+}

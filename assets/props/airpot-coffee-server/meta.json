@@ -1,0 +1,57 @@
+{
+  "id": "airpot-coffee-server",
+  "name_ja": "卓上コーヒーポット",
+  "name_en": "Pump Coffee Airpot",
+  "category": "office",
+  "budget_tier": "small",
+  "tags": [
+    "コーヒー",
+    "保温ポット",
+    "エアーポット",
+    "給湯室",
+    "オフィス",
+    "喫茶店",
+    "会議室",
+    "coffee dispenser",
+    "vacuum flask",
+    "pump",
+    "steel",
+    "buffet",
+    "cafe",
+    "office"
+  ],
+  "description_ja": "会議室や給湯室に置く、高さ33.5cmの卓上ポットです。ステンレスの胴には横方向の細い研磨跡を入れ、上部に押し板と下向きの注ぎ口を付けました。",
+  "description_en": "A 33.5 cm pump flask for a meeting room or coffee station. The brushed steel body sits between a rubber foot and a molded lid with a push plate. Static model.",
+  "license": "CC0-1.0",
+  "triangles": 1984,
+  "lod1_triangles": 1256,
+  "collider_triangles": 104,
+  "dimensions_m": [
+    0.146,
+    0.19637,
+    0.335
+  ],
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "has_glass": false,
+  "has_emission": false,
+  "formats": [
+    "fbx",
+    "glb",
+    "collider",
+    "lod1",
+    "unitypackage"
+  ],
+  "pbr_maps": [
+    "albedo",
+    "ao",
+    "metallic",
+    "metallic_smoothness",
+    "normal",
+    "roughness"
+  ],
+  "script_path": "scripts/props/office/airpot-coffee-server.py",
+  "hard_gate_pass": true,
+  "unity_verified": true,
+  "unity_version": "2022.3.22f1"
+}

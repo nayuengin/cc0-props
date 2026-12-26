@@ -1,0 +1,59 @@
+{
+  "id": "acoustic-desk-divider",
+  "name_ja": "吸音フェルトの卓上仕切り",
+  "name_en": "Acoustic Felt Desk Divider",
+  "category": "office",
+  "budget_tier": "furniture",
+  "tags": [
+    "オフィス",
+    "デスク",
+    "パーティション",
+    "仕切り",
+    "吸音",
+    "目隠し",
+    "フェルト",
+    "青",
+    "office",
+    "desk",
+    "privacy",
+    "partition",
+    "screen",
+    "acoustic",
+    "blue",
+    "felt"
+  ],
+  "description_ja": "青い吸音フェルトをグレーの台座2個で支える卓上パーティションです。幅120cm、奥行22cm、高さ39cm。厚さ2.4cmのパネルは四隅を丸く仕上げています。",
+  "description_en": "A blue felt privacy screen on two grey steel feet. The 24 mm panel has softly rounded corners. Measures 120 × 22 × 39 cm overall.",
+  "license": "CC0-1.0",
+  "triangles": 4016,
+  "lod1_triangles": 1856,
+  "collider_triangles": 132,
+  "dimensions_m": [
+    1.2,
+    0.22,
+    0.39
+  ],
+  "texture_resolution": 2048,
+  "has_lod1": true,
+  "has_glass": false,
+  "has_emission": false,
+  "formats": [
+    "fbx",
+    "glb",
+    "collider",
+    "lod1",
+    "unitypackage"
+  ],
+  "pbr_maps": [
+    "albedo",
+    "ao",
+    "metallic",
+    "metallic_smoothness",
+    "normal",
+    "roughness"
+  ],
+  "script_path": "scripts/props/office/acoustic-desk-divider.py",
+  "hard_gate_pass": true,
+  "unity_verified": true,
+  "unity_version": "2022.3.22f1"
+}

@@ -1,0 +1,137 @@
+{
+  "prop_id": "desktop-tape-dispenser",
+  "round": 3,
+  "reviewed_at": "2026-12-26T13:13:34+09:00",
+  "blind_identification": "A dark green desktop tape dispenser with a cream roll on a wooden hub, the free strip laid across a raised metal cutting edge.",
+  "evidence_inspected": [
+    "01_hero_blind.png",
+    "02_multiview_sheet.png",
+    "03_clay_wire_sheet.png",
+    "04_closeup_joints.png",
+    "05_cross_section.png",
+    "06_export_reimport_compare.png"
+  ],
+  "parts_checked": [
+    {
+      "id": "0a",
+      "name": "Green lower tray, curved left and right cheeks, end walls and cutter post",
+      "status": "PASS"
+    },
+    {
+      "id": "0b",
+      "name": "Two dark foot pads",
+      "status": "PASS"
+    },
+    {
+      "id": "0c",
+      "name": "Wooden hub and exposed ends",
+      "status": "PASS"
+    },
+    {
+      "id": "0d",
+      "name": "Wound roll and edge bevels",
+      "status": "PASS"
+    },
+    {
+      "id": "0e",
+      "name": "Free span and flat adhesive end",
+      "status": "PASS"
+    },
+    {
+      "id": "0f",
+      "name": "Metal plinth, sloped land and teeth",
+      "status": "PASS"
+    },
+    {
+      "id": "C0-C16",
+      "name": "Compound collision FBX",
+      "status": "PASS"
+    }
+  ],
+  "joints_checked": [
+    {
+      "id": "J01",
+      "pair": "Tray to cheeks and posts",
+      "intent": "Continuous support",
+      "status": "PASS",
+      "note": "The lower tray starts at Z2.3 and reaches Z18 at the full-detail central well. The rising walls and posts share edges with the floor. Inside and outside of the cheeks at the bearing region reach |Y|26 and 36."
+    },
+    {
+      "id": "J02",
+      "pair": "Hub to both cheeks",
+      "intent": "Seat in opposed recesses",
+      "status": "PASS",
+      "note": "Shared lower arcs at Y +/-26 and returns to +/-31. Each positive side seat has 19 common vertices at full detail and 11 reduced. A transverse section at X26.1 Z52.3 runs continuously to +/-36. At Z64.1 it terminates at the two exposed wooden ends at +/-31."
+    },
+    {
+      "id": "J03",
+      "pair": "Roll to hub",
+      "intent": "Concentric bearing",
+      "status": "PASS",
+      "note": "The radius 18.5 hub meets the winding about X26 Z64 at Y +/-22.6. The circumferential seam on the positive side has 36 shared points at full detail and 19 reduced. No separate disc or hidden void through the axis."
+    },
+    {
+      "id": "J04",
+      "pair": "Roll to well",
+      "intent": "Clear both walls, back and floor",
+      "status": "PASS",
+      "note": "Rim half-width 22.86 leaves 3.14 per side. At Z63.9 the back gap is 2.59 at both levels. At X25.8 Y0.1 the floor to roll gap is 6.018 full and 5.284 reduced."
+    },
+    {
+      "id": "J05",
+      "pair": "Roll to suspended tape",
+      "intent": "Unbroken departure",
+      "status": "PASS",
+      "note": "The lower face peels off at X6 Z98.641, the upper at X12.319 Z101.588 full or X19.054 Z103.392 reduced. Both run to a 44-wide section of thickness 1 at X-66. The narrowing air wedge is open to the sides."
+    },
+    {
+      "id": "J06",
+      "pair": "Tape end to blade land",
+      "intent": "Adhesive face in contact",
+      "status": "PASS",
+      "note": "Both levels carry a flat end over X-73.5 to -66 and Y +/-22 with the shared side seam at Z78 and upper face at 79. This implies 330 square mm of contact in the united shell. Sections at X-69 and -66.2 are solid up to 79. At -65.9 the metal drops to 77.867 while tape rises to 78.029. The cut edge stops 1.5 behind the tooth line."
+    },
+    {
+      "id": "J07",
+      "pair": "Cutter to post and teeth",
+      "intent": "Supported cutting edge",
+      "status": "PASS",
+      "note": "Metal base spans X-76 to -63 and Y +/-22 at Z74. The zigzag at X-75 reaches Z79.55 to 80.6 with 37 profile points, reduced to 17. Isolating the cutter confirms no buried tips or duplicate faces."
+    },
+    {
+      "id": "J08",
+      "pair": "Feet to tray and ground",
+      "intent": "Flat separated supports",
+      "status": "PASS",
+      "note": "Both 14.8 x 37.2 pad shoulders meet Z2.3 and taper to coplanar soles. Their hull areas are 4736.25 and 4732.24 square mm. The two collision soles likewise meet Z0 across full rectangles."
+    }
+  ],
+  "findings": [],
+  "summary": "The open waist, raised reel, taut span and exposed row of teeth identify the dispenser even in a small greyscale view. At both resolutions the strip rests over a measurable area of the metal land, the hub seats on both cheeks and both feet bear on the same plane.",
+  "structural_review": {
+    "fastening": "One continuous static shell. Both half-round wooden ends follow the recesses in the cheeks. The blade plinth shares its perimeter with the front post, and the strip lies flat on the land behind the teeth.",
+    "load_path": "The roll bears on the hub through both side rings. The cheeks and front cutting post feed into the solid lower tray above the two inset pads.",
+    "stability": "Full and reduced uniform-volume centroid estimates (7.513,0,41.709) and (7.524,0,41.377) project 17.8 inside the contact hull. Ground polygons cover 928.50 and 920.48 square mm across two pads at Z0. The simplified collision footprint has an 18 mm margin from the full projection.",
+    "material_grain_direction": "Fibre lines traverse both wooden ends and continue around the exposed drum. The wound tape shows concentric layers on the sides and fine lengthwise variation on the strip. The serrated alloy, dark pads and green case are distinct at normal size and on the enlarged exports."
+  },
+  "measurements": {
+    "sha256": {
+      "desktop-tape-dispenser.glb": "c53ac262d2ad89aec48f1e2cfc4a73ed9ea1e8c2a98f1e5883d71df5003255e1",
+      "desktop-tape-dispenser.fbx": "25f92dc645421a22b41efb9cd89bd3c1a3a7655afbbf13734796b0d6dab1e138",
+      "desktop-tape-dispenser_lod1.fbx": "2c9ff1d93d0c1049cc44d24c172c3c78dd9e050481fb499fe16e5780d0aa4220",
+      "desktop-tape-dispenser_collider.fbx": "a2c75c74ef4e6cd2249eef89117525a2b341023ddbce35649c84dce4c3da4a0a"
+    },
+    "method": "Six raw views and supplemental magnified projections, sections and bilinear map samples from the exports. Dimensions in mm, Y-up source metres converted by (X,-Z,Y) x 1000. Component indices are zero-based in FBX connectivity order. Triangle indices use polygon order and fan diagonals unless specified. Static mesh and texture assessment only.",
+    "geometry": "160 x 72 x 104. GLB and main FBX have 1962 triangles and identical positions and diagonals. Maximum corner normal delta 0.000058 and UV delta 0.000000030. Tangent length 0.999937 to 1.000055, max absolute normal dot 0.000118. FBX LOD1 has 1106 triangles. Each has one positive-volume closed shell with paired opposed edges, no strict triangle crossings or coincident surface area. Minimum triangle areas 0.179 and 0.462 square mm. Minimum corner normal vs face dot 0.730 and 0.732.",
+    "uv": "Both UV sets checked on each export. Extrema 0.011719 and 0.988281. Coverage per set 50.406 percent at full detail and 50.002 percent on LOD1, maximum stretch ratios 3.27 and 4.19. Zero positive-area overlaps, flips or collapses.",
+    "maps": "Embedded albedo, normal and packed AO/roughness/metallic agree pixel for pixel with the supplied channels. Smoothness alpha equals inverse roughness, red equals metallic. Both display FBXs reference relative maps. Metal values out of 255 at face centres are 227 on the blade, 7 on tape, 15 on the body and 0 on feet and wood. Along the 1.7-texel-high tape edge over the metal, bilinear sampling gives 80 at two lower triangle centres and 7 on top. The transition stays within the shared crease in both enlarged views. No stray patch on the strip or blade. Ten reduced-size projections with lighting changes and desaturation retain the cutout and winding.",
+    "collider": "17 closed convex boxes, each 8 vertices and 12 triangles. Base from Z2.3 to 18, cutter post and head to Z80.6, rear, paired stepped cheeks, two roll blocks to Z104 and three span boxes. Shapes 9 and 13 at X +/-60 each cover 14 x 36 at Z0, extend to Z2.3 and enclose a combined support hull of 4824 square mm. No lower protrusion or rocking point."
+  },
+  "verdict": "PASS",
+  "severity_counts": {
+    "S0": 0,
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+  }
+}

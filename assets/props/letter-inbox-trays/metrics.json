@@ -1,0 +1,215 @@
+{
+  "prop_id": "letter-inbox-trays",
+  "budget_tier": "small",
+  "budget_range_tris": [
+    150,
+    2000
+  ],
+  "triangles": 1952,
+  "polygons": 1100,
+  "vertices": 972,
+  "invalid_vertices": 0,
+  "degenerate_faces": 0,
+  "zero_length_edges": 0,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "loose_vertices": 0,
+  "missing_material_faces": 0,
+  "uv_layers_min": 2,
+  "bbox_min_m": [
+    -0.18,
+    -0.134,
+    0.0
+  ],
+  "bbox_max_m": [
+    0.18,
+    0.134,
+    0.139
+  ],
+  "dimensions_m": [
+    0.36,
+    0.268,
+    0.139
+  ],
+  "center_of_mass_m": [
+    -0.0,
+    0.00999,
+    0.05515
+  ],
+  "stability_margin_m": 0.12307,
+  "wall_mounted": false,
+  "grounded_ok": true,
+  "centered_ok": true,
+  "stable_ok": true,
+  "within_budget": true,
+  "hard_gate_pass": true,
+  "hard_gate_errors": [],
+  "parts": [
+    {
+      "name": "Letter trays",
+      "triangles": 1952,
+      "vertices": 972,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_letter-inbox-trays"
+      ],
+      "bbox_min_m": [
+        -0.18,
+        -0.134,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.18,
+        0.134,
+        0.139
+      ]
+    }
+  ],
+  "built_at_utc": "2026-12-26T03:10:53.092798+00:00",
+  "blender_version": "4.5.13 LTS",
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "lod1_triangles": 1600,
+  "collider_triangles": 216,
+  "collider_mode": "boxes",
+  "has_glass": false,
+  "has_emission": false,
+  "files": {
+    "fbx": {
+      "name": "letter-inbox-trays.fbx",
+      "bytes": 159068,
+      "sha256": "d57709cfba1d8fee3129cb70e0f2c978ecc01c4c0962385a6c28e08774616c11"
+    },
+    "glb": {
+      "name": "letter-inbox-trays.glb",
+      "bytes": 3210564,
+      "sha256": "0d2806288e83b6d24babbba81d583386bb989fa05f327ffc2b324c3ace8babb5"
+    },
+    "collider": {
+      "name": "letter-inbox-trays_collider.fbx",
+      "bytes": 43580,
+      "sha256": "b1affd7c6cfdedd39a0a9bda89330890e85d2ed08d03e7dccc9f675b29abf237"
+    },
+    "lod1": {
+      "name": "letter-inbox-trays_lod1.fbx",
+      "bytes": 136364,
+      "sha256": "1bd4aea22c0c7941123412dcb9c2acc3e665a771f48f93b1e5717f82f64ad35b"
+    }
+  },
+  "textures": {
+    "albedo": {
+      "name": "albedo.png",
+      "bytes": 751650
+    },
+    "roughness": {
+      "name": "roughness.png",
+      "bytes": 566128
+    },
+    "metallic": {
+      "name": "metallic.png",
+      "bytes": 1527
+    },
+    "normal": {
+      "name": "normal.png",
+      "bytes": 917858
+    },
+    "ao": {
+      "name": "ao.png",
+      "bytes": 378996
+    },
+    "metallic_smoothness": {
+      "name": "metallic_smoothness.png",
+      "bytes": 787470
+    }
+  },
+  "reimport": {
+    "fbx": {
+      "ok": true,
+      "file": "letter-inbox-trays.fbx",
+      "file_bytes": 159068,
+      "mesh_objects": 1,
+      "vertices": 972,
+      "triangles": 1952,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_letter-inbox-trays"
+      ],
+      "bbox_min_m": [
+        -0.18,
+        -0.134,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.18,
+        0.134,
+        0.139
+      ],
+      "dimensions_m": [
+        0.36,
+        0.268,
+        0.139
+      ]
+    },
+    "lod1": {
+      "ok": true,
+      "file": "letter-inbox-trays_lod1.fbx",
+      "file_bytes": 136364,
+      "mesh_objects": 1,
+      "vertices": 796,
+      "triangles": 1600,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_letter-inbox-trays"
+      ],
+      "bbox_min_m": [
+        -0.18,
+        -0.134,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.18,
+        0.134,
+        0.139
+      ],
+      "dimensions_m": [
+        0.36,
+        0.268,
+        0.139
+      ]
+    },
+    "glb": {
+      "ok": true,
+      "file": "letter-inbox-trays.glb",
+      "file_bytes": 3210564,
+      "mesh_objects": 1,
+      "vertices": 1820,
+      "triangles": 1952,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_letter-inbox-trays"
+      ],
+      "bbox_min_m": [
+        -0.18,
+        -0.134,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.18,
+        0.134,
+        0.139
+      ],
+      "dimensions_m": [
+        0.36,
+        0.268,
+        0.139
+      ]
+    }
+  }
+}

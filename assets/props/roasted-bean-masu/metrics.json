@@ -1,0 +1,215 @@
+{
+  "prop_id": "roasted-bean-masu",
+  "budget_tier": "small",
+  "budget_range_tris": [
+    150,
+    2000
+  ],
+  "triangles": 2000,
+  "polygons": 1816,
+  "vertices": 1124,
+  "invalid_vertices": 0,
+  "degenerate_faces": 0,
+  "zero_length_edges": 0,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "loose_vertices": 0,
+  "missing_material_faces": 0,
+  "uv_layers_min": 2,
+  "bbox_min_m": [
+    -0.0425,
+    -0.0425,
+    0.0
+  ],
+  "bbox_max_m": [
+    0.0425,
+    0.0425,
+    0.07
+  ],
+  "dimensions_m": [
+    0.085,
+    0.085,
+    0.07
+  ],
+  "center_of_mass_m": [
+    4e-05,
+    1e-05,
+    0.03051
+  ],
+  "stability_margin_m": 0.04232,
+  "wall_mounted": false,
+  "grounded_ok": true,
+  "centered_ok": true,
+  "stable_ok": true,
+  "within_budget": true,
+  "hard_gate_pass": true,
+  "hard_gate_errors": [],
+  "parts": [
+    {
+      "name": "Masu",
+      "triangles": 2000,
+      "vertices": 1124,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_roasted-bean-masu"
+      ],
+      "bbox_min_m": [
+        -0.0425,
+        -0.0425,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.0425,
+        0.0425,
+        0.07
+      ]
+    }
+  ],
+  "built_at_utc": "2026-12-26T02:38:01.427886+00:00",
+  "blender_version": "4.5.13 LTS",
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "lod1_triangles": 1578,
+  "collider_triangles": 52,
+  "collider_mode": "grounded_convex",
+  "has_glass": false,
+  "has_emission": false,
+  "files": {
+    "fbx": {
+      "name": "roasted-bean-masu.fbx",
+      "bytes": 219820,
+      "sha256": "000dd3a6dbbf523febb5c9828702ca21c3f95b4420b0e21a063c10edd089e602"
+    },
+    "glb": {
+      "name": "roasted-bean-masu.glb",
+      "bytes": 2991060,
+      "sha256": "e7c6c964250ddd773b472f0a45752e81fc096aa1aba92baaa3703197dc7f74a3"
+    },
+    "collider": {
+      "name": "roasted-bean-masu_collider.fbx",
+      "bytes": 12876,
+      "sha256": "f8d7f383985dd7c2a01ad8423de2363a219cff3d2158f938de8bc8d59ff118df"
+    },
+    "lod1": {
+      "name": "roasted-bean-masu_lod1.fbx",
+      "bytes": 183532,
+      "sha256": "32d3deee283925aa688a9f7b8703eb9dc9135c5a9112e7d7743f92f25472d154"
+    }
+  },
+  "textures": {
+    "albedo": {
+      "name": "albedo.png",
+      "bytes": 1067052
+    },
+    "roughness": {
+      "name": "roughness.png",
+      "bytes": 448560
+    },
+    "metallic": {
+      "name": "metallic.png",
+      "bytes": 1097
+    },
+    "normal": {
+      "name": "normal.png",
+      "bytes": 774773
+    },
+    "ao": {
+      "name": "ao.png",
+      "bytes": 182614
+    },
+    "metallic_smoothness": {
+      "name": "metallic_smoothness.png",
+      "bytes": 626838
+    }
+  },
+  "reimport": {
+    "fbx": {
+      "ok": true,
+      "file": "roasted-bean-masu.fbx",
+      "file_bytes": 219820,
+      "mesh_objects": 1,
+      "vertices": 1124,
+      "triangles": 2000,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_roasted-bean-masu"
+      ],
+      "bbox_min_m": [
+        -0.0425,
+        -0.0425,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.0425,
+        0.0425,
+        0.07
+      ],
+      "dimensions_m": [
+        0.085,
+        0.085,
+        0.07
+      ]
+    },
+    "lod1": {
+      "ok": true,
+      "file": "roasted-bean-masu_lod1.fbx",
+      "file_bytes": 183532,
+      "mesh_objects": 1,
+      "vertices": 913,
+      "triangles": 1578,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_roasted-bean-masu"
+      ],
+      "bbox_min_m": [
+        -0.0425,
+        -0.0425,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.0425,
+        0.0425,
+        0.07
+      ],
+      "dimensions_m": [
+        0.085,
+        0.085,
+        0.07
+      ]
+    },
+    "glb": {
+      "ok": true,
+      "file": "roasted-bean-masu.glb",
+      "file_bytes": 2991060,
+      "mesh_objects": 1,
+      "vertices": 1764,
+      "triangles": 2000,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_roasted-bean-masu"
+      ],
+      "bbox_min_m": [
+        -0.0425,
+        -0.0425,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.0425,
+        0.0425,
+        0.07
+      ],
+      "dimensions_m": [
+        0.085,
+        0.085,
+        0.07
+      ]
+    }
+  }
+}

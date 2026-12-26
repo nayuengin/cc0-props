@@ -1,0 +1,58 @@
+{
+  "id": "conference-speakerphone",
+  "name_ja": "会議用スピーカーフォン",
+  "name_en": "Conference Speakerphone",
+  "category": "office",
+  "budget_tier": "small",
+  "tags": [
+    "オフィス",
+    "会議室",
+    "Web会議",
+    "スピーカー",
+    "マイク",
+    "音響",
+    "卓上",
+    "会議",
+    "speakerphone",
+    "conference",
+    "meeting",
+    "office",
+    "speaker",
+    "microphone",
+    "audio"
+  ],
+  "description_ja": "会議テーブルに置く直径約15cmのスピーカーフォンです。12面の外装に、マイク・通話・音量のボタンを並べました。天板は細かな穴の凹凸を法線マップで表現しています。",
+  "description_en": "A compact tabletop speakerphone with a twelve-sided shell and three rubber controls. The grille perforations are relief-mapped. Static model.",
+  "license": "CC0-1.0",
+  "triangles": 1944,
+  "lod1_triangles": 1296,
+  "collider_triangles": 68,
+  "dimensions_m": [
+    0.14296,
+    0.14296,
+    0.056
+  ],
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "has_glass": false,
+  "has_emission": false,
+  "formats": [
+    "fbx",
+    "glb",
+    "collider",
+    "lod1",
+    "unitypackage"
+  ],
+  "pbr_maps": [
+    "albedo",
+    "ao",
+    "metallic",
+    "metallic_smoothness",
+    "normal",
+    "roughness"
+  ],
+  "script_path": "scripts/props/office/conference-speakerphone.py",
+  "hard_gate_pass": true,
+  "unity_verified": true,
+  "unity_version": "2022.3.22f1"
+}

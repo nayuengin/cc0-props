@@ -1,0 +1,60 @@
+{
+  "id": "office-umbrella-stand",
+  "name_ja": "木縁の傘立て",
+  "name_en": "Oak-Rimmed Umbrella Stand",
+  "category": "office",
+  "budget_tier": "medium",
+  "tags": [
+    "傘",
+    "傘立て",
+    "玄関",
+    "受付",
+    "入り口",
+    "雨",
+    "円筒",
+    "事務所",
+    "オフィス",
+    "ステンレス",
+    "umbrella",
+    "stand",
+    "hallway",
+    "rain",
+    "entryway",
+    "office",
+    "lobby"
+  ],
+  "description_ja": "受付や玄関に置く、高さ46cmの傘立てです。ステンレスの筒に16本の通気口を設け、木の縁と水受け、滑り止め付きの脚を組み合わせました。簡易コライダーは筒の内側も覆います。",
+  "description_en": "A 46 cm lobby stand with sixteen open vents, oak rims, a recessed drip pan and four padded feet. The simple collider spans the opening.",
+  "license": "CC0-1.0",
+  "triangles": 4528,
+  "lod1_triangles": 2832,
+  "collider_triangles": 92,
+  "dimensions_m": [
+    0.26178,
+    0.26178,
+    0.46
+  ],
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "has_glass": false,
+  "has_emission": false,
+  "formats": [
+    "fbx",
+    "glb",
+    "collider",
+    "lod1",
+    "unitypackage"
+  ],
+  "pbr_maps": [
+    "albedo",
+    "ao",
+    "metallic",
+    "metallic_smoothness",
+    "normal",
+    "roughness"
+  ],
+  "script_path": "scripts/props/office/office-umbrella-stand.py",
+  "hard_gate_pass": true,
+  "unity_verified": true,
+  "unity_version": "2022.3.22f1"
+}

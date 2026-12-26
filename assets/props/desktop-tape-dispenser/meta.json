@@ -1,0 +1,58 @@
+{
+  "id": "desktop-tape-dispenser",
+  "name_ja": "木芯の卓上テープカッター",
+  "name_en": "Desk Tape Dispenser with Wooden Spool",
+  "category": "office",
+  "budget_tier": "small",
+  "tags": [
+    "オフィス",
+    "事務所",
+    "文具",
+    "テープカッター",
+    "テープ台",
+    "粘着テープ",
+    "卓上",
+    "緑",
+    "office",
+    "stationery",
+    "desk",
+    "tape",
+    "dispenser",
+    "wood",
+    "green"
+  ],
+  "description_ja": "丸みのある深緑のテープ台です。木の芯に巻いた直径8cmのテープを、細かなギザ刃まで引き出してあります。底には黒い滑り止めが2本付いています。",
+  "description_en": "A dark teal desk dispenser with two rubber feet. A strip of tape runs from the 8 cm roll on a wood spool to a serrated steel cutter.",
+  "license": "CC0-1.0",
+  "triangles": 1962,
+  "lod1_triangles": 1106,
+  "collider_triangles": 204,
+  "dimensions_m": [
+    0.16,
+    0.072,
+    0.104
+  ],
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "has_glass": false,
+  "has_emission": false,
+  "formats": [
+    "fbx",
+    "glb",
+    "collider",
+    "lod1",
+    "unitypackage"
+  ],
+  "pbr_maps": [
+    "albedo",
+    "ao",
+    "metallic",
+    "metallic_smoothness",
+    "normal",
+    "roughness"
+  ],
+  "script_path": "scripts/props/office/desktop-tape-dispenser.py",
+  "hard_gate_pass": true,
+  "unity_verified": true,
+  "unity_version": "2022.3.22f1"
+}

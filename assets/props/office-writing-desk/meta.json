@@ -1,0 +1,60 @@
+{
+  "id": "office-writing-desk",
+  "name_ja": "革の引き手の木製デスク",
+  "name_en": "Ash Writing Desk with Leather Pull",
+  "category": "office",
+  "budget_tier": "furniture",
+  "tags": [
+    "オフィス",
+    "事務所",
+    "机",
+    "デスク",
+    "書斎",
+    "引き出し",
+    "木製",
+    "タモ",
+    "革",
+    "office",
+    "writing desk",
+    "study",
+    "wood",
+    "ash",
+    "drawer",
+    "leather",
+    "furniture"
+  ],
+  "description_ja": "幅126cm、奥行66.5cm、高さ72cmのタモ材のデスクです。左の引き出しには黒い革の輪を真鍮の鋲で留め、外に開いた脚を三方の貫でつなぎました。引き出しは閉じた状態で固定しています。",
+  "description_en": "An ash desk with tapered legs, three stretchers and a black leather loop held by a brass stud. The left drawer is fixed shut. Measures 126 × 66.5 × 72 cm.",
+  "license": "CC0-1.0",
+  "triangles": 6868,
+  "lod1_triangles": 3652,
+  "collider_triangles": 108,
+  "dimensions_m": [
+    1.26,
+    0.665,
+    0.72
+  ],
+  "texture_resolution": 2048,
+  "has_lod1": true,
+  "has_glass": false,
+  "has_emission": false,
+  "formats": [
+    "fbx",
+    "glb",
+    "collider",
+    "lod1",
+    "unitypackage"
+  ],
+  "pbr_maps": [
+    "albedo",
+    "ao",
+    "metallic",
+    "metallic_smoothness",
+    "normal",
+    "roughness"
+  ],
+  "script_path": "scripts/props/office/office-writing-desk.py",
+  "hard_gate_pass": true,
+  "unity_verified": true,
+  "unity_version": "2022.3.22f1"
+}

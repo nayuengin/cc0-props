@@ -1,0 +1,59 @@
+{
+  "id": "jubako-boxes",
+  "name_ja": "松葉蒔絵の三段重",
+  "name_en": "Three-Tier Jubako with Gold Pine Needles",
+  "category": "new-year",
+  "budget_tier": "small",
+  "tags": [
+    "正月",
+    "お正月",
+    "おせち",
+    "重箱",
+    "三段重",
+    "漆器",
+    "蒔絵",
+    "松葉",
+    "和食器",
+    "new year",
+    "osechi",
+    "jubako",
+    "lacquerware",
+    "bento box",
+    "maki-e",
+    "pine"
+  ],
+  "description_ja": "黒塗りの三段重に金の松葉を散らし、段の間に細く朱を差しました。一辺18.2cmの角形で、おせちを囲む食卓に置けます。",
+  "description_en": "A stack of three square lacquer trays with a fitted lid, gold pine sprays and fine vermilion rims. Each tray measures 18.2 cm across.",
+  "license": "CC0-1.0",
+  "triangles": 1952,
+  "lod1_triangles": 1008,
+  "collider_triangles": 92,
+  "dimensions_m": [
+    0.182,
+    0.182,
+    0.18
+  ],
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "has_glass": false,
+  "has_emission": false,
+  "formats": [
+    "fbx",
+    "glb",
+    "collider",
+    "lod1",
+    "unitypackage"
+  ],
+  "pbr_maps": [
+    "albedo",
+    "ao",
+    "metallic",
+    "metallic_smoothness",
+    "normal",
+    "roughness"
+  ],
+  "script_path": "scripts/props/new-year/jubako-boxes.py",
+  "hard_gate_pass": true,
+  "unity_verified": true,
+  "unity_version": "2022.3.22f1"
+}

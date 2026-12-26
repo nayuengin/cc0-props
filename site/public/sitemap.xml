@@ -138,7 +138,7 @@
     <priority>0.8</priority>
     <image:image>
       <image:loc>https://nayuengin.github.io/cc0-props/og/categories/office.png</image:loc>
-      <image:title>オフィス（Office）— CC0 3Dモデル一覧（全4点）</image:title>
+      <image:title>オフィス（Office）— CC0 3Dモデル一覧（全17点）</image:title>
     </image:image>
   </url>
   <url>
@@ -148,7 +148,7 @@
     <priority>0.8</priority>
     <image:image>
       <image:loc>https://nayuengin.github.io/cc0-props/og/categories/new-year.png</image:loc>
-      <image:title>正月（Japanese New Year）— CC0 3Dモデル一覧（全6点）</image:title>
+      <image:title>正月（Japanese New Year）— CC0 3Dモデル一覧（全11点）</image:title>
     </image:image>
   </url>
   <url>
@@ -158,7 +158,7 @@
     <priority>0.8</priority>
     <image:image>
       <image:loc>https://nayuengin.github.io/cc0-props/og/categories/setsubun.png</image:loc>
-      <image:title>節分（Setsubun）— CC0 3Dモデル一覧（全1点）</image:title>
+      <image:title>節分（Setsubun）— CC0 3Dモデル一覧（全5点）</image:title>
     </image:image>
   </url>
   <url>
@@ -168,7 +168,7 @@
     <priority>0.8</priority>
     <image:image>
       <image:loc>https://nayuengin.github.io/cc0-props/og/categories/hinamatsuri.png</image:loc>
-      <image:title>ひな祭り（Hinamatsuri）— CC0 3Dモデル一覧（全3点）</image:title>
+      <image:title>ひな祭り（Hinamatsuri）— CC0 3Dモデル一覧（全4点）</image:title>
     </image:image>
   </url>
   <url>
@@ -178,7 +178,7 @@
     <priority>0.8</priority>
     <image:image>
       <image:loc>https://nayuengin.github.io/cc0-props/og/categories/wellness.png</image:loc>
-      <image:title>浴室・洗面（Bath &amp; Vanity）— CC0 3Dモデル一覧（全1点）</image:title>
+      <image:title>浴室・洗面（Bath &amp; Vanity）— CC0 3Dモデル一覧（全3点）</image:title>
     </image:image>
   </url>
   <url>
@@ -198,7 +198,7 @@
     <priority>0.8</priority>
     <image:image>
       <image:loc>https://nayuengin.github.io/cc0-props/og/categories/leisure.png</image:loc>
-      <image:title>スポーツ・楽器（Sports &amp; Music）— CC0 3Dモデル一覧（全2点）</image:title>
+      <image:title>スポーツ・楽器（Sports &amp; Music）— CC0 3Dモデル一覧（全3点）</image:title>
     </image:image>
   </url>
   <url>
@@ -208,7 +208,18 @@
     <priority>0.8</priority>
     <image:image>
       <image:loc>https://nayuengin.github.io/cc0-props/og/categories/laboratory.png</image:loc>
-      <image:title>実験器具（Laboratory）— CC0 3Dモデル一覧（全1点）</image:title>
+      <image:title>実験器具（Laboratory）— CC0 3Dモデル一覧（全3点）</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nayuengin.github.io/cc0-props/props/acoustic-desk-divider/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://nayuengin.github.io/cc0-props/assets/props/acoustic-desk-divider/previews/hero.webp</image:loc>
+      <image:title>吸音フェルトの卓上仕切り (Acoustic Felt Desk Divider) — CC0 1.0 3D Model (オフィス)</image:title>
+      <image:caption>青い吸音フェルトをグレーの台座2個で支える卓上パーティションです。幅120cm、奥行22cm、高さ39cm。厚さ2.4cmのパネルは四隅を丸く仕上げています。</image:caption>
     </image:image>
   </url>
   <url>
@@ -220,6 +231,17 @@
       <image:loc>https://nayuengin.github.io/cc0-props/assets/props/adjustable-wrench/previews/hero.webp</image:loc>
       <image:title>モンキーレンチ (Adjustable Crescent Wrench) — CC0 1.0 3D Model (工具)</image:title>
       <image:caption>全長250mmの鍛造モンキーレンチ。両面を彫り込んだI型断面の柄、涙滴形の吊り穴、キー溝を滑るラック付きの可動あご、ピンで留めたローレット付きウォームまで立体で作り込んでいます。あごは20mm開いた状態で、平らな面に寝かせて置けます。</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nayuengin.github.io/cc0-props/props/airpot-coffee-server/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://nayuengin.github.io/cc0-props/assets/props/airpot-coffee-server/previews/hero.webp</image:loc>
+      <image:title>卓上コーヒーポット (Pump Coffee Airpot) — CC0 1.0 3D Model (オフィス)</image:title>
+      <image:caption>会議室や給湯室に置く、高さ33.5cmの卓上ポットです。ステンレスの胴には横方向の細い研磨跡を入れ、上部に押し板と下向きの注ぎ口を付けました。</image:caption>
     </image:image>
   </url>
   <url>
@@ -245,6 +267,17 @@
     </image:image>
   </url>
   <url>
+    <loc>https://nayuengin.github.io/cc0-props/props/bath-water-bucket/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://nayuengin.github.io/cc0-props/assets/props/bath-water-bucket/previews/hero.webp</image:loc>
+      <image:title>真鍮たがの湯桶 (Brass-Bound Wooden Bath Pail) — CC0 1.0 3D Model (浴室・洗面)</image:title>
+      <image:caption>銭湯や旅館の洗い場に置く木の湯桶です。口に向かって少し広がる二十四枚の板を、上下二本の真鍮のたがで締めています。</image:caption>
+    </image:image>
+  </url>
+  <url>
     <loc>https://nayuengin.github.io/cc0-props/props/beach-parasol-striped/</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
@@ -253,6 +286,17 @@
       <image:loc>https://nayuengin.github.io/cc0-props/assets/props/beach-parasol-striped/previews/hero.webp</image:loc>
       <image:title>ストライプ・ウッドビーチパラソル（台座付き） (Striped Canvas Patio &amp; Beach Parasol) — CC0 1.0 3D Model (季節物)</image:title>
       <image:caption>クリームとテラコッタの縞模様が映える、高さ2.22 mの木製パラソルです。裾が波形になった8枚はぎの帆布を、8本の親骨と受け骨で支えています。ろくろ挽きのアッシュ材の支柱は真鍮のスリーブで継ぎ、石の台座に蝶ねじで固定しました。砂浜やテラス、カフェの席にそのまま置けます。</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nayuengin.github.io/cc0-props/props/bean-roasting-pan/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://nayuengin.github.io/cc0-props/assets/props/bean-roasting-pan/previews/hero.webp</image:loc>
+      <image:title>木柄の豆炒り鍋 (Maple-Handled Bean Roaster) — CC0 1.0 3D Model (節分)</image:title>
+      <image:caption>節分の福豆を炒る直径20.2cmの鉄鍋です。豆がこぼれにくい深めの胴に、真鍮の鋲を打ったカエデの柄を取り付けました。</image:caption>
     </image:image>
   </url>
   <url>
@@ -410,6 +454,17 @@
     </image:image>
   </url>
   <url>
+    <loc>https://nayuengin.github.io/cc0-props/props/conference-speakerphone/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://nayuengin.github.io/cc0-props/assets/props/conference-speakerphone/previews/hero.webp</image:loc>
+      <image:title>会議用スピーカーフォン (Conference Speakerphone) — CC0 1.0 3D Model (オフィス)</image:title>
+      <image:caption>会議テーブルに置く直径約15cmのスピーカーフォンです。12面の外装に、マイク・通話・音量のボタンを並べました。天板は細かな穴の凹凸を法線マップで表現しています。</image:caption>
+    </image:image>
+  </url>
+  <url>
     <loc>https://nayuengin.github.io/cc0-props/props/crystal-pedestal-brazier/</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
@@ -421,6 +476,17 @@
     </image:image>
   </url>
   <url>
+    <loc>https://nayuengin.github.io/cc0-props/props/daruma-wooden-stand/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://nayuengin.github.io/cc0-props/assets/props/daruma-wooden-stand/previews/hero.webp</image:loc>
+      <image:title>黒漆の台座とだるま (Traditional Lacquered Daruma on Stand) — CC0 1.0 3D Model (正月)</image:title>
+      <image:caption>丸い胴を朱色に塗った、張り子のだるまです。顔は胴から一段くぼませ、眉やひげを墨で描き、お腹には金色で「吉」の字を入れました。両目の入った姿で、四隅を落とした黒漆の台座に載っています。</image:caption>
+    </image:image>
+  </url>
+  <url>
     <loc>https://nayuengin.github.io/cc0-props/props/desk-fan-retro/</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
@@ -429,6 +495,28 @@
       <image:loc>https://nayuengin.github.io/cc0-props/assets/props/desk-fan-retro/previews/hero.webp</image:loc>
       <image:title>レトロ金属ガード卓上扇風機 (Retro Metal Cage Desk Fan) — CC0 1.0 3D Model (家電)</image:title>
       <image:caption>セージグリーンの塗装と真鍮色の4枚羽根が目を引く、レトロな金属製の卓上扇風機です。同心円のリングと放射状のワイヤーで組んだガード、段違いの押しボタン、つまみねじで角度を変える首、首振り用の引きつまみまで立体で作り込んでいます。</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nayuengin.github.io/cc0-props/props/desktop-tape-dispenser/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://nayuengin.github.io/cc0-props/assets/props/desktop-tape-dispenser/previews/hero.webp</image:loc>
+      <image:title>木芯の卓上テープカッター (Desk Tape Dispenser with Wooden Spool) — CC0 1.0 3D Model (オフィス)</image:title>
+      <image:caption>丸みのある深緑のテープ台です。木の芯に巻いた直径8cmのテープを、細かなギザ刃まで引き出してあります。底には黒い滑り止めが2本付いています。</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nayuengin.github.io/cc0-props/props/draining-soap-dish/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://nayuengin.github.io/cc0-props/assets/props/draining-soap-dish/previews/hero.webp</image:loc>
+      <image:title>藍縁のせっけん皿 (Porcelain Soap Drainer) — CC0 1.0 3D Model (浴室・洗面)</image:title>
+      <image:caption>藍の細い線で縁取った白磁のせっけん皿です。底の三本の畝がせっけんを持ち上げ、落ちた水は下のくぼみにたまります。</image:caption>
     </image:image>
   </url>
   <url>
@@ -454,6 +542,17 @@
     </image:image>
   </url>
   <url>
+    <loc>https://nayuengin.github.io/cc0-props/props/ehomaki-roll/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://nayuengin.github.io/cc0-props/assets/props/ehomaki-roll/previews/hero.webp</image:loc>
+      <image:title>七種の具の恵方巻き (Seven-Filling Ehomaki) — CC0 1.0 3D Model (節分)</image:title>
+      <image:caption>卵焼き、ほうれん草、えび、しいたけ、きゅうり、たくあん、かんぴょうを巻いた、長さ10cmの恵方巻きです。両端に七種の具が見えます。</image:caption>
+    </image:image>
+  </url>
+  <url>
     <loc>https://nayuengin.github.io/cc0-props/props/espresso-machine-compact/</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
@@ -476,6 +575,17 @@
     </image:image>
   </url>
   <url>
+    <loc>https://nayuengin.github.io/cc0-props/props/file-magazine-holder/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://nayuengin.github.io/cc0-props/assets/props/file-magazine-holder/previews/hero.webp</image:loc>
+      <image:title>指穴付きファイルボックス (A4 Magazine File) — CC0 1.0 3D Model (オフィス)</image:title>
+      <image:caption>A4の冊子を立てて収納できる、生成りのファイルボックス。背の低い手前側に指を掛けて引き出せる丸穴があります。簡易コライダーは指穴を覆います。</image:caption>
+    </image:image>
+  </url>
+  <url>
     <loc>https://nayuengin.github.io/cc0-props/props/fishing-float/</loc>
     <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
@@ -487,6 +597,39 @@
     </image:image>
   </url>
   <url>
+    <loc>https://nayuengin.github.io/cc0-props/props/floor-coat-rack/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://nayuengin.github.io/cc0-props/assets/props/floor-coat-rack/previews/hero.webp</image:loc>
+      <image:title>木製のポールハンガー (Walnut Coat Stand) — CC0 1.0 3D Model (オフィス)</image:title>
+      <image:caption>高さ174cmのポールハンガーです。直径59cmの黒い鉄製台座にくるみ材の丸柱を立て、真鍮のフック4本を3段に分けて取り付けました。</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nayuengin.github.io/cc0-props/props/fortune-bean-packets/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://nayuengin.github.io/cc0-props/assets/props/fortune-bean-packets/previews/hero.webp</image:loc>
+      <image:title>梅柄の福豆の三角袋 (Plum Blossom Setsubun Bean Packets) — CC0 1.0 3D Model (節分)</image:title>
+      <image:caption>節分の福豆を包む、黄色と桃色の三角袋です。梅の花を散らした和紙を折り、側面の中央で重ねて綴じました。高さは一袋5.5cmです。</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nayuengin.github.io/cc0-props/props/freestanding-whiteboard/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://nayuengin.github.io/cc0-props/assets/props/freestanding-whiteboard/previews/hero.webp</image:loc>
+      <image:title>キャスター付き両面ホワイトボード (Double-Sided Mobile Whiteboard) — CC0 1.0 3D Model (オフィス)</image:title>
+      <image:caption>幅153cm、奥行62cm、高さ141cmの両面ホワイトボードです。左右の支柱と4個のキャスターで幅140cmの板を支え、手前にマーカー用の受け皿を付けました。板と車輪は固定しています。</image:caption>
+    </image:image>
+  </url>
+  <url>
     <loc>https://nayuengin.github.io/cc0-props/props/gold-byobu-screen/</loc>
     <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
@@ -495,6 +638,17 @@
       <image:loc>https://nayuengin.github.io/cc0-props/assets/props/gold-byobu-screen/previews/hero.webp</image:loc>
       <image:title>桃の花の六曲金屏風 (Six-panel Gold Byobu Screen) — CC0 1.0 3D Model (ひな祭り)</image:title>
       <image:caption>雛飾りに添える高さ21cmの六曲屏風です。黒い縁と真鍮の蝶番で金地を囲み、六面にわたる桃の枝に薄紅の花を咲かせました。</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nayuengin.github.io/cc0-props/props/graduated-cylinder/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://nayuengin.github.io/cc0-props/assets/props/graduated-cylinder/previews/hero.webp</image:loc>
+      <image:title>青い目盛りのメスシリンダー (Graduated Glass Cylinder) — CC0 1.0 3D Model (実験器具)</image:title>
+      <image:caption>青い六角の台座に差し込んだガラス製のメスシリンダーです。口の左側を引き出して注ぎ口を作り、正面には長さの違う目盛りを26本入れました。</image:caption>
     </image:image>
   </url>
   <url>
@@ -517,6 +671,17 @@
       <image:loc>https://nayuengin.github.io/cc0-props/assets/props/hardcover-book-stack/previews/hero.webp</image:loc>
       <image:title>洋書ハードカバー3冊スタック (Hardcover Book Stack (3 Volumes)) — CC0 1.0 3D Model (本・文具)</image:title>
       <image:caption>深緑・臙脂・紺のハードカバー洋書を、向きを少しずつずらして3冊積んだプロップ。丸背には背バンドと金箔の線が入り、表紙より奥まった小口と、一番上の本から垂れるしおり紐も造形している。</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nayuengin.github.io/cc0-props/props/hina-arare-bowl/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://nayuengin.github.io/cc0-props/assets/props/hina-arare-bowl/previews/hero.webp</image:loc>
+      <image:title>梅紋の鉢とひなあられ (Hina Arare in a Plum Blossom Bowl) — CC0 1.0 3D Model (ひな祭り)</image:title>
+      <image:caption>桃色、白、薄緑、黄色のひなあられを盛った直径14cmの黒塗りの鉢です。金色の縁と大小の梅の紋が、ひな祭りの食卓を彩ります。</image:caption>
     </image:image>
   </url>
   <url>
@@ -619,6 +784,17 @@
     </image:image>
   </url>
   <url>
+    <loc>https://nayuengin.github.io/cc0-props/props/jubako-boxes/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://nayuengin.github.io/cc0-props/assets/props/jubako-boxes/previews/hero.webp</image:loc>
+      <image:title>松葉蒔絵の三段重 (Three-Tier Jubako with Gold Pine Needles) — CC0 1.0 3D Model (正月)</image:title>
+      <image:caption>黒塗りの三段重に金の松葉を散らし、段の間に細く朱を差しました。一辺18.2cmの角形で、おせちを囲む食卓に置けます。</image:caption>
+    </image:image>
+  </url>
+  <url>
     <loc>https://nayuengin.github.io/cc0-props/props/kadomatsu-new-year/</loc>
     <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
@@ -674,6 +850,17 @@
     </image:image>
   </url>
   <url>
+    <loc>https://nayuengin.github.io/cc0-props/props/letter-inbox-trays/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://nayuengin.github.io/cc0-props/assets/props/letter-inbox-trays/previews/hero.webp</image:loc>
+      <image:title>横型2段の書類トレー (Two-Tier Landscape Letter Trays) — CC0 1.0 3D Model (オフィス)</image:title>
+      <image:caption>A4の書類を横向きに置ける幅36cm、奥行26.8cmの2段トレーです。紺色の受け皿を真鍮の支柱でつなぎ、手前の縁を低くして紙を取り出しやすくしました。</image:caption>
+    </image:image>
+  </url>
+  <url>
     <loc>https://nayuengin.github.io/cc0-props/props/lounge-armchair-linen/</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
@@ -682,6 +869,17 @@
       <image:loc>https://nayuengin.github.io/cc0-props/assets/props/lounge-armchair-linen/previews/hero.webp</image:loc>
       <image:title>リネン木枠ラウンジアームチェア (Linen Wood-Frame Lounge Chair) — CC0 1.0 3D Model (家具)</image:title>
       <image:caption>座面を低く抑えた北欧スタイルのラウンジアームチェアです。後方へゆるやかに下がるオーク材の肘掛けは、前脚の通しほぞをウォールナットのくさびで締め、後脚には隠しほぞで組んでいます。すのこ状の座面と背の横桟が、玉縁仕上げの厚いオートミール色のリネンクッションを支えます。</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nayuengin.github.io/cc0-props/props/maracas-pair/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://nayuengin.github.io/cc0-props/assets/props/maracas-pair/previews/hero.webp</image:loc>
+      <image:title>木製マラカスのペア (Sun and Diamond Maracas) — CC0 1.0 3D Model (スポーツ・楽器)</image:title>
+      <image:caption>太陽とひし形の模様を描いた、長さ23.5cmのマラカスです。カエデの柄と色鮮やかな胴がどちらも床に触れるように、2本を並べました。</image:caption>
     </image:image>
   </url>
   <url>
@@ -817,6 +1015,50 @@
     </image:image>
   </url>
   <url>
+    <loc>https://nayuengin.github.io/cc0-props/props/office-stapler/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://nayuengin.github.io/cc0-props/assets/props/office-stapler/previews/hero.webp</image:loc>
+      <image:title>緑の卓上ホチキス (Green Desk Stapler) — CC0 1.0 3D Model (オフィス)</image:title>
+      <image:caption>深緑のハンドルと黒いゴム足が付いた、長さ14cmのホチキスです。鋼製の針入れには残量を確認できる小窓があり、受け板には針を曲げる溝が2本あります。</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nayuengin.github.io/cc0-props/props/office-umbrella-stand/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://nayuengin.github.io/cc0-props/assets/props/office-umbrella-stand/previews/hero.webp</image:loc>
+      <image:title>木縁の傘立て (Oak-Rimmed Umbrella Stand) — CC0 1.0 3D Model (オフィス)</image:title>
+      <image:caption>受付や玄関に置く、高さ46cmの傘立てです。ステンレスの筒に16本の通気口を設け、木の縁と水受け、滑り止め付きの脚を組み合わせました。簡易コライダーは筒の内側も覆います。</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nayuengin.github.io/cc0-props/props/office-writing-desk/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://nayuengin.github.io/cc0-props/assets/props/office-writing-desk/previews/hero.webp</image:loc>
+      <image:title>革の引き手の木製デスク (Ash Writing Desk with Leather Pull) — CC0 1.0 3D Model (オフィス)</image:title>
+      <image:caption>幅126cm、奥行66.5cm、高さ72cmのタモ材のデスクです。左の引き出しには黒い革の輪を真鍮の鋲で留め、外に開いた脚を三方の貫でつなぎました。引き出しは閉じた状態で固定しています。</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nayuengin.github.io/cc0-props/props/omikuji-cylinder/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://nayuengin.github.io/cc0-props/assets/props/omikuji-cylinder/previews/hero.webp</image:loc>
+      <image:title>梅の蒔絵のおみくじ筒 (Plum Blossom Omikuji Shaker) — CC0 1.0 3D Model (正月)</image:title>
+      <image:caption>初詣の場面に使える高さ18.6cmの八角形のおみくじ筒です。朱塗りの一面に梅の蒔絵を施し、天面の右奥にくじを振り出す丸い穴を開けました。</image:caption>
+    </image:image>
+  </url>
+  <url>
     <loc>https://nayuengin.github.io/cc0-props/props/oni-club-decoration/</loc>
     <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
@@ -883,6 +1125,17 @@
     </image:image>
   </url>
   <url>
+    <loc>https://nayuengin.github.io/cc0-props/props/pine-chopstick-rest/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://nayuengin.github.io/cc0-props/assets/props/pine-chopstick-rest/previews/hero.webp</image:loc>
+      <image:title>松の絵の白磁箸置き (Pine Motif Porcelain Chopstick Rest) — CC0 1.0 3D Model (正月)</image:title>
+      <image:caption>お正月の食卓に添える、幅5.4cmの白磁の箸置きです。藍色の縁取りの内側に松を描き、箸を受ける中央をゆるくくぼませました。</image:caption>
+    </image:image>
+  </url>
+  <url>
     <loc>https://nayuengin.github.io/cc0-props/props/porcelain-teapot/</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
@@ -938,6 +1191,28 @@
     </image:image>
   </url>
   <url>
+    <loc>https://nayuengin.github.io/cc0-props/props/roasted-bean-masu/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://nayuengin.github.io/cc0-props/assets/props/roasted-bean-masu/previews/hero.webp</image:loc>
+      <image:title>福豆の枡 (Roasted Soybeans in a Masu) — CC0 1.0 3D Model (節分)</image:title>
+      <image:caption>節分の豆まきに使う炒り大豆を、ひのきの枡に山盛りにしました。一辺は8.5cmで、四隅には交互に組んだ板の木口が見えます。</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nayuengin.github.io/cc0-props/props/specimen-jar/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://nayuengin.github.io/cc0-props/assets/props/specimen-jar/previews/hero.webp</image:loc>
+      <image:title>広口の標本瓶 (Wide-Mouth Specimen Jar) — CC0 1.0 3D Model (実験器具)</image:title>
+      <image:caption>橙色のふたが付いた空の標本瓶です。広い口と厚いガラス底、正面に沿う無地のラベルを備えています。</image:caption>
+    </image:image>
+  </url>
+  <url>
     <loc>https://nayuengin.github.io/cc0-props/props/spellbook-lectern/</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
@@ -968,6 +1243,17 @@
       <image:loc>https://nayuengin.github.io/cc0-props/assets/props/standing-nameplate/previews/hero.webp</image:loc>
       <image:title>ウォールナットの卓上ネームプレート (Walnut Desk Nameplate) — CC0 1.0 3D Model (オフィス)</image:title>
       <image:caption>幅21cmのウォールナットの台に、無地のアイボリーの札を真鍮の鋲で留めました。受付の案内や会議の席札に使えます。</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nayuengin.github.io/cc0-props/props/steel-filing-cabinet/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://nayuengin.github.io/cc0-props/assets/props/steel-filing-cabinet/previews/hero.webp</image:loc>
+      <image:title>3段のスチールキャビネット (Three-Drawer Steel Filing Cabinet) — CC0 1.0 3D Model (オフィス)</image:title>
+      <image:caption>幅62cm、奥行46cm、高さ72cmの書類用キャビネットです。グレーグリーンの引き出しに銀色の引き手と見出し枠を付けました。3段とも閉じた状態で固定しています。</image:caption>
     </image:image>
   </url>
   <url>
@@ -1092,6 +1378,17 @@
     </image:image>
   </url>
   <url>
+    <loc>https://nayuengin.github.io/cc0-props/props/wall-key-cabinet/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://nayuengin.github.io/cc0-props/assets/props/wall-key-cabinet/previews/hero.webp</image:loc>
+      <image:title>壁掛けキーボックス (Wall Key Cabinet) — CC0 1.0 3D Model (オフィス)</image:title>
+      <image:caption>幅40cm、高さ28cmの壁掛け用の鍵箱です。グレージュの鋼板に真鍮の錠と蝶番を合わせました。扉は閉じた状態で固定しています。</image:caption>
+    </image:image>
+  </url>
+  <url>
     <loc>https://nayuengin.github.io/cc0-props/props/wall-sconce-brass/</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
@@ -1144,6 +1441,17 @@
       <image:loc>https://nayuengin.github.io/cc0-props/assets/props/wooden-desk-organizer/previews/hero.webp</image:loc>
       <image:title>木製デスクオーガナイザーと文具セット (Wooden Desk Organizer with Stationery) — CC0 1.0 3D Model (本・文具)</image:title>
       <image:caption>あられ組みで仕上げた、ウォールナット材の卓上収納です。高さの違う3段の仕切りと、真鍮のつまみが付いた小さな引き出しを備えています。六角軸の鉛筆4本、縁を斜めに削いだ真鍮の定規、メモ帳が入っています。</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nayuengin.github.io/cc0-props/props/wooden-ema-board/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://nayuengin.github.io/cc0-props/assets/props/wooden-ema-board/previews/hero.webp</image:loc>
+      <image:title>初日の出と梅の絵馬 (First Sunrise Ema Plaque) — CC0 1.0 3D Model (正月)</image:title>
+      <image:caption>初日の出と紅白の梅を描いた幅14.8cmの絵馬です。裏は木目を生かした無地で、上部に直径1cmの紐通し穴があります。紐は付いていません。</image:caption>
     </image:image>
   </url>
   <url>

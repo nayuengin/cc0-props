@@ -2,18 +2,18 @@
 
 **CC0 1.0 Public Domain** — Free forever. Commercial use OK. No attribution required.
 
-A curated, Unity-ready 3D props library of **88 models across 20 categories**, authored procedurally in Blender 4.5 with Cycles-baked PBR textures, real-world metric scale, bottom-center origins, LOD1s for higher-poly meshes, and simplified colliders. Convex colliders span cavities. For objects that need to fit inside a vessel, replace the proxy with compound colliders.
+A curated, Unity-ready 3D props library of **116 models across 20 categories**, authored procedurally in Blender 4.5 with Cycles-baked PBR textures, real-world metric scale, bottom-center origins, LOD1s for higher-poly meshes, and simplified colliders. Convex colliders span cavities. For objects that need to fit inside a vessel, replace the proxy with compound colliders.
 
 - **Live Interactive Catalog**: https://nayuengin.github.io/cc0-props/
-- **Release Bulk Packs (ZIP)**: https://github.com/nayuengin/cc0-props/releases/tag/v1.2.0
+- **Release Bulk Packs (ZIP)**: https://github.com/nayuengin/cc0-props/releases/tag/v1.3.0
 - **LLM / AI Retrieval Index (`llms.txt` / `llms-full.txt`)**: https://nayuengin.github.io/cc0-props/llms.txt / https://nayuengin.github.io/cc0-props/llms-full.txt
 - **XML Sitemap**: https://nayuengin.github.io/cc0-props/sitemap.xml
-- **Unity 2022.3 Import Record**: [`docs/unity-verification.md`](./docs/unity-verification.md) (**88 / 88**)
+- **Unity 2022.3 Import Record**: [`docs/unity-verification.md`](./docs/unity-verification.md) (**116 / 116**)
 - **CC0 Provenance Ledger**: [`ledger/cc0-provenance.json`](./ledger/cc0-provenance.json)
 - **License**: [CC0 1.0 Universal (Public Domain Dedication)](./LICENSE)
 - **Curator**: nayuengin
 
-## Included Categories (`v1.2.0` — 88 Props)
+## Included Categories (`v1.3.0` — 116 Props)
 
 | Category | 日本語 | Props | Release Pack |
 |---|---|---:|---|
@@ -29,14 +29,14 @@ A curated, Unity-ready 3D props library of **88 models across 20 categories**, a
 | Fantasy & RPG | ファンタジー | 4 | `cc0-props-fantasy.zip` |
 | Japanese & Traditional | 和風 | 6 | `cc0-props-japanese.zip` |
 | Seasonal & Holiday | 季節物 | 6 | `cc0-props-seasonal.zip` |
-| Office | オフィス | 4 | `cc0-props-office.zip` |
-| Japanese New Year | 正月 | 6 | `cc0-props-new-year.zip` |
-| Setsubun | 節分 | 1 | `cc0-props-setsubun.zip` |
-| Hinamatsuri | ひな祭り | 3 | `cc0-props-hinamatsuri.zip` |
-| Bath & Vanity | 浴室・洗面 | 1 | `cc0-props-wellness.zip` |
+| Office | オフィス | 17 | `cc0-props-office.zip` |
+| Japanese New Year | 正月 | 11 | `cc0-props-new-year.zip` |
+| Setsubun | 節分 | 5 | `cc0-props-setsubun.zip` |
+| Hinamatsuri | ひな祭り | 4 | `cc0-props-hinamatsuri.zip` |
+| Bath & Vanity | 浴室・洗面 | 3 | `cc0-props-wellness.zip` |
 | Outdoors | アウトドア | 1 | `cc0-props-outdoors.zip` |
-| Sports & Music | スポーツ・楽器 | 2 | `cc0-props-leisure.zip` |
-| Laboratory | 実験器具 | 1 | `cc0-props-laboratory.zip` |
+| Sports & Music | スポーツ・楽器 | 3 | `cc0-props-leisure.zip` |
+| Laboratory | 実験器具 | 3 | `cc0-props-laboratory.zip` |
 
 ## Technical Specification
 

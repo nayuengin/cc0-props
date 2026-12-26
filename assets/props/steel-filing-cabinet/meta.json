@@ -1,0 +1,58 @@
+{
+  "id": "steel-filing-cabinet",
+  "name_ja": "3段のスチールキャビネット",
+  "name_en": "Three-Drawer Steel Filing Cabinet",
+  "category": "office",
+  "budget_tier": "furniture",
+  "tags": [
+    "オフィス",
+    "事務所",
+    "書類",
+    "整理",
+    "収納",
+    "キャビネット",
+    "引き出し",
+    "スチール",
+    "金属",
+    "office",
+    "filing cabinet",
+    "document storage",
+    "drawers",
+    "steel",
+    "furniture"
+  ],
+  "description_ja": "幅62cm、奥行46cm、高さ72cmの書類用キャビネットです。グレーグリーンの引き出しに銀色の引き手と見出し枠を付けました。3段とも閉じた状態で固定しています。",
+  "description_en": "A 62 × 46 × 72 cm grey-green steel cabinet with a black plinth, silver cup pulls and blank label holders. All three drawers are fixed closed.",
+  "license": "CC0-1.0",
+  "triangles": 5888,
+  "lod1_triangles": 4360,
+  "collider_triangles": 60,
+  "dimensions_m": [
+    0.62,
+    0.46,
+    0.72
+  ],
+  "texture_resolution": 2048,
+  "has_lod1": true,
+  "has_glass": false,
+  "has_emission": false,
+  "formats": [
+    "fbx",
+    "glb",
+    "collider",
+    "lod1",
+    "unitypackage"
+  ],
+  "pbr_maps": [
+    "albedo",
+    "ao",
+    "metallic",
+    "metallic_smoothness",
+    "normal",
+    "roughness"
+  ],
+  "script_path": "scripts/props/office/steel-filing-cabinet.py",
+  "hard_gate_pass": true,
+  "unity_verified": true,
+  "unity_version": "2022.3.22f1"
+}

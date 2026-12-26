@@ -1,0 +1,60 @@
+{
+  "id": "fortune-bean-packets",
+  "name_ja": "梅柄の福豆の三角袋",
+  "name_en": "Plum Blossom Setsubun Bean Packets",
+  "category": "setsubun",
+  "budget_tier": "small",
+  "tags": [
+    "節分",
+    "福豆",
+    "豆まき",
+    "炒り豆",
+    "三角袋",
+    "和紙",
+    "梅",
+    "和柄",
+    "二月",
+    "お菓子",
+    "setsubun",
+    "fukumame",
+    "bean throwing",
+    "paper packets",
+    "washi",
+    "plum blossom",
+    "japanese"
+  ],
+  "description_ja": "節分の福豆を包む、黄色と桃色の三角袋です。梅の花を散らした和紙を折り、側面の中央で重ねて綴じました。高さは一袋5.5cmです。",
+  "description_en": "Two 5.5 cm packets for roasted soybeans at Setsubun. Plum blossoms dot the yellow and pink washi paper. Folded flaps meet in a raised seam at each end.",
+  "license": "CC0-1.0",
+  "triangles": 1920,
+  "lod1_triangles": 960,
+  "collider_triangles": 44,
+  "dimensions_m": [
+    0.106,
+    0.038,
+    0.055
+  ],
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "has_glass": false,
+  "has_emission": false,
+  "formats": [
+    "fbx",
+    "glb",
+    "collider",
+    "lod1",
+    "unitypackage"
+  ],
+  "pbr_maps": [
+    "albedo",
+    "ao",
+    "metallic",
+    "metallic_smoothness",
+    "normal",
+    "roughness"
+  ],
+  "script_path": "scripts/props/setsubun/fortune-bean-packets.py",
+  "hard_gate_pass": true,
+  "unity_verified": true,
+  "unity_version": "2022.3.22f1"
+}

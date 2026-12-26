@@ -1,0 +1,215 @@
+{
+  "prop_id": "jubako-boxes",
+  "budget_tier": "small",
+  "budget_range_tris": [
+    150,
+    2000
+  ],
+  "triangles": 1952,
+  "polygons": 1040,
+  "vertices": 984,
+  "invalid_vertices": 0,
+  "degenerate_faces": 0,
+  "zero_length_edges": 0,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "loose_vertices": 0,
+  "missing_material_faces": 0,
+  "uv_layers_min": 2,
+  "bbox_min_m": [
+    -0.091,
+    -0.091,
+    0.0
+  ],
+  "bbox_max_m": [
+    0.091,
+    0.091,
+    0.18
+  ],
+  "dimensions_m": [
+    0.182,
+    0.182,
+    0.18
+  ],
+  "center_of_mass_m": [
+    -0.0,
+    0.0,
+    0.08875
+  ],
+  "stability_margin_m": 0.0883,
+  "wall_mounted": false,
+  "grounded_ok": true,
+  "centered_ok": true,
+  "stable_ok": true,
+  "within_budget": true,
+  "hard_gate_pass": true,
+  "hard_gate_errors": [],
+  "parts": [
+    {
+      "name": "Jubako",
+      "triangles": 1952,
+      "vertices": 984,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_jubako-boxes"
+      ],
+      "bbox_min_m": [
+        -0.091,
+        -0.091,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.091,
+        0.091,
+        0.18
+      ]
+    }
+  ],
+  "built_at_utc": "2026-12-26T02:43:25.169529+00:00",
+  "blender_version": "4.5.13 LTS",
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "lod1_triangles": 1008,
+  "collider_triangles": 92,
+  "collider_mode": "grounded_convex",
+  "has_glass": false,
+  "has_emission": false,
+  "files": {
+    "fbx": {
+      "name": "jubako-boxes.fbx",
+      "bytes": 138588,
+      "sha256": "bdccbbe7379c2d8f5852a5685248a97d9c83eab46f2c99b651fbdb6a04fbbe49"
+    },
+    "glb": {
+      "name": "jubako-boxes.glb",
+      "bytes": 1236944,
+      "sha256": "9e171dd1af5526b4049cda8380d6ef27aca1d1c55fe071f93cd66833ad21cf4e"
+    },
+    "collider": {
+      "name": "jubako-boxes_collider.fbx",
+      "bytes": 14204,
+      "sha256": "2be91b8018e2d838b1970d0807a13059af2e16453b059ab0b4878d9e867b4967"
+    },
+    "lod1": {
+      "name": "jubako-boxes_lod1.fbx",
+      "bytes": 86172,
+      "sha256": "ee43625aa08f74bca0d6a7847ba8ef1e191aa14bb2627106b8c2b24f0db437c1"
+    }
+  },
+  "textures": {
+    "albedo": {
+      "name": "albedo.png",
+      "bytes": 302577
+    },
+    "roughness": {
+      "name": "roughness.png",
+      "bytes": 358194
+    },
+    "metallic": {
+      "name": "metallic.png",
+      "bytes": 29422
+    },
+    "normal": {
+      "name": "normal.png",
+      "bytes": 94997
+    },
+    "ao": {
+      "name": "ao.png",
+      "bytes": 29512
+    },
+    "metallic_smoothness": {
+      "name": "metallic_smoothness.png",
+      "bytes": 558536
+    }
+  },
+  "reimport": {
+    "fbx": {
+      "ok": true,
+      "file": "jubako-boxes.fbx",
+      "file_bytes": 138588,
+      "mesh_objects": 1,
+      "vertices": 984,
+      "triangles": 1952,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_jubako-boxes"
+      ],
+      "bbox_min_m": [
+        -0.091,
+        -0.091,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.091,
+        0.091,
+        0.18
+      ],
+      "dimensions_m": [
+        0.182,
+        0.182,
+        0.18
+      ]
+    },
+    "lod1": {
+      "ok": true,
+      "file": "jubako-boxes_lod1.fbx",
+      "file_bytes": 86172,
+      "mesh_objects": 1,
+      "vertices": 512,
+      "triangles": 1008,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_jubako-boxes"
+      ],
+      "bbox_min_m": [
+        -0.091,
+        -0.091,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.091,
+        0.091,
+        0.18
+      ],
+      "dimensions_m": [
+        0.182,
+        0.182,
+        0.18
+      ]
+    },
+    "glb": {
+      "ok": true,
+      "file": "jubako-boxes.glb",
+      "file_bytes": 1236944,
+      "mesh_objects": 1,
+      "vertices": 1241,
+      "triangles": 1952,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_jubako-boxes"
+      ],
+      "bbox_min_m": [
+        -0.091,
+        -0.091,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.091,
+        0.091,
+        0.18
+      ],
+      "dimensions_m": [
+        0.182,
+        0.182,
+        0.18
+      ]
+    }
+  }
+}

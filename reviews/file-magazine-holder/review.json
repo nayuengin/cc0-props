@@ -1,0 +1,309 @@
+{
+  "prop_id": "file-magazine-holder",
+  "round": 2,
+  "reviewed_at": "2026-12-26T03:36:07.630572+00:00",
+  "verdict": "PASS",
+  "severity_counts": {
+    "S0": 0,
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+  },
+  "findings": [],
+  "blind_identification": "A narrow off-white upright magazine file with an open sloped top, tall back and a round finger hole through the low front panel.",
+  "summary": "The rising sides, hollow body and round finger opening remain distinct from the front, rear, sides and top. The 1,708-triangle full exports and the 1,244-triangle lower level each form one closed positively oriented shell. The broad planar faces shade evenly around the opening and across the base. Vertex normals on those planes deviate by less than 0.03 degrees. Neither UV set contains a zero-area or overlapping triangle in the GLB or either tested FBX triangulation. Reimport images, measured dimensions and surface maps agree. Seven separate convex collision pieces preserve the main cavity while simplifying the front hole.",
+  "structural_review": {
+    "fastening": "The wall returns, rolled top edges, finger opening and rounded bottom corners are continuous portions of a molded shell. No separate panel needs a hidden fastener. Edge pairing and nonadjacent triangle tests found no break or self-intersection.",
+    "load_path": "The 4 mm floor supports contents and joins the 4 mm walls through radiused transitions. The annulus around the finger hole transfers a pull into both front corners, then along the connected side walls and bottom.",
+    "stability": "A 101 by 251 mm bearing envelope touches Z zero. The projected volume center sits near Y 33.3 mm with 50.5 mm clearance to the support boundary at both levels. The 92-triangle compound collider has a ground footprint IoU of 0.9991 and follows the inclined sides continuously.",
+    "material_grain_direction": "The warm off-white dielectric has subtle texture without a strong grain axis. Albedo varies by only a few channel levels, metallic stays zero and sampled roughness is about 0.42. Occlusion darkens the interior, while the front exterior and underside retain full visibility. The separate maps agree with the embedded channels."
+  },
+  "parts_checked": [
+    {
+      "id": "P001",
+      "name": "Molded base and rounded heel",
+      "status": "PASS"
+    },
+    {
+      "id": "P002",
+      "name": "Low front panel",
+      "status": "PASS"
+    },
+    {
+      "id": "P003",
+      "name": "Finger hole and bevels",
+      "status": "PASS"
+    },
+    {
+      "id": "P004",
+      "name": "Left inclined side",
+      "status": "PASS"
+    },
+    {
+      "id": "P005",
+      "name": "Right inclined side",
+      "status": "PASS"
+    },
+    {
+      "id": "P006",
+      "name": "High back panel",
+      "status": "PASS"
+    },
+    {
+      "id": "P007",
+      "name": "Rounded upper edge",
+      "status": "PASS"
+    },
+    {
+      "id": "P008",
+      "name": "Floor collision box",
+      "status": "PASS"
+    },
+    {
+      "id": "P009",
+      "name": "Front collision box",
+      "status": "PASS"
+    },
+    {
+      "id": "P010",
+      "name": "Back collision box",
+      "status": "PASS"
+    },
+    {
+      "id": "P011",
+      "name": "Left short collision box",
+      "status": "PASS"
+    },
+    {
+      "id": "P012",
+      "name": "Left sloping collision prism",
+      "status": "PASS"
+    },
+    {
+      "id": "P013",
+      "name": "Right short collision box",
+      "status": "PASS"
+    },
+    {
+      "id": "P014",
+      "name": "Right sloping collision prism",
+      "status": "PASS"
+    }
+  ],
+  "joints_checked": [
+    {
+      "id": "J001",
+      "pair": "Base / support plane",
+      "intent": "Flat bearing",
+      "status": "PASS",
+      "note": "The underside at Z zero includes 36 planar triangles at full resolution and 28 at the lower level. The rounded perimeter lifts away without a downward projection."
+    },
+    {
+      "id": "J002",
+      "pair": "Front panel / base",
+      "intent": "Continuous molded return",
+      "status": "PASS",
+      "note": "Center section shows a 4 mm wall at Y -127.5 mm, meeting the floor through a continuous radius. The top reaches 96 mm."
+    },
+    {
+      "id": "J003",
+      "pair": "Back panel / base",
+      "intent": "Continuous molded return",
+      "status": "PASS",
+      "note": "Center section shows a 4 mm wall at Y 127.5 mm, meeting the floor through a continuous radius. The top reaches 315 mm."
+    },
+    {
+      "id": "J004",
+      "pair": "Finger bore / front panel",
+      "intent": "Clear opening",
+      "status": "PASS",
+      "note": "The throat runs from Z 30 to 66 mm at X zero. Bevels on both faces surround the 36 mm through opening without a blocking face."
+    },
+    {
+      "id": "J005",
+      "pair": "Finger bore / front upper and lower ligaments",
+      "intent": "Carry pulling force",
+      "status": "PASS",
+      "note": "The opening is centered at Z 48 mm. Each ligament retains roughly 28.6 mm to the outer edge including the rounded margins."
+    },
+    {
+      "id": "J006",
+      "pair": "Left wall / floor",
+      "intent": "Continuous root",
+      "status": "PASS",
+      "note": "The transverse cut shows the 4 mm wall rolling into the floor at the inner heel. No step below the bearing face."
+    },
+    {
+      "id": "J007",
+      "pair": "Left wall / front",
+      "intent": "Low corner return",
+      "status": "PASS",
+      "note": "Inner and outer skins wrap around the corner and meet the 96 mm high short edge."
+    },
+    {
+      "id": "J008",
+      "pair": "Left wall / back",
+      "intent": "Tall corner return",
+      "status": "PASS",
+      "note": "The wall meets the back through the rounded corner and returns at Z 315 mm without a seam."
+    },
+    {
+      "id": "J009",
+      "pair": "Left slope / top edge",
+      "intent": "Closed lip",
+      "status": "PASS",
+      "note": "Near X -50.5 mm the lip climbs through Z 205.5 mm at the center of the depth. Its crown joins both skins at each resolution."
+    },
+    {
+      "id": "J010",
+      "pair": "Right wall / floor",
+      "intent": "Continuous root",
+      "status": "PASS",
+      "note": "The transverse cut shows the 4 mm wall rolling into the floor at the inner heel. No step below the bearing face."
+    },
+    {
+      "id": "J011",
+      "pair": "Right wall / front",
+      "intent": "Low corner return",
+      "status": "PASS",
+      "note": "Inner and outer skins wrap around the corner and meet the 96 mm high short edge."
+    },
+    {
+      "id": "J012",
+      "pair": "Right wall / back",
+      "intent": "Tall corner return",
+      "status": "PASS",
+      "note": "The wall meets the back through the rounded corner and returns at Z 315 mm without a seam."
+    },
+    {
+      "id": "J013",
+      "pair": "Right slope / top edge",
+      "intent": "Closed lip",
+      "status": "PASS",
+      "note": "Near X 50.5 mm the lip climbs through Z 205.5 mm at the center of the depth. Its crown joins both skins at each resolution."
+    },
+    {
+      "id": "J014",
+      "pair": "Floor proxy / ground",
+      "intent": "Stable simplified footprint",
+      "status": "PASS",
+      "note": "The closed 4 mm high box has four bearing corners and matches the visible support height."
+    },
+    {
+      "id": "J015",
+      "pair": "Front proxy / floor proxy",
+      "intent": "Bound the cavity",
+      "status": "PASS",
+      "note": "The box starts on Z 4 mm and overlaps the floor in plan. It spans the finger hole as a simple solid front stop."
+    },
+    {
+      "id": "J016",
+      "pair": "Back proxy / floor proxy",
+      "intent": "Bound the cavity",
+      "status": "PASS",
+      "note": "The box starts on Z 4 mm and overlaps the floor in plan. The tall stop extends to 315 mm."
+    },
+    {
+      "id": "J017",
+      "pair": "Left short proxy / front proxy",
+      "intent": "Close the front corner",
+      "status": "PASS",
+      "note": "The 4 mm thick short box meets the front stop with 0.5 mm of overlap along both horizontal axes."
+    },
+    {
+      "id": "J018",
+      "pair": "Left short proxy / floor proxy",
+      "intent": "Seat lower wall",
+      "status": "PASS",
+      "note": "The short box sits at Z 4 mm on a 2 mm wide bearing strip."
+    },
+    {
+      "id": "J019",
+      "pair": "Left sloping proxy / floor proxy",
+      "intent": "Seat long wall",
+      "status": "PASS",
+      "note": "The prism lower edge remains on Z 4 mm from Y -100 to 124 mm."
+    },
+    {
+      "id": "J020",
+      "pair": "Left short proxy / sloping proxy",
+      "intent": "Match the low to high transition",
+      "status": "PASS",
+      "note": "The two individually closed convex pieces share the Y -100 mm end face from Z 4 to 96 mm. Their combined section at X -50.5 mm matches over 99.8 percent of the corresponding side region at both levels."
+    },
+    {
+      "id": "J021",
+      "pair": "Left sloping proxy / rear proxy",
+      "intent": "Close the high corner",
+      "status": "PASS",
+      "note": "The prism reaches Z 315 mm and overlaps the rear stop at Y 123.5 to 124 mm. The central compartment stays clear."
+    },
+    {
+      "id": "J022",
+      "pair": "Right short proxy / front proxy",
+      "intent": "Close the front corner",
+      "status": "PASS",
+      "note": "The 4 mm thick short box meets the front stop with 0.5 mm of overlap along both horizontal axes."
+    },
+    {
+      "id": "J023",
+      "pair": "Right short proxy / floor proxy",
+      "intent": "Seat lower wall",
+      "status": "PASS",
+      "note": "The short box sits at Z 4 mm on a 2 mm wide bearing strip."
+    },
+    {
+      "id": "J024",
+      "pair": "Right sloping proxy / floor proxy",
+      "intent": "Seat long wall",
+      "status": "PASS",
+      "note": "The prism lower edge remains on Z 4 mm from Y -100 to 124 mm."
+    },
+    {
+      "id": "J025",
+      "pair": "Right short proxy / sloping proxy",
+      "intent": "Match the low to high transition",
+      "status": "PASS",
+      "note": "The two individually closed convex pieces share the Y -100 mm end face from Z 4 to 96 mm. Their combined section at X 50.5 mm matches over 99.8 percent of the corresponding side region at both levels."
+    },
+    {
+      "id": "J026",
+      "pair": "Right sloping proxy / rear proxy",
+      "intent": "Close the high corner",
+      "status": "PASS",
+      "note": "The prism reaches Z 315 mm and overlaps the rear stop at Y 123.5 to 124 mm. The central compartment stays clear."
+    }
+  ],
+  "evidence_inspected": [
+    "01_hero_blind.png",
+    "02_multiview_sheet.png",
+    "03_clay_wire_sheet.png",
+    "04_closeup_joints.png",
+    "05_cross_section.png",
+    "06_export_reimport_compare.png",
+    "reimport_metrics.json",
+    "metrics.json",
+    "file-magazine-holder.glb",
+    "file-magazine-holder.fbx",
+    "file-magazine-holder_lod1.fbx",
+    "file-magazine-holder_collider.fbx",
+    "textures/albedo.png",
+    "textures/normal.png",
+    "textures/ao.png",
+    "textures/roughness.png",
+    "textures/metallic.png",
+    "textures/metallic_smoothness.png",
+    "previews/hero.webp",
+    "previews/closeup.webp",
+    "previews/front.webp",
+    "previews/back.webp",
+    "previews/side.webp",
+    "previews/top.webp"
+  ],
+  "artifact_sha256": {
+    "file-magazine-holder.fbx": "f0d158c3bd01b30b51b8d8273f3bd5ad5e50c04aa07f4ffa90e37fb7f740c493",
+    "file-magazine-holder.glb": "14fd7ac4425d772153653907303b0ebbf8eb36f5de8ae3fef59a9354100c51a3",
+    "file-magazine-holder_collider.fbx": "b15bc8db5b03fbaf0dabab75bf5ae55ea8b7328137683caf8198e10e379e4dd6",
+    "file-magazine-holder_lod1.fbx": "d756cc879be184a2998944a33445dda40ddae9129f46c56eec4097a5220bfd4d"
+  }
+}

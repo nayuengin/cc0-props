@@ -1,0 +1,275 @@
+{
+  "prop_id": "bean-roasting-pan",
+  "budget_tier": "small",
+  "budget_range_tris": [
+    150,
+    2000
+  ],
+  "triangles": 1888,
+  "polygons": 1020,
+  "vertices": 952,
+  "invalid_vertices": 0,
+  "degenerate_faces": 0,
+  "zero_length_edges": 0,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "loose_vertices": 0,
+  "missing_material_faces": 0,
+  "uv_layers_min": 2,
+  "bbox_min_m": [
+    -0.19,
+    -0.101,
+    0.0
+  ],
+  "bbox_max_m": [
+    0.19,
+    0.101,
+    0.048
+  ],
+  "dimensions_m": [
+    0.38,
+    0.202,
+    0.048
+  ],
+  "center_of_mass_m": [
+    -0.06355,
+    0.0,
+    0.01654
+  ],
+  "stability_margin_m": 0.07128,
+  "wall_mounted": false,
+  "grounded_ok": true,
+  "centered_ok": true,
+  "stable_ok": true,
+  "within_budget": true,
+  "hard_gate_pass": true,
+  "hard_gate_errors": [],
+  "parts": [
+    {
+      "name": "Basin",
+      "triangles": 1152,
+      "vertices": 578,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_bean-roasting-pan"
+      ],
+      "bbox_min_m": [
+        -0.19,
+        -0.101,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.012,
+        0.101,
+        0.048
+      ]
+    },
+    {
+      "name": "Tang",
+      "triangles": 544,
+      "vertices": 274,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_bean-roasting-pan"
+      ],
+      "bbox_min_m": [
+        0.007,
+        -0.0162,
+        0.0103
+      ],
+      "bbox_max_m": [
+        0.19,
+        0.0162,
+        0.0427
+      ]
+    },
+    {
+      "name": "Root fastener",
+      "triangles": 96,
+      "vertices": 50,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_bean-roasting-pan"
+      ],
+      "bbox_min_m": [
+        0.0197,
+        -0.0033,
+        0.0385
+      ],
+      "bbox_max_m": [
+        0.0262,
+        0.0033,
+        0.0413
+      ]
+    },
+    {
+      "name": "End fastener",
+      "triangles": 96,
+      "vertices": 50,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_bean-roasting-pan"
+      ],
+      "bbox_min_m": [
+        0.0337,
+        -0.0033,
+        0.0385
+      ],
+      "bbox_max_m": [
+        0.0402,
+        0.0033,
+        0.0413
+      ]
+    }
+  ],
+  "built_at_utc": "2026-12-26T03:25:19.871029+00:00",
+  "blender_version": "4.5.13 LTS",
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "lod1_triangles": 1304,
+  "collider_triangles": 92,
+  "collider_mode": "convex",
+  "has_glass": false,
+  "has_emission": false,
+  "files": {
+    "fbx": {
+      "name": "bean-roasting-pan.fbx",
+      "bytes": 145228,
+      "sha256": "6e91b48662e46a8b99082c2e705f90a2e10e75da2b1e9125a76e2e2430d269bf"
+    },
+    "glb": {
+      "name": "bean-roasting-pan.glb",
+      "bytes": 2317324,
+      "sha256": "a7adc4598f3b46bbbffe6801f1b20027bf0d9aa741cd39bff01b830567eb46de"
+    },
+    "collider": {
+      "name": "bean-roasting-pan_collider.fbx",
+      "bytes": 14540,
+      "sha256": "d2cecc7d069912524bff4698f7c98531f4856536cf1d36bd560ee4f5062a4ba0"
+    },
+    "lod1": {
+      "name": "bean-roasting-pan_lod1.fbx",
+      "bytes": 109068,
+      "sha256": "b2ebb739ab18d4cef9d70dc1892c2bf2e7c8cab6e1dabefc8885d283444f990c"
+    }
+  },
+  "textures": {
+    "albedo": {
+      "name": "albedo.png",
+      "bytes": 385221
+    },
+    "roughness": {
+      "name": "roughness.png",
+      "bytes": 396461
+    },
+    "metallic": {
+      "name": "metallic.png",
+      "bytes": 7179
+    },
+    "normal": {
+      "name": "normal.png",
+      "bytes": 832778
+    },
+    "ao": {
+      "name": "ao.png",
+      "bytes": 229600
+    },
+    "metallic_smoothness": {
+      "name": "metallic_smoothness.png",
+      "bytes": 562901
+    }
+  },
+  "reimport": {
+    "fbx": {
+      "ok": true,
+      "file": "bean-roasting-pan.fbx",
+      "file_bytes": 145228,
+      "mesh_objects": 1,
+      "vertices": 952,
+      "triangles": 1888,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_bean-roasting-pan"
+      ],
+      "bbox_min_m": [
+        -0.19,
+        -0.101,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.19,
+        0.101,
+        0.048
+      ],
+      "dimensions_m": [
+        0.38,
+        0.202,
+        0.048
+      ]
+    },
+    "lod1": {
+      "ok": true,
+      "file": "bean-roasting-pan_lod1.fbx",
+      "file_bytes": 109068,
+      "mesh_objects": 1,
+      "vertices": 660,
+      "triangles": 1304,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_bean-roasting-pan"
+      ],
+      "bbox_min_m": [
+        -0.19,
+        -0.101,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.19,
+        0.101,
+        0.048
+      ],
+      "dimensions_m": [
+        0.38,
+        0.202,
+        0.048
+      ]
+    },
+    "glb": {
+      "ok": true,
+      "file": "bean-roasting-pan.glb",
+      "file_bytes": 2317324,
+      "mesh_objects": 1,
+      "vertices": 1444,
+      "triangles": 1888,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_bean-roasting-pan"
+      ],
+      "bbox_min_m": [
+        -0.19,
+        -0.101,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.19,
+        0.101,
+        0.048
+      ],
+      "dimensions_m": [
+        0.38,
+        0.202,
+        0.048
+      ]
+    }
+  }
+}

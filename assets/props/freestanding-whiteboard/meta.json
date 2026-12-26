@@ -1,0 +1,57 @@
+{
+  "id": "freestanding-whiteboard",
+  "name_ja": "キャスター付き両面ホワイトボード",
+  "name_en": "Double-Sided Mobile Whiteboard",
+  "category": "office",
+  "budget_tier": "furniture",
+  "tags": [
+    "オフィス",
+    "会議室",
+    "教室",
+    "ホワイトボード",
+    "白板",
+    "両面",
+    "キャスター",
+    "マーカー",
+    "office",
+    "meeting room",
+    "whiteboard",
+    "classroom",
+    "castors",
+    "furniture"
+  ],
+  "description_ja": "幅153cm、奥行62cm、高さ141cmの両面ホワイトボードです。左右の支柱と4個のキャスターで幅140cmの板を支え、手前にマーカー用の受け皿を付けました。板と車輪は固定しています。",
+  "description_en": "A double-sided whiteboard with a 140 × 83 cm panel, a curved marker ledge and four rubber castors. Panel and wheels are fixed. Overall size 153 × 62 × 141 cm.",
+  "license": "CC0-1.0",
+  "triangles": 7994,
+  "lod1_triangles": 5242,
+  "collider_triangles": 144,
+  "dimensions_m": [
+    1.53,
+    0.62,
+    1.41
+  ],
+  "texture_resolution": 2048,
+  "has_lod1": true,
+  "has_glass": false,
+  "has_emission": false,
+  "formats": [
+    "fbx",
+    "glb",
+    "collider",
+    "lod1",
+    "unitypackage"
+  ],
+  "pbr_maps": [
+    "albedo",
+    "ao",
+    "metallic",
+    "metallic_smoothness",
+    "normal",
+    "roughness"
+  ],
+  "script_path": "scripts/props/office/freestanding-whiteboard.py",
+  "hard_gate_pass": true,
+  "unity_verified": true,
+  "unity_version": "2022.3.22f1"
+}

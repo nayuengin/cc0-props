@@ -1,0 +1,215 @@
+{
+  "prop_id": "fortune-bean-packets",
+  "budget_tier": "small",
+  "budget_range_tris": [
+    150,
+    2000
+  ],
+  "triangles": 1920,
+  "polygons": 1024,
+  "vertices": 964,
+  "invalid_vertices": 0,
+  "degenerate_faces": 0,
+  "zero_length_edges": 0,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "loose_vertices": 0,
+  "missing_material_faces": 0,
+  "uv_layers_min": 2,
+  "bbox_min_m": [
+    -0.053,
+    -0.019,
+    0.0
+  ],
+  "bbox_max_m": [
+    0.053,
+    0.019,
+    0.055
+  ],
+  "dimensions_m": [
+    0.106,
+    0.038,
+    0.055
+  ],
+  "center_of_mass_m": [
+    0.0,
+    -0.0,
+    0.01375
+  ],
+  "stability_margin_m": 0.019,
+  "wall_mounted": false,
+  "grounded_ok": true,
+  "centered_ok": true,
+  "stable_ok": true,
+  "within_budget": true,
+  "hard_gate_pass": true,
+  "hard_gate_errors": [],
+  "parts": [
+    {
+      "name": "Folded packets",
+      "triangles": 1920,
+      "vertices": 964,
+      "uv_layers": 2,
+      "smooth_ratio": 0.9375,
+      "materials": [
+        "M_fortune-bean-packets"
+      ],
+      "bbox_min_m": [
+        -0.053,
+        -0.019,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.053,
+        0.019,
+        0.055
+      ]
+    }
+  ],
+  "built_at_utc": "2026-12-26T03:47:41.362582+00:00",
+  "blender_version": "4.5.13 LTS",
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "lod1_triangles": 960,
+  "collider_triangles": 44,
+  "collider_mode": "compound",
+  "has_glass": false,
+  "has_emission": false,
+  "files": {
+    "fbx": {
+      "name": "fortune-bean-packets.fbx",
+      "bytes": 164156,
+      "sha256": "3c668b3f9d5bf59c1147985f0f2593c1eb9f398e287486af20460d02918eac56"
+    },
+    "glb": {
+      "name": "fortune-bean-packets.glb",
+      "bytes": 2659168,
+      "sha256": "0b716c4131df4ff39acc2c0c387db2ec2773e1b7d492027f7b04d7a4c15f147f"
+    },
+    "collider": {
+      "name": "fortune-bean-packets_collider.fbx",
+      "bytes": 14236,
+      "sha256": "9795f5d3518e181e3dbdf67779a3bf0411a4740310faae64ae87405f8430cd8f"
+    },
+    "lod1": {
+      "name": "fortune-bean-packets_lod1.fbx",
+      "bytes": 96636,
+      "sha256": "08b1737906bfa4f57040fd3a576a5ce33accc1c7c87b8b812caa15377d9bf245"
+    }
+  },
+  "textures": {
+    "albedo": {
+      "name": "albedo.png",
+      "bytes": 931415
+    },
+    "roughness": {
+      "name": "roughness.png",
+      "bytes": 382255
+    },
+    "metallic": {
+      "name": "metallic.png",
+      "bytes": 1097
+    },
+    "normal": {
+      "name": "normal.png",
+      "bytes": 807281
+    },
+    "ao": {
+      "name": "ao.png",
+      "bytes": 113782
+    },
+    "metallic_smoothness": {
+      "name": "metallic_smoothness.png",
+      "bytes": 550011
+    }
+  },
+  "reimport": {
+    "fbx": {
+      "ok": true,
+      "file": "fortune-bean-packets.fbx",
+      "file_bytes": 164156,
+      "mesh_objects": 1,
+      "vertices": 964,
+      "triangles": 1920,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_fortune-bean-packets"
+      ],
+      "bbox_min_m": [
+        -0.053,
+        -0.019,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.053,
+        0.019,
+        0.055
+      ],
+      "dimensions_m": [
+        0.106,
+        0.038,
+        0.055
+      ]
+    },
+    "lod1": {
+      "ok": true,
+      "file": "fortune-bean-packets_lod1.fbx",
+      "file_bytes": 96636,
+      "mesh_objects": 1,
+      "vertices": 484,
+      "triangles": 960,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_fortune-bean-packets"
+      ],
+      "bbox_min_m": [
+        -0.053,
+        -0.019,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.053,
+        0.019,
+        0.055
+      ],
+      "dimensions_m": [
+        0.106,
+        0.038,
+        0.055
+      ]
+    },
+    "glb": {
+      "ok": true,
+      "file": "fortune-bean-packets.glb",
+      "file_bytes": 2659168,
+      "mesh_objects": 1,
+      "vertices": 1546,
+      "triangles": 1920,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_fortune-bean-packets"
+      ],
+      "bbox_min_m": [
+        -0.053,
+        -0.019,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.053,
+        0.019,
+        0.055
+      ],
+      "dimensions_m": [
+        0.106,
+        0.038,
+        0.055
+      ]
+    }
+  }
+}

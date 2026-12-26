@@ -1,0 +1,388 @@
+{
+  "prop_id": "fortune-bean-packets",
+  "round": 2,
+  "reviewed_at": "2026-12-26T03:56:27.357900+00:00",
+  "verdict": "PASS",
+  "severity_counts": {
+    "S0": 0,
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+  },
+  "findings": [],
+  "blind_identification": "Two small triangular folded paper packets, yellow and pink, decorated with plum blossoms. The diagonal end seams suggest wrapped sweets or little paper pyramids.",
+  "summary": "The pair reads as two sealed paper parcels. A narrow crease at the pink lower corner resolves into a folded return under magnification. Side and bottom views, through sections and isolated oblique views show the surface closing cleanly. I found two closed, outward shells with no crossed walls in the 1,920-triangle GLB and FBX and the 960-triangle reduced FBX. Neither UV channel had collapsed or overlapping triangle interiors, including checks of both quad diagonals. The enclosed contents cannot be identified through the paper.",
+  "structural_review": {
+    "fastening": "Each packet has a continuous wrapper with two triangular side folds. Their converging edges connect to a central crease running to the tip. A cross section at 18.9 mm shows about 0.53 mm of fold relief on the main mesh and 0.45 mm on the reduced mesh. No loose corner, detached seam or unsealed tip is exposed. The enclosed volume represents an opaque parcel and gives no separate measure of paper gauge.",
+    "load_path": "Each wrapper carries its own volume through the sloping faces and tucked ends into a broad flat bottom. The rolled lower edge widens from 50.22 by 36.22 mm at the floor to 52 by 38 mm at 1 mm above the floor. Both bottoms have downward normals.",
+    "stability": "Each foot covers about 1,817 square mm at zero height. For uniform fill the centroids lie at X = -27 and +27 mm, Y = 0 and height 13.93 mm. Both projections sit 18.11 mm inside the nearest foot edge. Separate closed convex proxies preserve the two supports, each with a footprint intersection over union of 0.9989.",
+    "material_grain_direction": "The white and warm gold blossoms on yellow and cream and red blossoms on pink follow the sloping faces. The fine paper texture continues over the narrow folds and pale underside. Oblique views of both levels preserve the petals and matte highlights with no exposed atlas border. The six 1,024-square maps and embedded channels agree, with zero metal and a mean roughness near 191 out of 255."
+  },
+  "parts_checked": [
+    {
+      "id": "P001",
+      "name": "Yellow flat bottom and rolled edge",
+      "status": "PASS"
+    },
+    {
+      "id": "P002",
+      "name": "Yellow front panel",
+      "status": "PASS"
+    },
+    {
+      "id": "P003",
+      "name": "Yellow back panel",
+      "status": "PASS"
+    },
+    {
+      "id": "P004",
+      "name": "Yellow left triangular return",
+      "status": "PASS"
+    },
+    {
+      "id": "P005",
+      "name": "Yellow right triangular return",
+      "status": "PASS"
+    },
+    {
+      "id": "P006",
+      "name": "Yellow left upper seam",
+      "status": "PASS"
+    },
+    {
+      "id": "P007",
+      "name": "Yellow right upper seam",
+      "status": "PASS"
+    },
+    {
+      "id": "P008",
+      "name": "Yellow sealed point",
+      "status": "PASS"
+    },
+    {
+      "id": "P009",
+      "name": "Yellow blossom print and paper finish",
+      "status": "PASS"
+    },
+    {
+      "id": "P010",
+      "name": "Yellow individual convex proxy",
+      "status": "PASS"
+    },
+    {
+      "id": "P011",
+      "name": "Pink flat bottom and rolled edge",
+      "status": "PASS"
+    },
+    {
+      "id": "P012",
+      "name": "Pink front panel",
+      "status": "PASS"
+    },
+    {
+      "id": "P013",
+      "name": "Pink back panel",
+      "status": "PASS"
+    },
+    {
+      "id": "P014",
+      "name": "Pink left triangular return",
+      "status": "PASS"
+    },
+    {
+      "id": "P015",
+      "name": "Pink right triangular return",
+      "status": "PASS"
+    },
+    {
+      "id": "P016",
+      "name": "Pink left upper seam",
+      "status": "PASS"
+    },
+    {
+      "id": "P017",
+      "name": "Pink right upper seam",
+      "status": "PASS"
+    },
+    {
+      "id": "P018",
+      "name": "Pink sealed point",
+      "status": "PASS"
+    },
+    {
+      "id": "P019",
+      "name": "Pink blossom print and paper finish",
+      "status": "PASS"
+    },
+    {
+      "id": "P020",
+      "name": "Pink individual convex proxy",
+      "status": "PASS"
+    }
+  ],
+  "joints_checked": [
+    {
+      "id": "J001",
+      "pair": "Yellow bottom / floor",
+      "intent": "seat",
+      "status": "PASS",
+      "note": "The flat foot lies at zero height beneath X = -27 mm in both detail levels. Its projected center has an 18.11 mm margin."
+    },
+    {
+      "id": "J002",
+      "pair": "Yellow front panel / bottom",
+      "intent": "rolled fold",
+      "status": "PASS",
+      "note": "The bottom turns up to the sloping face through the first millimeter. The edge stays closed from one corner to the other."
+    },
+    {
+      "id": "J003",
+      "pair": "Yellow back panel / bottom",
+      "intent": "rolled fold",
+      "status": "PASS",
+      "note": "The bottom turns up to the sloping face through the first millimeter. The edge stays closed from one corner to the other."
+    },
+    {
+      "id": "J004",
+      "pair": "Yellow left return / bottom",
+      "intent": "tuck",
+      "status": "PASS",
+      "note": "The lower end rolls out to X = -53 mm at 1 mm height. The corner closes on the same shell as the bottom."
+    },
+    {
+      "id": "J005",
+      "pair": "Yellow left return / front panel",
+      "intent": "diagonal fold",
+      "status": "PASS",
+      "note": "At 10.01 mm height the diagonal crosses about 10 mm from the midline. A shallow ridge survives reduction and runs to the central crease without crossing the adjoining face."
+    },
+    {
+      "id": "J006",
+      "pair": "Yellow left return / back panel",
+      "intent": "diagonal fold",
+      "status": "PASS",
+      "note": "At 10.01 mm height the diagonal crosses about 10 mm from the midline. A shallow ridge survives reduction and runs to the central crease without crossing the adjoining face."
+    },
+    {
+      "id": "J007",
+      "pair": "Yellow left return / upper seam",
+      "intent": "fold convergence",
+      "status": "PASS",
+      "note": "The two diagonal legs meet near the center at 18.9 mm height. The indentation above them continues toward the point without an exposed cut."
+    },
+    {
+      "id": "J008",
+      "pair": "Yellow left seam / sealed point",
+      "intent": "closure",
+      "status": "PASS",
+      "note": "The seam is still recessed at 36.4 mm height. At 54.7 mm the packet retains a finite section about 0.8 by 0.6 mm before closing at 55 mm."
+    },
+    {
+      "id": "J009",
+      "pair": "Yellow right return / bottom",
+      "intent": "tuck",
+      "status": "PASS",
+      "note": "The lower end rolls out to X = -1 mm at 1 mm height. The corner closes on the same shell as the bottom."
+    },
+    {
+      "id": "J010",
+      "pair": "Yellow right return / front panel",
+      "intent": "diagonal fold",
+      "status": "PASS",
+      "note": "At 10.01 mm height the diagonal crosses about 10 mm from the midline. A shallow ridge survives reduction and runs to the central crease without crossing the adjoining face."
+    },
+    {
+      "id": "J011",
+      "pair": "Yellow right return / back panel",
+      "intent": "diagonal fold",
+      "status": "PASS",
+      "note": "At 10.01 mm height the diagonal crosses about 10 mm from the midline. A shallow ridge survives reduction and runs to the central crease without crossing the adjoining face."
+    },
+    {
+      "id": "J012",
+      "pair": "Yellow right return / upper seam",
+      "intent": "fold convergence",
+      "status": "PASS",
+      "note": "The two diagonal legs meet near the center at 18.9 mm height. The indentation above them continues toward the point without an exposed cut."
+    },
+    {
+      "id": "J013",
+      "pair": "Yellow right seam / sealed point",
+      "intent": "closure",
+      "status": "PASS",
+      "note": "The seam is still recessed at 36.4 mm height. At 54.7 mm the packet retains a finite section about 0.8 by 0.6 mm before closing at 55 mm."
+    },
+    {
+      "id": "J014",
+      "pair": "Yellow front and back / sealed point",
+      "intent": "closure",
+      "status": "PASS",
+      "note": "The sloping faces taper into a shared closed tip. Neither level exposes an internal surface or a floating cap."
+    },
+    {
+      "id": "J015",
+      "pair": "Yellow blossom print / wrapper",
+      "intent": "surface registration",
+      "status": "PASS",
+      "note": "Main and reduced oblique views preserve the blossom silhouettes across the sloped face. The faint pattern continues over the tucked ends and underside."
+    },
+    {
+      "id": "J016",
+      "pair": "Yellow convex proxy / parcel",
+      "intent": "outer envelope",
+      "status": "PASS",
+      "note": "A separate closed 22-triangle hull reaches the floor and the 55 mm tip. Its support footprint matches the individual packet to 0.9989 intersection over union."
+    },
+    {
+      "id": "J017",
+      "pair": "Pink bottom / floor",
+      "intent": "seat",
+      "status": "PASS",
+      "note": "The flat foot lies at zero height beneath X = 27 mm in both detail levels. Its projected center has an 18.11 mm margin."
+    },
+    {
+      "id": "J018",
+      "pair": "Pink front panel / bottom",
+      "intent": "rolled fold",
+      "status": "PASS",
+      "note": "The bottom turns up to the sloping face through the first millimeter. The edge stays closed from one corner to the other."
+    },
+    {
+      "id": "J019",
+      "pair": "Pink back panel / bottom",
+      "intent": "rolled fold",
+      "status": "PASS",
+      "note": "The bottom turns up to the sloping face through the first millimeter. The edge stays closed from one corner to the other."
+    },
+    {
+      "id": "J020",
+      "pair": "Pink left return / bottom",
+      "intent": "tuck",
+      "status": "PASS",
+      "note": "The lower end rolls out to X = 1 mm at 1 mm height. The corner closes on the same shell as the bottom."
+    },
+    {
+      "id": "J021",
+      "pair": "Pink left return / front panel",
+      "intent": "diagonal fold",
+      "status": "PASS",
+      "note": "At 10.01 mm height the diagonal crosses about 10 mm from the midline. A shallow ridge survives reduction and runs to the central crease without crossing the adjoining face."
+    },
+    {
+      "id": "J022",
+      "pair": "Pink left return / back panel",
+      "intent": "diagonal fold",
+      "status": "PASS",
+      "note": "At 10.01 mm height the diagonal crosses about 10 mm from the midline. A shallow ridge survives reduction and runs to the central crease without crossing the adjoining face."
+    },
+    {
+      "id": "J023",
+      "pair": "Pink left return / upper seam",
+      "intent": "fold convergence",
+      "status": "PASS",
+      "note": "The two diagonal legs meet near the center at 18.9 mm height. The indentation above them continues toward the point without an exposed cut."
+    },
+    {
+      "id": "J024",
+      "pair": "Pink left seam / sealed point",
+      "intent": "closure",
+      "status": "PASS",
+      "note": "The seam is still recessed at 36.4 mm height. At 54.7 mm the packet retains a finite section about 0.8 by 0.6 mm before closing at 55 mm."
+    },
+    {
+      "id": "J025",
+      "pair": "Pink right return / bottom",
+      "intent": "tuck",
+      "status": "PASS",
+      "note": "The lower end rolls out to X = 53 mm at 1 mm height. The corner closes on the same shell as the bottom."
+    },
+    {
+      "id": "J026",
+      "pair": "Pink right return / front panel",
+      "intent": "diagonal fold",
+      "status": "PASS",
+      "note": "At 10.01 mm height the diagonal crosses about 10 mm from the midline. A shallow ridge survives reduction and runs to the central crease without crossing the adjoining face."
+    },
+    {
+      "id": "J027",
+      "pair": "Pink right return / back panel",
+      "intent": "diagonal fold",
+      "status": "PASS",
+      "note": "At 10.01 mm height the diagonal crosses about 10 mm from the midline. A shallow ridge survives reduction and runs to the central crease without crossing the adjoining face."
+    },
+    {
+      "id": "J028",
+      "pair": "Pink right return / upper seam",
+      "intent": "fold convergence",
+      "status": "PASS",
+      "note": "The two diagonal legs meet near the center at 18.9 mm height. The indentation above them continues toward the point without an exposed cut."
+    },
+    {
+      "id": "J029",
+      "pair": "Pink right seam / sealed point",
+      "intent": "closure",
+      "status": "PASS",
+      "note": "The seam is still recessed at 36.4 mm height. At 54.7 mm the packet retains a finite section about 0.8 by 0.6 mm before closing at 55 mm."
+    },
+    {
+      "id": "J030",
+      "pair": "Pink front and back / sealed point",
+      "intent": "closure",
+      "status": "PASS",
+      "note": "The sloping faces taper into a shared closed tip. Neither level exposes an internal surface or a floating cap."
+    },
+    {
+      "id": "J031",
+      "pair": "Pink blossom print / wrapper",
+      "intent": "surface registration",
+      "status": "PASS",
+      "note": "Main and reduced oblique views preserve the blossom silhouettes across the sloped face. The faint pattern continues over the tucked ends and underside."
+    },
+    {
+      "id": "J032",
+      "pair": "Pink convex proxy / parcel",
+      "intent": "outer envelope",
+      "status": "PASS",
+      "note": "A separate closed 22-triangle hull reaches the floor and the 55 mm tip. Its support footprint matches the individual packet to 0.9989 intersection over union."
+    },
+    {
+      "id": "J033",
+      "pair": "Yellow packet / pink packet",
+      "intent": "separate supports",
+      "status": "PASS",
+      "note": "The main and reduced wrappers stop at X = -1 and +1 mm along their closest edges. The two collision hulls preserve the 2 mm gap."
+    }
+  ],
+  "evidence_inspected": [
+    "01_hero_blind.png",
+    "02_multiview_sheet.png",
+    "03_clay_wire_sheet.png",
+    "04_closeup_joints.png",
+    "05_cross_section.png",
+    "06_export_reimport_compare.png",
+    "reimport_metrics.json",
+    "metrics.json",
+    "fortune-bean-packets.glb",
+    "fortune-bean-packets.fbx",
+    "fortune-bean-packets_lod1.fbx",
+    "fortune-bean-packets_collider.fbx",
+    "textures/albedo.png",
+    "textures/normal.png",
+    "textures/ao.png",
+    "textures/roughness.png",
+    "textures/metallic.png",
+    "textures/metallic_smoothness.png",
+    "previews/hero.webp",
+    "previews/closeup.webp",
+    "previews/front.webp",
+    "previews/back.webp",
+    "previews/side.webp",
+    "previews/top.webp"
+  ],
+  "artifact_sha256": {
+    "fortune-bean-packets.fbx": "3c668b3f9d5bf59c1147985f0f2593c1eb9f398e287486af20460d02918eac56",
+    "fortune-bean-packets.glb": "0b716c4131df4ff39acc2c0c387db2ec2773e1b7d492027f7b04d7a4c15f147f",
+    "fortune-bean-packets_collider.fbx": "9795f5d3518e181e3dbdf67779a3bf0411a4740310faae64ae87405f8430cd8f",
+    "fortune-bean-packets_lod1.fbx": "08b1737906bfa4f57040fd3a576a5ce33accc1c7c87b8b812caa15377d9bf245"
+  }
+}

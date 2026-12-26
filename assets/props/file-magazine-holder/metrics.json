@@ -1,0 +1,215 @@
+{
+  "prop_id": "file-magazine-holder",
+  "budget_tier": "small",
+  "budget_range_tris": [
+    150,
+    2000
+  ],
+  "triangles": 1708,
+  "polygons": 934,
+  "vertices": 854,
+  "invalid_vertices": 0,
+  "degenerate_faces": 0,
+  "zero_length_edges": 0,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "loose_vertices": 0,
+  "missing_material_faces": 0,
+  "uv_layers_min": 2,
+  "bbox_min_m": [
+    -0.0525,
+    -0.1275,
+    0.0
+  ],
+  "bbox_max_m": [
+    0.0525,
+    0.1275,
+    0.315
+  ],
+  "dimensions_m": [
+    0.105,
+    0.255,
+    0.315
+  ],
+  "center_of_mass_m": [
+    -0.0,
+    0.02541,
+    0.10086
+  ],
+  "stability_margin_m": 0.0525,
+  "wall_mounted": false,
+  "grounded_ok": true,
+  "centered_ok": true,
+  "stable_ok": true,
+  "within_budget": true,
+  "hard_gate_pass": true,
+  "hard_gate_errors": [],
+  "parts": [
+    {
+      "name": "Ivory shell",
+      "triangles": 1708,
+      "vertices": 854,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_file-magazine-holder"
+      ],
+      "bbox_min_m": [
+        -0.0525,
+        -0.1275,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.0525,
+        0.1275,
+        0.315
+      ]
+    }
+  ],
+  "built_at_utc": "2026-12-26T03:26:42.650111+00:00",
+  "blender_version": "4.5.13 LTS",
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "lod1_triangles": 1244,
+  "collider_triangles": 92,
+  "collider_mode": "convex",
+  "has_glass": false,
+  "has_emission": false,
+  "files": {
+    "fbx": {
+      "name": "file-magazine-holder.fbx",
+      "bytes": 138428,
+      "sha256": "f0d158c3bd01b30b51b8d8273f3bd5ad5e50c04aa07f4ffa90e37fb7f740c493"
+    },
+    "glb": {
+      "name": "file-magazine-holder.glb",
+      "bytes": 712832,
+      "sha256": "14fd7ac4425d772153653907303b0ebbf8eb36f5de8ae3fef59a9354100c51a3"
+    },
+    "collider": {
+      "name": "file-magazine-holder_collider.fbx",
+      "bytes": 23116,
+      "sha256": "b15bc8db5b03fbaf0dabab75bf5ae55ea8b7328137683caf8198e10e379e4dd6"
+    },
+    "lod1": {
+      "name": "file-magazine-holder_lod1.fbx",
+      "bytes": 106172,
+      "sha256": "d756cc879be184a2998944a33445dda40ddae9129f46c56eec4097a5220bfd4d"
+    }
+  },
+  "textures": {
+    "albedo": {
+      "name": "albedo.png",
+      "bytes": 362473
+    },
+    "roughness": {
+      "name": "roughness.png",
+      "bytes": 9005
+    },
+    "metallic": {
+      "name": "metallic.png",
+      "bytes": 1097
+    },
+    "normal": {
+      "name": "normal.png",
+      "bytes": 44550
+    },
+    "ao": {
+      "name": "ao.png",
+      "bytes": 111602
+    },
+    "metallic_smoothness": {
+      "name": "metallic_smoothness.png",
+      "bytes": 13459
+    }
+  },
+  "reimport": {
+    "fbx": {
+      "ok": true,
+      "file": "file-magazine-holder.fbx",
+      "file_bytes": 138428,
+      "mesh_objects": 1,
+      "vertices": 854,
+      "triangles": 1708,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_file-magazine-holder"
+      ],
+      "bbox_min_m": [
+        -0.0525,
+        -0.1275,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.0525,
+        0.1275,
+        0.315
+      ],
+      "dimensions_m": [
+        0.105,
+        0.255,
+        0.315
+      ]
+    },
+    "lod1": {
+      "ok": true,
+      "file": "file-magazine-holder_lod1.fbx",
+      "file_bytes": 106172,
+      "mesh_objects": 1,
+      "vertices": 622,
+      "triangles": 1244,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_file-magazine-holder"
+      ],
+      "bbox_min_m": [
+        -0.0525,
+        -0.1275,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.0525,
+        0.1275,
+        0.315
+      ],
+      "dimensions_m": [
+        0.105,
+        0.255,
+        0.315
+      ]
+    },
+    "glb": {
+      "ok": true,
+      "file": "file-magazine-holder.glb",
+      "file_bytes": 712832,
+      "mesh_objects": 1,
+      "vertices": 1162,
+      "triangles": 1708,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_file-magazine-holder"
+      ],
+      "bbox_min_m": [
+        -0.0525,
+        -0.1275,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.0525,
+        0.1275,
+        0.315
+      ],
+      "dimensions_m": [
+        0.105,
+        0.255,
+        0.315
+      ]
+    }
+  }
+}

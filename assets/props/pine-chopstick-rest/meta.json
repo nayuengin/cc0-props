@@ -1,0 +1,60 @@
+{
+  "id": "pine-chopstick-rest",
+  "name_ja": "松の絵の白磁箸置き",
+  "name_en": "Pine Motif Porcelain Chopstick Rest",
+  "category": "new-year",
+  "budget_tier": "small",
+  "tags": [
+    "正月",
+    "お正月",
+    "箸置き",
+    "松",
+    "白磁",
+    "藍",
+    "和食器",
+    "祝い箸",
+    "食卓",
+    "新年",
+    "new year",
+    "chopstick rest",
+    "hashioki",
+    "pine",
+    "porcelain",
+    "tableware",
+    "japanese"
+  ],
+  "description_ja": "お正月の食卓に添える、幅5.4cmの白磁の箸置きです。藍色の縁取りの内側に松を描き、箸を受ける中央をゆるくくぼませました。",
+  "description_en": "A white porcelain chopstick rest for the New Year table. An indigo border frames a painted pine on the front. The 5.4 cm bridge dips gently in the middle to cradle the chopsticks.",
+  "license": "CC0-1.0",
+  "triangles": 1848,
+  "lod1_triangles": 920,
+  "collider_triangles": 60,
+  "dimensions_m": [
+    0.054,
+    0.022,
+    0.018
+  ],
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "has_glass": false,
+  "has_emission": false,
+  "formats": [
+    "fbx",
+    "glb",
+    "collider",
+    "lod1",
+    "unitypackage"
+  ],
+  "pbr_maps": [
+    "albedo",
+    "ao",
+    "metallic",
+    "metallic_smoothness",
+    "normal",
+    "roughness"
+  ],
+  "script_path": "scripts/props/new-year/pine-chopstick-rest.py",
+  "hard_gate_pass": true,
+  "unity_verified": true,
+  "unity_version": "2022.3.22f1"
+}

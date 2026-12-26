@@ -1,0 +1,106 @@
+{
+  "prop_id": "wooden-ema-board",
+  "round": 1,
+  "reviewed_at": "2026-12-26T12:07:49+09:00",
+  "blind_identification": "A house-shaped wooden ema prayer plaque with a hanging hole, a flowering plum branch and a rising sun.",
+  "evidence_inspected": [
+    "01_hero_blind.png",
+    "02_multiview_sheet.png",
+    "03_clay_wire_sheet.png",
+    "04_closeup_joints.png",
+    "05_cross_section.png",
+    "06_export_reimport_compare.png"
+  ],
+  "parts_checked": [
+    {
+      "id": "0a",
+      "name": "Body, blank reverse and tapered side edges",
+      "status": "PASS"
+    },
+    {
+      "id": "0b",
+      "name": "Gable, peak, shoulders and edge bevels",
+      "status": "PASS"
+    },
+    {
+      "id": "0c",
+      "name": "Through eye and both eased entries",
+      "status": "PASS"
+    },
+    {
+      "id": "0d",
+      "name": "Plum branch, three flowers, buds and sun print",
+      "status": "PASS"
+    },
+    {
+      "id": "0e",
+      "name": "Flat underside and bottom corners",
+      "status": "PASS"
+    }
+  ],
+  "joints_checked": [
+    {
+      "id": "J01",
+      "pair": "0a to 0b",
+      "intent": "Carry the gable over both shoulders",
+      "status": "PASS",
+      "note": "Continuous rounded outer edge between faces Y -4.5 and +4.5. The straight side bands reach Y +/-3.3 before turning through 1.2 mm bevels. No cracks or folded shading at either shoulder or peak."
+    },
+    {
+      "id": "J02",
+      "pair": "0b to 0c",
+      "intent": "Provide a complete hanging bridge",
+      "status": "PASS",
+      "note": "Hole centered X0 Z83. Mid-bore radius 5, easing to 5.78 on either face. 32 and 20 radial segments. Through rays clear the center and X4.85 in both. X5.1 hits either return. Centerline wood remaining above is 8 mm."
+    },
+    {
+      "id": "J03",
+      "pair": "0a to 0d",
+      "intent": "Keep the motif attached to the front",
+      "status": "PASS",
+      "note": "One painted surface. The left branch meets the bevel at Z about 7. Its boundary softens into the side across less than a texel. In a 0.025 mm vertical scan from Z4 to 14 the minimum green channel rises from 114 at Y -3.3 to at least 181 by Y -3.2. No separate side stripe or rear ghost. Sun and flower samples agree between levels."
+    },
+    {
+      "id": "J04",
+      "pair": "0a to 0e",
+      "intent": "Terminate both sides in one bearing edge",
+      "status": "PASS",
+      "note": "The two lower rounds meet the bearing strip at X +/-68.1 in both levels. No hanging corner, internal edge or gap in the underside."
+    },
+    {
+      "id": "J05",
+      "pair": "0e to ground",
+      "intent": "Seat the board",
+      "status": "PASS",
+      "note": "Two coplanar bearing triangles. All four contact vertices at zero in both visual files, the lower LOD and the convex proxy."
+    }
+  ],
+  "findings": [],
+  "summary": "The gabled outline, central eye and plum-and-sun print identify an ema even in reduced and grayscale views. The flat reverse remains clear. Checked the entire edge, eye, contact strip, print and all five corners under oblique light and magnification in both meshes.",
+  "structural_review": {
+    "fastening": "One continuous board with a drilled and eased hole. The print follows the front surface and needs no separate fasteners. No hardware or cord is modeled.",
+    "load_path": "The unbroken bridge above the eye can take a cord. A vertical section at X0, Y0 gives solid Z0..78, clear Z78..88 and solid Z88..96. The lower edge also provides flat support.",
+    "stability": "Narrow upright footprint as expected for a hanging plaque. The volume centroid projects to the middle of the 136.2 by 6.6 contact strip at Z0 in both meshes, leaving 3.3 mm to the nearer edge. Collider matches the strip exactly.",
+    "material_grain_direction": "Light horizontal grain crosses both broad faces with a change of cut at the sloped roof. Plum blossoms and branches, buds and the outlined sun read as ink on wood. Grain and unprinted space remain visible on the reverse."
+  },
+  "measurements": {
+    "sha256": {
+      "wooden-ema-board.glb": "37ab57659bd4828546886b9afa19cce2e71a48d73fcccd7257ece6fb407499f3",
+      "wooden-ema-board.fbx": "55d8c03b5efda2ba9143f4e9381b9e04eddaa0127f279c4720ee0f4eaec8d9b9",
+      "wooden-ema-board_lod1.fbx": "21703789b01cd014d9230739da7672079f21a0f05f4756e67387e6e580ca9102",
+      "wooden-ema-board_collider.fbx": "e675c4b5eb3ccf09cf3b07913b528ded53a670c063365d8756cb819e2a3596d7"
+    },
+    "method": "Six raw views and supplemental magnified projections, sections and bilinear map samples from the exports. Dimensions in mm, Y-up source metres converted by (X,-Z,Y) x 1000. Component indices are zero-based in FBX connectivity order. Triangle indices use polygon order and fan diagonals unless specified. Static mesh and texture assessment only.",
+    "geometry": "148 x 9 x 96. Full FBX and GLB 1540 triangles, LOD1 540. Single closed outward shell at each level, all edges paired. No strict crossings, duplicate triangles or planar overlays. GLB positions identical to FBX, corner normal delta below 0.000056. Minimum normal alignment 0.9727 and 0.9000.",
+    "uv": "Matching UV0 and UV1 within each file, about 67.24 percent coverage. No positive-area overlaps, degenerate triangles or excursions. Maximum stretch ratios 5.17 and 2.71 are on the small outer roll near the shoulder. Broad planar print, ring contours and grain remain coherent in alternating close projections.",
+    "maps": "1024 square. Embedded color, normal and packed ORM match external channels. Smoothness is inverse roughness. 153 barycentric samples per triangle per FBX level. Metallic zero throughout. Front sun RGB (231,122,62) at X34 Z58 versus (248,219,173) on reverse. Roughness 91 and 128. Slight mottling within the 10 mm bore is confined to its shadow and does not obscure the lip or print in close and ten-view distance checks.",
+    "collider": "Single closed convex 64-triangle hull. Z0..96, width 146.995, depth 9, largest display vertex offset from a hull plane 1.538. All four ground corners coincide with both visual meshes, area 898.92 square mm. As a simple proxy the hull spans the small cord opening."
+  },
+  "verdict": "PASS",
+  "severity_counts": {
+    "S0": 0,
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+  }
+}

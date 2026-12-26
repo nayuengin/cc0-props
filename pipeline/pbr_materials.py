@@ -30,6 +30,40 @@ def _init_mat(name: str) -> tuple[bpy.types.Material, bpy.types.NodeTree, bpy.ty
     return mat, nt, bsdf, out
 
 
+def mat_relief(name, colour, height, roughness, metallic=0):
+    """Feed a procedural linear RGB atlas and texel-height field into the common baker."""
+    h, w = height.shape
+    assert colour.shape == (h, w, 3)
+    dy, dx = np.gradient(height)
+    normal = np.stack((-dx, -dy, np.ones_like(dx)), axis=2)
+    normal *= .5 / np.linalg.norm(normal, axis=2, keepdims=True)
+    normal += .5
+    mat, nt, bsdf, _ = _init_mat(name)
+    uv = nt.nodes.new("ShaderNodeUVMap")
+    uv.uv_map = "UVMap"
+    surface = nt.nodes.new("ShaderNodeNormalMap")
+    surface.uv_map = uv.uv_map
+    nt.links.new(surface.outputs[0], bsdf.inputs["Normal"])
+    for rgb, channel, values, socket in [
+        (colour, "Metallic", metallic, bsdf.inputs["Base Color"]),
+        (normal, "Roughness", roughness, surface.inputs["Color"]),
+    ]:
+        pixels = np.empty((h, w, 4), np.float32)
+        pixels[..., :3], pixels[..., 3] = rgb, values
+        assert np.isfinite(pixels).all()
+        image = bpy.data.images.new(name+" "+channel, width=w, height=h, alpha=True, float_buffer=True)
+        image.colorspace_settings.name = "Non-Color"
+        image.alpha_mode = "CHANNEL_PACKED"
+        image.pixels.foreach_set(pixels.clip(0, 1).ravel())
+        image.update()
+        tex = nt.nodes.new("ShaderNodeTexImage")
+        tex.image = image
+        nt.links.new(uv.outputs[0], tex.inputs["Vector"])
+        nt.links.new(tex.outputs["Color"], socket)
+        nt.links.new(tex.outputs["Alpha"], bsdf.inputs[channel])
+    return mat
+
+
 def _add_obj_coord(nt: bpy.types.NodeTree, scale: tuple[float, float, float] = (1.0, 1.0, 1.0),
                    seed: float = 0.0) -> bpy.types.NodeSocket:
     tc = nt.nodes.new("ShaderNodeTexCoord")
@@ -758,6 +792,7 @@ def bake_prop_pbr(
     prop_id: str,
     out_tex_dir: Path,
     resolution: int = 1024,
+    ao_samples: int = 16,
 ) -> dict[str, Path]:
     """Bake all procedural PBR maps for opaque_objs onto one unified atlas and re-wire to baked Image PBR."""
     out_tex_dir.mkdir(parents=True, exist_ok=True)
@@ -883,7 +918,13 @@ def bake_prop_pbr(
         # 4. Normal (Tangent Space OpenGL +Y)
         bake_image("normal", "NORMAL", "Non-Color", samples=4)
         # 5. Ambient Occlusion (Cycles raytraced)
-        bake_image("ao", "AO", "Non-Color", samples=16)
+        adaptive = scene.cycles.use_adaptive_sampling
+        try:
+            if ao_samples > 16:
+                scene.cycles.use_adaptive_sampling = False
+            bake_image("ao", "AO", "Non-Color", samples=ao_samples)
+        finally:
+            scene.cycles.use_adaptive_sampling = adaptive
         # 6. Optional Emission
         has_emit = _has_emission(mats)
         if has_emit:

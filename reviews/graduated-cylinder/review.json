@@ -1,0 +1,484 @@
+{
+  "prop_id": "graduated-cylinder",
+  "round": 2,
+  "reviewed_at": "2026-12-26T02:56:54.188154+00:00",
+  "verdict": "PASS",
+  "severity_counts": {
+    "S0": 0,
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+  },
+  "findings": [],
+  "blind_identification": "An open graduated laboratory cylinder with a small pouring lip, blue scale marks and a blue hexagonal foot.",
+  "summary": "The spout, hexagonal stand and 26 graduated strokes read clearly at the displayed scale. The transparent wall is subtler against the dark background than in the reimport views. GLB and FBX have 1,960 triangles, the reduced FBX has 1,768 and all preserve 28 closed shells. Winding, normals and both UV channels were checked on the individual glass and opaque meshes, including both FBX triangulations. Each mesh is free of zero-area or overlapping UV triangles. Separate objects reuse UV space.",
+  "structural_review": {
+    "fastening": "The tube sits in a recessed 15 mm socket. Its lower chamfer clears the collar. All 26 strokes follow the glass facets and terminate on the outer skin, clear of the bore.",
+    "load_path": "The continuous spout and tube transfer to a solid 6.06 mm central glass bottom, then into the horizontal seat and the underside perimeter of the stand.",
+    "stability": "The uniform-density centroid falls within the hexagonal support by over 42.35 mm. A separate hexagonal proxy supports the narrow upper collision hull. Both meet at 14 mm and the foot starts at zero. The hulls represent the exterior bulk, bridging the open bore and omitting the local spout projection of about 12 mm at its tip.",
+    "material_grain_direction": "GLB and both FBX files retain distinct transparent and opaque materials with glass alpha 0.26. The six 1024-pixel maps match the packed channels. Enamel roughness near 63/255 and stand roughness near 82/255 suit the clean molded surfaces."
+  },
+  "parts_checked": [
+    {
+      "id": "P001",
+      "name": "Hexagonal standing rim",
+      "status": "PASS"
+    },
+    {
+      "id": "P002",
+      "name": "Recessed base plate",
+      "status": "PASS"
+    },
+    {
+      "id": "P003",
+      "name": "Raised socket",
+      "status": "PASS"
+    },
+    {
+      "id": "P004",
+      "name": "Glass bottom",
+      "status": "PASS"
+    },
+    {
+      "id": "P005",
+      "name": "Hollow tube",
+      "status": "PASS"
+    },
+    {
+      "id": "P006",
+      "name": "Rolled mouth",
+      "status": "PASS"
+    },
+    {
+      "id": "P007",
+      "name": "Pouring spout",
+      "status": "PASS"
+    },
+    {
+      "id": "P008",
+      "name": "Major graduation at 39 mm",
+      "status": "PASS"
+    },
+    {
+      "id": "P009",
+      "name": "Minor graduation at 48 mm",
+      "status": "PASS"
+    },
+    {
+      "id": "P010",
+      "name": "Minor graduation at 57 mm",
+      "status": "PASS"
+    },
+    {
+      "id": "P011",
+      "name": "Minor graduation at 66 mm",
+      "status": "PASS"
+    },
+    {
+      "id": "P012",
+      "name": "Minor graduation at 75 mm",
+      "status": "PASS"
+    },
+    {
+      "id": "P013",
+      "name": "Major graduation at 84 mm",
+      "status": "PASS"
+    },
+    {
+      "id": "P014",
+      "name": "Minor graduation at 93 mm",
+      "status": "PASS"
+    },
+    {
+      "id": "P015",
+      "name": "Minor graduation at 102 mm",
+      "status": "PASS"
+    },
+    {
+      "id": "P016",
+      "name": "Minor graduation at 111 mm",
+      "status": "PASS"
+    },
+    {
+      "id": "P017",
+      "name": "Minor graduation at 120 mm",
+      "status": "PASS"
+    },
+    {
+      "id": "P018",
+      "name": "Major graduation at 129 mm",
+      "status": "PASS"
+    },
+    {
+      "id": "P019",
+      "name": "Minor graduation at 138 mm",
+      "status": "PASS"
+    },
+    {
+      "id": "P020",
+      "name": "Minor graduation at 147 mm",
+      "status": "PASS"
+    },
+    {
+      "id": "P021",
+      "name": "Minor graduation at 156 mm",
+      "status": "PASS"
+    },
+    {
+      "id": "P022",
+      "name": "Minor graduation at 165 mm",
+      "status": "PASS"
+    },
+    {
+      "id": "P023",
+      "name": "Major graduation at 174 mm",
+      "status": "PASS"
+    },
+    {
+      "id": "P024",
+      "name": "Minor graduation at 183 mm",
+      "status": "PASS"
+    },
+    {
+      "id": "P025",
+      "name": "Minor graduation at 192 mm",
+      "status": "PASS"
+    },
+    {
+      "id": "P026",
+      "name": "Minor graduation at 201 mm",
+      "status": "PASS"
+    },
+    {
+      "id": "P027",
+      "name": "Minor graduation at 210 mm",
+      "status": "PASS"
+    },
+    {
+      "id": "P028",
+      "name": "Major graduation at 219 mm",
+      "status": "PASS"
+    },
+    {
+      "id": "P029",
+      "name": "Minor graduation at 228 mm",
+      "status": "PASS"
+    },
+    {
+      "id": "P030",
+      "name": "Minor graduation at 237 mm",
+      "status": "PASS"
+    },
+    {
+      "id": "P031",
+      "name": "Minor graduation at 246 mm",
+      "status": "PASS"
+    },
+    {
+      "id": "P032",
+      "name": "Minor graduation at 255 mm",
+      "status": "PASS"
+    },
+    {
+      "id": "P033",
+      "name": "Major graduation at 264 mm",
+      "status": "PASS"
+    },
+    {
+      "id": "P034",
+      "name": "Base collision hull",
+      "status": "PASS"
+    },
+    {
+      "id": "P035",
+      "name": "Barrel collision hull",
+      "status": "PASS"
+    }
+  ],
+  "joints_checked": [
+    {
+      "id": "J001",
+      "pair": "Hexagonal rim / floor",
+      "intent": "support",
+      "status": "PASS",
+      "note": "All six sides of the lower band meet the ground. The 2 mm relief keeps the central underside off the floor."
+    },
+    {
+      "id": "J002",
+      "pair": "Rim / plate",
+      "intent": "integral base",
+      "status": "PASS",
+      "note": "The beveled perimeter ties into the plate with no open edges. The center retains 8 mm of material below the socket."
+    },
+    {
+      "id": "J003",
+      "pair": "Plate / socket",
+      "intent": "integral collar",
+      "status": "PASS",
+      "note": "The outer transition tapers from 33 to 31.5 mm radius. The top chamfer leaves an annular lip."
+    },
+    {
+      "id": "J004",
+      "pair": "Glass bottom / socket floor",
+      "intent": "bear",
+      "status": "PASS",
+      "note": "The bottom starts at 9.94 mm against the 10 mm seat, a concealed 0.06 mm engagement. The tube rests on the floor."
+    },
+    {
+      "id": "J005",
+      "pair": "Socket / tube",
+      "intent": "lateral containment",
+      "status": "PASS",
+      "note": "The socket bore radius of 28.85 mm provides nominal 0.35 mm clearance. The socket reaches 25 mm."
+    },
+    {
+      "id": "J006",
+      "pair": "Glass bottom / tube",
+      "intent": "continuous wall",
+      "status": "PASS",
+      "note": "The inner floor begins at 16 mm. Radius 26 mm inside and 28.5 mm outside leave a 2.5 mm nominal barrel wall."
+    },
+    {
+      "id": "J007",
+      "pair": "Tube / mouth",
+      "intent": "integral flare",
+      "status": "PASS",
+      "note": "The profile changes above 277 mm. Sections at 293 and 297.8 mm retain an open center in both mesh levels."
+    },
+    {
+      "id": "J008",
+      "pair": "Mouth / spout",
+      "intent": "continuous pouring edge",
+      "status": "PASS",
+      "note": "The negative X projection extends to 41.4 mm from center. The upper lip remains closed around the pour opening with the inner return present at both detail levels."
+    },
+    {
+      "id": "J009",
+      "pair": "Major graduation at 39 mm / tube",
+      "intent": "enamel contact",
+      "status": "PASS",
+      "note": "A 21.97 by 1.52 mm projected stroke follows the facets with 0.05 mm inset and 0.21 mm relief. Its position and contact survive reduction."
+    },
+    {
+      "id": "J010",
+      "pair": "Minor graduation at 48 mm / tube",
+      "intent": "enamel contact",
+      "status": "PASS",
+      "note": "A 10.99 by 0.98 mm projected stroke follows the facets with 0.05 mm inset and 0.21 mm relief. Its position and contact survive reduction."
+    },
+    {
+      "id": "J011",
+      "pair": "Minor graduation at 57 mm / tube",
+      "intent": "enamel contact",
+      "status": "PASS",
+      "note": "A 10.99 by 0.98 mm projected stroke follows the facets with 0.05 mm inset and 0.21 mm relief. Its position and contact survive reduction."
+    },
+    {
+      "id": "J012",
+      "pair": "Minor graduation at 66 mm / tube",
+      "intent": "enamel contact",
+      "status": "PASS",
+      "note": "A 10.99 by 0.98 mm projected stroke follows the facets with 0.05 mm inset and 0.21 mm relief. Its position and contact survive reduction."
+    },
+    {
+      "id": "J013",
+      "pair": "Minor graduation at 75 mm / tube",
+      "intent": "enamel contact",
+      "status": "PASS",
+      "note": "A 10.99 by 0.98 mm projected stroke follows the facets with 0.05 mm inset and 0.21 mm relief. Its position and contact survive reduction."
+    },
+    {
+      "id": "J014",
+      "pair": "Major graduation at 84 mm / tube",
+      "intent": "enamel contact",
+      "status": "PASS",
+      "note": "A 21.97 by 1.52 mm projected stroke follows the facets with 0.05 mm inset and 0.21 mm relief. Its position and contact survive reduction."
+    },
+    {
+      "id": "J015",
+      "pair": "Minor graduation at 93 mm / tube",
+      "intent": "enamel contact",
+      "status": "PASS",
+      "note": "A 10.99 by 0.98 mm projected stroke follows the facets with 0.05 mm inset and 0.21 mm relief. Its position and contact survive reduction."
+    },
+    {
+      "id": "J016",
+      "pair": "Minor graduation at 102 mm / tube",
+      "intent": "enamel contact",
+      "status": "PASS",
+      "note": "A 10.99 by 0.98 mm projected stroke follows the facets with 0.05 mm inset and 0.21 mm relief. Its position and contact survive reduction."
+    },
+    {
+      "id": "J017",
+      "pair": "Minor graduation at 111 mm / tube",
+      "intent": "enamel contact",
+      "status": "PASS",
+      "note": "A 10.99 by 0.98 mm projected stroke follows the facets with 0.05 mm inset and 0.21 mm relief. Its position and contact survive reduction."
+    },
+    {
+      "id": "J018",
+      "pair": "Minor graduation at 120 mm / tube",
+      "intent": "enamel contact",
+      "status": "PASS",
+      "note": "A 10.99 by 0.98 mm projected stroke follows the facets with 0.05 mm inset and 0.21 mm relief. Its position and contact survive reduction."
+    },
+    {
+      "id": "J019",
+      "pair": "Major graduation at 129 mm / tube",
+      "intent": "enamel contact",
+      "status": "PASS",
+      "note": "A 21.97 by 1.52 mm projected stroke follows the facets with 0.05 mm inset and 0.21 mm relief. Its position and contact survive reduction."
+    },
+    {
+      "id": "J020",
+      "pair": "Minor graduation at 138 mm / tube",
+      "intent": "enamel contact",
+      "status": "PASS",
+      "note": "A 10.99 by 0.98 mm projected stroke follows the facets with 0.05 mm inset and 0.21 mm relief. Its position and contact survive reduction."
+    },
+    {
+      "id": "J021",
+      "pair": "Minor graduation at 147 mm / tube",
+      "intent": "enamel contact",
+      "status": "PASS",
+      "note": "A 10.99 by 0.98 mm projected stroke follows the facets with 0.05 mm inset and 0.21 mm relief. Its position and contact survive reduction."
+    },
+    {
+      "id": "J022",
+      "pair": "Minor graduation at 156 mm / tube",
+      "intent": "enamel contact",
+      "status": "PASS",
+      "note": "A 10.99 by 0.98 mm projected stroke follows the facets with 0.05 mm inset and 0.21 mm relief. Its position and contact survive reduction."
+    },
+    {
+      "id": "J023",
+      "pair": "Minor graduation at 165 mm / tube",
+      "intent": "enamel contact",
+      "status": "PASS",
+      "note": "A 10.99 by 0.98 mm projected stroke follows the facets with 0.05 mm inset and 0.21 mm relief. Its position and contact survive reduction."
+    },
+    {
+      "id": "J024",
+      "pair": "Major graduation at 174 mm / tube",
+      "intent": "enamel contact",
+      "status": "PASS",
+      "note": "A 21.97 by 1.52 mm projected stroke follows the facets with 0.05 mm inset and 0.21 mm relief. Its position and contact survive reduction."
+    },
+    {
+      "id": "J025",
+      "pair": "Minor graduation at 183 mm / tube",
+      "intent": "enamel contact",
+      "status": "PASS",
+      "note": "A 10.99 by 0.98 mm projected stroke follows the facets with 0.05 mm inset and 0.21 mm relief. Its position and contact survive reduction."
+    },
+    {
+      "id": "J026",
+      "pair": "Minor graduation at 192 mm / tube",
+      "intent": "enamel contact",
+      "status": "PASS",
+      "note": "A 10.99 by 0.98 mm projected stroke follows the facets with 0.05 mm inset and 0.21 mm relief. Its position and contact survive reduction."
+    },
+    {
+      "id": "J027",
+      "pair": "Minor graduation at 201 mm / tube",
+      "intent": "enamel contact",
+      "status": "PASS",
+      "note": "A 10.99 by 0.98 mm projected stroke follows the facets with 0.05 mm inset and 0.21 mm relief. Its position and contact survive reduction."
+    },
+    {
+      "id": "J028",
+      "pair": "Minor graduation at 210 mm / tube",
+      "intent": "enamel contact",
+      "status": "PASS",
+      "note": "A 10.99 by 0.98 mm projected stroke follows the facets with 0.05 mm inset and 0.21 mm relief. Its position and contact survive reduction."
+    },
+    {
+      "id": "J029",
+      "pair": "Major graduation at 219 mm / tube",
+      "intent": "enamel contact",
+      "status": "PASS",
+      "note": "A 21.97 by 1.52 mm projected stroke follows the facets with 0.05 mm inset and 0.21 mm relief. Its position and contact survive reduction."
+    },
+    {
+      "id": "J030",
+      "pair": "Minor graduation at 228 mm / tube",
+      "intent": "enamel contact",
+      "status": "PASS",
+      "note": "A 10.99 by 0.98 mm projected stroke follows the facets with 0.05 mm inset and 0.21 mm relief. Its position and contact survive reduction."
+    },
+    {
+      "id": "J031",
+      "pair": "Minor graduation at 237 mm / tube",
+      "intent": "enamel contact",
+      "status": "PASS",
+      "note": "A 10.99 by 0.98 mm projected stroke follows the facets with 0.05 mm inset and 0.21 mm relief. Its position and contact survive reduction."
+    },
+    {
+      "id": "J032",
+      "pair": "Minor graduation at 246 mm / tube",
+      "intent": "enamel contact",
+      "status": "PASS",
+      "note": "A 10.99 by 0.98 mm projected stroke follows the facets with 0.05 mm inset and 0.21 mm relief. Its position and contact survive reduction."
+    },
+    {
+      "id": "J033",
+      "pair": "Minor graduation at 255 mm / tube",
+      "intent": "enamel contact",
+      "status": "PASS",
+      "note": "A 10.99 by 0.98 mm projected stroke follows the facets with 0.05 mm inset and 0.21 mm relief. Its position and contact survive reduction."
+    },
+    {
+      "id": "J034",
+      "pair": "Major graduation at 264 mm / tube",
+      "intent": "enamel contact",
+      "status": "PASS",
+      "note": "A 21.97 by 1.52 mm projected stroke follows the facets with 0.05 mm inset and 0.21 mm relief. Its position and contact survive reduction."
+    },
+    {
+      "id": "J035",
+      "pair": "Base hull / foot",
+      "intent": "grounded approximation",
+      "status": "PASS",
+      "note": "Twenty triangles describe the hexagonal prism. Its maximum 3 mm extension at the ground is confined to the foot bevel."
+    },
+    {
+      "id": "J036",
+      "pair": "Barrel hull / base hull",
+      "intent": "compound support",
+      "status": "PASS",
+      "note": "The 44-triangle tapered barrel hull starts on the upper face of the foot hull. Its envelope covers the shaft at about 29 to 30 mm radius without filling the open space beside the stand."
+    }
+  ],
+  "evidence_inspected": [
+    "01_hero_blind.png",
+    "02_multiview_sheet.png",
+    "03_clay_wire_sheet.png",
+    "04_closeup_joints.png",
+    "05_cross_section.png",
+    "06_export_reimport_compare.png",
+    "reimport_metrics.json",
+    "metrics.json",
+    "graduated-cylinder.glb",
+    "graduated-cylinder.fbx",
+    "graduated-cylinder_lod1.fbx",
+    "graduated-cylinder_collider.fbx",
+    "textures/albedo.png",
+    "textures/normal.png",
+    "textures/ao.png",
+    "textures/roughness.png",
+    "textures/metallic.png",
+    "textures/metallic_smoothness.png",
+    "previews/hero.webp",
+    "previews/closeup.webp",
+    "previews/front.webp",
+    "previews/back.webp",
+    "previews/side.webp",
+    "previews/top.webp"
+  ],
+  "artifact_sha256": {
+    "graduated-cylinder.fbx": "556bbe8a48cf5c24b2cfae6a76c04a45ea07513d92a2b5130e8323098e1440dc",
+    "graduated-cylinder.glb": "924843449e08f2bd238fd66470809584e221b60a724513f365547d3e408d41bc",
+    "graduated-cylinder_collider.fbx": "ba56fe2358f695c72a259ddf305dc65a77d72a749bfc676ccfc96c428e6cd1b6",
+    "graduated-cylinder_lod1.fbx": "a0c2f314a79b62eba10c28f14b43e293a04c5c87695a2751b0b7d7498a3ff2f0"
+  }
+}

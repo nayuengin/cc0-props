@@ -1,0 +1,59 @@
+{
+  "id": "hina-arare-bowl",
+  "name_ja": "梅紋の鉢とひなあられ",
+  "name_en": "Hina Arare in a Plum Blossom Bowl",
+  "category": "hinamatsuri",
+  "budget_tier": "small",
+  "tags": [
+    "ひな祭り",
+    "雛祭り",
+    "桃の節句",
+    "ひなあられ",
+    "米菓",
+    "和菓子",
+    "漆器",
+    "小鉢",
+    "梅",
+    "hinamatsuri",
+    "doll festival",
+    "hina arare",
+    "puffed rice",
+    "sweets",
+    "lacquer",
+    "bowl"
+  ],
+  "description_ja": "桃色、白、薄緑、黄色のひなあられを盛った直径14cmの黒塗りの鉢です。金色の縁と大小の梅の紋が、ひな祭りの食卓を彩ります。",
+  "description_en": "Pink, white, green and yellow rice puffs heaped in a 14 cm black lacquer bowl. A gold rim and plum blossoms decorate the bowl for the Doll Festival.",
+  "license": "CC0-1.0",
+  "triangles": 1982,
+  "lod1_triangles": 1560,
+  "collider_triangles": 56,
+  "dimensions_m": [
+    0.14,
+    0.14,
+    0.084
+  ],
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "has_glass": false,
+  "has_emission": false,
+  "formats": [
+    "fbx",
+    "glb",
+    "collider",
+    "lod1",
+    "unitypackage"
+  ],
+  "pbr_maps": [
+    "albedo",
+    "ao",
+    "metallic",
+    "metallic_smoothness",
+    "normal",
+    "roughness"
+  ],
+  "script_path": "scripts/props/hinamatsuri/hina-arare-bowl.py",
+  "hard_gate_pass": true,
+  "unity_verified": true,
+  "unity_version": "2022.3.22f1"
+}

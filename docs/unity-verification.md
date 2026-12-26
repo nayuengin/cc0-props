@@ -1,15 +1,19 @@
 # Unity 2022.3 Real Import Verification Record
 
 - **Unity Version**: `2022.3.22f1`
-- **Verified At (UTC)**: `2026-12-26T02:49:56.6842365Z`
-- **Passed / Total**: `88 / 88`
+- **Verified At (UTC)**: `2026-12-26T04:14:57.5546563Z`
+- **Passed / Total**: `116 / 116`
 
 | Prop ID | Category | Tris | Dimensions (m) | Grounded (`min.y ≈ 0`) | UV0/UV2 | Normals | LOD1 | Collider | `.unitypackage` | Status |
 |---|---|---:|---|---|---|---|---|---|---|---|
+| `acoustic-desk-divider` | office | 4,016 | 1.200×0.390×0.220 | PASS | Y/Y | PASS | Y | Y | 13400 KB | **PASS** |
 | `adjustable-wrench` | tools | 1,996 | 0.250×0.018×0.068 | PASS | Y/Y | PASS | Y | Y | 3026 KB | **PASS** |
+| `airpot-coffee-server` | office | 1,984 | 0.146×0.335×0.196 | PASS | Y/Y | PASS | Y | Y | 1148 KB | **PASS** |
 | `alloy-wheel-tire` | vehicle-props | 4,998 | 0.644×0.638×0.230 | PASS | Y/Y | PASS | Y | Y | 2346 KB | **PASS** |
 | `andon-floor-lantern` | japanese | 4,646 | 0.301×0.712×0.301 | PASS | Y/Y | PASS | Y | Y | 2166 KB | **PASS** |
+| `bath-water-bucket` | wellness | 1,920 | 0.228×0.145×0.228 | PASS | Y/Y | PASS | Y | Y | 2007 KB | **PASS** |
 | `beach-parasol-striped` | seasonal | 7,984 | 1.850×2.220×1.850 | PASS | Y/Y | PASS | Y | Y | 5148 KB | **PASS** |
+| `bean-roasting-pan` | setsubun | 1,888 | 0.380×0.048×0.202 | PASS | Y/Y | PASS | Y | Y | 2139 KB | **PASS** |
 | `bicycle-wheel-rack` | vehicle-props | 1,976 | 0.780×0.819×0.160 | PASS | Y/Y | PASS | Y | Y | 696 KB | **PASS** |
 | `bonbori-lantern` | hinamatsuri | 1,976 | 0.112×0.245×0.112 | PASS | Y/Y | PASS | Y | Y | 2074 KB | **PASS** |
 | `bowling-pin` | leisure | 1,984 | 0.122×0.381×0.122 | PASS | Y/Y | PASS | Y | Y | 605 KB | **PASS** |
@@ -24,16 +28,27 @@
 | `christmas-gift-boxes` | seasonal | 4,980 | 0.459×0.315×0.379 | PASS | Y/Y | PASS | Y | Y | 3684 KB | **PASS** |
 | `claw-hammer-hickory` | tools | 1,938 | 0.330×0.035×0.135 | PASS | Y/Y | PASS | Y | Y | 1756 KB | **PASS** |
 | `clipboard-notes` | books-stationery | 1,988 | 0.230×0.032×0.320 | PASS | Y/Y | PASS | Y | Y | 6420 KB | **PASS** |
+| `conference-speakerphone` | office | 1,944 | 0.143×0.056×0.143 | PASS | Y/Y | PASS | Y | Y | 2720 KB | **PASS** |
 | `crystal-pedestal-brazier` | fantasy | 4,898 | 0.460×1.050×0.460 | PASS | Y/Y | PASS | Y | Y | 4297 KB | **PASS** |
+| `daruma-wooden-stand` | new-year | 1,916 | 0.152×0.174×0.140 | PASS | Y/Y | PASS | Y | Y | 3319 KB | **PASS** |
 | `desk-fan-retro` | electronics | 4,992 | 0.298×0.392×0.220 | PASS | Y/Y | PASS | Y | Y | 5130 KB | **PASS** |
+| `desktop-tape-dispenser` | office | 1,962 | 0.160×0.104×0.072 | PASS | Y/Y | PASS | Y | Y | 1741 KB | **PASS** |
+| `draining-soap-dish` | wellness | 1,944 | 0.138×0.027×0.072 | PASS | Y/Y | PASS | Y | Y | 587 KB | **PASS** |
 | `dried-reed-ceramic-vase` | plants | 4,896 | 0.221×0.520×0.202 | PASS | Y/Y | PASS | Y | Y | 5687 KB | **PASS** |
 | `dumbbell-rubber` | leisure | 1,920 | 0.266×0.108×0.122 | PASS | Y/Y | PASS | Y | Y | 2050 KB | **PASS** |
+| `ehomaki-roll` | setsubun | 1,974 | 0.055×0.100×0.055 | PASS | Y/Y | PASS | Y | Y | 3080 KB | **PASS** |
 | `espresso-machine-compact` | electronics | 4,988 | 0.240×0.340×0.280 | PASS | Y/Y | PASS | Y | Y | 6246 KB | **PASS** |
 | `espresso-machine-compact-cream` | electronics | 4,998 | 0.240×0.340×0.280 | PASS | Y/Y | PASS | Y | Y | 5033 KB | **PASS** |
+| `file-magazine-holder` | office | 1,708 | 0.105×0.315×0.255 | PASS | Y/Y | PASS | Y | Y | 682 KB | **PASS** |
 | `fishing-float` | outdoors | 1,928 | 0.128×0.025×0.026 | PASS | Y/Y | PASS | Y | Y | 659 KB | **PASS** |
+| `floor-coat-rack` | office | 7,944 | 0.590×1.740×0.590 | PASS | Y/Y | PASS | Y | Y | 9499 KB | **PASS** |
+| `fortune-bean-packets` | setsubun | 1,920 | 0.106×0.055×0.038 | PASS | Y/Y | PASS | Y | Y | 2525 KB | **PASS** |
+| `freestanding-whiteboard` | office | 7,994 | 1.530×1.410×0.620 | PASS | Y/Y | PASS | Y | Y | 6756 KB | **PASS** |
 | `gold-byobu-screen` | hinamatsuri | 1,960 | 0.525×0.210×0.029 | PASS | Y/Y | PASS | Y | Y | 2771 KB | **PASS** |
+| `graduated-cylinder` | laboratory | 1,960 | 0.104×0.300×0.090 | PASS | Y/Y | PASS | Y | Y | 641 KB | **PASS** |
 | `hagoita-paddle` | new-year | 1,972 | 0.140×0.016×0.300 | PASS | Y/Y | PASS | Y | Y | 1697 KB | **PASS** |
 | `hardcover-book-stack` | books-stationery | 1,948 | 0.240×0.115×0.179 | PASS | Y/Y | PASS | Y | Y | 8575 KB | **PASS** |
+| `hina-arare-bowl` | hinamatsuri | 1,982 | 0.140×0.084×0.140 | PASS | Y/Y | PASS | Y | Y | 2817 KB | **PASS** |
 | `hishi-mochi` | hinamatsuri | 956 | 0.132×0.044×0.086 | PASS | Y/Y | PASS | - | Y | 669 KB | **PASS** |
 | `industrial-bookshelf` | furniture | 7,824 | 0.900×1.560×0.340 | PASS | Y/Y | PASS | Y | Y | 8499 KB | **PASS** |
 | `industrial-pendant-light` | lighting | 4,998 | 0.340×0.572×0.340 | PASS | Y/Y | PASS | Y | Y | 6905 KB | **PASS** |
@@ -43,12 +58,15 @@
 | `japanese-wind-chime-furin` | seasonal | 4,992 | 0.160×0.420×0.160 | PASS | Y/Y | PASS | Y | Y | 2820 KB | **PASS** |
 | `jerrycan-steel-olive` | vehicle-props | 4,990 | 0.350×0.470×0.170 | PASS | Y/Y | PASS | Y | Y | 2354 KB | **PASS** |
 | `jerrycan-steel-red` | vehicle-props | 4,990 | 0.350×0.470×0.170 | PASS | Y/Y | PASS | Y | Y | 4889 KB | **PASS** |
+| `jubako-boxes` | new-year | 1,952 | 0.182×0.180×0.182 | PASS | Y/Y | PASS | Y | Y | 1095 KB | **PASS** |
 | `kadomatsu-new-year` | seasonal | 4,998 | 0.324×0.613×0.305 | PASS | Y/Y | PASS | Y | Y | 3384 KB | **PASS** |
 | `kagami-mochi-sanbo` | seasonal | 2,000 | 0.216×0.260×0.216 | PASS | Y/Y | PASS | Y | Y | 1538 KB | **PASS** |
 | `karuta-deck` | new-year | 1,910 | 0.150×0.042×0.103 | PASS | Y/Y | PASS | Y | Y | 2855 KB | **PASS** |
 | `laboratory-mortar` | laboratory | 1,920 | 0.123×0.069×0.112 | PASS | Y/Y | PASS | Y | Y | 960 KB | **PASS** |
 | `lacquer-zoni-bowl` | new-year | 1,984 | 0.122×0.114×0.122 | PASS | Y/Y | PASS | Y | Y | 1337 KB | **PASS** |
+| `letter-inbox-trays` | office | 1,952 | 0.360×0.139×0.268 | PASS | Y/Y | PASS | Y | Y | 3016 KB | **PASS** |
 | `lounge-armchair-linen` | furniture | 7,888 | 0.700×0.780×0.759 | PASS | Y/Y | PASS | Y | Y | 8146 KB | **PASS** |
+| `maracas-pair` | leisure | 1,920 | 0.204×0.098×0.230 | PASS | Y/Y | PASS | Y | Y | 3125 KB | **PASS** |
 | `matcha-tea-whisk-set` | japanese | 1,996 | 0.310×0.141×0.210 | PASS | Y/Y | PASS | Y | Y | 6491 KB | **PASS** |
 | `mechanical-keyboard-65` | electronics | 4,996 | 0.320×0.036×0.118 | PASS | Y/Y | PASS | Y | Y | 5380 KB | **PASS** |
 | `mechanical-keyboard-65-retro` | electronics | 4,996 | 0.320×0.036×0.118 | PASS | Y/Y | PASS | Y | Y | 4812 KB | **PASS** |
@@ -61,20 +79,28 @@
 | `oak-cutting-board-knife` | kitchen | 1,986 | 0.380×0.056×0.260 | PASS | Y/Y | PASS | Y | Y | 7166 KB | **PASS** |
 | `oak-cutting-board-walnut` | kitchen | 1,986 | 0.380×0.056×0.260 | PASS | Y/Y | PASS | Y | Y | 4470 KB | **PASS** |
 | `office-footrest` | office | 5,232 | 0.407×0.270×0.390 | PASS | Y/Y | PASS | Y | Y | 7262 KB | **PASS** |
+| `office-stapler` | office | 1,602 | 0.140×0.066×0.040 | PASS | Y/Y | PASS | Y | Y | 1575 KB | **PASS** |
+| `office-umbrella-stand` | office | 4,528 | 0.262×0.460×0.262 | PASS | Y/Y | PASS | Y | Y | 2728 KB | **PASS** |
+| `office-writing-desk` | office | 6,868 | 1.260×0.720×0.665 | PASS | Y/Y | PASS | Y | Y | 9115 KB | **PASS** |
+| `omikuji-cylinder` | new-year | 1,872 | 0.089×0.186×0.089 | PASS | Y/Y | PASS | Y | Y | 1324 KB | **PASS** |
 | `oni-club-decoration` | setsubun | 1,984 | 0.082×0.240×0.082 | PASS | Y/Y | PASS | Y | Y | 1925 KB | **PASS** |
 | `open-leather-journal` | books-stationery | 1,994 | 0.310×0.042×0.226 | PASS | Y/Y | PASS | Y | Y | 11829 KB | **PASS** |
 | `otoshidama-envelope` | new-year | 1,616 | 0.065×0.003×0.125 | PASS | Y/Y | PASS | Y | Y | 1464 KB | **PASS** |
 | `paper-chochin-lantern` | japanese | 4,974 | 0.280×0.580×0.280 | PASS | Y/Y | PASS | Y | Y | 9376 KB | **PASS** |
 | `paper-floor-lamp` | lighting | 4,966 | 0.280×1.180×0.363 | PASS | Y/Y | PASS | Y | Y | 7862 KB | **PASS** |
 | `paper-floor-lamp-walnut` | lighting | 4,966 | 0.280×1.180×0.363 | PASS | Y/Y | PASS | Y | Y | 10825 KB | **PASS** |
+| `pine-chopstick-rest` | new-year | 1,848 | 0.054×0.018×0.022 | PASS | Y/Y | PASS | Y | Y | 1160 KB | **PASS** |
 | `porcelain-teapot` | kitchen | 4,972 | 0.191×0.189×0.138 | PASS | Y/Y | PASS | Y | Y | 3451 KB | **PASS** |
 | `pour-over-kettle` | kitchen | 4,992 | 0.270×0.170×0.145 | PASS | Y/Y | PASS | Y | Y | 7081 KB | **PASS** |
 | `pour-over-kettle-copper` | kitchen | 4,992 | 0.270×0.164×0.145 | PASS | Y/Y | PASS | Y | Y | 6764 KB | **PASS** |
 | `reception-call-bell` | office | 1,976 | 0.088×0.061×0.088 | PASS | Y/Y | PASS | Y | Y | 1491 KB | **PASS** |
 | `retro-crt-monitor` | electronics | 4,988 | 0.410×0.390×0.420 | PASS | Y/Y | PASS | Y | Y | 1493 KB | **PASS** |
+| `roasted-bean-masu` | setsubun | 2,000 | 0.085×0.070×0.085 | PASS | Y/Y | PASS | Y | Y | 2931 KB | **PASS** |
+| `specimen-jar` | laboratory | 1,812 | 0.086×0.108×0.086 | PASS | Y/Y | PASS | Y | Y | 935 KB | **PASS** |
 | `spellbook-lectern` | fantasy | 7,934 | 0.580×1.178×0.480 | PASS | Y/Y | PASS | Y | Y | 5995 KB | **PASS** |
 | `spinning-koma` | new-year | 1,856 | 0.072×0.074×0.072 | PASS | Y/Y | PASS | Y | Y | 1541 KB | **PASS** |
 | `standing-nameplate` | office | 1,280 | 0.210×0.062×0.073 | PASS | Y/Y | PASS | Y | Y | 1997 KB | **PASS** |
+| `steel-filing-cabinet` | office | 5,888 | 0.620×0.720×0.460 | PASS | Y/Y | PASS | Y | Y | 8073 KB | **PASS** |
 | `steel-toolbox-olive` | tools | 4,992 | 0.440×0.210×0.200 | PASS | Y/Y | PASS | Y | Y | 6174 KB | **PASS** |
 | `steel-toolbox-red` | tools | 4,992 | 0.440×0.210×0.200 | PASS | Y/Y | PASS | Y | Y | 2379 KB | **PASS** |
 | `stone-toro-lantern` | japanese | 7,956 | 0.582×1.380×0.504 | PASS | Y/Y | PASS | Y | Y | 12399 KB | **PASS** |
@@ -86,11 +112,13 @@
 | `vintage-cassette-radio` | electronics | 4,989 | 0.420×0.240×0.128 | PASS | Y/Y | PASS | Y | Y | 1822 KB | **PASS** |
 | `vintage-globe-brass` | books-stationery | 4,990 | 0.221×0.340×0.206 | PASS | Y/Y | PASS | Y | Y | 7428 KB | **PASS** |
 | `wall-clock-office` | office | 1,926 | 0.300×0.299×0.048 | PASS | Y/Y | PASS | Y | Y | 2009 KB | **PASS** |
+| `wall-key-cabinet` | office | 6,826 | 0.400×0.280×0.100 | PASS | Y/Y | PASS | Y | Y | 7265 KB | **PASS** |
 | `wall-sconce-brass` | lighting | 4,990 | 0.149×0.300×0.220 | PASS | Y/Y | PASS | Y | Y | 6134 KB | **PASS** |
 | `wall-sconce-matte-black` | lighting | 4,982 | 0.149×0.300×0.220 | PASS | Y/Y | PASS | Y | Y | 6333 KB | **PASS** |
 | `wooden-bar-stool` | furniture | 7,964 | 0.400×0.750×0.400 | PASS | Y/Y | PASS | Y | Y | 9505 KB | **PASS** |
 | `wooden-bar-stool-espresso` | furniture | 7,988 | 0.400×0.750×0.400 | PASS | Y/Y | PASS | Y | Y | 9100 KB | **PASS** |
 | `wooden-desk-organizer` | books-stationery | 4,644 | 0.239×0.180×0.130 | PASS | Y/Y | PASS | Y | Y | 4114 KB | **PASS** |
+| `wooden-ema-board` | new-year | 1,540 | 0.148×0.096×0.009 | PASS | Y/Y | PASS | Y | Y | 2180 KB | **PASS** |
 | `wooden-mallet-chisel` | tools | 1,892 | 0.300×0.068×0.209 | PASS | Y/Y | PASS | Y | Y | 2417 KB | **PASS** |
 | `work-sawhorse` | tools | 6,928 | 0.920×0.760×0.520 | PASS | Y/Y | PASS | Y | Y | 7018 KB | **PASS** |
 | `woven-basket-pothos` | plants | 4,994 | 0.350×0.335×0.356 | PASS | Y/Y | PASS | Y | Y | 7091 KB | **PASS** |

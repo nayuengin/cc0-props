@@ -1,0 +1,564 @@
+{
+  "prop_id": "freestanding-whiteboard",
+  "round": 1,
+  "reviewed_at": "2026-12-26T03:13:24.957788+00:00",
+  "verdict": "PASS",
+  "severity_counts": {
+    "S0": 0,
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+  },
+  "findings": [],
+  "blind_identification": "A mobile whiteboard with two pivoting side supports, a marker ledge and four caster wheels on a pair of T-shaped feet.",
+  "summary": "The double-sided writing surface, edge rail, tray, two support pivots and four rollers are identifiable from the six evidence sheets and six public images. Supplementary export views resolve the two collars, four wheel brackets and marker return at both detail levels. The 1,530 by 620 by 1,410 mm assembly is a single closed static surface. GLB and full FBX have 7,994 triangles and LOD1 has 5,242. Neither FBX diagonal creates a reversed face, self-intersection, collapsed UV triangle or area overlap on either channel. Reimport views agree on scale and the seated stance.",
+  "structural_review": {
+    "fastening": "A continuous stepped edge captures both writing faces. Two aligned shouldered spindles bridge the gaps from the side frame to the uprights, with recessed hex retainers outside. The ledge has a full-width root fillet. The posts broaden into the bases, which carry single-sided wheel brackets on short mounting bosses. Each bracket reaches a central axle through the inner hub. Moving interfaces are represented in a fixed pose.",
+    "load_path": "The framed panel ties the posts through centered collars at 995 mm height. The T joints feed the two 620 mm base rails. Each rail bears through two stems, a cantilever bracket and hub into the tread. The tray returns its load directly into the lower rail.",
+    "stability": "Eight lowest vertices form four 18 mm longitudinal tread contacts at a common zero height, with a 528 mm wheelbase. A uniform-volume estimate projects less than 0.66 mm forward of center and at least 263.34 mm inside the contact hull on each mesh. Left-right symmetry holds for the entire vertex set and front-back symmetry for the running gear.",
+    "material_grain_direction": "No wood grain applies. The pale nonmetallic writing faces are visually distinct from the subtly brushed rails. Sampled roughness values on the faces and dark tread are about 62 and 159 of 255. The exposed steel brackets are strongly metallic. All six 2048 px texture outputs agree with the embedded channels and the inverted smoothness packing."
+  },
+  "parts_checked": [
+    {
+      "id": "P001",
+      "name": "Front writing face",
+      "status": "PASS"
+    },
+    {
+      "id": "P002",
+      "name": "Back writing face",
+      "status": "PASS"
+    },
+    {
+      "id": "P003",
+      "name": "Perimeter rail and reveal",
+      "status": "PASS"
+    },
+    {
+      "id": "P004",
+      "name": "Marker ledge",
+      "status": "PASS"
+    },
+    {
+      "id": "P005",
+      "name": "Rolled tray lip",
+      "status": "PASS"
+    },
+    {
+      "id": "P006",
+      "name": "Twelve-piece collision set",
+      "status": "PASS"
+    },
+    {
+      "id": "P007",
+      "name": "Left upright",
+      "status": "PASS"
+    },
+    {
+      "id": "P008",
+      "name": "Left pivot and inner washers",
+      "status": "PASS"
+    },
+    {
+      "id": "P009",
+      "name": "Left outer collar with hex socket",
+      "status": "PASS"
+    },
+    {
+      "id": "P010",
+      "name": "Left cross foot",
+      "status": "PASS"
+    },
+    {
+      "id": "P011",
+      "name": "Left front mounting stem",
+      "status": "PASS"
+    },
+    {
+      "id": "P012",
+      "name": "Left front single-arm bracket",
+      "status": "PASS"
+    },
+    {
+      "id": "P013",
+      "name": "Left front axle and hub",
+      "status": "PASS"
+    },
+    {
+      "id": "P014",
+      "name": "Left front tire",
+      "status": "PASS"
+    },
+    {
+      "id": "P015",
+      "name": "Left back mounting stem",
+      "status": "PASS"
+    },
+    {
+      "id": "P016",
+      "name": "Left back single-arm bracket",
+      "status": "PASS"
+    },
+    {
+      "id": "P017",
+      "name": "Left back axle and hub",
+      "status": "PASS"
+    },
+    {
+      "id": "P018",
+      "name": "Left back tire",
+      "status": "PASS"
+    },
+    {
+      "id": "P019",
+      "name": "Right upright",
+      "status": "PASS"
+    },
+    {
+      "id": "P020",
+      "name": "Right pivot and inner washers",
+      "status": "PASS"
+    },
+    {
+      "id": "P021",
+      "name": "Right outer collar with hex socket",
+      "status": "PASS"
+    },
+    {
+      "id": "P022",
+      "name": "Right cross foot",
+      "status": "PASS"
+    },
+    {
+      "id": "P023",
+      "name": "Right front mounting stem",
+      "status": "PASS"
+    },
+    {
+      "id": "P024",
+      "name": "Right front single-arm bracket",
+      "status": "PASS"
+    },
+    {
+      "id": "P025",
+      "name": "Right front axle and hub",
+      "status": "PASS"
+    },
+    {
+      "id": "P026",
+      "name": "Right front tire",
+      "status": "PASS"
+    },
+    {
+      "id": "P027",
+      "name": "Right back mounting stem",
+      "status": "PASS"
+    },
+    {
+      "id": "P028",
+      "name": "Right back single-arm bracket",
+      "status": "PASS"
+    },
+    {
+      "id": "P029",
+      "name": "Right back axle and hub",
+      "status": "PASS"
+    },
+    {
+      "id": "P030",
+      "name": "Right back tire",
+      "status": "PASS"
+    }
+  ],
+  "joints_checked": [
+    {
+      "id": "J001",
+      "pair": "Front writing face / left rail",
+      "intent": "capture",
+      "status": "PASS",
+      "note": "The 28 mm core returns into a 35 mm thick surround. The inset and narrow reveal stay closed around this edge."
+    },
+    {
+      "id": "J002",
+      "pair": "Front writing face / right rail",
+      "intent": "capture",
+      "status": "PASS",
+      "note": "The 28 mm core returns into a 35 mm thick surround. The inset and narrow reveal stay closed around this edge."
+    },
+    {
+      "id": "J003",
+      "pair": "Front writing face / upper rail",
+      "intent": "capture",
+      "status": "PASS",
+      "note": "The 28 mm core returns into a 35 mm thick surround. The inset and narrow reveal stay closed around this edge."
+    },
+    {
+      "id": "J004",
+      "pair": "Front writing face / lower rail",
+      "intent": "capture",
+      "status": "PASS",
+      "note": "The 28 mm core returns into a 35 mm thick surround. The inset and narrow reveal stay closed around this edge."
+    },
+    {
+      "id": "J005",
+      "pair": "Back writing face / left rail",
+      "intent": "capture",
+      "status": "PASS",
+      "note": "The 28 mm core returns into a 35 mm thick surround. The inset and narrow reveal stay closed around this edge."
+    },
+    {
+      "id": "J006",
+      "pair": "Back writing face / right rail",
+      "intent": "capture",
+      "status": "PASS",
+      "note": "The 28 mm core returns into a 35 mm thick surround. The inset and narrow reveal stay closed around this edge."
+    },
+    {
+      "id": "J007",
+      "pair": "Back writing face / upper rail",
+      "intent": "capture",
+      "status": "PASS",
+      "note": "The 28 mm core returns into a 35 mm thick surround. The inset and narrow reveal stay closed around this edge."
+    },
+    {
+      "id": "J008",
+      "pair": "Back writing face / lower rail",
+      "intent": "capture",
+      "status": "PASS",
+      "note": "The 28 mm core returns into a 35 mm thick surround. The inset and narrow reveal stay closed around this edge."
+    },
+    {
+      "id": "J009",
+      "pair": "Left tray end / lower frame",
+      "intent": "attach",
+      "status": "PASS",
+      "note": "The 6 mm thick tray roots into a flared section between heights 591 and 601 mm, clear of the writing area."
+    },
+    {
+      "id": "J010",
+      "pair": "Left tray end / retaining lip",
+      "intent": "return",
+      "status": "PASS",
+      "note": "A rounded transition turns upward to 613.5 mm. The free end is closed."
+    },
+    {
+      "id": "J011",
+      "pair": "Left panel frame / spindle",
+      "intent": "anchor",
+      "status": "PASS",
+      "note": "A stepped boss projects from the side at height 995 mm and necks to an approximately 17 mm diameter pin."
+    },
+    {
+      "id": "J012",
+      "pair": "Left spindle / post",
+      "intent": "support",
+      "status": "PASS",
+      "note": "The shoulder and inner seat span the 16.5 mm frame clearance up to the 37 mm post."
+    },
+    {
+      "id": "J013",
+      "pair": "Left outer collar / post",
+      "intent": "retain",
+      "status": "PASS",
+      "note": "A short neck supports a projecting domed ring, clear of the side face outside its seat."
+    },
+    {
+      "id": "J014",
+      "pair": "Left hex socket / collar",
+      "intent": "recess",
+      "status": "PASS",
+      "note": "The hex recess retains a closed back near lateral distance 761.3 mm. The outer collar reaches 765 mm."
+    },
+    {
+      "id": "J015",
+      "pair": "Left upright / foot",
+      "intent": "brace",
+      "status": "PASS",
+      "note": "The post widens into the upper surface of the 53 by 48 mm rail at height 134 mm."
+    },
+    {
+      "id": "J016",
+      "pair": "Left front base / mounting stem",
+      "intent": "seat",
+      "status": "PASS",
+      "note": "A round flange meets the underside at height 86 mm and narrows to a short mounting boss."
+    },
+    {
+      "id": "J017",
+      "pair": "Left front stem / bracket",
+      "intent": "support",
+      "status": "PASS",
+      "note": "The boss joins the bracket top at height 81 mm. The bracket roof is 6 mm thick."
+    },
+    {
+      "id": "J018",
+      "pair": "Left front bracket / axle",
+      "intent": "support",
+      "status": "PASS",
+      "note": "The 8 mm thick inboard arm descends past the 36 mm wheel axis. A solid central journal reaches the inner hub."
+    },
+    {
+      "id": "J019",
+      "pair": "Left front axle / hub",
+      "intent": "join",
+      "status": "PASS",
+      "note": "The approximately 16.6 mm journal is continuous with the stepped hub. No unsupported disk."
+    },
+    {
+      "id": "J020",
+      "pair": "Left front hub / tire",
+      "intent": "seat",
+      "status": "PASS",
+      "note": "The hub is concentric with the 72 mm outside diameter wheel, with a recessed outer seat."
+    },
+    {
+      "id": "J021",
+      "pair": "Left front tire / bracket",
+      "intent": "clearance",
+      "status": "PASS",
+      "note": "Tire crown at 72 mm clears the roof underside at 75 mm. The inboard sidewall clears the arm outside the axle."
+    },
+    {
+      "id": "J022",
+      "pair": "Left front tread / floor",
+      "intent": "support",
+      "status": "PASS",
+      "note": "Both ends of the tread contact edge reach zero at a fore or aft offset of 264 mm."
+    },
+    {
+      "id": "J023",
+      "pair": "Left back base / mounting stem",
+      "intent": "seat",
+      "status": "PASS",
+      "note": "A round flange meets the underside at height 86 mm and narrows to a short mounting boss."
+    },
+    {
+      "id": "J024",
+      "pair": "Left back stem / bracket",
+      "intent": "support",
+      "status": "PASS",
+      "note": "The boss joins the bracket top at height 81 mm. The bracket roof is 6 mm thick."
+    },
+    {
+      "id": "J025",
+      "pair": "Left back bracket / axle",
+      "intent": "support",
+      "status": "PASS",
+      "note": "The 8 mm thick inboard arm descends past the 36 mm wheel axis. A solid central journal reaches the inner hub."
+    },
+    {
+      "id": "J026",
+      "pair": "Left back axle / hub",
+      "intent": "join",
+      "status": "PASS",
+      "note": "The approximately 16.6 mm journal is continuous with the stepped hub. No unsupported disk."
+    },
+    {
+      "id": "J027",
+      "pair": "Left back hub / tire",
+      "intent": "seat",
+      "status": "PASS",
+      "note": "The hub is concentric with the 72 mm outside diameter wheel, with a recessed outer seat."
+    },
+    {
+      "id": "J028",
+      "pair": "Left back tire / bracket",
+      "intent": "clearance",
+      "status": "PASS",
+      "note": "Tire crown at 72 mm clears the roof underside at 75 mm. The inboard sidewall clears the arm outside the axle."
+    },
+    {
+      "id": "J029",
+      "pair": "Left back tread / floor",
+      "intent": "support",
+      "status": "PASS",
+      "note": "Both ends of the tread contact edge reach zero at a fore or aft offset of 264 mm."
+    },
+    {
+      "id": "J030",
+      "pair": "Right tray end / lower frame",
+      "intent": "attach",
+      "status": "PASS",
+      "note": "The 6 mm thick tray roots into a flared section between heights 591 and 601 mm, clear of the writing area."
+    },
+    {
+      "id": "J031",
+      "pair": "Right tray end / retaining lip",
+      "intent": "return",
+      "status": "PASS",
+      "note": "A rounded transition turns upward to 613.5 mm. The free end is closed."
+    },
+    {
+      "id": "J032",
+      "pair": "Right panel frame / spindle",
+      "intent": "anchor",
+      "status": "PASS",
+      "note": "A stepped boss projects from the side at height 995 mm and necks to an approximately 17 mm diameter pin."
+    },
+    {
+      "id": "J033",
+      "pair": "Right spindle / post",
+      "intent": "support",
+      "status": "PASS",
+      "note": "The shoulder and inner seat span the 16.5 mm frame clearance up to the 37 mm post."
+    },
+    {
+      "id": "J034",
+      "pair": "Right outer collar / post",
+      "intent": "retain",
+      "status": "PASS",
+      "note": "A short neck supports a projecting domed ring, clear of the side face outside its seat."
+    },
+    {
+      "id": "J035",
+      "pair": "Right hex socket / collar",
+      "intent": "recess",
+      "status": "PASS",
+      "note": "The hex recess retains a closed back near lateral distance 761.3 mm. The outer collar reaches 765 mm."
+    },
+    {
+      "id": "J036",
+      "pair": "Right upright / foot",
+      "intent": "brace",
+      "status": "PASS",
+      "note": "The post widens into the upper surface of the 53 by 48 mm rail at height 134 mm."
+    },
+    {
+      "id": "J037",
+      "pair": "Right front base / mounting stem",
+      "intent": "seat",
+      "status": "PASS",
+      "note": "A round flange meets the underside at height 86 mm and narrows to a short mounting boss."
+    },
+    {
+      "id": "J038",
+      "pair": "Right front stem / bracket",
+      "intent": "support",
+      "status": "PASS",
+      "note": "The boss joins the bracket top at height 81 mm. The bracket roof is 6 mm thick."
+    },
+    {
+      "id": "J039",
+      "pair": "Right front bracket / axle",
+      "intent": "support",
+      "status": "PASS",
+      "note": "The 8 mm thick inboard arm descends past the 36 mm wheel axis. A solid central journal reaches the inner hub."
+    },
+    {
+      "id": "J040",
+      "pair": "Right front axle / hub",
+      "intent": "join",
+      "status": "PASS",
+      "note": "The approximately 16.6 mm journal is continuous with the stepped hub. No unsupported disk."
+    },
+    {
+      "id": "J041",
+      "pair": "Right front hub / tire",
+      "intent": "seat",
+      "status": "PASS",
+      "note": "The hub is concentric with the 72 mm outside diameter wheel, with a recessed outer seat."
+    },
+    {
+      "id": "J042",
+      "pair": "Right front tire / bracket",
+      "intent": "clearance",
+      "status": "PASS",
+      "note": "Tire crown at 72 mm clears the roof underside at 75 mm. The inboard sidewall clears the arm outside the axle."
+    },
+    {
+      "id": "J043",
+      "pair": "Right front tread / floor",
+      "intent": "support",
+      "status": "PASS",
+      "note": "Both ends of the tread contact edge reach zero at a fore or aft offset of 264 mm."
+    },
+    {
+      "id": "J044",
+      "pair": "Right back base / mounting stem",
+      "intent": "seat",
+      "status": "PASS",
+      "note": "A round flange meets the underside at height 86 mm and narrows to a short mounting boss."
+    },
+    {
+      "id": "J045",
+      "pair": "Right back stem / bracket",
+      "intent": "support",
+      "status": "PASS",
+      "note": "The boss joins the bracket top at height 81 mm. The bracket roof is 6 mm thick."
+    },
+    {
+      "id": "J046",
+      "pair": "Right back bracket / axle",
+      "intent": "support",
+      "status": "PASS",
+      "note": "The 8 mm thick inboard arm descends past the 36 mm wheel axis. A solid central journal reaches the inner hub."
+    },
+    {
+      "id": "J047",
+      "pair": "Right back axle / hub",
+      "intent": "join",
+      "status": "PASS",
+      "note": "The approximately 16.6 mm journal is continuous with the stepped hub. No unsupported disk."
+    },
+    {
+      "id": "J048",
+      "pair": "Right back hub / tire",
+      "intent": "seat",
+      "status": "PASS",
+      "note": "The hub is concentric with the 72 mm outside diameter wheel, with a recessed outer seat."
+    },
+    {
+      "id": "J049",
+      "pair": "Right back tire / bracket",
+      "intent": "clearance",
+      "status": "PASS",
+      "note": "Tire crown at 72 mm clears the roof underside at 75 mm. The inboard sidewall clears the arm outside the axle."
+    },
+    {
+      "id": "J050",
+      "pair": "Right back tread / floor",
+      "intent": "support",
+      "status": "PASS",
+      "note": "Both ends of the tread contact edge reach zero at a fore or aft offset of 264 mm."
+    },
+    {
+      "id": "J051",
+      "pair": "Collision pieces / assembly",
+      "intent": "approximate envelope",
+      "status": "PASS",
+      "note": "Twelve closed convex boxes with 144 triangles cover the panel, tray, two pivots, two posts, two feet and four wheel units. They keep the center below the panel open. The overall bounds match. Wheel boxes extend 33 mm fore and aft around each contact line, giving 88.0 percent ground-hull overlap."
+    }
+  ],
+  "evidence_inspected": [
+    "01_hero_blind.png",
+    "02_multiview_sheet.png",
+    "03_clay_wire_sheet.png",
+    "04_closeup_joints.png",
+    "05_cross_section.png",
+    "06_export_reimport_compare.png",
+    "reimport_metrics.json",
+    "metrics.json",
+    "freestanding-whiteboard.glb",
+    "freestanding-whiteboard.fbx",
+    "freestanding-whiteboard_lod1.fbx",
+    "freestanding-whiteboard_collider.fbx",
+    "textures/albedo.png",
+    "textures/normal.png",
+    "textures/ao.png",
+    "textures/roughness.png",
+    "textures/metallic.png",
+    "textures/metallic_smoothness.png",
+    "previews/hero.webp",
+    "previews/closeup.webp",
+    "previews/front.webp",
+    "previews/back.webp",
+    "previews/side.webp",
+    "previews/top.webp"
+  ],
+  "artifact_sha256": {
+    "freestanding-whiteboard.fbx": "edd218a761a804462b3fe233212eedb246e0873aed0591305f22a0d1bc0358a4",
+    "freestanding-whiteboard.glb": "1487cda99ee75b8f6e3e80dc2f94d5dada39a26894c170e46d15fa6792a74370",
+    "freestanding-whiteboard_collider.fbx": "ab9fe3442263f523b5a30c8c86435309fba816b52c20d6eb8c98adfb39c5f102",
+    "freestanding-whiteboard_lod1.fbx": "2de187481663bc9a7ec3cbb68feef3ab332653b4d3ceb5910da131e3a217dff8"
+  }
+}

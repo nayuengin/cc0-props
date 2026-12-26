@@ -1,0 +1,279 @@
+{
+  "prop_id": "pine-chopstick-rest",
+  "round": 1,
+  "reviewed_at": "2026-12-26T03:52:08.161660+00:00",
+  "verdict": "PASS",
+  "severity_counts": {
+    "S0": 0,
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+  },
+  "findings": [],
+  "blind_identification": "A small white ceramic chopstick rest with a shallow saddle, a painted pine tree and a curved blue border.",
+  "summary": "The saddle and two high shoulders give the small rest a clear silhouette. All six evidence sheets and six previews were inspected. The main FBX and GLB carry 1,848 triangles each and the reduced FBX carries 920. Each is one closed outward solid with no triangle crossings, collapsed UV faces or positive-area overlaps in either channel, including both quad splits. Export measurements agree with the reimport evidence. The painted pine and both blue lines survive the reduction and the center remains 2.4 mm below the crests.",
+  "structural_review": {
+    "fastening": "A continuous ceramic body connects the bearing surface, shoulders, end returns, sides and rounded foot. The pine and blue arcs are markings in the material. No floating label, separate fastening or internal butt joint is present.",
+    "load_path": "The bearing surface is 15.6 mm above the base at midspan. The solid section widens toward the foot, supporting the saddle directly through the center and each crest through its own rounded end.",
+    "stability": "The true planar patch measures 50.6 by 18.81 mm at Z zero. The uniform-volume centroid lies on the midline, 9.405 mm inside the nearest support edge on both meshes. All three collision pieces reach the same floor. Their combined floor outline has a 0.882 overlap ratio with the visible flat and the median longitudinal profiles overlap by 0.981.",
+    "material_grain_direction": "The glazed white body and decoration are nonmetallic. Fine branch and needle strokes stay inside the front arch. Each arch remains a single connected stroke in the albedo projection at 0.05 mm per pixel. The six external 1024 square maps match the corresponding embedded data and channel conversions. The glaze shows a smooth highlight across the unpainted shoulders."
+  },
+  "parts_checked": [
+    {
+      "id": "P001",
+      "name": "Ceramic core",
+      "status": "PASS"
+    },
+    {
+      "id": "P002",
+      "name": "Concave seat",
+      "status": "PASS"
+    },
+    {
+      "id": "P003",
+      "name": "Left crest and end return",
+      "status": "PASS"
+    },
+    {
+      "id": "P004",
+      "name": "Right crest and end return",
+      "status": "PASS"
+    },
+    {
+      "id": "P005",
+      "name": "Front flank",
+      "status": "PASS"
+    },
+    {
+      "id": "P006",
+      "name": "Rear flank",
+      "status": "PASS"
+    },
+    {
+      "id": "P007",
+      "name": "Rounded perimeter foot",
+      "status": "PASS"
+    },
+    {
+      "id": "P008",
+      "name": "Level contact patch",
+      "status": "PASS"
+    },
+    {
+      "id": "P009",
+      "name": "Painted trunk and branches",
+      "status": "PASS"
+    },
+    {
+      "id": "P010",
+      "name": "Three pine needle clusters",
+      "status": "PASS"
+    },
+    {
+      "id": "P011",
+      "name": "Front blue border",
+      "status": "PASS"
+    },
+    {
+      "id": "P012",
+      "name": "Rear blue border",
+      "status": "PASS"
+    },
+    {
+      "id": "P013",
+      "name": "Left convex proxy",
+      "status": "PASS"
+    },
+    {
+      "id": "P014",
+      "name": "Center convex proxy",
+      "status": "PASS"
+    },
+    {
+      "id": "P015",
+      "name": "Right convex proxy",
+      "status": "PASS"
+    }
+  ],
+  "joints_checked": [
+    {
+      "id": "J001",
+      "pair": "Saddle / ceramic core",
+      "intent": "Solid section",
+      "status": "PASS",
+      "note": "Median cuts in both directions show a filled 15.6 mm center with no hollow roof, crossing faces or seam."
+    },
+    {
+      "id": "J002",
+      "pair": "Left crest / saddle",
+      "intent": "Continuous rise",
+      "status": "PASS",
+      "note": "The profile rises to Z 18 mm at X -18.7 mm on both meshes without a detached lip or an inverted face."
+    },
+    {
+      "id": "J003",
+      "pair": "Left end / front and rear flanks",
+      "intent": "Rounded return",
+      "status": "PASS",
+      "note": "The upper turn merges into both flanks. Close views retain a continuous glazed edge with no open corner."
+    },
+    {
+      "id": "J004",
+      "pair": "Left end / foot",
+      "intent": "Continuous roll",
+      "status": "PASS",
+      "note": "The outer reach is 27 mm from center. It rounds inward onto the flat at 25.3 mm, with no subfloor tip."
+    },
+    {
+      "id": "J005",
+      "pair": "Left proxy / center proxy",
+      "intent": "Shared end plane",
+      "status": "PASS",
+      "note": "The bodies meet 10 mm from center and share the section from floor to 15.6 mm. The outer hull rises another 0.6 mm at the join and reaches the full crest height. Each is a separate closed convex solid."
+    },
+    {
+      "id": "J006",
+      "pair": "Left proxy / ground",
+      "intent": "Level support",
+      "status": "PASS",
+      "note": "The outer 24-triangle piece extends the contact patch from 10 to 25.7 mm off center without a floor gap."
+    },
+    {
+      "id": "J007",
+      "pair": "Right crest / saddle",
+      "intent": "Continuous rise",
+      "status": "PASS",
+      "note": "The profile rises to Z 18 mm at X 18.7 mm on both meshes without a detached lip or an inverted face."
+    },
+    {
+      "id": "J008",
+      "pair": "Right end / front and rear flanks",
+      "intent": "Rounded return",
+      "status": "PASS",
+      "note": "The upper turn merges into both flanks. Close views retain a continuous glazed edge with no open corner."
+    },
+    {
+      "id": "J009",
+      "pair": "Right end / foot",
+      "intent": "Continuous roll",
+      "status": "PASS",
+      "note": "The outer reach is 27 mm from center. It rounds inward onto the flat at 25.3 mm, with no subfloor tip."
+    },
+    {
+      "id": "J010",
+      "pair": "Right proxy / center proxy",
+      "intent": "Shared end plane",
+      "status": "PASS",
+      "note": "The bodies meet 10 mm from center and share the section from floor to 15.6 mm. The outer hull rises another 0.6 mm at the join and reaches the full crest height. Each is a separate closed convex solid."
+    },
+    {
+      "id": "J011",
+      "pair": "Right proxy / ground",
+      "intent": "Level support",
+      "status": "PASS",
+      "note": "The outer 24-triangle piece extends the contact patch from 10 to 25.7 mm off center without a floor gap."
+    },
+    {
+      "id": "J012",
+      "pair": "Front flank / saddle",
+      "intent": "Glazed shoulder",
+      "status": "PASS",
+      "note": "Sections at the midline and crest show a rounded transition to the crown. The blue arch stays below the bearing surface."
+    },
+    {
+      "id": "J013",
+      "pair": "Front flank / foot",
+      "intent": "Foot radius",
+      "status": "PASS",
+      "note": "Both flanks taper from the 11 mm half width into the 9.405 mm support half width and retain a closed edge on LOD1."
+    },
+    {
+      "id": "J014",
+      "pair": "Front arch / flank",
+      "intent": "Paint registration",
+      "status": "PASS",
+      "note": "The blue arc ends about 1.25 mm above ground on each side. The projected blue masks match between main formats and overlap LOD1 by 0.926 without a break."
+    },
+    {
+      "id": "J015",
+      "pair": "Rear flank / saddle",
+      "intent": "Glazed shoulder",
+      "status": "PASS",
+      "note": "Sections at the midline and crest show a rounded transition to the crown. The blue arch stays below the bearing surface."
+    },
+    {
+      "id": "J016",
+      "pair": "Rear flank / foot",
+      "intent": "Foot radius",
+      "status": "PASS",
+      "note": "Both flanks taper from the 11 mm half width into the 9.405 mm support half width and retain a closed edge on LOD1."
+    },
+    {
+      "id": "J017",
+      "pair": "Rear arch / flank",
+      "intent": "Paint registration",
+      "status": "PASS",
+      "note": "The blue arc ends about 1.25 mm above ground on each side. The projected blue masks match between main formats and overlap LOD1 by 0.926 without a break."
+    },
+    {
+      "id": "J018",
+      "pair": "Painted trunk / front flank",
+      "intent": "Glaze detail",
+      "status": "PASS",
+      "note": "The base of the trunk ends about 0.55 mm above the floor. Its outline stays clear of the bottom contact patch."
+    },
+    {
+      "id": "J019",
+      "pair": "Needle clusters / branches",
+      "intent": "Paint continuity",
+      "status": "PASS",
+      "note": "The three green clusters stay linked visually to the brown twigs and separate from the arch. The green mask overlaps LOD1 by more than 0.999."
+    },
+    {
+      "id": "J020",
+      "pair": "Contact patch / ground",
+      "intent": "Planar support",
+      "status": "PASS",
+      "note": "The base covers 951.786 square mm. All contact vertices agree on Z zero and the rounded edges turn upward."
+    },
+    {
+      "id": "J021",
+      "pair": "Center proxy / seat and ground",
+      "intent": "Bearing height",
+      "status": "PASS",
+      "note": "The 12-triangle central hull is closed and convex. Its top sits at 15.6 mm and its bottom at zero. The simple tapered cross section is locally inset by about 1.8 mm along the flanks."
+    }
+  ],
+  "evidence_inspected": [
+    "01_hero_blind.png",
+    "02_multiview_sheet.png",
+    "03_clay_wire_sheet.png",
+    "04_closeup_joints.png",
+    "05_cross_section.png",
+    "06_export_reimport_compare.png",
+    "reimport_metrics.json",
+    "metrics.json",
+    "pine-chopstick-rest.glb",
+    "pine-chopstick-rest.fbx",
+    "pine-chopstick-rest_lod1.fbx",
+    "pine-chopstick-rest_collider.fbx",
+    "textures/albedo.png",
+    "textures/normal.png",
+    "textures/ao.png",
+    "textures/roughness.png",
+    "textures/metallic.png",
+    "textures/metallic_smoothness.png",
+    "previews/hero.webp",
+    "previews/closeup.webp",
+    "previews/front.webp",
+    "previews/back.webp",
+    "previews/side.webp",
+    "previews/top.webp"
+  ],
+  "artifact_sha256": {
+    "pine-chopstick-rest.fbx": "e14ad14a3b0e9f7dcb16a06899ac4c085b85619f5bf9f6584e5e723a2295a4b3",
+    "pine-chopstick-rest.glb": "e2c6e11369ffca880e93069426d47c6425b1a8b65017f065e928cb7d942ded12",
+    "pine-chopstick-rest_collider.fbx": "0dc78eb6333195df55aa68d983d07b28d068bd7eeeca09b76822d2ad54e9b5cc",
+    "pine-chopstick-rest_lod1.fbx": "12d9b3b47b136d5af662c7c83541bfa172ae018761b01db4785fcdfe18aab614"
+  }
+}

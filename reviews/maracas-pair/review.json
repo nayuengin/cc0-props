@@ -1,0 +1,92 @@
+{
+  "prop_id": "maracas-pair",
+  "round": 2,
+  "reviewed_at": "2026-12-26T13:04:42+09:00",
+  "blind_identification": "A matched pair of handheld maracas resting side by side, with turned wood grips and two distinct red, turquoise and ochre motifs on the bulbous rattle heads.",
+  "evidence_inspected": [
+    "01_hero_blind.png",
+    "02_multiview_sheet.png",
+    "03_clay_wire_sheet.png",
+    "04_closeup_joints.png",
+    "05_cross_section.png",
+    "06_export_reimport_compare.png"
+  ],
+  "parts_checked": [
+    {
+      "id": "0",
+      "name": "Left sunburst maraca, integral end, waist, collar, painted head and crown",
+      "status": "PASS"
+    },
+    {
+      "id": "1",
+      "name": "Right diamond maraca, integral end, waist, collar, painted head and crown",
+      "status": "PASS"
+    }
+  ],
+  "joints_checked": [
+    {
+      "id": "J01",
+      "pair": "0 grip to collar to head",
+      "intent": "Continuous turned shoulder",
+      "status": "PASS",
+      "note": "The 22 mm waist broadens to 32 mm. The collar returns to 28 mm at its groove and swells to 32 mm before the head flares to 96 mm. All transitions share vertices at both levels."
+    },
+    {
+      "id": "J02",
+      "pair": "1 grip to collar to head",
+      "intent": "Continuous turned shoulder",
+      "status": "PASS",
+      "note": "The same 22, 32, 28, 32 and 96 mm widths are present here too. Both end fans close independently with no hole or added band."
+    },
+    {
+      "id": "J03",
+      "pair": "0 to 1",
+      "intent": "Keep the two instruments separate",
+      "status": "PASS",
+      "note": "Centers are 108 mm apart and the two 96 mm heads leave 12 mm clear at both resolutions. Hiding either body exposes a complete inner flank on its neighbor."
+    },
+    {
+      "id": "J04",
+      "pair": "0 to floor",
+      "intent": "Rest on grip and head",
+      "status": "PASS",
+      "note": "At X=-54 the full contact edges span 5.385 and 14.888 mm, increasing to 9.110 and 25.187 mm in LOD1. Collision pieces 0 and 1 also reach Z=0."
+    },
+    {
+      "id": "J05",
+      "pair": "1 to floor",
+      "intent": "Rest independently on grip and head",
+      "status": "PASS",
+      "note": "At X=54 the same two contact widths and heights were measured separately. Collision pieces 2 and 3 reach the same plane and contain the projected centroid between their bearing edges."
+    }
+  ],
+  "findings": [],
+  "summary": "Two recognizable painted maracas. Examined each separately at both resolutions, including the pole caps, recessed collars and undersides. Ten small projections with changes of light, angle and saturation retain the paired silhouette and two different center motifs. No S0 to S2 defect found in the static exports.",
+  "structural_review": {
+    "fastening": "Each turned profile has a single closed surface from the grip end through the collar to the crown. Shared loops form the shoulders and groove. There is no floating trim, intersecting shaft, separate painted skin or exposed open end.",
+    "load_path": "Each head bears directly on one edge of its curved body. The integral collar and shaft connect the head to a second bearing edge on the bulb of the grip. Neither instrument needs the other to hold its pose.",
+    "stability": "Each body has four vertices at Z=0 on two edges, with no horizontal bottom triangle. For each instrument the full contact hull encloses 1341.67 mm2 between Y=-90.513 and 41.846. The uniform-volume centroid projects to X=+/-54, Y=38.864 with 2.982 mm margin. Reduced hulls enclose 2269.80 mm2 between -90.676 and 41.683 with the same margin at Y=38.701. These are support polygons, not flat contact areas.",
+    "material_grain_direction": "Fine fibers follow both grip axes and continue around their narrowed sections. The painted central fields, toothed borders and bands turn with the heads. No cross-grain stripe, stray paint on the grips or visible break at the wrap seam."
+  },
+  "measurements": {
+    "sha256": {
+      "maracas-pair.glb": "75642a7d2321e0fc2c005c0f6e22c8397f4148d4d25e33bf83fc38b5efb4ad5a",
+      "maracas-pair.fbx": "c2f82620fef8a81079529f026fadc1b127c5964b610ababf1127a3bb3506e82f",
+      "maracas-pair_lod1.fbx": "3bd9c2c08e9dae3a41fb4ff5b52d36c26298cd831a781b91c66f7e678a2abf92",
+      "maracas-pair_collider.fbx": "9c3878e4015b97683da8bd34ea1997674b18ff98d65af18a04dbd72c312f50e2"
+    },
+    "method": "Six raw views and supplemental magnified projections, sections and bilinear map samples from the exports. Dimensions in mm, Y-up source metres converted by (X,-Z,Y) x 1000. Component indices are zero-based in FBX connectivity order. Triangle indices use polygon order and fan diagonals unless specified. Static mesh and texture assessment only.",
+    "geometry": "Both levels measure 204.000 x 230.182 x 97.807 mm. Axial length is 235 mm each. The two bodies have 24 profile rings apiece, with 20 and 12 sides respectively. FBX has 964 vertices and 1920 triangles, LOD1 has 580 and 1152. All four bodies are closed with paired edges and positive volume. Minimum face areas are 5.247 and 8.877 mm2. Minimum face to corner normal dots are 0.911 and 0.895. No strict triangle crossings or coincident patches. LOD1 shifts 0.163 mm toward the grip along Y and retains the ground height and collar shape.",
+    "formats": "GLB and full FBX corner positions agree exactly after the axis conversion. Maximum absolute differences are 2.99e-8 or less in UV and 5.88e-5 or less in normal components. Maximum absolute GLB tangent to normal dot is 0.000116 or less.",
+    "uv": "Both sets at both resolutions lie within 0.015625 to 0.995118 in the FBX convention. Coverage is 86.790% full and 86.786% reduced, with zero collapsed, reversed or positive-area overlapping UV triangles. Peak principal stretch ratios of 22.41 and 22.80 are near the small grip end, where the tightly spaced fibers converge. Across 126 full and 94 reduced split edges, sampled at 21 points each, peak bilinear RGB differences are 12.86 and 14.94 codes or less. No visible paint step or foreign motif at either cap or side seam.",
+    "maps": "The 1024 px albedo, normal and packed AO, roughness and metallic channels in GLB match the source maps pixel for pixel. The metallic-smoothness red and alpha channels match metallic and inverted roughness. Both FBXs use relative texture paths. Metal is zero throughout. Face centers span roughness 57.6 to 117.1 and AO about 77 to 255 on a 255 scale. Closeups with and without occlusion retain continuous paint and wood at the narrow dark collar recess.",
+    "collider": "Four closed convex pieces. Each 24 vertex handle and 40 vertex head overlap by 4.00 mm on the instrument axis. Left and right head proxies leave 14 mm clear. Both handle and head have genuine bearing edges at Z=0 at Y=-90.676 and 41.683, spanning 14.083 and 38.936 mm in X. Each proxy pair supports a 3508.80 mm2 polygon with the full body centroid 2.818 mm inside. Maximum Z=97.807. No bridging across instruments or loss of floor contact."
+  },
+  "verdict": "PASS",
+  "severity_counts": {
+    "S0": 0,
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+  }
+}

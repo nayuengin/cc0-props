@@ -1,0 +1,60 @@
+{
+  "id": "omikuji-cylinder",
+  "name_ja": "梅の蒔絵のおみくじ筒",
+  "name_en": "Plum Blossom Omikuji Shaker",
+  "category": "new-year",
+  "budget_tier": "small",
+  "tags": [
+    "正月",
+    "初詣",
+    "おみくじ",
+    "御神籤",
+    "くじ引き",
+    "神社",
+    "梅",
+    "蒔絵",
+    "朱漆",
+    "八角形",
+    "new year",
+    "omikuji",
+    "shrine",
+    "fortune sticks",
+    "plum blossom",
+    "lacquer",
+    "octagonal"
+  ],
+  "description_ja": "初詣の場面に使える高さ18.6cmの八角形のおみくじ筒です。朱塗りの一面に梅の蒔絵を施し、天面の右奥にくじを振り出す丸い穴を開けました。",
+  "description_en": "An 18.6 cm tall octagonal fortune-stick shaker with vermilion lacquer, two gold bands and a plum sprig. The round opening at the rear right leads into a hollow chamber.",
+  "license": "CC0-1.0",
+  "triangles": 1872,
+  "lod1_triangles": 1152,
+  "collider_triangles": 60,
+  "dimensions_m": [
+    0.08911,
+    0.08911,
+    0.186
+  ],
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "has_glass": false,
+  "has_emission": false,
+  "formats": [
+    "fbx",
+    "glb",
+    "collider",
+    "lod1",
+    "unitypackage"
+  ],
+  "pbr_maps": [
+    "albedo",
+    "ao",
+    "metallic",
+    "metallic_smoothness",
+    "normal",
+    "roughness"
+  ],
+  "script_path": "scripts/props/new-year/omikuji-cylinder.py",
+  "hard_gate_pass": true,
+  "unity_verified": true,
+  "unity_version": "2022.3.22f1"
+}

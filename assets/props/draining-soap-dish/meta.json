@@ -1,0 +1,59 @@
+{
+  "id": "draining-soap-dish",
+  "name_ja": "藍縁のせっけん皿",
+  "name_en": "Porcelain Soap Drainer",
+  "category": "wellness",
+  "budget_tier": "small",
+  "tags": [
+    "せっけん",
+    "石鹸",
+    "風呂",
+    "浴室",
+    "洗面",
+    "トイレ",
+    "白磁",
+    "水切り",
+    "高台",
+    "soap",
+    "tray",
+    "drain",
+    "porcelain",
+    "bathroom",
+    "vanity",
+    "washbasin"
+  ],
+  "description_ja": "藍の細い線で縁取った白磁のせっけん皿です。底の三本の畝がせっけんを持ち上げ、落ちた水は下のくぼみにたまります。",
+  "description_en": "A white porcelain tray with a cobalt rim. Three rounded ridges lift a bar of soap clear of the shallow catch basin.",
+  "license": "CC0-1.0",
+  "triangles": 1944,
+  "lod1_triangles": 1496,
+  "collider_triangles": 36,
+  "dimensions_m": [
+    0.138,
+    0.072,
+    0.027
+  ],
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "has_glass": false,
+  "has_emission": false,
+  "formats": [
+    "fbx",
+    "glb",
+    "collider",
+    "lod1",
+    "unitypackage"
+  ],
+  "pbr_maps": [
+    "albedo",
+    "ao",
+    "metallic",
+    "metallic_smoothness",
+    "normal",
+    "roughness"
+  ],
+  "script_path": "scripts/props/wellness/draining-soap-dish.py",
+  "hard_gate_pass": true,
+  "unity_verified": true,
+  "unity_version": "2022.3.22f1"
+}

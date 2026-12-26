@@ -1,7 +1,7 @@
 {
-  "generated_at_utc": "2026-12-26T02:50:38.170270+00:00",
+  "generated_at_utc": "2026-12-26T04:15:51.368959+00:00",
   "license": "CC0-1.0",
-  "total_props": 88,
+  "total_props": 116,
   "categories": [
     {
       "id": "furniture",
@@ -9,7 +9,7 @@
       "name_en": "Furniture",
       "order": 1,
       "count": 9,
-      "pack_zip_file": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/cc0-props-furniture.zip",
+      "pack_zip_file": "https://github.com/nayuengin/cc0-props/releases/download/v1.3.0/cc0-props-furniture.zip",
       "pack_zip_bytes": 242993876
     },
     {
@@ -18,7 +18,7 @@
       "name_en": "Lighting",
       "order": 2,
       "count": 8,
-      "pack_zip_file": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/cc0-props-lighting.zip",
+      "pack_zip_file": "https://github.com/nayuengin/cc0-props/releases/download/v1.3.0/cc0-props-lighting.zip",
       "pack_zip_bytes": 154432811
     },
     {
@@ -27,7 +27,7 @@
       "name_en": "Kitchen & Tableware",
       "order": 3,
       "count": 8,
-      "pack_zip_file": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/cc0-props-kitchen.zip",
+      "pack_zip_file": "https://github.com/nayuengin/cc0-props/releases/download/v1.3.0/cc0-props-kitchen.zip",
       "pack_zip_bytes": 116966278
     },
     {
@@ -36,7 +36,7 @@
       "name_en": "Food & Drink",
       "order": 4,
       "count": 2,
-      "pack_zip_file": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/cc0-props-food.zip",
+      "pack_zip_file": "https://github.com/nayuengin/cc0-props/releases/download/v1.3.0/cc0-props-food.zip",
       "pack_zip_bytes": 27172096
     },
     {
@@ -45,7 +45,7 @@
       "name_en": "Books & Stationery",
       "order": 5,
       "count": 5,
-      "pack_zip_file": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/cc0-props-books-stationery.zip",
+      "pack_zip_file": "https://github.com/nayuengin/cc0-props/releases/download/v1.3.0/cc0-props-books-stationery.zip",
       "pack_zip_bytes": 123550799
     },
     {
@@ -54,7 +54,7 @@
       "name_en": "Plants & Greenery",
       "order": 6,
       "count": 3,
-      "pack_zip_file": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/cc0-props-plants.zip",
+      "pack_zip_file": "https://github.com/nayuengin/cc0-props/releases/download/v1.3.0/cc0-props-plants.zip",
       "pack_zip_bytes": 60201440
     },
     {
@@ -63,7 +63,7 @@
       "name_en": "Tools & Workshop",
       "order": 7,
       "count": 6,
-      "pack_zip_file": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/cc0-props-tools.zip",
+      "pack_zip_file": "https://github.com/nayuengin/cc0-props/releases/download/v1.3.0/cc0-props-tools.zip",
       "pack_zip_bytes": 73431752
     },
     {
@@ -72,7 +72,7 @@
       "name_en": "Electronics & Appliances",
       "order": 8,
       "count": 7,
-      "pack_zip_file": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/cc0-props-electronics.zip",
+      "pack_zip_file": "https://github.com/nayuengin/cc0-props/releases/download/v1.3.0/cc0-props-electronics.zip",
       "pack_zip_bytes": 95282609
     },
     {
@@ -81,7 +81,7 @@
       "name_en": "Vehicle & Street Props",
       "order": 9,
       "count": 5,
-      "pack_zip_file": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/cc0-props-vehicle-props.zip",
+      "pack_zip_file": "https://github.com/nayuengin/cc0-props/releases/download/v1.3.0/cc0-props-vehicle-props.zip",
       "pack_zip_bytes": 46687080
     },
     {
@@ -90,7 +90,7 @@
       "name_en": "Fantasy & RPG",
       "order": 10,
       "count": 4,
-      "pack_zip_file": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/cc0-props-fantasy.zip",
+      "pack_zip_file": "https://github.com/nayuengin/cc0-props/releases/download/v1.3.0/cc0-props-fantasy.zip",
       "pack_zip_bytes": 87412275
     },
     {
@@ -99,7 +99,7 @@
       "name_en": "Japanese & Traditional",
       "order": 11,
       "count": 6,
-      "pack_zip_file": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/cc0-props-japanese.zip",
+      "pack_zip_file": "https://github.com/nayuengin/cc0-props/releases/download/v1.3.0/cc0-props-japanese.zip",
       "pack_zip_bytes": 151114016
     },
     {
@@ -108,7 +108,7 @@
       "name_en": "Seasonal & Holiday",
       "order": 12,
       "count": 6,
-      "pack_zip_file": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/cc0-props-seasonal.zip",
+      "pack_zip_file": "https://github.com/nayuengin/cc0-props/releases/download/v1.3.0/cc0-props-seasonal.zip",
       "pack_zip_bytes": 74351557
     },
     {
@@ -116,45 +116,45 @@
       "name_ja": "オフィス",
       "name_en": "Office",
       "order": 13,
-      "count": 4,
-      "pack_zip_file": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/cc0-props-office.zip",
-      "pack_zip_bytes": 41282459
+      "count": 17,
+      "pack_zip_file": "https://github.com/nayuengin/cc0-props/releases/download/v1.3.0/cc0-props-office.zip",
+      "pack_zip_bytes": 262444077
     },
     {
       "id": "new-year",
       "name_ja": "正月",
       "name_en": "Japanese New Year",
       "order": 14,
-      "count": 6,
-      "pack_zip_file": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/cc0-props-new-year.zip",
-      "pack_zip_bytes": 33109406
+      "count": 11,
+      "pack_zip_file": "https://github.com/nayuengin/cc0-props/releases/download/v1.3.0/cc0-props-new-year.zip",
+      "pack_zip_bytes": 63254501
     },
     {
       "id": "setsubun",
       "name_ja": "節分",
       "name_en": "Setsubun",
       "order": 15,
-      "count": 1,
-      "pack_zip_file": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/cc0-props-setsubun.zip",
-      "pack_zip_bytes": 6283484
+      "count": 5,
+      "pack_zip_file": "https://github.com/nayuengin/cc0-props/releases/download/v1.3.0/cc0-props-setsubun.zip",
+      "pack_zip_bytes": 40789241
     },
     {
       "id": "hinamatsuri",
       "name_ja": "ひな祭り",
       "name_en": "Hinamatsuri",
       "order": 16,
-      "count": 3,
-      "pack_zip_file": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/cc0-props-hinamatsuri.zip",
-      "pack_zip_bytes": 17888430
+      "count": 4,
+      "pack_zip_file": "https://github.com/nayuengin/cc0-props/releases/download/v1.3.0/cc0-props-hinamatsuri.zip",
+      "pack_zip_bytes": 26957938
     },
     {
       "id": "wellness",
       "name_ja": "浴室・洗面",
       "name_en": "Bath & Vanity",
       "order": 17,
-      "count": 1,
-      "pack_zip_file": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/cc0-props-wellness.zip",
-      "pack_zip_bytes": 1941862
+      "count": 3,
+      "pack_zip_file": "https://github.com/nayuengin/cc0-props/releases/download/v1.3.0/cc0-props-wellness.zip",
+      "pack_zip_bytes": 10251630
     },
     {
       "id": "outdoors",
@@ -162,7 +162,7 @@
       "name_en": "Outdoors",
       "order": 18,
       "count": 1,
-      "pack_zip_file": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/cc0-props-outdoors.zip",
+      "pack_zip_file": "https://github.com/nayuengin/cc0-props/releases/download/v1.3.0/cc0-props-outdoors.zip",
       "pack_zip_bytes": 2039437
     },
     {
@@ -170,21 +170,117 @@
       "name_ja": "スポーツ・楽器",
       "name_en": "Sports & Music",
       "order": 19,
-      "count": 2,
-      "pack_zip_file": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/cc0-props-leisure.zip",
-      "pack_zip_bytes": 8200309
+      "count": 3,
+      "pack_zip_file": "https://github.com/nayuengin/cc0-props/releases/download/v1.3.0/cc0-props-leisure.zip",
+      "pack_zip_bytes": 18316274
     },
     {
       "id": "laboratory",
       "name_ja": "実験器具",
       "name_en": "Laboratory",
       "order": 20,
-      "count": 1,
-      "pack_zip_file": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/cc0-props-laboratory.zip",
-      "pack_zip_bytes": 3036914
+      "count": 3,
+      "pack_zip_file": "https://github.com/nayuengin/cc0-props/releases/download/v1.3.0/cc0-props-laboratory.zip",
+      "pack_zip_bytes": 8100013
     }
   ],
   "props": [
+    {
+      "id": "acoustic-desk-divider",
+      "name_ja": "吸音フェルトの卓上仕切り",
+      "name_en": "Acoustic Felt Desk Divider",
+      "category": "office",
+      "budget_tier": "furniture",
+      "tags": [
+        "オフィス",
+        "デスク",
+        "パーティション",
+        "仕切り",
+        "吸音",
+        "目隠し",
+        "フェルト",
+        "青",
+        "office",
+        "desk",
+        "privacy",
+        "partition",
+        "screen",
+        "acoustic",
+        "blue",
+        "felt"
+      ],
+      "description_ja": "青い吸音フェルトをグレーの台座2個で支える卓上パーティションです。幅120cm、奥行22cm、高さ39cm。厚さ2.4cmのパネルは四隅を丸く仕上げています。",
+      "description_en": "A blue felt privacy screen on two grey steel feet. The 24 mm panel has softly rounded corners. Measures 120 × 22 × 39 cm overall.",
+      "license": "CC0-1.0",
+      "triangles": 4016,
+      "lod1_triangles": 1856,
+      "collider_triangles": 132,
+      "dimensions_m": [
+        1.2,
+        0.22,
+        0.39
+      ],
+      "texture_resolution": 2048,
+      "pbr_maps": [
+        "albedo",
+        "ao",
+        "metallic",
+        "metallic_smoothness",
+        "normal",
+        "roughness"
+      ],
+      "has_lod1": true,
+      "has_glass": false,
+      "has_emission": false,
+      "formats": [
+        "collider",
+        "fbx",
+        "glb",
+        "lod1",
+        "unitypackage"
+      ],
+      "files": {
+        "fbx": {
+          "file": "acoustic-desk-divider.fbx",
+          "bytes": 306476,
+          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.3.0/assets/props/acoustic-desk-divider/acoustic-desk-divider.fbx"
+        },
+        "lod1": {
+          "file": "acoustic-desk-divider_lod1.fbx",
+          "bytes": 153260
+        },
+        "collider": {
+          "file": "acoustic-desk-divider_collider.fbx",
+          "bytes": 30428
+        },
+        "glb": {
+          "file": "acoustic-desk-divider.glb",
+          "bytes": 14370084,
+          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.3.0/assets/props/acoustic-desk-divider/acoustic-desk-divider.glb"
+        },
+        "unitypackage": {
+          "file": "acoustic-desk-divider.unitypackage",
+          "bytes": 13721926,
+          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.3.0/assets/props/acoustic-desk-divider/acoustic-desk-divider.unitypackage"
+        }
+      },
+      "previews": [
+        "hero",
+        "front",
+        "back",
+        "side",
+        "top",
+        "closeup"
+      ],
+      "provenance": {
+        "origin": "Original procedural geometry & Cycles-baked procedural PBR textures",
+        "license": "CC0-1.0",
+        "verified_date": "2026-12-26",
+        "script": "scripts/props/office/acoustic-desk-divider.py"
+      },
+      "bundle_zip_bytes": 43465354,
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.3.0/acoustic-desk-divider.zip"
+    },
     {
       "id": "adjustable-wrench",
       "name_ja": "モンキーレンチ",
@@ -273,7 +369,101 @@
         "script": "scripts/props/tools/adjustable-wrench.py"
       },
       "bundle_zip_bytes": 9997316,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/adjustable-wrench.zip"
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.3.0/adjustable-wrench.zip"
+    },
+    {
+      "id": "airpot-coffee-server",
+      "name_ja": "卓上コーヒーポット",
+      "name_en": "Pump Coffee Airpot",
+      "category": "office",
+      "budget_tier": "small",
+      "tags": [
+        "コーヒー",
+        "保温ポット",
+        "エアーポット",
+        "給湯室",
+        "オフィス",
+        "喫茶店",
+        "会議室",
+        "coffee dispenser",
+        "vacuum flask",
+        "pump",
+        "steel",
+        "buffet",
+        "cafe",
+        "office"
+      ],
+      "description_ja": "会議室や給湯室に置く、高さ33.5cmの卓上ポットです。ステンレスの胴には横方向の細い研磨跡を入れ、上部に押し板と下向きの注ぎ口を付けました。",
+      "description_en": "A 33.5 cm pump flask for a meeting room or coffee station. The brushed steel body sits between a rubber foot and a molded lid with a push plate. Static model.",
+      "license": "CC0-1.0",
+      "triangles": 1984,
+      "lod1_triangles": 1256,
+      "collider_triangles": 104,
+      "dimensions_m": [
+        0.146,
+        0.19637,
+        0.335
+      ],
+      "texture_resolution": 1024,
+      "pbr_maps": [
+        "albedo",
+        "ao",
+        "metallic",
+        "metallic_smoothness",
+        "normal",
+        "roughness"
+      ],
+      "has_lod1": true,
+      "has_glass": false,
+      "has_emission": false,
+      "formats": [
+        "collider",
+        "fbx",
+        "glb",
+        "lod1",
+        "unitypackage"
+      ],
+      "files": {
+        "fbx": {
+          "file": "airpot-coffee-server.fbx",
+          "bytes": 153436,
+          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.3.0/assets/props/airpot-coffee-server/airpot-coffee-server.fbx"
+        },
+        "lod1": {
+          "file": "airpot-coffee-server_lod1.fbx",
+          "bytes": 109084
+        },
+        "collider": {
+          "file": "airpot-coffee-server_collider.fbx",
+          "bytes": 14636
+        },
+        "glb": {
+          "file": "airpot-coffee-server.glb",
+          "bytes": 1254192,
+          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.3.0/assets/props/airpot-coffee-server/airpot-coffee-server.glb"
+        },
+        "unitypackage": {
+          "file": "airpot-coffee-server.unitypackage",
+          "bytes": 1176055,
+          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.3.0/assets/props/airpot-coffee-server/airpot-coffee-server.unitypackage"
+        }
+      },
+      "previews": [
+        "hero",
+        "front",
+        "back",
+        "side",
+        "top",
+        "closeup"
+      ],
+      "provenance": {
+        "origin": "Original procedural geometry & Cycles-baked procedural PBR textures",
+        "license": "CC0-1.0",
+        "verified_date": "2026-12-26",
+        "script": "scripts/props/office/airpot-coffee-server.py"
+      },
+      "bundle_zip_bytes": 3678447,
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.3.0/airpot-coffee-server.zip"
     },
     {
       "id": "alloy-wheel-tire",
@@ -362,7 +552,7 @@
         "script": "scripts/props/vehicle-props/alloy-wheel-tire.py"
       },
       "bundle_zip_bytes": 6744901,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/alloy-wheel-tire.zip"
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.3.0/alloy-wheel-tire.zip"
     },
     {
       "id": "andon-floor-lantern",
@@ -454,7 +644,105 @@
         "script": "scripts/props/japanese/andon-floor-lantern.py"
       },
       "bundle_zip_bytes": 6601563,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/andon-floor-lantern.zip"
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.3.0/andon-floor-lantern.zip"
+    },
+    {
+      "id": "bath-water-bucket",
+      "name_ja": "真鍮たがの湯桶",
+      "name_en": "Brass-Bound Wooden Bath Pail",
+      "category": "wellness",
+      "budget_tier": "small",
+      "tags": [
+        "湯桶",
+        "風呂桶",
+        "手桶",
+        "銭湯",
+        "浴室",
+        "温泉",
+        "旅館",
+        "木桶",
+        "真鍮",
+        "和風",
+        "bath",
+        "onsen",
+        "pail",
+        "barrel",
+        "spa",
+        "Japanese",
+        "wood",
+        "brass"
+      ],
+      "description_ja": "銭湯や旅館の洗い場に置く木の湯桶です。口に向かって少し広がる二十四枚の板を、上下二本の真鍮のたがで締めています。",
+      "description_en": "A traditional Japanese wash pail for a bathhouse or hot spring. Two raised brass hoops bind twenty-four pale wooden staves around a recessed base.",
+      "license": "CC0-1.0",
+      "triangles": 1920,
+      "lod1_triangles": 960,
+      "collider_triangles": 60,
+      "dimensions_m": [
+        0.228,
+        0.228,
+        0.145
+      ],
+      "texture_resolution": 1024,
+      "pbr_maps": [
+        "albedo",
+        "ao",
+        "metallic",
+        "metallic_smoothness",
+        "normal",
+        "roughness"
+      ],
+      "has_lod1": true,
+      "has_glass": false,
+      "has_emission": false,
+      "formats": [
+        "collider",
+        "fbx",
+        "glb",
+        "lod1",
+        "unitypackage"
+      ],
+      "files": {
+        "fbx": {
+          "file": "bath-water-bucket.fbx",
+          "bytes": 147836,
+          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.3.0/assets/props/bath-water-bucket/bath-water-bucket.fbx"
+        },
+        "lod1": {
+          "file": "bath-water-bucket_lod1.fbx",
+          "bytes": 84508
+        },
+        "collider": {
+          "file": "bath-water-bucket_collider.fbx",
+          "bytes": 12828
+        },
+        "glb": {
+          "file": "bath-water-bucket.glb",
+          "bytes": 2218504,
+          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.3.0/assets/props/bath-water-bucket/bath-water-bucket.glb"
+        },
+        "unitypackage": {
+          "file": "bath-water-bucket.unitypackage",
+          "bytes": 2055022,
+          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.3.0/assets/props/bath-water-bucket/bath-water-bucket.unitypackage"
+        }
+      },
+      "previews": [
+        "hero",
+        "front",
+        "back",
+        "side",
+        "top",
+        "closeup"
+      ],
+      "provenance": {
+        "origin": "Original procedural geometry & Cycles-baked procedural PBR textures",
+        "license": "CC0-1.0",
+        "verified_date": "2026-12-26",
+        "script": "scripts/props/wellness/bath-water-bucket.py"
+      },
+      "bundle_zip_bytes": 6489770,
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.3.0/bath-water-bucket.zip"
     },
     {
       "id": "beach-parasol-striped",
@@ -547,7 +835,101 @@
         "script": "scripts/props/seasonal/beach-parasol-striped.py"
       },
       "bundle_zip_bytes": 15777959,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/beach-parasol-striped.zip"
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.3.0/beach-parasol-striped.zip"
+    },
+    {
+      "id": "bean-roasting-pan",
+      "name_ja": "木柄の豆炒り鍋",
+      "name_en": "Maple-Handled Bean Roaster",
+      "category": "setsubun",
+      "budget_tier": "small",
+      "tags": [
+        "節分",
+        "炒り豆",
+        "豆まき",
+        "福豆",
+        "鉄鍋",
+        "調理器具",
+        "豆炒り",
+        "setsubun",
+        "roaster",
+        "soybeans",
+        "iron pan",
+        "kitchen",
+        "maple",
+        "cooking"
+      ],
+      "description_ja": "節分の福豆を炒る直径20.2cmの鉄鍋です。豆がこぼれにくい深めの胴に、真鍮の鋲を打ったカエデの柄を取り付けました。",
+      "description_en": "A deep iron pan for roasting soybeans at Setsubun. Two brass rivets secure the turned maple handle in its socket.",
+      "license": "CC0-1.0",
+      "triangles": 1888,
+      "lod1_triangles": 1304,
+      "collider_triangles": 92,
+      "dimensions_m": [
+        0.38,
+        0.202,
+        0.048
+      ],
+      "texture_resolution": 1024,
+      "pbr_maps": [
+        "albedo",
+        "ao",
+        "metallic",
+        "metallic_smoothness",
+        "normal",
+        "roughness"
+      ],
+      "has_lod1": true,
+      "has_glass": false,
+      "has_emission": false,
+      "formats": [
+        "collider",
+        "fbx",
+        "glb",
+        "lod1",
+        "unitypackage"
+      ],
+      "files": {
+        "fbx": {
+          "file": "bean-roasting-pan.fbx",
+          "bytes": 145228,
+          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.3.0/assets/props/bean-roasting-pan/bean-roasting-pan.fbx"
+        },
+        "lod1": {
+          "file": "bean-roasting-pan_lod1.fbx",
+          "bytes": 109068
+        },
+        "collider": {
+          "file": "bean-roasting-pan_collider.fbx",
+          "bytes": 14540
+        },
+        "glb": {
+          "file": "bean-roasting-pan.glb",
+          "bytes": 2317324,
+          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.3.0/assets/props/bean-roasting-pan/bean-roasting-pan.glb"
+        },
+        "unitypackage": {
+          "file": "bean-roasting-pan.unitypackage",
+          "bytes": 2190684,
+          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.3.0/assets/props/bean-roasting-pan/bean-roasting-pan.unitypackage"
+        }
+      },
+      "previews": [
+        "hero",
+        "front",
+        "back",
+        "side",
+        "top",
+        "closeup"
+      ],
+      "provenance": {
+        "origin": "Original procedural geometry & Cycles-baked procedural PBR textures",
+        "license": "CC0-1.0",
+        "verified_date": "2026-12-26",
+        "script": "scripts/props/setsubun/bean-roasting-pan.py"
+      },
+      "bundle_zip_bytes": 7027011,
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.3.0/bean-roasting-pan.zip"
     },
     {
       "id": "bicycle-wheel-rack",
@@ -636,7 +1018,7 @@
         "script": "scripts/props/vehicle-props/bicycle-wheel-rack.py"
       },
       "bundle_zip_bytes": 1912974,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/bicycle-wheel-rack.zip"
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.3.0/bicycle-wheel-rack.zip"
     },
     {
       "id": "bonbori-lantern",
@@ -696,7 +1078,7 @@
         "fbx": {
           "file": "bonbori-lantern.fbx",
           "bytes": 150364,
-          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.2.0/assets/props/bonbori-lantern/bonbori-lantern.fbx"
+          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.3.0/assets/props/bonbori-lantern/bonbori-lantern.fbx"
         },
         "lod1": {
           "file": "bonbori-lantern_lod1.fbx",
@@ -709,12 +1091,12 @@
         "glb": {
           "file": "bonbori-lantern.glb",
           "bytes": 2222628,
-          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.2.0/assets/props/bonbori-lantern/bonbori-lantern.glb"
+          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.3.0/assets/props/bonbori-lantern/bonbori-lantern.glb"
         },
         "unitypackage": {
           "file": "bonbori-lantern.unitypackage",
           "bytes": 2124224,
-          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.2.0/assets/props/bonbori-lantern/bonbori-lantern.unitypackage"
+          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.3.0/assets/props/bonbori-lantern/bonbori-lantern.unitypackage"
         }
       },
       "previews": [
@@ -732,7 +1114,7 @@
         "script": "scripts/props/hinamatsuri/bonbori-lantern.py"
       },
       "bundle_zip_bytes": 6800014,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/bonbori-lantern.zip"
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.3.0/bonbori-lantern.zip"
     },
     {
       "id": "bowling-pin",
@@ -822,7 +1204,7 @@
         "script": "scripts/props/leisure/bowling-pin.py"
       },
       "bundle_zip_bytes": 1738086,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/bowling-pin.zip"
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.3.0/bowling-pin.zip"
     },
     {
       "id": "brass-bankers-lamp",
@@ -916,7 +1298,7 @@
         "script": "scripts/props/lighting/brass-bankers-lamp.py"
       },
       "bundle_zip_bytes": 8378378,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/brass-bankers-lamp.zip"
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.3.0/brass-bankers-lamp.zip"
     },
     {
       "id": "calligraphy-inkstone",
@@ -975,7 +1357,7 @@
         "fbx": {
           "file": "calligraphy-inkstone.fbx",
           "bytes": 91516,
-          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.2.0/assets/props/calligraphy-inkstone/calligraphy-inkstone.fbx"
+          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.3.0/assets/props/calligraphy-inkstone/calligraphy-inkstone.fbx"
         },
         "lod1": {
           "file": "calligraphy-inkstone_lod1.fbx",
@@ -988,12 +1370,12 @@
         "glb": {
           "file": "calligraphy-inkstone.glb",
           "bytes": 1488200,
-          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.2.0/assets/props/calligraphy-inkstone/calligraphy-inkstone.glb"
+          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.3.0/assets/props/calligraphy-inkstone/calligraphy-inkstone.glb"
         },
         "unitypackage": {
           "file": "calligraphy-inkstone.unitypackage",
           "bytes": 1403469,
-          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.2.0/assets/props/calligraphy-inkstone/calligraphy-inkstone.unitypackage"
+          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.3.0/assets/props/calligraphy-inkstone/calligraphy-inkstone.unitypackage"
         }
       },
       "previews": [
@@ -1011,7 +1393,7 @@
         "script": "scripts/props/new-year/calligraphy-inkstone.py"
       },
       "bundle_zip_bytes": 4266950,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/calligraphy-inkstone.zip"
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.3.0/calligraphy-inkstone.zip"
     },
     {
       "id": "camping-led-lantern",
@@ -1103,7 +1485,7 @@
         "script": "scripts/props/lighting/camping-led-lantern.py"
       },
       "bundle_zip_bytes": 7610483,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/camping-led-lantern.zip"
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.3.0/camping-led-lantern.zip"
     },
     {
       "id": "cast-iron-skillet",
@@ -1192,7 +1574,7 @@
         "script": "scripts/props/kitchen/cast-iron-skillet.py"
       },
       "bundle_zip_bytes": 2535464,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/cast-iron-skillet.zip"
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.3.0/cast-iron-skillet.zip"
     },
     {
       "id": "cast-iron-skillet-enameled",
@@ -1284,7 +1666,7 @@
         "script": "scripts/props/kitchen/cast-iron-skillet-enameled.py"
       },
       "bundle_zip_bytes": 13504121,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/cast-iron-skillet-enameled.zip"
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.3.0/cast-iron-skillet-enameled.zip"
     },
     {
       "id": "ceramic-mug-speckled",
@@ -1379,7 +1761,7 @@
         "script": "scripts/props/kitchen/ceramic-mug-speckled.py"
       },
       "bundle_zip_bytes": 6560088,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/ceramic-mug-speckled.zip"
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.3.0/ceramic-mug-speckled.zip"
     },
     {
       "id": "chabudai-low-table",
@@ -1469,7 +1851,7 @@
         "script": "scripts/props/japanese/chabudai-low-table.py"
       },
       "bundle_zip_bytes": 31735992,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/chabudai-low-table.zip"
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.3.0/chabudai-low-table.zip"
     },
     {
       "id": "cheese-wheel-board",
@@ -1558,7 +1940,7 @@
         "script": "scripts/props/food/cheese-wheel-board.py"
       },
       "bundle_zip_bytes": 14734342,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/cheese-wheel-board.zip"
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.3.0/cheese-wheel-board.zip"
     },
     {
       "id": "christmas-gift-boxes",
@@ -1647,7 +2029,7 @@
         "script": "scripts/props/seasonal/christmas-gift-boxes.py"
       },
       "bundle_zip_bytes": 11167544,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/christmas-gift-boxes.zip"
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.3.0/christmas-gift-boxes.zip"
     },
     {
       "id": "claw-hammer-hickory",
@@ -1736,7 +2118,7 @@
         "script": "scripts/props/tools/claw-hammer-hickory.py"
       },
       "bundle_zip_bytes": 5540971,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/claw-hammer-hickory.zip"
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.3.0/claw-hammer-hickory.zip"
     },
     {
       "id": "clipboard-notes",
@@ -1823,7 +2205,102 @@
         "script": "scripts/props/books-stationery/clipboard-notes.py"
       },
       "bundle_zip_bytes": 20557235,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/clipboard-notes.zip"
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.3.0/clipboard-notes.zip"
+    },
+    {
+      "id": "conference-speakerphone",
+      "name_ja": "会議用スピーカーフォン",
+      "name_en": "Conference Speakerphone",
+      "category": "office",
+      "budget_tier": "small",
+      "tags": [
+        "オフィス",
+        "会議室",
+        "Web会議",
+        "スピーカー",
+        "マイク",
+        "音響",
+        "卓上",
+        "会議",
+        "speakerphone",
+        "conference",
+        "meeting",
+        "office",
+        "speaker",
+        "microphone",
+        "audio"
+      ],
+      "description_ja": "会議テーブルに置く直径約15cmのスピーカーフォンです。12面の外装に、マイク・通話・音量のボタンを並べました。天板は細かな穴の凹凸を法線マップで表現しています。",
+      "description_en": "A compact tabletop speakerphone with a twelve-sided shell and three rubber controls. The grille perforations are relief-mapped. Static model.",
+      "license": "CC0-1.0",
+      "triangles": 1944,
+      "lod1_triangles": 1296,
+      "collider_triangles": 68,
+      "dimensions_m": [
+        0.14296,
+        0.14296,
+        0.056
+      ],
+      "texture_resolution": 1024,
+      "pbr_maps": [
+        "albedo",
+        "ao",
+        "metallic",
+        "metallic_smoothness",
+        "normal",
+        "roughness"
+      ],
+      "has_lod1": true,
+      "has_glass": false,
+      "has_emission": false,
+      "formats": [
+        "collider",
+        "fbx",
+        "glb",
+        "lod1",
+        "unitypackage"
+      ],
+      "files": {
+        "fbx": {
+          "file": "conference-speakerphone.fbx",
+          "bytes": 153164,
+          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.3.0/assets/props/conference-speakerphone/conference-speakerphone.fbx"
+        },
+        "lod1": {
+          "file": "conference-speakerphone_lod1.fbx",
+          "bytes": 109756
+        },
+        "collider": {
+          "file": "conference-speakerphone_collider.fbx",
+          "bytes": 12364
+        },
+        "glb": {
+          "file": "conference-speakerphone.glb",
+          "bytes": 2828504,
+          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.3.0/assets/props/conference-speakerphone/conference-speakerphone.glb"
+        },
+        "unitypackage": {
+          "file": "conference-speakerphone.unitypackage",
+          "bytes": 2785182,
+          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.3.0/assets/props/conference-speakerphone/conference-speakerphone.unitypackage"
+        }
+      },
+      "previews": [
+        "hero",
+        "front",
+        "back",
+        "side",
+        "top",
+        "closeup"
+      ],
+      "provenance": {
+        "origin": "Original procedural geometry & Cycles-baked procedural PBR textures",
+        "license": "CC0-1.0",
+        "verified_date": "2026-12-26",
+        "script": "scripts/props/office/conference-speakerphone.py"
+      },
+      "bundle_zip_bytes": 8805380,
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.3.0/conference-speakerphone.zip"
     },
     {
       "id": "crystal-pedestal-brazier",
@@ -1922,7 +2399,103 @@
         "script": "scripts/props/fantasy/crystal-pedestal-brazier.py"
       },
       "bundle_zip_bytes": 13347170,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/crystal-pedestal-brazier.zip"
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.3.0/crystal-pedestal-brazier.zip"
+    },
+    {
+      "id": "daruma-wooden-stand",
+      "name_ja": "黒漆の台座とだるま",
+      "name_en": "Traditional Lacquered Daruma on Stand",
+      "category": "new-year",
+      "budget_tier": "small",
+      "tags": [
+        "だるま",
+        "達磨",
+        "張り子",
+        "縁起物",
+        "置物",
+        "漆",
+        "金彩",
+        "正月",
+        "必勝祈願",
+        "daruma",
+        "figurine",
+        "lucky charm",
+        "papier-mache",
+        "lacquer",
+        "japanese",
+        "decor"
+      ],
+      "description_ja": "丸い胴を朱色に塗った、張り子のだるまです。顔は胴から一段くぼませ、眉やひげを墨で描き、お腹には金色で「吉」の字を入れました。両目の入った姿で、四隅を落とした黒漆の台座に載っています。",
+      "description_en": "A vermilion papier-mache daruma with both eyes painted in. The face sits in a real recess below a rolled hood edge, with ink brows and whiskers, a gilt good-luck character on the belly and a carved seat in a black lacquer plinth with cut corners.",
+      "license": "CC0-1.0",
+      "triangles": 1916,
+      "lod1_triangles": 1340,
+      "collider_triangles": 124,
+      "dimensions_m": [
+        0.152,
+        0.14,
+        0.17372
+      ],
+      "texture_resolution": 1024,
+      "pbr_maps": [
+        "albedo",
+        "ao",
+        "metallic",
+        "metallic_smoothness",
+        "normal",
+        "roughness"
+      ],
+      "has_lod1": true,
+      "has_glass": false,
+      "has_emission": false,
+      "formats": [
+        "collider",
+        "fbx",
+        "glb",
+        "lod1",
+        "unitypackage"
+      ],
+      "files": {
+        "fbx": {
+          "file": "daruma-wooden-stand.fbx",
+          "bytes": 156428,
+          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.3.0/assets/props/daruma-wooden-stand/daruma-wooden-stand.fbx"
+        },
+        "lod1": {
+          "file": "daruma-wooden-stand_lod1.fbx",
+          "bytes": 58476
+        },
+        "collider": {
+          "file": "daruma-wooden-stand_collider.fbx",
+          "bytes": 14908
+        },
+        "glb": {
+          "file": "daruma-wooden-stand.glb",
+          "bytes": 3511324,
+          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.3.0/assets/props/daruma-wooden-stand/daruma-wooden-stand.glb"
+        },
+        "unitypackage": {
+          "file": "daruma-wooden-stand.unitypackage",
+          "bytes": 3398454,
+          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.3.0/assets/props/daruma-wooden-stand/daruma-wooden-stand.unitypackage"
+        }
+      },
+      "previews": [
+        "hero",
+        "front",
+        "back",
+        "side",
+        "top",
+        "closeup"
+      ],
+      "provenance": {
+        "origin": "Original procedural geometry & Cycles-baked procedural PBR textures",
+        "license": "CC0-1.0",
+        "verified_date": "2026-12-26",
+        "script": "scripts/props/japanese/daruma-wooden-stand.py"
+      },
+      "bundle_zip_bytes": 10791618,
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.3.0/daruma-wooden-stand.zip"
     },
     {
       "id": "desk-fan-retro",
@@ -2009,7 +2582,198 @@
         "script": "scripts/props/electronics/desk-fan-retro.py"
       },
       "bundle_zip_bytes": 16575893,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/desk-fan-retro.zip"
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.3.0/desk-fan-retro.zip"
+    },
+    {
+      "id": "desktop-tape-dispenser",
+      "name_ja": "木芯の卓上テープカッター",
+      "name_en": "Desk Tape Dispenser with Wooden Spool",
+      "category": "office",
+      "budget_tier": "small",
+      "tags": [
+        "オフィス",
+        "事務所",
+        "文具",
+        "テープカッター",
+        "テープ台",
+        "粘着テープ",
+        "卓上",
+        "緑",
+        "office",
+        "stationery",
+        "desk",
+        "tape",
+        "dispenser",
+        "wood",
+        "green"
+      ],
+      "description_ja": "丸みのある深緑のテープ台です。木の芯に巻いた直径8cmのテープを、細かなギザ刃まで引き出してあります。底には黒い滑り止めが2本付いています。",
+      "description_en": "A dark teal desk dispenser with two rubber feet. A strip of tape runs from the 8 cm roll on a wood spool to a serrated steel cutter.",
+      "license": "CC0-1.0",
+      "triangles": 1962,
+      "lod1_triangles": 1106,
+      "collider_triangles": 204,
+      "dimensions_m": [
+        0.16,
+        0.072,
+        0.104
+      ],
+      "texture_resolution": 1024,
+      "pbr_maps": [
+        "albedo",
+        "ao",
+        "metallic",
+        "metallic_smoothness",
+        "normal",
+        "roughness"
+      ],
+      "has_lod1": true,
+      "has_glass": false,
+      "has_emission": false,
+      "formats": [
+        "collider",
+        "fbx",
+        "glb",
+        "lod1",
+        "unitypackage"
+      ],
+      "files": {
+        "fbx": {
+          "file": "desktop-tape-dispenser.fbx",
+          "bytes": 172716,
+          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.3.0/assets/props/desktop-tape-dispenser/desktop-tape-dispenser.fbx"
+        },
+        "lod1": {
+          "file": "desktop-tape-dispenser_lod1.fbx",
+          "bytes": 108700
+        },
+        "collider": {
+          "file": "desktop-tape-dispenser_collider.fbx",
+          "bytes": 41836
+        },
+        "glb": {
+          "file": "desktop-tape-dispenser.glb",
+          "bytes": 1848156,
+          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.3.0/assets/props/desktop-tape-dispenser/desktop-tape-dispenser.glb"
+        },
+        "unitypackage": {
+          "file": "desktop-tape-dispenser.unitypackage",
+          "bytes": 1783250,
+          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.3.0/assets/props/desktop-tape-dispenser/desktop-tape-dispenser.unitypackage"
+        }
+      },
+      "previews": [
+        "hero",
+        "front",
+        "back",
+        "side",
+        "top",
+        "closeup"
+      ],
+      "provenance": {
+        "origin": "Original procedural geometry & Cycles-baked procedural PBR textures",
+        "license": "CC0-1.0",
+        "verified_date": "2026-12-26",
+        "script": "scripts/props/office/desktop-tape-dispenser.py"
+      },
+      "bundle_zip_bytes": 5649427,
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.3.0/desktop-tape-dispenser.zip"
+    },
+    {
+      "id": "draining-soap-dish",
+      "name_ja": "藍縁のせっけん皿",
+      "name_en": "Porcelain Soap Drainer",
+      "category": "wellness",
+      "budget_tier": "small",
+      "tags": [
+        "せっけん",
+        "石鹸",
+        "風呂",
+        "浴室",
+        "洗面",
+        "トイレ",
+        "白磁",
+        "水切り",
+        "高台",
+        "soap",
+        "tray",
+        "drain",
+        "porcelain",
+        "bathroom",
+        "vanity",
+        "washbasin"
+      ],
+      "description_ja": "藍の細い線で縁取った白磁のせっけん皿です。底の三本の畝がせっけんを持ち上げ、落ちた水は下のくぼみにたまります。",
+      "description_en": "A white porcelain tray with a cobalt rim. Three rounded ridges lift a bar of soap clear of the shallow catch basin.",
+      "license": "CC0-1.0",
+      "triangles": 1944,
+      "lod1_triangles": 1496,
+      "collider_triangles": 36,
+      "dimensions_m": [
+        0.138,
+        0.072,
+        0.027
+      ],
+      "texture_resolution": 1024,
+      "pbr_maps": [
+        "albedo",
+        "ao",
+        "metallic",
+        "metallic_smoothness",
+        "normal",
+        "roughness"
+      ],
+      "has_lod1": true,
+      "has_glass": false,
+      "has_emission": false,
+      "formats": [
+        "collider",
+        "fbx",
+        "glb",
+        "lod1",
+        "unitypackage"
+      ],
+      "files": {
+        "fbx": {
+          "file": "draining-soap-dish.fbx",
+          "bytes": 160380,
+          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.3.0/assets/props/draining-soap-dish/draining-soap-dish.fbx"
+        },
+        "lod1": {
+          "file": "draining-soap-dish_lod1.fbx",
+          "bytes": 130732
+        },
+        "collider": {
+          "file": "draining-soap-dish_collider.fbx",
+          "bytes": 12188
+        },
+        "glb": {
+          "file": "draining-soap-dish.glb",
+          "bytes": 673584,
+          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.3.0/assets/props/draining-soap-dish/draining-soap-dish.glb"
+        },
+        "unitypackage": {
+          "file": "draining-soap-dish.unitypackage",
+          "bytes": 601466,
+          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.3.0/assets/props/draining-soap-dish/draining-soap-dish.unitypackage"
+        }
+      },
+      "previews": [
+        "hero",
+        "front",
+        "back",
+        "side",
+        "top",
+        "closeup"
+      ],
+      "provenance": {
+        "origin": "Original procedural geometry & Cycles-baked procedural PBR textures",
+        "license": "CC0-1.0",
+        "verified_date": "2026-12-26",
+        "script": "scripts/props/wellness/draining-soap-dish.py"
+      },
+      "bundle_zip_bytes": 1825006,
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.3.0/draining-soap-dish.zip"
     },
     {
       "id": "dried-reed-ceramic-vase",
@@ -2098,7 +2862,7 @@
         "script": "scripts/props/plants/dried-reed-ceramic-vase.py"
       },
       "bundle_zip_bytes": 18152348,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/dried-reed-ceramic-vase.zip"
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.3.0/dried-reed-ceramic-vase.zip"
     },
     {
       "id": "dumbbell-rubber",
@@ -2156,7 +2920,7 @@
         "fbx": {
           "file": "dumbbell-rubber.fbx",
           "bytes": 130172,
-          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.2.0/assets/props/dumbbell-rubber/dumbbell-rubber.fbx"
+          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.3.0/assets/props/dumbbell-rubber/dumbbell-rubber.fbx"
         },
         "lod1": {
           "file": "dumbbell-rubber_lod1.fbx",
@@ -2169,12 +2933,12 @@
         "glb": {
           "file": "dumbbell-rubber.glb",
           "bytes": 2232816,
-          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.2.0/assets/props/dumbbell-rubber/dumbbell-rubber.glb"
+          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.3.0/assets/props/dumbbell-rubber/dumbbell-rubber.glb"
         },
         "unitypackage": {
           "file": "dumbbell-rubber.unitypackage",
           "bytes": 2099406,
-          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.2.0/assets/props/dumbbell-rubber/dumbbell-rubber.unitypackage"
+          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.3.0/assets/props/dumbbell-rubber/dumbbell-rubber.unitypackage"
         }
       },
       "previews": [
@@ -2192,7 +2956,104 @@
         "script": "scripts/props/leisure/dumbbell-rubber.py"
       },
       "bundle_zip_bytes": 6464289,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/dumbbell-rubber.zip"
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.3.0/dumbbell-rubber.zip"
+    },
+    {
+      "id": "ehomaki-roll",
+      "name_ja": "七種の具の恵方巻き",
+      "name_en": "Seven-Filling Ehomaki",
+      "category": "setsubun",
+      "budget_tier": "small",
+      "tags": [
+        "節分",
+        "恵方巻き",
+        "恵方巻",
+        "太巻き",
+        "巻き寿司",
+        "寿司",
+        "海苔",
+        "米",
+        "和食",
+        "食べ物",
+        "setsubun",
+        "ehomaki",
+        "futomaki",
+        "sushi roll",
+        "nori",
+        "rice",
+        "japanese food"
+      ],
+      "description_ja": "卵焼き、ほうれん草、えび、しいたけ、きゅうり、たくあん、かんぴょうを巻いた、長さ10cmの恵方巻きです。両端に七種の具が見えます。",
+      "description_en": "A 10 cm Setsubun sushi roll wrapped in nori. Both ends show omelette, spinach, shrimp, shiitake, cucumber, pickled radish and simmered gourd.",
+      "license": "CC0-1.0",
+      "triangles": 1974,
+      "lod1_triangles": 918,
+      "collider_triangles": 82,
+      "dimensions_m": [
+        0.055,
+        0.055,
+        0.1
+      ],
+      "texture_resolution": 1024,
+      "pbr_maps": [
+        "albedo",
+        "ao",
+        "metallic",
+        "metallic_smoothness",
+        "normal",
+        "roughness"
+      ],
+      "has_lod1": true,
+      "has_glass": false,
+      "has_emission": false,
+      "formats": [
+        "collider",
+        "fbx",
+        "glb",
+        "lod1",
+        "unitypackage"
+      ],
+      "files": {
+        "fbx": {
+          "file": "ehomaki-roll.fbx",
+          "bytes": 171036,
+          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.3.0/assets/props/ehomaki-roll/ehomaki-roll.fbx"
+        },
+        "lod1": {
+          "file": "ehomaki-roll_lod1.fbx",
+          "bytes": 93644
+        },
+        "collider": {
+          "file": "ehomaki-roll_collider.fbx",
+          "bytes": 14476
+        },
+        "glb": {
+          "file": "ehomaki-roll.glb",
+          "bytes": 3278804,
+          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.3.0/assets/props/ehomaki-roll/ehomaki-roll.glb"
+        },
+        "unitypackage": {
+          "file": "ehomaki-roll.unitypackage",
+          "bytes": 3154399,
+          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.3.0/assets/props/ehomaki-roll/ehomaki-roll.unitypackage"
+        }
+      },
+      "previews": [
+        "hero",
+        "front",
+        "back",
+        "side",
+        "top",
+        "closeup"
+      ],
+      "provenance": {
+        "origin": "Original procedural geometry & Cycles-baked procedural PBR textures",
+        "license": "CC0-1.0",
+        "verified_date": "2026-12-26",
+        "script": "scripts/props/setsubun/ehomaki-roll.py"
+      },
+      "bundle_zip_bytes": 9978071,
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.3.0/ehomaki-roll.zip"
     },
     {
       "id": "espresso-machine-compact",
@@ -2280,7 +3141,7 @@
         "script": "scripts/props/electronics/espresso-machine-compact.py"
       },
       "bundle_zip_bytes": 20261155,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/espresso-machine-compact.zip"
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.3.0/espresso-machine-compact.zip"
     },
     {
       "id": "espresso-machine-compact-cream",
@@ -2373,7 +3234,102 @@
         "script": "scripts/props/electronics/espresso-machine-compact-cream.py"
       },
       "bundle_zip_bytes": 16777914,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/espresso-machine-compact-cream.zip"
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.3.0/espresso-machine-compact-cream.zip"
+    },
+    {
+      "id": "file-magazine-holder",
+      "name_ja": "指穴付きファイルボックス",
+      "name_en": "A4 Magazine File",
+      "category": "office",
+      "budget_tier": "small",
+      "tags": [
+        "オフィス",
+        "書類",
+        "本棚",
+        "ファイルボックス",
+        "収納",
+        "文房具",
+        "雑誌",
+        "仕切り",
+        "office",
+        "stationery",
+        "storage",
+        "magazine file",
+        "binder",
+        "A4",
+        "shelf"
+      ],
+      "description_ja": "A4の冊子を立てて収納できる、生成りのファイルボックス。背の低い手前側に指を掛けて引き出せる丸穴があります。簡易コライダーは指穴を覆います。",
+      "description_en": "An open ivory file for A4 magazines with rounded edges and a recessed circular pull. The simple collider spans the finger hole.",
+      "license": "CC0-1.0",
+      "triangles": 1708,
+      "lod1_triangles": 1244,
+      "collider_triangles": 92,
+      "dimensions_m": [
+        0.105,
+        0.255,
+        0.315
+      ],
+      "texture_resolution": 1024,
+      "pbr_maps": [
+        "albedo",
+        "ao",
+        "metallic",
+        "metallic_smoothness",
+        "normal",
+        "roughness"
+      ],
+      "has_lod1": true,
+      "has_glass": false,
+      "has_emission": false,
+      "formats": [
+        "collider",
+        "fbx",
+        "glb",
+        "lod1",
+        "unitypackage"
+      ],
+      "files": {
+        "fbx": {
+          "file": "file-magazine-holder.fbx",
+          "bytes": 138428,
+          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.3.0/assets/props/file-magazine-holder/file-magazine-holder.fbx"
+        },
+        "lod1": {
+          "file": "file-magazine-holder_lod1.fbx",
+          "bytes": 106172
+        },
+        "collider": {
+          "file": "file-magazine-holder_collider.fbx",
+          "bytes": 23116
+        },
+        "glb": {
+          "file": "file-magazine-holder.glb",
+          "bytes": 712832,
+          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.3.0/assets/props/file-magazine-holder/file-magazine-holder.glb"
+        },
+        "unitypackage": {
+          "file": "file-magazine-holder.unitypackage",
+          "bytes": 697912,
+          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.3.0/assets/props/file-magazine-holder/file-magazine-holder.unitypackage"
+        }
+      },
+      "previews": [
+        "hero",
+        "front",
+        "back",
+        "side",
+        "top",
+        "closeup"
+      ],
+      "provenance": {
+        "origin": "Original procedural geometry & Cycles-baked procedural PBR textures",
+        "license": "CC0-1.0",
+        "verified_date": "2026-12-26",
+        "script": "scripts/props/office/file-magazine-holder.py"
+      },
+      "bundle_zip_bytes": 2041263,
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.3.0/file-magazine-holder.zip"
     },
     {
       "id": "fishing-float",
@@ -2428,7 +3384,7 @@
         "fbx": {
           "file": "fishing-float.fbx",
           "bytes": 142988,
-          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.2.0/assets/props/fishing-float/fishing-float.fbx"
+          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.3.0/assets/props/fishing-float/fishing-float.fbx"
         },
         "lod1": {
           "file": "fishing-float_lod1.fbx",
@@ -2441,12 +3397,12 @@
         "glb": {
           "file": "fishing-float.glb",
           "bytes": 706428,
-          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.2.0/assets/props/fishing-float/fishing-float.glb"
+          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.3.0/assets/props/fishing-float/fishing-float.glb"
         },
         "unitypackage": {
           "file": "fishing-float.unitypackage",
           "bytes": 675068,
-          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.2.0/assets/props/fishing-float/fishing-float.unitypackage"
+          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.3.0/assets/props/fishing-float/fishing-float.unitypackage"
         }
       },
       "previews": [
@@ -2464,7 +3420,295 @@
         "script": "scripts/props/outdoors/fishing-float.py"
       },
       "bundle_zip_bytes": 2038968,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/fishing-float.zip"
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.3.0/fishing-float.zip"
+    },
+    {
+      "id": "floor-coat-rack",
+      "name_ja": "木製のポールハンガー",
+      "name_en": "Walnut Coat Stand",
+      "category": "office",
+      "budget_tier": "furniture",
+      "tags": [
+        "オフィス",
+        "事務所",
+        "玄関",
+        "クローク",
+        "コート掛け",
+        "ハンガー",
+        "木製",
+        "真鍮",
+        "鉄",
+        "office",
+        "entrance",
+        "coat rack",
+        "hall tree",
+        "coat stand",
+        "walnut",
+        "brass",
+        "iron"
+      ],
+      "description_ja": "高さ174cmのポールハンガーです。直径59cmの黒い鉄製台座にくるみ材の丸柱を立て、真鍮のフック4本を3段に分けて取り付けました。",
+      "description_en": "A turned walnut coat stand with four curved brass hooks at three heights. It stands 174 cm tall on a black cast iron base 59 cm across.",
+      "license": "CC0-1.0",
+      "triangles": 7944,
+      "lod1_triangles": 4072,
+      "collider_triangles": 184,
+      "dimensions_m": [
+        0.59,
+        0.59,
+        1.74
+      ],
+      "texture_resolution": 2048,
+      "pbr_maps": [
+        "albedo",
+        "ao",
+        "metallic",
+        "metallic_smoothness",
+        "normal",
+        "roughness"
+      ],
+      "has_lod1": true,
+      "has_glass": false,
+      "has_emission": false,
+      "formats": [
+        "collider",
+        "fbx",
+        "glb",
+        "lod1",
+        "unitypackage"
+      ],
+      "files": {
+        "fbx": {
+          "file": "floor-coat-rack.fbx",
+          "bytes": 558268,
+          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.3.0/assets/props/floor-coat-rack/floor-coat-rack.fbx"
+        },
+        "lod1": {
+          "file": "floor-coat-rack_lod1.fbx",
+          "bytes": 298444
+        },
+        "collider": {
+          "file": "floor-coat-rack_collider.fbx",
+          "bytes": 29356
+        },
+        "glb": {
+          "file": "floor-coat-rack.glb",
+          "bytes": 10126032,
+          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.3.0/assets/props/floor-coat-rack/floor-coat-rack.glb"
+        },
+        "unitypackage": {
+          "file": "floor-coat-rack.unitypackage",
+          "bytes": 9726887,
+          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.3.0/assets/props/floor-coat-rack/floor-coat-rack.unitypackage"
+        }
+      },
+      "previews": [
+        "hero",
+        "front",
+        "back",
+        "side",
+        "top",
+        "closeup"
+      ],
+      "provenance": {
+        "origin": "Original procedural geometry & Cycles-baked procedural PBR textures",
+        "license": "CC0-1.0",
+        "verified_date": "2026-12-26",
+        "script": "scripts/props/office/floor-coat-rack.py"
+      },
+      "bundle_zip_bytes": 31078998,
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.3.0/floor-coat-rack.zip"
+    },
+    {
+      "id": "fortune-bean-packets",
+      "name_ja": "梅柄の福豆の三角袋",
+      "name_en": "Plum Blossom Setsubun Bean Packets",
+      "category": "setsubun",
+      "budget_tier": "small",
+      "tags": [
+        "節分",
+        "福豆",
+        "豆まき",
+        "炒り豆",
+        "三角袋",
+        "和紙",
+        "梅",
+        "和柄",
+        "二月",
+        "お菓子",
+        "setsubun",
+        "fukumame",
+        "bean throwing",
+        "paper packets",
+        "washi",
+        "plum blossom",
+        "japanese"
+      ],
+      "description_ja": "節分の福豆を包む、黄色と桃色の三角袋です。梅の花を散らした和紙を折り、側面の中央で重ねて綴じました。高さは一袋5.5cmです。",
+      "description_en": "Two 5.5 cm packets for roasted soybeans at Setsubun. Plum blossoms dot the yellow and pink washi paper. Folded flaps meet in a raised seam at each end.",
+      "license": "CC0-1.0",
+      "triangles": 1920,
+      "lod1_triangles": 960,
+      "collider_triangles": 44,
+      "dimensions_m": [
+        0.106,
+        0.038,
+        0.055
+      ],
+      "texture_resolution": 1024,
+      "pbr_maps": [
+        "albedo",
+        "ao",
+        "metallic",
+        "metallic_smoothness",
+        "normal",
+        "roughness"
+      ],
+      "has_lod1": true,
+      "has_glass": false,
+      "has_emission": false,
+      "formats": [
+        "collider",
+        "fbx",
+        "glb",
+        "lod1",
+        "unitypackage"
+      ],
+      "files": {
+        "fbx": {
+          "file": "fortune-bean-packets.fbx",
+          "bytes": 164156,
+          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.3.0/assets/props/fortune-bean-packets/fortune-bean-packets.fbx"
+        },
+        "lod1": {
+          "file": "fortune-bean-packets_lod1.fbx",
+          "bytes": 96636
+        },
+        "collider": {
+          "file": "fortune-bean-packets_collider.fbx",
+          "bytes": 14236
+        },
+        "glb": {
+          "file": "fortune-bean-packets.glb",
+          "bytes": 2659168,
+          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.3.0/assets/props/fortune-bean-packets/fortune-bean-packets.glb"
+        },
+        "unitypackage": {
+          "file": "fortune-bean-packets.unitypackage",
+          "bytes": 2586084,
+          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.3.0/assets/props/fortune-bean-packets/fortune-bean-packets.unitypackage"
+        }
+      },
+      "previews": [
+        "hero",
+        "front",
+        "back",
+        "side",
+        "top",
+        "closeup"
+      ],
+      "provenance": {
+        "origin": "Original procedural geometry & Cycles-baked procedural PBR textures",
+        "license": "CC0-1.0",
+        "verified_date": "2026-12-26",
+        "script": "scripts/props/setsubun/fortune-bean-packets.py"
+      },
+      "bundle_zip_bytes": 8134499,
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.3.0/fortune-bean-packets.zip"
+    },
+    {
+      "id": "freestanding-whiteboard",
+      "name_ja": "キャスター付き両面ホワイトボード",
+      "name_en": "Double-Sided Mobile Whiteboard",
+      "category": "office",
+      "budget_tier": "furniture",
+      "tags": [
+        "オフィス",
+        "会議室",
+        "教室",
+        "ホワイトボード",
+        "白板",
+        "両面",
+        "キャスター",
+        "マーカー",
+        "office",
+        "meeting room",
+        "whiteboard",
+        "classroom",
+        "castors",
+        "furniture"
+      ],
+      "description_ja": "幅153cm、奥行62cm、高さ141cmの両面ホワイトボードです。左右の支柱と4個のキャスターで幅140cmの板を支え、手前にマーカー用の受け皿を付けました。板と車輪は固定しています。",
+      "description_en": "A double-sided whiteboard with a 140 × 83 cm panel, a curved marker ledge and four rubber castors. Panel and wheels are fixed. Overall size 153 × 62 × 141 cm.",
+      "license": "CC0-1.0",
+      "triangles": 7994,
+      "lod1_triangles": 5242,
+      "collider_triangles": 144,
+      "dimensions_m": [
+        1.53,
+        0.62,
+        1.41
+      ],
+      "texture_resolution": 2048,
+      "pbr_maps": [
+        "albedo",
+        "ao",
+        "metallic",
+        "metallic_smoothness",
+        "normal",
+        "roughness"
+      ],
+      "has_lod1": true,
+      "has_glass": false,
+      "has_emission": false,
+      "formats": [
+        "collider",
+        "fbx",
+        "glb",
+        "lod1",
+        "unitypackage"
+      ],
+      "files": {
+        "fbx": {
+          "file": "freestanding-whiteboard.fbx",
+          "bytes": 585116,
+          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.3.0/assets/props/freestanding-whiteboard/freestanding-whiteboard.fbx"
+        },
+        "lod1": {
+          "file": "freestanding-whiteboard_lod1.fbx",
+          "bytes": 390620
+        },
+        "collider": {
+          "file": "freestanding-whiteboard_collider.fbx",
+          "bytes": 32396
+        },
+        "glb": {
+          "file": "freestanding-whiteboard.glb",
+          "bytes": 7306524,
+          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.3.0/assets/props/freestanding-whiteboard/freestanding-whiteboard.glb"
+        },
+        "unitypackage": {
+          "file": "freestanding-whiteboard.unitypackage",
+          "bytes": 6917941,
+          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.3.0/assets/props/freestanding-whiteboard/freestanding-whiteboard.unitypackage"
+        }
+      },
+      "previews": [
+        "hero",
+        "front",
+        "back",
+        "side",
+        "top",
+        "closeup"
+      ],
+      "provenance": {
+        "origin": "Original procedural geometry & Cycles-baked procedural PBR textures",
+        "license": "CC0-1.0",
+        "verified_date": "2026-12-26",
+        "script": "scripts/props/office/freestanding-whiteboard.py"
+      },
+      "bundle_zip_bytes": 22402506,
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.3.0/freestanding-whiteboard.zip"
     },
     {
       "id": "gold-byobu-screen",
@@ -2522,7 +3766,7 @@
         "fbx": {
           "file": "gold-byobu-screen.fbx",
           "bytes": 145148,
-          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.2.0/assets/props/gold-byobu-screen/gold-byobu-screen.fbx"
+          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.3.0/assets/props/gold-byobu-screen/gold-byobu-screen.fbx"
         },
         "lod1": {
           "file": "gold-byobu-screen_lod1.fbx",
@@ -2535,12 +3779,12 @@
         "glb": {
           "file": "gold-byobu-screen.glb",
           "bytes": 2973472,
-          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.2.0/assets/props/gold-byobu-screen/gold-byobu-screen.glb"
+          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.3.0/assets/props/gold-byobu-screen/gold-byobu-screen.glb"
         },
         "unitypackage": {
           "file": "gold-byobu-screen.unitypackage",
           "bytes": 2837087,
-          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.2.0/assets/props/gold-byobu-screen/gold-byobu-screen.unitypackage"
+          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.3.0/assets/props/gold-byobu-screen/gold-byobu-screen.unitypackage"
         }
       },
       "previews": [
@@ -2558,7 +3802,101 @@
         "script": "scripts/props/hinamatsuri/gold-byobu-screen.py"
       },
       "bundle_zip_bytes": 9055072,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/gold-byobu-screen.zip"
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.3.0/gold-byobu-screen.zip"
+    },
+    {
+      "id": "graduated-cylinder",
+      "name_ja": "青い目盛りのメスシリンダー",
+      "name_en": "Graduated Glass Cylinder",
+      "category": "laboratory",
+      "budget_tier": "small",
+      "tags": [
+        "実験器具",
+        "理科室",
+        "メスシリンダー",
+        "計量",
+        "ガラス",
+        "目盛り",
+        "実験室",
+        "lab",
+        "glassware",
+        "science",
+        "measure",
+        "chemistry",
+        "laboratory",
+        "cylinder"
+      ],
+      "description_ja": "青い六角の台座に差し込んだガラス製のメスシリンダーです。口の左側を引き出して注ぎ口を作り、正面には長さの違う目盛りを26本入れました。",
+      "description_en": "A glass measuring cylinder with a blue hexagonal foot and a pouring lip on the left. Six long and twenty short blue graduations follow the curve of the barrel.",
+      "license": "CC0-1.0",
+      "triangles": 1960,
+      "lod1_triangles": 1768,
+      "collider_triangles": 64,
+      "dimensions_m": [
+        0.104,
+        0.09007,
+        0.3
+      ],
+      "texture_resolution": 1024,
+      "pbr_maps": [
+        "albedo",
+        "ao",
+        "metallic",
+        "metallic_smoothness",
+        "normal",
+        "roughness"
+      ],
+      "has_lod1": true,
+      "has_glass": true,
+      "has_emission": false,
+      "formats": [
+        "collider",
+        "fbx",
+        "glb",
+        "lod1",
+        "unitypackage"
+      ],
+      "files": {
+        "fbx": {
+          "file": "graduated-cylinder.fbx",
+          "bytes": 157436,
+          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.3.0/assets/props/graduated-cylinder/graduated-cylinder.fbx"
+        },
+        "lod1": {
+          "file": "graduated-cylinder_lod1.fbx",
+          "bytes": 131612
+        },
+        "collider": {
+          "file": "graduated-cylinder_collider.fbx",
+          "bytes": 13804
+        },
+        "glb": {
+          "file": "graduated-cylinder.glb",
+          "bytes": 852368,
+          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.3.0/assets/props/graduated-cylinder/graduated-cylinder.glb"
+        },
+        "unitypackage": {
+          "file": "graduated-cylinder.unitypackage",
+          "bytes": 656075,
+          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.3.0/assets/props/graduated-cylinder/graduated-cylinder.unitypackage"
+        }
+      },
+      "previews": [
+        "hero",
+        "front",
+        "back",
+        "side",
+        "top",
+        "closeup"
+      ],
+      "provenance": {
+        "origin": "Original procedural geometry & Cycles-baked procedural PBR textures",
+        "license": "CC0-1.0",
+        "verified_date": "2026-12-26",
+        "script": "scripts/props/laboratory/graduated-cylinder.py"
+      },
+      "bundle_zip_bytes": 2066526,
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.3.0/graduated-cylinder.zip"
     },
     {
       "id": "hagoita-paddle",
@@ -2618,7 +3956,7 @@
         "fbx": {
           "file": "hagoita-paddle.fbx",
           "bytes": 164140,
-          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.2.0/assets/props/hagoita-paddle/hagoita-paddle.fbx"
+          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.3.0/assets/props/hagoita-paddle/hagoita-paddle.fbx"
         },
         "lod1": {
           "file": "hagoita-paddle_lod1.fbx",
@@ -2631,12 +3969,12 @@
         "glb": {
           "file": "hagoita-paddle.glb",
           "bytes": 1771208,
-          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.2.0/assets/props/hagoita-paddle/hagoita-paddle.glb"
+          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.3.0/assets/props/hagoita-paddle/hagoita-paddle.glb"
         },
         "unitypackage": {
           "file": "hagoita-paddle.unitypackage",
           "bytes": 1738004,
-          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.2.0/assets/props/hagoita-paddle/hagoita-paddle.unitypackage"
+          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.3.0/assets/props/hagoita-paddle/hagoita-paddle.unitypackage"
         }
       },
       "previews": [
@@ -2654,7 +3992,7 @@
         "script": "scripts/props/new-year/hagoita-paddle.py"
       },
       "bundle_zip_bytes": 5543481,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/hagoita-paddle.zip"
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.3.0/hagoita-paddle.zip"
     },
     {
       "id": "hardcover-book-stack",
@@ -2745,7 +4083,103 @@
         "script": "scripts/props/books-stationery/hardcover-book-stack.py"
       },
       "bundle_zip_bytes": 27946045,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/hardcover-book-stack.zip"
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.3.0/hardcover-book-stack.zip"
+    },
+    {
+      "id": "hina-arare-bowl",
+      "name_ja": "梅紋の鉢とひなあられ",
+      "name_en": "Hina Arare in a Plum Blossom Bowl",
+      "category": "hinamatsuri",
+      "budget_tier": "small",
+      "tags": [
+        "ひな祭り",
+        "雛祭り",
+        "桃の節句",
+        "ひなあられ",
+        "米菓",
+        "和菓子",
+        "漆器",
+        "小鉢",
+        "梅",
+        "hinamatsuri",
+        "doll festival",
+        "hina arare",
+        "puffed rice",
+        "sweets",
+        "lacquer",
+        "bowl"
+      ],
+      "description_ja": "桃色、白、薄緑、黄色のひなあられを盛った直径14cmの黒塗りの鉢です。金色の縁と大小の梅の紋が、ひな祭りの食卓を彩ります。",
+      "description_en": "Pink, white, green and yellow rice puffs heaped in a 14 cm black lacquer bowl. A gold rim and plum blossoms decorate the bowl for the Doll Festival.",
+      "license": "CC0-1.0",
+      "triangles": 1982,
+      "lod1_triangles": 1560,
+      "collider_triangles": 56,
+      "dimensions_m": [
+        0.14,
+        0.14,
+        0.084
+      ],
+      "texture_resolution": 1024,
+      "pbr_maps": [
+        "albedo",
+        "ao",
+        "metallic",
+        "metallic_smoothness",
+        "normal",
+        "roughness"
+      ],
+      "has_lod1": true,
+      "has_glass": false,
+      "has_emission": false,
+      "formats": [
+        "collider",
+        "fbx",
+        "glb",
+        "lod1",
+        "unitypackage"
+      ],
+      "files": {
+        "fbx": {
+          "file": "hina-arare-bowl.fbx",
+          "bytes": 196428,
+          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.3.0/assets/props/hina-arare-bowl/hina-arare-bowl.fbx"
+        },
+        "lod1": {
+          "file": "hina-arare-bowl_lod1.fbx",
+          "bytes": 161084
+        },
+        "collider": {
+          "file": "hina-arare-bowl_collider.fbx",
+          "bytes": 13052
+        },
+        "glb": {
+          "file": "hina-arare-bowl.glb",
+          "bytes": 2888868,
+          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.3.0/assets/props/hina-arare-bowl/hina-arare-bowl.glb"
+        },
+        "unitypackage": {
+          "file": "hina-arare-bowl.unitypackage",
+          "bytes": 2884711,
+          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.3.0/assets/props/hina-arare-bowl/hina-arare-bowl.unitypackage"
+        }
+      },
+      "previews": [
+        "hero",
+        "front",
+        "back",
+        "side",
+        "top",
+        "closeup"
+      ],
+      "provenance": {
+        "origin": "Original procedural geometry & Cycles-baked procedural PBR textures",
+        "license": "CC0-1.0",
+        "verified_date": "2026-12-26",
+        "script": "scripts/props/hinamatsuri/hina-arare-bowl.py"
+      },
+      "bundle_zip_bytes": 9071936,
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.3.0/hina-arare-bowl.zip"
     },
     {
       "id": "hishi-mochi",
@@ -2803,7 +4237,7 @@
         "fbx": {
           "file": "hishi-mochi.fbx",
           "bytes": 83420,
-          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.2.0/assets/props/hishi-mochi/hishi-mochi.fbx"
+          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.3.0/assets/props/hishi-mochi/hishi-mochi.fbx"
         },
         "collider": {
           "file": "hishi-mochi_collider.fbx",
@@ -2812,12 +4246,12 @@
         "glb": {
           "file": "hishi-mochi.glb",
           "bytes": 701468,
-          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.2.0/assets/props/hishi-mochi/hishi-mochi.glb"
+          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.3.0/assets/props/hishi-mochi/hishi-mochi.glb"
         },
         "unitypackage": {
           "file": "hishi-mochi.unitypackage",
           "bytes": 685144,
-          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.2.0/assets/props/hishi-mochi/hishi-mochi.unitypackage"
+          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.3.0/assets/props/hishi-mochi/hishi-mochi.unitypackage"
         }
       },
       "previews": [
@@ -2835,7 +4269,7 @@
         "script": "scripts/props/hinamatsuri/hishi-mochi.py"
       },
       "bundle_zip_bytes": 2037669,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/hishi-mochi.zip"
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.3.0/hishi-mochi.zip"
     },
     {
       "id": "industrial-bookshelf",
@@ -2932,7 +4366,7 @@
         "script": "scripts/props/furniture/industrial-bookshelf.py"
       },
       "bundle_zip_bytes": 27486824,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/industrial-bookshelf.zip"
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.3.0/industrial-bookshelf.zip"
     },
     {
       "id": "industrial-pendant-light",
@@ -3024,7 +4458,7 @@
         "script": "scripts/props/lighting/industrial-pendant-light.py"
       },
       "bundle_zip_bytes": 22423124,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/industrial-pendant-light.zip"
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.3.0/industrial-pendant-light.zip"
     },
     {
       "id": "industrial-pendant-light-copper",
@@ -3118,7 +4552,7 @@
         "script": "scripts/props/lighting/industrial-pendant-light-copper.py"
       },
       "bundle_zip_bytes": 16302634,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/industrial-pendant-light-copper.zip"
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.3.0/industrial-pendant-light-copper.zip"
     },
     {
       "id": "iron-bound-treasure-chest",
@@ -3211,7 +4645,7 @@
         "script": "scripts/props/fantasy/iron-bound-treasure-chest.py"
       },
       "bundle_zip_bytes": 30097559,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/iron-bound-treasure-chest.zip"
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.3.0/iron-bound-treasure-chest.zip"
     },
     {
       "id": "jack-o-lantern-carved",
@@ -3303,7 +4737,7 @@
         "script": "scripts/props/seasonal/jack-o-lantern-carved.py"
       },
       "bundle_zip_bytes": 23746561,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/jack-o-lantern-carved.zip"
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.3.0/jack-o-lantern-carved.zip"
     },
     {
       "id": "japanese-wind-chime-furin",
@@ -3395,7 +4829,7 @@
         "script": "scripts/props/seasonal/japanese-wind-chime-furin.py"
       },
       "bundle_zip_bytes": 8452226,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/japanese-wind-chime-furin.zip"
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.3.0/japanese-wind-chime-furin.zip"
     },
     {
       "id": "jerrycan-steel-olive",
@@ -3482,7 +4916,7 @@
         "script": "scripts/props/vehicle-props/jerrycan-steel-olive.py"
       },
       "bundle_zip_bytes": 7106479,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/jerrycan-steel-olive.zip"
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.3.0/jerrycan-steel-olive.zip"
     },
     {
       "id": "jerrycan-steel-red",
@@ -3569,7 +5003,103 @@
         "script": "scripts/props/vehicle-props/jerrycan-steel-red.py"
       },
       "bundle_zip_bytes": 15433203,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/jerrycan-steel-red.zip"
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.3.0/jerrycan-steel-red.zip"
+    },
+    {
+      "id": "jubako-boxes",
+      "name_ja": "松葉蒔絵の三段重",
+      "name_en": "Three-Tier Jubako with Gold Pine Needles",
+      "category": "new-year",
+      "budget_tier": "small",
+      "tags": [
+        "正月",
+        "お正月",
+        "おせち",
+        "重箱",
+        "三段重",
+        "漆器",
+        "蒔絵",
+        "松葉",
+        "和食器",
+        "new year",
+        "osechi",
+        "jubako",
+        "lacquerware",
+        "bento box",
+        "maki-e",
+        "pine"
+      ],
+      "description_ja": "黒塗りの三段重に金の松葉を散らし、段の間に細く朱を差しました。一辺18.2cmの角形で、おせちを囲む食卓に置けます。",
+      "description_en": "A stack of three square lacquer trays with a fitted lid, gold pine sprays and fine vermilion rims. Each tray measures 18.2 cm across.",
+      "license": "CC0-1.0",
+      "triangles": 1952,
+      "lod1_triangles": 1008,
+      "collider_triangles": 92,
+      "dimensions_m": [
+        0.182,
+        0.182,
+        0.18
+      ],
+      "texture_resolution": 1024,
+      "pbr_maps": [
+        "albedo",
+        "ao",
+        "metallic",
+        "metallic_smoothness",
+        "normal",
+        "roughness"
+      ],
+      "has_lod1": true,
+      "has_glass": false,
+      "has_emission": false,
+      "formats": [
+        "collider",
+        "fbx",
+        "glb",
+        "lod1",
+        "unitypackage"
+      ],
+      "files": {
+        "fbx": {
+          "file": "jubako-boxes.fbx",
+          "bytes": 138588,
+          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.3.0/assets/props/jubako-boxes/jubako-boxes.fbx"
+        },
+        "lod1": {
+          "file": "jubako-boxes_lod1.fbx",
+          "bytes": 86172
+        },
+        "collider": {
+          "file": "jubako-boxes_collider.fbx",
+          "bytes": 14204
+        },
+        "glb": {
+          "file": "jubako-boxes.glb",
+          "bytes": 1236944,
+          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.3.0/assets/props/jubako-boxes/jubako-boxes.glb"
+        },
+        "unitypackage": {
+          "file": "jubako-boxes.unitypackage",
+          "bytes": 1121711,
+          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.3.0/assets/props/jubako-boxes/jubako-boxes.unitypackage"
+        }
+      },
+      "previews": [
+        "hero",
+        "front",
+        "back",
+        "side",
+        "top",
+        "closeup"
+      ],
+      "provenance": {
+        "origin": "Original procedural geometry & Cycles-baked procedural PBR textures",
+        "license": "CC0-1.0",
+        "verified_date": "2026-12-26",
+        "script": "scripts/props/new-year/jubako-boxes.py"
+      },
+      "bundle_zip_bytes": 3795265,
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.3.0/jubako-boxes.zip"
     },
     {
       "id": "kadomatsu-new-year",
@@ -3636,7 +5166,7 @@
         "fbx": {
           "file": "kadomatsu-new-year.fbx",
           "bytes": 482940,
-          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.2.0/assets/props/kadomatsu-new-year/kadomatsu-new-year.fbx"
+          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.3.0/assets/props/kadomatsu-new-year/kadomatsu-new-year.fbx"
         },
         "lod1": {
           "file": "kadomatsu-new-year_lod1.fbx",
@@ -3649,12 +5179,12 @@
         "glb": {
           "file": "kadomatsu-new-year.glb",
           "bytes": 3249452,
-          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.2.0/assets/props/kadomatsu-new-year/kadomatsu-new-year.glb"
+          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.3.0/assets/props/kadomatsu-new-year/kadomatsu-new-year.glb"
         },
         "unitypackage": {
           "file": "kadomatsu-new-year.unitypackage",
           "bytes": 3465519,
-          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.2.0/assets/props/kadomatsu-new-year/kadomatsu-new-year.unitypackage"
+          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.3.0/assets/props/kadomatsu-new-year/kadomatsu-new-year.unitypackage"
         }
       },
       "previews": [
@@ -3672,7 +5202,7 @@
         "script": "scripts/props/seasonal/kadomatsu-new-year.py"
       },
       "bundle_zip_bytes": 10304318,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/kadomatsu-new-year.zip"
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.3.0/kadomatsu-new-year.zip"
     },
     {
       "id": "kagami-mochi-sanbo",
@@ -3737,7 +5267,7 @@
         "fbx": {
           "file": "kagami-mochi-sanbo.fbx",
           "bytes": 190268,
-          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.2.0/assets/props/kagami-mochi-sanbo/kagami-mochi-sanbo.fbx"
+          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.3.0/assets/props/kagami-mochi-sanbo/kagami-mochi-sanbo.fbx"
         },
         "lod1": {
           "file": "kagami-mochi-sanbo_lod1.fbx",
@@ -3750,12 +5280,12 @@
         "glb": {
           "file": "kagami-mochi-sanbo.glb",
           "bytes": 1672044,
-          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.2.0/assets/props/kagami-mochi-sanbo/kagami-mochi-sanbo.glb"
+          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.3.0/assets/props/kagami-mochi-sanbo/kagami-mochi-sanbo.glb"
         },
         "unitypackage": {
           "file": "kagami-mochi-sanbo.unitypackage",
           "bytes": 1574996,
-          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.2.0/assets/props/kagami-mochi-sanbo/kagami-mochi-sanbo.unitypackage"
+          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.3.0/assets/props/kagami-mochi-sanbo/kagami-mochi-sanbo.unitypackage"
         }
       },
       "previews": [
@@ -3773,7 +5303,7 @@
         "script": "scripts/props/seasonal/kagami-mochi-sanbo.py"
       },
       "bundle_zip_bytes": 4914909,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/kagami-mochi-sanbo.zip"
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.3.0/kagami-mochi-sanbo.zip"
     },
     {
       "id": "karuta-deck",
@@ -3834,7 +5364,7 @@
         "fbx": {
           "file": "karuta-deck.fbx",
           "bytes": 159468,
-          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.2.0/assets/props/karuta-deck/karuta-deck.fbx"
+          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.3.0/assets/props/karuta-deck/karuta-deck.fbx"
         },
         "lod1": {
           "file": "karuta-deck_lod1.fbx",
@@ -3847,12 +5377,12 @@
         "glb": {
           "file": "karuta-deck.glb",
           "bytes": 3043300,
-          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.2.0/assets/props/karuta-deck/karuta-deck.glb"
+          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.3.0/assets/props/karuta-deck/karuta-deck.glb"
         },
         "unitypackage": {
           "file": "karuta-deck.unitypackage",
           "bytes": 2923888,
-          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.2.0/assets/props/karuta-deck/karuta-deck.unitypackage"
+          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.3.0/assets/props/karuta-deck/karuta-deck.unitypackage"
         }
       },
       "previews": [
@@ -3870,7 +5400,7 @@
         "script": "scripts/props/new-year/karuta-deck.py"
       },
       "bundle_zip_bytes": 9348623,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/karuta-deck.zip"
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.3.0/karuta-deck.zip"
     },
     {
       "id": "laboratory-mortar",
@@ -3929,7 +5459,7 @@
         "fbx": {
           "file": "laboratory-mortar.fbx",
           "bytes": 143676,
-          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.2.0/assets/props/laboratory-mortar/laboratory-mortar.fbx"
+          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.3.0/assets/props/laboratory-mortar/laboratory-mortar.fbx"
         },
         "lod1": {
           "file": "laboratory-mortar_lod1.fbx",
@@ -3942,12 +5472,12 @@
         "glb": {
           "file": "laboratory-mortar.glb",
           "bytes": 1133648,
-          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.2.0/assets/props/laboratory-mortar/laboratory-mortar.glb"
+          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.3.0/assets/props/laboratory-mortar/laboratory-mortar.glb"
         },
         "unitypackage": {
           "file": "laboratory-mortar.unitypackage",
           "bytes": 982724,
-          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.2.0/assets/props/laboratory-mortar/laboratory-mortar.unitypackage"
+          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.3.0/assets/props/laboratory-mortar/laboratory-mortar.unitypackage"
         }
       },
       "previews": [
@@ -3965,7 +5495,7 @@
         "script": "scripts/props/laboratory/laboratory-mortar.py"
       },
       "bundle_zip_bytes": 3036412,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/laboratory-mortar.zip"
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.3.0/laboratory-mortar.zip"
     },
     {
       "id": "lacquer-zoni-bowl",
@@ -4026,7 +5556,7 @@
         "fbx": {
           "file": "lacquer-zoni-bowl.fbx",
           "bytes": 146892,
-          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.2.0/assets/props/lacquer-zoni-bowl/lacquer-zoni-bowl.fbx"
+          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.3.0/assets/props/lacquer-zoni-bowl/lacquer-zoni-bowl.fbx"
         },
         "lod1": {
           "file": "lacquer-zoni-bowl_lod1.fbx",
@@ -4039,12 +5569,12 @@
         "glb": {
           "file": "lacquer-zoni-bowl.glb",
           "bytes": 1493976,
-          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.2.0/assets/props/lacquer-zoni-bowl/lacquer-zoni-bowl.glb"
+          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.3.0/assets/props/lacquer-zoni-bowl/lacquer-zoni-bowl.glb"
         },
         "unitypackage": {
           "file": "lacquer-zoni-bowl.unitypackage",
           "bytes": 1369521,
-          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.2.0/assets/props/lacquer-zoni-bowl/lacquer-zoni-bowl.unitypackage"
+          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.3.0/assets/props/lacquer-zoni-bowl/lacquer-zoni-bowl.unitypackage"
         }
       },
       "previews": [
@@ -4062,7 +5592,104 @@
         "script": "scripts/props/new-year/lacquer-zoni-bowl.py"
       },
       "bundle_zip_bytes": 4516837,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/lacquer-zoni-bowl.zip"
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.3.0/lacquer-zoni-bowl.zip"
+    },
+    {
+      "id": "letter-inbox-trays",
+      "name_ja": "横型2段の書類トレー",
+      "name_en": "Two-Tier Landscape Letter Trays",
+      "category": "office",
+      "budget_tier": "small",
+      "tags": [
+        "オフィス",
+        "事務所",
+        "デスク",
+        "書類",
+        "トレー",
+        "レターケース",
+        "整理",
+        "収納",
+        "A4",
+        "真鍮",
+        "office",
+        "desktop",
+        "letter tray",
+        "inbox",
+        "paper",
+        "organizer",
+        "brass"
+      ],
+      "description_ja": "A4の書類を横向きに置ける幅36cm、奥行26.8cmの2段トレーです。紺色の受け皿を真鍮の支柱でつなぎ、手前の縁を低くして紙を取り出しやすくしました。",
+      "description_en": "Two navy trays for landscape A4 sheets, with four turned brass spacers and low scooped front edges. Measures 36 × 26.8 × 13.9 cm.",
+      "license": "CC0-1.0",
+      "triangles": 1952,
+      "lod1_triangles": 1600,
+      "collider_triangles": 216,
+      "dimensions_m": [
+        0.36,
+        0.268,
+        0.139
+      ],
+      "texture_resolution": 1024,
+      "pbr_maps": [
+        "albedo",
+        "ao",
+        "metallic",
+        "metallic_smoothness",
+        "normal",
+        "roughness"
+      ],
+      "has_lod1": true,
+      "has_glass": false,
+      "has_emission": false,
+      "formats": [
+        "collider",
+        "fbx",
+        "glb",
+        "lod1",
+        "unitypackage"
+      ],
+      "files": {
+        "fbx": {
+          "file": "letter-inbox-trays.fbx",
+          "bytes": 159068,
+          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.3.0/assets/props/letter-inbox-trays/letter-inbox-trays.fbx"
+        },
+        "lod1": {
+          "file": "letter-inbox-trays_lod1.fbx",
+          "bytes": 136364
+        },
+        "collider": {
+          "file": "letter-inbox-trays_collider.fbx",
+          "bytes": 43580
+        },
+        "glb": {
+          "file": "letter-inbox-trays.glb",
+          "bytes": 3210564,
+          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.3.0/assets/props/letter-inbox-trays/letter-inbox-trays.glb"
+        },
+        "unitypackage": {
+          "file": "letter-inbox-trays.unitypackage",
+          "bytes": 3088689,
+          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.3.0/assets/props/letter-inbox-trays/letter-inbox-trays.unitypackage"
+        }
+      },
+      "previews": [
+        "hero",
+        "front",
+        "back",
+        "side",
+        "top",
+        "closeup"
+      ],
+      "provenance": {
+        "origin": "Original procedural geometry & Cycles-baked procedural PBR textures",
+        "license": "CC0-1.0",
+        "verified_date": "2026-12-26",
+        "script": "scripts/props/office/letter-inbox-trays.py"
+      },
+      "bundle_zip_bytes": 9856252,
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.3.0/letter-inbox-trays.zip"
     },
     {
       "id": "lounge-armchair-linen",
@@ -4155,7 +5782,101 @@
         "script": "scripts/props/furniture/lounge-armchair-linen.py"
       },
       "bundle_zip_bytes": 26011220,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/lounge-armchair-linen.zip"
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.3.0/lounge-armchair-linen.zip"
+    },
+    {
+      "id": "maracas-pair",
+      "name_ja": "木製マラカスのペア",
+      "name_en": "Sun and Diamond Maracas",
+      "category": "leisure",
+      "budget_tier": "small",
+      "tags": [
+        "マラカス",
+        "楽器",
+        "打楽器",
+        "パーカッション",
+        "リズム",
+        "シェイカー",
+        "音楽室",
+        "木製",
+        "maracas",
+        "percussion",
+        "shakers",
+        "instrument",
+        "rhythm",
+        "music"
+      ],
+      "description_ja": "太陽とひし形の模様を描いた、長さ23.5cmのマラカスです。カエデの柄と色鮮やかな胴がどちらも床に触れるように、2本を並べました。",
+      "description_en": "Two 23.5 cm wooden shakers painted with ochre suns and turquoise diamonds. Each rests on its maple grip and rounded shell.",
+      "license": "CC0-1.0",
+      "triangles": 1920,
+      "lod1_triangles": 1152,
+      "collider_triangles": 240,
+      "dimensions_m": [
+        0.204,
+        0.23018,
+        0.09781
+      ],
+      "texture_resolution": 1024,
+      "pbr_maps": [
+        "albedo",
+        "ao",
+        "metallic",
+        "metallic_smoothness",
+        "normal",
+        "roughness"
+      ],
+      "has_lod1": true,
+      "has_glass": false,
+      "has_emission": false,
+      "formats": [
+        "collider",
+        "fbx",
+        "glb",
+        "lod1",
+        "unitypackage"
+      ],
+      "files": {
+        "fbx": {
+          "file": "maracas-pair.fbx",
+          "bytes": 150060,
+          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.3.0/assets/props/maracas-pair/maracas-pair.fbx"
+        },
+        "lod1": {
+          "file": "maracas-pair_lod1.fbx",
+          "bytes": 96652
+        },
+        "collider": {
+          "file": "maracas-pair_collider.fbx",
+          "bytes": 20748
+        },
+        "glb": {
+          "file": "maracas-pair.glb",
+          "bytes": 3356856,
+          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.3.0/assets/props/maracas-pair/maracas-pair.glb"
+        },
+        "unitypackage": {
+          "file": "maracas-pair.unitypackage",
+          "bytes": 3200306,
+          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.3.0/assets/props/maracas-pair/maracas-pair.unitypackage"
+        }
+      },
+      "previews": [
+        "hero",
+        "front",
+        "back",
+        "side",
+        "top",
+        "closeup"
+      ],
+      "provenance": {
+        "origin": "Original procedural geometry & Cycles-baked procedural PBR textures",
+        "license": "CC0-1.0",
+        "verified_date": "2026-12-26",
+        "script": "scripts/props/leisure/maracas-pair.py"
+      },
+      "bundle_zip_bytes": 10118491,
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.3.0/maracas-pair.zip"
     },
     {
       "id": "matcha-tea-whisk-set",
@@ -4246,7 +5967,7 @@
         "script": "scripts/props/japanese/matcha-tea-whisk-set.py"
       },
       "bundle_zip_bytes": 21399605,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/matcha-tea-whisk-set.zip"
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.3.0/matcha-tea-whisk-set.zip"
     },
     {
       "id": "mechanical-keyboard-65",
@@ -4341,7 +6062,7 @@
         "script": "scripts/props/electronics/mechanical-keyboard-65.py"
       },
       "bundle_zip_bytes": 17149650,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/mechanical-keyboard-65.zip"
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.3.0/mechanical-keyboard-65.zip"
     },
     {
       "id": "mechanical-keyboard-65-retro",
@@ -4438,7 +6159,7 @@
         "script": "scripts/props/electronics/mechanical-keyboard-65-retro.py"
       },
       "bundle_zip_bytes": 15199769,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/mechanical-keyboard-65-retro.zip"
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.3.0/mechanical-keyboard-65-retro.zip"
     },
     {
       "id": "medieval-wall-torch",
@@ -4533,7 +6254,7 @@
         "script": "scripts/props/fantasy/medieval-wall-torch.py"
       },
       "bundle_zip_bytes": 25160101,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/medieval-wall-torch.zip"
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.3.0/medieval-wall-torch.zip"
     },
     {
       "id": "midcentury-sideboard",
@@ -4605,7 +6326,7 @@
         "fbx": {
           "file": "midcentury-sideboard.fbx",
           "bytes": 727132,
-          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.2.0/assets/props/midcentury-sideboard/midcentury-sideboard.fbx"
+          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.3.0/assets/props/midcentury-sideboard/midcentury-sideboard.fbx"
         },
         "lod1": {
           "file": "midcentury-sideboard_lod1.fbx",
@@ -4618,12 +6339,12 @@
         "glb": {
           "file": "midcentury-sideboard.glb",
           "bytes": 3738076,
-          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.2.0/assets/props/midcentury-sideboard/midcentury-sideboard.glb"
+          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.3.0/assets/props/midcentury-sideboard/midcentury-sideboard.glb"
         },
         "unitypackage": {
           "file": "midcentury-sideboard.unitypackage",
           "bytes": 4012498,
-          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.2.0/assets/props/midcentury-sideboard/midcentury-sideboard.unitypackage"
+          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.3.0/assets/props/midcentury-sideboard/midcentury-sideboard.unitypackage"
         }
       },
       "previews": [
@@ -4641,7 +6362,7 @@
         "script": "scripts/props/furniture/midcentury-sideboard.py"
       },
       "bundle_zip_bytes": 11873690,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/midcentury-sideboard.zip"
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.3.0/midcentury-sideboard.zip"
     },
     {
       "id": "nordic-dining-table",
@@ -4737,7 +6458,7 @@
         "script": "scripts/props/furniture/nordic-dining-table.py"
       },
       "bundle_zip_bytes": 32142767,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/nordic-dining-table.zip"
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.3.0/nordic-dining-table.zip"
     },
     {
       "id": "nordic-dining-table-walnut",
@@ -4835,7 +6556,7 @@
         "script": "scripts/props/furniture/nordic-dining-table-walnut.py"
       },
       "bundle_zip_bytes": 31472056,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/nordic-dining-table-walnut.zip"
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.3.0/nordic-dining-table-walnut.zip"
     },
     {
       "id": "oak-cafe-chair",
@@ -4929,7 +6650,7 @@
         "script": "scripts/props/furniture/oak-cafe-chair.py"
       },
       "bundle_zip_bytes": 28528247,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/oak-cafe-chair.zip"
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.3.0/oak-cafe-chair.zip"
     },
     {
       "id": "oak-cafe-chair-walnut",
@@ -5022,7 +6743,7 @@
         "script": "scripts/props/furniture/oak-cafe-chair-walnut.py"
       },
       "bundle_zip_bytes": 25702510,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/oak-cafe-chair-walnut.zip"
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.3.0/oak-cafe-chair-walnut.zip"
     },
     {
       "id": "oak-cutting-board-knife",
@@ -5113,7 +6834,7 @@
         "script": "scripts/props/kitchen/oak-cutting-board-knife.py"
       },
       "bundle_zip_bytes": 23528171,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/oak-cutting-board-knife.zip"
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.3.0/oak-cutting-board-knife.zip"
     },
     {
       "id": "oak-cutting-board-walnut",
@@ -5206,7 +6927,7 @@
         "script": "scripts/props/kitchen/oak-cutting-board-walnut.py"
       },
       "bundle_zip_bytes": 14975425,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/oak-cutting-board-walnut.zip"
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.3.0/oak-cutting-board-walnut.zip"
     },
     {
       "id": "office-footrest",
@@ -5264,7 +6985,7 @@
         "fbx": {
           "file": "office-footrest.fbx",
           "bytes": 368044,
-          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.2.0/assets/props/office-footrest/office-footrest.fbx"
+          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.3.0/assets/props/office-footrest/office-footrest.fbx"
         },
         "lod1": {
           "file": "office-footrest_lod1.fbx",
@@ -5277,12 +6998,12 @@
         "glb": {
           "file": "office-footrest.glb",
           "bytes": 7884800,
-          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.2.0/assets/props/office-footrest/office-footrest.glb"
+          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.3.0/assets/props/office-footrest/office-footrest.glb"
         },
         "unitypackage": {
           "file": "office-footrest.unitypackage",
           "bytes": 7436694,
-          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.2.0/assets/props/office-footrest/office-footrest.unitypackage"
+          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.3.0/assets/props/office-footrest/office-footrest.unitypackage"
         }
       },
       "previews": [
@@ -5300,7 +7021,392 @@
         "script": "scripts/props/office/office-footrest.py"
       },
       "bundle_zip_bytes": 23366033,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/office-footrest.zip"
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.3.0/office-footrest.zip"
+    },
+    {
+      "id": "office-stapler",
+      "name_ja": "緑の卓上ホチキス",
+      "name_en": "Green Desk Stapler",
+      "category": "office",
+      "budget_tier": "small",
+      "tags": [
+        "オフィス",
+        "事務所",
+        "文具",
+        "ホチキス",
+        "ホッチキス",
+        "ステープラー",
+        "卓上",
+        "緑",
+        "office",
+        "stationery",
+        "desk",
+        "stapler",
+        "staples",
+        "green"
+      ],
+      "description_ja": "深緑のハンドルと黒いゴム足が付いた、長さ14cmのホチキスです。鋼製の針入れには残量を確認できる小窓があり、受け板には針を曲げる溝が2本あります。",
+      "description_en": "A 14 cm desk stapler with a forest-green handle, black rubber feet, a steel magazine with two inspection windows and a grooved anvil.",
+      "license": "CC0-1.0",
+      "triangles": 1602,
+      "lod1_triangles": 974,
+      "collider_triangles": 96,
+      "dimensions_m": [
+        0.14,
+        0.04,
+        0.066
+      ],
+      "texture_resolution": 1024,
+      "pbr_maps": [
+        "albedo",
+        "ao",
+        "metallic",
+        "metallic_smoothness",
+        "normal",
+        "roughness"
+      ],
+      "has_lod1": true,
+      "has_glass": false,
+      "has_emission": false,
+      "formats": [
+        "collider",
+        "fbx",
+        "glb",
+        "lod1",
+        "unitypackage"
+      ],
+      "files": {
+        "fbx": {
+          "file": "office-stapler.fbx",
+          "bytes": 155868,
+          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.3.0/assets/props/office-stapler/office-stapler.fbx"
+        },
+        "lod1": {
+          "file": "office-stapler_lod1.fbx",
+          "bytes": 105836
+        },
+        "collider": {
+          "file": "office-stapler_collider.fbx",
+          "bytes": 24700
+        },
+        "glb": {
+          "file": "office-stapler.glb",
+          "bytes": 1652456,
+          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.3.0/assets/props/office-stapler/office-stapler.glb"
+        },
+        "unitypackage": {
+          "file": "office-stapler.unitypackage",
+          "bytes": 1612887,
+          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.3.0/assets/props/office-stapler/office-stapler.unitypackage"
+        }
+      },
+      "previews": [
+        "hero",
+        "front",
+        "back",
+        "side",
+        "top",
+        "closeup"
+      ],
+      "provenance": {
+        "origin": "Original procedural geometry & Cycles-baked procedural PBR textures",
+        "license": "CC0-1.0",
+        "verified_date": "2026-12-26",
+        "script": "scripts/props/office/office-stapler.py"
+      },
+      "bundle_zip_bytes": 5102399,
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.3.0/office-stapler.zip"
+    },
+    {
+      "id": "office-umbrella-stand",
+      "name_ja": "木縁の傘立て",
+      "name_en": "Oak-Rimmed Umbrella Stand",
+      "category": "office",
+      "budget_tier": "medium",
+      "tags": [
+        "傘",
+        "傘立て",
+        "玄関",
+        "受付",
+        "入り口",
+        "雨",
+        "円筒",
+        "事務所",
+        "オフィス",
+        "ステンレス",
+        "umbrella",
+        "stand",
+        "hallway",
+        "rain",
+        "entryway",
+        "office",
+        "lobby"
+      ],
+      "description_ja": "受付や玄関に置く、高さ46cmの傘立てです。ステンレスの筒に16本の通気口を設け、木の縁と水受け、滑り止め付きの脚を組み合わせました。簡易コライダーは筒の内側も覆います。",
+      "description_en": "A 46 cm lobby stand with sixteen open vents, oak rims, a recessed drip pan and four padded feet. The simple collider spans the opening.",
+      "license": "CC0-1.0",
+      "triangles": 4528,
+      "lod1_triangles": 2832,
+      "collider_triangles": 92,
+      "dimensions_m": [
+        0.26178,
+        0.26178,
+        0.46
+      ],
+      "texture_resolution": 1024,
+      "pbr_maps": [
+        "albedo",
+        "ao",
+        "metallic",
+        "metallic_smoothness",
+        "normal",
+        "roughness"
+      ],
+      "has_lod1": true,
+      "has_glass": false,
+      "has_emission": false,
+      "formats": [
+        "collider",
+        "fbx",
+        "glb",
+        "lod1",
+        "unitypackage"
+      ],
+      "files": {
+        "fbx": {
+          "file": "office-umbrella-stand.fbx",
+          "bytes": 289212,
+          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.3.0/assets/props/office-umbrella-stand/office-umbrella-stand.fbx"
+        },
+        "lod1": {
+          "file": "office-umbrella-stand_lod1.fbx",
+          "bytes": 191212
+        },
+        "collider": {
+          "file": "office-umbrella-stand_collider.fbx",
+          "bytes": 19436
+        },
+        "glb": {
+          "file": "office-umbrella-stand.glb",
+          "bytes": 2863448,
+          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.3.0/assets/props/office-umbrella-stand/office-umbrella-stand.glb"
+        },
+        "unitypackage": {
+          "file": "office-umbrella-stand.unitypackage",
+          "bytes": 2793897,
+          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.3.0/assets/props/office-umbrella-stand/office-umbrella-stand.unitypackage"
+        }
+      },
+      "previews": [
+        "hero",
+        "front",
+        "back",
+        "side",
+        "top",
+        "closeup"
+      ],
+      "provenance": {
+        "origin": "Original procedural geometry & Cycles-baked procedural PBR textures",
+        "license": "CC0-1.0",
+        "verified_date": "2026-12-26",
+        "script": "scripts/props/office/office-umbrella-stand.py"
+      },
+      "bundle_zip_bytes": 8717010,
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.3.0/office-umbrella-stand.zip"
+    },
+    {
+      "id": "office-writing-desk",
+      "name_ja": "革の引き手の木製デスク",
+      "name_en": "Ash Writing Desk with Leather Pull",
+      "category": "office",
+      "budget_tier": "furniture",
+      "tags": [
+        "オフィス",
+        "事務所",
+        "机",
+        "デスク",
+        "書斎",
+        "引き出し",
+        "木製",
+        "タモ",
+        "革",
+        "office",
+        "writing desk",
+        "study",
+        "wood",
+        "ash",
+        "drawer",
+        "leather",
+        "furniture"
+      ],
+      "description_ja": "幅126cm、奥行66.5cm、高さ72cmのタモ材のデスクです。左の引き出しには黒い革の輪を真鍮の鋲で留め、外に開いた脚を三方の貫でつなぎました。引き出しは閉じた状態で固定しています。",
+      "description_en": "An ash desk with tapered legs, three stretchers and a black leather loop held by a brass stud. The left drawer is fixed shut. Measures 126 × 66.5 × 72 cm.",
+      "license": "CC0-1.0",
+      "triangles": 6868,
+      "lod1_triangles": 3652,
+      "collider_triangles": 108,
+      "dimensions_m": [
+        1.26,
+        0.665,
+        0.72
+      ],
+      "texture_resolution": 2048,
+      "pbr_maps": [
+        "albedo",
+        "ao",
+        "metallic",
+        "metallic_smoothness",
+        "normal",
+        "roughness"
+      ],
+      "has_lod1": true,
+      "has_glass": false,
+      "has_emission": false,
+      "formats": [
+        "collider",
+        "fbx",
+        "glb",
+        "lod1",
+        "unitypackage"
+      ],
+      "files": {
+        "fbx": {
+          "file": "office-writing-desk.fbx",
+          "bytes": 564300,
+          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.3.0/assets/props/office-writing-desk/office-writing-desk.fbx"
+        },
+        "lod1": {
+          "file": "office-writing-desk_lod1.fbx",
+          "bytes": 330204
+        },
+        "collider": {
+          "file": "office-writing-desk_collider.fbx",
+          "bytes": 26796
+        },
+        "glb": {
+          "file": "office-writing-desk.glb",
+          "bytes": 9804096,
+          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.3.0/assets/props/office-writing-desk/office-writing-desk.glb"
+        },
+        "unitypackage": {
+          "file": "office-writing-desk.unitypackage",
+          "bytes": 9333851,
+          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.3.0/assets/props/office-writing-desk/office-writing-desk.unitypackage"
+        }
+      },
+      "previews": [
+        "hero",
+        "front",
+        "back",
+        "side",
+        "top",
+        "closeup"
+      ],
+      "provenance": {
+        "origin": "Original procedural geometry & Cycles-baked procedural PBR textures",
+        "license": "CC0-1.0",
+        "verified_date": "2026-12-26",
+        "script": "scripts/props/office/office-writing-desk.py"
+      },
+      "bundle_zip_bytes": 30111249,
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.3.0/office-writing-desk.zip"
+    },
+    {
+      "id": "omikuji-cylinder",
+      "name_ja": "梅の蒔絵のおみくじ筒",
+      "name_en": "Plum Blossom Omikuji Shaker",
+      "category": "new-year",
+      "budget_tier": "small",
+      "tags": [
+        "正月",
+        "初詣",
+        "おみくじ",
+        "御神籤",
+        "くじ引き",
+        "神社",
+        "梅",
+        "蒔絵",
+        "朱漆",
+        "八角形",
+        "new year",
+        "omikuji",
+        "shrine",
+        "fortune sticks",
+        "plum blossom",
+        "lacquer",
+        "octagonal"
+      ],
+      "description_ja": "初詣の場面に使える高さ18.6cmの八角形のおみくじ筒です。朱塗りの一面に梅の蒔絵を施し、天面の右奥にくじを振り出す丸い穴を開けました。",
+      "description_en": "An 18.6 cm tall octagonal fortune-stick shaker with vermilion lacquer, two gold bands and a plum sprig. The round opening at the rear right leads into a hollow chamber.",
+      "license": "CC0-1.0",
+      "triangles": 1872,
+      "lod1_triangles": 1152,
+      "collider_triangles": 60,
+      "dimensions_m": [
+        0.08911,
+        0.08911,
+        0.186
+      ],
+      "texture_resolution": 1024,
+      "pbr_maps": [
+        "albedo",
+        "ao",
+        "metallic",
+        "metallic_smoothness",
+        "normal",
+        "roughness"
+      ],
+      "has_lod1": true,
+      "has_glass": false,
+      "has_emission": false,
+      "formats": [
+        "collider",
+        "fbx",
+        "glb",
+        "lod1",
+        "unitypackage"
+      ],
+      "files": {
+        "fbx": {
+          "file": "omikuji-cylinder.fbx",
+          "bytes": 151996,
+          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.3.0/assets/props/omikuji-cylinder/omikuji-cylinder.fbx"
+        },
+        "lod1": {
+          "file": "omikuji-cylinder_lod1.fbx",
+          "bytes": 103132
+        },
+        "collider": {
+          "file": "omikuji-cylinder_collider.fbx",
+          "bytes": 12300
+        },
+        "glb": {
+          "file": "omikuji-cylinder.glb",
+          "bytes": 1456696,
+          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.3.0/assets/props/omikuji-cylinder/omikuji-cylinder.glb"
+        },
+        "unitypackage": {
+          "file": "omikuji-cylinder.unitypackage",
+          "bytes": 1355503,
+          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.3.0/assets/props/omikuji-cylinder/omikuji-cylinder.unitypackage"
+        }
+      },
+      "previews": [
+        "hero",
+        "front",
+        "back",
+        "side",
+        "top",
+        "closeup"
+      ],
+      "provenance": {
+        "origin": "Original procedural geometry & Cycles-baked procedural PBR textures",
+        "license": "CC0-1.0",
+        "verified_date": "2026-12-26",
+        "script": "scripts/props/new-year/omikuji-cylinder.py"
+      },
+      "bundle_zip_bytes": 4501416,
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.3.0/omikuji-cylinder.zip"
     },
     {
       "id": "oni-club-decoration",
@@ -5360,7 +7466,7 @@
         "fbx": {
           "file": "oni-club-decoration.fbx",
           "bytes": 157020,
-          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.2.0/assets/props/oni-club-decoration/oni-club-decoration.fbx"
+          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.3.0/assets/props/oni-club-decoration/oni-club-decoration.fbx"
         },
         "lod1": {
           "file": "oni-club-decoration_lod1.fbx",
@@ -5373,12 +7479,12 @@
         "glb": {
           "file": "oni-club-decoration.glb",
           "bytes": 2071904,
-          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.2.0/assets/props/oni-club-decoration/oni-club-decoration.glb"
+          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.3.0/assets/props/oni-club-decoration/oni-club-decoration.glb"
         },
         "unitypackage": {
           "file": "oni-club-decoration.unitypackage",
           "bytes": 1970853,
-          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.2.0/assets/props/oni-club-decoration/oni-club-decoration.unitypackage"
+          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.3.0/assets/props/oni-club-decoration/oni-club-decoration.unitypackage"
         }
       },
       "previews": [
@@ -5396,7 +7502,7 @@
         "script": "scripts/props/setsubun/oni-club-decoration.py"
       },
       "bundle_zip_bytes": 6283030,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/oni-club-decoration.zip"
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.3.0/oni-club-decoration.zip"
     },
     {
       "id": "open-leather-journal",
@@ -5488,7 +7594,7 @@
         "script": "scripts/props/books-stationery/open-leather-journal.py"
       },
       "bundle_zip_bytes": 38205423,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/open-leather-journal.zip"
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.3.0/open-leather-journal.zip"
     },
     {
       "id": "otoshidama-envelope",
@@ -5549,7 +7655,7 @@
         "fbx": {
           "file": "otoshidama-envelope.fbx",
           "bytes": 116588,
-          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.2.0/assets/props/otoshidama-envelope/otoshidama-envelope.fbx"
+          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.3.0/assets/props/otoshidama-envelope/otoshidama-envelope.fbx"
         },
         "lod1": {
           "file": "otoshidama-envelope_lod1.fbx",
@@ -5562,12 +7668,12 @@
         "glb": {
           "file": "otoshidama-envelope.glb",
           "bytes": 1493796,
-          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.2.0/assets/props/otoshidama-envelope/otoshidama-envelope.glb"
+          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.3.0/assets/props/otoshidama-envelope/otoshidama-envelope.glb"
         },
         "unitypackage": {
           "file": "otoshidama-envelope.unitypackage",
           "bytes": 1498886,
-          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.2.0/assets/props/otoshidama-envelope/otoshidama-envelope.unitypackage"
+          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.3.0/assets/props/otoshidama-envelope/otoshidama-envelope.unitypackage"
         }
       },
       "previews": [
@@ -5585,7 +7691,7 @@
         "script": "scripts/props/new-year/otoshidama-envelope.py"
       },
       "bundle_zip_bytes": 4455014,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/otoshidama-envelope.zip"
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.3.0/otoshidama-envelope.zip"
     },
     {
       "id": "paper-chochin-lantern",
@@ -5678,7 +7784,7 @@
         "script": "scripts/props/japanese/paper-chochin-lantern.py"
       },
       "bundle_zip_bytes": 29900103,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/paper-chochin-lantern.zip"
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.3.0/paper-chochin-lantern.zip"
     },
     {
       "id": "paper-floor-lamp",
@@ -5777,7 +7883,7 @@
         "script": "scripts/props/lighting/paper-floor-lamp.py"
       },
       "bundle_zip_bytes": 25676734,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/paper-floor-lamp.zip"
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.3.0/paper-floor-lamp.zip"
     },
     {
       "id": "paper-floor-lamp-walnut",
@@ -5877,7 +7983,104 @@
         "script": "scripts/props/lighting/paper-floor-lamp-walnut.py"
       },
       "bundle_zip_bytes": 34586562,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/paper-floor-lamp-walnut.zip"
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.3.0/paper-floor-lamp-walnut.zip"
+    },
+    {
+      "id": "pine-chopstick-rest",
+      "name_ja": "松の絵の白磁箸置き",
+      "name_en": "Pine Motif Porcelain Chopstick Rest",
+      "category": "new-year",
+      "budget_tier": "small",
+      "tags": [
+        "正月",
+        "お正月",
+        "箸置き",
+        "松",
+        "白磁",
+        "藍",
+        "和食器",
+        "祝い箸",
+        "食卓",
+        "新年",
+        "new year",
+        "chopstick rest",
+        "hashioki",
+        "pine",
+        "porcelain",
+        "tableware",
+        "japanese"
+      ],
+      "description_ja": "お正月の食卓に添える、幅5.4cmの白磁の箸置きです。藍色の縁取りの内側に松を描き、箸を受ける中央をゆるくくぼませました。",
+      "description_en": "A white porcelain chopstick rest for the New Year table. An indigo border frames a painted pine on the front. The 5.4 cm bridge dips gently in the middle to cradle the chopsticks.",
+      "license": "CC0-1.0",
+      "triangles": 1848,
+      "lod1_triangles": 920,
+      "collider_triangles": 60,
+      "dimensions_m": [
+        0.054,
+        0.022,
+        0.018
+      ],
+      "texture_resolution": 1024,
+      "pbr_maps": [
+        "albedo",
+        "ao",
+        "metallic",
+        "metallic_smoothness",
+        "normal",
+        "roughness"
+      ],
+      "has_lod1": true,
+      "has_glass": false,
+      "has_emission": false,
+      "formats": [
+        "collider",
+        "fbx",
+        "glb",
+        "lod1",
+        "unitypackage"
+      ],
+      "files": {
+        "fbx": {
+          "file": "pine-chopstick-rest.fbx",
+          "bytes": 128076,
+          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.3.0/assets/props/pine-chopstick-rest/pine-chopstick-rest.fbx"
+        },
+        "lod1": {
+          "file": "pine-chopstick-rest_lod1.fbx",
+          "bytes": 79580
+        },
+        "collider": {
+          "file": "pine-chopstick-rest_collider.fbx",
+          "bytes": 16316
+        },
+        "glb": {
+          "file": "pine-chopstick-rest.glb",
+          "bytes": 1303376,
+          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.3.0/assets/props/pine-chopstick-rest/pine-chopstick-rest.glb"
+        },
+        "unitypackage": {
+          "file": "pine-chopstick-rest.unitypackage",
+          "bytes": 1187624,
+          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.3.0/assets/props/pine-chopstick-rest/pine-chopstick-rest.unitypackage"
+        }
+      },
+      "previews": [
+        "hero",
+        "front",
+        "back",
+        "side",
+        "top",
+        "closeup"
+      ],
+      "provenance": {
+        "origin": "Original procedural geometry & Cycles-baked procedural PBR textures",
+        "license": "CC0-1.0",
+        "verified_date": "2026-12-26",
+        "script": "scripts/props/new-year/pine-chopstick-rest.py"
+      },
+      "bundle_zip_bytes": 3985330,
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.3.0/pine-chopstick-rest.zip"
     },
     {
       "id": "porcelain-teapot",
@@ -5970,7 +8173,7 @@
         "script": "scripts/props/kitchen/porcelain-teapot.py"
       },
       "bundle_zip_bytes": 10813045,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/porcelain-teapot.zip"
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.3.0/porcelain-teapot.zip"
     },
     {
       "id": "pour-over-kettle",
@@ -6059,7 +8262,7 @@
         "script": "scripts/props/kitchen/pour-over-kettle.py"
       },
       "bundle_zip_bytes": 23163347,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/pour-over-kettle.zip"
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.3.0/pour-over-kettle.zip"
     },
     {
       "id": "pour-over-kettle-copper",
@@ -6152,7 +8355,7 @@
         "script": "scripts/props/kitchen/pour-over-kettle-copper.py"
       },
       "bundle_zip_bytes": 21903929,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/pour-over-kettle-copper.zip"
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.3.0/pour-over-kettle-copper.zip"
     },
     {
       "id": "reception-call-bell",
@@ -6210,7 +8413,7 @@
         "fbx": {
           "file": "reception-call-bell.fbx",
           "bytes": 142332,
-          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.2.0/assets/props/reception-call-bell/reception-call-bell.fbx"
+          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.3.0/assets/props/reception-call-bell/reception-call-bell.fbx"
         },
         "lod1": {
           "file": "reception-call-bell_lod1.fbx",
@@ -6223,12 +8426,12 @@
         "glb": {
           "file": "reception-call-bell.glb",
           "bytes": 1677000,
-          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.2.0/assets/props/reception-call-bell/reception-call-bell.glb"
+          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.3.0/assets/props/reception-call-bell/reception-call-bell.glb"
         },
         "unitypackage": {
           "file": "reception-call-bell.unitypackage",
           "bytes": 1526621,
-          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.2.0/assets/props/reception-call-bell/reception-call-bell.unitypackage"
+          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.3.0/assets/props/reception-call-bell/reception-call-bell.unitypackage"
         }
       },
       "previews": [
@@ -6246,7 +8449,7 @@
         "script": "scripts/props/office/reception-call-bell.py"
       },
       "bundle_zip_bytes": 4824790,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/reception-call-bell.zip"
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.3.0/reception-call-bell.zip"
     },
     {
       "id": "retro-crt-monitor",
@@ -6340,7 +8543,200 @@
         "script": "scripts/props/electronics/retro-crt-monitor.py"
       },
       "bundle_zip_bytes": 4104981,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/retro-crt-monitor.zip"
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.3.0/retro-crt-monitor.zip"
+    },
+    {
+      "id": "roasted-bean-masu",
+      "name_ja": "福豆の枡",
+      "name_en": "Roasted Soybeans in a Masu",
+      "category": "setsubun",
+      "budget_tier": "small",
+      "tags": [
+        "節分",
+        "福豆",
+        "炒り豆",
+        "大豆",
+        "豆まき",
+        "枡",
+        "升",
+        "檜",
+        "ひのき",
+        "setsubun",
+        "soybeans",
+        "roasted beans",
+        "masu",
+        "hinoki",
+        "cypress",
+        "wooden box"
+      ],
+      "description_ja": "節分の豆まきに使う炒り大豆を、ひのきの枡に山盛りにしました。一辺は8.5cmで、四隅には交互に組んだ板の木口が見えます。",
+      "description_en": "An 8.5 cm square hinoki measure heaped with roasted soybeans for Setsubun. Alternating end grain marks the finger joints at each corner.",
+      "license": "CC0-1.0",
+      "triangles": 2000,
+      "lod1_triangles": 1578,
+      "collider_triangles": 52,
+      "dimensions_m": [
+        0.085,
+        0.085,
+        0.07
+      ],
+      "texture_resolution": 1024,
+      "pbr_maps": [
+        "albedo",
+        "ao",
+        "metallic",
+        "metallic_smoothness",
+        "normal",
+        "roughness"
+      ],
+      "has_lod1": true,
+      "has_glass": false,
+      "has_emission": false,
+      "formats": [
+        "collider",
+        "fbx",
+        "glb",
+        "lod1",
+        "unitypackage"
+      ],
+      "files": {
+        "fbx": {
+          "file": "roasted-bean-masu.fbx",
+          "bytes": 219820,
+          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.3.0/assets/props/roasted-bean-masu/roasted-bean-masu.fbx"
+        },
+        "lod1": {
+          "file": "roasted-bean-masu_lod1.fbx",
+          "bytes": 183532
+        },
+        "collider": {
+          "file": "roasted-bean-masu_collider.fbx",
+          "bytes": 12876
+        },
+        "glb": {
+          "file": "roasted-bean-masu.glb",
+          "bytes": 2991060,
+          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.3.0/assets/props/roasted-bean-masu/roasted-bean-masu.glb"
+        },
+        "unitypackage": {
+          "file": "roasted-bean-masu.unitypackage",
+          "bytes": 3001003,
+          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.3.0/assets/props/roasted-bean-masu/roasted-bean-masu.unitypackage"
+        }
+      },
+      "previews": [
+        "hero",
+        "front",
+        "back",
+        "side",
+        "top",
+        "closeup"
+      ],
+      "provenance": {
+        "origin": "Original procedural geometry & Cycles-baked procedural PBR textures",
+        "license": "CC0-1.0",
+        "verified_date": "2026-12-26",
+        "script": "scripts/props/setsubun/roasted-bean-masu.py"
+      },
+      "bundle_zip_bytes": 9376200,
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.3.0/roasted-bean-masu.zip"
+    },
+    {
+      "id": "specimen-jar",
+      "name_ja": "広口の標本瓶",
+      "name_en": "Wide-Mouth Specimen Jar",
+      "category": "laboratory",
+      "budget_tier": "small",
+      "tags": [
+        "瓶",
+        "ガラス",
+        "試料",
+        "理科室",
+        "標本",
+        "薬品棚",
+        "実験室",
+        "容器",
+        "ジャー",
+        "lab",
+        "biology",
+        "jar",
+        "glass",
+        "science",
+        "specimen",
+        "sample",
+        "container"
+      ],
+      "description_ja": "橙色のふたが付いた空の標本瓶です。広い口と厚いガラス底、正面に沿う無地のラベルを備えています。",
+      "description_en": "An empty glass specimen jar for a classroom or museum shelf. A ribbed orange cap closes the wide neck. The blank label follows the curve of the glass.",
+      "license": "CC0-1.0",
+      "triangles": 1812,
+      "lod1_triangles": 1332,
+      "collider_triangles": 76,
+      "dimensions_m": [
+        0.086,
+        0.08629,
+        0.108
+      ],
+      "texture_resolution": 1024,
+      "pbr_maps": [
+        "albedo",
+        "ao",
+        "metallic",
+        "metallic_smoothness",
+        "normal",
+        "roughness"
+      ],
+      "has_lod1": true,
+      "has_glass": true,
+      "has_emission": false,
+      "formats": [
+        "collider",
+        "fbx",
+        "glb",
+        "lod1",
+        "unitypackage"
+      ],
+      "files": {
+        "fbx": {
+          "file": "specimen-jar.fbx",
+          "bytes": 147740,
+          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.3.0/assets/props/specimen-jar/specimen-jar.fbx"
+        },
+        "lod1": {
+          "file": "specimen-jar_lod1.fbx",
+          "bytes": 111532
+        },
+        "collider": {
+          "file": "specimen-jar_collider.fbx",
+          "bytes": 13564
+        },
+        "glb": {
+          "file": "specimen-jar.glb",
+          "bytes": 1180076,
+          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.3.0/assets/props/specimen-jar/specimen-jar.glb"
+        },
+        "unitypackage": {
+          "file": "specimen-jar.unitypackage",
+          "bytes": 957015,
+          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.3.0/assets/props/specimen-jar/specimen-jar.unitypackage"
+        }
+      },
+      "previews": [
+        "hero",
+        "front",
+        "back",
+        "side",
+        "top",
+        "closeup"
+      ],
+      "provenance": {
+        "origin": "Original procedural geometry & Cycles-baked procedural PBR textures",
+        "license": "CC0-1.0",
+        "verified_date": "2026-12-26",
+        "script": "scripts/props/laboratory/specimen-jar.py"
+      },
+      "bundle_zip_bytes": 3001470,
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.3.0/specimen-jar.zip"
     },
     {
       "id": "spellbook-lectern",
@@ -6433,7 +8829,7 @@
         "script": "scripts/props/fantasy/spellbook-lectern.py"
       },
       "bundle_zip_bytes": 18814524,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/spellbook-lectern.zip"
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.3.0/spellbook-lectern.zip"
     },
     {
       "id": "spinning-koma",
@@ -6490,7 +8886,7 @@
         "fbx": {
           "file": "spinning-koma.fbx",
           "bytes": 133820,
-          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.2.0/assets/props/spinning-koma/spinning-koma.fbx"
+          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.3.0/assets/props/spinning-koma/spinning-koma.fbx"
         },
         "lod1": {
           "file": "spinning-koma_lod1.fbx",
@@ -6503,12 +8899,12 @@
         "glb": {
           "file": "spinning-koma.glb",
           "bytes": 1742596,
-          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.2.0/assets/props/spinning-koma/spinning-koma.glb"
+          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.3.0/assets/props/spinning-koma/spinning-koma.glb"
         },
         "unitypackage": {
           "file": "spinning-koma.unitypackage",
           "bytes": 1578189,
-          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.2.0/assets/props/spinning-koma/spinning-koma.unitypackage"
+          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.3.0/assets/props/spinning-koma/spinning-koma.unitypackage"
         }
       },
       "previews": [
@@ -6526,7 +8922,7 @@
         "script": "scripts/props/new-year/spinning-koma.py"
       },
       "bundle_zip_bytes": 4990521,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/spinning-koma.zip"
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.3.0/spinning-koma.zip"
     },
     {
       "id": "standing-nameplate",
@@ -6587,7 +8983,7 @@
         "fbx": {
           "file": "standing-nameplate.fbx",
           "bytes": 120348,
-          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.2.0/assets/props/standing-nameplate/standing-nameplate.fbx"
+          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.3.0/assets/props/standing-nameplate/standing-nameplate.fbx"
         },
         "lod1": {
           "file": "standing-nameplate_lod1.fbx",
@@ -6600,12 +8996,12 @@
         "glb": {
           "file": "standing-nameplate.glb",
           "bytes": 2189556,
-          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.2.0/assets/props/standing-nameplate/standing-nameplate.glb"
+          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.3.0/assets/props/standing-nameplate/standing-nameplate.glb"
         },
         "unitypackage": {
           "file": "standing-nameplate.unitypackage",
           "bytes": 2044634,
-          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.2.0/assets/props/standing-nameplate/standing-nameplate.unitypackage"
+          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.3.0/assets/props/standing-nameplate/standing-nameplate.unitypackage"
         }
       },
       "previews": [
@@ -6623,7 +9019,102 @@
         "script": "scripts/props/office/standing-nameplate.py"
       },
       "bundle_zip_bytes": 6595462,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/standing-nameplate.zip"
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.3.0/standing-nameplate.zip"
+    },
+    {
+      "id": "steel-filing-cabinet",
+      "name_ja": "3段のスチールキャビネット",
+      "name_en": "Three-Drawer Steel Filing Cabinet",
+      "category": "office",
+      "budget_tier": "furniture",
+      "tags": [
+        "オフィス",
+        "事務所",
+        "書類",
+        "整理",
+        "収納",
+        "キャビネット",
+        "引き出し",
+        "スチール",
+        "金属",
+        "office",
+        "filing cabinet",
+        "document storage",
+        "drawers",
+        "steel",
+        "furniture"
+      ],
+      "description_ja": "幅62cm、奥行46cm、高さ72cmの書類用キャビネットです。グレーグリーンの引き出しに銀色の引き手と見出し枠を付けました。3段とも閉じた状態で固定しています。",
+      "description_en": "A 62 × 46 × 72 cm grey-green steel cabinet with a black plinth, silver cup pulls and blank label holders. All three drawers are fixed closed.",
+      "license": "CC0-1.0",
+      "triangles": 5888,
+      "lod1_triangles": 4360,
+      "collider_triangles": 60,
+      "dimensions_m": [
+        0.62,
+        0.46,
+        0.72
+      ],
+      "texture_resolution": 2048,
+      "pbr_maps": [
+        "albedo",
+        "ao",
+        "metallic",
+        "metallic_smoothness",
+        "normal",
+        "roughness"
+      ],
+      "has_lod1": true,
+      "has_glass": false,
+      "has_emission": false,
+      "formats": [
+        "collider",
+        "fbx",
+        "glb",
+        "lod1",
+        "unitypackage"
+      ],
+      "files": {
+        "fbx": {
+          "file": "steel-filing-cabinet.fbx",
+          "bytes": 482524,
+          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.3.0/assets/props/steel-filing-cabinet/steel-filing-cabinet.fbx"
+        },
+        "lod1": {
+          "file": "steel-filing-cabinet_lod1.fbx",
+          "bytes": 370972
+        },
+        "collider": {
+          "file": "steel-filing-cabinet_collider.fbx",
+          "bytes": 19116
+        },
+        "glb": {
+          "file": "steel-filing-cabinet.glb",
+          "bytes": 8632984,
+          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.3.0/assets/props/steel-filing-cabinet/steel-filing-cabinet.glb"
+        },
+        "unitypackage": {
+          "file": "steel-filing-cabinet.unitypackage",
+          "bytes": 8267090,
+          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.3.0/assets/props/steel-filing-cabinet/steel-filing-cabinet.unitypackage"
+        }
+      },
+      "previews": [
+        "hero",
+        "front",
+        "back",
+        "side",
+        "top",
+        "closeup"
+      ],
+      "provenance": {
+        "origin": "Original procedural geometry & Cycles-baked procedural PBR textures",
+        "license": "CC0-1.0",
+        "verified_date": "2026-12-26",
+        "script": "scripts/props/office/steel-filing-cabinet.py"
+      },
+      "bundle_zip_bytes": 26520690,
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.3.0/steel-filing-cabinet.zip"
     },
     {
       "id": "steel-toolbox-olive",
@@ -6719,7 +9210,7 @@
         "script": "scripts/props/tools/steel-toolbox-olive.py"
       },
       "bundle_zip_bytes": 20107714,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/steel-toolbox-olive.zip"
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.3.0/steel-toolbox-olive.zip"
     },
     {
       "id": "steel-toolbox-red",
@@ -6811,7 +9302,7 @@
         "script": "scripts/props/tools/steel-toolbox-red.py"
       },
       "bundle_zip_bytes": 7130779,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/steel-toolbox-red.zip"
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.3.0/steel-toolbox-red.zip"
     },
     {
       "id": "stone-toro-lantern",
@@ -6906,7 +9397,7 @@
         "script": "scripts/props/japanese/stone-toro-lantern.py"
       },
       "bundle_zip_bytes": 39485035,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/stone-toro-lantern.zip"
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.3.0/stone-toro-lantern.zip"
     },
     {
       "id": "strawberry-shortcake-slice",
@@ -6997,7 +9488,7 @@
         "script": "scripts/props/food/strawberry-shortcake-slice.py"
       },
       "bundle_zip_bytes": 12439958,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/strawberry-shortcake-slice.zip"
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.3.0/strawberry-shortcake-slice.zip"
     },
     {
       "id": "succulent-trio-tray",
@@ -7090,7 +9581,7 @@
         "script": "scripts/props/plants/succulent-trio-tray.py"
       },
       "bundle_zip_bytes": 20026238,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/succulent-trio-tray.zip"
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.3.0/succulent-trio-tray.zip"
     },
     {
       "id": "tatami-zaisu-chair",
@@ -7180,7 +9671,7 @@
         "script": "scripts/props/japanese/tatami-zaisu-chair.py"
       },
       "bundle_zip_bytes": 22003638,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/tatami-zaisu-chair.zip"
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.3.0/tatami-zaisu-chair.zip"
     },
     {
       "id": "toothbrush-holder",
@@ -7240,7 +9731,7 @@
         "fbx": {
           "file": "toothbrush-holder.fbx",
           "bytes": 141484,
-          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.2.0/assets/props/toothbrush-holder/toothbrush-holder.fbx"
+          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.3.0/assets/props/toothbrush-holder/toothbrush-holder.fbx"
         },
         "lod1": {
           "file": "toothbrush-holder_lod1.fbx",
@@ -7253,12 +9744,12 @@
         "glb": {
           "file": "toothbrush-holder.glb",
           "bytes": 752188,
-          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.2.0/assets/props/toothbrush-holder/toothbrush-holder.glb"
+          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.3.0/assets/props/toothbrush-holder/toothbrush-holder.glb"
         },
         "unitypackage": {
           "file": "toothbrush-holder.unitypackage",
           "bytes": 629331,
-          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.2.0/assets/props/toothbrush-holder/toothbrush-holder.unitypackage"
+          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.3.0/assets/props/toothbrush-holder/toothbrush-holder.unitypackage"
         }
       },
       "previews": [
@@ -7276,7 +9767,7 @@
         "script": "scripts/props/wellness/toothbrush-holder.py"
       },
       "bundle_zip_bytes": 1941390,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/toothbrush-holder.zip"
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.3.0/toothbrush-holder.zip"
     },
     {
       "id": "traffic-cone-reflective",
@@ -7369,7 +9860,7 @@
         "script": "scripts/props/vehicle-props/traffic-cone-reflective.py"
       },
       "bundle_zip_bytes": 15498466,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/traffic-cone-reflective.zip"
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.3.0/traffic-cone-reflective.zip"
     },
     {
       "id": "vintage-cassette-radio",
@@ -7466,7 +9957,7 @@
         "script": "scripts/props/electronics/vintage-cassette-radio.py"
       },
       "bundle_zip_bytes": 5227294,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/vintage-cassette-radio.zip"
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.3.0/vintage-cassette-radio.zip"
     },
     {
       "id": "vintage-globe-brass",
@@ -7557,7 +10048,7 @@
         "script": "scripts/props/books-stationery/vintage-globe-brass.py"
       },
       "bundle_zip_bytes": 23808046,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/vintage-globe-brass.zip"
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.3.0/vintage-globe-brass.zip"
     },
     {
       "id": "wall-clock-office",
@@ -7617,7 +10108,7 @@
         "fbx": {
           "file": "wall-clock-office.fbx",
           "bytes": 164316,
-          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.2.0/assets/props/wall-clock-office/wall-clock-office.fbx"
+          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.3.0/assets/props/wall-clock-office/wall-clock-office.fbx"
         },
         "lod1": {
           "file": "wall-clock-office_lod1.fbx",
@@ -7630,12 +10121,12 @@
         "glb": {
           "file": "wall-clock-office.glb",
           "bytes": 2108040,
-          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.2.0/assets/props/wall-clock-office/wall-clock-office.glb"
+          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.3.0/assets/props/wall-clock-office/wall-clock-office.glb"
         },
         "unitypackage": {
           "file": "wall-clock-office.unitypackage",
           "bytes": 2057438,
-          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.2.0/assets/props/wall-clock-office/wall-clock-office.unitypackage"
+          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.3.0/assets/props/wall-clock-office/wall-clock-office.unitypackage"
         }
       },
       "previews": [
@@ -7653,7 +10144,104 @@
         "script": "scripts/props/office/wall-clock-office.py"
       },
       "bundle_zip_bytes": 6503425,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/wall-clock-office.zip"
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.3.0/wall-clock-office.zip"
+    },
+    {
+      "id": "wall-key-cabinet",
+      "name_ja": "壁掛けキーボックス",
+      "name_en": "Wall Key Cabinet",
+      "category": "office",
+      "budget_tier": "furniture",
+      "tags": [
+        "オフィス",
+        "事務所",
+        "玄関",
+        "鍵",
+        "鍵箱",
+        "壁掛け",
+        "収納",
+        "キーボックス",
+        "真鍮",
+        "office",
+        "key cabinet",
+        "key box",
+        "locker",
+        "lock",
+        "steel",
+        "brass",
+        "wall"
+      ],
+      "description_ja": "幅40cm、高さ28cmの壁掛け用の鍵箱です。グレージュの鋼板に真鍮の錠と蝶番を合わせました。扉は閉じた状態で固定しています。",
+      "description_en": "A wall-mounted steel key cabinet with a warm grey finish, a brass lock and two barrel hinges. The door is fixed shut. The case measures 40 by 28 cm.",
+      "license": "CC0-1.0",
+      "triangles": 6826,
+      "lod1_triangles": 3802,
+      "collider_triangles": 48,
+      "dimensions_m": [
+        0.4,
+        0.1,
+        0.28
+      ],
+      "texture_resolution": 2048,
+      "pbr_maps": [
+        "albedo",
+        "ao",
+        "metallic",
+        "metallic_smoothness",
+        "normal",
+        "roughness"
+      ],
+      "has_lod1": true,
+      "has_glass": false,
+      "has_emission": false,
+      "formats": [
+        "collider",
+        "fbx",
+        "glb",
+        "lod1",
+        "unitypackage"
+      ],
+      "files": {
+        "fbx": {
+          "file": "wall-key-cabinet.fbx",
+          "bytes": 564204,
+          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.3.0/assets/props/wall-key-cabinet/wall-key-cabinet.fbx"
+        },
+        "lod1": {
+          "file": "wall-key-cabinet_lod1.fbx",
+          "bytes": 330604
+        },
+        "collider": {
+          "file": "wall-key-cabinet_collider.fbx",
+          "bytes": 17212
+        },
+        "glb": {
+          "file": "wall-key-cabinet.glb",
+          "bytes": 7754196,
+          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.3.0/assets/props/wall-key-cabinet/wall-key-cabinet.glb"
+        },
+        "unitypackage": {
+          "file": "wall-key-cabinet.unitypackage",
+          "bytes": 7439150,
+          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.3.0/assets/props/wall-key-cabinet/wall-key-cabinet.unitypackage"
+        }
+      },
+      "previews": [
+        "hero",
+        "front",
+        "back",
+        "side",
+        "top",
+        "closeup"
+      ],
+      "provenance": {
+        "origin": "Original procedural geometry & Cycles-baked procedural PBR textures",
+        "license": "CC0-1.0",
+        "verified_date": "2026-12-26",
+        "script": "scripts/props/office/wall-key-cabinet.py"
+      },
+      "bundle_zip_bytes": 23765978,
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.3.0/wall-key-cabinet.zip"
     },
     {
       "id": "wall-sconce-brass",
@@ -7745,7 +10333,7 @@
         "script": "scripts/props/lighting/wall-sconce-brass.py"
       },
       "bundle_zip_bytes": 19412670,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/wall-sconce-brass.zip"
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.3.0/wall-sconce-brass.zip"
     },
     {
       "id": "wall-sconce-matte-black",
@@ -7848,7 +10436,7 @@
         "script": "scripts/props/lighting/wall-sconce-matte-black.py"
       },
       "bundle_zip_bytes": 20059232,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/wall-sconce-matte-black.zip"
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.3.0/wall-sconce-matte-black.zip"
     },
     {
       "id": "wooden-bar-stool",
@@ -7949,7 +10537,7 @@
         "script": "scripts/props/furniture/wooden-bar-stool.py"
       },
       "bundle_zip_bytes": 30654880,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/wooden-bar-stool.zip"
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.3.0/wooden-bar-stool.zip"
     },
     {
       "id": "wooden-bar-stool-espresso",
@@ -8054,7 +10642,7 @@
         "script": "scripts/props/furniture/wooden-bar-stool-espresso.py"
       },
       "bundle_zip_bytes": 29141126,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/wooden-bar-stool-espresso.zip"
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.3.0/wooden-bar-stool-espresso.zip"
     },
     {
       "id": "wooden-desk-organizer",
@@ -8147,7 +10735,103 @@
         "script": "scripts/props/books-stationery/wooden-desk-organizer.py"
       },
       "bundle_zip_bytes": 13042570,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/wooden-desk-organizer.zip"
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.3.0/wooden-desk-organizer.zip"
+    },
+    {
+      "id": "wooden-ema-board",
+      "name_ja": "初日の出と梅の絵馬",
+      "name_en": "First Sunrise Ema Plaque",
+      "category": "new-year",
+      "budget_tier": "small",
+      "tags": [
+        "絵馬",
+        "初詣",
+        "正月",
+        "神社",
+        "梅",
+        "初日の出",
+        "祈願",
+        "木札",
+        "桧",
+        "ema",
+        "shrine",
+        "new year",
+        "plum blossom",
+        "sunrise",
+        "wooden plaque",
+        "cypress"
+      ],
+      "description_ja": "初日の出と紅白の梅を描いた幅14.8cmの絵馬です。裏は木目を生かした無地で、上部に直径1cmの紐通し穴があります。紐は付いていません。",
+      "description_en": "A 14.8 cm wide cypress prayer plaque with red and white plum blossoms and the first sunrise of the year. The back is blank. A 1 cm hole is ready for a cord.",
+      "license": "CC0-1.0",
+      "triangles": 1540,
+      "lod1_triangles": 540,
+      "collider_triangles": 64,
+      "dimensions_m": [
+        0.148,
+        0.009,
+        0.096
+      ],
+      "texture_resolution": 1024,
+      "pbr_maps": [
+        "albedo",
+        "ao",
+        "metallic",
+        "metallic_smoothness",
+        "normal",
+        "roughness"
+      ],
+      "has_lod1": true,
+      "has_glass": false,
+      "has_emission": false,
+      "formats": [
+        "collider",
+        "fbx",
+        "glb",
+        "lod1",
+        "unitypackage"
+      ],
+      "files": {
+        "fbx": {
+          "file": "wooden-ema-board.fbx",
+          "bytes": 137260,
+          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.3.0/assets/props/wooden-ema-board/wooden-ema-board.fbx"
+        },
+        "lod1": {
+          "file": "wooden-ema-board_lod1.fbx",
+          "bytes": 70412
+        },
+        "collider": {
+          "file": "wooden-ema-board_collider.fbx",
+          "bytes": 13180
+        },
+        "glb": {
+          "file": "wooden-ema-board.glb",
+          "bytes": 2313024,
+          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.3.0/assets/props/wooden-ema-board/wooden-ema-board.glb"
+        },
+        "unitypackage": {
+          "file": "wooden-ema-board.unitypackage",
+          "bytes": 2232482,
+          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.3.0/assets/props/wooden-ema-board/wooden-ema-board.unitypackage"
+        }
+      },
+      "previews": [
+        "hero",
+        "front",
+        "back",
+        "side",
+        "top",
+        "closeup"
+      ],
+      "provenance": {
+        "origin": "Original procedural geometry & Cycles-baked procedural PBR textures",
+        "license": "CC0-1.0",
+        "verified_date": "2026-12-26",
+        "script": "scripts/props/new-year/wooden-ema-board.py"
+      },
+      "bundle_zip_bytes": 7084002,
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.3.0/wooden-ema-board.zip"
     },
     {
       "id": "wooden-mallet-chisel",
@@ -8239,7 +10923,7 @@
         "script": "scripts/props/tools/wooden-mallet-chisel.py"
       },
       "bundle_zip_bytes": 7796485,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/wooden-mallet-chisel.zip"
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.3.0/wooden-mallet-chisel.zip"
     },
     {
       "id": "work-sawhorse",
@@ -8336,7 +11020,7 @@
         "script": "scripts/props/tools/work-sawhorse.py"
       },
       "bundle_zip_bytes": 22870967,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/work-sawhorse.zip"
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.3.0/work-sawhorse.zip"
     },
     {
       "id": "woven-basket-pothos",
@@ -8429,7 +11113,7 @@
         "script": "scripts/props/plants/woven-basket-pothos.py"
       },
       "bundle_zip_bytes": 22027501,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/woven-basket-pothos.zip"
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.3.0/woven-basket-pothos.zip"
     }
   ]
 }

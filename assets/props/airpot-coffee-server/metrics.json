@@ -1,0 +1,235 @@
+{
+  "prop_id": "airpot-coffee-server",
+  "budget_tier": "small",
+  "budget_range_tris": [
+    150,
+    2000
+  ],
+  "triangles": 1984,
+  "polygons": 1036,
+  "vertices": 996,
+  "invalid_vertices": 0,
+  "degenerate_faces": 0,
+  "zero_length_edges": 0,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "loose_vertices": 0,
+  "missing_material_faces": 0,
+  "uv_layers_min": 2,
+  "bbox_min_m": [
+    -0.073,
+    -0.09837,
+    0.0
+  ],
+  "bbox_max_m": [
+    0.073,
+    0.098,
+    0.335
+  ],
+  "dimensions_m": [
+    0.146,
+    0.19637,
+    0.335
+  ],
+  "center_of_mass_m": [
+    0.0,
+    0.02098,
+    0.16563
+  ],
+  "stability_margin_m": 0.06566,
+  "wall_mounted": false,
+  "grounded_ok": true,
+  "centered_ok": true,
+  "stable_ok": true,
+  "within_budget": true,
+  "hard_gate_pass": true,
+  "hard_gate_errors": [],
+  "parts": [
+    {
+      "name": "Flask",
+      "triangles": 1600,
+      "vertices": 802,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_airpot-coffee-server"
+      ],
+      "bbox_min_m": [
+        -0.073,
+        -0.048,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.073,
+        0.098,
+        0.335
+      ]
+    },
+    {
+      "name": "Pouring lip",
+      "triangles": 384,
+      "vertices": 194,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_airpot-coffee-server"
+      ],
+      "bbox_min_m": [
+        -0.018,
+        -0.0984,
+        0.245
+      ],
+      "bbox_max_m": [
+        0.018,
+        -0.035,
+        0.2981
+      ]
+    }
+  ],
+  "built_at_utc": "2026-12-26T03:42:48.738996+00:00",
+  "blender_version": "4.5.13 LTS",
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "lod1_triangles": 1256,
+  "collider_triangles": 104,
+  "collider_mode": "convex",
+  "has_glass": false,
+  "has_emission": false,
+  "files": {
+    "fbx": {
+      "name": "airpot-coffee-server.fbx",
+      "bytes": 153436,
+      "sha256": "bc8e2114a9fc975036322807e53496d82ed3fc7367699af6ba3f8179e9556a26"
+    },
+    "glb": {
+      "name": "airpot-coffee-server.glb",
+      "bytes": 1254192,
+      "sha256": "d56ba371c9652be58f093e7000e5de08483a3f7b1b6200ad03f4431b1d972b2f"
+    },
+    "collider": {
+      "name": "airpot-coffee-server_collider.fbx",
+      "bytes": 14636,
+      "sha256": "3296c60bf9c30daa31724beaf7c51fa5fb0f686bcb4c5bb05520615d02c2e93e"
+    },
+    "lod1": {
+      "name": "airpot-coffee-server_lod1.fbx",
+      "bytes": 109084,
+      "sha256": "b0a50b10943f82d0b4534210793e9df10520273aa122dd8d982dc8551e9b0a1a"
+    }
+  },
+  "textures": {
+    "albedo": {
+      "name": "albedo.png",
+      "bytes": 275909
+    },
+    "roughness": {
+      "name": "roughness.png",
+      "bytes": 163546
+    },
+    "metallic": {
+      "name": "metallic.png",
+      "bytes": 1769
+    },
+    "normal": {
+      "name": "normal.png",
+      "bytes": 312779
+    },
+    "ao": {
+      "name": "ao.png",
+      "bytes": 171494
+    },
+    "metallic_smoothness": {
+      "name": "metallic_smoothness.png",
+      "bytes": 238525
+    }
+  },
+  "reimport": {
+    "fbx": {
+      "ok": true,
+      "file": "airpot-coffee-server.fbx",
+      "file_bytes": 153436,
+      "mesh_objects": 1,
+      "vertices": 996,
+      "triangles": 1984,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_airpot-coffee-server"
+      ],
+      "bbox_min_m": [
+        -0.073,
+        -0.09837,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.073,
+        0.098,
+        0.335
+      ],
+      "dimensions_m": [
+        0.146,
+        0.19637,
+        0.335
+      ]
+    },
+    "lod1": {
+      "ok": true,
+      "file": "airpot-coffee-server_lod1.fbx",
+      "file_bytes": 109084,
+      "mesh_objects": 1,
+      "vertices": 632,
+      "triangles": 1256,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_airpot-coffee-server"
+      ],
+      "bbox_min_m": [
+        -0.073,
+        -0.098,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.073,
+        0.098,
+        0.335
+      ],
+      "dimensions_m": [
+        0.146,
+        0.196,
+        0.335
+      ]
+    },
+    "glb": {
+      "ok": true,
+      "file": "airpot-coffee-server.glb",
+      "file_bytes": 1254192,
+      "mesh_objects": 1,
+      "vertices": 1566,
+      "triangles": 1984,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_airpot-coffee-server"
+      ],
+      "bbox_min_m": [
+        -0.073,
+        -0.09837,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.073,
+        0.098,
+        0.335
+      ],
+      "dimensions_m": [
+        0.146,
+        0.19637,
+        0.335
+      ]
+    }
+  }
+}

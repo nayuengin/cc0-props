@@ -1,0 +1,60 @@
+{
+  "id": "letter-inbox-trays",
+  "name_ja": "横型2段の書類トレー",
+  "name_en": "Two-Tier Landscape Letter Trays",
+  "category": "office",
+  "budget_tier": "small",
+  "tags": [
+    "オフィス",
+    "事務所",
+    "デスク",
+    "書類",
+    "トレー",
+    "レターケース",
+    "整理",
+    "収納",
+    "A4",
+    "真鍮",
+    "office",
+    "desktop",
+    "letter tray",
+    "inbox",
+    "paper",
+    "organizer",
+    "brass"
+  ],
+  "description_ja": "A4の書類を横向きに置ける幅36cm、奥行26.8cmの2段トレーです。紺色の受け皿を真鍮の支柱でつなぎ、手前の縁を低くして紙を取り出しやすくしました。",
+  "description_en": "Two navy trays for landscape A4 sheets, with four turned brass spacers and low scooped front edges. Measures 36 × 26.8 × 13.9 cm.",
+  "license": "CC0-1.0",
+  "triangles": 1952,
+  "lod1_triangles": 1600,
+  "collider_triangles": 216,
+  "dimensions_m": [
+    0.36,
+    0.268,
+    0.139
+  ],
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "has_glass": false,
+  "has_emission": false,
+  "formats": [
+    "fbx",
+    "glb",
+    "collider",
+    "lod1",
+    "unitypackage"
+  ],
+  "pbr_maps": [
+    "albedo",
+    "ao",
+    "metallic",
+    "metallic_smoothness",
+    "normal",
+    "roughness"
+  ],
+  "script_path": "scripts/props/office/letter-inbox-trays.py",
+  "hard_gate_pass": true,
+  "unity_verified": true,
+  "unity_version": "2022.3.22f1"
+}
