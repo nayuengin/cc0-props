@@ -1,0 +1,108 @@
+{
+  "prop_id": "standing-nameplate",
+  "round": 3,
+  "reviewed_at": "2026-12-26T11:37:07+09:00",
+  "blind_identification": "Freestanding desk name plaque. A wedge of wood with a blank cream label on its inclined face and one round brass stud near each end.",
+  "evidence_inspected": [
+    "01_hero_blind.png",
+    "02_multiview_sheet.png",
+    "03_clay_wire_sheet.png",
+    "04_closeup_joints.png",
+    "05_cross_section.png",
+    "06_export_reimport_compare.png"
+  ],
+  "parts_checked": [
+    {
+      "id": "0",
+      "name": "Walnut-toned solid wedge, cut ends, crown and eased base",
+      "status": "PASS"
+    },
+    {
+      "id": "1",
+      "name": "Enamel field, rounded gold perimeter and back seat",
+      "status": "PASS"
+    },
+    {
+      "id": "2",
+      "name": "Left brass dome and integral shaft",
+      "status": "PASS"
+    },
+    {
+      "id": "3",
+      "name": "Right brass dome and integral shaft",
+      "status": "PASS"
+    }
+  ],
+  "joints_checked": [
+    {
+      "id": "J01",
+      "pair": "0 / floor",
+      "intent": "Flat support",
+      "status": "PASS",
+      "note": "The full and reduced bottoms both have two flat floor triangles. The proxy repeats the entire footprint."
+    },
+    {
+      "id": "J02",
+      "pair": "1 / 0",
+      "intent": "Inset plate bed",
+      "status": "PASS",
+      "note": "The 1.950 plate overlaps the slope by 0.450, leaving 1.500 exposed. Both long edges and the short rounded ends are seated."
+    },
+    {
+      "id": "J03",
+      "pair": "2 / 1",
+      "intent": "Clamp left end",
+      "status": "PASS",
+      "note": "At X -76 the underside enters the face by 0.260 full and 0.257 reduced. The head rises 2.600 above the plaque at the shaft."
+    },
+    {
+      "id": "J04",
+      "pair": "3 / 1",
+      "intent": "Clamp right end",
+      "status": "PASS",
+      "note": "At X +76 the shoulder enters the enamel by 0.260 full and 0.257 reduced. The crown stands 2.600 proud."
+    },
+    {
+      "id": "J05",
+      "pair": "2 / 0",
+      "intent": "Left peg seat",
+      "status": "PASS",
+      "note": "At X -78 the 2.72 diameter shank enters 7.500 into the wedge and retains 56.48 of solid stock along the sample ray."
+    },
+    {
+      "id": "J06",
+      "pair": "3 / 0",
+      "intent": "Right peg seat",
+      "status": "PASS",
+      "note": "At X +78 the buried tip is 7.500 below the slope and well inside both the end face and rear wall."
+    }
+  ],
+  "findings": [],
+  "summary": "A legible blank desk sign with a broad, stable wedge. The domes and recessed brass edge remain distinct at grazing angles. Repeated small views and desaturation preserve the panel and fasteners at both levels.",
+  "structural_review": {
+    "fastening": "Two continuous domed pins anchor the plate through its broad seat. Cuts along the front normal (0,-2,1) normalized and views from behind the isolated plaque show shanks at both ends.",
+    "load_path": "Each pin enters solid wood. The plate also bears directly against the slope. The solid wedge takes both loads to its full-width flat base.",
+    "stability": "Four floor vertices at Z0 bound 14851.368 mm2 at both levels. Uniform-volume centroid projects 34.976 mm inside the nearest boundary on the full model and 34.977 on LOD1.",
+    "material_grain_direction": "The long grain runs across the sign along X, changes direction at the cut ends, and wraps the eased crown. Gold lips and heads contrast with the pale enamel across the front."
+  },
+  "measurements": {
+    "sha256": {
+      "standing-nameplate.glb": "49092c9b612f3d241e092e8c784f5db6c1baae6832a5926c4dcdf924f427f132",
+      "standing-nameplate.fbx": "7f5406b3aadd8253111767ede8a1653ca436c9e1f0d8f8d2cc98ff7b5678623e",
+      "standing-nameplate_lod1.fbx": "a3dc58e8bc191d4c526c246612dbaa6bef3fae71dc6a18724d5a3f97edaccae7",
+      "standing-nameplate_collider.fbx": "db8a667ed8990439886c14099c24cd6012ed98bdbecaceab1bf38057272aace7"
+    },
+    "method": "Six raw views and supplemental magnified projections, sections and bilinear map samples from the exports. Dimensions in mm, Y-up source metres converted by (X,-Z,Y) x 1000. Component indices are zero-based in FBX connectivity order. Triangle indices use polygon order and fan diagonals unless specified. Static mesh and texture assessment only.",
+    "geometry": "210 x 73 x 62. Four closed positive volumes per level, 1280 full triangles and 848 reduced. No duplicate directed edges, strict self crossings, coincident triangles or coplanar overlaps. Only the five listed assembly interfaces intersect. Minimum corner normal dot with face 0.623. GLB matches FBX vertex positions, UV within 3e-8 and normals within 5.48e-5. GLB tangent lengths 0.99993-1.00006.",
+    "uv": "Both layers tested independently on all three meshes, equal per mesh, in bounds, 0 collapsed and 0 positive-area overlaps. Coverage 74.326% full and 74.290% reduced. Peak principal stretch ratio 8.918 at the small lower brass corner, only 1.59% of area over 4. The rim stays continuous in magnified metallic and shaded projections.",
+    "maps": "1024 square. Base, normal, packed AO/roughness/metal and separate smoothness packing agree pixel for pixel. A 153-site grid per triangle keeps wood at metallic 0 and pins at 255. Enamel center 31 and brass rim up to 255. Normal blue 254-255. No wood on the label or brass spots on the base.",
+    "collider": "One closed convex 32-point, 60-triangle hull at Z0 to 62. Same four floor points and support area as display. Outer plane excess up to 0.641 on wood, 1.597 on the label and 3.805 at the right dome. The simplified contact omits fine relief without changing seating or stability."
+  },
+  "verdict": "PASS",
+  "severity_counts": {
+    "S0": 0,
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+  }
+}

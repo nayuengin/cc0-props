@@ -1,0 +1,58 @@
+{
+  "id": "laboratory-mortar",
+  "name_ja": "片口の磁製乳鉢",
+  "name_en": "Porcelain Laboratory Mortar",
+  "category": "laboratory",
+  "budget_tier": "small",
+  "tags": [
+    "乳鉢",
+    "実験",
+    "理科室",
+    "薬局",
+    "磁器",
+    "片口",
+    "すり鉢",
+    "調剤",
+    "mortar",
+    "porcelain",
+    "chemistry",
+    "lab",
+    "pharmacy",
+    "ceramic",
+    "laboratory"
+  ],
+  "description_ja": "薬局や理科室に置く、片口の白い乳鉢です。高台を広く取り、外側にはつやを、すり面には細かなざらつきをつけました。乳棒は付属しません。",
+  "description_en": "A porcelain mortar with a broad foot and a pinched pouring lip. The glossy glaze stops just inside the rim to leave a matte grinding surface. Mortar only.",
+  "license": "CC0-1.0",
+  "triangles": 1920,
+  "lod1_triangles": 1440,
+  "collider_triangles": 64,
+  "dimensions_m": [
+    0.123,
+    0.112,
+    0.069
+  ],
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "has_glass": false,
+  "has_emission": false,
+  "formats": [
+    "fbx",
+    "glb",
+    "collider",
+    "lod1",
+    "unitypackage"
+  ],
+  "pbr_maps": [
+    "albedo",
+    "ao",
+    "metallic",
+    "metallic_smoothness",
+    "normal",
+    "roughness"
+  ],
+  "script_path": "scripts/props/laboratory/laboratory-mortar.py",
+  "hard_gate_pass": true,
+  "unity_verified": true,
+  "unity_version": "2022.3.22f1"
+}

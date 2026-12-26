@@ -1,0 +1,1735 @@
+{
+  "prop_id": "midcentury-sideboard",
+  "budget_tier": "furniture",
+  "budget_range_tris": [
+    600,
+    8000
+  ],
+  "triangles": 7806,
+  "polygons": 5248,
+  "vertices": 4113,
+  "invalid_vertices": 0,
+  "degenerate_faces": 0,
+  "zero_length_edges": 0,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "loose_vertices": 0,
+  "missing_material_faces": 0,
+  "uv_layers_min": 2,
+  "bbox_min_m": [
+    -0.71,
+    -0.22,
+    0.0
+  ],
+  "bbox_max_m": [
+    0.71,
+    0.22,
+    0.76
+  ],
+  "dimensions_m": [
+    1.42,
+    0.44,
+    0.76
+  ],
+  "center_of_mass_m": [
+    0.06958,
+    -0.00792,
+    0.48618
+  ],
+  "stability_margin_m": 0.1768,
+  "wall_mounted": false,
+  "grounded_ok": true,
+  "centered_ok": true,
+  "stable_ok": true,
+  "within_budget": true,
+  "hard_gate_pass": true,
+  "hard_gate_errors": [],
+  "parts": [
+    {
+      "name": "Case_Top",
+      "triangles": 132,
+      "vertices": 68,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_midcentury-sideboard"
+      ],
+      "bbox_min_m": [
+        -0.7082,
+        -0.22,
+        0.738
+      ],
+      "bbox_max_m": [
+        0.7082,
+        0.22,
+        0.76
+      ]
+    },
+    {
+      "name": "Case_Bottom",
+      "triangles": 132,
+      "vertices": 68,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_midcentury-sideboard"
+      ],
+      "bbox_min_m": [
+        -0.7082,
+        -0.22,
+        0.255
+      ],
+      "bbox_max_m": [
+        0.7082,
+        0.22,
+        0.277
+      ]
+    },
+    {
+      "name": "Case_Left",
+      "triangles": 88,
+      "vertices": 46,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_midcentury-sideboard"
+      ],
+      "bbox_min_m": [
+        -0.71,
+        -0.22,
+        0.2568
+      ],
+      "bbox_max_m": [
+        -0.688,
+        0.22,
+        0.7582
+      ]
+    },
+    {
+      "name": "Case_Right",
+      "triangles": 132,
+      "vertices": 68,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_midcentury-sideboard"
+      ],
+      "bbox_min_m": [
+        0.688,
+        -0.22,
+        0.2568
+      ],
+      "bbox_max_m": [
+        0.71,
+        0.22,
+        0.7582
+      ]
+    },
+    {
+      "name": "Divider",
+      "triangles": 120,
+      "vertices": 62,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_midcentury-sideboard"
+      ],
+      "bbox_min_m": [
+        0.242,
+        -0.198,
+        0.271
+      ],
+      "bbox_max_m": [
+        0.26,
+        0.206,
+        0.744
+      ]
+    },
+    {
+      "name": "Back_Panel",
+      "triangles": 44,
+      "vertices": 24,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_midcentury-sideboard"
+      ],
+      "bbox_min_m": [
+        -0.6997,
+        0.206,
+        0.2653
+      ],
+      "bbox_max_m": [
+        0.6997,
+        0.214,
+        0.7497
+      ]
+    },
+    {
+      "name": "Shelf",
+      "triangles": 44,
+      "vertices": 24,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_midcentury-sideboard"
+      ],
+      "bbox_min_m": [
+        -0.688,
+        -0.135,
+        0.5
+      ],
+      "bbox_max_m": [
+        0.242,
+        0.2,
+        0.516
+      ]
+    },
+    {
+      "name": "Shelf_Cleat_L",
+      "triangles": 12,
+      "vertices": 8,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_midcentury-sideboard"
+      ],
+      "bbox_min_m": [
+        -0.693,
+        -0.12,
+        0.486
+      ],
+      "bbox_max_m": [
+        -0.673,
+        0.19,
+        0.5
+      ]
+    },
+    {
+      "name": "Shelf_Cleat_R",
+      "triangles": 12,
+      "vertices": 8,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_midcentury-sideboard"
+      ],
+      "bbox_min_m": [
+        0.227,
+        -0.12,
+        0.486
+      ],
+      "bbox_max_m": [
+        0.247,
+        0.19,
+        0.5
+      ]
+    },
+    {
+      "name": "Track_Liner_0",
+      "triangles": 28,
+      "vertices": 16,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_midcentury-sideboard"
+      ],
+      "bbox_min_m": [
+        -0.687,
+        -0.186,
+        0.2705
+      ],
+      "bbox_max_m": [
+        0.241,
+        -0.176,
+        0.2773
+      ]
+    },
+    {
+      "name": "Track_Liner_1",
+      "triangles": 28,
+      "vertices": 16,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_midcentury-sideboard"
+      ],
+      "bbox_min_m": [
+        -0.687,
+        -0.163,
+        0.2705
+      ],
+      "bbox_max_m": [
+        0.241,
+        -0.153,
+        0.2773
+      ]
+    },
+    {
+      "name": "Back_Screw_0",
+      "triangles": 32,
+      "vertices": 18,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_midcentury-sideboard"
+      ],
+      "bbox_min_m": [
+        -0.6038,
+        0.19,
+        0.2677
+      ],
+      "bbox_max_m": [
+        -0.5962,
+        0.2154,
+        0.2743
+      ]
+    },
+    {
+      "name": "Back_Screw_1",
+      "triangles": 32,
+      "vertices": 18,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_midcentury-sideboard"
+      ],
+      "bbox_min_m": [
+        -0.1838,
+        0.19,
+        0.2677
+      ],
+      "bbox_max_m": [
+        -0.1762,
+        0.2154,
+        0.2743
+      ]
+    },
+    {
+      "name": "Back_Screw_2",
+      "triangles": 32,
+      "vertices": 18,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_midcentury-sideboard"
+      ],
+      "bbox_min_m": [
+        0.1662,
+        0.19,
+        0.2677
+      ],
+      "bbox_max_m": [
+        0.1738,
+        0.2154,
+        0.2743
+      ]
+    },
+    {
+      "name": "Back_Screw_3",
+      "triangles": 32,
+      "vertices": 18,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_midcentury-sideboard"
+      ],
+      "bbox_min_m": [
+        0.5962,
+        0.19,
+        0.2677
+      ],
+      "bbox_max_m": [
+        0.6038,
+        0.2154,
+        0.2743
+      ]
+    },
+    {
+      "name": "Back_Screw_4",
+      "triangles": 32,
+      "vertices": 18,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_midcentury-sideboard"
+      ],
+      "bbox_min_m": [
+        -0.6038,
+        0.19,
+        0.7407
+      ],
+      "bbox_max_m": [
+        -0.5962,
+        0.2154,
+        0.7473
+      ]
+    },
+    {
+      "name": "Back_Screw_5",
+      "triangles": 32,
+      "vertices": 18,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_midcentury-sideboard"
+      ],
+      "bbox_min_m": [
+        -0.1838,
+        0.19,
+        0.7407
+      ],
+      "bbox_max_m": [
+        -0.1762,
+        0.2154,
+        0.7473
+      ]
+    },
+    {
+      "name": "Back_Screw_6",
+      "triangles": 32,
+      "vertices": 18,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_midcentury-sideboard"
+      ],
+      "bbox_min_m": [
+        0.1662,
+        0.19,
+        0.7407
+      ],
+      "bbox_max_m": [
+        0.1738,
+        0.2154,
+        0.7473
+      ]
+    },
+    {
+      "name": "Back_Screw_7",
+      "triangles": 32,
+      "vertices": 18,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_midcentury-sideboard"
+      ],
+      "bbox_min_m": [
+        0.5962,
+        0.19,
+        0.7407
+      ],
+      "bbox_max_m": [
+        0.6038,
+        0.2154,
+        0.7473
+      ]
+    },
+    {
+      "name": "Back_Screw_8",
+      "triangles": 32,
+      "vertices": 18,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_midcentury-sideboard"
+      ],
+      "bbox_min_m": [
+        -0.6978,
+        0.19,
+        0.5042
+      ],
+      "bbox_max_m": [
+        -0.6902,
+        0.2154,
+        0.5108
+      ]
+    },
+    {
+      "name": "Back_Screw_9",
+      "triangles": 32,
+      "vertices": 18,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_midcentury-sideboard"
+      ],
+      "bbox_min_m": [
+        0.2472,
+        0.19,
+        0.5042
+      ],
+      "bbox_max_m": [
+        0.2548,
+        0.2154,
+        0.5108
+      ]
+    },
+    {
+      "name": "Back_Screw_10",
+      "triangles": 32,
+      "vertices": 18,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_midcentury-sideboard"
+      ],
+      "bbox_min_m": [
+        0.6902,
+        0.19,
+        0.5042
+      ],
+      "bbox_max_m": [
+        0.6978,
+        0.2154,
+        0.5108
+      ]
+    },
+    {
+      "name": "Drawer_0_Front",
+      "triangles": 132,
+      "vertices": 64,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_midcentury-sideboard"
+      ],
+      "bbox_min_m": [
+        0.263,
+        -0.19,
+        0.28
+      ],
+      "bbox_max_m": [
+        0.685,
+        -0.17,
+        0.446
+      ]
+    },
+    {
+      "name": "Drawer_0_Box",
+      "triangles": 102,
+      "vertices": 49,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_midcentury-sideboard"
+      ],
+      "bbox_min_m": [
+        0.266,
+        -0.1755,
+        0.292
+      ],
+      "bbox_max_m": [
+        0.682,
+        0.19,
+        0.422
+      ]
+    },
+    {
+      "name": "Drawer_0_Runner_L",
+      "triangles": 12,
+      "vertices": 8,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_midcentury-sideboard"
+      ],
+      "bbox_min_m": [
+        0.255,
+        -0.168,
+        0.282
+      ],
+      "bbox_max_m": [
+        0.276,
+        0.195,
+        0.292
+      ]
+    },
+    {
+      "name": "Drawer_0_Runner_R",
+      "triangles": 12,
+      "vertices": 8,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_midcentury-sideboard"
+      ],
+      "bbox_min_m": [
+        0.672,
+        -0.168,
+        0.282
+      ],
+      "bbox_max_m": [
+        0.693,
+        0.195,
+        0.292
+      ]
+    },
+    {
+      "name": "Drawer_0_Bar",
+      "triangles": 188,
+      "vertices": 96,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_midcentury-sideboard"
+      ],
+      "bbox_min_m": [
+        0.399,
+        -0.2175,
+        0.358
+      ],
+      "bbox_max_m": [
+        0.549,
+        -0.2075,
+        0.368
+      ]
+    },
+    {
+      "name": "Drawer_0_Post_L",
+      "triangles": 188,
+      "vertices": 96,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_midcentury-sideboard"
+      ],
+      "bbox_min_m": [
+        0.4108,
+        -0.2125,
+        0.3548
+      ],
+      "bbox_max_m": [
+        0.4272,
+        -0.1629,
+        0.3712
+      ]
+    },
+    {
+      "name": "Drawer_0_Post_R",
+      "triangles": 188,
+      "vertices": 96,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_midcentury-sideboard"
+      ],
+      "bbox_min_m": [
+        0.5208,
+        -0.2125,
+        0.3548
+      ],
+      "bbox_max_m": [
+        0.5372,
+        -0.1629,
+        0.3712
+      ]
+    },
+    {
+      "name": "Drawer_1_Front",
+      "triangles": 134,
+      "vertices": 65,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_midcentury-sideboard"
+      ],
+      "bbox_min_m": [
+        0.263,
+        -0.19,
+        0.449
+      ],
+      "bbox_max_m": [
+        0.685,
+        -0.17,
+        0.598
+      ]
+    },
+    {
+      "name": "Drawer_1_Box",
+      "triangles": 104,
+      "vertices": 50,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_midcentury-sideboard"
+      ],
+      "bbox_min_m": [
+        0.266,
+        -0.1755,
+        0.461
+      ],
+      "bbox_max_m": [
+        0.682,
+        0.19,
+        0.574
+      ]
+    },
+    {
+      "name": "Drawer_1_Runner_L",
+      "triangles": 12,
+      "vertices": 8,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_midcentury-sideboard"
+      ],
+      "bbox_min_m": [
+        0.255,
+        -0.168,
+        0.451
+      ],
+      "bbox_max_m": [
+        0.276,
+        0.195,
+        0.461
+      ]
+    },
+    {
+      "name": "Drawer_1_Runner_R",
+      "triangles": 12,
+      "vertices": 8,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_midcentury-sideboard"
+      ],
+      "bbox_min_m": [
+        0.672,
+        -0.168,
+        0.451
+      ],
+      "bbox_max_m": [
+        0.693,
+        0.195,
+        0.461
+      ]
+    },
+    {
+      "name": "Drawer_1_Bar",
+      "triangles": 188,
+      "vertices": 96,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_midcentury-sideboard"
+      ],
+      "bbox_min_m": [
+        0.399,
+        -0.2175,
+        0.5185
+      ],
+      "bbox_max_m": [
+        0.549,
+        -0.2075,
+        0.5285
+      ]
+    },
+    {
+      "name": "Drawer_1_Post_L",
+      "triangles": 188,
+      "vertices": 96,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_midcentury-sideboard"
+      ],
+      "bbox_min_m": [
+        0.4108,
+        -0.2125,
+        0.5153
+      ],
+      "bbox_max_m": [
+        0.4272,
+        -0.1629,
+        0.5317
+      ]
+    },
+    {
+      "name": "Drawer_1_Post_R",
+      "triangles": 188,
+      "vertices": 96,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_midcentury-sideboard"
+      ],
+      "bbox_min_m": [
+        0.5208,
+        -0.2125,
+        0.5153
+      ],
+      "bbox_max_m": [
+        0.5372,
+        -0.1629,
+        0.5317
+      ]
+    },
+    {
+      "name": "Drawer_2_Front",
+      "triangles": 134,
+      "vertices": 65,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_midcentury-sideboard"
+      ],
+      "bbox_min_m": [
+        0.263,
+        -0.19,
+        0.601
+      ],
+      "bbox_max_m": [
+        0.685,
+        -0.17,
+        0.735
+      ]
+    },
+    {
+      "name": "Drawer_2_Box",
+      "triangles": 104,
+      "vertices": 50,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_midcentury-sideboard"
+      ],
+      "bbox_min_m": [
+        0.266,
+        -0.1755,
+        0.613
+      ],
+      "bbox_max_m": [
+        0.682,
+        0.19,
+        0.711
+      ]
+    },
+    {
+      "name": "Drawer_2_Runner_L",
+      "triangles": 12,
+      "vertices": 8,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_midcentury-sideboard"
+      ],
+      "bbox_min_m": [
+        0.255,
+        -0.168,
+        0.603
+      ],
+      "bbox_max_m": [
+        0.276,
+        0.195,
+        0.613
+      ]
+    },
+    {
+      "name": "Drawer_2_Runner_R",
+      "triangles": 12,
+      "vertices": 8,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_midcentury-sideboard"
+      ],
+      "bbox_min_m": [
+        0.672,
+        -0.168,
+        0.603
+      ],
+      "bbox_max_m": [
+        0.693,
+        0.195,
+        0.613
+      ]
+    },
+    {
+      "name": "Drawer_2_Bar",
+      "triangles": 188,
+      "vertices": 96,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_midcentury-sideboard"
+      ],
+      "bbox_min_m": [
+        0.399,
+        -0.2175,
+        0.663
+      ],
+      "bbox_max_m": [
+        0.549,
+        -0.2075,
+        0.673
+      ]
+    },
+    {
+      "name": "Drawer_2_Post_L",
+      "triangles": 188,
+      "vertices": 96,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_midcentury-sideboard"
+      ],
+      "bbox_min_m": [
+        0.4108,
+        -0.2125,
+        0.6598
+      ],
+      "bbox_max_m": [
+        0.4272,
+        -0.1629,
+        0.6762
+      ]
+    },
+    {
+      "name": "Drawer_2_Post_R",
+      "triangles": 188,
+      "vertices": 96,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_midcentury-sideboard"
+      ],
+      "bbox_min_m": [
+        0.5208,
+        -0.2125,
+        0.6598
+      ],
+      "bbox_max_m": [
+        0.5372,
+        -0.1629,
+        0.6762
+      ]
+    },
+    {
+      "name": "Leg_FL_Brass_Foot",
+      "triangles": 292,
+      "vertices": 148,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_midcentury-sideboard"
+      ],
+      "bbox_min_m": [
+        -0.5827,
+        -0.1847,
+        0.0034
+      ],
+      "bbox_max_m": [
+        -0.498,
+        -0.118,
+        0.255
+      ]
+    },
+    {
+      "name": "Glide_FL",
+      "triangles": 44,
+      "vertices": 24,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_midcentury-sideboard"
+      ],
+      "bbox_min_m": [
+        -0.582,
+        -0.1836,
+        0.0
+      ],
+      "bbox_max_m": [
+        -0.5655,
+        -0.1674,
+        0.0034
+      ]
+    },
+    {
+      "name": "Leg_FR_Brass_Foot",
+      "triangles": 292,
+      "vertices": 148,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_midcentury-sideboard"
+      ],
+      "bbox_min_m": [
+        0.498,
+        -0.1847,
+        0.0034
+      ],
+      "bbox_max_m": [
+        0.5827,
+        -0.118,
+        0.255
+      ]
+    },
+    {
+      "name": "Glide_FR",
+      "triangles": 44,
+      "vertices": 24,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_midcentury-sideboard"
+      ],
+      "bbox_min_m": [
+        0.5655,
+        -0.1836,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.582,
+        -0.1674,
+        0.0034
+      ]
+    },
+    {
+      "name": "Leg_BL_Brass_Foot",
+      "triangles": 292,
+      "vertices": 148,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_midcentury-sideboard"
+      ],
+      "bbox_min_m": [
+        -0.5827,
+        0.118,
+        0.0034
+      ],
+      "bbox_max_m": [
+        -0.498,
+        0.1847,
+        0.255
+      ]
+    },
+    {
+      "name": "Glide_BL",
+      "triangles": 44,
+      "vertices": 24,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_midcentury-sideboard"
+      ],
+      "bbox_min_m": [
+        -0.582,
+        0.1674,
+        0.0
+      ],
+      "bbox_max_m": [
+        -0.5655,
+        0.1836,
+        0.0034
+      ]
+    },
+    {
+      "name": "Leg_BR_Brass_Foot",
+      "triangles": 292,
+      "vertices": 148,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_midcentury-sideboard"
+      ],
+      "bbox_min_m": [
+        0.498,
+        0.118,
+        0.0034
+      ],
+      "bbox_max_m": [
+        0.5827,
+        0.1847,
+        0.255
+      ]
+    },
+    {
+      "name": "Glide_BR",
+      "triangles": 44,
+      "vertices": 24,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_midcentury-sideboard"
+      ],
+      "bbox_min_m": [
+        0.5655,
+        0.1674,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.582,
+        0.1836,
+        0.0034
+      ]
+    },
+    {
+      "name": "Apron_Front",
+      "triangles": 92,
+      "vertices": 48,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_midcentury-sideboard"
+      ],
+      "bbox_min_m": [
+        -0.511,
+        -0.15,
+        0.207
+      ],
+      "bbox_max_m": [
+        0.511,
+        -0.13,
+        0.255
+      ]
+    },
+    {
+      "name": "Apron_Back",
+      "triangles": 92,
+      "vertices": 48,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_midcentury-sideboard"
+      ],
+      "bbox_min_m": [
+        -0.511,
+        0.13,
+        0.207
+      ],
+      "bbox_max_m": [
+        0.511,
+        0.15,
+        0.255
+      ]
+    },
+    {
+      "name": "Apron_Left",
+      "triangles": 56,
+      "vertices": 30,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_midcentury-sideboard"
+      ],
+      "bbox_min_m": [
+        -0.53,
+        -0.131,
+        0.212
+      ],
+      "bbox_max_m": [
+        -0.51,
+        0.131,
+        0.255
+      ]
+    },
+    {
+      "name": "Cross_Rail_Left",
+      "triangles": 56,
+      "vertices": 30,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_midcentury-sideboard"
+      ],
+      "bbox_min_m": [
+        -0.19,
+        -0.139,
+        0.215
+      ],
+      "bbox_max_m": [
+        -0.17,
+        0.139,
+        0.255
+      ]
+    },
+    {
+      "name": "Case_Screw_Left_Front",
+      "triangles": 44,
+      "vertices": 24,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_midcentury-sideboard"
+      ],
+      "bbox_min_m": [
+        -0.1843,
+        -0.0787,
+        0.2147
+      ],
+      "bbox_max_m": [
+        -0.1757,
+        -0.0713,
+        0.267
+      ]
+    },
+    {
+      "name": "Case_Screw_Left_Back",
+      "triangles": 44,
+      "vertices": 24,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_midcentury-sideboard"
+      ],
+      "bbox_min_m": [
+        -0.1843,
+        0.0713,
+        0.2147
+      ],
+      "bbox_max_m": [
+        -0.1757,
+        0.0787,
+        0.267
+      ]
+    },
+    {
+      "name": "Apron_Right",
+      "triangles": 56,
+      "vertices": 30,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_midcentury-sideboard"
+      ],
+      "bbox_min_m": [
+        0.51,
+        -0.131,
+        0.212
+      ],
+      "bbox_max_m": [
+        0.53,
+        0.131,
+        0.255
+      ]
+    },
+    {
+      "name": "Cross_Rail_Right",
+      "triangles": 56,
+      "vertices": 30,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_midcentury-sideboard"
+      ],
+      "bbox_min_m": [
+        0.17,
+        -0.139,
+        0.215
+      ],
+      "bbox_max_m": [
+        0.19,
+        0.139,
+        0.255
+      ]
+    },
+    {
+      "name": "Case_Screw_Right_Front",
+      "triangles": 44,
+      "vertices": 24,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_midcentury-sideboard"
+      ],
+      "bbox_min_m": [
+        0.1757,
+        -0.0787,
+        0.2147
+      ],
+      "bbox_max_m": [
+        0.1843,
+        -0.0713,
+        0.267
+      ]
+    },
+    {
+      "name": "Case_Screw_Right_Back",
+      "triangles": 44,
+      "vertices": 24,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_midcentury-sideboard"
+      ],
+      "bbox_min_m": [
+        0.1757,
+        0.0713,
+        0.2147
+      ],
+      "bbox_max_m": [
+        0.1843,
+        0.0787,
+        0.267
+      ]
+    },
+    {
+      "name": "Door_Front_Tambour_L",
+      "triangles": 176,
+      "vertices": 110,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_midcentury-sideboard"
+      ],
+      "bbox_min_m": [
+        -0.6445,
+        -0.187,
+        0.3135
+      ],
+      "bbox_max_m": [
+        -0.446,
+        -0.1829,
+        0.701
+      ]
+    },
+    {
+      "name": "Door_Front_Tambour_R",
+      "triangles": 176,
+      "vertices": 110,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_midcentury-sideboard"
+      ],
+      "bbox_min_m": [
+        -0.443,
+        -0.187,
+        0.3135
+      ],
+      "bbox_max_m": [
+        -0.2445,
+        -0.1829,
+        0.701
+      ]
+    },
+    {
+      "name": "Door_Front_Tambour_Backing",
+      "triangles": 12,
+      "vertices": 8,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_midcentury-sideboard"
+      ],
+      "bbox_min_m": [
+        -0.652,
+        -0.1829,
+        0.3135
+      ],
+      "bbox_max_m": [
+        -0.237,
+        -0.178,
+        0.701
+      ]
+    },
+    {
+      "name": "Door_Front_Stile_L",
+      "triangles": 156,
+      "vertices": 80,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_midcentury-sideboard"
+      ],
+      "bbox_min_m": [
+        -0.686,
+        -0.19,
+        0.2795
+      ],
+      "bbox_max_m": [
+        -0.646,
+        -0.172,
+        0.735
+      ]
+    },
+    {
+      "name": "Door_Front_Stile_R",
+      "triangles": 84,
+      "vertices": 44,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_midcentury-sideboard"
+      ],
+      "bbox_min_m": [
+        -0.243,
+        -0.19,
+        0.2795
+      ],
+      "bbox_max_m": [
+        -0.203,
+        -0.172,
+        0.735
+      ]
+    },
+    {
+      "name": "Door_Front_Rail_Bottom",
+      "triangles": 88,
+      "vertices": 46,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_midcentury-sideboard"
+      ],
+      "bbox_min_m": [
+        -0.66,
+        -0.19,
+        0.2715
+      ],
+      "bbox_max_m": [
+        -0.229,
+        -0.172,
+        0.3195
+      ]
+    },
+    {
+      "name": "Door_Front_Rail_Top",
+      "triangles": 88,
+      "vertices": 46,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_midcentury-sideboard"
+      ],
+      "bbox_min_m": [
+        -0.66,
+        -0.19,
+        0.695
+      ],
+      "bbox_max_m": [
+        -0.229,
+        -0.172,
+        0.743
+      ]
+    },
+    {
+      "name": "Door_Front_Finger_Pull",
+      "triangles": 360,
+      "vertices": 182,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_midcentury-sideboard"
+      ],
+      "bbox_min_m": [
+        -0.677,
+        -0.1912,
+        0.4588
+      ],
+      "bbox_max_m": [
+        -0.655,
+        -0.18,
+        0.5558
+      ]
+    },
+    {
+      "name": "Door_Rear_Tambour_L",
+      "triangles": 176,
+      "vertices": 110,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_midcentury-sideboard"
+      ],
+      "bbox_min_m": [
+        -0.2015,
+        -0.164,
+        0.3135
+      ],
+      "bbox_max_m": [
+        -0.003,
+        -0.1599,
+        0.701
+      ]
+    },
+    {
+      "name": "Door_Rear_Tambour_R",
+      "triangles": 176,
+      "vertices": 110,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_midcentury-sideboard"
+      ],
+      "bbox_min_m": [
+        0.0,
+        -0.164,
+        0.3135
+      ],
+      "bbox_max_m": [
+        0.1985,
+        -0.1599,
+        0.701
+      ]
+    },
+    {
+      "name": "Door_Rear_Tambour_Backing",
+      "triangles": 12,
+      "vertices": 8,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_midcentury-sideboard"
+      ],
+      "bbox_min_m": [
+        -0.209,
+        -0.1599,
+        0.3135
+      ],
+      "bbox_max_m": [
+        0.206,
+        -0.155,
+        0.701
+      ]
+    },
+    {
+      "name": "Door_Rear_Stile_L",
+      "triangles": 84,
+      "vertices": 44,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_midcentury-sideboard"
+      ],
+      "bbox_min_m": [
+        -0.243,
+        -0.167,
+        0.2795
+      ],
+      "bbox_max_m": [
+        -0.203,
+        -0.149,
+        0.735
+      ]
+    },
+    {
+      "name": "Door_Rear_Stile_R",
+      "triangles": 156,
+      "vertices": 80,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_midcentury-sideboard"
+      ],
+      "bbox_min_m": [
+        0.2,
+        -0.167,
+        0.2795
+      ],
+      "bbox_max_m": [
+        0.24,
+        -0.149,
+        0.735
+      ]
+    },
+    {
+      "name": "Door_Rear_Rail_Bottom",
+      "triangles": 88,
+      "vertices": 46,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_midcentury-sideboard"
+      ],
+      "bbox_min_m": [
+        -0.217,
+        -0.167,
+        0.2715
+      ],
+      "bbox_max_m": [
+        0.214,
+        -0.149,
+        0.3195
+      ]
+    },
+    {
+      "name": "Door_Rear_Rail_Top",
+      "triangles": 88,
+      "vertices": 46,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_midcentury-sideboard"
+      ],
+      "bbox_min_m": [
+        -0.217,
+        -0.167,
+        0.695
+      ],
+      "bbox_max_m": [
+        0.214,
+        -0.149,
+        0.743
+      ]
+    },
+    {
+      "name": "Door_Rear_Finger_Pull",
+      "triangles": 360,
+      "vertices": 182,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_midcentury-sideboard"
+      ],
+      "bbox_min_m": [
+        0.209,
+        -0.1682,
+        0.4588
+      ],
+      "bbox_max_m": [
+        0.231,
+        -0.157,
+        0.5558
+      ]
+    }
+  ],
+  "built_at_utc": "2026-12-26T02:17:42.331402+00:00",
+  "blender_version": "4.5.13 LTS",
+  "texture_resolution": 2048,
+  "has_lod1": true,
+  "lod1_triangles": 6544,
+  "collider_triangles": 60,
+  "collider_mode": "boxes",
+  "has_glass": false,
+  "has_emission": false,
+  "files": {
+    "fbx": {
+      "name": "midcentury-sideboard.fbx",
+      "bytes": 727132,
+      "sha256": "6beca3004d625b655fa0bf1ff455f0d4eccd5b9847672da5839674d2a067501c"
+    },
+    "glb": {
+      "name": "midcentury-sideboard.glb",
+      "bytes": 3738076,
+      "sha256": "6af63bc7009393945bc1f6c05f018824452d89fda9a668bad1f8b60a598f6f88"
+    },
+    "collider": {
+      "name": "midcentury-sideboard_collider.fbx",
+      "bytes": 19084,
+      "sha256": "70868058cb898c62ddde9cbf18dcc5d2b5257e52ee035fa197d0b75b2c1a6bac"
+    },
+    "lod1": {
+      "name": "midcentury-sideboard_lod1.fbx",
+      "bytes": 622252,
+      "sha256": "336dffe88a8b6627efdd4c872e31640c9234b118f782cd1822425b5e83c5200c"
+    }
+  },
+  "textures": {
+    "albedo": {
+      "name": "albedo.png",
+      "bytes": 1257888
+    },
+    "roughness": {
+      "name": "roughness.png",
+      "bytes": 571688
+    },
+    "metallic": {
+      "name": "metallic.png",
+      "bytes": 13816
+    },
+    "normal": {
+      "name": "normal.png",
+      "bytes": 383613
+    },
+    "ao": {
+      "name": "ao.png",
+      "bytes": 268931
+    },
+    "metallic_smoothness": {
+      "name": "metallic_smoothness.png",
+      "bytes": 848295
+    }
+  },
+  "reimport": {
+    "fbx": {
+      "ok": true,
+      "file": "midcentury-sideboard.fbx",
+      "file_bytes": 727132,
+      "mesh_objects": 1,
+      "vertices": 4113,
+      "triangles": 7806,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_midcentury-sideboard"
+      ],
+      "bbox_min_m": [
+        -0.71,
+        -0.22,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.71,
+        0.22,
+        0.76
+      ],
+      "dimensions_m": [
+        1.42,
+        0.44,
+        0.76
+      ]
+    },
+    "lod1": {
+      "ok": true,
+      "file": "midcentury-sideboard_lod1.fbx",
+      "file_bytes": 622252,
+      "mesh_objects": 1,
+      "vertices": 3476,
+      "triangles": 6544,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_midcentury-sideboard"
+      ],
+      "bbox_min_m": [
+        -0.71,
+        -0.22,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.71,
+        0.22,
+        0.76
+      ],
+      "dimensions_m": [
+        1.42,
+        0.44,
+        0.76
+      ]
+    },
+    "glb": {
+      "ok": true,
+      "file": "midcentury-sideboard.glb",
+      "file_bytes": 3738076,
+      "mesh_objects": 1,
+      "vertices": 9854,
+      "triangles": 7806,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_midcentury-sideboard"
+      ],
+      "bbox_min_m": [
+        -0.71,
+        -0.22,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.71,
+        0.22,
+        0.76
+      ],
+      "dimensions_m": [
+        1.42,
+        0.44,
+        0.76
+      ]
+    }
+  }
+}

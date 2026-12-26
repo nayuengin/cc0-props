@@ -1,0 +1,215 @@
+{
+  "prop_id": "dumbbell-rubber",
+  "budget_tier": "small",
+  "budget_range_tris": [
+    150,
+    2000
+  ],
+  "triangles": 1920,
+  "polygons": 984,
+  "vertices": 962,
+  "invalid_vertices": 0,
+  "degenerate_faces": 0,
+  "zero_length_edges": 0,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "loose_vertices": 0,
+  "missing_material_faces": 0,
+  "uv_layers_min": 2,
+  "bbox_min_m": [
+    -0.133,
+    -0.061,
+    -0.0
+  ],
+  "bbox_max_m": [
+    0.133,
+    0.061,
+    0.10779
+  ],
+  "dimensions_m": [
+    0.266,
+    0.122,
+    0.10779
+  ],
+  "center_of_mass_m": [
+    -0.0,
+    0.0,
+    0.05389
+  ],
+  "stability_margin_m": 0.03234,
+  "wall_mounted": false,
+  "grounded_ok": true,
+  "centered_ok": true,
+  "stable_ok": true,
+  "within_budget": true,
+  "hard_gate_pass": true,
+  "hard_gate_errors": [],
+  "parts": [
+    {
+      "name": "Hex bar",
+      "triangles": 1920,
+      "vertices": 962,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_dumbbell-rubber"
+      ],
+      "bbox_min_m": [
+        -0.133,
+        -0.061,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.133,
+        0.061,
+        0.1078
+      ]
+    }
+  ],
+  "built_at_utc": "2026-12-26T01:53:02.559785+00:00",
+  "blender_version": "4.5.13 LTS",
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "lod1_triangles": 960,
+  "collider_triangles": 36,
+  "collider_mode": "boxes",
+  "has_glass": false,
+  "has_emission": false,
+  "files": {
+    "fbx": {
+      "name": "dumbbell-rubber.fbx",
+      "bytes": 130172,
+      "sha256": "c71a8f7b006b90c720b2e5b9b7a7fbe577591288618975dcdf90778bbec01f5e"
+    },
+    "glb": {
+      "name": "dumbbell-rubber.glb",
+      "bytes": 2232816,
+      "sha256": "52e52df4b434b0be28b435b096ba7ec3c1f306f8c2fd927e2222818dafb478d1"
+    },
+    "collider": {
+      "name": "dumbbell-rubber_collider.fbx",
+      "bytes": 15308,
+      "sha256": "66a58fd854f8e2c2197aa0a3eb59afd2072690592eeee43767c8fa3ce5f9b873"
+    },
+    "lod1": {
+      "name": "dumbbell-rubber_lod1.fbx",
+      "bytes": 79996,
+      "sha256": "bb3283a9582131f6bf58ac1289ea7f23c39177178b74dee8618b74f870dbe333"
+    }
+  },
+  "textures": {
+    "albedo": {
+      "name": "albedo.png",
+      "bytes": 562129
+    },
+    "roughness": {
+      "name": "roughness.png",
+      "bytes": 102020
+    },
+    "metallic": {
+      "name": "metallic.png",
+      "bytes": 1398
+    },
+    "normal": {
+      "name": "normal.png",
+      "bytes": 999426
+    },
+    "ao": {
+      "name": "ao.png",
+      "bytes": 254452
+    },
+    "metallic_smoothness": {
+      "name": "metallic_smoothness.png",
+      "bytes": 140536
+    }
+  },
+  "reimport": {
+    "fbx": {
+      "ok": true,
+      "file": "dumbbell-rubber.fbx",
+      "file_bytes": 130172,
+      "mesh_objects": 1,
+      "vertices": 962,
+      "triangles": 1920,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_dumbbell-rubber"
+      ],
+      "bbox_min_m": [
+        -0.133,
+        -0.061,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.133,
+        0.061,
+        0.10779
+      ],
+      "dimensions_m": [
+        0.266,
+        0.122,
+        0.10779
+      ]
+    },
+    "lod1": {
+      "ok": true,
+      "file": "dumbbell-rubber_lod1.fbx",
+      "file_bytes": 79996,
+      "mesh_objects": 1,
+      "vertices": 482,
+      "triangles": 960,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_dumbbell-rubber"
+      ],
+      "bbox_min_m": [
+        -0.133,
+        -0.061,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.133,
+        0.061,
+        0.10779
+      ],
+      "dimensions_m": [
+        0.266,
+        0.122,
+        0.10779
+      ]
+    },
+    "glb": {
+      "ok": true,
+      "file": "dumbbell-rubber.glb",
+      "file_bytes": 2232816,
+      "mesh_objects": 1,
+      "vertices": 1200,
+      "triangles": 1920,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_dumbbell-rubber"
+      ],
+      "bbox_min_m": [
+        -0.133,
+        -0.061,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.133,
+        0.061,
+        0.10779
+      ],
+      "dimensions_m": [
+        0.266,
+        0.122,
+        0.10779
+      ]
+    }
+  }
+}

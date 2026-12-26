@@ -1,0 +1,215 @@
+{
+  "prop_id": "gold-byobu-screen",
+  "budget_tier": "small",
+  "budget_range_tris": [
+    150,
+    2000
+  ],
+  "triangles": 1960,
+  "polygons": 1202,
+  "vertices": 972,
+  "invalid_vertices": 0,
+  "degenerate_faces": 0,
+  "zero_length_edges": 0,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "loose_vertices": 0,
+  "missing_material_faces": 0,
+  "uv_layers_min": 2,
+  "bbox_min_m": [
+    -0.26225,
+    -0.0146,
+    0.0
+  ],
+  "bbox_max_m": [
+    0.26225,
+    0.0146,
+    0.21
+  ],
+  "dimensions_m": [
+    0.5245,
+    0.0292,
+    0.21
+  ],
+  "center_of_mass_m": [
+    0.0,
+    0.00016,
+    0.105
+  ],
+  "stability_margin_m": 0.01349,
+  "wall_mounted": false,
+  "grounded_ok": true,
+  "centered_ok": true,
+  "stable_ok": true,
+  "within_budget": true,
+  "hard_gate_pass": true,
+  "hard_gate_errors": [],
+  "parts": [
+    {
+      "name": "Byobu",
+      "triangles": 1960,
+      "vertices": 972,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_gold-byobu-screen"
+      ],
+      "bbox_min_m": [
+        -0.2622,
+        -0.0146,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.2622,
+        0.0146,
+        0.21
+      ]
+    }
+  ],
+  "built_at_utc": "2026-12-26T02:20:17.593952+00:00",
+  "blender_version": "4.5.13 LTS",
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "lod1_triangles": 1616,
+  "collider_triangles": 36,
+  "collider_mode": "grounded_convex",
+  "has_glass": false,
+  "has_emission": false,
+  "files": {
+    "fbx": {
+      "name": "gold-byobu-screen.fbx",
+      "bytes": 145148,
+      "sha256": "0e5b1dc6a69b9ff29f49121817e8c03412c2b0743061f6b2f804578e2f5d90c3"
+    },
+    "glb": {
+      "name": "gold-byobu-screen.glb",
+      "bytes": 2973472,
+      "sha256": "d80a0e9b89b8ad076b8e20e8ff347355804592558555f59ef593193255e6706b"
+    },
+    "collider": {
+      "name": "gold-byobu-screen_collider.fbx",
+      "bytes": 12156,
+      "sha256": "ea9e4e01f8b222d12abf8582302b5d302aaa6002ea87263d8b30e90c35980342"
+    },
+    "lod1": {
+      "name": "gold-byobu-screen_lod1.fbx",
+      "bytes": 125324,
+      "sha256": "6222b35d4353357497888e6a4c2b7655710dffef92b075f59a29f838fa37f3b0"
+    }
+  },
+  "textures": {
+    "albedo": {
+      "name": "albedo.png",
+      "bytes": 894399
+    },
+    "roughness": {
+      "name": "roughness.png",
+      "bytes": 488245
+    },
+    "metallic": {
+      "name": "metallic.png",
+      "bytes": 42662
+    },
+    "normal": {
+      "name": "normal.png",
+      "bytes": 672960
+    },
+    "ao": {
+      "name": "ao.png",
+      "bytes": 304515
+    },
+    "metallic_smoothness": {
+      "name": "metallic_smoothness.png",
+      "bytes": 777302
+    }
+  },
+  "reimport": {
+    "fbx": {
+      "ok": true,
+      "file": "gold-byobu-screen.fbx",
+      "file_bytes": 145148,
+      "mesh_objects": 1,
+      "vertices": 972,
+      "triangles": 1960,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_gold-byobu-screen"
+      ],
+      "bbox_min_m": [
+        -0.26225,
+        -0.0146,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.26225,
+        0.0146,
+        0.21
+      ],
+      "dimensions_m": [
+        0.5245,
+        0.0292,
+        0.21
+      ]
+    },
+    "lod1": {
+      "ok": true,
+      "file": "gold-byobu-screen_lod1.fbx",
+      "file_bytes": 125324,
+      "mesh_objects": 1,
+      "vertices": 800,
+      "triangles": 1616,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_gold-byobu-screen"
+      ],
+      "bbox_min_m": [
+        -0.26225,
+        -0.01444,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.26225,
+        0.01444,
+        0.21
+      ],
+      "dimensions_m": [
+        0.5245,
+        0.02888,
+        0.21
+      ]
+    },
+    "glb": {
+      "ok": true,
+      "file": "gold-byobu-screen.glb",
+      "file_bytes": 2973472,
+      "mesh_objects": 1,
+      "vertices": 2256,
+      "triangles": 1960,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_gold-byobu-screen"
+      ],
+      "bbox_min_m": [
+        -0.26225,
+        -0.0146,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.26225,
+        0.0146,
+        0.21
+      ],
+      "dimensions_m": [
+        0.5245,
+        0.0292,
+        0.21
+      ]
+    }
+  }
+}

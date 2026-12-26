@@ -1,0 +1,57 @@
+{
+  "id": "gold-byobu-screen",
+  "name_ja": "桃の花の六曲金屏風",
+  "name_en": "Six-panel Gold Byobu Screen",
+  "category": "hinamatsuri",
+  "budget_tier": "small",
+  "tags": [
+    "ひな祭り",
+    "雛祭り",
+    "雛飾り",
+    "金屏風",
+    "屏風",
+    "桃の花",
+    "六曲",
+    "和室",
+    "hinamatsuri",
+    "hina dolls",
+    "byobu",
+    "folding screen",
+    "gold leaf",
+    "peach blossoms"
+  ],
+  "description_ja": "雛飾りに添える高さ21cmの六曲屏風です。黒い縁と真鍮の蝶番で金地を囲み、六面にわたる桃の枝に薄紅の花を咲かせました。",
+  "description_en": "A 21 cm tall folding screen for a Hina doll display. A flowering peach branch crosses six recessed gold panels set in black frames with brass hinges.",
+  "license": "CC0-1.0",
+  "triangles": 1960,
+  "lod1_triangles": 1616,
+  "collider_triangles": 36,
+  "dimensions_m": [
+    0.5245,
+    0.0292,
+    0.21
+  ],
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "has_glass": false,
+  "has_emission": false,
+  "formats": [
+    "fbx",
+    "glb",
+    "collider",
+    "lod1",
+    "unitypackage"
+  ],
+  "pbr_maps": [
+    "albedo",
+    "ao",
+    "metallic",
+    "metallic_smoothness",
+    "normal",
+    "roughness"
+  ],
+  "script_path": "scripts/props/hinamatsuri/gold-byobu-screen.py",
+  "hard_gate_pass": true,
+  "unity_verified": true,
+  "unity_version": "2022.3.22f1"
+}

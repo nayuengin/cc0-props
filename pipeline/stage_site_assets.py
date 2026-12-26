@@ -5,7 +5,7 @@ Supports two modes:
 - Local preview mode (default): stages everything including downloads/*.zip into site/public/
   so local `vite preview` has 100% self-contained downloads.
 - Release-backed Pages mode (`--release-tag v1.0.0` or `--use-release-config`):
-  stages previews, GLBs, FBXs, UnityPackages, and QA artifacts into site/public/ (keeping
+  stages previews, GLBs and optionally FBXs and UnityPackages into site/public/ (keeping
   GitHub Pages `site/dist/` safely under the 1 GB limit even at 100+ props), while writing
   exact ZIP sizes and GitHub Release download URLs into catalog.json. Optionally emits the
   release ZIPs into `--release-zips-dir` for GitHub Actions Release publishing.
@@ -101,9 +101,12 @@ def main() -> int:
     release_tag = args.release_tag.strip()
     offload_direct = args.offload_direct_binaries
     offload_glb = args.offload_glb
+    pages_local_ids = set()
     repo_slug = DEFAULT_REPO_SLUG
     if args.use_release_config and RELEASE_CONFIG.is_file():
         cfg = json.loads(RELEASE_CONFIG.read_text(encoding="utf-8"))
+        # Keep direct Pages URLs that were already distributed in earlier releases.
+        pages_local_ids.update(cfg.get("pages_local_ids", []))
         if not release_tag:
             release_tag = str(cfg.get("release_tag", "")).strip()
         if not offload_direct:
@@ -113,17 +116,22 @@ def main() -> int:
         repo_slug = str(cfg.get("repo_slug", DEFAULT_REPO_SLUG)).strip() or DEFAULT_REPO_SLUG
 
     release_base = f"https://github.com/{repo_slug}/releases/download/{release_tag}" if release_tag else ""
-    raw_base = f"https://raw.githubusercontent.com/{repo_slug}/main"
+    ref = f"refs/tags/{release_tag}" if release_tag else "main"
+    raw_base = f"https://raw.githubusercontent.com/{repo_slug}/{ref}"
 
     catalog = json.loads(CATALOG_JSON.read_text(encoding="utf-8"))
     props = catalog.get("props", [])
+    missing = pages_local_ids - {p["id"] for p in props}
+    if missing:
+        raise ValueError(f"Previously published downloads missing from catalog: {sorted(missing)}")
 
     if not args.zips_only:
         for sub in ("assets", "downloads", "reviews"):
             d = PUBLIC_DIR / sub
             if d.exists():
                 shutil.rmtree(d)
-            d.mkdir(parents=True, exist_ok=True)
+            if sub != "reviews":
+                d.mkdir(parents=True, exist_ok=True)
 
     release_zips_dir = Path(args.release_zips_dir) if args.release_zips_dir else None
     if release_zips_dir:
@@ -152,7 +160,7 @@ def main() -> int:
             # Stage GLB locally or point to CORS-enabled raw.githubusercontent.com for 100+ prop scale
             glb_src = src_dir / f"{pid}.glb"
             if glb_src.is_file():
-                if offload_glb and "glb" in prop.get("files", {}):
+                if offload_glb and pid not in pages_local_ids and "glb" in prop.get("files", {}):
                     prop["files"]["glb"]["url"] = f"{raw_base}/assets/props/{pid}/{glb_src.name}"
                 else:
                     shutil.copy2(glb_src, dst_prop / glb_src.name)
@@ -163,21 +171,12 @@ def main() -> int:
             for key, direct_name in (("fbx", f"{pid}.fbx"), ("unitypackage", f"{pid}.unitypackage")):
                 fp = src_dir / direct_name
                 if fp.is_file():
-                    if offload_direct and key in prop.get("files", {}):
+                    if offload_direct and pid not in pages_local_ids and key in prop.get("files", {}):
                         prop["files"][key]["url"] = f"{raw_base}/assets/props/{pid}/{direct_name}"
                     else:
                         shutil.copy2(fp, dst_prop / direct_name)
                         if key in prop.get("files", {}):
                             prop["files"][key].pop("url", None)
-
-            # Stage review summary contact sheet + review JSON
-            rev_src = REPO_ROOT / "reviews" / pid
-            rev_dst = PUBLIC_DIR / "reviews" / pid
-            rev_dst.mkdir(parents=True, exist_ok=True)
-            for rf in ("review.json", "review.md", "contact_sheet.webp"):
-                rp = rev_src / rf
-                if rp.is_file():
-                    shutil.copy2(rp, rev_dst / rf)
 
         # Build individual prop all-in-one ZIP
         if release_zips_dir:
@@ -227,12 +226,12 @@ def main() -> int:
     if not args.zips_only:
         data_pub = PUBLIC_DIR / "data"
         data_pub.mkdir(parents=True, exist_ok=True)
-        for src_p, dst_name in (
-            (REPO_ROOT / "ledger" / "cc0-provenance.json", "cc0-provenance.json"),
-            (REPO_ROOT / "docs" / "unity-verification.json", "unity-verification.json"),
-        ):
-            if src_p.is_file():
-                shutil.copy2(src_p, data_pub / dst_name)
+        ledger = json.loads((REPO_ROOT / "ledger" / "cc0-provenance.json").read_text(encoding="utf-8"))
+        for entry in ledger["entries"]:
+            for field in ("trademark_ip_check", "adversarial_review_verdict", "adversarial_review_rounds"):
+                entry.pop(field, None)
+        (data_pub / "cc0-provenance.json").write_text(json.dumps(ledger, indent=2, ensure_ascii=False), encoding="utf-8")
+        shutil.copy2(REPO_ROOT / "docs" / "unity-verification.json", data_pub / "unity-verification.json")
 
         CATALOG_JSON.write_text(json.dumps(catalog, indent=2, ensure_ascii=False), encoding="utf-8")
         shutil.copy2(CATALOG_JSON, data_pub / "catalog.json")

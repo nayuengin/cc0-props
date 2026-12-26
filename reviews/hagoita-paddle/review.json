@@ -1,0 +1,96 @@
+{
+  "prop_id": "hagoita-paddle",
+  "round": 1,
+  "reviewed_at": "2026-12-26T11:19:25+09:00",
+  "blind_identification": "Japanese wooden hagoita paddle with a red handle and a bird perched on a flowering plum branch.",
+  "evidence_inspected": [
+    "01_hero_blind.png",
+    "02_multiview_sheet.png",
+    "03_clay_wire_sheet.png",
+    "04_closeup_joints.png",
+    "05_cross_section.png",
+    "06_export_reimport_compare.png"
+  ],
+  "parts_checked": [
+    {
+      "id": "0a",
+      "name": "One-piece head, neck and beveled outside walls",
+      "status": "PASS"
+    },
+    {
+      "id": "0b",
+      "name": "Integral rounded grip and lacquer boundary",
+      "status": "PASS"
+    },
+    {
+      "id": "0c",
+      "name": "Bird, feet, plum branches and blossoms on the face",
+      "status": "PASS"
+    }
+  ],
+  "joints_checked": [
+    {
+      "id": "J01",
+      "pair": "0b to 0a",
+      "intent": "Integral handle root",
+      "status": "PASS",
+      "note": "Half width at Z 8 grows from 17.50 at Y -56.5 to 20.72 at -38 and 32.07 at -24 on the full mesh. Both shoulders are closed and solid at both levels."
+    },
+    {
+      "id": "J02",
+      "pair": "red finish to natural wood",
+      "intent": "Finish cutoff across two faces and two sides",
+      "status": "PASS",
+      "note": "Sampling at 0.05 mm steps, the last green channel value under 120 falls at Y -56.15 to -56.10 across the grip in both meshes. No staggered seam."
+    },
+    {
+      "id": "J03",
+      "pair": "0c to 0a",
+      "intent": "Flush artwork",
+      "status": "PASS",
+      "note": "The legs land on the branch in direct face views. Color and roughness follow the top UVs without a raised or coincident decal."
+    },
+    {
+      "id": "J04",
+      "pair": "0a and 0b to floor",
+      "intent": "Continuous horizontal bearing",
+      "status": "PASS",
+      "note": "76 and 48 bottom vertices at Z 0. The perimeter rounds up to Z 2.42 without a second lower rim."
+    },
+    {
+      "id": "J05",
+      "pair": "proxy to displayed blank",
+      "intent": "Static support and coarse outline",
+      "status": "PASS",
+      "note": "Proxy contacts Z 0 and Z 16 on opposing flats. Grip clearance reflects the convex approximation quantified above."
+    }
+  ],
+  "findings": [],
+  "summary": "The broad taper, rounded shoulders and shorter red grip identify a hagoita even in small desaturated views. The crest, five open plum flowers and perched bird remain readable from above. All ten repeated samples preserve the silhouette. No loose backing, edge stripe or flat duplicate of the painted face appeared in underside and grazing views.",
+  "structural_review": {
+    "fastening": "One continuous carved blank. The apparent handle joint is a change of surface finish. No separate grip sleeve, adhesive gap or floating artwork.",
+    "load_path": "Blade widens from the solid neck into the head. At Y -144, -56.5, -55, -40, -24, 50 and 140, vertical rays at X 1.2 traverse a single interval Z 0 to 16 on both levels.",
+    "stability": "The broad flat underside supports the grip and head together. Actual Z 0 triangle areas are 22734.42 and 22737.88 square mm. Full volume centroid (0,41.169,8) projects 51.40 mm inside the contact hull.",
+    "material_grain_direction": "Long grain passes through the grip and neck and spreads into the natural wood on the reverse. End and shoulder edges show changes in ring direction. The red coating still shows grain and has a tighter highlight."
+  },
+  "measurements": {
+    "sha256": {
+      "hagoita-paddle.glb": "e13c97694ff9232aa93f0ace1e6982c1c6cbeaed5c9ccdcadf3d92a6a9f9c740",
+      "hagoita-paddle.fbx": "7fd299f74ea4290719d672b2c4505e62208f532d9eac93b28014f9af9fe4da9a",
+      "hagoita-paddle_lod1.fbx": "ad04957acf3e06b65155079f25d1aa1dc05c0016a0ad20959add3b99b948be5b",
+      "hagoita-paddle_collider.fbx": "3cf54811b401ba03bebd66cda3c96101661153b6a11b0a0730fcbf78798bce37"
+    },
+    "method": "Six raw views and supplemental magnified projections, sections and bilinear map samples from the exports. Dimensions in mm, Y-up source metres converted by (X,-Z,Y) x 1000. Component indices are zero-based in FBX connectivity order. Triangle indices use polygon order and fan diagonals unless specified. Static mesh and texture assessment only.",
+    "geometry": "140 x 300 x 16. GLB and FBX 1972 triangles with identical positions. LOD1 860. One closed positive-volume component per level with no repeated faces, coplanar overlaps or strict self-crossings. Minimum face to corner normal dots 0.98178 and 0.94929. GLB tangent norm 0.99994 to 1.00007.",
+    "uv": "Two identical UV sets per file with no collapsed or positive-area overlapping triangles. Coverage 54.7835% and 54.7696%. Full GLB to FBX UV difference at most 2.99e-8.",
+    "maps": "1024 square. Embedded albedo, normal and ORM channels match the supplied maps, including complementary smoothness. 153 samples per triangle gave metallic 0, roughness 57 to 133 and AO 222 to 255. Dark strokes at the two branch exits run onto the top fillet down to Z 15.716. On the unpainted shaft and blade sides at Y above -54 and Z below 13.581, minimum RGB is 234/192/147 or lighter. No art on the reverse.",
+    "collider": "One closed convex 28 vertex, 52 triangle proxy. Eight points at Z 0 span 24325.46 square mm with 48.31 mm centroid margin. Z max 16. The single convex proxy bridges the neck concavity. At Y -56, Z 8 it reaches X 32.06 against the grip edge at 17.50. Largest outward display vertex distance to a hull plane is 5.865 mm. These side offsets limit close fitting at the grip but leave the flat resting pose and top height intact."
+  },
+  "verdict": "PASS",
+  "severity_counts": {
+    "S0": 0,
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+  }
+}

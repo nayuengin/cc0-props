@@ -1,0 +1,57 @@
+{
+  "id": "office-footrest",
+  "name_ja": "カエデの丸い足置き",
+  "name_en": "Maple Office Footstool",
+  "category": "office",
+  "budget_tier": "furniture",
+  "tags": [
+    "オフィス",
+    "足置き",
+    "スツール",
+    "フットレスト",
+    "木製",
+    "椅子",
+    "家具",
+    "office",
+    "footstool",
+    "footrest",
+    "ottoman",
+    "maple",
+    "furniture",
+    "upholstery"
+  ],
+  "description_ja": "カエデの胴に、縁取りのあるチャコールグレーの布張りクッションを載せた高さ27cmの足置きです。側面には革の持ち手を付けました。",
+  "description_en": "A 27 cm footstool with a maple drum, a hand loop of saddle leather and a charcoal fabric cushion with a piped edge.",
+  "license": "CC0-1.0",
+  "triangles": 5232,
+  "lod1_triangles": 3048,
+  "collider_triangles": 62,
+  "dimensions_m": [
+    0.407,
+    0.39,
+    0.27
+  ],
+  "texture_resolution": 2048,
+  "has_lod1": true,
+  "has_glass": false,
+  "has_emission": false,
+  "formats": [
+    "fbx",
+    "glb",
+    "collider",
+    "lod1",
+    "unitypackage"
+  ],
+  "pbr_maps": [
+    "albedo",
+    "ao",
+    "metallic",
+    "metallic_smoothness",
+    "normal",
+    "roughness"
+  ],
+  "script_path": "scripts/props/office/office-footrest.py",
+  "hard_gate_pass": true,
+  "unity_verified": true,
+  "unity_version": "2022.3.22f1"
+}

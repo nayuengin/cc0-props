@@ -1,0 +1,59 @@
+{
+  "id": "wall-clock-office",
+  "name_ja": "カエデの掛け時計",
+  "name_en": "Maple Wall Clock",
+  "category": "office",
+  "budget_tier": "small",
+  "tags": [
+    "オフィス",
+    "会議室",
+    "時計",
+    "掛け時計",
+    "壁掛け",
+    "アナログ時計",
+    "木目",
+    "カエデ",
+    "銅",
+    "office",
+    "meeting room",
+    "wall clock",
+    "analog clock",
+    "maple",
+    "wood grain",
+    "copper"
+  ],
+  "description_ja": "カエデの木目に銅色の目盛と赤い秒針が映える直径30cmの掛け時計です。針は10時8分35秒で固定。背面に壁掛け用の穴と4本のねじがあります。",
+  "description_en": "A 30 cm maple clock with copper indices and a red second hand. The three hands are fixed at 10:08:35. A keyhole hanger and four screws are set into the black back plate.",
+  "license": "CC0-1.0",
+  "triangles": 1926,
+  "lod1_triangles": 1546,
+  "collider_triangles": 64,
+  "dimensions_m": [
+    0.3,
+    0.048,
+    0.29919
+  ],
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "has_glass": false,
+  "has_emission": false,
+  "formats": [
+    "fbx",
+    "glb",
+    "collider",
+    "lod1",
+    "unitypackage"
+  ],
+  "pbr_maps": [
+    "albedo",
+    "ao",
+    "metallic",
+    "metallic_smoothness",
+    "normal",
+    "roughness"
+  ],
+  "script_path": "scripts/props/office/wall-clock-office.py",
+  "hard_gate_pass": true,
+  "unity_verified": true,
+  "unity_version": "2022.3.22f1"
+}

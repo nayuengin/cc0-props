@@ -1,0 +1,57 @@
+{
+  "id": "hishi-mochi",
+  "name_ja": "桃の節句の三色菱餅",
+  "name_en": "Hishi Mochi · Three-Layer Rice Cake",
+  "category": "hinamatsuri",
+  "budget_tier": "small",
+  "tags": [
+    "ひな祭り",
+    "雛祭り",
+    "桃の節句",
+    "菱餅",
+    "ひしもち",
+    "よもぎ",
+    "和菓子",
+    "春",
+    "三色",
+    "hinamatsuri",
+    "hishi mochi",
+    "doll festival",
+    "rice cake",
+    "wagashi",
+    "spring"
+  ],
+  "description_ja": "よもぎ色、白、桃色の餅を重ねた、幅13.2cmの菱餅です。角には丸みをつけ、三色の境目に浅いくびれを入れました。",
+  "description_en": "A diamond of mugwort green, ivory and pink rice cake for the Doll Festival. The pressed layers meet at two shallow seams.",
+  "license": "CC0-1.0",
+  "triangles": 956,
+  "lod1_triangles": 0,
+  "collider_triangles": 84,
+  "dimensions_m": [
+    0.132,
+    0.086,
+    0.044
+  ],
+  "texture_resolution": 1024,
+  "has_lod1": false,
+  "has_glass": false,
+  "has_emission": false,
+  "formats": [
+    "fbx",
+    "glb",
+    "collider",
+    "unitypackage"
+  ],
+  "pbr_maps": [
+    "albedo",
+    "ao",
+    "metallic",
+    "metallic_smoothness",
+    "normal",
+    "roughness"
+  ],
+  "script_path": "scripts/props/hinamatsuri/hishi-mochi.py",
+  "hard_gate_pass": true,
+  "unity_verified": true,
+  "unity_version": "2022.3.22f1"
+}

@@ -1,0 +1,235 @@
+{
+  "prop_id": "office-footrest",
+  "budget_tier": "furniture",
+  "budget_range_tris": [
+    600,
+    8000
+  ],
+  "triangles": 5232,
+  "polygons": 2688,
+  "vertices": 2620,
+  "invalid_vertices": 0,
+  "degenerate_faces": 0,
+  "zero_length_edges": 0,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "loose_vertices": 0,
+  "missing_material_faces": 0,
+  "uv_layers_min": 2,
+  "bbox_min_m": [
+    -0.2035,
+    -0.195,
+    0.0
+  ],
+  "bbox_max_m": [
+    0.2035,
+    0.195,
+    0.27
+  ],
+  "dimensions_m": [
+    0.407,
+    0.39,
+    0.27
+  ],
+  "center_of_mass_m": [
+    0.00545,
+    -0.00176,
+    0.13376
+  ],
+  "stability_margin_m": 0.15329,
+  "wall_mounted": false,
+  "grounded_ok": true,
+  "centered_ok": true,
+  "stable_ok": true,
+  "within_budget": true,
+  "hard_gate_pass": true,
+  "hard_gate_errors": [],
+  "parts": [
+    {
+      "name": "Maple footstool",
+      "triangles": 4992,
+      "vertices": 2498,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_office-footrest"
+      ],
+      "bbox_min_m": [
+        -0.1865,
+        -0.195,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.2035,
+        0.195,
+        0.27
+      ]
+    },
+    {
+      "name": "Bridle leather",
+      "triangles": 240,
+      "vertices": 122,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_office-footrest"
+      ],
+      "bbox_min_m": [
+        -0.2035,
+        -0.1287,
+        0.0814
+      ],
+      "bbox_max_m": [
+        -0.1402,
+        -0.0795,
+        0.1796
+      ]
+    }
+  ],
+  "built_at_utc": "2026-12-26T02:08:17.617649+00:00",
+  "blender_version": "4.5.13 LTS",
+  "texture_resolution": 2048,
+  "has_lod1": true,
+  "lod1_triangles": 3048,
+  "collider_triangles": 62,
+  "collider_mode": "grounded_convex",
+  "has_glass": false,
+  "has_emission": false,
+  "files": {
+    "fbx": {
+      "name": "office-footrest.fbx",
+      "bytes": 368044,
+      "sha256": "903c71504b7dc2fe788b4a0f975759deb7a0fdeb22e17d221021221676e4ba77"
+    },
+    "glb": {
+      "name": "office-footrest.glb",
+      "bytes": 7884800,
+      "sha256": "7398c342652b31c806baf0655f165c13e97264b00bf65b15bfc7fd6f5dfc9e5a"
+    },
+    "collider": {
+      "name": "office-footrest_collider.fbx",
+      "bytes": 13052,
+      "sha256": "4d3dc9f4bebda66b16fd6086a89699254f696763cfc509c0072ddd19ef678d0e"
+    },
+    "lod1": {
+      "name": "office-footrest_lod1.fbx",
+      "bytes": 223308,
+      "sha256": "49ea864d784ff637375625768f0e6a78b59bcfe5d6419c6e793eccfe802ac715"
+    }
+  },
+  "textures": {
+    "albedo": {
+      "name": "albedo.png",
+      "bytes": 2299302
+    },
+    "roughness": {
+      "name": "roughness.png",
+      "bytes": 814199
+    },
+    "metallic": {
+      "name": "metallic.png",
+      "bytes": 4145
+    },
+    "normal": {
+      "name": "normal.png",
+      "bytes": 2887675
+    },
+    "ao": {
+      "name": "ao.png",
+      "bytes": 644132
+    },
+    "metallic_smoothness": {
+      "name": "metallic_smoothness.png",
+      "bytes": 1146890
+    }
+  },
+  "reimport": {
+    "fbx": {
+      "ok": true,
+      "file": "office-footrest.fbx",
+      "file_bytes": 368044,
+      "mesh_objects": 1,
+      "vertices": 2620,
+      "triangles": 5232,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_office-footrest"
+      ],
+      "bbox_min_m": [
+        -0.2035,
+        -0.195,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.2035,
+        0.195,
+        0.27
+      ],
+      "dimensions_m": [
+        0.407,
+        0.39,
+        0.27
+      ]
+    },
+    "lod1": {
+      "ok": true,
+      "file": "office-footrest_lod1.fbx",
+      "file_bytes": 223308,
+      "mesh_objects": 1,
+      "vertices": 1528,
+      "triangles": 3048,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_office-footrest"
+      ],
+      "bbox_min_m": [
+        -0.2035,
+        -0.195,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.2035,
+        0.195,
+        0.27
+      ],
+      "dimensions_m": [
+        0.407,
+        0.39,
+        0.27
+      ]
+    },
+    "glb": {
+      "ok": true,
+      "file": "office-footrest.glb",
+      "file_bytes": 7884800,
+      "mesh_objects": 1,
+      "vertices": 3788,
+      "triangles": 5232,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_office-footrest"
+      ],
+      "bbox_min_m": [
+        -0.2035,
+        -0.195,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.2035,
+        0.195,
+        0.27
+      ],
+      "dimensions_m": [
+        0.407,
+        0.39,
+        0.27
+      ]
+    }
+  }
+}

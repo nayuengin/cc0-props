@@ -1,0 +1,108 @@
+{
+  "prop_id": "fishing-float",
+  "round": 2,
+  "reviewed_at": "2026-12-26T11:21:14+09:00",
+  "blind_identification": "Fishing float with a red sighting tip, black and yellow bands, white buoyant body and a brass line eye.",
+  "evidence_inspected": [
+    "01_hero_blind.png",
+    "02_multiview_sheet.png",
+    "03_clay_wire_sheet.png",
+    "04_closeup_joints.png",
+    "05_cross_section.png",
+    "06_export_reimport_compare.png"
+  ],
+  "parts_checked": [
+    {
+      "id": "0a",
+      "name": "Heel, metallic collar and flared shoulder",
+      "status": "PASS"
+    },
+    {
+      "id": "0b",
+      "name": "White belly, black band and yellow taper",
+      "status": "PASS"
+    },
+    {
+      "id": "0c",
+      "name": "Dark antenna and red rounded tip",
+      "status": "PASS"
+    },
+    {
+      "id": "1",
+      "name": "Brass wire loop and two inserted ends",
+      "status": "PASS"
+    }
+  ],
+  "joints_checked": [
+    {
+      "id": "J01",
+      "pair": "1 upper end to 0a",
+      "intent": "Captured upper wire leg",
+      "status": "PASS",
+      "note": "Center Z 13.73, span 13.08 to 14.38 at Y 0. Heel end reaches Z 14.90. The leg is inside with at least 0.52 axial-section cover."
+    },
+    {
+      "id": "J02",
+      "pair": "1 lower end to 0a",
+      "intent": "Captured lower wire leg",
+      "status": "PASS",
+      "note": "Center Z 10.87, span 10.22 to 11.52. Heel extends down to 9.70. No breakthrough, exposed terminal or contact with the upper leg."
+    },
+    {
+      "id": "J03",
+      "pair": "1 loop to twin legs",
+      "intent": "Bent return around open line path",
+      "status": "PASS",
+      "note": "Clear Z 9.729 to 14.871 at X -60.1, Y 0. Five transverse rays at center and offsets of 1 and 2.4 on either side miss all display faces. Both levels keep all 304 wire triangles."
+    },
+    {
+      "id": "J04",
+      "pair": "0a collar to heel and shoulder",
+      "intent": "Raised trim on solid stem",
+      "status": "PASS",
+      "note": "Radius rises from 3.18 to 3.32 over the ring and returns to 3.10 before reaching 5.00 at X -36.25. No split rim."
+    },
+    {
+      "id": "J05",
+      "pair": "0b to 0c",
+      "intent": "Continuous tapered sighting stem",
+      "status": "PASS",
+      "note": "Radius falls from 11.25 at X 9 to 4.04 at 24.6 and 2.48 at 33. Red zone beyond X 39.6 closes to a rounded end at X 64. Paint follows the full circumference."
+    },
+    {
+      "id": "J06",
+      "pair": "0b to floor and proxy",
+      "intent": "Static horizontal rest",
+      "status": "PASS",
+      "note": "Body and proxy reach Z 0 under the belly. The wire remains above Z 8.41. No projecting lower proxy point or support on an end."
+    }
+  ],
+  "findings": [],
+  "summary": "The line eye, compact white belly and much longer red-tipped antenna identify a fishing float in the blind image. Ten small color and grayscale projections retain the head-to-tail distinction. Isolating the wire exposes two capped shanks in the correct positions. No stray brass surface, visible gap or crossed bend.",
+  "structural_review": {
+    "fastening": "A single bent wire enters a solid heel at two points. The raised brass collar follows the heel contour and has no secondary loose shell. The body, neck, antenna and tip are continuous.",
+    "load_path": "Both shanks reach X -52.15 inside the heel beginning at -55.8. Each 3.65 insertion stays within a radius of 2.08 against a heel radius of at least 2.60. Load passes from both roots through the flared shoulder to the belly.",
+    "stability": "The horizontal rest is supported by a shallow flat on the belly from X -17 to 1. Seven Z 0 vertices on each level. Full and reduced actual contact areas 82.444 and 114.491 square mm. The projected uniform volume centroid is 2.893 and 4.017 mm inside the respective support hulls.",
+    "material_grain_direction": "Painted nonmetal surface with circumferential bands. No direction-dependent grain expected. The collar and wire alone have a metallic response."
+  },
+  "measurements": {
+    "sha256": {
+      "fishing-float.glb": "a8dc15f5a1a97460b1727b05a88215663e27237c0ab2697dbbfc261d87eb6c90",
+      "fishing-float.fbx": "b101c71ed64ee31fa5899eae08a337b46124c690844f18885cf5ac5dd9698bdb",
+      "fishing-float_lod1.fbx": "e1530052b93050c09020d48a1d5ef3da7b001b5ab8bd29acc0136144e01aaea7",
+      "fishing-float_collider.fbx": "fd5f11bc7baf396f0ac592d9d79d4442354d41bfcf279afa1a8eb3a746203fc1"
+    },
+    "method": "Six raw views and supplemental magnified projections, sections and bilinear map samples from the exports. Dimensions in mm, Y-up source metres converted by (X,-Z,Y) x 1000. Component indices are zero-based in FBX connectivity order. Triangle indices use polygon order and fan diagonals unless specified. Static mesh and texture assessment only.",
+    "geometry": "128 x 26 x 25.3. GLB and FBX 1928 triangles with matching positions. LOD1 1464. Two closed positive solids, each with paired edges. Zero duplicate triangles, coplanar overlays and strict self-intersections. All 72 strict edge crossings per file are confined to the two wire entries at X -55.8. Minimum face to corner normal dot 0.54209 at the lower wire bend, positive on both levels. GLB tangent lengths 0.99995 to 1.00005.",
+    "uv": "Both layers present and matching on each export. UV triangles inside atlas with no collapses or positive-area overlaps. Coverage 82.4037% and 82.3949%. GLB to full FBX UV discrepancy at most 2.99e-8.",
+    "maps": "1024 square. Embedded base, normal, ORM and external smoothness channels agree pixel for pixel. 153 samples per triangle show roughness 48 to 83. All exposed wire samples metallic 255. On the main shell nonzero metallic samples lie only between X -50.75 and -49.2125. Deep AO on the heel face follows the two buried pin sites, with no isolated black patch on the assembled heel.",
+    "collider": "Closed convex 33 vertex, 62 triangle proxy. Five Z 0 vertices match the full support hull, area 89.6759 square mm, margin 2.8928. Z max 25.3. Maximum positive plane offset on body and wire 1.807 and 1.013 mm. It bridges the line hole, reaching Y 0.429 at X -60.1, Z 12.3. Suitable for coarse static placement only. A simulated line through the eye would require a separate collision shape."
+  },
+  "verdict": "PASS",
+  "severity_counts": {
+    "S0": 0,
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+  }
+}

@@ -1,0 +1,165 @@
+{
+  "prop_id": "lacquer-zoni-bowl",
+  "round": 3,
+  "reviewed_at": "2026-12-26T02:47:34.132938+00:00",
+  "verdict": "PASS",
+  "severity_counts": {
+    "S0": 0,
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+  },
+  "findings": [],
+  "blind_identification": "A red lacquered Japanese soup bowl on a foot ring with a domed lid, raised ring handle and gold wave decoration.",
+  "summary": "The red bowl and domed lid form two closed shells. The only contacts occur at the 82 mm bearing line. The inner lip clears the bowl wall. Both export formats and LOD1 preserve the open vessel under the lid, foot recess, ring grip and gold ornament. The 1984 and 1320 triangle meshes show no inverted normals, self crossings, zero-area UV faces or positive UV overlaps on either channel, including both FBX quad splits.",
+  "structural_review": {
+    "fastening": "The flanged lid rests on the mouth and a short internal skirt locates it. The grip and foot are continuous with their respective shells.",
+    "load_path": "The lid transfers through its circular seat to the upper edge, then through a curved wall and thick central floor to the foot ring.",
+    "stability": "The volume centre projects to the middle of the base. The support margin is 25.73 mm at full resolution, 25.34 mm at reduced resolution and 24.23 mm for the external collision hull.",
+    "material_grain_direction": "Opaque red lacquer follows the rounded volume with restrained gloss. Both gold lines and the repeating waves remain aligned around the lower and upper courses. All six maps agree with the material channels. No exposed wood grain is required on the coated surface."
+  },
+  "parts_checked": [
+    {
+      "id": "P001",
+      "name": "Recessed foot ring",
+      "status": "PASS"
+    },
+    {
+      "id": "P002",
+      "name": "Bowl floor",
+      "status": "PASS"
+    },
+    {
+      "id": "P003",
+      "name": "Curved sidewall and gilded waves",
+      "status": "PASS"
+    },
+    {
+      "id": "P004",
+      "name": "Mouth with twin gold lines",
+      "status": "PASS"
+    },
+    {
+      "id": "P005",
+      "name": "Lid seating flange",
+      "status": "PASS"
+    },
+    {
+      "id": "P006",
+      "name": "Internal locating skirt",
+      "status": "PASS"
+    },
+    {
+      "id": "P007",
+      "name": "Domed cover",
+      "status": "PASS"
+    },
+    {
+      "id": "P008",
+      "name": "Hollow ring grip",
+      "status": "PASS"
+    },
+    {
+      "id": "P009",
+      "name": "External collision hull",
+      "status": "PASS"
+    }
+  ],
+  "joints_checked": [
+    {
+      "id": "J001",
+      "pair": "Foot / ground",
+      "intent": "stand level",
+      "status": "PASS",
+      "note": "A flat annulus between radii 24.20 and 26.23 mm lies at zero height. It surrounds a recessed underside."
+    },
+    {
+      "id": "J002",
+      "pair": "Foot / vessel floor",
+      "intent": "carry vessel",
+      "status": "PASS",
+      "note": "The foot meets the shell around radius 26.90 mm. The central floor runs from 9.5 to 17.4 mm and is closed on both sides."
+    },
+    {
+      "id": "J003",
+      "pair": "Floor / sidewall",
+      "intent": "retain cavity",
+      "status": "PASS",
+      "note": "A continuous inner return leaves a hollow basin, with no fold through the flared lower wall."
+    },
+    {
+      "id": "J004",
+      "pair": "Wall / mouth",
+      "intent": "finish rim",
+      "status": "PASS",
+      "note": "The mouth is rounded over to a 2.82 mm wide bearing ring from radius 57.70 to 60.52 mm."
+    },
+    {
+      "id": "J005",
+      "pair": "Mouth / flange",
+      "intent": "support lid",
+      "status": "PASS",
+      "note": "The radius 58.60 mm lid edge seats on the mouth. All 300 full mesh and 240 reduced mesh triangle contact pairs are confined to z = 82 mm with zero vertical overlap."
+    },
+    {
+      "id": "J006",
+      "pair": "Internal skirt / vessel",
+      "intent": "centre lid",
+      "status": "PASS",
+      "note": "The 4.4 mm deep skirt enters the mouth. Horizontal perimeter sampling at 0.01 mm height intervals found at least 0.70 mm of clearance even with alternate FBX splits."
+    },
+    {
+      "id": "J007",
+      "pair": "Skirt / dome",
+      "intent": "form cover",
+      "status": "PASS",
+      "note": "A 2.90 mm skirt end curves out to the flange. The dome has a 7 mm central web below the ring recess."
+    },
+    {
+      "id": "J008",
+      "pair": "Grip / cover",
+      "intent": "lift lid",
+      "status": "PASS",
+      "note": "The grip blends into the crown at height 102.4 mm. The 9 mm deep recessed grip ends in a 2.74 mm rim at 114 mm."
+    },
+    {
+      "id": "J009",
+      "pair": "Hull / closed vessel",
+      "intent": "approximate exterior",
+      "status": "PASS",
+      "note": "The 60-triangle convex hull matches the 122 by 122 by 114 mm envelope and the base height. It spans the recesses and smooths the shoulders around the grip and foot."
+    }
+  ],
+  "evidence_inspected": [
+    "01_hero_blind.png",
+    "02_multiview_sheet.png",
+    "03_clay_wire_sheet.png",
+    "04_closeup_joints.png",
+    "05_cross_section.png",
+    "06_export_reimport_compare.png",
+    "reimport_metrics.json",
+    "metrics.json",
+    "lacquer-zoni-bowl.glb",
+    "lacquer-zoni-bowl.fbx",
+    "lacquer-zoni-bowl_lod1.fbx",
+    "lacquer-zoni-bowl_collider.fbx",
+    "textures/albedo.png",
+    "textures/normal.png",
+    "textures/ao.png",
+    "textures/roughness.png",
+    "textures/metallic.png",
+    "textures/metallic_smoothness.png",
+    "previews/hero.webp",
+    "previews/closeup.webp",
+    "previews/front.webp",
+    "previews/back.webp",
+    "previews/side.webp",
+    "previews/top.webp"
+  ],
+  "artifact_sha256": {
+    "lacquer-zoni-bowl.fbx": "ec13ef2365bbdb80180e16ec22a8a3ebdb837ecc5fcbac55f32de591480cb5f2",
+    "lacquer-zoni-bowl.glb": "9312950bda0d13402db9c424d2a50e560a75af10a111551dd52cd65c95d08f47",
+    "lacquer-zoni-bowl_collider.fbx": "1cab9019185040713c086d43973628d25543a8f4eda93c5e375600a83f95498d",
+    "lacquer-zoni-bowl_lod1.fbx": "54ec9bf6c32b20921e230b212cdd2b2f345ab4817084d6a8cdbf96d1a030dc96"
+  }
+}

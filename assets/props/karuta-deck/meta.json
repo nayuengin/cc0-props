@@ -1,0 +1,60 @@
+{
+  "id": "karuta-deck",
+  "name_ja": "松と鶴のかるた",
+  "name_en": "Pine and Crane Karuta Cards",
+  "category": "new-year",
+  "budget_tier": "small",
+  "tags": [
+    "正月",
+    "かるた",
+    "カルタ",
+    "絵札",
+    "鶴",
+    "松",
+    "市松模様",
+    "昔遊び",
+    "カード",
+    "和紙",
+    "new year",
+    "karuta",
+    "cards",
+    "crane",
+    "pine",
+    "checkerboard",
+    "japanese game"
+  ],
+  "description_ja": "市松模様で縁取った絵札に、松と丹頂鶴を描きました。幅15cmの紺色の箱に、札を二列に収めています。",
+  "description_en": "Two stacks of karuta cards in a divided navy box, 15 cm wide. The top cards show red-crowned cranes beneath pines, framed by red and white checks.",
+  "license": "CC0-1.0",
+  "triangles": 1910,
+  "lod1_triangles": 958,
+  "collider_triangles": 46,
+  "dimensions_m": [
+    0.15,
+    0.103,
+    0.042
+  ],
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "has_glass": false,
+  "has_emission": false,
+  "formats": [
+    "fbx",
+    "glb",
+    "collider",
+    "lod1",
+    "unitypackage"
+  ],
+  "pbr_maps": [
+    "albedo",
+    "ao",
+    "metallic",
+    "metallic_smoothness",
+    "normal",
+    "roughness"
+  ],
+  "script_path": "scripts/props/new-year/karuta-deck.py",
+  "hard_gate_pass": true,
+  "unity_verified": true,
+  "unity_version": "2022.3.22f1"
+}

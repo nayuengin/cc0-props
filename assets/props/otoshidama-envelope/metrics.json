@@ -1,0 +1,215 @@
+{
+  "prop_id": "otoshidama-envelope",
+  "budget_tier": "small",
+  "budget_range_tris": [
+    150,
+    2000
+  ],
+  "triangles": 1616,
+  "polygons": 808,
+  "vertices": 810,
+  "invalid_vertices": 0,
+  "degenerate_faces": 0,
+  "zero_length_edges": 0,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "loose_vertices": 0,
+  "missing_material_faces": 0,
+  "uv_layers_min": 2,
+  "bbox_min_m": [
+    -0.0325,
+    -0.0625,
+    0.0
+  ],
+  "bbox_max_m": [
+    0.0325,
+    0.0625,
+    0.003
+  ],
+  "dimensions_m": [
+    0.065,
+    0.125,
+    0.003
+  ],
+  "center_of_mass_m": [
+    -0.0,
+    0.0,
+    0.00162
+  ],
+  "stability_margin_m": 0.0325,
+  "wall_mounted": false,
+  "grounded_ok": true,
+  "centered_ok": true,
+  "stable_ok": true,
+  "within_budget": true,
+  "hard_gate_pass": true,
+  "hard_gate_errors": [],
+  "parts": [
+    {
+      "name": "Folded packet",
+      "triangles": 1616,
+      "vertices": 810,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_otoshidama-envelope"
+      ],
+      "bbox_min_m": [
+        -0.0325,
+        -0.0625,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.0325,
+        0.0625,
+        0.003
+      ]
+    }
+  ],
+  "built_at_utc": "2026-12-26T02:26:45.640968+00:00",
+  "blender_version": "4.5.13 LTS",
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "lod1_triangles": 688,
+  "collider_triangles": 22,
+  "collider_mode": "grounded_convex",
+  "has_glass": false,
+  "has_emission": false,
+  "files": {
+    "fbx": {
+      "name": "otoshidama-envelope.fbx",
+      "bytes": 116588,
+      "sha256": "3a3fe4c827aa9acbe4b44251e97b34733b0959b71a637ad9ade9c21471de177e"
+    },
+    "glb": {
+      "name": "otoshidama-envelope.glb",
+      "bytes": 1493796,
+      "sha256": "2bd147605f66495e3c684440939147d4e08104bb348f7e7fee81a09d97c1c6e9"
+    },
+    "collider": {
+      "name": "otoshidama-envelope_collider.fbx",
+      "bytes": 11836,
+      "sha256": "891621262257cb92fbf313a7a623b8ecbe597b02af3660d4db9edf60a833c432"
+    },
+    "lod1": {
+      "name": "otoshidama-envelope_lod1.fbx",
+      "bytes": 65820,
+      "sha256": "fbdedd26a2c114cd958b2cba8d01fed744212b60f52c0d4adc9a5f2686020d9c"
+    }
+  },
+  "textures": {
+    "albedo": {
+      "name": "albedo.png",
+      "bytes": 620088
+    },
+    "roughness": {
+      "name": "roughness.png",
+      "bytes": 10407
+    },
+    "metallic": {
+      "name": "metallic.png",
+      "bytes": 8478
+    },
+    "normal": {
+      "name": "normal.png",
+      "bytes": 735906
+    },
+    "ao": {
+      "name": "ao.png",
+      "bytes": 22266
+    },
+    "metallic_smoothness": {
+      "name": "metallic_smoothness.png",
+      "bytes": 27605
+    }
+  },
+  "reimport": {
+    "fbx": {
+      "ok": true,
+      "file": "otoshidama-envelope.fbx",
+      "file_bytes": 116588,
+      "mesh_objects": 1,
+      "vertices": 810,
+      "triangles": 1616,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_otoshidama-envelope"
+      ],
+      "bbox_min_m": [
+        -0.0325,
+        -0.0625,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.0325,
+        0.0625,
+        0.003
+      ],
+      "dimensions_m": [
+        0.065,
+        0.125,
+        0.003
+      ]
+    },
+    "lod1": {
+      "ok": true,
+      "file": "otoshidama-envelope_lod1.fbx",
+      "file_bytes": 65820,
+      "mesh_objects": 1,
+      "vertices": 346,
+      "triangles": 688,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_otoshidama-envelope"
+      ],
+      "bbox_min_m": [
+        -0.0325,
+        -0.0625,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.0325,
+        0.0625,
+        0.003
+      ],
+      "dimensions_m": [
+        0.065,
+        0.125,
+        0.003
+      ]
+    },
+    "glb": {
+      "ok": true,
+      "file": "otoshidama-envelope.glb",
+      "file_bytes": 1493796,
+      "mesh_objects": 1,
+      "vertices": 906,
+      "triangles": 1616,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_otoshidama-envelope"
+      ],
+      "bbox_min_m": [
+        -0.0325,
+        -0.0625,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.0325,
+        0.0625,
+        0.003
+      ],
+      "dimensions_m": [
+        0.065,
+        0.125,
+        0.003
+      ]
+    }
+  }
+}

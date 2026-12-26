@@ -1,0 +1,100 @@
+{
+  "prop_id": "hishi-mochi",
+  "round": 4,
+  "reviewed_at": "2026-12-26T11:45:25+09:00",
+  "blind_identification": "Hishi mochi for the Doll Festival. Three stacked diamond-shaped cake slabs in pink, ivory and green, with softly eased edges.",
+  "evidence_inspected": [
+    "01_hero_blind.png",
+    "02_multiview_sheet.png",
+    "03_clay_wire_sheet.png",
+    "04_closeup_joints.png",
+    "05_cross_section.png",
+    "06_export_reimport_compare.png"
+  ],
+  "parts_checked": [
+    {
+      "id": "0a",
+      "name": "Green foot and lower course",
+      "status": "PASS"
+    },
+    {
+      "id": "0b",
+      "name": "Ivory middle course",
+      "status": "PASS"
+    },
+    {
+      "id": "0c",
+      "name": "Pink crown and upper course",
+      "status": "PASS"
+    },
+    {
+      "id": "C0",
+      "name": "Convex collision mesh",
+      "status": "PASS"
+    }
+  ],
+  "joints_checked": [
+    {
+      "id": "J01",
+      "pair": "0a / floor",
+      "intent": "Provide flat support",
+      "status": "PASS",
+      "note": "A continuous 24-point rim bounds the flat. The softened corners rise outside it."
+    },
+    {
+      "id": "J02",
+      "pair": "0a / 0b",
+      "intent": "Press bottom and center courses together",
+      "status": "PASS",
+      "note": "The Z 14.667 waist returns 0.82 at both long and short tips. The ring has paired edges around the full diamond."
+    },
+    {
+      "id": "J03",
+      "pair": "0b / 0c",
+      "intent": "Press center and upper courses together",
+      "status": "PASS",
+      "note": "The Z 29.333 waist has the same depth. All corners show the same rounded transition with the color change in the valley."
+    },
+    {
+      "id": "J04",
+      "pair": "0c / crown",
+      "intent": "Close the upper roll",
+      "status": "PASS",
+      "note": "At Z 42.15 to 44 the section tapers smoothly from half extents 66 and 43 to 64.2 and 41.2 with no exposed cut."
+    },
+    {
+      "id": "J05",
+      "pair": "C0 / 0a / floor",
+      "intent": "Preserve height and contact",
+      "status": "PASS",
+      "note": "The bottom flat sits at the visible base and spans 99.47 percent of its support area."
+    }
+  ],
+  "findings": [],
+  "summary": "The diamond profile, three equal courses and pinched edges identify hishi mochi at a glance. Inspection from above, below and around all four tips resolves a soft continuous stack. In ten small projections both recesses still break the silhouette, including in grayscale.",
+  "structural_review": {
+    "fastening": "One closed shell forms all three courses. Each seam narrows to a shared ring of 24 vertices. A section at X 65.5, Y 0 exits and reenters the exterior at Z 14.460/14.873 and 29.127/29.540. At X 0.1, Y 0.2 the only surfaces are the sole and crown.",
+    "load_path": "The crown and middle course bear directly on the green base through the full interior. Both waist rings enclose 5705.42 mm2 in plan. No loose cap, internal faces or unsupported corner.",
+    "stability": "The volume centroid (0,0,22) lies 34.97 inside the bottom support boundary. All 22 triangles of the bottom flat sit at Z 0 and cover 5402.65 mm2.",
+    "material_grain_direction": "Subtle irregular, nondirectional grain across the rice surfaces. Pink, ivory and green stay distinct along all four flanks. The narrow filtered transition lies within the pinched bevels. No foreign patch on a flat, streaking or metallic glare."
+  },
+  "measurements": {
+    "sha256": {
+      "hishi-mochi.glb": "ed2984b514db209448f35c32664e8f696663a2e08b608b8f12938d18174cf4b5",
+      "hishi-mochi.fbx": "6a8874a7bda4d283c696e5d1aeecffb62ebaa3a6c5b6bf72161b75d90ddaffc8",
+      "hishi-mochi_collider.fbx": "be8605432025a1bbfc0eafb4debe27721b78cd340454f813605d6282f853b038"
+    },
+    "method": "Six raw views and supplemental magnified projections, sections and bilinear map samples from the exports. Dimensions in mm, Y-up source metres converted by (X,-Z,Y) x 1000. Component indices are zero-based in FBX connectivity order. Triangle indices use polygon order and fan diagonals unless specified. Static mesh and texture assessment only.",
+    "geometry": "132 x 86 x 44. GLB and FBX each have 956 triangles. A separate LOD1 applies above 1000 triangles only. 480 FBX vertices, 978 paired edges, minimum triangle area 0.01597 mm2. No strict crossings, coplanar overlays, duplicated triangles or reversed corner normals. Minimum face to normal dot 0.912. GLB positions match exactly and normal delta is at most 0.000058.",
+    "uv": "UV0 and UV1 measured separately on both exports. Each covers 50.52 percent, no positive-area overlap, out-of-range or collapsed triangles. UV delta at most 3e-8. Median stretch ratio 1.58. Ratio over 4 affects 0.063 percent of the surface, peaking on a tiny underside tip fillet with no visible pulled markings.",
+    "maps": "All six external maps at the sampled surfaces agree with GLB color, normal and ORM and the packed metallic and inverse roughness channels. 153 bilinear samples per triangle give metallic 0 and roughness 145/255. Beyond 0.28 from the recess centers the three blue-channel ranges are 79-83, 201-220 and 171-180 from bottom to top. AO darkens the lips consistently.",
+    "collider": "Single closed convex FBX proxy of 44 vertices and 84 triangles. Z 0 to 44 with 8 points on the floor, support 5374.28 mm2 and centroid margin 34.84. The hull is inset 0.37 at each axis tip. Maximum display vertex offset beyond a hull plane is 0.773 or less. It bridges only narrow side recesses without changing the resting plane."
+  },
+  "verdict": "PASS",
+  "severity_counts": {
+    "S0": 0,
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+  }
+}

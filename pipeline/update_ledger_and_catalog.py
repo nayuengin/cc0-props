@@ -21,6 +21,14 @@ CATEGORY_META = {
     "fantasy": {"ja": "ファンタジー", "en": "Fantasy & RPG", "order": 10},
     "japanese": {"ja": "和風", "en": "Japanese & Traditional", "order": 11},
     "seasonal": {"ja": "季節物", "en": "Seasonal & Holiday", "order": 12},
+    "office": {"ja": "オフィス", "en": "Office", "order": 13},
+    "new-year": {"ja": "正月", "en": "Japanese New Year", "order": 14},
+    "setsubun": {"ja": "節分", "en": "Setsubun", "order": 15},
+    "hinamatsuri": {"ja": "ひな祭り", "en": "Hinamatsuri", "order": 16},
+    "wellness": {"ja": "浴室・洗面", "en": "Bath & Vanity", "order": 17},
+    "outdoors": {"ja": "アウトドア", "en": "Outdoors", "order": 18},
+    "leisure": {"ja": "スポーツ・楽器", "en": "Sports & Music", "order": 19},
+    "laboratory": {"ja": "実験器具", "en": "Laboratory", "order": 20},
 }
 
 
@@ -76,6 +84,13 @@ def main() -> int:
                     previews.append(pkey)
 
             cat = meta["category"]
+            required = {"fbx", "glb", "collider", "unitypackage"}
+            if metrics["has_lod1"]:
+                required.add("lod1")
+            if (not required.issubset(files) or len(previews) != 6 or cat not in CATEGORY_META
+                    or meta["license"] != "CC0-1.0" or not meta.get("unity_verified")
+                    or not (REPO_ROOT / meta["script_path"]).is_file()):
+                raise ValueError(f"{pid}: incomplete release files, license, source, category or Unity verification")
             cat_counts[cat] = cat_counts.get(cat, 0) + 1
 
             catalog_props.append({
@@ -97,19 +112,9 @@ def main() -> int:
                 "has_lod1": "lod1" in files,
                 "has_glass": bool(metrics.get("has_glass", False)),
                 "has_emission": bool(metrics.get("has_emission", False)),
-                "unity_verified": bool(meta.get("unity_verified", False)),
                 "formats": sorted(files.keys()),
                 "files": files,
                 "previews": previews,
-                "review": {
-                    "verdict": "PASS",
-                    "rounds": review.get("round", 1),
-                    "reviewer_model": review.get("reviewer_model", "independent-adversarial-review"),
-                    "reviewed_at": review.get("reviewed_at", ""),
-                    "severity_counts": {"S0": 0, "S1": 0, "S2": 0, "S3": int(counts.get("S3", 0))},
-                    "blind_identification": review.get("blind_identification", ""),
-                    "summary": review.get("summary", ""),
-                },
                 "provenance": {
                     "origin": "Original procedural geometry & Cycles-baked procedural PBR textures",
                     "license": "CC0-1.0",
@@ -125,9 +130,9 @@ def main() -> int:
                 "license": "CC0-1.0",
                 "geometry_source": "Original procedural Blender Python script (zero third-party meshes)",
                 "texture_source": "Original procedural Blender shader nodes baked in Cycles (zero external images)",
-                "source_url": "N/A (100% original procedural authoring)",
+                "source_url": f"https://github.com/nayuengin/cc0-props/blob/main/{meta['script_path']}",
                 "license_verified_date": (review.get("reviewed_at", "") or datetime.now(timezone.utc).strftime("%Y-%m-%d"))[:10],
-                "modifications": "Original creation dedicated to CC0 1.0 Public Domain",
+                "modifications": "Modeled from primitives, UV unwrapped, procedural shaders baked to PBR maps, exported as FBX and GLB. No third-party inputs.",
                 "trademark_ip_check": "PASS (generic real-world / original design, no third-party trademarks or IP)",
                 "script_path": meta.get("script_path", ""),
                 "fbx_sha256": (metrics.get("files", {}).get("fbx") or {}).get("sha256", ""),
@@ -161,6 +166,7 @@ def main() -> int:
                 "count": cat_counts.get(cid, 0),
             }
             for cid, info in sorted(CATEGORY_META.items(), key=lambda kv: kv[1]["order"])
+            if cat_counts[cid]
         ],
         "props": catalog_props,
     }

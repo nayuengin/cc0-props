@@ -1,0 +1,182 @@
+{
+  "prop_id": "spinning-koma",
+  "round": 4,
+  "reviewed_at": "2026-12-26T02:46:06.054592+00:00",
+  "verdict": "PASS",
+  "severity_counts": {
+    "S0": 0,
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+  },
+  "findings": [],
+  "blind_identification": "A painted wooden spinning top with a red cylindrical handle, coloured rings and a steel point.",
+  "summary": "The 72 by 72 by 74 mm spinning top has a continuous handle, body and pin. Its three convex collision pieces follow those three regions closely. The painted rings remain even through the full circumference. The 1856-triangle FBX and GLB and 1160-triangle LOD1 preserve the same radial profile. Both UV sets had zero collapsed or overlapping triangles in all exports and on both FBX quad splits. No open edges, inverted normals or crossings were found.",
+  "structural_review": {
+    "fastening": "The handle blends into a bevel on the crown. The lower shoulder meets the metal pin on a continuous circular seat. The section shows solid material along the full axis.",
+    "load_path": "Force passes down the centred handle through the wide turned body to the lower shoulder and the pin. All three belong to one closed surface.",
+    "stability": "The projected volume centre is at the middle of the 4.4 mm contact disc. The visual and collision bases both reach zero height. Their support inradii are 2.19 and 1.95 mm respectively. The small resting patch is consistent with the pivot of a top.",
+    "material_grain_direction": "Undulations in the grain follow the turned lower body. Continuous red, gold and teal bands wrap cleanly, including the slim gold separator. The red handle and grey foot remain distinct in the original and reimport views. The six source maps agree with the packed channels."
+  },
+  "parts_checked": [
+    {
+      "id": "P001",
+      "name": "Rounded handle end",
+      "status": "PASS"
+    },
+    {
+      "id": "P002",
+      "name": "Red handle",
+      "status": "PASS"
+    },
+    {
+      "id": "P003",
+      "name": "Bevel at handle root",
+      "status": "PASS"
+    },
+    {
+      "id": "P004",
+      "name": "Crown and concentric painted rings",
+      "status": "PASS"
+    },
+    {
+      "id": "P005",
+      "name": "Striped outer body",
+      "status": "PASS"
+    },
+    {
+      "id": "P006",
+      "name": "Tapered wooden lower body",
+      "status": "PASS"
+    },
+    {
+      "id": "P007",
+      "name": "Lower shoulder",
+      "status": "PASS"
+    },
+    {
+      "id": "P008",
+      "name": "Metal pin and rounded foot",
+      "status": "PASS"
+    },
+    {
+      "id": "P009",
+      "name": "Body collision volume",
+      "status": "PASS"
+    },
+    {
+      "id": "P010",
+      "name": "Handle collision volume",
+      "status": "PASS"
+    },
+    {
+      "id": "P011",
+      "name": "Pin collision volume",
+      "status": "PASS"
+    }
+  ],
+  "joints_checked": [
+    {
+      "id": "J001",
+      "pair": "Handle end / shaft",
+      "intent": "close upper end",
+      "status": "PASS",
+      "note": "The shaft eases from radius 5.50 to 4.36 mm at its flat cap, 74 mm above the base."
+    },
+    {
+      "id": "J002",
+      "pair": "Shaft / crown",
+      "intent": "seat handle",
+      "status": "PASS",
+      "note": "The 11 mm shaft expands through a 0.60 mm bevel into the crown at height 51.90 mm. No gap or separate floating shell."
+    },
+    {
+      "id": "J003",
+      "pair": "Crown / painted rim",
+      "intent": "form shoulder",
+      "status": "PASS",
+      "note": "The crown widens to radius 36 mm at the equator. The paint changes follow the surface with no overlay polygons."
+    },
+    {
+      "id": "J004",
+      "pair": "Outer rim / tapered body",
+      "intent": "turn lower profile",
+      "status": "PASS",
+      "note": "The profile narrows from the wide band past radius 29.7 mm at height 26.6 mm towards the lower shoulder without a fold."
+    },
+    {
+      "id": "J005",
+      "pair": "Taper / lower shoulder",
+      "intent": "centre pin seat",
+      "status": "PASS",
+      "note": "The body ends in an annulus with outer radius 4.45 mm at height 8 mm."
+    },
+    {
+      "id": "J006",
+      "pair": "Shoulder / pin",
+      "intent": "anchor tip",
+      "status": "PASS",
+      "note": "The pin spans the inner radius of 2.9 mm. The adjoining annulus is 1.55 mm wide and the whole turn is closed."
+    },
+    {
+      "id": "J007",
+      "pair": "Pin / ground",
+      "intent": "support on pivot",
+      "status": "PASS",
+      "note": "The rounded end reduces from 2.90 to 2.20 mm radius and terminates at z = 0 mm for both detail levels."
+    },
+    {
+      "id": "J008",
+      "pair": "Pin hull / body hull",
+      "intent": "carry pivot",
+      "status": "PASS",
+      "note": "The pin collider ends at the 8 mm seat and covers the bottom contact disc to within 0.26 mm at the perimeter."
+    },
+    {
+      "id": "J009",
+      "pair": "Body hull / handle hull",
+      "intent": "isolate slender shaft",
+      "status": "PASS",
+      "note": "The body collider ends at 52 mm. At height 61 mm the dedicated shaft hull spans 10.99 by 11.27 mm against an 11 mm visual diameter."
+    },
+    {
+      "id": "J010",
+      "pair": "Compound hull / outer shell",
+      "intent": "approximate silhouette",
+      "status": "PASS",
+      "note": "All three hulls are closed and convex. The largest visual vertex excursion beyond the union is 3.13 mm or less, near the rounded upper shoulder."
+    }
+  ],
+  "evidence_inspected": [
+    "01_hero_blind.png",
+    "02_multiview_sheet.png",
+    "03_clay_wire_sheet.png",
+    "04_closeup_joints.png",
+    "05_cross_section.png",
+    "06_export_reimport_compare.png",
+    "reimport_metrics.json",
+    "metrics.json",
+    "spinning-koma.glb",
+    "spinning-koma.fbx",
+    "spinning-koma_lod1.fbx",
+    "spinning-koma_collider.fbx",
+    "textures/albedo.png",
+    "textures/normal.png",
+    "textures/ao.png",
+    "textures/roughness.png",
+    "textures/metallic.png",
+    "textures/metallic_smoothness.png",
+    "previews/hero.webp",
+    "previews/closeup.webp",
+    "previews/front.webp",
+    "previews/back.webp",
+    "previews/side.webp",
+    "previews/top.webp"
+  ],
+  "artifact_sha256": {
+    "spinning-koma.fbx": "06b95b2c8180cf5d8fb2f4e6cc88ee3a76f7dc2df85e64c81b75800784d3d69c",
+    "spinning-koma.glb": "f1b57998af33da94753799c3723acbfb2cf0985759631f08625596d841d62b6a",
+    "spinning-koma_collider.fbx": "e0a8a7911155aa982754df9499ae5d77e26c4d374ba6b6d3a2901686e5468a26",
+    "spinning-koma_lod1.fbx": "5148de91c88041210d1d459527c7a03b26f1d45eb4ca9c4db3db9c65faf88edb"
+  }
+}

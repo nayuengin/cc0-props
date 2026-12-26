@@ -1,0 +1,115 @@
+{
+  "prop_id": "office-footrest",
+  "round": 1,
+  "reviewed_at": "2026-12-26T11:23:43+09:00",
+  "blind_identification": "Low circular storage stool or ottoman with a dark padded lid, pale wood shell and brown side pull. Without a scale cue it also resembles a lidded round box.",
+  "evidence_inspected": [
+    "01_hero_blind.png",
+    "02_multiview_sheet.png",
+    "03_clay_wire_sheet.png",
+    "04_closeup_joints.png",
+    "05_cross_section.png",
+    "06_export_reimport_compare.png"
+  ],
+  "parts_checked": [
+    {
+      "id": "0a",
+      "name": "Recessed round foot and dark floor ring",
+      "status": "PASS"
+    },
+    {
+      "id": "0b",
+      "name": "Pale wooden drum and top shoulder",
+      "status": "PASS"
+    },
+    {
+      "id": "0c",
+      "name": "Fabric crown, raised piping and support neck",
+      "status": "PASS"
+    },
+    {
+      "id": "1",
+      "name": "Brown side strap with softened edges and two captive ends",
+      "status": "PASS"
+    }
+  ],
+  "joints_checked": [
+    {
+      "id": "J01",
+      "pair": "0a to floor",
+      "intent": "Ring contact",
+      "status": "PASS",
+      "note": "128 and 72 vertices at Z 0. Vertical samples at radii 142 and 152 reach ground, those at 132 and 158 first meet Z 3 and 20."
+    },
+    {
+      "id": "J02",
+      "pair": "0a to 0b",
+      "intent": "Integral inset plinth",
+      "status": "PASS",
+      "note": "The profile goes from radius 155 at Z 20 to 183 at the same height before the outer roundover. No open disk or coincident cap."
+    },
+    {
+      "id": "J03",
+      "pair": "0b to 0c",
+      "intent": "Broad central cushion support",
+      "status": "PASS",
+      "note": "The gap outside the central seat measures 2.42 full and 2.40 reduced near radius 181 on the side opposite the grip. Inward of the 177 radius neck there is no gap."
+    },
+    {
+      "id": "J04",
+      "pair": "0c piping to crown",
+      "intent": "Continuous raised welt",
+      "status": "PASS",
+      "note": "Radii 192 at Z 215.2, 195 at 218 and 192.2 at 220.9 form a real ridge between the fabric lobes."
+    },
+    {
+      "id": "J05",
+      "pair": "1 lower end to 0b",
+      "intent": "Lower embedded tab",
+      "status": "PASS",
+      "note": "Along the grip direction (-0.866025,-0.5) the cap is at 178. Lower crossings lie at 191.510 to 191.897 full, 191.038 to 192 reduced, Z 81.40 to 86.60 across width 22."
+    },
+    {
+      "id": "J06",
+      "pair": "1 upper end to 0b",
+      "intent": "Upper embedded tab",
+      "status": "PASS",
+      "note": "Same radial insertion at Z 174.40 to 179.60. Upper and lower entries stay clear of the shoulder and plinth. At Z 125 clear depth is 41.76 full and 41.56 reduced before a 5.20 thick strap."
+    },
+    {
+      "id": "J07",
+      "pair": "proxy to 0a and 0c",
+      "intent": "Simple floor and height registration",
+      "status": "PASS",
+      "note": "Bottom and apex heights coincide with the display mesh. The octagonal bottom supports the projected center without tilting."
+    }
+  ],
+  "findings": [],
+  "summary": "The anonymous image reads as a small ottoman. A 390 mm padded crown over a 270 mm high body with a recessed floor ring and side grip is consistent with a footrest. The construction is fixed, with no usable storage volume. Isolated strap ends and matching root shadows were checked separately. The dark pad, light drum and curved pull remain distinct in repeated small views.",
+  "structural_review": {
+    "fastening": "Foot, drum, cushion seat and piping are regions of one closed mesh. A separate thick strap has two ends inset into the drum. Concealed anchoring is geometrically plausible. There are no exposed screws or extension through another surface.",
+    "load_path": "The crowned top narrows to radius 177 at Z 201 to 199 and transfers load through the drum to the 20 high foot. At radius 173 a vertical ray passes through continuous material from Z 20 to about 255.4. The outer reveal is limited to the rim.",
+    "stability": "The center underside is recessed to Z 3. The actual Z 0 annular contact spans radii 141 to 155 with areas 12997.86 and 12952.76 square mm on full and reduced meshes. Projected uniform volume centroid (8.376,-0.071) stays 154.67 and 154.27 mm inside their support hulls.",
+    "material_grain_direction": "Pronounced wavy bands on the pale drum change into end grain on opposing sides and straight lines on the underside. There is no isolated rotated patch across the wall. The padded crown carries a fine weave and contrasting piping. The leather-colored loop has a distinct smoother finish."
+  },
+  "measurements": {
+    "sha256": {
+      "office-footrest.glb": "7398c342652b31c806baf0655f165c13e97264b00bf65b15bfc7fd6f5dfc9e5a",
+      "office-footrest.fbx": "903c71504b7dc2fe788b4a0f975759deb7a0fdeb22e17d221021221676e4ba77",
+      "office-footrest_lod1.fbx": "49ea864d784ff637375625768f0e6a78b59bcfe5d6419c6e793eccfe802ac715",
+      "office-footrest_collider.fbx": "4d3dc9f4bebda66b16fd6086a89699254f696763cfc509c0072ddd19ef678d0e"
+    },
+    "method": "Six raw views and supplemental magnified projections, sections and bilinear map samples from the exports. Dimensions in mm, Y-up source metres converted by (X,-Z,Y) x 1000. Component indices are zero-based in FBX connectivity order. Triangle indices use polygon order and fan diagonals unless specified. Static mesh and texture assessment only.",
+    "geometry": "406.998 x 390 x 270. Radial origin (8.49907,0). GLB and full FBX 5232 triangles with identical positions. LOD1 3048. Two closed positive-volume solids per level. No duplicate faces, same-plane overlays or strict self-crossings. 84 full and 76 reduced edge crossings all at strap roots. Minimum normal dot 0.94332. Tangent lengths 0.999939 to 1.000069 in GLB.",
+    "uv": "Both UV layers match within each export and stay inside the tile. No collapsed triangles or positive-area overlaps. Coverage 74.6537% full, 74.6411% reduced. Full GLB and FBX UV difference below 3e-8.",
+    "maps": "2048 square. Embedded color, normals and ORM match the corresponding maps. Metallic-smoothness channels agree. Across 153 samples per triangle metallic is 0. Fabric roughness 224, strap 118 to 120, floor pad below Z 2 at 209 to 210. Sampled wood RGB between 191/172/142 and 218/201/174 at Z 25 to 190. No brown strap color on exposed upholstery or pale wall.",
+    "collider": "Closed 33 vertex, 62 triangle convex approximation with maximum convex plane residual 0.000011 mm. Eight bottom points at Z 0 span 67952.96 square mm, margin 143.06. Top reaches Z 270. The proxy bridges the bottom recess and omits the projecting grip. Maximum positive plane distances 19.62 mm for the body and 61.78 mm for the strap. The flat resting pose is preserved. The strap cannot serve as a separate collision grip."
+  },
+  "verdict": "PASS",
+  "severity_counts": {
+    "S0": 0,
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+  }
+}

@@ -1,0 +1,515 @@
+{
+  "prop_id": "kadomatsu-new-year",
+  "budget_tier": "medium",
+  "budget_range_tris": [
+    400,
+    5000
+  ],
+  "triangles": 4998,
+  "polygons": 3303,
+  "vertices": 2759,
+  "invalid_vertices": 0,
+  "degenerate_faces": 0,
+  "zero_length_edges": 0,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "loose_vertices": 0,
+  "missing_material_faces": 0,
+  "uv_layers_min": 2,
+  "bbox_min_m": [
+    -0.16222,
+    -0.15233,
+    0.0
+  ],
+  "bbox_max_m": [
+    0.16222,
+    0.15233,
+    0.613
+  ],
+  "dimensions_m": [
+    0.32443,
+    0.30467,
+    0.613
+  ],
+  "center_of_mass_m": [
+    0.00192,
+    0.01514,
+    0.15855
+  ],
+  "stability_margin_m": 0.11961,
+  "wall_mounted": false,
+  "grounded_ok": true,
+  "centered_ok": true,
+  "stable_ok": true,
+  "within_budget": true,
+  "hard_gate_pass": true,
+  "hard_gate_errors": [],
+  "parts": [
+    {
+      "name": "kadomatsu_straw_drum",
+      "triangles": 716,
+      "vertices": 360,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_kadomatsu-new-year"
+      ],
+      "bbox_min_m": [
+        -0.1205,
+        -0.108,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.1262,
+        0.139,
+        0.1918
+      ]
+    },
+    {
+      "name": "kadomatsu_soil",
+      "triangles": 94,
+      "vertices": 49,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_kadomatsu-new-year"
+      ],
+      "bbox_min_m": [
+        -0.0992,
+        -0.0864,
+        0.0095
+      ],
+      "bbox_max_m": [
+        0.1048,
+        0.1176,
+        0.174
+      ]
+    },
+    {
+      "name": "kadomatsu_culm_tall",
+      "triangles": 508,
+      "vertices": 256,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_kadomatsu-new-year"
+      ],
+      "bbox_min_m": [
+        -0.0306,
+        0.0162,
+        0.022
+      ],
+      "bbox_max_m": [
+        0.0362,
+        0.083,
+        0.613
+      ]
+    },
+    {
+      "name": "kadomatsu_culm_middle",
+      "triangles": 508,
+      "vertices": 256,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_kadomatsu-new-year"
+      ],
+      "bbox_min_m": [
+        -0.0619,
+        -0.0386,
+        0.022
+      ],
+      "bbox_max_m": [
+        0.0024,
+        0.0257,
+        0.495
+      ]
+    },
+    {
+      "name": "kadomatsu_culm_short",
+      "triangles": 364,
+      "vertices": 184,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_kadomatsu-new-year"
+      ],
+      "bbox_min_m": [
+        0.0041,
+        -0.0376,
+        0.022
+      ],
+      "bbox_max_m": [
+        0.0665,
+        0.0247,
+        0.377
+      ]
+    },
+    {
+      "name": "kadomatsu_cinched_rope",
+      "triangles": 1908,
+      "vertices": 954,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_kadomatsu-new-year"
+      ],
+      "bbox_min_m": [
+        -0.1306,
+        -0.1429,
+        0.017
+      ],
+      "bbox_max_m": [
+        0.1362,
+        0.1523,
+        0.1283
+      ]
+    },
+    {
+      "name": "kadomatsu_pine_stem_0",
+      "triangles": 36,
+      "vertices": 20,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_kadomatsu-new-year"
+      ],
+      "bbox_min_m": [
+        -0.0004,
+        -0.0942,
+        0.1375
+      ],
+      "bbox_max_m": [
+        0.0068,
+        -0.0567,
+        0.2246
+      ]
+    },
+    {
+      "name": "kadomatsu_pine_needles_0",
+      "triangles": 144,
+      "vertices": 120,
+      "uv_layers": 2,
+      "smooth_ratio": 0.0,
+      "materials": [
+        "M_kadomatsu-new-year"
+      ],
+      "bbox_min_m": [
+        -0.0401,
+        -0.1523,
+        0.1942
+      ],
+      "bbox_max_m": [
+        0.0489,
+        -0.0745,
+        0.3089
+      ]
+    },
+    {
+      "name": "kadomatsu_pine_stem_1",
+      "triangles": 36,
+      "vertices": 20,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_kadomatsu-new-year"
+      ],
+      "bbox_min_m": [
+        0.0709,
+        -0.0263,
+        0.1375
+      ],
+      "bbox_max_m": [
+        0.1151,
+        -0.0067,
+        0.2553
+      ]
+    },
+    {
+      "name": "kadomatsu_pine_needles_1",
+      "triangles": 144,
+      "vertices": 120,
+      "uv_layers": 2,
+      "smooth_ratio": 0.0,
+      "materials": [
+        "M_kadomatsu-new-year"
+      ],
+      "bbox_min_m": [
+        0.0882,
+        -0.0731,
+        0.1958
+      ],
+      "bbox_max_m": [
+        0.1622,
+        0.0174,
+        0.3408
+      ]
+    },
+    {
+      "name": "kadomatsu_pine_stem_2",
+      "triangles": 36,
+      "vertices": 20,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_kadomatsu-new-year"
+      ],
+      "bbox_min_m": [
+        0.0483,
+        0.0699,
+        0.1375
+      ],
+      "bbox_max_m": [
+        0.0805,
+        0.1078,
+        0.2776
+      ]
+    },
+    {
+      "name": "kadomatsu_pine_needles_2",
+      "triangles": 144,
+      "vertices": 120,
+      "uv_layers": 2,
+      "smooth_ratio": 0.0,
+      "materials": [
+        "M_kadomatsu-new-year"
+      ],
+      "bbox_min_m": [
+        0.0413,
+        0.0695,
+        0.197
+      ],
+      "bbox_max_m": [
+        0.1217,
+        0.1513,
+        0.3628
+      ]
+    },
+    {
+      "name": "kadomatsu_pine_stem_3",
+      "triangles": 36,
+      "vertices": 20,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_kadomatsu-new-year"
+      ],
+      "bbox_min_m": [
+        -0.0744,
+        0.0701,
+        0.1375
+      ],
+      "bbox_max_m": [
+        -0.0421,
+        0.1075,
+        0.2714
+      ]
+    },
+    {
+      "name": "kadomatsu_pine_needles_3",
+      "triangles": 144,
+      "vertices": 120,
+      "uv_layers": 2,
+      "smooth_ratio": 0.0,
+      "materials": [
+        "M_kadomatsu-new-year"
+      ],
+      "bbox_min_m": [
+        -0.1165,
+        0.0678,
+        0.1968
+      ],
+      "bbox_max_m": [
+        -0.0307,
+        0.1499,
+        0.359
+      ]
+    },
+    {
+      "name": "kadomatsu_pine_stem_4",
+      "triangles": 36,
+      "vertices": 20,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_kadomatsu-new-year"
+      ],
+      "bbox_min_m": [
+        -0.1108,
+        -0.0269,
+        0.1375
+      ],
+      "bbox_max_m": [
+        -0.0647,
+        -0.0066,
+        0.2557
+      ]
+    },
+    {
+      "name": "kadomatsu_pine_needles_4",
+      "triangles": 144,
+      "vertices": 120,
+      "uv_layers": 2,
+      "smooth_ratio": 0.0,
+      "materials": [
+        "M_kadomatsu-new-year"
+      ],
+      "bbox_min_m": [
+        -0.1622,
+        -0.0703,
+        0.1953
+      ],
+      "bbox_max_m": [
+        -0.0823,
+        0.0151,
+        0.3434
+      ]
+    }
+  ],
+  "built_at_utc": "2026-12-26T02:25:00.922648+00:00",
+  "blender_version": "4.5.13 LTS",
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "lod1_triangles": 4302,
+  "collider_triangles": 44,
+  "collider_mode": "grounded_convex",
+  "has_glass": false,
+  "has_emission": false,
+  "files": {
+    "fbx": {
+      "name": "kadomatsu-new-year.fbx",
+      "bytes": 482940,
+      "sha256": "ec8dcf47f829dd80deaf9f002206d11788af8c888dcd19d19ea54ac46a9aa5ec"
+    },
+    "glb": {
+      "name": "kadomatsu-new-year.glb",
+      "bytes": 3249452,
+      "sha256": "17e4e3cf66530919586a78378c191cfbe83b3d671edd4c3e85f2403733885cab"
+    },
+    "collider": {
+      "name": "kadomatsu-new-year_collider.fbx",
+      "bytes": 12812,
+      "sha256": "02e3283ffd39ba1b3168b33f4838cd81b9c8fc21ad8281eb25d0d123ff6b40f8"
+    },
+    "lod1": {
+      "name": "kadomatsu-new-year_lod1.fbx",
+      "bytes": 446204,
+      "sha256": "b61f3f0767c1c94538c8dc1314ef4fccb8cda5944851efe414f78075f071b4e8"
+    }
+  },
+  "textures": {
+    "albedo": {
+      "name": "albedo.png",
+      "bytes": 951270
+    },
+    "roughness": {
+      "name": "roughness.png",
+      "bytes": 324446
+    },
+    "metallic": {
+      "name": "metallic.png",
+      "bytes": 1097
+    },
+    "normal": {
+      "name": "normal.png",
+      "bytes": 865420
+    },
+    "ao": {
+      "name": "ao.png",
+      "bytes": 398115
+    },
+    "metallic_smoothness": {
+      "name": "metallic_smoothness.png",
+      "bytes": 444917
+    }
+  },
+  "reimport": {
+    "fbx": {
+      "ok": true,
+      "file": "kadomatsu-new-year.fbx",
+      "file_bytes": 482940,
+      "mesh_objects": 1,
+      "vertices": 2759,
+      "triangles": 4998,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_kadomatsu-new-year"
+      ],
+      "bbox_min_m": [
+        -0.16222,
+        -0.15233,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.16222,
+        0.15233,
+        0.613
+      ],
+      "dimensions_m": [
+        0.32443,
+        0.30467,
+        0.613
+      ]
+    },
+    "lod1": {
+      "ok": true,
+      "file": "kadomatsu-new-year_lod1.fbx",
+      "file_bytes": 446204,
+      "mesh_objects": 1,
+      "vertices": 2411,
+      "triangles": 4302,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_kadomatsu-new-year"
+      ],
+      "bbox_min_m": [
+        -0.16222,
+        -0.15233,
+        -1e-05
+      ],
+      "bbox_max_m": [
+        0.16222,
+        0.15233,
+        0.61256
+      ],
+      "dimensions_m": [
+        0.32443,
+        0.30467,
+        0.61257
+      ]
+    },
+    "glb": {
+      "ok": true,
+      "file": "kadomatsu-new-year.glb",
+      "file_bytes": 3249452,
+      "mesh_objects": 1,
+      "vertices": 5499,
+      "triangles": 4998,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_kadomatsu-new-year"
+      ],
+      "bbox_min_m": [
+        -0.16222,
+        -0.15233,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.16222,
+        0.15233,
+        0.613
+      ],
+      "dimensions_m": [
+        0.32443,
+        0.30467,
+        0.613
+      ]
+    }
+  }
+}

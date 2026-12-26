@@ -1,0 +1,215 @@
+{
+  "prop_id": "hagoita-paddle",
+  "budget_tier": "small",
+  "budget_range_tris": [
+    150,
+    2000
+  ],
+  "triangles": 1972,
+  "polygons": 986,
+  "vertices": 988,
+  "invalid_vertices": 0,
+  "degenerate_faces": 0,
+  "zero_length_edges": 0,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "loose_vertices": 0,
+  "missing_material_faces": 0,
+  "uv_layers_min": 2,
+  "bbox_min_m": [
+    -0.07,
+    -0.15,
+    0.0
+  ],
+  "bbox_max_m": [
+    0.07,
+    0.15,
+    0.016
+  ],
+  "dimensions_m": [
+    0.14,
+    0.3,
+    0.016
+  ],
+  "center_of_mass_m": [
+    0.0,
+    0.03427,
+    0.008
+  ],
+  "stability_margin_m": 0.05277,
+  "wall_mounted": false,
+  "grounded_ok": true,
+  "centered_ok": true,
+  "stable_ok": true,
+  "within_budget": true,
+  "hard_gate_pass": true,
+  "hard_gate_errors": [],
+  "parts": [
+    {
+      "name": "Hagoita",
+      "triangles": 1972,
+      "vertices": 988,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_hagoita-paddle"
+      ],
+      "bbox_min_m": [
+        -0.07,
+        -0.15,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.07,
+        0.15,
+        0.016
+      ]
+    }
+  ],
+  "built_at_utc": "2026-12-26T02:03:46.294820+00:00",
+  "blender_version": "4.5.13 LTS",
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "lod1_triangles": 860,
+  "collider_triangles": 52,
+  "collider_mode": "grounded_convex",
+  "has_glass": false,
+  "has_emission": false,
+  "files": {
+    "fbx": {
+      "name": "hagoita-paddle.fbx",
+      "bytes": 164140,
+      "sha256": "7fd299f74ea4290719d672b2c4505e62208f532d9eac93b28014f9af9fe4da9a"
+    },
+    "glb": {
+      "name": "hagoita-paddle.glb",
+      "bytes": 1771208,
+      "sha256": "e13c97694ff9232aa93f0ace1e6982c1c6cbeaed5c9ccdcadf3d92a6a9f9c740"
+    },
+    "collider": {
+      "name": "hagoita-paddle_collider.fbx",
+      "bytes": 12748,
+      "sha256": "3cf54811b401ba03bebd66cda3c96101661153b6a11b0a0730fcbf78798bce37"
+    },
+    "lod1": {
+      "name": "hagoita-paddle_lod1.fbx",
+      "bytes": 85804,
+      "sha256": "ad04957acf3e06b65155079f25d1aa1dc05c0016a0ad20959add3b99b948be5b"
+    }
+  },
+  "textures": {
+    "albedo": {
+      "name": "albedo.png",
+      "bytes": 678888
+    },
+    "roughness": {
+      "name": "roughness.png",
+      "bytes": 345693
+    },
+    "metallic": {
+      "name": "metallic.png",
+      "bytes": 1097
+    },
+    "normal": {
+      "name": "normal.png",
+      "bytes": 345763
+    },
+    "ao": {
+      "name": "ao.png",
+      "bytes": 27715
+    },
+    "metallic_smoothness": {
+      "name": "metallic_smoothness.png",
+      "bytes": 507909
+    }
+  },
+  "reimport": {
+    "fbx": {
+      "ok": true,
+      "file": "hagoita-paddle.fbx",
+      "file_bytes": 164140,
+      "mesh_objects": 1,
+      "vertices": 988,
+      "triangles": 1972,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_hagoita-paddle"
+      ],
+      "bbox_min_m": [
+        -0.07,
+        -0.15,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.07,
+        0.15,
+        0.016
+      ],
+      "dimensions_m": [
+        0.14,
+        0.3,
+        0.016
+      ]
+    },
+    "lod1": {
+      "ok": true,
+      "file": "hagoita-paddle_lod1.fbx",
+      "file_bytes": 85804,
+      "mesh_objects": 1,
+      "vertices": 432,
+      "triangles": 860,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_hagoita-paddle"
+      ],
+      "bbox_min_m": [
+        -0.07,
+        -0.15,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.07,
+        0.15,
+        0.016
+      ],
+      "dimensions_m": [
+        0.14,
+        0.3,
+        0.016
+      ]
+    },
+    "glb": {
+      "ok": true,
+      "file": "hagoita-paddle.glb",
+      "file_bytes": 1771208,
+      "mesh_objects": 1,
+      "vertices": 1064,
+      "triangles": 1972,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_hagoita-paddle"
+      ],
+      "bbox_min_m": [
+        -0.07,
+        -0.15,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.07,
+        0.15,
+        0.016
+      ],
+      "dimensions_m": [
+        0.14,
+        0.3,
+        0.016
+      ]
+    }
+  }
+}

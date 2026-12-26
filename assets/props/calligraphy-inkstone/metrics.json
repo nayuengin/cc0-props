@@ -1,0 +1,215 @@
+{
+  "prop_id": "calligraphy-inkstone",
+  "budget_tier": "small",
+  "budget_range_tris": [
+    150,
+    2000
+  ],
+  "triangles": 1004,
+  "polygons": 524,
+  "vertices": 504,
+  "invalid_vertices": 0,
+  "degenerate_faces": 0,
+  "zero_length_edges": 0,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "loose_vertices": 0,
+  "missing_material_faces": 0,
+  "uv_layers_min": 2,
+  "bbox_min_m": [
+    -0.073,
+    -0.038,
+    0.0
+  ],
+  "bbox_max_m": [
+    0.073,
+    0.038,
+    0.023
+  ],
+  "dimensions_m": [
+    0.146,
+    0.076,
+    0.023
+  ],
+  "center_of_mass_m": [
+    0.00173,
+    -0.0,
+    0.01019
+  ],
+  "stability_margin_m": 0.038,
+  "wall_mounted": false,
+  "grounded_ok": true,
+  "centered_ok": true,
+  "stable_ok": true,
+  "within_budget": true,
+  "hard_gate_pass": true,
+  "hard_gate_errors": [],
+  "parts": [
+    {
+      "name": "Suzuri",
+      "triangles": 1004,
+      "vertices": 504,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_calligraphy-inkstone"
+      ],
+      "bbox_min_m": [
+        -0.073,
+        -0.038,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.073,
+        0.038,
+        0.023
+      ]
+    }
+  ],
+  "built_at_utc": "2026-12-26T02:28:26.579465+00:00",
+  "blender_version": "4.5.13 LTS",
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "lod1_triangles": 672,
+  "collider_triangles": 60,
+  "collider_mode": "grounded_convex",
+  "has_glass": false,
+  "has_emission": false,
+  "files": {
+    "fbx": {
+      "name": "calligraphy-inkstone.fbx",
+      "bytes": 91516,
+      "sha256": "0dcd8f08fc8250cb8763536f71319496852dbf03121345d34e5dbe60354af3ab"
+    },
+    "glb": {
+      "name": "calligraphy-inkstone.glb",
+      "bytes": 1488200,
+      "sha256": "7a0ed4408c46e1dfe2d538e653a9c7bccd5d5ff188d5d18bd359c25e20f487d7"
+    },
+    "collider": {
+      "name": "calligraphy-inkstone_collider.fbx",
+      "bytes": 13132,
+      "sha256": "12d1a1984b091127fcf04cefb9f23e848a1f825956d20a8c51355e3cc48913dd"
+    },
+    "lod1": {
+      "name": "calligraphy-inkstone_lod1.fbx",
+      "bytes": 76428,
+      "sha256": "bb2610427376d1b0de4dd39e7efcc6084bf6f13bc116b6dd0e302f66eca1c6ec"
+    }
+  },
+  "textures": {
+    "albedo": {
+      "name": "albedo.png",
+      "bytes": 365691
+    },
+    "roughness": {
+      "name": "roughness.png",
+      "bytes": 7303
+    },
+    "metallic": {
+      "name": "metallic.png",
+      "bytes": 1097
+    },
+    "normal": {
+      "name": "normal.png",
+      "bytes": 771524
+    },
+    "ao": {
+      "name": "ao.png",
+      "bytes": 158415
+    },
+    "metallic_smoothness": {
+      "name": "metallic_smoothness.png",
+      "bytes": 11342
+    }
+  },
+  "reimport": {
+    "fbx": {
+      "ok": true,
+      "file": "calligraphy-inkstone.fbx",
+      "file_bytes": 91516,
+      "mesh_objects": 1,
+      "vertices": 504,
+      "triangles": 1004,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_calligraphy-inkstone"
+      ],
+      "bbox_min_m": [
+        -0.073,
+        -0.038,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.073,
+        0.038,
+        0.023
+      ],
+      "dimensions_m": [
+        0.146,
+        0.076,
+        0.023
+      ]
+    },
+    "lod1": {
+      "ok": true,
+      "file": "calligraphy-inkstone_lod1.fbx",
+      "file_bytes": 76428,
+      "mesh_objects": 1,
+      "vertices": 338,
+      "triangles": 672,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_calligraphy-inkstone"
+      ],
+      "bbox_min_m": [
+        -0.073,
+        -0.038,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.073,
+        0.038,
+        0.023
+      ],
+      "dimensions_m": [
+        0.146,
+        0.076,
+        0.023
+      ]
+    },
+    "glb": {
+      "ok": true,
+      "file": "calligraphy-inkstone.glb",
+      "file_bytes": 1488200,
+      "mesh_objects": 1,
+      "vertices": 557,
+      "triangles": 1004,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_calligraphy-inkstone"
+      ],
+      "bbox_min_m": [
+        -0.073,
+        -0.038,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.073,
+        0.038,
+        0.023
+      ],
+      "dimensions_m": [
+        0.146,
+        0.076,
+        0.023
+      ]
+    }
+  }
+}

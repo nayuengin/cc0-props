@@ -5,6 +5,7 @@ import type { CatalogData, PropItem } from './types';
 import { PropViewer3D, type ViewMode } from './viewer3d';
 
 const catalog = catalogJson as unknown as CatalogData;
+const categories = catalog.categories.filter((c) => c.count > 0);
 const BASE = import.meta.env.BASE_URL || './';
 
 const VIEW_LABEL_KEYS: Record<string, string> = {
@@ -109,7 +110,7 @@ function propDesc(p: PropItem): string {
 }
 
 function categoryName(catId: string): string {
-  const found = catalog.categories.find((c) => c.id === catId);
+  const found = categories.find((c) => c.id === catId);
   if (found === undefined) {
     return catId;
   }
@@ -170,7 +171,9 @@ function applyI18n(): void {
   document.querySelectorAll<HTMLElement>('[data-i18n]').forEach((el) => {
     const k = el.dataset.i18n;
     if (k !== undefined && DICT[currentLang][k] !== undefined) {
-      el.textContent = DICT[currentLang][k];
+      el.textContent = DICT[currentLang][k]
+        .replace('{{total_props}}', String(catalog.total_props))
+        .replace('{{total_categories}}', String(categories.length));
     }
   });
   document.querySelectorAll<HTMLInputElement>('[data-i18n-placeholder]').forEach((el) => {
@@ -197,7 +200,6 @@ function applyI18n(): void {
 }
 
 function renderStats(): void {
-  const nonEmptyCats = catalog.categories.filter((c) => c.count > 0).length;
   const elProps = document.getElementById('statTotalProps');
   const elCats = document.getElementById('statTotalCats');
   const elArch = document.getElementById('heroArchiveCount');
@@ -205,7 +207,7 @@ function renderStats(): void {
     elProps.textContent = `${catalog.total_props}`;
   }
   if (elCats !== null) {
-    elCats.textContent = `${nonEmptyCats}`;
+    elCats.textContent = String(categories.length);
   }
   if (elArch !== null) {
     elArch.textContent = `${catalog.total_props} CC0 MODELS · UNITY & 3D GAMES`;
@@ -377,13 +379,18 @@ function getFilteredProps(): PropItem[] {
       return false;
     }
 
+    if (q.startsWith('#')) {
+      return p.tags.some((tag) => tag.toLowerCase() === q.slice(1));
+    }
     if (q !== '') {
+      const category = categories.find((c) => c.id === p.category);
       const hay = [
         p.id,
         p.name_ja,
         p.name_en,
         p.category,
-        categoryName(p.category),
+        category?.name_ja,
+        category?.name_en,
         p.description_ja,
         p.description_en,
         ...p.tags,
@@ -449,10 +456,7 @@ function renderCategories(): void {
   };
 
   strip.appendChild(makePill('all', t('allCategory'), catalog.total_props));
-  for (const cat of catalog.categories) {
-    if (cat.count === 0) {
-      continue;
-    }
+  for (const cat of categories) {
     strip.appendChild(makePill(cat.id, currentLang === 'ja' ? cat.name_ja : cat.name_en, cat.count));
   }
 }
@@ -551,8 +555,8 @@ function renderPacks(): void {
   }
   grid.innerHTML = '';
 
-  for (const cat of catalog.categories) {
-    if (cat.count === 0 || !cat.pack_zip_file) {
+  for (const cat of categories) {
+    if (!cat.pack_zip_file) {
       continue;
     }
     const card = document.createElement('article');
@@ -686,11 +690,11 @@ function populateDialogMeta(prop: PropItem): void {
       b.textContent = `#${tag}`;
       b.addEventListener('click', () => {
         closeDialog();
+        searchQuery = `#${tag}`;
         const inp = document.getElementById('searchInput') as HTMLInputElement | null;
         if (inp !== null) {
-          inp.value = tag;
+          inp.value = searchQuery;
         }
-        searchQuery = tag;
         renderGrid();
         revealResults(true);
       });
@@ -1015,7 +1019,7 @@ function initControls(): void {
 function boot(): void {
   const params = new URLSearchParams(window.location.search);
   const initialCat = params.get('category');
-  if (initialCat !== null && catalog.categories.some((c) => c.id === initialCat && c.count > 0)) {
+  if (initialCat !== null && categories.some((c) => c.id === initialCat)) {
     selectedCategory = initialCat;
   }
   const initialQuery = params.get('q');

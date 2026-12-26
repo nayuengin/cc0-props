@@ -1,0 +1,59 @@
+{
+  "id": "toothbrush-holder",
+  "name_ja": "染付の歯ブラシ立て",
+  "name_en": "Cobalt Porcelain Toothbrush Holder",
+  "category": "wellness",
+  "budget_tier": "small",
+  "tags": [
+    "歯ブラシ立て",
+    "洗面台",
+    "洗面所",
+    "浴室",
+    "磁器",
+    "白磁",
+    "藍色",
+    "コップ",
+    "染付",
+    "bathroom",
+    "porcelain",
+    "toothbrush",
+    "toothbrush holder",
+    "washbasin",
+    "vanity",
+    "cup"
+  ],
+  "description_ja": "白磁に藍色の縦縞を引いた、高さ9.3cmの歯ブラシ立てです。口が少し広がり、底には釉薬を掛けずに仕上げた高台があります。",
+  "description_en": "A 93 mm porcelain toothbrush holder for a washstand, with tapered cobalt brush marks, a flared rim and an unglazed foot ring.",
+  "license": "CC0-1.0",
+  "triangles": 1984,
+  "lod1_triangles": 1488,
+  "collider_triangles": 76,
+  "dimensions_m": [
+    0.084,
+    0.084,
+    0.093
+  ],
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "has_glass": false,
+  "has_emission": false,
+  "formats": [
+    "fbx",
+    "glb",
+    "collider",
+    "lod1",
+    "unitypackage"
+  ],
+  "pbr_maps": [
+    "albedo",
+    "ao",
+    "metallic",
+    "metallic_smoothness",
+    "normal",
+    "roughness"
+  ],
+  "script_path": "scripts/props/wellness/toothbrush-holder.py",
+  "hard_gate_pass": true,
+  "unity_verified": true,
+  "unity_version": "2022.3.22f1"
+}

@@ -1,0 +1,185 @@
+{
+  "prop_id": "gold-byobu-screen",
+  "round": 1,
+  "reviewed_at": "2026-12-26T11:33:35+09:00",
+  "blind_identification": "A six-panel hinged Japanese gold folding screen in a zigzag, with plum blossoms across black-framed panels.",
+  "evidence_inspected": [
+    "01_hero_blind.png",
+    "02_multiview_sheet.png",
+    "03_clay_wire_sheet.png",
+    "04_closeup_joints.png",
+    "05_cross_section.png",
+    "06_export_reimport_compare.png"
+  ],
+  "parts_checked": [
+    {
+      "id": "1",
+      "name": "Framed leaf 1 from left, decorated face, stiles, dark backing and ground rail",
+      "status": "PASS"
+    },
+    {
+      "id": "2",
+      "name": "Framed leaf 2 from left, decorated face, stiles, dark backing and ground rail",
+      "status": "PASS"
+    },
+    {
+      "id": "3",
+      "name": "Framed leaf 3 from left, decorated face, stiles, dark backing and ground rail",
+      "status": "PASS"
+    },
+    {
+      "id": "4",
+      "name": "Framed leaf 4 from left, decorated face, stiles, dark backing and ground rail",
+      "status": "PASS"
+    },
+    {
+      "id": "5",
+      "name": "Framed leaf 5 from left, decorated face, stiles, dark backing and ground rail",
+      "status": "PASS"
+    },
+    {
+      "id": "6",
+      "name": "Framed leaf 6 from left, decorated face, stiles, dark backing and ground rail",
+      "status": "PASS"
+    },
+    {
+      "id": "H1",
+      "name": "Upper and lower fittings between leaves 1 and 2",
+      "status": "PASS"
+    },
+    {
+      "id": "H2",
+      "name": "Upper and lower fittings between leaves 2 and 3",
+      "status": "PASS"
+    },
+    {
+      "id": "H3",
+      "name": "Upper and lower fittings between leaves 3 and 4",
+      "status": "PASS"
+    },
+    {
+      "id": "H4",
+      "name": "Upper and lower fittings between leaves 4 and 5",
+      "status": "PASS"
+    },
+    {
+      "id": "H5",
+      "name": "Upper and lower fittings between leaves 5 and 6",
+      "status": "PASS"
+    }
+  ],
+  "joints_checked": [
+    {
+      "id": "J01",
+      "pair": "Leaves 1 and 2, lower fitting",
+      "intent": "Bridge adjacent stiles",
+      "status": "PASS",
+      "note": "X -175.403, Z28 to 50. Barrel faces front. Section through the attachment has no internal break across the central 18.39, with visible caps and continuous flanks. Normal-to-screen depth near axis 5.20 full and 4.51 reduced. Open rail gap 2.70 at the fold centerline below the hardware."
+    },
+    {
+      "id": "J02",
+      "pair": "Leaves 1 and 2, upper fitting",
+      "intent": "Bridge adjacent stiles",
+      "status": "PASS",
+      "note": "X -175.403, Z160 to 182. Barrel faces front. Section through the attachment has no internal break across the central 18.39, with visible caps and continuous flanks. Normal-to-screen depth near axis 5.20 full and 4.51 reduced. Open rail gap 2.70 at the fold centerline below the hardware."
+    },
+    {
+      "id": "J03",
+      "pair": "Leaves 2 and 3, lower fitting",
+      "intent": "Bridge adjacent stiles",
+      "status": "PASS",
+      "note": "X -87.701, Z28 to 50. Barrel faces rear. Section through the attachment has no internal break across the central 22.02, with visible caps and continuous flanks. Normal-to-screen depth near axis 5.20 full and 4.51 reduced. Open rail gap 2.70 at the fold centerline below the hardware."
+    },
+    {
+      "id": "J04",
+      "pair": "Leaves 2 and 3, upper fitting",
+      "intent": "Bridge adjacent stiles",
+      "status": "PASS",
+      "note": "X -87.701, Z160 to 182. Barrel faces rear. Section through the attachment has no internal break across the central 22.02, with visible caps and continuous flanks. Normal-to-screen depth near axis 5.20 full and 4.51 reduced. Open rail gap 2.70 at the fold centerline below the hardware."
+    },
+    {
+      "id": "J05",
+      "pair": "Leaves 3 and 4, lower fitting",
+      "intent": "Bridge adjacent stiles",
+      "status": "PASS",
+      "note": "X 0.000, Z28 to 50. Barrel faces front. Section through the attachment has no internal break across the central 18.39, with visible caps and continuous flanks. Normal-to-screen depth near axis 5.20 full and 4.51 reduced. Open rail gap 2.70 at the fold centerline below the hardware."
+    },
+    {
+      "id": "J06",
+      "pair": "Leaves 3 and 4, upper fitting",
+      "intent": "Bridge adjacent stiles",
+      "status": "PASS",
+      "note": "X 0.000, Z160 to 182. Barrel faces front. Section through the attachment has no internal break across the central 18.39, with visible caps and continuous flanks. Normal-to-screen depth near axis 5.20 full and 4.51 reduced. Open rail gap 2.70 at the fold centerline below the hardware."
+    },
+    {
+      "id": "J07",
+      "pair": "Leaves 4 and 5, lower fitting",
+      "intent": "Bridge adjacent stiles",
+      "status": "PASS",
+      "note": "X 87.701, Z28 to 50. Barrel faces rear. Section through the attachment has no internal break across the central 22.02, with visible caps and continuous flanks. Normal-to-screen depth near axis 5.20 full and 4.51 reduced. Open rail gap 2.70 at the fold centerline below the hardware."
+    },
+    {
+      "id": "J08",
+      "pair": "Leaves 4 and 5, upper fitting",
+      "intent": "Bridge adjacent stiles",
+      "status": "PASS",
+      "note": "X 87.701, Z160 to 182. Barrel faces rear. Section through the attachment has no internal break across the central 22.02, with visible caps and continuous flanks. Normal-to-screen depth near axis 5.20 full and 4.51 reduced. Open rail gap 2.70 at the fold centerline below the hardware."
+    },
+    {
+      "id": "J09",
+      "pair": "Leaves 5 and 6, lower fitting",
+      "intent": "Bridge adjacent stiles",
+      "status": "PASS",
+      "note": "X 175.403, Z28 to 50. Barrel faces front. Section through the attachment has no internal break across the central 18.39, with visible caps and continuous flanks. Normal-to-screen depth near axis 5.20 full and 4.51 reduced. Open rail gap 2.70 at the fold centerline below the hardware."
+    },
+    {
+      "id": "J10",
+      "pair": "Leaves 5 and 6, upper fitting",
+      "intent": "Bridge adjacent stiles",
+      "status": "PASS",
+      "note": "X 175.403, Z160 to 182. Barrel faces front. Section through the attachment has no internal break across the central 18.39, with visible caps and continuous flanks. Normal-to-screen depth near axis 5.20 full and 4.51 reduced. Open rail gap 2.70 at the fold centerline below the hardware."
+    },
+    {
+      "id": "J11",
+      "pair": "All six decorated fields to rails",
+      "intent": "Shallow inset",
+      "status": "PASS",
+      "note": "Measured each center perpendicular to its leaf at 4.53 on both levels. Full rails 5.00 at Z2.1 and 207.7. Reduced rails retain 4.83 and 4.81 respectively, with a visible border."
+    },
+    {
+      "id": "J12",
+      "pair": "All six bottom rails to floor and proxy",
+      "intent": "Static support",
+      "status": "PASS",
+      "note": "The six Z0 contact strips remain on the floor at both levels. Proxy bottom and top planes coincide with the display extrema."
+    }
+  ],
+  "findings": [],
+  "summary": "Six alternating leaves, an uninterrupted visual path of blossom-bearing branches, dark backs and ten visible brass fittings read clearly in the neutral, reduced, oblique and ten-up color and grayscale views. Inspected both faces of every hinge at both levels. The shallow relief of the panel fields and lighter edge facets on the reduced barrels are consistent with the static screen.",
+  "structural_review": {
+    "fastening": "Two modeled bridges at each fold join neighboring rails. All ten have ends, caps and a rounded exposed side. Knuckle lines are surface detail. A single connected static pose, with no independently articulating leaves.",
+    "load_path": "Each panel bears directly on its own bottom rail. Upper and lower fittings tie adjacent stiles into a zigzag. Cutting connectivity along the five joints leaves exactly six parts on both meshes.",
+    "stability": "Six base strips each cover 343.803 square mm at Z0. Combined area 2062.82. The uniform-density centroid projects at Y0.179 full and 0.194 reduced, inside the support hull with margins 12.832 and 12.817.",
+    "material_grain_direction": "Subtle gold squares continue across each picture field. The trunk climbs from the left with thinner offshoots and varied blossoms at the folds. Lacquer rails surround the prints. Matte backs and reflective barrels remain distinct and the dark backs show no misplaced flowers."
+  },
+  "measurements": {
+    "sha256": {
+      "gold-byobu-screen.glb": "d80a0e9b89b8ad076b8e20e8ff347355804592558555f59ef593193255e6706b",
+      "gold-byobu-screen.fbx": "0e5b1dc6a69b9ff29f49121817e8c03412c2b0743061f6b2f804578e2f5d90c3",
+      "gold-byobu-screen_lod1.fbx": "6222b35d4353357497888e6a4c2b7655710dffef92b075f59a29f838fa37f3b0",
+      "gold-byobu-screen_collider.fbx": "ea9e4e01f8b222d12abf8582302b5d302aaa6002ea87263d8b30e90c35980342"
+    },
+    "method": "Six raw views and supplemental magnified projections, sections and bilinear map samples from the exports. Dimensions in mm, Y-up source metres converted by (X,-Z,Y) x 1000. Component indices are zero-based in FBX connectivity order. Triangle indices use polygon order and fan diagonals unless specified. Static mesh and texture assessment only.",
+    "geometry": "524.498 x 29.196 x 210 full, depth 28.880 reduced. GLB and full FBX 1960 triangles, reduced 1616. Both form one consistently oriented closed shell with five through openings. No repeated faces, coplanar overlaps or strict self crossings. Full positions agree, maximum normal delta under 0.000056. Minimum face to corner dot 0.847 on both.",
+    "uv": "UV0 and UV1 coincide. All three exports have zero overlap or collapse. Coverage 72.187% full and 72.035% reduced. Principal stretch above 2 affects less than 0.8% of area at either level. Full UV differences below 0.00000003.",
+    "maps": "Matching embedded and external 1024 square base, normal, ORM and metallic/smoothness packing. Samples at 153 sites per triangle and across the panels show metal 209 on fittings, 149 on gold fields, 0 on branch, frame and back. Roughness near 69 on rails, 168 to 173 at the sampled centers of backs. No bleed across the reveal.",
+    "collider": "Static convex envelope, 20 vertices and 36 triangles. Six Z0 points support 11712.66 square mm with 12.832 margin. The top reaches Z210. Fills the narrow folds and misses the outermost details by up to 0.9843 along a hull normal. No base offset."
+  },
+  "verdict": "PASS",
+  "severity_counts": {
+    "S0": 0,
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+  }
+}

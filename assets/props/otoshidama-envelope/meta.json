@@ -1,0 +1,60 @@
+{
+  "id": "otoshidama-envelope",
+  "name_ja": "紅梅のお年玉袋",
+  "name_en": "Plum Blossom Otoshidama Envelope",
+  "category": "new-year",
+  "budget_tier": "small",
+  "tags": [
+    "正月",
+    "お年玉",
+    "お年玉袋",
+    "ぽち袋",
+    "ポチ袋",
+    "封筒",
+    "梅",
+    "和紙",
+    "紅梅",
+    "和風",
+    "new year",
+    "otoshidama",
+    "pochi bukuro",
+    "envelope",
+    "gift",
+    "plum blossom",
+    "washi"
+  ],
+  "description_ja": "生成りの和紙に紅梅と金・紅の帯をあしらった、縦12.5cmのぽち袋です。封を閉じた形で、裏に上下の折り返しと紙の合わせ目があります。",
+  "description_en": "A 12.5 cm Japanese New Year gift envelope with a red plum blossom and two narrow bands. The closed packet rests on its folded flaps.",
+  "license": "CC0-1.0",
+  "triangles": 1616,
+  "lod1_triangles": 688,
+  "collider_triangles": 22,
+  "dimensions_m": [
+    0.065,
+    0.125,
+    0.003
+  ],
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "has_glass": false,
+  "has_emission": false,
+  "formats": [
+    "fbx",
+    "glb",
+    "collider",
+    "lod1",
+    "unitypackage"
+  ],
+  "pbr_maps": [
+    "albedo",
+    "ao",
+    "metallic",
+    "metallic_smoothness",
+    "normal",
+    "roughness"
+  ],
+  "script_path": "scripts/props/new-year/otoshidama-envelope.py",
+  "hard_gate_pass": true,
+  "unity_verified": true,
+  "unity_version": "2022.3.22f1"
+}

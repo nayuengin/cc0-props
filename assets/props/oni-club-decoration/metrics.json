@@ -1,0 +1,215 @@
+{
+  "prop_id": "oni-club-decoration",
+  "budget_tier": "small",
+  "budget_range_tris": [
+    150,
+    2000
+  ],
+  "triangles": 1984,
+  "polygons": 1104,
+  "vertices": 994,
+  "invalid_vertices": 0,
+  "degenerate_faces": 0,
+  "zero_length_edges": 0,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "loose_vertices": 0,
+  "missing_material_faces": 0,
+  "uv_layers_min": 2,
+  "bbox_min_m": [
+    -0.041,
+    -0.041,
+    0.0
+  ],
+  "bbox_max_m": [
+    0.041,
+    0.041,
+    0.24
+  ],
+  "dimensions_m": [
+    0.082,
+    0.082,
+    0.24
+  ],
+  "center_of_mass_m": [
+    0.0,
+    -0.0,
+    0.08891
+  ],
+  "stability_margin_m": 0.02217,
+  "wall_mounted": false,
+  "grounded_ok": true,
+  "centered_ok": true,
+  "stable_ok": true,
+  "within_budget": true,
+  "hard_gate_pass": true,
+  "hard_gate_errors": [],
+  "parts": [
+    {
+      "name": "Carved kanabo",
+      "triangles": 1984,
+      "vertices": 994,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_oni-club-decoration"
+      ],
+      "bbox_min_m": [
+        -0.041,
+        -0.041,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.041,
+        0.041,
+        0.24
+      ]
+    }
+  ],
+  "built_at_utc": "2026-12-26T02:02:30.825458+00:00",
+  "blender_version": "4.5.13 LTS",
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "lod1_triangles": 1600,
+  "collider_triangles": 76,
+  "collider_mode": "grounded_convex",
+  "has_glass": false,
+  "has_emission": false,
+  "files": {
+    "fbx": {
+      "name": "oni-club-decoration.fbx",
+      "bytes": 157020,
+      "sha256": "03f009aafda67d4125dd7b167deaab7960f63adc947422a94c81b19dce0a47cc"
+    },
+    "glb": {
+      "name": "oni-club-decoration.glb",
+      "bytes": 2071904,
+      "sha256": "1227d355e8f02196511d9e95d7ab34e913e7bdf55d26356d4898d0a03af1f41a"
+    },
+    "collider": {
+      "name": "oni-club-decoration_collider.fbx",
+      "bytes": 13292,
+      "sha256": "e6a2ae06eec0fe17c9f0902b99bbaaf42f366eb918dce198669a7a75e7f6569e"
+    },
+    "lod1": {
+      "name": "oni-club-decoration_lod1.fbx",
+      "bytes": 140300,
+      "sha256": "ac4e42fc227f1ffc849f0a7f9e7c09b945fa9c934952e2804dd0d9e7910e7c15"
+    }
+  },
+  "textures": {
+    "albedo": {
+      "name": "albedo.png",
+      "bytes": 528947
+    },
+    "roughness": {
+      "name": "roughness.png",
+      "bytes": 340511
+    },
+    "metallic": {
+      "name": "metallic.png",
+      "bytes": 7574
+    },
+    "normal": {
+      "name": "normal.png",
+      "bytes": 492718
+    },
+    "ao": {
+      "name": "ao.png",
+      "bytes": 234278
+    },
+    "metallic_smoothness": {
+      "name": "metallic_smoothness.png",
+      "bytes": 476704
+    }
+  },
+  "reimport": {
+    "fbx": {
+      "ok": true,
+      "file": "oni-club-decoration.fbx",
+      "file_bytes": 157020,
+      "mesh_objects": 1,
+      "vertices": 994,
+      "triangles": 1984,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_oni-club-decoration"
+      ],
+      "bbox_min_m": [
+        -0.041,
+        -0.041,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.041,
+        0.041,
+        0.24
+      ],
+      "dimensions_m": [
+        0.082,
+        0.082,
+        0.24
+      ]
+    },
+    "lod1": {
+      "ok": true,
+      "file": "oni-club-decoration_lod1.fbx",
+      "file_bytes": 140300,
+      "mesh_objects": 1,
+      "vertices": 802,
+      "triangles": 1600,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_oni-club-decoration"
+      ],
+      "bbox_min_m": [
+        -0.041,
+        -0.041,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.041,
+        0.041,
+        0.24
+      ],
+      "dimensions_m": [
+        0.082,
+        0.082,
+        0.24
+      ]
+    },
+    "glb": {
+      "ok": true,
+      "file": "oni-club-decoration.glb",
+      "file_bytes": 2071904,
+      "mesh_objects": 1,
+      "vertices": 1519,
+      "triangles": 1984,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_oni-club-decoration"
+      ],
+      "bbox_min_m": [
+        -0.041,
+        -0.041,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.041,
+        0.041,
+        0.24
+      ],
+      "dimensions_m": [
+        0.082,
+        0.082,
+        0.24
+      ]
+    }
+  }
+}

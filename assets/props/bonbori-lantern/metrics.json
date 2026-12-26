@@ -1,0 +1,215 @@
+{
+  "prop_id": "bonbori-lantern",
+  "budget_tier": "small",
+  "budget_range_tris": [
+    150,
+    2000
+  ],
+  "triangles": 1976,
+  "polygons": 1108,
+  "vertices": 990,
+  "invalid_vertices": 0,
+  "degenerate_faces": 0,
+  "zero_length_edges": 0,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "loose_vertices": 0,
+  "missing_material_faces": 0,
+  "uv_layers_min": 2,
+  "bbox_min_m": [
+    -0.056,
+    -0.056,
+    0.0
+  ],
+  "bbox_max_m": [
+    0.056,
+    0.056,
+    0.245
+  ],
+  "dimensions_m": [
+    0.112,
+    0.112,
+    0.245
+  ],
+  "center_of_mass_m": [
+    -0.0,
+    -0.0,
+    0.14029
+  ],
+  "stability_margin_m": 0.03371,
+  "wall_mounted": false,
+  "grounded_ok": true,
+  "centered_ok": true,
+  "stable_ok": true,
+  "within_budget": true,
+  "hard_gate_pass": true,
+  "hard_gate_errors": [],
+  "parts": [
+    {
+      "name": "Bonbori",
+      "triangles": 1976,
+      "vertices": 990,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_bonbori-lantern"
+      ],
+      "bbox_min_m": [
+        -0.056,
+        -0.056,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.056,
+        0.056,
+        0.245
+      ]
+    }
+  ],
+  "built_at_utc": "2026-12-26T02:22:25.543889+00:00",
+  "blender_version": "4.5.13 LTS",
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "lod1_triangles": 1240,
+  "collider_triangles": 96,
+  "collider_mode": "compound",
+  "has_glass": false,
+  "has_emission": false,
+  "files": {
+    "fbx": {
+      "name": "bonbori-lantern.fbx",
+      "bytes": 150364,
+      "sha256": "99599640752acb0cf7f8f635a673722c17fe4066451723a61b607b654cdc9e0f"
+    },
+    "glb": {
+      "name": "bonbori-lantern.glb",
+      "bytes": 2222628,
+      "sha256": "d790dedeaf44a9f5bde93d00d6efa647c86290c02f2fe5b8f6d382930bd5546d"
+    },
+    "collider": {
+      "name": "bonbori-lantern_collider.fbx",
+      "bytes": 16220,
+      "sha256": "2c19cd434d3638343ffc8206412c3c91de9b8c003237608aa042f602731cfac3"
+    },
+    "lod1": {
+      "name": "bonbori-lantern_lod1.fbx",
+      "bytes": 104236,
+      "sha256": "f93f2a7823d7797ad3f9f98c63615ff33041c668d3358ac6b141ef45a143d799"
+    }
+  },
+  "textures": {
+    "albedo": {
+      "name": "albedo.png",
+      "bytes": 703738
+    },
+    "roughness": {
+      "name": "roughness.png",
+      "bytes": 394737
+    },
+    "metallic": {
+      "name": "metallic.png",
+      "bytes": 5060
+    },
+    "normal": {
+      "name": "normal.png",
+      "bytes": 474083
+    },
+    "ao": {
+      "name": "ao.png",
+      "bytes": 213011
+    },
+    "metallic_smoothness": {
+      "name": "metallic_smoothness.png",
+      "bytes": 559491
+    }
+  },
+  "reimport": {
+    "fbx": {
+      "ok": true,
+      "file": "bonbori-lantern.fbx",
+      "file_bytes": 150364,
+      "mesh_objects": 1,
+      "vertices": 990,
+      "triangles": 1976,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_bonbori-lantern"
+      ],
+      "bbox_min_m": [
+        -0.056,
+        -0.056,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.056,
+        0.056,
+        0.245
+      ],
+      "dimensions_m": [
+        0.112,
+        0.112,
+        0.245
+      ]
+    },
+    "lod1": {
+      "ok": true,
+      "file": "bonbori-lantern_lod1.fbx",
+      "file_bytes": 104236,
+      "mesh_objects": 1,
+      "vertices": 622,
+      "triangles": 1240,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_bonbori-lantern"
+      ],
+      "bbox_min_m": [
+        -0.056,
+        -0.056,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.056,
+        0.056,
+        0.245
+      ],
+      "dimensions_m": [
+        0.112,
+        0.112,
+        0.245
+      ]
+    },
+    "glb": {
+      "ok": true,
+      "file": "bonbori-lantern.glb",
+      "file_bytes": 2222628,
+      "mesh_objects": 1,
+      "vertices": 1250,
+      "triangles": 1976,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_bonbori-lantern"
+      ],
+      "bbox_min_m": [
+        -0.056,
+        -0.056,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.056,
+        0.056,
+        0.245
+      ],
+      "dimensions_m": [
+        0.112,
+        0.112,
+        0.245
+      ]
+    }
+  }
+}

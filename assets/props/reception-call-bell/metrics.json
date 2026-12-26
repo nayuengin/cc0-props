@@ -1,0 +1,235 @@
+{
+  "prop_id": "reception-call-bell",
+  "budget_tier": "small",
+  "budget_range_tris": [
+    150,
+    2000
+  ],
+  "triangles": 1976,
+  "polygons": 1024,
+  "vertices": 992,
+  "invalid_vertices": 0,
+  "degenerate_faces": 0,
+  "zero_length_edges": 0,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "loose_vertices": 0,
+  "missing_material_faces": 0,
+  "uv_layers_min": 2,
+  "bbox_min_m": [
+    -0.044,
+    -0.044,
+    0.0
+  ],
+  "bbox_max_m": [
+    0.044,
+    0.044,
+    0.061
+  ],
+  "dimensions_m": [
+    0.088,
+    0.088,
+    0.061
+  ],
+  "center_of_mass_m": [
+    -0.0,
+    -0.0,
+    0.02164
+  ],
+  "stability_margin_m": 0.04346,
+  "wall_mounted": false,
+  "grounded_ok": true,
+  "centered_ok": true,
+  "stable_ok": true,
+  "within_budget": true,
+  "hard_gate_pass": true,
+  "hard_gate_errors": [],
+  "parts": [
+    {
+      "name": "Service bell",
+      "triangles": 1560,
+      "vertices": 782,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_reception-call-bell"
+      ],
+      "bbox_min_m": [
+        -0.044,
+        -0.044,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.044,
+        0.044,
+        0.0494
+      ]
+    },
+    {
+      "name": "Plunger",
+      "triangles": 416,
+      "vertices": 210,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_reception-call-bell"
+      ],
+      "bbox_min_m": [
+        -0.0091,
+        -0.0091,
+        0.0283
+      ],
+      "bbox_max_m": [
+        0.0091,
+        0.0091,
+        0.061
+      ]
+    }
+  ],
+  "built_at_utc": "2026-12-26T02:18:34.578245+00:00",
+  "blender_version": "4.5.13 LTS",
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "lod1_triangles": 1560,
+  "collider_triangles": 60,
+  "collider_mode": "grounded_convex",
+  "has_glass": false,
+  "has_emission": false,
+  "files": {
+    "fbx": {
+      "name": "reception-call-bell.fbx",
+      "bytes": 142332,
+      "sha256": "ca9b53b18a9aa899d0725665937b8d83eec2b4cf32928e8ca9a5094de1a7b9a8"
+    },
+    "glb": {
+      "name": "reception-call-bell.glb",
+      "bytes": 1677000,
+      "sha256": "f876b256367b91cb16327de15e24bc7fcb0f4dedc10a70edf1e216d326a40785"
+    },
+    "collider": {
+      "name": "reception-call-bell_collider.fbx",
+      "bytes": 12988,
+      "sha256": "0e0a2cd69b94980edca632ec7b4b7041aa20028eab1ec4695f828501886515c7"
+    },
+    "lod1": {
+      "name": "reception-call-bell_lod1.fbx",
+      "bytes": 117644,
+      "sha256": "6f351a00ed4af923b67e4c1e7820a39bf121bc00ab159d4552e08c9542c9e77e"
+    }
+  },
+  "textures": {
+    "albedo": {
+      "name": "albedo.png",
+      "bytes": 327726
+    },
+    "roughness": {
+      "name": "roughness.png",
+      "bytes": 193819
+    },
+    "metallic": {
+      "name": "metallic.png",
+      "bytes": 3833
+    },
+    "normal": {
+      "name": "normal.png",
+      "bytes": 582902
+    },
+    "ao": {
+      "name": "ao.png",
+      "bytes": 169925
+    },
+    "metallic_smoothness": {
+      "name": "metallic_smoothness.png",
+      "bytes": 273355
+    }
+  },
+  "reimport": {
+    "fbx": {
+      "ok": true,
+      "file": "reception-call-bell.fbx",
+      "file_bytes": 142332,
+      "mesh_objects": 1,
+      "vertices": 992,
+      "triangles": 1976,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_reception-call-bell"
+      ],
+      "bbox_min_m": [
+        -0.044,
+        -0.044,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.044,
+        0.044,
+        0.061
+      ],
+      "dimensions_m": [
+        0.088,
+        0.088,
+        0.061
+      ]
+    },
+    "lod1": {
+      "ok": true,
+      "file": "reception-call-bell_lod1.fbx",
+      "file_bytes": 117644,
+      "mesh_objects": 1,
+      "vertices": 784,
+      "triangles": 1560,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_reception-call-bell"
+      ],
+      "bbox_min_m": [
+        -0.044,
+        -0.044,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.044,
+        0.044,
+        0.061
+      ],
+      "dimensions_m": [
+        0.088,
+        0.088,
+        0.061
+      ]
+    },
+    "glb": {
+      "ok": true,
+      "file": "reception-call-bell.glb",
+      "file_bytes": 1677000,
+      "mesh_objects": 1,
+      "vertices": 1744,
+      "triangles": 1976,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_reception-call-bell"
+      ],
+      "bbox_min_m": [
+        -0.044,
+        -0.044,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.044,
+        0.044,
+        0.061
+      ],
+      "dimensions_m": [
+        0.088,
+        0.088,
+        0.061
+      ]
+    }
+  }
+}

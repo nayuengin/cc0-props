@@ -1,0 +1,355 @@
+{
+  "prop_id": "kagami-mochi-sanbo",
+  "budget_tier": "small",
+  "budget_range_tris": [
+    150,
+    2000
+  ],
+  "triangles": 2000,
+  "polygons": 1763,
+  "vertices": 1014,
+  "invalid_vertices": 0,
+  "degenerate_faces": 0,
+  "zero_length_edges": 0,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "loose_vertices": 0,
+  "missing_material_faces": 0,
+  "uv_layers_min": 2,
+  "bbox_min_m": [
+    -0.108,
+    -0.108,
+    0.0
+  ],
+  "bbox_max_m": [
+    0.108,
+    0.108,
+    0.25986
+  ],
+  "dimensions_m": [
+    0.216,
+    0.216,
+    0.25986
+  ],
+  "center_of_mass_m": [
+    0.0001,
+    0.00052,
+    0.11194
+  ],
+  "stability_margin_m": 0.06948,
+  "wall_mounted": false,
+  "grounded_ok": true,
+  "centered_ok": true,
+  "stable_ok": true,
+  "within_budget": true,
+  "hard_gate_pass": true,
+  "hard_gate_errors": [],
+  "parts": [
+    {
+      "name": "sanbo_drum",
+      "triangles": 316,
+      "vertices": 152,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_kagami-mochi-sanbo"
+      ],
+      "bbox_min_m": [
+        -0.07,
+        -0.07,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.07,
+        0.07,
+        0.1215
+      ]
+    },
+    {
+      "name": "sanbo_tray",
+      "triangles": 92,
+      "vertices": 48,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_kagami-mochi-sanbo"
+      ],
+      "bbox_min_m": [
+        -0.105,
+        -0.105,
+        0.12
+      ],
+      "bbox_max_m": [
+        0.105,
+        0.105,
+        0.141
+      ]
+    },
+    {
+      "name": "sanbo_cleats",
+      "triangles": 24,
+      "vertices": 16,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_kagami-mochi-sanbo"
+      ],
+      "bbox_min_m": [
+        -0.046,
+        -0.0655,
+        0.108
+      ],
+      "bbox_max_m": [
+        0.046,
+        0.0655,
+        0.1212
+      ]
+    },
+    {
+      "name": "folded_paper",
+      "triangles": 220,
+      "vertices": 112,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_kagami-mochi-sanbo"
+      ],
+      "bbox_min_m": [
+        -0.108,
+        -0.108,
+        0.105
+      ],
+      "bbox_max_m": [
+        0.108,
+        0.108,
+        0.142
+      ]
+    },
+    {
+      "name": "mochi_lower",
+      "triangles": 440,
+      "vertices": 222,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_kagami-mochi-sanbo"
+      ],
+      "bbox_min_m": [
+        -0.0699,
+        -0.0695,
+        0.1255
+      ],
+      "bbox_max_m": [
+        0.0706,
+        0.0694,
+        0.1643
+      ]
+    },
+    {
+      "name": "mochi_upper",
+      "triangles": 382,
+      "vertices": 193,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_kagami-mochi-sanbo"
+      ],
+      "bbox_min_m": [
+        -0.0489,
+        -0.0481,
+        0.1629
+      ],
+      "bbox_max_m": [
+        0.0485,
+        0.0479,
+        0.1962
+      ]
+    },
+    {
+      "name": "daidai",
+      "triangles": 368,
+      "vertices": 186,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_kagami-mochi-sanbo"
+      ],
+      "bbox_min_m": [
+        -0.0238,
+        -0.0238,
+        0.1941
+      ],
+      "bbox_max_m": [
+        0.024,
+        0.0238,
+        0.2369
+      ]
+    },
+    {
+      "name": "daidai_leaf_and_stem",
+      "triangles": 158,
+      "vertices": 85,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_kagami-mochi-sanbo"
+      ],
+      "bbox_min_m": [
+        -0.0052,
+        -0.011,
+        0.2324
+      ],
+      "bbox_max_m": [
+        0.0524,
+        0.0118,
+        0.2599
+      ]
+    }
+  ],
+  "built_at_utc": "2026-12-26T02:25:54.750460+00:00",
+  "blender_version": "4.5.13 LTS",
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "lod1_triangles": 1622,
+  "collider_triangles": 52,
+  "collider_mode": "grounded_convex",
+  "has_glass": false,
+  "has_emission": false,
+  "files": {
+    "fbx": {
+      "name": "kagami-mochi-sanbo.fbx",
+      "bytes": 190268,
+      "sha256": "31abcf9ea3286f7032ad8e578971ea0b1fbd1ecf403c7e243e676abb713fe227"
+    },
+    "glb": {
+      "name": "kagami-mochi-sanbo.glb",
+      "bytes": 1672044,
+      "sha256": "827cee7e69cd9efd04e245a032716b74e754c2946d4b79181f99643110c5a49e"
+    },
+    "collider": {
+      "name": "kagami-mochi-sanbo_collider.fbx",
+      "bytes": 13148,
+      "sha256": "da3a05e51921bb3265fa06b86a52de05d476a8831c9e1d88c8ce7918f4acd008"
+    },
+    "lod1": {
+      "name": "kagami-mochi-sanbo_lod1.fbx",
+      "bytes": 158604,
+      "sha256": "b52f24a47ccc25a2235ac834383ac1349d7e63bfdea251f58d86c7636d793d0d"
+    }
+  },
+  "textures": {
+    "albedo": {
+      "name": "albedo.png",
+      "bytes": 477229
+    },
+    "roughness": {
+      "name": "roughness.png",
+      "bytes": 169820
+    },
+    "metallic": {
+      "name": "metallic.png",
+      "bytes": 1097
+    },
+    "normal": {
+      "name": "normal.png",
+      "bytes": 254597
+    },
+    "ao": {
+      "name": "ao.png",
+      "bytes": 329209
+    },
+    "metallic_smoothness": {
+      "name": "metallic_smoothness.png",
+      "bytes": 221533
+    }
+  },
+  "reimport": {
+    "fbx": {
+      "ok": true,
+      "file": "kagami-mochi-sanbo.fbx",
+      "file_bytes": 190268,
+      "mesh_objects": 1,
+      "vertices": 1014,
+      "triangles": 2000,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_kagami-mochi-sanbo"
+      ],
+      "bbox_min_m": [
+        -0.108,
+        -0.108,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.108,
+        0.108,
+        0.25986
+      ],
+      "dimensions_m": [
+        0.216,
+        0.216,
+        0.25986
+      ]
+    },
+    "lod1": {
+      "ok": true,
+      "file": "kagami-mochi-sanbo_lod1.fbx",
+      "file_bytes": 158604,
+      "mesh_objects": 1,
+      "vertices": 825,
+      "triangles": 1622,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_kagami-mochi-sanbo"
+      ],
+      "bbox_min_m": [
+        -0.108,
+        -0.108,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.108,
+        0.108,
+        0.25986
+      ],
+      "dimensions_m": [
+        0.216,
+        0.216,
+        0.25986
+      ]
+    },
+    "glb": {
+      "ok": true,
+      "file": "kagami-mochi-sanbo.glb",
+      "file_bytes": 1672044,
+      "mesh_objects": 1,
+      "vertices": 1827,
+      "triangles": 2000,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_kagami-mochi-sanbo"
+      ],
+      "bbox_min_m": [
+        -0.108,
+        -0.108,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.108,
+        0.108,
+        0.25986
+      ],
+      "dimensions_m": [
+        0.216,
+        0.216,
+        0.25986
+      ]
+    }
+  }
+}

@@ -1,0 +1,207 @@
+{
+  "prop_id": "dumbbell-rubber",
+  "round": 1,
+  "reviewed_at": "2026-12-26T02:01:16.762105+00:00",
+  "verdict": "PASS",
+  "severity_counts": {
+    "S0": 0,
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+  },
+  "findings": [],
+  "blind_identification": "A fixed-weight dumbbell with dark hexagonal rubber heads, turquoise perimeter stripes and a silver knurled handle.",
+  "summary": "Both hexagonal heads and the stepped handle remain recognizable in the full 1,920-triangle exports and the 960-triangle LOD1. The 266 by 122 by 107.79 mm bounds, floor flats, stripe positions and inset faces agree across the exports. Each mesh is a single closed shell with consistent winding, outward normals and no nonadjacent triangle intersections. Both UV channels have positive triangle areas and no area overlaps under either FBX quad split. The close views and additional projections of both collars, ends and lower faces show no detached edges or material breaks.",
+  "structural_review": {
+    "fastening": "The bar flares through two integral metal shoulders into the rubber-covered heads. The section shows a solid continuous junction on both ends. The outer discs are recessed facets of the same mesh. The stripes are a flush change of finish.",
+    "load_path": "The 30 mm diameter grip widens through a 35.2 mm collar to a 38 mm seat on each side. The rubber neck flares to 48 mm before meeting the inner face of the weight. The two heads bear on matching flat sides.",
+    "stability": "Both contact patches extend from 68 to 122 mm from the centre along the bar and span 57.31 mm transversely. The centroid of the enclosed volume is on the central axis at a height of 53.89 mm. Its projection is 28.66 mm inside the support polygon at both detail levels. The flats prevent free rolling.",
+    "material_grain_direction": "The grip has crossing diagonal knurl lines. Sampling its normal map across the longitudinal UV seam shows the diamond pattern continuing around the cylinder. The smoother metal shoulders stop at a distinct matte rubber surface. The turquoise stripes stay parallel to the head ends on all six facets."
+  },
+  "parts_checked": [
+    {
+      "id": "P001",
+      "name": "Central knurled steel grip",
+      "status": "PASS"
+    },
+    {
+      "id": "P002",
+      "name": "Left stepped metal collar",
+      "status": "PASS"
+    },
+    {
+      "id": "P003",
+      "name": "Left flared rubber seat",
+      "status": "PASS"
+    },
+    {
+      "id": "P004",
+      "name": "Left hexagonal weight",
+      "status": "PASS"
+    },
+    {
+      "id": "P005",
+      "name": "Left turquoise band",
+      "status": "PASS"
+    },
+    {
+      "id": "P006",
+      "name": "Left outer rim",
+      "status": "PASS"
+    },
+    {
+      "id": "P007",
+      "name": "Left recessed end face",
+      "status": "PASS"
+    },
+    {
+      "id": "P008",
+      "name": "Right stepped metal collar",
+      "status": "PASS"
+    },
+    {
+      "id": "P009",
+      "name": "Right flared rubber seat",
+      "status": "PASS"
+    },
+    {
+      "id": "P010",
+      "name": "Right hexagonal weight",
+      "status": "PASS"
+    },
+    {
+      "id": "P011",
+      "name": "Right turquoise band",
+      "status": "PASS"
+    },
+    {
+      "id": "P012",
+      "name": "Right outer rim",
+      "status": "PASS"
+    },
+    {
+      "id": "P013",
+      "name": "Right recessed end face",
+      "status": "PASS"
+    }
+  ],
+  "joints_checked": [
+    {
+      "id": "J001",
+      "pair": "Grip / left collar",
+      "intent": "Widen the bar into the weight",
+      "status": "PASS",
+      "note": "The central knurl ends 46 mm from centre. A short bevel expands from radius 15 to 17.6 mm. The polished collar continues to 53 mm from centre."
+    },
+    {
+      "id": "J002",
+      "pair": "Left collar / rubber seat",
+      "intent": "Seat the metal shoulder",
+      "status": "PASS",
+      "note": "The metallic channel ends on a continuous ring 54 mm from centre. Both detail levels have a closed join with no exposed gap beneath the collar."
+    },
+    {
+      "id": "J003",
+      "pair": "Left rubber seat / head",
+      "intent": "Spread the load into the head",
+      "status": "PASS",
+      "note": "The seat reaches radius 24 mm on the continuous inner face 57 mm from centre. The section and oblique underside projection agree."
+    },
+    {
+      "id": "J004",
+      "pair": "Left head / band",
+      "intent": "Start the coloured strip",
+      "status": "PASS",
+      "note": "The strip starts 110.5 mm from centre, flush on the side flats and rounded corners."
+    },
+    {
+      "id": "J005",
+      "pair": "Left band / outer rim",
+      "intent": "Complete the strip before the bevel",
+      "status": "PASS",
+      "note": "The 5.5 mm wide band ends 6 mm before the outer bevel. There is no second skin or raised lip."
+    },
+    {
+      "id": "J006",
+      "pair": "Left rim / recessed face",
+      "intent": "Close the outside of the head",
+      "status": "PASS",
+      "note": "The face sits 3 mm below the rim. A short slope joins the two hexagons without a hole or intersecting cap."
+    },
+    {
+      "id": "J007",
+      "pair": "Left head / ground",
+      "intent": "Support the bar on a level flat",
+      "status": "PASS",
+      "note": "The flat is coplanar with the opposite head at floor height. Corner bevels rise clear of the contact patch."
+    },
+    {
+      "id": "J008",
+      "pair": "Grip / right collar",
+      "intent": "Widen the bar into the weight",
+      "status": "PASS",
+      "note": "The central knurl ends 46 mm from centre. A short bevel expands from radius 15 to 17.6 mm. The polished collar continues to 53 mm from centre."
+    },
+    {
+      "id": "J009",
+      "pair": "Right collar / rubber seat",
+      "intent": "Seat the metal shoulder",
+      "status": "PASS",
+      "note": "The metallic channel ends on a continuous ring 54 mm from centre. Both detail levels have a closed join with no exposed gap beneath the collar."
+    },
+    {
+      "id": "J010",
+      "pair": "Right rubber seat / head",
+      "intent": "Spread the load into the head",
+      "status": "PASS",
+      "note": "The seat reaches radius 24 mm on the continuous inner face 57 mm from centre. The section and oblique underside projection agree."
+    },
+    {
+      "id": "J011",
+      "pair": "Right head / band",
+      "intent": "Start the coloured strip",
+      "status": "PASS",
+      "note": "The strip starts 110.5 mm from centre, flush on the side flats and rounded corners."
+    },
+    {
+      "id": "J012",
+      "pair": "Right band / outer rim",
+      "intent": "Complete the strip before the bevel",
+      "status": "PASS",
+      "note": "The 5.5 mm wide band ends 6 mm before the outer bevel. There is no second skin or raised lip."
+    },
+    {
+      "id": "J013",
+      "pair": "Right rim / recessed face",
+      "intent": "Close the outside of the head",
+      "status": "PASS",
+      "note": "The face sits 3 mm below the rim. A short slope joins the two hexagons without a hole or intersecting cap."
+    },
+    {
+      "id": "J014",
+      "pair": "Right head / ground",
+      "intent": "Support the bar on a level flat",
+      "status": "PASS",
+      "note": "The flat is coplanar with the opposite head at floor height. Corner bevels rise clear of the contact patch."
+    }
+  ],
+  "evidence_inspected": [
+    "01_hero_blind.png",
+    "02_multiview_sheet.png",
+    "03_clay_wire_sheet.png",
+    "04_closeup_joints.png",
+    "05_cross_section.png",
+    "06_export_reimport_compare.png",
+    "reimport_metrics.json",
+    "metrics.json",
+    "dumbbell-rubber.glb",
+    "dumbbell-rubber.fbx",
+    "dumbbell-rubber_lod1.fbx"
+  ],
+  "artifact_sha256": {
+    "dumbbell-rubber.fbx": "c71a8f7b006b90c720b2e5b9b7a7fbe577591288618975dcdf90778bbec01f5e",
+    "dumbbell-rubber.glb": "52e52df4b434b0be28b435b096ba7ec3c1f306f8c2fd927e2222818dafb478d1",
+    "dumbbell-rubber_collider.fbx": "66a58fd854f8e2c2197aa0a3eb59afd2072690592eeee43767c8fa3ce5f9b873",
+    "dumbbell-rubber_lod1.fbx": "bb3283a9582131f6bf58ac1289ea7f23c39177178b74dee8618b74f870dbe333"
+  }
+}

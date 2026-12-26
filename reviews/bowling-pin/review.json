@@ -1,0 +1,113 @@
+{
+  "prop_id": "bowling-pin",
+  "round": 5,
+  "reviewed_at": "2026-12-26T11:47:24+09:00",
+  "blind_identification": "Bowling pin with a white lacquer-like finish, twin red neck stripes and a narrow dark foot.",
+  "evidence_inspected": [
+    "01_hero_blind.png",
+    "02_multiview_sheet.png",
+    "03_clay_wire_sheet.png",
+    "04_closeup_joints.png",
+    "05_cross_section.png",
+    "06_export_reimport_compare.png"
+  ],
+  "parts_checked": [
+    {
+      "id": "0a",
+      "name": "Dark bearing ring and underside recess",
+      "status": "PASS"
+    },
+    {
+      "id": "0b",
+      "name": "Heel, belly and shoulder",
+      "status": "PASS"
+    },
+    {
+      "id": "0c",
+      "name": "Neck and two red stripes",
+      "status": "PASS"
+    },
+    {
+      "id": "0d",
+      "name": "Head and crown",
+      "status": "PASS"
+    },
+    {
+      "id": "C0",
+      "name": "Convex collision mesh",
+      "status": "PASS"
+    }
+  ],
+  "joints_checked": [
+    {
+      "id": "J01",
+      "pair": "0a / floor",
+      "intent": "Stand on annular foot",
+      "status": "PASS",
+      "note": "Rays near the axis and radius 24.81 confirm recess and ring at heights 2.60 and 0. LOD1 at the same sample points gives 2.603 and -0.00067."
+    },
+    {
+      "id": "J02",
+      "pair": "0a / 0b",
+      "intent": "Carry the belly",
+      "status": "PASS",
+      "note": "Flared wall courses at Z 0.6, 4.2 and 6.8 rise into the finish change. No split or floating dark layer."
+    },
+    {
+      "id": "J03",
+      "pair": "0b / 0c",
+      "intent": "Narrow to the neck",
+      "status": "PASS",
+      "note": "Solid uninterrupted profile from radius 50 at Z 171 to 24.8 at 255. Both levels retain a smooth highlight."
+    },
+    {
+      "id": "J04",
+      "pair": "0c / paint",
+      "intent": "Keep stripes in registration",
+      "status": "PASS",
+      "note": "The twin annular markings and intervening white remain distinct on front, back and side views of each level."
+    },
+    {
+      "id": "J05",
+      "pair": "0c / 0d",
+      "intent": "Round off the head",
+      "status": "PASS",
+      "note": "Continuous expansion to radius 36 at Z 337, then successive rings converge at 381. No inverted fan or open pole."
+    },
+    {
+      "id": "J06",
+      "pair": "C0 / 0a / floor",
+      "intent": "Maintain standing height",
+      "status": "PASS",
+      "note": "Convex octagon and displayed ring share the bottom plane and axis. The proxy ends at the crown height."
+    }
+  ],
+  "findings": [],
+  "summary": "Recognizable bowling pin with a bottom-heavy profile and a pair of painted stripes. Side, crown, recess, floor and stripe details remain coherent across the two levels. Ten small views, including grayscale and changed lighting, preserve its identity.",
+  "structural_review": {
+    "fastening": "One solid turned profile from the recessed foot through the shoulders and narrow neck to the rounded head. Both stripes are on the surface. No separate overlapping band faces or unsupported cap.",
+    "load_path": "At X 0.1 the through-width at Z 337, 255 and 111 is 71.98, 49.58 and 121.98 respectively. The solid shoulder flares into the belly and meets a flared dark foot ending in a 5.3 wide annulus. LOD1 retains 49.12 through the neck on the same cut.",
+    "stability": "Full mesh centroid Z 150.157 on axis, 27.37 inside the support polygon. The 64 flat triangles at Z 0 cover 822.22 mm2 between radii 22.2 and 27.5. LOD1 minimum Z is -0.00275 at four points replicated every quarter turn. Its centroid moves under 0.001 horizontally. The micrometre-scale deviation does not expose a gap.",
+    "material_grain_direction": "Uniform glossy coating with fine non-directional variation. No directional timber grain expected across the lacquer. The red paint follows circumference and the foot finish stays dark through the underside recess."
+  },
+  "measurements": {
+    "sha256": {
+      "bowling-pin.glb": "e38c13ade192f35e094cd90928d9d69fd23182f20b593605f9d158a518e64a25",
+      "bowling-pin.fbx": "891447eb0cab2076a809bd771f0c25a397a2f5a3e21c16d9fe667c88150aaa8b",
+      "bowling-pin_lod1.fbx": "75bcfedf249596ea52582d80df31f3ed6e2c1ddee04fe8543c84d0db9df1f005",
+      "bowling-pin_collider.fbx": "c4e5a1e71a52602adba14ae9c5730cdf8203be285c2b918aa449453aaac8e80f"
+    },
+    "method": "Six raw views and supplemental magnified projections, sections and bilinear map samples from the exports. Dimensions in mm, Y-up source metres converted by (X,-Z,Y) x 1000. Component indices are zero-based in FBX connectivity order. Triangle indices use polygon order and fan diagonals unless specified. Static mesh and texture assessment only.",
+    "geometry": "122 x 122 x 381. GLB and full FBX 1984 triangles, reduced FBX 1328. One closed positive volume at each level with paired edges. No strict crossings, coincident triangles, coplanar overlays or reversed corner normals. Minimum normal dot 0.953 and 0.771. Positions match across full exports with maximum normal difference below 0.000057.",
+    "uv": "Both UV channels in bounds, no collapsed triangles or positive-area overlaps across three exports. Full coverages 72.42 and 48.86 percent, LOD1 72.08 and 48.25 percent. Maximum UV0 stretch ratio 1.98 and 3.29, the latter on the dark foot edge without visible distortion.",
+    "maps": "Embedded base color, normal and ORM agree with the external maps and inverse roughness alpha. 153 samples per triangle per level. At Z 247-256 and 273-281 red is RGB 211-213,44,34-35. At Z 260-268 green stays at least 231. No red contamination of belly or crown. Metallic 0 and roughness 61-62 out of 255.",
+    "collider": "One closed convex 41-vertex, 78-triangle proxy. Z 0 to 381, eight floor points at radius 27.5, flat area 2139.00 mm2, support margin 25.41. The octagon fills the sole recess and bridges the waist as a simple convex proxy. Its radius at Z 255 along X is about 44 versus 24.8 visible. Maximum visible vertex distance outside a proxy plane is 8.7141. This is coarse side contact with no loss of height or floor support."
+  },
+  "verdict": "PASS",
+  "severity_counts": {
+    "S0": 0,
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+  }
+}

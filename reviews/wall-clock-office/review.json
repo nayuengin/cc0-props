@@ -1,0 +1,369 @@
+{
+  "prop_id": "wall-clock-office",
+  "round": 1,
+  "reviewed_at": "2026-12-26T02:44:55.804892+00:00",
+  "verdict": "PASS",
+  "severity_counts": {
+    "S0": 0,
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+  },
+  "findings": [],
+  "blind_identification": "A round pale wood analogue wall clock with raised hour markers, black hour and minute hands, and a slim red seconds hand.",
+  "summary": "The hands indicate 10:08:35 with consistent angular positions. The dial, twelve markers, layered hands and recessed rear fittings form one continuous closed shell. The 1926-triangle full exports and 1546-triangle reduced export preserve the mount and the stack. No inverted corner normals, collapsed UV triangles or positive-area intersections in either UV set were found, including both FBX quad splits.",
+  "structural_review": {
+    "fastening": "The dial carries the hub and applied markers. Four cross-head details sit just inside the rear plane. The hanging slot has a real retaining lip and a larger chamber behind it.",
+    "load_path": "The central boss and dial transfer to the surrounding case. The case can hang from the upper end of the slot, with the flat rear bearing against the wall.",
+    "stability": "The slot is above the mass centre and aligned with the vertical axis. The simple external collider retains the rear plane, height, depth and all four points at the bottom datum. Its lateral chords fall inside the rounded rim.",
+    "material_grain_direction": "Pale grain runs across the face and follows the perimeter on the case. The dark backing and hands, red seconds hand and copper-coloured markers stay distinct under close lighting. The six map files and packed material agree."
+  },
+  "parts_checked": [
+    {
+      "id": "P001",
+      "name": "Rounded case",
+      "status": "PASS"
+    },
+    {
+      "id": "P002",
+      "name": "Recessed dial",
+      "status": "PASS"
+    },
+    {
+      "id": "P003",
+      "name": "Back plate",
+      "status": "PASS"
+    },
+    {
+      "id": "P004",
+      "name": "Keyhole with internal chamber",
+      "status": "PASS"
+    },
+    {
+      "id": "P005",
+      "name": "Centre boss",
+      "status": "PASS"
+    },
+    {
+      "id": "P006",
+      "name": "Hour hand",
+      "status": "PASS"
+    },
+    {
+      "id": "P007",
+      "name": "Minute hand",
+      "status": "PASS"
+    },
+    {
+      "id": "P008",
+      "name": "Seconds hand",
+      "status": "PASS"
+    },
+    {
+      "id": "P009",
+      "name": "Red pin cap",
+      "status": "PASS"
+    },
+    {
+      "id": "P010",
+      "name": "Hour marker 12",
+      "status": "PASS"
+    },
+    {
+      "id": "P011",
+      "name": "Hour marker 1",
+      "status": "PASS"
+    },
+    {
+      "id": "P012",
+      "name": "Hour marker 2",
+      "status": "PASS"
+    },
+    {
+      "id": "P013",
+      "name": "Hour marker 3",
+      "status": "PASS"
+    },
+    {
+      "id": "P014",
+      "name": "Hour marker 4",
+      "status": "PASS"
+    },
+    {
+      "id": "P015",
+      "name": "Hour marker 5",
+      "status": "PASS"
+    },
+    {
+      "id": "P016",
+      "name": "Hour marker 6",
+      "status": "PASS"
+    },
+    {
+      "id": "P017",
+      "name": "Hour marker 7",
+      "status": "PASS"
+    },
+    {
+      "id": "P018",
+      "name": "Hour marker 8",
+      "status": "PASS"
+    },
+    {
+      "id": "P019",
+      "name": "Hour marker 9",
+      "status": "PASS"
+    },
+    {
+      "id": "P020",
+      "name": "Hour marker 10",
+      "status": "PASS"
+    },
+    {
+      "id": "P021",
+      "name": "Hour marker 11",
+      "status": "PASS"
+    },
+    {
+      "id": "P022",
+      "name": "Upper left cross-head screw detail",
+      "status": "PASS"
+    },
+    {
+      "id": "P023",
+      "name": "Upper right cross-head screw detail",
+      "status": "PASS"
+    },
+    {
+      "id": "P024",
+      "name": "Lower left cross-head screw detail",
+      "status": "PASS"
+    },
+    {
+      "id": "P025",
+      "name": "Lower right cross-head screw detail",
+      "status": "PASS"
+    },
+    {
+      "id": "P026",
+      "name": "External collision hull",
+      "status": "PASS"
+    }
+  ],
+  "joints_checked": [
+    {
+      "id": "J001",
+      "pair": "Case / dial",
+      "intent": "carry dial",
+      "status": "PASS",
+      "note": "Continuous transition from the inner rim to the face at y = -9.50 mm. The raised outer lip ends at -24 mm."
+    },
+    {
+      "id": "J002",
+      "pair": "Back / case",
+      "intent": "close rear",
+      "status": "PASS",
+      "note": "The rear bevel and flush plate meet all around the circumference."
+    },
+    {
+      "id": "J003",
+      "pair": "Slot / plate",
+      "intent": "retain fastener",
+      "status": "PASS",
+      "note": "The neck is 9.56 mm wide and the opening expands beyond 22 mm. A 3.50 mm lip overhangs a further 12.85 mm of internal space in both detail levels."
+    },
+    {
+      "id": "J004",
+      "pair": "Boss / dial",
+      "intent": "anchor hands",
+      "status": "PASS",
+      "note": "The roughly 20 mm hub rises directly from the dial without an annular gap."
+    },
+    {
+      "id": "J005",
+      "pair": "Hour hand / boss",
+      "intent": "seat hand",
+      "status": "PASS",
+      "note": "The root meets the boss. The hand runs to radius 82 mm at 304.29 degrees clockwise from vertical and has 2.70 mm depth."
+    },
+    {
+      "id": "J006",
+      "pair": "Minute hand / boss",
+      "intent": "seat hand",
+      "status": "PASS",
+      "note": "The root meets the boss. The hand runs to radius 116 mm at 51.5 degrees clockwise from vertical and has 2.30 mm depth."
+    },
+    {
+      "id": "J007",
+      "pair": "Seconds hand / boss",
+      "intent": "seat hand",
+      "status": "PASS",
+      "note": "The root meets the boss. The hand runs to radius 98 mm at 210 degrees clockwise from vertical and has 1.35 mm depth."
+    },
+    {
+      "id": "J008",
+      "pair": "Hour / minute / seconds hands",
+      "intent": "clear adjacent layers",
+      "status": "PASS",
+      "note": "A 1.05 mm clear space separates each successive pair beyond the boss. The minute hand also clears the raised hour markers."
+    },
+    {
+      "id": "J009",
+      "pair": "Pin cap / boss",
+      "intent": "close spindle",
+      "status": "PASS",
+      "note": "The red centre rises from the black hub to -22.55 mm, still behind the rim."
+    },
+    {
+      "id": "J010",
+      "pair": "Hour marker 12 / dial",
+      "intent": "seat marker",
+      "status": "PASS",
+      "note": "The bevelled strip at 0 degrees is rooted on the dial, stands 2.05 mm proud and ends near radius 124 mm, inside the bezel."
+    },
+    {
+      "id": "J011",
+      "pair": "Hour marker 1 / dial",
+      "intent": "seat marker",
+      "status": "PASS",
+      "note": "The bevelled strip at 30 degrees is rooted on the dial, stands 2.05 mm proud and ends near radius 124 mm, inside the bezel."
+    },
+    {
+      "id": "J012",
+      "pair": "Hour marker 2 / dial",
+      "intent": "seat marker",
+      "status": "PASS",
+      "note": "The bevelled strip at 60 degrees is rooted on the dial, stands 2.05 mm proud and ends near radius 124 mm, inside the bezel."
+    },
+    {
+      "id": "J013",
+      "pair": "Hour marker 3 / dial",
+      "intent": "seat marker",
+      "status": "PASS",
+      "note": "The bevelled strip at 90 degrees is rooted on the dial, stands 2.05 mm proud and ends near radius 124 mm, inside the bezel."
+    },
+    {
+      "id": "J014",
+      "pair": "Hour marker 4 / dial",
+      "intent": "seat marker",
+      "status": "PASS",
+      "note": "The bevelled strip at 120 degrees is rooted on the dial, stands 2.05 mm proud and ends near radius 124 mm, inside the bezel."
+    },
+    {
+      "id": "J015",
+      "pair": "Hour marker 5 / dial",
+      "intent": "seat marker",
+      "status": "PASS",
+      "note": "The bevelled strip at 150 degrees is rooted on the dial, stands 2.05 mm proud and ends near radius 124 mm, inside the bezel."
+    },
+    {
+      "id": "J016",
+      "pair": "Hour marker 6 / dial",
+      "intent": "seat marker",
+      "status": "PASS",
+      "note": "The bevelled strip at 180 degrees is rooted on the dial, stands 2.05 mm proud and ends near radius 124 mm, inside the bezel."
+    },
+    {
+      "id": "J017",
+      "pair": "Hour marker 7 / dial",
+      "intent": "seat marker",
+      "status": "PASS",
+      "note": "The bevelled strip at 210 degrees is rooted on the dial, stands 2.05 mm proud and ends near radius 124 mm, inside the bezel."
+    },
+    {
+      "id": "J018",
+      "pair": "Hour marker 8 / dial",
+      "intent": "seat marker",
+      "status": "PASS",
+      "note": "The bevelled strip at 240 degrees is rooted on the dial, stands 2.05 mm proud and ends near radius 124 mm, inside the bezel."
+    },
+    {
+      "id": "J019",
+      "pair": "Hour marker 9 / dial",
+      "intent": "seat marker",
+      "status": "PASS",
+      "note": "The bevelled strip at 270 degrees is rooted on the dial, stands 2.05 mm proud and ends near radius 124 mm, inside the bezel."
+    },
+    {
+      "id": "J020",
+      "pair": "Hour marker 10 / dial",
+      "intent": "seat marker",
+      "status": "PASS",
+      "note": "The bevelled strip at 300 degrees is rooted on the dial, stands 2.05 mm proud and ends near radius 124 mm, inside the bezel."
+    },
+    {
+      "id": "J021",
+      "pair": "Hour marker 11 / dial",
+      "intent": "seat marker",
+      "status": "PASS",
+      "note": "The bevelled strip at 330 degrees is rooted on the dial, stands 2.05 mm proud and ends near radius 124 mm, inside the bezel."
+    },
+    {
+      "id": "J022",
+      "pair": "Upper left cross-head screw detail / backing",
+      "intent": "seat rear detail",
+      "status": "PASS",
+      "note": "The head face at 23.95 mm sits inside the 24 mm back plane with the surrounding recess reaching 23.03 mm. No proud edge interferes with the wall."
+    },
+    {
+      "id": "J023",
+      "pair": "Upper right cross-head screw detail / backing",
+      "intent": "seat rear detail",
+      "status": "PASS",
+      "note": "The head face at 23.95 mm sits inside the 24 mm back plane with the surrounding recess reaching 23.03 mm. No proud edge interferes with the wall."
+    },
+    {
+      "id": "J024",
+      "pair": "Lower left cross-head screw detail / backing",
+      "intent": "seat rear detail",
+      "status": "PASS",
+      "note": "The head face at 23.95 mm sits inside the 24 mm back plane with the surrounding recess reaching 23.03 mm. No proud edge interferes with the wall."
+    },
+    {
+      "id": "J025",
+      "pair": "Lower right cross-head screw detail / backing",
+      "intent": "seat rear detail",
+      "status": "PASS",
+      "note": "The head face at 23.95 mm sits inside the 24 mm back plane with the surrounding recess reaching 23.03 mm. No proud edge interferes with the wall."
+    },
+    {
+      "id": "J026",
+      "pair": "Hull / case",
+      "intent": "approximate outer body",
+      "status": "PASS",
+      "note": "The closed 64-triangle hull has the same 48 mm depth and 299.19 mm height. Its width is 277.16 mm against 300 mm at the widest visual rim. It bridges dial and mounting recesses as a simple exterior proxy."
+    }
+  ],
+  "evidence_inspected": [
+    "01_hero_blind.png",
+    "02_multiview_sheet.png",
+    "03_clay_wire_sheet.png",
+    "04_closeup_joints.png",
+    "05_cross_section.png",
+    "06_export_reimport_compare.png",
+    "reimport_metrics.json",
+    "metrics.json",
+    "wall-clock-office.glb",
+    "wall-clock-office.fbx",
+    "wall-clock-office_lod1.fbx",
+    "wall-clock-office_collider.fbx",
+    "textures/albedo.png",
+    "textures/normal.png",
+    "textures/ao.png",
+    "textures/roughness.png",
+    "textures/metallic.png",
+    "textures/metallic_smoothness.png",
+    "previews/hero.webp",
+    "previews/closeup.webp",
+    "previews/front.webp",
+    "previews/back.webp",
+    "previews/side.webp",
+    "previews/top.webp"
+  ],
+  "artifact_sha256": {
+    "wall-clock-office.fbx": "835f9f77f46d0da6a60d26bb218ac3ff09da50e99b1a4209e30961d4b763b15c",
+    "wall-clock-office.glb": "5f6328b3735b71f49a86a1718e5d0cf9d5010d224bf6c1039dd18291ffb442b3",
+    "wall-clock-office_collider.fbx": "8261e1ff650992f782cbb5cc90214134ff526dbb7f957ba8bed485ec97666b79",
+    "wall-clock-office_lod1.fbx": "c11e8aaf5beeb940afe2d2c916c9fceefa62820435e26b1c57a5fcd6aec072ad"
+  }
+}

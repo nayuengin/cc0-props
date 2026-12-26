@@ -1,0 +1,160 @@
+{
+  "prop_id": "toothbrush-holder",
+  "round": 3,
+  "reviewed_at": "2026-12-26T02:41:27.982983+00:00",
+  "verdict": "PASS",
+  "severity_counts": {
+    "S0": 0,
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+  },
+  "findings": [],
+  "blind_identification": "A tall open ceramic tumbler or holder with a cobalt rim, tapered white body, vertical blue strokes and a narrow foot.",
+  "summary": "The unlabelled view reads as an open ceramic beaker suitable for holding brushes. The tapered body, blue border and nineteen long blue strokes remain intact on all sides in the raw sheets, previews and reimports. The model measures 84 by 84 by 93 mm. GLB and FBX contain 1,984 triangles and LOD1 contains 1,488. All three meshes are closed, with outward surface orientation, no crossings and no collapsed or overlapping faces in either UV channel. Both FBX diagonals were tested. The separate collision mesh is an exterior envelope.",
+  "structural_review": {
+    "fastening": "The beaker is a single fired shape. Its recessed foot, flared base, sidewall and rolled rim share one closed surface. The blue strokes and rings lie in the glaze without separate floating faces.",
+    "load_path": "At the center the interior floor is 12.85 mm high and the underside recess is 3.6 mm high, leaving 9.25 mm of ceramic. The lower wall curves under the floor into the foot. At 19.2 mm height the wall is about 4.45 mm thick.",
+    "stability": "The volume centroid projects onto the center of the contact ring. The nearest bearing edge of its convex footprint is 23.24 mm away in the full mesh and 23.15 mm away in LOD1. The collision hull starts at the same zero plane.",
+    "material_grain_direction": "The cobalt strokes align with the taper and end above the lower blue band. Each of the 253 pattern rows contains nineteen blue runs. The glossy wall and lip have a roughness code of 41 while the less reflective contact region reaches 143. No directional grain is present."
+  },
+  "parts_checked": [
+    {
+      "id": "P001",
+      "name": "Annular foot",
+      "status": "PASS"
+    },
+    {
+      "id": "P002",
+      "name": "Recessed underside",
+      "status": "PASS"
+    },
+    {
+      "id": "P003",
+      "name": "Flared lower shoulder",
+      "status": "PASS"
+    },
+    {
+      "id": "P004",
+      "name": "Tapered wall",
+      "status": "PASS"
+    },
+    {
+      "id": "P005",
+      "name": "Nineteen cobalt strokes and lower band",
+      "status": "PASS"
+    },
+    {
+      "id": "P006",
+      "name": "Rolled blue lip",
+      "status": "PASS"
+    },
+    {
+      "id": "P007",
+      "name": "Lined cavity and floor",
+      "status": "PASS"
+    },
+    {
+      "id": "P008",
+      "name": "Exterior collision hull",
+      "status": "PASS"
+    }
+  ],
+  "joints_checked": [
+    {
+      "id": "J001",
+      "pair": "Foot / ground",
+      "intent": "bear",
+      "status": "PASS",
+      "note": "Both meshes have a level annulus at radii 19.25 to 23.35 mm, with a contact width of 4.1 mm."
+    },
+    {
+      "id": "J002",
+      "pair": "Foot / recessed underside",
+      "intent": "close",
+      "status": "PASS",
+      "note": "The inside foot wall rounds into the recessed underside, leaving the central disc above the ground."
+    },
+    {
+      "id": "J003",
+      "pair": "Foot / flared shoulder",
+      "intent": "support",
+      "status": "PASS",
+      "note": "At 4.9 mm the outer radius is 24 mm. The shoulder flares to 30.65 mm by 9.43 mm height."
+    },
+    {
+      "id": "J004",
+      "pair": "Shoulder / tapered wall",
+      "intent": "carry",
+      "status": "PASS",
+      "note": "Both profile rings flow into the long sidewall above the lower blue stripe."
+    },
+    {
+      "id": "J005",
+      "pair": "Blue pattern / white glaze",
+      "intent": "decorate",
+      "status": "PASS",
+      "note": "The longitudinal marks stop short of both circular bands. No broken or doubled stripe is visible at the wrap."
+    },
+    {
+      "id": "J006",
+      "pair": "Exterior / rolled lip",
+      "intent": "round",
+      "status": "PASS",
+      "note": "At 90.32 mm the radius reaches 42 mm and turns inward to the high point at 93 mm."
+    },
+    {
+      "id": "J007",
+      "pair": "Lip / interior",
+      "intent": "return",
+      "status": "PASS",
+      "note": "The rim curves into the 37.62 mm inner radius at 90.4 mm. The opening is unobstructed on both visual meshes."
+    },
+    {
+      "id": "J008",
+      "pair": "Interior / floor",
+      "intent": "close",
+      "status": "PASS",
+      "note": "The basin curves from a 27.58 mm inner radius through the cove to a closed floor with no pierced triangles."
+    },
+    {
+      "id": "J009",
+      "pair": "Collision hull / exterior",
+      "intent": "approximate",
+      "status": "PASS",
+      "note": "The 76-triangle convex hull matches height and ground plane with 90.6 percent intersection over union of the two convex support footprints. It spans the opening and supplies exterior contact only."
+    }
+  ],
+  "evidence_inspected": [
+    "01_hero_blind.png",
+    "02_multiview_sheet.png",
+    "03_clay_wire_sheet.png",
+    "04_closeup_joints.png",
+    "05_cross_section.png",
+    "06_export_reimport_compare.png",
+    "reimport_metrics.json",
+    "metrics.json",
+    "toothbrush-holder.glb",
+    "toothbrush-holder.fbx",
+    "toothbrush-holder_lod1.fbx",
+    "toothbrush-holder_collider.fbx",
+    "textures/albedo.png",
+    "textures/normal.png",
+    "textures/ao.png",
+    "textures/roughness.png",
+    "textures/metallic.png",
+    "textures/metallic_smoothness.png",
+    "previews/hero.webp",
+    "previews/closeup.webp",
+    "previews/front.webp",
+    "previews/back.webp",
+    "previews/side.webp",
+    "previews/top.webp"
+  ],
+  "artifact_sha256": {
+    "toothbrush-holder.fbx": "e3203639f187bfcf1e092a47e45efe0ce7d77fc58693777c54998d7bf7f50bb1",
+    "toothbrush-holder.glb": "9b38809a9b6ac8cecd75256f2ec1ad942fa8de65c42a9e5f2da9ccf776cb6726",
+    "toothbrush-holder_collider.fbx": "f03824855c117cc6443057a62aa22204666b9c55d340cc9e544a4cd03b020299",
+    "toothbrush-holder_lod1.fbx": "155adb47d6cf850743e023467f04605f88cb3d90726d1410c43681767bebfc31"
+  }
+}

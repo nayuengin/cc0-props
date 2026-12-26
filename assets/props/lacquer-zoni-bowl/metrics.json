@@ -1,0 +1,215 @@
+{
+  "prop_id": "lacquer-zoni-bowl",
+  "budget_tier": "small",
+  "budget_range_tris": [
+    150,
+    2000
+  ],
+  "triangles": 1984,
+  "polygons": 1056,
+  "vertices": 996,
+  "invalid_vertices": 0,
+  "degenerate_faces": 0,
+  "zero_length_edges": 0,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "loose_vertices": 0,
+  "missing_material_faces": 0,
+  "uv_layers_min": 2,
+  "bbox_min_m": [
+    -0.061,
+    -0.061,
+    0.0
+  ],
+  "bbox_max_m": [
+    0.061,
+    0.061,
+    0.114
+  ],
+  "dimensions_m": [
+    0.122,
+    0.122,
+    0.114
+  ],
+  "center_of_mass_m": [
+    0.0,
+    -0.0,
+    0.05959
+  ],
+  "stability_margin_m": 0.02648,
+  "wall_mounted": false,
+  "grounded_ok": true,
+  "centered_ok": true,
+  "stable_ok": true,
+  "within_budget": true,
+  "hard_gate_pass": true,
+  "hard_gate_errors": [],
+  "parts": [
+    {
+      "name": "Zoni",
+      "triangles": 1984,
+      "vertices": 996,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_lacquer-zoni-bowl"
+      ],
+      "bbox_min_m": [
+        -0.061,
+        -0.061,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.061,
+        0.061,
+        0.114
+      ]
+    }
+  ],
+  "built_at_utc": "2026-12-26T02:42:36.245542+00:00",
+  "blender_version": "4.5.13 LTS",
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "lod1_triangles": 1320,
+  "collider_triangles": 60,
+  "collider_mode": "grounded_convex",
+  "has_glass": false,
+  "has_emission": false,
+  "files": {
+    "fbx": {
+      "name": "lacquer-zoni-bowl.fbx",
+      "bytes": 146892,
+      "sha256": "ec13ef2365bbdb80180e16ec22a8a3ebdb837ecc5fcbac55f32de591480cb5f2"
+    },
+    "glb": {
+      "name": "lacquer-zoni-bowl.glb",
+      "bytes": 1493976,
+      "sha256": "9312950bda0d13402db9c424d2a50e560a75af10a111551dd52cd65c95d08f47"
+    },
+    "collider": {
+      "name": "lacquer-zoni-bowl_collider.fbx",
+      "bytes": 12732,
+      "sha256": "1cab9019185040713c086d43973628d25543a8f4eda93c5e375600a83f95498d"
+    },
+    "lod1": {
+      "name": "lacquer-zoni-bowl_lod1.fbx",
+      "bytes": 108844,
+      "sha256": "54ec9bf6c32b20921e230b212cdd2b2f345ab4817084d6a8cdbf96d1a030dc96"
+    }
+  },
+  "textures": {
+    "albedo": {
+      "name": "albedo.png",
+      "bytes": 456042
+    },
+    "roughness": {
+      "name": "roughness.png",
+      "bytes": 316042
+    },
+    "metallic": {
+      "name": "metallic.png",
+      "bytes": 42915
+    },
+    "normal": {
+      "name": "normal.png",
+      "bytes": 51897
+    },
+    "ao": {
+      "name": "ao.png",
+      "bytes": 188063
+    },
+    "metallic_smoothness": {
+      "name": "metallic_smoothness.png",
+      "bytes": 511394
+    }
+  },
+  "reimport": {
+    "fbx": {
+      "ok": true,
+      "file": "lacquer-zoni-bowl.fbx",
+      "file_bytes": 146892,
+      "mesh_objects": 1,
+      "vertices": 996,
+      "triangles": 1984,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_lacquer-zoni-bowl"
+      ],
+      "bbox_min_m": [
+        -0.061,
+        -0.061,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.061,
+        0.061,
+        0.114
+      ],
+      "dimensions_m": [
+        0.122,
+        0.122,
+        0.114
+      ]
+    },
+    "lod1": {
+      "ok": true,
+      "file": "lacquer-zoni-bowl_lod1.fbx",
+      "file_bytes": 108844,
+      "mesh_objects": 1,
+      "vertices": 664,
+      "triangles": 1320,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_lacquer-zoni-bowl"
+      ],
+      "bbox_min_m": [
+        -0.061,
+        -0.061,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.061,
+        0.061,
+        0.114
+      ],
+      "dimensions_m": [
+        0.122,
+        0.122,
+        0.114
+      ]
+    },
+    "glb": {
+      "ok": true,
+      "file": "lacquer-zoni-bowl.glb",
+      "file_bytes": 1493976,
+      "mesh_objects": 1,
+      "vertices": 1405,
+      "triangles": 1984,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_lacquer-zoni-bowl"
+      ],
+      "bbox_min_m": [
+        -0.061,
+        -0.061,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.061,
+        0.061,
+        0.114
+      ],
+      "dimensions_m": [
+        0.122,
+        0.122,
+        0.114
+      ]
+    }
+  }
+}

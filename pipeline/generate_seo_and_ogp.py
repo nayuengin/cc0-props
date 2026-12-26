@@ -5,16 +5,16 @@ Modes:
 - `--prebuild`:
   1. Composes 1200x630 PNG OGP cards strictly from existing Cycles studio WebP renders (zero AI image gen):
      - `site/public/og.png` (tracked root showcase card)
-     - `site/public/og/categories/<category>.png` (12 category showcase cards)
-     - `site/public/og/props/<prop-id>.png` (66 individual prop spec & render cards)
+     - `site/public/og/categories/<category>.png` (category showcase cards)
+     - `site/public/og/props/<prop-id>.png` (individual prop spec & render cards)
   2. Emits `site/public/robots.txt`, `site/public/sitemap.xml` (with Google Image sitemap entries),
      `site/public/llms.txt`, and `site/public/llms-full.txt`.
 - `--postbuild`:
   1. Pre-renders semantic HTML catalog cards, category filters, bulk packs, stats, and JSON-LD `@graph`
      (`WebSite`, `DataCatalog`, `ItemList`, `FAQPage`) directly into `site/dist/index.html`.
-  2. Generates 12 static category pages (`site/dist/category/<cat>/index.html`) with unique meta,
+  2. Generates static category pages (`site/dist/category/<cat>/index.html`) with unique meta,
      canonical, category OGP/Twitter cards, and `BreadcrumbList` + `CollectionPage` + `Dataset` JSON-LD.
-  3. Generates 66 static prop pages (`site/dist/props/<id>/index.html`) with unique meta, canonical,
+  3. Generates static prop pages (`site/dist/props/<id>/index.html`) with unique meta, canonical,
      prop OGP/Twitter cards, `BreadcrumbList` + `3DModel` JSON-LD, interactive Three.js 3D viewer,
      multi-angle `<figure>` gallery, bilingual descriptions, direct downloads, and related models.
 """
@@ -27,12 +27,14 @@ import os
 import re
 from datetime import datetime, timezone
 from pathlib import Path
+from urllib.parse import quote
 from xml.sax.saxutils import escape as xml_escape
 
 from PIL import Image, ImageChops, ImageDraw, ImageFont, ImageOps
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
 CATALOG_JSON = REPO_ROOT / "site" / "src" / "data" / "catalog.json"
+RELEASE_CONFIG = REPO_ROOT / "pipeline" / "release_config.json"
 PUBLIC_DIR = REPO_ROOT / "site" / "public"
 DIST_DIR = REPO_ROOT / "site" / "dist"
 ASSETS_PROPS_DIR = REPO_ROOT / "assets" / "props"
@@ -65,7 +67,7 @@ PREVIEW_LABELS_EN: dict[str, str] = {
 FAQ_ITEMS: list[dict[str, str]] = [
     {
         "id": "faq-license",
-        "q_ja": "商用利用やクレジット表記は必要ですか？",
+        "q_ja": "商用利用できますか？　クレジット表記は必要ですか？",
         "a_ja": "全モデルの3Dメッシュ・PBRテクスチャ・Unity Prefabは CC0 1.0 Universal（パブリックドメイン提供）で公開しています。個人・法人を問わず、商用ゲーム・映像制作・建築ビジュアライゼーション・各種3Dアプリに無料で利用でき、クレジット表記（著作権表示や作者名の記載）は一切不要です。形状やテクスチャの改変・再配布も自由に行えます。",
         "q_en": "Are commercial use and zero attribution really allowed?",
         "a_en": "Yes. Every 3D mesh, baked PBR texture map, and Unity prefab is dedicated to the Public Domain under CC0 1.0 Universal. Individuals and studios may use, modify, and redistribute them freely in commercial or non-commercial games, films, architectural visualizations, and 3D apps with zero attribution required.",
@@ -94,16 +96,16 @@ FAQ_ITEMS: list[dict[str, str]] = [
     {
         "id": "faq-provenance",
         "q_ja": "外部アセットの混入や商標・著作権リスクはありませんか？",
-        "a_ja": "外部配布メッシュ・写真素材・サードパーティの商標ロゴや固有デザインを一切使用せず、全66点を Blender 4.5 の手続き型ジオメトリ生成スクリプトと Cycles 手続き型シェーダーベイクのみで100%オリジナル制作しています。各モデルの生成スクリプトパスと SHA-256 ハッシュを記録した来歴台帳（data/cc0-provenance.json）を公開しています。",
+        "a_ja": "外部配布メッシュ・写真素材・サードパーティの商標ロゴや固有デザインを一切使用せず、全モデルを Blender 4.5 の手続き型ジオメトリ生成スクリプトと Cycles 手続き型シェーダーベイクのみで100%オリジナル制作しています。各モデルの生成スクリプトパスと SHA-256 ハッシュを記録した来歴台帳（data/cc0-provenance.json）を公開しています。",
         "q_en": "How is clean CC0 provenance guaranteed against third-party IP or trademarks?",
         "a_en": "Zero third-party meshes, external photo textures, brand logos, or copyrighted designs are used. Every prop is 100% originally authored from reproducible Blender 4.5 Python geometry scripts and Cycles-baked procedural shader nodes, documented with SHA-256 hashes in data/cc0-provenance.json.",
     },
     {
         "id": "faq-bulk",
         "q_ja": "カテゴリ単位での一括ダウンロードやAI・プログラムからのカタログ参照は可能ですか？",
-        "a_ja": "はい。全12カテゴリごとの一括ZIPパック（cc0-props-<category>.zip）および個別モデルの全同梱ZIPを GitHub Release から無料で取得できます。また、機械可読カタログ（data/catalog.json）、来歴台帳（data/cc0-provenance.json）、AI検索・LLM向け仕様要約（llms.txt / llms-full.txt）を同一ドメイン上で公開しています。",
+        "a_ja": "はい。各カテゴリの一括ZIPパック（cc0-props-<category>.zip）および個別モデルの全同梱ZIPを GitHub Releases から無料で取得できます。また、機械可読カタログ（data/catalog.json）、来歴台帳（data/cc0-provenance.json）、AI検索・LLM向け仕様要約（llms.txt / llms-full.txt）を同一ドメイン上で公開しています。",
         "q_en": "Are bulk category ZIP downloads and machine-readable catalogs available?",
-        "a_en": "Yes. All 12 category bulk ZIP packs (cc0-props-<category>.zip) and individual prop bundles are freely downloadable via GitHub Releases, alongside machine-readable endpoints at data/catalog.json, data/cc0-provenance.json, llms.txt, and llms-full.txt.",
+        "a_en": "Yes. Category ZIP packs (cc0-props-<category>.zip) and individual prop bundles are freely downloadable via GitHub Releases, alongside machine-readable endpoints at data/catalog.json, data/cc0-provenance.json, llms.txt, and llms-full.txt.",
     },
 ]
 
@@ -712,6 +714,7 @@ def generate_llms_files(catalog: dict, llms_out: Path, llms_full_out: Path) -> N
     total = catalog["total_props"]
     cats = [c for c in catalog["categories"] if c["count"] > 0]
     cat_map = {c["id"]: c for c in cats}
+    release_tag = json.loads(RELEASE_CONFIG.read_text(encoding="utf-8"))["release_tag"].strip()
 
     # 1. Concise, high-signal llms.txt (llmstxt.org specification)
     lines: list[str] = [
@@ -726,7 +729,7 @@ def generate_llms_files(catalog: dict, llms_out: Path, llms_full_out: Path) -> N
         "- **クレジット表記（著作権表示）**: 不要（作者名 `nayuengin` の記載は任意であり必須ではありません）",
         "- **改変・再配布**: 自由（メッシュ変形、テクスチャ変更、エンジン向け再パッケージ可）",
         "- **来歴（Provenance）**: 全点 Blender 4.5 手続き型ジオメトリ生成スクリプト＋Cycles 手続き型シェーダーベイクによる100%オリジナル制作（外部メッシュ・外部画像・第三者商標ゼロ）",
-        f"- **収録規模**: 全 {total} モデル / {len(cats)} カテゴリ（Release `v1.1.0`）",
+        f"- **収録規模**: 全 {total} モデル / {len(cats)} カテゴリ（Release `{release_tag}`）",
         "- **共通技術仕様**: 実寸メートル（1.0 m）・底面中心原点 `(0,0,0)`・Unity Y-up / `+Z` 前方・重複ゼロのUV2ライトマップ座標展開済み・1,000 tris超は `_lod1.fbx` と `_collider.fbx` 同梱",
         "- **制作者（Curator）**: nayuengin (https://github.com/nayuengin)",
         "",
@@ -736,7 +739,7 @@ def generate_llms_files(catalog: dict, llms_out: Path, llms_full_out: Path) -> N
         f"- [全モデル詳細仕様テキスト (llms-full.txt)]({SITE_URL}llms-full.txt): 全{total}点の日英説明文・寸法・ポリゴン数・直リンク一覧（LLM・RAG全文参照用）",
         f"- [機械可読カタログ JSON (catalog.json)]({SITE_URL}data/catalog.json): 全モデルのメタデータ・ファイルサイズ・ダウンロードURL",
         f"- [CC0来歴・SHA-256台帳 JSON (cc0-provenance.json)]({SITE_URL}data/cc0-provenance.json): 全点のオリジナル手続き生成証明とSHA-256ハッシュ",
-        f"- [XMLサイトマップ (sitemap.xml)]({SITE_URL}sitemap.xml): 全79ページとプレビュー画像のインデックス",
+        f"- [XMLサイトマップ (sitemap.xml)]({SITE_URL}sitemap.xml): 全{1 + len(cats) + total}ページとプレビュー画像のインデックス",
         f"- [GitHub リポジトリ (nayuengin/cc0-props)]({REPO_URL}): Blender生成スクリプト・パイプライン・Release一括ZIP配布元",
         "",
         f"## カテゴリ別ページと一括ZIPパック（全{len(cats)}カテゴリ）",
@@ -780,7 +783,7 @@ def generate_llms_files(catalog: dict, llms_out: Path, llms_full_out: Path) -> N
         f"> Repository: {REPO_URL}",
         f"> License: CC0 1.0 Universal ({CC0_URL}) — Commercial use OK, modification & redistribution OK, no credit/attribution required.",
         f"> Curator: nayuengin ({AUTHOR_URL})",
-        f"> Total Models: {total} across {len(cats)} categories (Release v1.1.0)",
+        f"> Total Models: {total} across {len(cats)} categories (Release {release_tag})",
         "",
         "## 1. Technical Standards Unified Across All Models",
         "",
@@ -1634,7 +1637,7 @@ def build_prop_page_html(prop: dict, cat: dict, sibling_props: list[dict], cat_m
     )
 
     tags_html = "\n".join(
-        f'<a class="tag-chip" href="{esc(BASE_PATH)}?q={esc(tag)}#catalog">#{esc(tag)}</a>'
+        f'<a class="tag-chip" href="{esc(BASE_PATH)}?q=%23{quote(tag, safe="")}#catalog">#{esc(tag)}</a>'
         for tag in prop.get("tags", [])
     )
 
@@ -1792,8 +1795,9 @@ def postbuild_static_pages(catalog: dict) -> None:
     for p in catalog["props"]:
         by_cat.setdefault(p["category"], []).append(p)
 
-    # 1. Pre-render dist/index.html with all 66 cards, category pills, pack cards, counts, and full JSON-LD
+    # 1. Pre-render dist/index.html with all cards, category pills, pack cards, counts, and full JSON-LD
     doc = idx_path.read_text(encoding="utf-8")
+    doc = doc.replace("{{total_props}}", str(catalog["total_props"])).replace("{{total_categories}}", str(len(cats)))
     curated = sorted_curated_props(catalog["props"])
 
     pills_html = [
@@ -1807,15 +1811,11 @@ def postbuild_static_pages(catalog: dict) -> None:
     cards_html = "\n".join(render_prop_card_html(p, cat_map, interactive_modal=True) for p in curated)
     packs_html = "\n".join(render_pack_card_html(c, by_cat.get(c["id"], [])) for c in cats if c.get("pack_zip_file"))
 
-    doc = replace_element_inner_by_id(doc, "statTotalProps", str(catalog["total_props"]))
-    doc = replace_element_inner_by_id(doc, "statTotalCats", str(len(cats)))
-    doc = replace_element_inner_by_id(doc, "heroArchiveCount", f"{catalog['total_props']} CC0 MODELS · UNITY &amp; 3D GAMES")
-    doc = replace_element_inner_by_id(doc, "resultsCount", f"表示中: {catalog['total_props']} / {catalog['total_props']} 点（全点 CC0 1.0）")
     doc = replace_element_inner_by_id(doc, "categoryStrip", "\n".join(pills_html))
     doc = replace_element_inner_by_id(doc, "propGrid", "\n" + cards_html + "\n")
     doc = replace_element_inner_by_id(doc, "packsGrid", "\n" + packs_html + "\n")
 
-    # Replace placeholder JSON-LD block in index.html with full 66-item DataCatalog + FAQPage JSON-LD
+    # Replace placeholder JSON-LD block in index.html with full DataCatalog + FAQPage JSON-LD
     root_ld = json_ld_script(build_root_json_ld(catalog))
     if 'id="rootJsonLd"' in doc:
         doc = re.sub(
@@ -1830,7 +1830,7 @@ def postbuild_static_pages(catalog: dict) -> None:
 
     idx_path.write_text(doc, encoding="utf-8")
 
-    # 2. Extract compiled Vite CSS & detail JS tags and emit 12 category pages + 66 prop pages
+    # 2. Extract compiled Vite CSS & detail JS tags and emit category and prop pages
     detail_asset_tags = extract_vite_asset_tags(detail_tpl_path.read_text(encoding="utf-8"))
     for c in cats:
         cdir = DIST_DIR / "category" / c["id"]

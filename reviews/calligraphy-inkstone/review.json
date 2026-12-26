@@ -1,0 +1,181 @@
+{
+  "prop_id": "calligraphy-inkstone",
+  "round": 3,
+  "reviewed_at": "2026-12-26T02:39:10.147654+00:00",
+  "verdict": "PASS",
+  "severity_counts": {
+    "S0": 0,
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+  },
+  "findings": [],
+  "blind_identification": "A dark rectangular inkstone with rounded corners, a broad rubbing surface and a deeper ink well at one end.",
+  "summary": "The solid black inkstone retains a flat base, a shallow grinding bed and a smoothly recessed end well across all three exports. Measurements give 146 by 76 by 23 mm, 1,004 triangles in GLB and FBX and 672 in LOD1. The mesh has one outward-facing closed component. Neither UV set has a collapsed or overlapping triangle, including both triangulations of the FBX faces. The six raw views and six previews show a restrained matte finish, rounded lip and clean underside. The 60-triangle convex collider approximates the outside of the slab. Its top spans the internal recess.",
+  "structural_review": {
+    "fastening": "The bottom, sidewalls, lip, grinding bed and well form a single carved piece. The central section leaves 7.7 mm of stone below the deepest surface and a 3.4 mm wide flat crest inside each exterior bevel.",
+    "load_path": "The bed drops from 20.5 to 19.75 mm over the broad grinding area. The well descends through a continuous shoulder into the solid slab. The perimeter and the stone beneath the well transfer loads to the flat underside.",
+    "stability": "The projected volume centroid is 5.88 mm toward the thick end, with 35.6 mm of edge clearance. The exterior proxy shares the floor plane and 95.4 percent footprint intersection over union. Its flat top covers the 15.3 mm deep well, so this is an exterior collision approximation.",
+    "material_grain_direction": "The slate has fine low-contrast mottling, broad diffuse highlights and nonmetallic roughness. No directional grain is needed. The interior remains darker at the cove with the same tone across the rim and exterior."
+  },
+  "parts_checked": [
+    {
+      "id": "P001",
+      "name": "Flat underside",
+      "status": "PASS"
+    },
+    {
+      "id": "P002",
+      "name": "Rounded lower bevel",
+      "status": "PASS"
+    },
+    {
+      "id": "P003",
+      "name": "Four sidewalls and corner radii",
+      "status": "PASS"
+    },
+    {
+      "id": "P004",
+      "name": "Raised rim",
+      "status": "PASS"
+    },
+    {
+      "id": "P005",
+      "name": "Grinding bed",
+      "status": "PASS"
+    },
+    {
+      "id": "P006",
+      "name": "Slope into the well",
+      "status": "PASS"
+    },
+    {
+      "id": "P007",
+      "name": "Well floor and inner walls",
+      "status": "PASS"
+    },
+    {
+      "id": "P008",
+      "name": "Exterior slab collider",
+      "status": "PASS"
+    }
+  ],
+  "joints_checked": [
+    {
+      "id": "J001",
+      "pair": "Underside / ground",
+      "intent": "bear",
+      "status": "PASS",
+      "note": "The 24 lower perimeter vertices sit at zero. The reduced mesh keeps the same plane to within 0.001 mm."
+    },
+    {
+      "id": "J002",
+      "pair": "Bottom / sidewalls",
+      "intent": "support",
+      "status": "PASS",
+      "note": "The lower bevel rolls through a 2.3 mm rise into the four full-height walls."
+    },
+    {
+      "id": "J003",
+      "pair": "front left corner / adjacent walls",
+      "intent": "turn",
+      "status": "PASS",
+      "note": "The rounded corner is closed across the vertical face, crest and underside without a split or doubled surface."
+    },
+    {
+      "id": "J004",
+      "pair": "front right corner / adjacent walls",
+      "intent": "turn",
+      "status": "PASS",
+      "note": "The rounded corner is closed across the vertical face, crest and underside without a split or doubled surface."
+    },
+    {
+      "id": "J005",
+      "pair": "rear left corner / adjacent walls",
+      "intent": "turn",
+      "status": "PASS",
+      "note": "The rounded corner is closed across the vertical face, crest and underside without a split or doubled surface."
+    },
+    {
+      "id": "J006",
+      "pair": "rear right corner / adjacent walls",
+      "intent": "turn",
+      "status": "PASS",
+      "note": "The rounded corner is closed across the vertical face, crest and underside without a split or doubled surface."
+    },
+    {
+      "id": "J007",
+      "pair": "Sidewalls / raised rim",
+      "intent": "contain",
+      "status": "PASS",
+      "note": "The walls begin rounding over at 21.5 mm and meet the 23 mm crest."
+    },
+    {
+      "id": "J008",
+      "pair": "Rim / grinding bed",
+      "intent": "recess",
+      "status": "PASS",
+      "note": "The lip returns to the bed via a short inner bevel. Both side edges continue to the well."
+    },
+    {
+      "id": "J009",
+      "pair": "Bed / entrance slope",
+      "intent": "drain",
+      "status": "PASS",
+      "note": "The surface descends through 18.8, 16.7 and 11.4 mm with no raised barrier."
+    },
+    {
+      "id": "J010",
+      "pair": "Slope / well floor",
+      "intent": "blend",
+      "status": "PASS",
+      "note": "The centerline levels at 7.7 mm from x=31 to 54 mm. LOD1 retains about 7.73 mm."
+    },
+    {
+      "id": "J011",
+      "pair": "Well floor / end and sidewalls",
+      "intent": "contain",
+      "status": "PASS",
+      "note": "The transverse cut at x=44 mm shows about 38 mm of flat bottom and mirrored curved transitions into solid walls."
+    },
+    {
+      "id": "J012",
+      "pair": "Exterior proxy / slab",
+      "intent": "approximate outer body",
+      "status": "PASS",
+      "note": "The collision mesh is closed and convex. Both horizontal half-extents are 0.78 mm inside the visual extremes and both reach 23 mm in height. The proxy provides exterior contact only."
+    }
+  ],
+  "evidence_inspected": [
+    "01_hero_blind.png",
+    "02_multiview_sheet.png",
+    "03_clay_wire_sheet.png",
+    "04_closeup_joints.png",
+    "05_cross_section.png",
+    "06_export_reimport_compare.png",
+    "reimport_metrics.json",
+    "metrics.json",
+    "calligraphy-inkstone.glb",
+    "calligraphy-inkstone.fbx",
+    "calligraphy-inkstone_lod1.fbx",
+    "calligraphy-inkstone_collider.fbx",
+    "textures/albedo.png",
+    "textures/normal.png",
+    "textures/ao.png",
+    "textures/roughness.png",
+    "textures/metallic.png",
+    "textures/metallic_smoothness.png",
+    "previews/hero.webp",
+    "previews/closeup.webp",
+    "previews/front.webp",
+    "previews/back.webp",
+    "previews/side.webp",
+    "previews/top.webp"
+  ],
+  "artifact_sha256": {
+    "calligraphy-inkstone.fbx": "0dcd8f08fc8250cb8763536f71319496852dbf03121345d34e5dbe60354af3ab",
+    "calligraphy-inkstone.glb": "7a0ed4408c46e1dfe2d538e653a9c7bccd5d5ff188d5d18bd359c25e20f487d7",
+    "calligraphy-inkstone_collider.fbx": "12d1a1984b091127fcf04cefb9f23e848a1f825956d20a8c51355e3cc48913dd",
+    "calligraphy-inkstone_lod1.fbx": "bb2610427376d1b0de4dd39e7efcc6084bf6f13bc116b6dd0e302f66eca1c6ec"
+  }
+}

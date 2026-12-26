@@ -1,0 +1,59 @@
+{
+  "id": "bonbori-lantern",
+  "name_ja": "紅梅のぼんぼり",
+  "name_en": "Plum Blossom Bonbori Lantern",
+  "category": "hinamatsuri",
+  "budget_tier": "small",
+  "tags": [
+    "ひな祭り",
+    "雛祭り",
+    "桃の節句",
+    "雛飾り",
+    "ぼんぼり",
+    "雪洞",
+    "和紙",
+    "梅",
+    "紅梅",
+    "灯り",
+    "hinamatsuri",
+    "doll festival",
+    "bonbori",
+    "paper lantern",
+    "plum blossom",
+    "washi"
+  ],
+  "description_ja": "桃色の張り子に紅梅の枝が伸びる、ひな飾り用のぼんぼりです。高さ24.5cm。黒塗りの台と八本の骨に、金の玉を合わせました。",
+  "description_en": "A 24.5 cm Japanese Doll Festival lantern with plum blossoms on pink paper. Eight black ribs run between the lacquer collars below a gold ball finial.",
+  "license": "CC0-1.0",
+  "triangles": 1976,
+  "lod1_triangles": 1240,
+  "collider_triangles": 96,
+  "dimensions_m": [
+    0.112,
+    0.112,
+    0.245
+  ],
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "has_glass": false,
+  "has_emission": false,
+  "formats": [
+    "fbx",
+    "glb",
+    "collider",
+    "lod1",
+    "unitypackage"
+  ],
+  "pbr_maps": [
+    "albedo",
+    "ao",
+    "metallic",
+    "metallic_smoothness",
+    "normal",
+    "roughness"
+  ],
+  "script_path": "scripts/props/hinamatsuri/bonbori-lantern.py",
+  "hard_gate_pass": true,
+  "unity_verified": true,
+  "unity_version": "2022.3.22f1"
+}

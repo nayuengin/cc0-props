@@ -431,11 +431,13 @@ def main() -> int:
 
     # 3. Unwrap UV0 (color atlas) + UV1 (lightmap)
     unwrap_prop_uvs(opaque_objs, island_margin=0.014)
+    if hasattr(mod, "layout_uv0"):
+        mod.layout_uv0(opaque_objs)
     if glass_objs:
         unwrap_prop_uvs(glass_objs, island_margin=0.02)
 
-    # 4. Bake Cycles OptiX PBR maps, export, render, and re-import verify (reserving 2 PC-wide slots for parent + child)
-    with acquire_gpu_slot(max_slots=1):
+    # A separate reimport run reserves its own slot after this process exits.
+    with acquire_gpu_slot(max_slots=1, with_reimport=not args.skip_reimport):
         baked_maps = bake_prop_pbr(opaque_objs, prop_id, tex_dir, resolution=tex_res)
 
         # 5. Measure authoritative LOD0 metrics
@@ -447,17 +449,22 @@ def main() -> int:
         lod1_objs: list[bpy.types.Object] = []
         if metrics["triangles"] > 1000:
             lod1_objs = generate_lod1(all_objs, prop_id, target_ratio=0.45, col=lod_col)
+            if hasattr(mod, "layout_lod1_uv0"):
+                mod.layout_lod1_uv0(lod1_objs)
             lod1_tris = count_triangles(lod1_objs)
         else:
             lod1_tris = 0
 
-        collider_objs = generate_collider(
-            all_objs,
-            prop_id,
-            mode=meta.get("collider_mode", "convex"),
-            custom_boxes=res.get("collider_boxes"),
-            col=col_col,
-        )
+        if hasattr(mod, "build_colliders"):
+            collider_objs = mod.build_colliders(col_col)
+        else:
+            collider_objs = generate_collider(
+                all_objs,
+                prop_id,
+                mode=meta.get("collider_mode", "convex"),
+                custom_boxes=res.get("collider_boxes"),
+                col=col_col,
+            )
         collider_tris = count_triangles(collider_objs)
 
         # 7. Create 1-draw-call merged copies for FBX/LOD1/GLB export (keeping individual parts intact for cross-section renders!)
@@ -513,6 +520,7 @@ def main() -> int:
             review_contact_path=review_dir / "contact_sheet.webp",
             closeup_targets=meta.get("closeup_targets"),
             cross_sections=meta.get("cross_sections"),
+            backdrop=meta.get("studio_backdrop"),
         )
 
         # 9. Fresh-process re-import verification (FBX, LOD1, GLB)

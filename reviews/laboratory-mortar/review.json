@@ -1,0 +1,167 @@
+{
+  "prop_id": "laboratory-mortar",
+  "round": 3,
+  "reviewed_at": "2026-12-26T02:40:25.762919+00:00",
+  "verdict": "PASS",
+  "severity_counts": {
+    "S0": 0,
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+  },
+  "findings": [],
+  "blind_identification": "A heavy white ceramic mortar with a flared pouring lip and a thick ring foot.",
+  "summary": "The mortar measures 123 by 112 by 69 mm. Its depressed pouring lip, rounded grinding surface and continuous ring foot remain distinct in the six evidence sheets and all six previews. The full exports have 1,920 triangles and LOD1 has 1,440. The three meshes have consistent outward normals, closed edges and no intersecting faces. Both UV channels have positive triangle area and no overlap on either FBX diagonal or in GLB. The convex proxy follows the external outline including the lowered lip and covers the open cavity.",
+  "structural_review": {
+    "fastening": "The porcelain is continuous through the annular foot, shoulder, thick wall and spout. Both sides of the lip return into the basin. The pour channel is cut into the rim profile without an added wedge.",
+    "load_path": "The inner floor reaches 12.8 mm above ground over a 3 mm underside recess, leaving 9.8 mm at the center. The curved wall and floor spread the load into the integral ring.",
+    "stability": "The 5.1 mm wide bearing land has an outer radius of 30.7 mm. The projected centroid is within 0.14 mm of the foot center despite the spout. The collision base has 90.6 percent intersection over union with the convex footprint of the ring and rests on the same plane.",
+    "material_grain_direction": "The subtly warm interior has a roughness code of 143 in the working area. The glazed outside and rim read 28. The reflective edge is continuous across the spout. The ceramic finish has no directional grain or metallic patches."
+  },
+  "parts_checked": [
+    {
+      "id": "P001",
+      "name": "Annular foot",
+      "status": "PASS"
+    },
+    {
+      "id": "P002",
+      "name": "Underside recess",
+      "status": "PASS"
+    },
+    {
+      "id": "P003",
+      "name": "Rounded shoulder",
+      "status": "PASS"
+    },
+    {
+      "id": "P004",
+      "name": "Glazed wall",
+      "status": "PASS"
+    },
+    {
+      "id": "P005",
+      "name": "Rim",
+      "status": "PASS"
+    },
+    {
+      "id": "P006",
+      "name": "Pouring lip and channel",
+      "status": "PASS"
+    },
+    {
+      "id": "P007",
+      "name": "Matte grinding basin",
+      "status": "PASS"
+    },
+    {
+      "id": "P008",
+      "name": "Exterior collision hull",
+      "status": "PASS"
+    }
+  ],
+  "joints_checked": [
+    {
+      "id": "J001",
+      "pair": "Foot / ground",
+      "intent": "bear",
+      "status": "PASS",
+      "note": "At zero height the bearing surface spans radii 25.6 to 30.7 mm on both meshes."
+    },
+    {
+      "id": "J002",
+      "pair": "Recess / foot",
+      "intent": "return",
+      "status": "PASS",
+      "note": "The base recess steps down from 3 mm through the inner bevel to the bearing ring."
+    },
+    {
+      "id": "J003",
+      "pair": "Foot / shoulder",
+      "intent": "carry",
+      "status": "PASS",
+      "note": "The outer radius eases from 31.4 to 32 mm between heights 8.9 and 10.7 mm. No horizontal split crosses the load path."
+    },
+    {
+      "id": "J004",
+      "pair": "Shoulder / lower basin",
+      "intent": "support",
+      "status": "PASS",
+      "note": "The shoulder widens directly into the lower wall around a substantial grinding floor."
+    },
+    {
+      "id": "J005",
+      "pair": "Outside / rounded rim / inside",
+      "intent": "close",
+      "status": "PASS",
+      "note": "The exterior returns at 69 mm into the inner surface, with a wall around 7 mm thick near the ordinary lip."
+    },
+    {
+      "id": "J006",
+      "pair": "near rim / spout",
+      "intent": "guide",
+      "status": "PASS",
+      "note": "The rounded wall flares into the lip without a separate flap, hole or internal obstruction."
+    },
+    {
+      "id": "J007",
+      "pair": "far rim / spout",
+      "intent": "guide",
+      "status": "PASS",
+      "note": "The rounded wall flares into the lip without a separate flap, hole or internal obstruction."
+    },
+    {
+      "id": "J008",
+      "pair": "Spout tip / channel",
+      "intent": "pour",
+      "status": "PASS",
+      "note": "The crest drops from 69 to 66.1 mm. The channel continues to the open bowl at both detail levels."
+    },
+    {
+      "id": "J009",
+      "pair": "Grinding wall / floor",
+      "intent": "contain",
+      "status": "PASS",
+      "note": "The inner curve descends smoothly from 22.6 mm through 17.9 and 14.65 mm toward the low center at 12.8 mm."
+    },
+    {
+      "id": "J010",
+      "pair": "Exterior hull / mortar",
+      "intent": "approximate",
+      "status": "PASS",
+      "note": "The closed 64-triangle convex hull retains the foot, spout and 69 mm height. Its extreme horizontal bounds lie 0.35 mm inside each end. The open interior is outside the scope of this exterior hull."
+    }
+  ],
+  "evidence_inspected": [
+    "01_hero_blind.png",
+    "02_multiview_sheet.png",
+    "03_clay_wire_sheet.png",
+    "04_closeup_joints.png",
+    "05_cross_section.png",
+    "06_export_reimport_compare.png",
+    "reimport_metrics.json",
+    "metrics.json",
+    "laboratory-mortar.glb",
+    "laboratory-mortar.fbx",
+    "laboratory-mortar_lod1.fbx",
+    "laboratory-mortar_collider.fbx",
+    "textures/albedo.png",
+    "textures/normal.png",
+    "textures/ao.png",
+    "textures/roughness.png",
+    "textures/metallic.png",
+    "textures/metallic_smoothness.png",
+    "previews/hero.webp",
+    "previews/closeup.webp",
+    "previews/front.webp",
+    "previews/back.webp",
+    "previews/side.webp",
+    "previews/top.webp"
+  ],
+  "artifact_sha256": {
+    "laboratory-mortar.fbx": "8d5f643ed27c316c7807d7e5266f00c585bdc91ec68c674af9e02f54e30db9a8",
+    "laboratory-mortar.glb": "86d6071eb9c248ac8884bc415efc6853c047fd1ab393156f3a3a530c1ff28689",
+    "laboratory-mortar_collider.fbx": "85c2ac08b20c5745c9d1199531df9317db713ebe322673f5b1f2d2c1304f8704",
+    "laboratory-mortar_lod1.fbx": "c9825f731df33e301f9ee6b44820d3a1719b922f6db8887cc79feac3d550fdce"
+  }
+}

@@ -12,6 +12,7 @@ import json
 import shutil
 import subprocess
 import sys
+import time
 from pathlib import Path
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
@@ -126,7 +127,8 @@ def main() -> int:
             fbx = adir / f"{pid}.fbx"
             glb = adir / f"{pid}.glb"
             tex_m = [tp.stat().st_mtime for tp in (adir / "textures").glob("*.png")] if (adir / "textures").is_dir() else []
-            newest_src = max([fbx.stat().st_mtime, glb.stat().st_mtime] + tex_m) if (fbx.is_file() and glb.is_file()) else float("inf")
+            fbxs = [fp.stat().st_mtime for fp in adir.glob("*.fbx")]
+            newest_src = max([glb.stat().st_mtime] + fbxs + tex_m) if (fbx.is_file() and glb.is_file()) else float("inf")
             if rec and rec.get("unityPackageExported") and upkg.is_file() and upkg.stat().st_mtime >= newest_src - 2.0:
                 reused[pid] = rec
             else:
@@ -159,8 +161,9 @@ def main() -> int:
     manifest_path = UNITY_PROJ / "manifest.txt"
     manifest_path.write_text("\n".join(manifest_lines) + "\n", encoding="utf-8")
 
-    partial_report = UNITY_PROJ / "unity-verification-partial.json" if reused else report_json
-    log_path = UNITY_PROJ / "unity_verify.log"
+    run_id = time.time_ns()
+    partial_report = UNITY_PROJ / f"unity-verification-{run_id}.json"
+    log_path = UNITY_PROJ / f"unity_verify-{run_id}.log"
 
     cmd = [
         str(UNITY_EXE),
@@ -175,7 +178,7 @@ def main() -> int:
     ]
     print(f"Running Unity 2022.3.22f1 verification on {len(prop_ids_to_run)} props...")
     proc = subprocess.run(cmd, capture_output=True, text=True)
-    if not partial_report.is_file():
+    if proc.returncode or not partial_report.is_file():
         print(f"Unity failed (rc={proc.returncode}). Tail of log:", file=sys.stderr)
         if log_path.is_file():
             tail = log_path.read_text(encoding="utf-8", errors="ignore").splitlines()[-50:]
@@ -184,6 +187,19 @@ def main() -> int:
 
     run_report = json.loads(partial_report.read_text(encoding="utf-8-sig"))
     run_map = {r["propId"]: r for r in run_report.get("results", [])}
+    if sorted(run_map) != prop_ids_to_run or len(run_map) != len(run_report["results"]):
+        raise ValueError("Unity did not return exactly one result for each requested model")
+    for pid, rec in run_map.items():
+        adir = REPO_ROOT / "assets" / "props" / pid
+        metrics = json.loads((adir / "metrics.json").read_text(encoding="utf-8"))
+        x, y, z = metrics["dimensions_m"]
+        if (len(rec["dimensionsM"]) != 3 or
+                not all(abs(a-b) <= 0.0001 for a, b in zip(rec["dimensionsM"], (x, z, y))) or
+                rec["triangleCount"] != metrics["triangles"] or
+                rec["hasLod1"] != metrics["has_lod1"] or
+                not rec["hasUV2"] or not rec["hasCollider"] or not rec["materialsBound"] or
+                (adir / f"{pid}.unitypackage").stat().st_size != rec["unityPackageBytes"]):
+            raise ValueError(f"Unity import disagrees with exported geometry or package for {pid}")
     merged_results = []
     for pid in prop_ids:
         if pid in run_map:
@@ -201,7 +217,7 @@ def main() -> int:
     report_json.write_text(json.dumps(new_report, indent=2, ensure_ascii=False), encoding="utf-8")
 
     # Update each prop's meta.json with unity_verified + unitypackage format
-    for r in new_report.get("results", []):
+    for r in run_map.values():
         meta_p = REPO_ROOT / "assets" / "props" / r["propId"] / "meta.json"
         if meta_p.is_file():
             m = json.loads(meta_p.read_text(encoding="utf-8"))

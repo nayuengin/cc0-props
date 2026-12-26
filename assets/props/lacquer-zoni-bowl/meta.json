@@ -1,0 +1,60 @@
+{
+  "id": "lacquer-zoni-bowl",
+  "name_ja": "青海波の蓋付き雑煮椀",
+  "name_en": "Lidded Zoni Bowl with Gold Waves",
+  "category": "new-year",
+  "budget_tier": "small",
+  "tags": [
+    "正月",
+    "雑煮",
+    "お雑煮",
+    "雑煮椀",
+    "汁椀",
+    "漆器",
+    "朱塗り",
+    "青海波",
+    "蓋",
+    "和食器",
+    "new year",
+    "zoni",
+    "ozoni",
+    "soup bowl",
+    "lacquerware",
+    "seigaiha",
+    "wave"
+  ],
+  "description_ja": "朱塗りの雑煮椀に、金の青海波と二筋の縁取りをあしらいました。直径12.2cmで、丸い蓋には輪形のつまみが付いています。",
+  "description_en": "A 12.2 cm vermilion soup bowl for New Year zoni. The fitted lid has a raised ring grip, and gold waves and twin bands encircle the bowl.",
+  "license": "CC0-1.0",
+  "triangles": 1984,
+  "lod1_triangles": 1320,
+  "collider_triangles": 60,
+  "dimensions_m": [
+    0.122,
+    0.122,
+    0.114
+  ],
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "has_glass": false,
+  "has_emission": false,
+  "formats": [
+    "fbx",
+    "glb",
+    "collider",
+    "lod1",
+    "unitypackage"
+  ],
+  "pbr_maps": [
+    "albedo",
+    "ao",
+    "metallic",
+    "metallic_smoothness",
+    "normal",
+    "roughness"
+  ],
+  "script_path": "scripts/props/new-year/lacquer-zoni-bowl.py",
+  "hard_gate_pass": true,
+  "unity_verified": true,
+  "unity_version": "2022.3.22f1"
+}

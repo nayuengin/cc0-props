@@ -1,0 +1,215 @@
+{
+  "prop_id": "toothbrush-holder",
+  "budget_tier": "small",
+  "budget_range_tris": [
+    150,
+    2000
+  ],
+  "triangles": 1984,
+  "polygons": 1024,
+  "vertices": 994,
+  "invalid_vertices": 0,
+  "degenerate_faces": 0,
+  "zero_length_edges": 0,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "loose_vertices": 0,
+  "missing_material_faces": 0,
+  "uv_layers_min": 2,
+  "bbox_min_m": [
+    -0.042,
+    -0.042,
+    0.0
+  ],
+  "bbox_max_m": [
+    0.042,
+    0.042,
+    0.093
+  ],
+  "dimensions_m": [
+    0.084,
+    0.084,
+    0.093
+  ],
+  "center_of_mass_m": [
+    -0.0,
+    -0.0,
+    0.0469
+  ],
+  "stability_margin_m": 0.02388,
+  "wall_mounted": false,
+  "grounded_ok": true,
+  "centered_ok": true,
+  "stable_ok": true,
+  "within_budget": true,
+  "hard_gate_pass": true,
+  "hard_gate_errors": [],
+  "parts": [
+    {
+      "name": "Porcelain beaker",
+      "triangles": 1984,
+      "vertices": 994,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_toothbrush-holder"
+      ],
+      "bbox_min_m": [
+        -0.042,
+        -0.042,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.042,
+        0.042,
+        0.093
+      ]
+    }
+  ],
+  "built_at_utc": "2026-12-26T02:38:54.310586+00:00",
+  "blender_version": "4.5.13 LTS",
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "lod1_triangles": 1488,
+  "collider_triangles": 76,
+  "collider_mode": "grounded_convex",
+  "has_glass": false,
+  "has_emission": false,
+  "files": {
+    "fbx": {
+      "name": "toothbrush-holder.fbx",
+      "bytes": 141484,
+      "sha256": "e3203639f187bfcf1e092a47e45efe0ce7d77fc58693777c54998d7bf7f50bb1"
+    },
+    "glb": {
+      "name": "toothbrush-holder.glb",
+      "bytes": 752188,
+      "sha256": "9b38809a9b6ac8cecd75256f2ec1ad942fa8de65c42a9e5f2da9ccf776cb6726"
+    },
+    "collider": {
+      "name": "toothbrush-holder_collider.fbx",
+      "bytes": 13244,
+      "sha256": "f03824855c117cc6443057a62aa22204666b9c55d340cc9e544a4cd03b020299"
+    },
+    "lod1": {
+      "name": "toothbrush-holder_lod1.fbx",
+      "bytes": 112492,
+      "sha256": "155adb47d6cf850743e023467f04605f88cb3d90726d1410c43681767bebfc31"
+    }
+  },
+  "textures": {
+    "albedo": {
+      "name": "albedo.png",
+      "bytes": 162488
+    },
+    "roughness": {
+      "name": "roughness.png",
+      "bytes": 4544
+    },
+    "metallic": {
+      "name": "metallic.png",
+      "bytes": 1097
+    },
+    "normal": {
+      "name": "normal.png",
+      "bytes": 49841
+    },
+    "ao": {
+      "name": "ao.png",
+      "bytes": 248812
+    },
+    "metallic_smoothness": {
+      "name": "metallic_smoothness.png",
+      "bytes": 8164
+    }
+  },
+  "reimport": {
+    "fbx": {
+      "ok": true,
+      "file": "toothbrush-holder.fbx",
+      "file_bytes": 141484,
+      "mesh_objects": 1,
+      "vertices": 994,
+      "triangles": 1984,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_toothbrush-holder"
+      ],
+      "bbox_min_m": [
+        -0.042,
+        -0.042,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.042,
+        0.042,
+        0.093
+      ],
+      "dimensions_m": [
+        0.084,
+        0.084,
+        0.093
+      ]
+    },
+    "lod1": {
+      "ok": true,
+      "file": "toothbrush-holder_lod1.fbx",
+      "file_bytes": 112492,
+      "mesh_objects": 1,
+      "vertices": 746,
+      "triangles": 1488,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_toothbrush-holder"
+      ],
+      "bbox_min_m": [
+        -0.042,
+        -0.042,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.042,
+        0.042,
+        0.093
+      ],
+      "dimensions_m": [
+        0.084,
+        0.084,
+        0.093
+      ]
+    },
+    "glb": {
+      "ok": true,
+      "file": "toothbrush-holder.glb",
+      "file_bytes": 752188,
+      "mesh_objects": 1,
+      "vertices": 1221,
+      "triangles": 1984,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_toothbrush-holder"
+      ],
+      "bbox_min_m": [
+        -0.042,
+        -0.042,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.042,
+        0.042,
+        0.093
+      ],
+      "dimensions_m": [
+        0.084,
+        0.084,
+        0.093
+      ]
+    }
+  }
+}

@@ -367,6 +367,7 @@ def render_prop_showcase_and_evidence(
     review_contact_path: Path,
     closeup_targets: Sequence[tuple[str, tuple[float, float, float], tuple[float, float, float]]] | None = None,
     cross_sections: Sequence[tuple[str, str, float]] | None = None,
+    backdrop: tuple[float, float, float] | None = None,
 ) -> dict[str, str]:
     """Render both WebP showcase previews and full PNG adversarial-review evidence pack."""
     configure_cycles_gpu()
@@ -378,8 +379,10 @@ def render_prop_showcase_and_evidence(
     radius = max(0.04, size.length * 0.5)
 
     # Choose clean warm architectural alabaster studio backdrop
-    _setup_studio_world(scene, bg_rgb=(0.94, 0.93, 0.90), strength=0.65)
-    studio_objs = _setup_studio_lights_and_floor(scene, center, radius, floor_color=(0.90, 0.89, 0.86), add_floor=True)
+    _setup_studio_world(scene, bg_rgb=backdrop or (0.94, 0.93, 0.90), strength=0.65)
+    studio_objs = _setup_studio_lights_and_floor(scene, center, radius, floor_color=backdrop or (0.90, 0.89, 0.86), add_floor=True)
+    if backdrop:
+        bpy.data.objects["StudioFloor"].scale.xy = (8, 8)
     cam = _make_camera(scene, "StudioCam")
 
     tmp_dir = evidence_dir / "_tiles"
@@ -496,6 +499,8 @@ def render_prop_showcase_and_evidence(
     for idx, (lbl, tgt, offset) in enumerate(targets):
         t_v = Vector(tgt)
         c_v = t_v + Vector(offset)
+        if fl_obj:
+            fl_obj.hide_render = c_v.z < fl_obj.location.z
         _aim_camera(cam, c_v, t_v, lens=85.0)
         tp = tmp_dir / f"cu_{idx:02d}.png"
         _render_to(scene, tp, 640, 480, samples=24)
@@ -503,6 +508,8 @@ def render_prop_showcase_and_evidence(
         if idx == min(1, len(targets) - 1):
             Image.open(tp).convert("RGB").save(preview_dir / "closeup.webp", format="WEBP", quality=88, method=4)
 
+    if fl_obj:
+        fl_obj.hide_render = False
     cu_sheet = evidence_dir / "04_closeup_joints.png"
     _compose_grid(cu_tiles, cu_sheet, cols=2, header=f"{prop_id} | Macro Close-Up Inspection (Ground Contact & Joints)")
 

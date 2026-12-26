@@ -1,0 +1,59 @@
+{
+  "id": "hagoita-paddle",
+  "name_ja": "紅梅と小鳥の羽子板",
+  "name_en": "Plum and Songbird Hagoita Paddle",
+  "category": "new-year",
+  "budget_tier": "small",
+  "tags": [
+    "正月",
+    "羽子板",
+    "羽根つき",
+    "羽根突き",
+    "梅",
+    "小鳥",
+    "紅梅",
+    "木のおもちゃ",
+    "昔遊び",
+    "new year",
+    "hagoita",
+    "hanetsuki",
+    "paddle",
+    "songbird",
+    "plum blossom",
+    "maple"
+  ],
+  "description_ja": "紅梅の枝に小鳥がとまる、長さ30cmの羽子板です。カエデの板に朱色の柄を合わせ、裏には木目を残しました。",
+  "description_en": "A 30 cm maple paddle for the Japanese New Year game of hanetsuki, with a songbird among plum blossoms, a vermilion grip and a plain wood back.",
+  "license": "CC0-1.0",
+  "triangles": 1972,
+  "lod1_triangles": 860,
+  "collider_triangles": 52,
+  "dimensions_m": [
+    0.14,
+    0.3,
+    0.016
+  ],
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "has_glass": false,
+  "has_emission": false,
+  "formats": [
+    "fbx",
+    "glb",
+    "collider",
+    "lod1",
+    "unitypackage"
+  ],
+  "pbr_maps": [
+    "albedo",
+    "ao",
+    "metallic",
+    "metallic_smoothness",
+    "normal",
+    "roughness"
+  ],
+  "script_path": "scripts/props/new-year/hagoita-paddle.py",
+  "hard_gate_pass": true,
+  "unity_verified": true,
+  "unity_version": "2022.3.22f1"
+}

@@ -1,0 +1,59 @@
+{
+  "id": "oni-club-decoration",
+  "name_ja": "鬼の金棒飾り",
+  "name_en": "Gilded Oni Club Ornament",
+  "category": "setsubun",
+  "budget_tier": "small",
+  "tags": [
+    "節分",
+    "豆まき",
+    "鬼",
+    "金棒",
+    "飾り",
+    "黒塗り",
+    "八角",
+    "置物",
+    "和風",
+    "setsubun",
+    "oni",
+    "kanabo",
+    "club",
+    "festival",
+    "Japan",
+    "wooden ornament"
+  ],
+  "description_ja": "節分の飾りに使える高さ24cmの木彫りの金棒です。黒塗りの八角の胴に、金色の飾り鋲を24個、段違いに彫り出しました。",
+  "description_en": "An upright 24 cm wooden ornament for Setsubun. Twenty-four gilt bosses rise in staggered rows from the eight black lacquered faces.",
+  "license": "CC0-1.0",
+  "triangles": 1984,
+  "lod1_triangles": 1600,
+  "collider_triangles": 76,
+  "dimensions_m": [
+    0.082,
+    0.082,
+    0.24
+  ],
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "has_glass": false,
+  "has_emission": false,
+  "formats": [
+    "fbx",
+    "glb",
+    "collider",
+    "lod1",
+    "unitypackage"
+  ],
+  "pbr_maps": [
+    "albedo",
+    "ao",
+    "metallic",
+    "metallic_smoothness",
+    "normal",
+    "roughness"
+  ],
+  "script_path": "scripts/props/setsubun/oni-club-decoration.py",
+  "hard_gate_pass": true,
+  "unity_verified": true,
+  "unity_version": "2022.3.22f1"
+}

@@ -1,0 +1,215 @@
+{
+  "prop_id": "laboratory-mortar",
+  "budget_tier": "small",
+  "budget_range_tris": [
+    150,
+    2000
+  ],
+  "triangles": 1920,
+  "polygons": 992,
+  "vertices": 962,
+  "invalid_vertices": 0,
+  "degenerate_faces": 0,
+  "zero_length_edges": 0,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "loose_vertices": 0,
+  "missing_material_faces": 0,
+  "uv_layers_min": 2,
+  "bbox_min_m": [
+    -0.0615,
+    -0.056,
+    0.0
+  ],
+  "bbox_max_m": [
+    0.0615,
+    0.056,
+    0.069
+  ],
+  "dimensions_m": [
+    0.123,
+    0.112,
+    0.069
+  ],
+  "center_of_mass_m": [
+    -0.00508,
+    -0.0,
+    0.03638
+  ],
+  "stability_margin_m": 0.03143,
+  "wall_mounted": false,
+  "grounded_ok": true,
+  "centered_ok": true,
+  "stable_ok": true,
+  "within_budget": true,
+  "hard_gate_pass": true,
+  "hard_gate_errors": [],
+  "parts": [
+    {
+      "name": "Porcelain mortar",
+      "triangles": 1920,
+      "vertices": 962,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_laboratory-mortar"
+      ],
+      "bbox_min_m": [
+        -0.0615,
+        -0.056,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.0615,
+        0.056,
+        0.069
+      ]
+    }
+  ],
+  "built_at_utc": "2026-12-26T02:33:43.997834+00:00",
+  "blender_version": "4.5.13 LTS",
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "lod1_triangles": 1440,
+  "collider_triangles": 64,
+  "collider_mode": "grounded_convex",
+  "has_glass": false,
+  "has_emission": false,
+  "files": {
+    "fbx": {
+      "name": "laboratory-mortar.fbx",
+      "bytes": 143676,
+      "sha256": "8d5f643ed27c316c7807d7e5266f00c585bdc91ec68c674af9e02f54e30db9a8"
+    },
+    "glb": {
+      "name": "laboratory-mortar.glb",
+      "bytes": 1133648,
+      "sha256": "86d6071eb9c248ac8884bc415efc6853c047fd1ab393156f3a3a530c1ff28689"
+    },
+    "collider": {
+      "name": "laboratory-mortar_collider.fbx",
+      "bytes": 12988,
+      "sha256": "85c2ac08b20c5745c9d1199531df9317db713ebe322673f5b1f2d2c1304f8704"
+    },
+    "lod1": {
+      "name": "laboratory-mortar_lod1.fbx",
+      "bytes": 114476,
+      "sha256": "c9825f731df33e301f9ee6b44820d3a1719b922f6db8887cc79feac3d550fdce"
+    }
+  },
+  "textures": {
+    "albedo": {
+      "name": "albedo.png",
+      "bytes": 164139
+    },
+    "roughness": {
+      "name": "roughness.png",
+      "bytes": 4501
+    },
+    "metallic": {
+      "name": "metallic.png",
+      "bytes": 1097
+    },
+    "normal": {
+      "name": "normal.png",
+      "bytes": 330275
+    },
+    "ao": {
+      "name": "ao.png",
+      "bytes": 309546
+    },
+    "metallic_smoothness": {
+      "name": "metallic_smoothness.png",
+      "bytes": 8055
+    }
+  },
+  "reimport": {
+    "fbx": {
+      "ok": true,
+      "file": "laboratory-mortar.fbx",
+      "file_bytes": 143676,
+      "mesh_objects": 1,
+      "vertices": 962,
+      "triangles": 1920,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_laboratory-mortar"
+      ],
+      "bbox_min_m": [
+        -0.0615,
+        -0.056,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.0615,
+        0.056,
+        0.069
+      ],
+      "dimensions_m": [
+        0.123,
+        0.112,
+        0.069
+      ]
+    },
+    "lod1": {
+      "ok": true,
+      "file": "laboratory-mortar_lod1.fbx",
+      "file_bytes": 114476,
+      "mesh_objects": 1,
+      "vertices": 722,
+      "triangles": 1440,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_laboratory-mortar"
+      ],
+      "bbox_min_m": [
+        -0.0615,
+        -0.056,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.0615,
+        0.056,
+        0.069
+      ],
+      "dimensions_m": [
+        0.123,
+        0.112,
+        0.069
+      ]
+    },
+    "glb": {
+      "ok": true,
+      "file": "laboratory-mortar.glb",
+      "file_bytes": 1133648,
+      "mesh_objects": 1,
+      "vertices": 1155,
+      "triangles": 1920,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_laboratory-mortar"
+      ],
+      "bbox_min_m": [
+        -0.0615,
+        -0.056,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.0615,
+        0.056,
+        0.069
+      ],
+      "dimensions_m": [
+        0.123,
+        0.112,
+        0.069
+      ]
+    }
+  }
+}

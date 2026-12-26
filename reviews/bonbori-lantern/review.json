@@ -1,0 +1,233 @@
+{
+  "prop_id": "bonbori-lantern",
+  "round": 2,
+  "reviewed_at": "2026-12-26T02:35:55.792039+00:00",
+  "verdict": "PASS",
+  "severity_counts": {
+    "S0": 0,
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+  },
+  "findings": [],
+  "blind_identification": "A Japanese bonbori standing lantern with a rounded pink blossom shade and gold accents on a dark post and foot.",
+  "summary": "The 245 mm lantern retains a narrow central post, eight raised ribs, closed ends and different blossom sprays on its two faces. Inspection of the six sheets, six previews and exported triangles found no floating details, surface crossings or flipped faces. GLB and FBX have 1,976 triangles and LOD1 has 1,240. The two UV channels have no collapsed triangles or positive-area overlap, including both diagonal choices in each FBX. Three separate collision volumes follow the stepped foot, slim post and rounded head.",
+  "structural_review": {
+    "fastening": "One continuous exterior joins the rounded foot to the post through a tapered boss. A flared cup supports the shade. The upper cap narrows to a neck under the gold knob. The bands and ribs follow the profile without loose decorative faces.",
+    "load_path": "The knob, cap and paper shade center on the lower cup. The 10 mm stem transfers the load to the raised boss and the broad flat foot.",
+    "stability": "The flat sole at zero height has a 32.6 mm radius. The projected volume centroid falls near its center. The collision sole shares that plane and leaves about 31 mm of support to the nearest edge. The stem proxy spans 10.7 by 9.27 mm through the middle of the post.",
+    "material_grain_direction": "Fine horizontal paper lines cross the pink panels between vertical dark ribs. The red blossoms remain legible on both sides. Dark lacquer follows the stepped base and pole. Reflective gold accents pick out the foot, band and finial."
+  },
+  "parts_checked": [
+    {
+      "id": "P001",
+      "name": "Flat sole and stepped lacquer plinth",
+      "status": "PASS"
+    },
+    {
+      "id": "P002",
+      "name": "Gold foot reveal",
+      "status": "PASS"
+    },
+    {
+      "id": "P003",
+      "name": "Socket and post",
+      "status": "PASS"
+    },
+    {
+      "id": "P004",
+      "name": "Gold collar",
+      "status": "PASS"
+    },
+    {
+      "id": "P005",
+      "name": "Lower shade cup",
+      "status": "PASS"
+    },
+    {
+      "id": "P006",
+      "name": "Pink paper globe and blossom sprays",
+      "status": "PASS"
+    },
+    {
+      "id": "P007",
+      "name": "Eight raised ribs",
+      "status": "PASS"
+    },
+    {
+      "id": "P008",
+      "name": "Upper cap",
+      "status": "PASS"
+    },
+    {
+      "id": "P009",
+      "name": "Neck and gold knob",
+      "status": "PASS"
+    },
+    {
+      "id": "P010",
+      "name": "Three collision solids",
+      "status": "PASS"
+    }
+  ],
+  "joints_checked": [
+    {
+      "id": "J001",
+      "pair": "Sole / ground",
+      "intent": "bear",
+      "status": "PASS",
+      "note": "Coplanar lower ring at zero on both detail levels and the foot proxy."
+    },
+    {
+      "id": "J002",
+      "pair": "Plinth / gold reveal / shoulder",
+      "intent": "trim",
+      "status": "PASS",
+      "note": "The concentric ledge at 13 mm runs between radii 27 and 32.5 mm."
+    },
+    {
+      "id": "J003",
+      "pair": "Shoulder / post socket",
+      "intent": "seat",
+      "status": "PASS",
+      "note": "The step narrows from 14.65 to 6.31 mm radius at 28.1 mm high."
+    },
+    {
+      "id": "J004",
+      "pair": "Socket / upright",
+      "intent": "support",
+      "status": "PASS",
+      "note": "A continuous taper reaches 5 mm radius at 30.75 mm high."
+    },
+    {
+      "id": "J005",
+      "pair": "Upright / gold collar",
+      "intent": "wrap",
+      "status": "PASS",
+      "note": "The band rises from 5 to 5.28 mm radius over the shaft with no detached shell."
+    },
+    {
+      "id": "J006",
+      "pair": "Upright / cup",
+      "intent": "support",
+      "status": "PASS",
+      "note": "The neck expands into a level bearing under the cup at 134 mm."
+    },
+    {
+      "id": "J007",
+      "pair": "Cup / globe",
+      "intent": "seat",
+      "status": "PASS",
+      "note": "At 142.33 mm the shade expands from the 15.82 mm lip without piercing it."
+    },
+    {
+      "id": "J008",
+      "pair": "Rib 1 / shade and end caps",
+      "intent": "brace",
+      "status": "PASS",
+      "note": "The vertical ridge follows the curved panel to both end fittings. The maximum rib radius is 56 mm against a 55.14 mm panel at the equator."
+    },
+    {
+      "id": "J009",
+      "pair": "Rib 2 / shade and end caps",
+      "intent": "brace",
+      "status": "PASS",
+      "note": "The vertical ridge follows the curved panel to both end fittings. The maximum rib radius is 56 mm against a 55.14 mm panel at the equator."
+    },
+    {
+      "id": "J010",
+      "pair": "Rib 3 / shade and end caps",
+      "intent": "brace",
+      "status": "PASS",
+      "note": "The vertical ridge follows the curved panel to both end fittings. The maximum rib radius is 56 mm against a 55.14 mm panel at the equator."
+    },
+    {
+      "id": "J011",
+      "pair": "Rib 4 / shade and end caps",
+      "intent": "brace",
+      "status": "PASS",
+      "note": "The vertical ridge follows the curved panel to both end fittings. The maximum rib radius is 56 mm against a 55.14 mm panel at the equator."
+    },
+    {
+      "id": "J012",
+      "pair": "Rib 5 / shade and end caps",
+      "intent": "brace",
+      "status": "PASS",
+      "note": "The vertical ridge follows the curved panel to both end fittings. The maximum rib radius is 56 mm against a 55.14 mm panel at the equator."
+    },
+    {
+      "id": "J013",
+      "pair": "Rib 6 / shade and end caps",
+      "intent": "brace",
+      "status": "PASS",
+      "note": "The vertical ridge follows the curved panel to both end fittings. The maximum rib radius is 56 mm against a 55.14 mm panel at the equator."
+    },
+    {
+      "id": "J014",
+      "pair": "Rib 7 / shade and end caps",
+      "intent": "brace",
+      "status": "PASS",
+      "note": "The vertical ridge follows the curved panel to both end fittings. The maximum rib radius is 56 mm against a 55.14 mm panel at the equator."
+    },
+    {
+      "id": "J015",
+      "pair": "Rib 8 / shade and end caps",
+      "intent": "brace",
+      "status": "PASS",
+      "note": "The vertical ridge follows the curved panel to both end fittings. The maximum rib radius is 56 mm against a 55.14 mm panel at the equator."
+    },
+    {
+      "id": "J016",
+      "pair": "Globe / upper cap",
+      "intent": "close",
+      "status": "PASS",
+      "note": "The upper profile returns to an 18.2 mm seat below the wider cap."
+    },
+    {
+      "id": "J017",
+      "pair": "Upper cap / knob",
+      "intent": "retain",
+      "status": "PASS",
+      "note": "A short neck joins the cap at 232 mm and the rounded finial closes at 245 mm."
+    },
+    {
+      "id": "J018",
+      "pair": "Foot / stem / head proxies",
+      "intent": "join",
+      "status": "PASS",
+      "note": "The three closed solids meet at 28.1 and 134 mm. Their narrow middle section leaves clear space beside the pole."
+    }
+  ],
+  "evidence_inspected": [
+    "01_hero_blind.png",
+    "02_multiview_sheet.png",
+    "03_clay_wire_sheet.png",
+    "04_closeup_joints.png",
+    "05_cross_section.png",
+    "06_export_reimport_compare.png",
+    "reimport_metrics.json",
+    "metrics.json",
+    "bonbori-lantern.glb",
+    "bonbori-lantern.fbx",
+    "bonbori-lantern_lod1.fbx",
+    "bonbori-lantern_collider.fbx",
+    "textures/albedo.png",
+    "textures/normal.png",
+    "textures/ao.png",
+    "textures/roughness.png",
+    "textures/metallic.png",
+    "textures/metallic_smoothness.png",
+    "previews/hero.webp",
+    "previews/closeup.webp",
+    "previews/front.webp",
+    "previews/back.webp",
+    "previews/side.webp",
+    "previews/top.webp"
+  ],
+  "artifact_sha256": {
+    "bonbori-lantern.fbx": "99599640752acb0cf7f8f635a673722c17fe4066451723a61b607b654cdc9e0f",
+    "bonbori-lantern.glb": "d790dedeaf44a9f5bde93d00d6efa647c86290c02f2fe5b8f6d382930bd5546d",
+    "bonbori-lantern_collider.fbx": "2c19cd434d3638343ffc8206412c3c91de9b8c003237608aa042f602731cfac3",
+    "bonbori-lantern_lod1.fbx": "f93f2a7823d7797ad3f9f98c63615ff33041c668d3358ac6b141ef45a143d799"
+  }
+}

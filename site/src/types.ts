@@ -4,16 +4,6 @@ export interface PropFileInfo {
   url?: string;
 }
 
-export interface PropReviewInfo {
-  verdict: 'PASS' | 'REJECT';
-  rounds: number;
-  reviewer_model: string;
-  reviewed_at: string;
-  severity_counts: { S0: number; S1: number; S2: number; S3: number };
-  blind_identification: string;
-  summary: string;
-}
-
 export interface PropItem {
   id: string;
   name_ja: string;
@@ -33,13 +23,11 @@ export interface PropItem {
   has_lod1: boolean;
   has_glass: boolean;
   has_emission: boolean;
-  unity_verified: boolean;
   formats: string[];
   files: Record<string, PropFileInfo>;
   previews: string[];
   bundle_zip_bytes?: number;
   bundle_zip_url?: string;
-  review: PropReviewInfo;
   provenance: {
     origin: string;
     license: string;

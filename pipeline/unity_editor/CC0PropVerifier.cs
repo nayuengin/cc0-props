@@ -26,6 +26,10 @@ public static class CC0PropVerifier
         public bool groundedOk;
         public bool hasLod1;
         public bool hasCollider;
+        public int colliderCount;
+        public float[] colliderMin;
+        public float[] colliderMax;
+        public bool materialsBound;
         public bool unityPackageExported;
         public long unityPackageBytes;
     }
@@ -316,6 +320,41 @@ public static class CC0PropVerifier
 
             AssetDatabase.SaveAssets();
 
+            var saved = AssetDatabase.LoadAssetAtPath<GameObject>(prefabPath);
+            var surface = AssetDatabase.LoadAssetAtPath<Material>(matPath);
+            var renderers = saved.GetComponentsInChildren<MeshRenderer>(true);
+            res.materialsBound = renderers.Length > 0 && surface != null &&
+                surface.GetTexture("_MainTex") && surface.GetTexture("_BumpMap") &&
+                surface.GetTexture("_MetallicGlossMap") && surface.GetTexture("_OcclusionMap");
+            foreach (var renderer in renderers)
+            {
+                res.materialsBound &= renderer.sharedMaterials.Length > 0;
+                foreach (var material in renderer.sharedMaterials)
+                    res.materialsBound &= material != null && (material == surface || material == glassMat);
+            }
+            var lodGroup = saved.GetComponent<LODGroup>();
+            res.hasLod1 = lodGroup != null && lodGroup.lodCount == 2 &&
+                lodGroup.GetLODs()[1].renderers.Length > 0;
+            Bounds collision = new Bounds();
+            bool firstPoint = true;
+            var colliders = saved.GetComponentsInChildren<MeshCollider>(true);
+            foreach (var collider in colliders)
+            {
+                if (!collider.enabled || !collider.convex || collider.sharedMesh == null ||
+                    collider.sharedMesh.vertexCount < 4) throw new InvalidDataException("Invalid collider mesh");
+                foreach (var v in collider.sharedMesh.vertices)
+                {
+                    var point = collider.transform.TransformPoint(v);
+                    if (firstPoint) collision = new Bounds(point, Vector3.zero);
+                    else collision.Encapsulate(point);
+                    firstPoint = false;
+                }
+            }
+            res.colliderCount = colliders.Length;
+            res.hasCollider = res.colliderCount > 0 && collision.Intersects(totalBounds);
+            res.colliderMin = new[] { collision.min.x, collision.min.y, collision.min.z };
+            res.colliderMax = new[] { collision.max.x, collision.max.y, collision.max.z };
+
             // Export .unitypackage containing the entire prop folder (FBX, textures, materials, prefab)
             Directory.CreateDirectory(Path.GetDirectoryName(outPkgPath));
             AssetDatabase.ExportPackage(baseDir, outPkgPath, ExportPackageOptions.Recurse);
@@ -330,11 +369,10 @@ public static class CC0PropVerifier
             res.boundsMax = new[] { Round5(totalBounds.max.x), Round5(totalBounds.max.y), Round5(totalBounds.max.z) };
             res.dimensionsM = new[] { Round5(totalBounds.size.x), Round5(totalBounds.size.y), Round5(totalBounds.size.z) };
             res.groundedOk = boundsInit && Mathf.Abs(totalBounds.min.y) <= 0.005f;
-            res.hasLod1 = hasLod1;
-            res.hasCollider = hasCol;
             res.unityPackageExported = File.Exists(outPkgPath);
             res.unityPackageBytes = res.unityPackageExported ? new FileInfo(outPkgPath).Length : 0;
-            res.ok = boundsInit && totalTris > 0 && allUv0 && allNormValid && res.groundedOk && res.unityPackageExported;
+            res.ok = boundsInit && totalTris > 0 && allUv0 && allUv2 && allNormValid && res.groundedOk &&
+                res.materialsBound && res.hasLod1 == hasLod1 && res.hasCollider && res.unityPackageExported;
             if (!res.ok && string.IsNullOrEmpty(res.error))
             {
                 res.error = $"Check failed: grounded={res.groundedOk}, uv0={allUv0}, normals={allNormValid}, pkg={res.unityPackageExported}";

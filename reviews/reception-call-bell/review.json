@@ -1,0 +1,172 @@
+{
+  "prop_id": "reception-call-bell",
+  "round": 4,
+  "reviewed_at": "2026-12-26T02:29:42.217455+00:00",
+  "verdict": "PASS",
+  "severity_counts": {
+    "S0": 0,
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+  },
+  "findings": [],
+  "blind_identification": "A brass counter bell with a silver push button and a low black base.",
+  "summary": "The domed bell, lower clearance, guide and raised button read clearly from all sides. The close views and radial profiles agree on the rolled lip, central post and recessed foot. The GLB and main FBX have 1976 triangles and the LOD has 1560. Both closed components retain the same vertical profile, with no self-crossings or reversed faces. UV0 and UV1 have zero collapsed or overlapping triangles in the GLB and under either FBX diagonal. All six maps match the embedded material channels.",
+  "structural_review": {
+    "fastening": "The stand, post, crown and guide form one continuous body. The button stem passes through the smaller guide bore and has a wider captive shoulder and a waisted lower seat inside the post.",
+    "load_path": "The crown returns to the central post. The captive plunger bears at the bottom of the socket. The post flares into the broad base and the annular foot takes the load.",
+    "stability": "The centroid projects at the center of a level annular foot with a 41.98 mm support margin, 41.68 mm in the LOD. The collision hull also starts at zero.",
+    "material_grain_direction": "The lightly mottled reflective brass dome, silvery button assembly, dark lower base and matte foot have distinct shading. No directional wood grain applies."
+  },
+  "parts_checked": [
+    {
+      "id": "P001",
+      "name": "Ground ring and recessed underside",
+      "status": "PASS"
+    },
+    {
+      "id": "P002",
+      "name": "Stepped base",
+      "status": "PASS"
+    },
+    {
+      "id": "P003",
+      "name": "Center post and socket",
+      "status": "PASS"
+    },
+    {
+      "id": "P004",
+      "name": "Hollow brass dome and turned lip",
+      "status": "PASS"
+    },
+    {
+      "id": "P005",
+      "name": "Guide collar",
+      "status": "PASS"
+    },
+    {
+      "id": "P006",
+      "name": "Waisted lower seat and stop",
+      "status": "PASS"
+    },
+    {
+      "id": "P007",
+      "name": "Plunger stem",
+      "status": "PASS"
+    },
+    {
+      "id": "P008",
+      "name": "Button cap",
+      "status": "PASS"
+    },
+    {
+      "id": "P009",
+      "name": "Convex collision hull",
+      "status": "PASS"
+    }
+  ],
+  "joints_checked": [
+    {
+      "id": "J001",
+      "pair": "Foot / ground",
+      "intent": "bear",
+      "status": "PASS",
+      "note": "The footprint is an annulus between radii 35.4 and 42.5 mm. The center is raised 1.3 mm."
+    },
+    {
+      "id": "J002",
+      "pair": "Foot / base",
+      "intent": "join",
+      "status": "PASS",
+      "note": "The contact ring steps into the base with a continuous outer bevel and a recessed underside."
+    },
+    {
+      "id": "J003",
+      "pair": "Post / base",
+      "intent": "brace",
+      "status": "PASS",
+      "note": "The post flares from radius 6.1 to 8.1 mm where it meets the flat deck at height 14 mm."
+    },
+    {
+      "id": "J004",
+      "pair": "Post / dome / collar",
+      "intent": "carry",
+      "status": "PASS",
+      "note": "The inner shell rises to 44.9 mm on the post and returns over the solid crown to the guide. There is material through the entire junction."
+    },
+    {
+      "id": "J005",
+      "pair": "Dome / lower rim / base",
+      "intent": "clear",
+      "status": "PASS",
+      "note": "Separate inner and outer surfaces turn through the 1 mm lip. Its low point is 2.55 mm above the deck in both levels."
+    },
+    {
+      "id": "J006",
+      "pair": "Lower plunger / socket floor",
+      "intent": "seat",
+      "status": "PASS",
+      "note": "Radial cuts localize the only contact to 0.09 mm of seating inside the enclosed socket floor. The waisted base stays within the bore with no exterior breakthrough."
+    },
+    {
+      "id": "J007",
+      "pair": "Shoulder / guide",
+      "intent": "retain",
+      "status": "PASS",
+      "note": "The 4.15 mm radius stop fits in a 4.58 mm cavity but cannot exit the 3.45 mm radius throat. Its upper face is 0.06 mm below the shoulder in the post."
+    },
+    {
+      "id": "J008",
+      "pair": "Stem / guide",
+      "intent": "clear",
+      "status": "PASS",
+      "note": "The 2.95 mm radius stem leaves 0.5 mm nominal radial clearance in the collar."
+    },
+    {
+      "id": "J009",
+      "pair": "Cap / stem",
+      "intent": "join",
+      "status": "PASS",
+      "note": "The exposed stem widens continuously into the beveled cap and stays clear of the collar."
+    },
+    {
+      "id": "J010",
+      "pair": "Collision hull / bell / ground",
+      "intent": "approximate",
+      "status": "PASS",
+      "note": "The closed 60-triangle hull reaches the button height of 61 mm. It spans the narrow lip clearance and simplifies the cap neck. Its footprint has 90.4 percent intersection over union with the support hull."
+    }
+  ],
+  "evidence_inspected": [
+    "01_hero_blind.png",
+    "02_multiview_sheet.png",
+    "03_clay_wire_sheet.png",
+    "04_closeup_joints.png",
+    "05_cross_section.png",
+    "06_export_reimport_compare.png",
+    "reimport_metrics.json",
+    "metrics.json",
+    "reception-call-bell.glb",
+    "reception-call-bell.fbx",
+    "reception-call-bell_lod1.fbx",
+    "reception-call-bell_collider.fbx",
+    "textures/albedo.png",
+    "textures/normal.png",
+    "textures/ao.png",
+    "textures/roughness.png",
+    "textures/metallic.png",
+    "textures/metallic_smoothness.png",
+    "previews/hero.webp",
+    "previews/closeup.webp",
+    "previews/front.webp",
+    "previews/back.webp",
+    "previews/side.webp",
+    "previews/top.webp"
+  ],
+  "artifact_sha256": {
+    "reception-call-bell.fbx": "ca9b53b18a9aa899d0725665937b8d83eec2b4cf32928e8ca9a5094de1a7b9a8",
+    "reception-call-bell.glb": "f876b256367b91cb16327de15e24bc7fcb0f4dedc10a70edf1e216d326a40785",
+    "reception-call-bell_collider.fbx": "0e0a2cd69b94980edca632ec7b4b7041aa20028eab1ec4695f828501886515c7",
+    "reception-call-bell_lod1.fbx": "6f351a00ed4af923b67e4c1e7820a39bf121bc00ab159d4552e08c9542c9e77e"
+  }
+}

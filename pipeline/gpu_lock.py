@@ -122,7 +122,7 @@ def wait_for_pc_blender_slots(
 
 
 @contextlib.contextmanager
-def acquire_gpu_slot(max_slots: int = 1, poll_sec: float = 0.5) -> Iterator[int]:
+def acquire_gpu_slot(max_slots: int = 1, poll_sec: float = 0.5, *, with_reimport: bool = True) -> Iterator[int]:
     LOCK_DIR.mkdir(parents=True, exist_ok=True)
     acquired_fh = None
     acquired_slot = -1
@@ -141,7 +141,8 @@ def acquire_gpu_slot(max_slots: int = 1, poll_sec: float = 0.5) -> Iterator[int]
                     fh.close()
             if acquired_fh is None:
                 time.sleep(poll_sec)
-        wait_for_pc_blender_slots(slots_needed=2, max_pc_total=2, exclude_self=True, poll_sec=3.0)
+        wait_for_pc_blender_slots(slots_needed=2 if with_reimport else 1,
+                                  max_pc_total=2, exclude_self=True, poll_sec=3.0)
         yield acquired_slot
     finally:
         if acquired_fh is not None:

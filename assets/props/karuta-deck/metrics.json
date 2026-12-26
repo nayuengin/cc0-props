@@ -1,0 +1,215 @@
+{
+  "prop_id": "karuta-deck",
+  "budget_tier": "small",
+  "budget_range_tris": [
+    150,
+    2000
+  ],
+  "triangles": 1910,
+  "polygons": 1018,
+  "vertices": 961,
+  "invalid_vertices": 0,
+  "degenerate_faces": 0,
+  "zero_length_edges": 0,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "loose_vertices": 0,
+  "missing_material_faces": 0,
+  "uv_layers_min": 2,
+  "bbox_min_m": [
+    -0.075,
+    -0.0515,
+    0.0
+  ],
+  "bbox_max_m": [
+    0.075,
+    0.0515,
+    0.042
+  ],
+  "dimensions_m": [
+    0.15,
+    0.103,
+    0.042
+  ],
+  "center_of_mass_m": [
+    -0.0,
+    0.0,
+    0.01644
+  ],
+  "stability_margin_m": 0.0515,
+  "wall_mounted": false,
+  "grounded_ok": true,
+  "centered_ok": true,
+  "stable_ok": true,
+  "within_budget": true,
+  "hard_gate_pass": true,
+  "hard_gate_errors": [],
+  "parts": [
+    {
+      "name": "Karuta",
+      "triangles": 1910,
+      "vertices": 961,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_karuta-deck"
+      ],
+      "bbox_min_m": [
+        -0.075,
+        -0.0515,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.075,
+        0.0515,
+        0.042
+      ]
+    }
+  ],
+  "built_at_utc": "2026-12-26T02:09:13.278770+00:00",
+  "blender_version": "4.5.13 LTS",
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "lod1_triangles": 958,
+  "collider_triangles": 46,
+  "collider_mode": "grounded_convex",
+  "has_glass": false,
+  "has_emission": false,
+  "files": {
+    "fbx": {
+      "name": "karuta-deck.fbx",
+      "bytes": 159468,
+      "sha256": "2dd9b6259e937d422892f8440428af681bf17879ec85b29ed8239e1a891741ab"
+    },
+    "glb": {
+      "name": "karuta-deck.glb",
+      "bytes": 3043300,
+      "sha256": "162094ec10bce44ac183fbb0a3589bb874232803ce4f97684653c6208328e136"
+    },
+    "collider": {
+      "name": "karuta-deck_collider.fbx",
+      "bytes": 12716,
+      "sha256": "2b3ba87e9ff2d8904b8333c0e9c52a9aa76fa4176004e50136ad8cb7434f0d21"
+    },
+    "lod1": {
+      "name": "karuta-deck_lod1.fbx",
+      "bytes": 92428,
+      "sha256": "878a7c54b00fa1702c2016a219b35751d0b6b8b398f26c3e371fd2bbc56ff94f"
+    }
+  },
+  "textures": {
+    "albedo": {
+      "name": "albedo.png",
+      "bytes": 1000531
+    },
+    "roughness": {
+      "name": "roughness.png",
+      "bytes": 536044
+    },
+    "metallic": {
+      "name": "metallic.png",
+      "bytes": 1097
+    },
+    "normal": {
+      "name": "normal.png",
+      "bytes": 877790
+    },
+    "ao": {
+      "name": "ao.png",
+      "bytes": 119235
+    },
+    "metallic_smoothness": {
+      "name": "metallic_smoothness.png",
+      "bytes": 741678
+    }
+  },
+  "reimport": {
+    "fbx": {
+      "ok": true,
+      "file": "karuta-deck.fbx",
+      "file_bytes": 159468,
+      "mesh_objects": 1,
+      "vertices": 961,
+      "triangles": 1910,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_karuta-deck"
+      ],
+      "bbox_min_m": [
+        -0.075,
+        -0.0515,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.075,
+        0.0515,
+        0.042
+      ],
+      "dimensions_m": [
+        0.15,
+        0.103,
+        0.042
+      ]
+    },
+    "lod1": {
+      "ok": true,
+      "file": "karuta-deck_lod1.fbx",
+      "file_bytes": 92428,
+      "mesh_objects": 1,
+      "vertices": 485,
+      "triangles": 958,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_karuta-deck"
+      ],
+      "bbox_min_m": [
+        -0.075,
+        -0.0515,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.075,
+        0.0515,
+        0.042
+      ],
+      "dimensions_m": [
+        0.15,
+        0.103,
+        0.042
+      ]
+    },
+    "glb": {
+      "ok": true,
+      "file": "karuta-deck.glb",
+      "file_bytes": 3043300,
+      "mesh_objects": 1,
+      "vertices": 1440,
+      "triangles": 1910,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_karuta-deck"
+      ],
+      "bbox_min_m": [
+        -0.075,
+        -0.0515,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.075,
+        0.0515,
+        0.042
+      ],
+      "dimensions_m": [
+        0.15,
+        0.103,
+        0.042
+      ]
+    }
+  }
+}

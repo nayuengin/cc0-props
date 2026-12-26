@@ -1,0 +1,110 @@
+{
+  "prop_id": "karuta-deck",
+  "round": 1,
+  "reviewed_at": "2026-12-26T11:27:15+09:00",
+  "blind_identification": "Two stacks of Japanese playing cards, likely karuta, with cranes, pines and red checker borders in a navy divided tray.",
+  "evidence_inspected": [
+    "01_hero_blind.png",
+    "02_multiview_sheet.png",
+    "03_clay_wire_sheet.png",
+    "04_closeup_joints.png",
+    "05_cross_section.png",
+    "06_export_reimport_compare.png"
+  ],
+  "parts_checked": [
+    {
+      "id": "0",
+      "name": "Navy base, rounded rim, paired recesses and center partition",
+      "status": "PASS"
+    },
+    {
+      "id": "1",
+      "name": "Left stack with crane, pine, checked frame and stepped edges",
+      "status": "PASS"
+    },
+    {
+      "id": "2",
+      "name": "Right stack with second crane, pine, checked frame and stepped edges",
+      "status": "PASS"
+    }
+  ],
+  "joints_checked": [
+    {
+      "id": "J01",
+      "pair": "0 floor to four sides",
+      "intent": "Integral tray",
+      "status": "PASS",
+      "note": "Sections give 4 thick floor and 4 side walls at Z25. Removing both stacks reveals continuous inside corners and smooth returns."
+    },
+    {
+      "id": "J02",
+      "pair": "0 divider to floor and end walls",
+      "intent": "Integral separation",
+      "status": "PASS",
+      "note": "The midline runs continuously from Z0 to 34. Divider width 3.8 at Z25, widening into the base. Both ends join the molded rim."
+    },
+    {
+      "id": "J03",
+      "pair": "1 underside to left well",
+      "intent": "Resting ring",
+      "status": "PASS",
+      "note": "The 12 points at Z4 are centered at X -36.45 and run at least 1.70 inside the flat floor boundary. The center rises to 4.15. Line support around the perimeter explains zero planar overlap."
+    },
+    {
+      "id": "J04",
+      "pair": "2 underside to right well",
+      "intent": "Resting ring",
+      "status": "PASS",
+      "note": "The X +36.45 ring has the same 1.70 margin and 0.15 central relief. Both bottom edges meet the floor without piercing it."
+    },
+    {
+      "id": "J05",
+      "pair": "1 and 2 to partition and outer shell",
+      "intent": "Insertion clearance",
+      "status": "PASS",
+      "note": "At Z25 each side has 2.076 to divider and outer wall and 2.626 fore and aft. Checked lower bevel and upper shoulders with the tray isolated and in section. No stack touches the rim."
+    },
+    {
+      "id": "J06",
+      "pair": "1 and 2 printed tops to side layers",
+      "intent": "Stack silhouettes",
+      "status": "PASS",
+      "note": "Both rise 8 above the lip. Fewer LOD1 ridges preserve height, face registration and horizontal layer cues at all corners."
+    },
+    {
+      "id": "J07",
+      "pair": "0 to supporting surface and collider",
+      "intent": "Planar placement",
+      "status": "PASS",
+      "note": "Full, reduced and proxy bases agree at Z0. No raised corner or downward spike."
+    }
+  ],
+  "findings": [],
+  "summary": "Two raised, layered decks read against a deep two-well tray in the blind view and at thumbnail size. Close, opposite and hidden-tray views retain the checks, feather lines and individual differences in the legs and pine branches. The same motif on both stacks reads as a matched set in ten adjacent color and grayscale views.",
+  "structural_review": {
+    "fastening": "Tray floor, perimeter and central partition form one shell. Separate static stacks sit in the wells by gravity. The exposed stepped edges are part of each stack, with no loose card planes.",
+    "load_path": "Both deck perimeter rings meet their respective horizontal well floors at Z4. The 4 thick base spreads the load to a broad flat underside.",
+    "stability": "Contact rings have 12 vertices each and enclose 5586.17 square mm apiece. Vertical casts at all 24 sites hit the tray within 0.000001 at both levels. The full and reduced base patches cover 14265.23 and 14254.77 square mm. The uniform-volume centroid projects within both by 49.2.",
+    "material_grain_direction": "The fibrous ivory edges run along the layers, with level ridges and uninterrupted checker borders. Fine mottling on the molded blue shell follows its rounded lip and floor. No displaced print or blue streak across either stack."
+  },
+  "measurements": {
+    "sha256": {
+      "karuta-deck.glb": "162094ec10bce44ac183fbb0a3589bb874232803ce4f97684653c6208328e136",
+      "karuta-deck.fbx": "2dd9b6259e937d422892f8440428af681bf17879ec85b29ed8239e1a891741ab",
+      "karuta-deck_lod1.fbx": "878a7c54b00fa1702c2016a219b35751d0b6b8b398f26c3e371fd2bbc56ff94f",
+      "karuta-deck_collider.fbx": "2b3ba87e9ff2d8904b8333c0e9c52a9aa76fa4176004e50136ad8cb7434f0d21"
+    },
+    "method": "Six raw views and supplemental magnified projections, sections and bilinear map samples from the exports. Dimensions in mm, Y-up source metres converted by (X,-Z,Y) x 1000. Component indices are zero-based in FBX connectivity order. Triangle indices use polygon order and fan diagonals unless specified. Static mesh and texture assessment only.",
+    "geometry": "150 x 103 x 42. GLB and full FBX 1910 triangles, LOD1 958. Three positive closed shells each. No unpaired edges, strict crossings or coplanar overlays found. Minimum face to corner normal dot 0.85078 and 0.70280. Full export positions agree and the largest normal component delta is below 0.000065.",
+    "uv": "UV0 and UV1 tested on all three meshes. Matching layouts, no degenerate or overlapping UV faces. Coverage 73.1965% full and 73.1940% reduced. Full GLB to FBX UV deviation under 0.00000003.",
+    "maps": "Embedded and external 1024 square base, normal and packed channels agree. 153 barycentric samples per triangle on both FBXs give metal 0, roughness 95 to 170 and normal blue 253 to 255. Navy RGB stays within 26-36, 39-52, 70-92. Contact darkening in the recesses leaves the printed faces clear.",
+    "collider": "Single closed 25 vertex, 46 triangle convex approximation. Eight corners at Z0 enclose 13828.93 square mm with a 48.248 margin. Nine top vertices reach Z42. It bridges the well gaps and trims the curved rim by up to 6.535 along a hull normal, and the decks by under 0.971. Coherent static whole-box support."
+  },
+  "verdict": "PASS",
+  "severity_counts": {
+    "S0": 0,
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+  }
+}

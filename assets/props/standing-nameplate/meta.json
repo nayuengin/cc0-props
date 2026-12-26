@@ -1,0 +1,60 @@
+{
+  "id": "standing-nameplate",
+  "name_ja": "ウォールナットの卓上ネームプレート",
+  "name_en": "Walnut Desk Nameplate",
+  "category": "office",
+  "budget_tier": "small",
+  "tags": [
+    "オフィス",
+    "受付",
+    "会議室",
+    "卓上",
+    "名札",
+    "席札",
+    "ネームプレート",
+    "案内板",
+    "木製",
+    "真鍮",
+    "office",
+    "reception",
+    "desk sign",
+    "nameplate",
+    "name tag",
+    "walnut",
+    "brass"
+  ],
+  "description_ja": "幅21cmのウォールナットの台に、無地のアイボリーの札を真鍮の鋲で留めました。受付の案内や会議の席札に使えます。",
+  "description_en": "Two domed brass pins hold a blank ivory plaque on a 21 cm walnut stand. Use it as a desk nameplate or reception sign.",
+  "license": "CC0-1.0",
+  "triangles": 1280,
+  "lod1_triangles": 848,
+  "collider_triangles": 60,
+  "dimensions_m": [
+    0.21,
+    0.073,
+    0.062
+  ],
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "has_glass": false,
+  "has_emission": false,
+  "formats": [
+    "fbx",
+    "glb",
+    "collider",
+    "lod1",
+    "unitypackage"
+  ],
+  "pbr_maps": [
+    "albedo",
+    "ao",
+    "metallic",
+    "metallic_smoothness",
+    "normal",
+    "roughness"
+  ],
+  "script_path": "scripts/props/office/standing-nameplate.py",
+  "hard_gate_pass": true,
+  "unity_verified": true,
+  "unity_version": "2022.3.22f1"
+}

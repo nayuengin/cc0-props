@@ -1,0 +1,54 @@
+{
+  "id": "fishing-float",
+  "name_ja": "朱の穂先の釣りウキ",
+  "name_en": "Vermilion Fishing Float",
+  "category": "outdoors",
+  "budget_tier": "small",
+  "tags": [
+    "釣り",
+    "浮き",
+    "ウキ",
+    "釣具",
+    "アウトドア",
+    "fishing",
+    "float",
+    "bobber",
+    "angling",
+    "tackle",
+    "outdoors"
+  ],
+  "description_ja": "白いしずく形の胴に黒と黄色の帯を入れた全長12.8cmのウキです。真鍮の糸通しと朱色の穂先が見えるように横に寝かせてあります。",
+  "description_en": "A 128 mm fishing float with a white body, black and yellow bands and a vermilion tip. Laid on its side with a brass wire eye at the heel.",
+  "license": "CC0-1.0",
+  "triangles": 1928,
+  "lod1_triangles": 1464,
+  "collider_triangles": 62,
+  "dimensions_m": [
+    0.128,
+    0.026,
+    0.0253
+  ],
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "has_glass": false,
+  "has_emission": false,
+  "formats": [
+    "fbx",
+    "glb",
+    "collider",
+    "lod1",
+    "unitypackage"
+  ],
+  "pbr_maps": [
+    "albedo",
+    "ao",
+    "metallic",
+    "metallic_smoothness",
+    "normal",
+    "roughness"
+  ],
+  "script_path": "scripts/props/outdoors/fishing-float.py",
+  "hard_gate_pass": true,
+  "unity_verified": true,
+  "unity_version": "2022.3.22f1"
+}

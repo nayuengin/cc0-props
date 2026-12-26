@@ -52,6 +52,8 @@ def main() -> int:
 
     normalize_prop(all_objs, prop_id)
     unwrap_prop_uvs(opaque_objs, island_margin=0.014)
+    if hasattr(mod, "layout_uv0"):
+        mod.layout_uv0(opaque_objs)
     if glass_objs:
         unwrap_prop_uvs(glass_objs, island_margin=0.02)
 

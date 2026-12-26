@@ -1,0 +1,56 @@
+{
+  "id": "spinning-koma",
+  "name_ja": "朱と青緑の手回し独楽",
+  "name_en": "Vermilion Koma Spinning Top",
+  "category": "new-year",
+  "budget_tier": "small",
+  "tags": [
+    "正月",
+    "新年",
+    "独楽",
+    "こま",
+    "コマ",
+    "木のおもちゃ",
+    "昔遊び",
+    "new year",
+    "koma",
+    "spinning top",
+    "wooden toy",
+    "Japan",
+    "oshogatsu"
+  ],
+  "description_ja": "朱と青緑の輪に金色を差した手回し独楽です。木目の見える胴は直径7.2cm。鋼の軸先を平らに仕上げ、立てて飾れる形にしました。",
+  "description_en": "A 72 mm wooden hand top for the Japanese New Year, painted in vermilion, gold and teal. The steel tip ends in a small flat to stand upright.",
+  "license": "CC0-1.0",
+  "triangles": 1856,
+  "lod1_triangles": 1160,
+  "collider_triangles": 96,
+  "dimensions_m": [
+    0.072,
+    0.072,
+    0.074
+  ],
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "has_glass": false,
+  "has_emission": false,
+  "formats": [
+    "fbx",
+    "glb",
+    "collider",
+    "lod1",
+    "unitypackage"
+  ],
+  "pbr_maps": [
+    "albedo",
+    "ao",
+    "metallic",
+    "metallic_smoothness",
+    "normal",
+    "roughness"
+  ],
+  "script_path": "scripts/props/new-year/spinning-koma.py",
+  "hard_gate_pass": true,
+  "unity_verified": true,
+  "unity_version": "2022.3.22f1"
+}

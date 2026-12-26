@@ -1,0 +1,215 @@
+{
+  "prop_id": "spinning-koma",
+  "budget_tier": "small",
+  "budget_range_tris": [
+    150,
+    2000
+  ],
+  "triangles": 1856,
+  "polygons": 960,
+  "vertices": 930,
+  "invalid_vertices": 0,
+  "degenerate_faces": 0,
+  "zero_length_edges": 0,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "loose_vertices": 0,
+  "missing_material_faces": 0,
+  "uv_layers_min": 2,
+  "bbox_min_m": [
+    -0.036,
+    -0.036,
+    0.0
+  ],
+  "bbox_max_m": [
+    0.036,
+    0.036,
+    0.074
+  ],
+  "dimensions_m": [
+    0.072,
+    0.072,
+    0.074
+  ],
+  "center_of_mass_m": [
+    -0.0,
+    0.0,
+    0.03663
+  ],
+  "stability_margin_m": 0.00288,
+  "wall_mounted": false,
+  "grounded_ok": true,
+  "centered_ok": true,
+  "stable_ok": true,
+  "within_budget": true,
+  "hard_gate_pass": true,
+  "hard_gate_errors": [],
+  "parts": [
+    {
+      "name": "Koma",
+      "triangles": 1856,
+      "vertices": 930,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_spinning-koma"
+      ],
+      "bbox_min_m": [
+        -0.036,
+        -0.036,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.036,
+        0.036,
+        0.074
+      ]
+    }
+  ],
+  "built_at_utc": "2026-12-26T02:41:39.544389+00:00",
+  "blender_version": "4.5.13 LTS",
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "lod1_triangles": 1160,
+  "collider_triangles": 96,
+  "collider_mode": "grounded_convex",
+  "has_glass": false,
+  "has_emission": false,
+  "files": {
+    "fbx": {
+      "name": "spinning-koma.fbx",
+      "bytes": 133820,
+      "sha256": "06b95b2c8180cf5d8fb2f4e6cc88ee3a76f7dc2df85e64c81b75800784d3d69c"
+    },
+    "glb": {
+      "name": "spinning-koma.glb",
+      "bytes": 1742596,
+      "sha256": "f1b57998af33da94753799c3723acbfb2cf0985759631f08625596d841d62b6a"
+    },
+    "collider": {
+      "name": "spinning-koma_collider.fbx",
+      "bytes": 16204,
+      "sha256": "e0a8a7911155aa982754df9499ae5d77e26c4d374ba6b6d3a2901686e5468a26"
+    },
+    "lod1": {
+      "name": "spinning-koma_lod1.fbx",
+      "bytes": 92076,
+      "sha256": "5148de91c88041210d1d459527c7a03b26f1d45eb4ca9c4db3db9c65faf88edb"
+    }
+  },
+  "textures": {
+    "albedo": {
+      "name": "albedo.png",
+      "bytes": 357455
+    },
+    "roughness": {
+      "name": "roughness.png",
+      "bytes": 152542
+    },
+    "metallic": {
+      "name": "metallic.png",
+      "bytes": 2271
+    },
+    "normal": {
+      "name": "normal.png",
+      "bytes": 674346
+    },
+    "ao": {
+      "name": "ao.png",
+      "bytes": 194601
+    },
+    "metallic_smoothness": {
+      "name": "metallic_smoothness.png",
+      "bytes": 200977
+    }
+  },
+  "reimport": {
+    "fbx": {
+      "ok": true,
+      "file": "spinning-koma.fbx",
+      "file_bytes": 133820,
+      "mesh_objects": 1,
+      "vertices": 930,
+      "triangles": 1856,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_spinning-koma"
+      ],
+      "bbox_min_m": [
+        -0.036,
+        -0.036,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.036,
+        0.036,
+        0.074
+      ],
+      "dimensions_m": [
+        0.072,
+        0.072,
+        0.074
+      ]
+    },
+    "lod1": {
+      "ok": true,
+      "file": "spinning-koma_lod1.fbx",
+      "file_bytes": 92076,
+      "mesh_objects": 1,
+      "vertices": 582,
+      "triangles": 1160,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_spinning-koma"
+      ],
+      "bbox_min_m": [
+        -0.036,
+        -0.036,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.036,
+        0.036,
+        0.074
+      ],
+      "dimensions_m": [
+        0.072,
+        0.072,
+        0.074
+      ]
+    },
+    "glb": {
+      "ok": true,
+      "file": "spinning-koma.glb",
+      "file_bytes": 1742596,
+      "mesh_objects": 1,
+      "vertices": 1155,
+      "triangles": 1856,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_spinning-koma"
+      ],
+      "bbox_min_m": [
+        -0.036,
+        -0.036,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.036,
+        0.036,
+        0.074
+      ],
+      "dimensions_m": [
+        0.072,
+        0.072,
+        0.074
+      ]
+    }
+  }
+}

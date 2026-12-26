@@ -1,0 +1,200 @@
+{
+  "prop_id": "kagami-mochi-sanbo",
+  "round": 4,
+  "reviewed_at": "2026-12-26T11:39:46+09:00",
+  "blind_identification": "Japanese New Year kagami mochi. Two stacked rice cakes, a small orange with stem and green leaf, red-bordered white paper and a wooden offering pedestal with open cutouts.",
+  "evidence_inspected": [
+    "01_hero_blind.png",
+    "02_multiview_sheet.png",
+    "03_clay_wire_sheet.png",
+    "04_closeup_joints.png",
+    "05_cross_section.png",
+    "06_export_reimport_compare.png"
+  ],
+  "parts_checked": [
+    {
+      "id": "0",
+      "name": "Hollow stand with three pierced faces, rear seam and floor ring",
+      "status": "PASS"
+    },
+    {
+      "id": "1",
+      "name": "Octagonal tray floor and raised perimeter",
+      "status": "PASS"
+    },
+    {
+      "id": "2",
+      "name": "Negative-X cross rail",
+      "status": "PASS"
+    },
+    {
+      "id": "3",
+      "name": "Positive-X cross rail",
+      "status": "PASS"
+    },
+    {
+      "id": "4",
+      "name": "Red-bordered paper with four folded points",
+      "status": "PASS"
+    },
+    {
+      "id": "5",
+      "name": "Lower rice cake",
+      "status": "PASS"
+    },
+    {
+      "id": "6",
+      "name": "Upper rice cake",
+      "status": "PASS"
+    },
+    {
+      "id": "7",
+      "name": "Citrus fruit",
+      "status": "PASS"
+    },
+    {
+      "id": "8",
+      "name": "Calyx",
+      "status": "PASS"
+    },
+    {
+      "id": "9",
+      "name": "Stalk",
+      "status": "PASS"
+    },
+    {
+      "id": "10",
+      "name": "Leaf blade and petiole",
+      "status": "PASS"
+    }
+  ],
+  "joints_checked": [
+    {
+      "id": "J01",
+      "pair": "0 / floor",
+      "intent": "Support ring",
+      "status": "PASS",
+      "note": "Sixteen flat triangles meet Z0. The 6 thick walls at radius 64-70 remain continuous below the cutouts. Both side openings pass a ray at Y2.09 Z37.14 and the front opens onto the rear wall at Z50.07."
+    },
+    {
+      "id": "J02",
+      "pair": "0 / 1",
+      "intent": "Wall top into deck",
+      "status": "PASS",
+      "note": "Z120-121.5 engagement within a 5 thick deck. The central hollow remains open underneath."
+    },
+    {
+      "id": "J03",
+      "pair": "2 / 0",
+      "intent": "Rail to both end walls",
+      "status": "PASS",
+      "note": "X -46 to -34, Y ends at +/-65.5 within 1.5 of wall stock beyond the inner faces at +/-64. Rail starts at Z108 above all holes."
+    },
+    {
+      "id": "J04",
+      "pair": "3 / 0",
+      "intent": "Rail to both end walls",
+      "status": "PASS",
+      "note": "X 34 to 46. Both ends enter by 1.5 at the same height with no exterior exposure."
+    },
+    {
+      "id": "J05",
+      "pair": "2 / 1",
+      "intent": "Negative-X underside brace",
+      "status": "PASS",
+      "note": "Width 12 with upper 1.2 seated in the deck. Lower face stays below Z120."
+    },
+    {
+      "id": "J06",
+      "pair": "3 / 1",
+      "intent": "Positive-X underside brace",
+      "status": "PASS",
+      "note": "Top at 121.2 inside the tray, over a 131 long span."
+    },
+    {
+      "id": "J07",
+      "pair": "4 / 1",
+      "intent": "Paper bed and four turns",
+      "status": "PASS",
+      "note": "Central paper Z124.94-125.90 engages the deck by 0.06. All four folds rise over the rim. Gap 0.027 at radius 101.5 closes to a 0.004 overlap near 103.21. Hanging points remain outside the wood."
+    },
+    {
+      "id": "J08",
+      "pair": "5 / 4",
+      "intent": "Lower cake seat",
+      "status": "PASS",
+      "note": "Bottom 125.50 is 0.40 into the paper, still 0.50 clear of wood. Broad contact reaches about 53 from center."
+    },
+    {
+      "id": "J09",
+      "pair": "6 / 5",
+      "intent": "Upper cake seat",
+      "status": "PASS",
+      "note": "Central overlap 1.403 at both levels, contact extends about 34 from center without cutting through the lower profile."
+    },
+    {
+      "id": "J10",
+      "pair": "7 / 6",
+      "intent": "Fruit seat",
+      "status": "PASS",
+      "note": "Seat reaches about 9.5 either side along X at Z196.216. At (0.32,-2.87) embed is 2.016 full and 1.916 reduced."
+    },
+    {
+      "id": "J11",
+      "pair": "8 / 7",
+      "intent": "Calyx into peel",
+      "status": "PASS",
+      "note": "At (1.2,-4.2) it spans Z233.83-236.78 across the peel at 235.74. The green tips remain on the fruit."
+    },
+    {
+      "id": "J12",
+      "pair": "9 / 7",
+      "intent": "Stem anchor",
+      "status": "PASS",
+      "note": "At (0.32,-2.87) the stem starts at 233.83, about 2.03 inside the orange at both levels."
+    },
+    {
+      "id": "J13",
+      "pair": "9 / 8",
+      "intent": "Stem through calyx",
+      "status": "PASS",
+      "note": "The stem passes through the calyx up to Z237.35 at their intersection and continues into open air."
+    },
+    {
+      "id": "J14",
+      "pair": "10 / 9",
+      "intent": "Leaf base to stalk",
+      "status": "PASS",
+      "note": "Root engages the stalk between Z245.21 and 247.48. Blade thickness along vertical rays at X30.66 and 40.13 measures 0.418 and 0.341 respectively."
+    }
+  ],
+  "findings": [],
+  "summary": "Recognizable stacked New Year offering from the silhouette alone. The three open walls, solid rear seam, braces beneath the deck, four hanging points and fruit attachments remain distinct on close inspection. Reduced and repeated views keep the load-bearing contacts.",
+  "structural_review": {
+    "fastening": "The tray engages the wall ring and two cross supports. Paper lies in the tray and turns over four rim edges. The cakes and citrus sit in shallow seats. The calyx and stalk engage the peel, with the leaf base inside the stalk.",
+    "load_path": "Leaf to stem and calyx to citrus, then both cakes to the paper and deck. Deck contact extends around all walls and over both rails. The rails enter the front and rear walls above the cutouts.",
+    "stability": "Continuous Z0 perimeter of 3197.253 mm2, support hull 19581.255 mm2. Uniform-volume centroids project at least 69.389 inside the outer hull in both displays and 68.816 for full display against proxy.",
+    "material_grain_direction": "Wood grain tracks the horizontal boards around the upright walls and tray. The rear join marks follow the seam. Red ink follows all folded points. Rice has a softer surface than the mottled peel, and the central vein follows the arch of the leaf."
+  },
+  "measurements": {
+    "sha256": {
+      "kagami-mochi-sanbo.glb": "827cee7e69cd9efd04e245a032716b74e754c2946d4b79181f99643110c5a49e",
+      "kagami-mochi-sanbo.fbx": "31abcf9ea3286f7032ad8e578971ea0b1fbd1ecf403c7e243e676abb713fe227",
+      "kagami-mochi-sanbo_lod1.fbx": "b52f24a47ccc25a2235ac834383ac1349d7e63bfdea251f58d86c7636d793d0d",
+      "kagami-mochi-sanbo_collider.fbx": "da3a05e51921bb3265fa06b86a52de05d476a8831c9e1d88c8ce7918f4acd008"
+    },
+    "method": "Six raw views and supplemental magnified projections, sections and bilinear map samples from the exports. Dimensions in mm, Y-up source metres converted by (X,-Z,Y) x 1000. Component indices are zero-based in FBX connectivity order. Triangle indices use polygon order and fan diagonals unless specified. Static mesh and texture assessment only.",
+    "geometry": "216 x 216 x 259.858. Eleven closed positive volumes. 2000 full triangles and 1622 reduced. No unmatched or repeated directed edges, exact duplicate faces or strict self crossings. All thirteen cross-shell intersections accounted for. GLB and FBX positions match, maximum UV and normal component differences 2.98e-8 and 5.94e-5 after aligning the cap diagonal. Tangents 0.999937-1.000067.",
+    "cap": "A naive first-vertex fan across the concave leaf root quad would reverse triangle 1876 full or 1498 reduced and overlap 0.23661 mm2. The actual GLB uses diagonal 954-956. Testing that interior split on both FBX quads (765-767 reduced) leaves zero coplanar overlaps or reversed corners, minimum dot 0.6595. Even the entire potential fan artifact lies inside the convex stalk by at least 0.1538, with no exterior exposure.",
+    "uv": "Both UV sets measured on all three exports including the corrected interior split. Equal per mesh with no collapse, out-of-range points or positive-area overlap. Coverage 66.514% full, 66.450% reduced. Stretch peaks at 30.97 on the thin red folded edge at X108. Less than 0.53% area over 10 at either level. The four points stay red around the turn with no crossing into wood or rice.",
+    "maps": "1024 square maps agree with embedded base, normal, packed channels and inverse roughness in the separate smoothness map. 153 barycentric samples per triangle per FBX. Metal always 0, normal blue 251-255, rice red 241-254 and green 235-249, fruit green 116-152. No red ink or foliage tint on the cakes. Close views include AO, isolated underside rails, side openings, stem, peel, seams and all four paper flaps.",
+    "collider": "Closed convex 28-point, 52-triangle proxy spanning the display extrema. Eight Z0 support vertices bound 19271.959 mm2. Four outer foot corners exceed the proxy planes, maximum 1.077 on the base. The simple hull fills the hollow stand and misses up to 17.683 at the wide tray, 11.558 at paper and 4.938 on the leaf. Broad static support remains level."
+  },
+  "verdict": "PASS",
+  "severity_counts": {
+    "S0": 0,
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+  }
+}

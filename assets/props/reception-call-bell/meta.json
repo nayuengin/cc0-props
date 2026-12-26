@@ -1,0 +1,57 @@
+{
+  "id": "reception-call-bell",
+  "name_ja": "真鍮の卓上呼び鈴",
+  "name_en": "Brass Counter Bell",
+  "category": "office",
+  "budget_tier": "small",
+  "tags": [
+    "受付",
+    "呼び鈴",
+    "卓上ベル",
+    "カウンター",
+    "ホテル",
+    "オフィス",
+    "事務所",
+    "front desk",
+    "service bell",
+    "counter",
+    "brass",
+    "office",
+    "reception",
+    "hotel"
+  ],
+  "description_ja": "受付カウンターに置く直径8.8cmの呼び鈴です。黒い台座の中心柱で真鍮のドームを支え、押しボタンは銀色に仕上げました。可動部と音は付属しません。",
+  "description_en": "An 88 mm desk bell with a brass dome, a polished steel button and a black stepped base. A static model without sound.",
+  "license": "CC0-1.0",
+  "triangles": 1976,
+  "lod1_triangles": 1560,
+  "collider_triangles": 60,
+  "dimensions_m": [
+    0.088,
+    0.088,
+    0.061
+  ],
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "has_glass": false,
+  "has_emission": false,
+  "formats": [
+    "fbx",
+    "glb",
+    "collider",
+    "lod1",
+    "unitypackage"
+  ],
+  "pbr_maps": [
+    "albedo",
+    "ao",
+    "metallic",
+    "metallic_smoothness",
+    "normal",
+    "roughness"
+  ],
+  "script_path": "scripts/props/office/reception-call-bell.py",
+  "hard_gate_pass": true,
+  "unity_verified": true,
+  "unity_version": "2022.3.22f1"
+}

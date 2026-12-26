@@ -1,0 +1,57 @@
+{
+  "id": "dumbbell-rubber",
+  "name_ja": "ラバー六角ダンベル",
+  "name_en": "Rubber Hex Dumbbell",
+  "category": "leisure",
+  "budget_tier": "small",
+  "tags": [
+    "ダンベル",
+    "トレーニング",
+    "ジム",
+    "スポーツ",
+    "筋トレ",
+    "運動",
+    "フィットネス",
+    "fitness",
+    "dumbbell",
+    "rubber",
+    "gym",
+    "weights",
+    "sport",
+    "exercise"
+  ],
+  "description_ja": "両端に青緑のラインを入れた、幅26.6cmのダンベルです。六角形のおもりにはマットなゴムを使い、鋼の握りには細かな滑り止めを刻みました。",
+  "description_en": "A 26.6 cm dumbbell with teal stripes on two hexagonal rubber weights, recessed end faces and a textured steel grip.",
+  "license": "CC0-1.0",
+  "triangles": 1920,
+  "lod1_triangles": 960,
+  "collider_triangles": 36,
+  "dimensions_m": [
+    0.266,
+    0.122,
+    0.10779
+  ],
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "has_glass": false,
+  "has_emission": false,
+  "formats": [
+    "fbx",
+    "glb",
+    "collider",
+    "lod1",
+    "unitypackage"
+  ],
+  "pbr_maps": [
+    "albedo",
+    "ao",
+    "metallic",
+    "metallic_smoothness",
+    "normal",
+    "roughness"
+  ],
+  "script_path": "scripts/props/leisure/dumbbell-rubber.py",
+  "hard_gate_pass": true,
+  "unity_verified": true,
+  "unity_version": "2022.3.22f1"
+}

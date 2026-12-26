@@ -1,0 +1,235 @@
+{
+  "prop_id": "fishing-float",
+  "budget_tier": "small",
+  "budget_range_tris": [
+    150,
+    2000
+  ],
+  "triangles": 1928,
+  "polygons": 1000,
+  "vertices": 968,
+  "invalid_vertices": 0,
+  "degenerate_faces": 0,
+  "zero_length_edges": 0,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "loose_vertices": 0,
+  "missing_material_faces": 0,
+  "uv_layers_min": 2,
+  "bbox_min_m": [
+    -0.064,
+    -0.013,
+    0.0
+  ],
+  "bbox_max_m": [
+    0.064,
+    0.013,
+    0.0253
+  ],
+  "dimensions_m": [
+    0.128,
+    0.026,
+    0.0253
+  ],
+  "center_of_mass_m": [
+    -0.00531,
+    -0.0,
+    0.01233
+  ],
+  "stability_margin_m": 0.00811,
+  "wall_mounted": false,
+  "grounded_ok": true,
+  "centered_ok": true,
+  "stable_ok": true,
+  "within_budget": true,
+  "hard_gate_pass": true,
+  "hard_gate_errors": [],
+  "parts": [
+    {
+      "name": "Float",
+      "triangles": 1624,
+      "vertices": 814,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_fishing-float"
+      ],
+      "bbox_min_m": [
+        -0.0558,
+        -0.013,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.064,
+        0.013,
+        0.0253
+      ]
+    },
+    {
+      "name": "Line eye",
+      "triangles": 304,
+      "vertices": 154,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_fishing-float"
+      ],
+      "bbox_min_m": [
+        -0.064,
+        -0.0007,
+        0.0084
+      ],
+      "bbox_max_m": [
+        -0.0521,
+        0.0007,
+        0.0162
+      ]
+    }
+  ],
+  "built_at_utc": "2026-12-26T02:06:57.856949+00:00",
+  "blender_version": "4.5.13 LTS",
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "lod1_triangles": 1464,
+  "collider_triangles": 62,
+  "collider_mode": "grounded_convex",
+  "has_glass": false,
+  "has_emission": false,
+  "files": {
+    "fbx": {
+      "name": "fishing-float.fbx",
+      "bytes": 142988,
+      "sha256": "b101c71ed64ee31fa5899eae08a337b46124c690844f18885cf5ac5dd9698bdb"
+    },
+    "glb": {
+      "name": "fishing-float.glb",
+      "bytes": 706428,
+      "sha256": "a8dc15f5a1a97460b1727b05a88215663e27237c0ab2697dbbfc261d87eb6c90"
+    },
+    "collider": {
+      "name": "fishing-float_collider.fbx",
+      "bytes": 13036,
+      "sha256": "fd5f11bc7baf396f0ac592d9d79d4442354d41bfcf279afa1a8eb3a746203fc1"
+    },
+    "lod1": {
+      "name": "fishing-float_lod1.fbx",
+      "bytes": 115004,
+      "sha256": "e1530052b93050c09020d48a1d5ef3da7b001b5ab8bd29acc0136144e01aaea7"
+    }
+  },
+  "textures": {
+    "albedo": {
+      "name": "albedo.png",
+      "bytes": 152406
+    },
+    "roughness": {
+      "name": "roughness.png",
+      "bytes": 51113
+    },
+    "metallic": {
+      "name": "metallic.png",
+      "bytes": 3321
+    },
+    "normal": {
+      "name": "normal.png",
+      "bytes": 173991
+    },
+    "ao": {
+      "name": "ao.png",
+      "bytes": 111323
+    },
+    "metallic_smoothness": {
+      "name": "metallic_smoothness.png",
+      "bytes": 73507
+    }
+  },
+  "reimport": {
+    "fbx": {
+      "ok": true,
+      "file": "fishing-float.fbx",
+      "file_bytes": 142988,
+      "mesh_objects": 1,
+      "vertices": 968,
+      "triangles": 1928,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_fishing-float"
+      ],
+      "bbox_min_m": [
+        -0.064,
+        -0.013,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.064,
+        0.013,
+        0.0253
+      ],
+      "dimensions_m": [
+        0.128,
+        0.026,
+        0.0253
+      ]
+    },
+    "lod1": {
+      "ok": true,
+      "file": "fishing-float_lod1.fbx",
+      "file_bytes": 115004,
+      "mesh_objects": 1,
+      "vertices": 736,
+      "triangles": 1464,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_fishing-float"
+      ],
+      "bbox_min_m": [
+        -0.064,
+        -0.013,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.064,
+        0.013,
+        0.0253
+      ],
+      "dimensions_m": [
+        0.128,
+        0.026,
+        0.0253
+      ]
+    },
+    "glb": {
+      "ok": true,
+      "file": "fishing-float.glb",
+      "file_bytes": 706428,
+      "mesh_objects": 1,
+      "vertices": 1092,
+      "triangles": 1928,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_fishing-float"
+      ],
+      "bbox_min_m": [
+        -0.064,
+        -0.013,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.064,
+        0.013,
+        0.0253
+      ],
+      "dimensions_m": [
+        0.128,
+        0.026,
+        0.0253
+      ]
+    }
+  }
+}

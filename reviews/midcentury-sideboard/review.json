@@ -1,0 +1,1317 @@
+{
+  "prop_id": "midcentury-sideboard",
+  "round": 10,
+  "reviewed_at": "2026-12-26T02:28:05.284040+00:00",
+  "verdict": "PASS",
+  "severity_counts": {
+    "S0": 0,
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+  },
+  "findings": [],
+  "blind_identification": "A mid-century wooden sideboard on four splayed legs with two fluted doors, three drawers, brass handles and brass foot caps.",
+  "summary": "The two sliding leaves, drawer reveals, splayed underframe and recessed hardware remain legible in the export comparison and close views. The 1420 x 440 x 760 mm cabinet has 7806 triangles in GLB and FBX. The 6544-triangle LOD removes 15 small screw details and retains the feet, case, doors, runners and pulls. Original indexed FBX shells number 117 and 102 respectively, all closed and outward with no isolated or self-crossing shell. Welding across separate parts merely merges touching edges. Neither UV set has a collapsed or overlapping triangle in GLB or under either FBX diagonal. The minimum normal alignment stays positive. The maps, previews and independent underside and pull projections show no visible break.",
+  "structural_review": {
+    "fastening": "The mitred outer case captures the divider and inset back. Eleven rear screws enter the members behind the panel and four screws fasten the two cross rails into the bottom board. The shelf and drawer boxes have paired wooden supports. Six through-posts retain the handles. The slatted panels are captured in frames and run on two lined tracks.",
+    "load_path": "A drawer bears on its two runners, a door on its lower tongue and a shelf on its two cleats. The side walls and divider bear on the bottom, which meets the apron frame, cross rails and four splayed legs. The brass-tipped feet finish on four separate glides.",
+    "stability": "All four glides present 12 floor vertices apiece at zero. The uniform-volume centroid projects about 183 mm inside the support hull. Four separate sloping collision legs also contact the floor, leaving the opening below the cabinet clear.",
+    "material_grain_direction": "The grain follows the long top, back, rails, drawer faces and vertical end panels, door stiles and flutes. Brass hardware differs from both the wood and the dark glides. The map channels agree with the embedded material."
+  },
+  "parts_checked": [
+    {
+      "id": "P001",
+      "name": "Case_Top",
+      "status": "PASS"
+    },
+    {
+      "id": "P002",
+      "name": "Case_Bottom",
+      "status": "PASS"
+    },
+    {
+      "id": "P003",
+      "name": "Case_Left",
+      "status": "PASS"
+    },
+    {
+      "id": "P004",
+      "name": "Case_Right",
+      "status": "PASS"
+    },
+    {
+      "id": "P005",
+      "name": "Divider",
+      "status": "PASS"
+    },
+    {
+      "id": "P006",
+      "name": "Back_Panel",
+      "status": "PASS"
+    },
+    {
+      "id": "P007",
+      "name": "Shelf",
+      "status": "PASS"
+    },
+    {
+      "id": "P008",
+      "name": "Shelf_Cleat_L",
+      "status": "PASS"
+    },
+    {
+      "id": "P009",
+      "name": "Shelf_Cleat_R",
+      "status": "PASS"
+    },
+    {
+      "id": "P010",
+      "name": "Track_Liner_0",
+      "status": "PASS"
+    },
+    {
+      "id": "P011",
+      "name": "Track_Liner_1",
+      "status": "PASS"
+    },
+    {
+      "id": "P012",
+      "name": "Back_Screw_0",
+      "status": "PASS"
+    },
+    {
+      "id": "P013",
+      "name": "Back_Screw_1",
+      "status": "PASS"
+    },
+    {
+      "id": "P014",
+      "name": "Back_Screw_2",
+      "status": "PASS"
+    },
+    {
+      "id": "P015",
+      "name": "Back_Screw_3",
+      "status": "PASS"
+    },
+    {
+      "id": "P016",
+      "name": "Back_Screw_4",
+      "status": "PASS"
+    },
+    {
+      "id": "P017",
+      "name": "Back_Screw_5",
+      "status": "PASS"
+    },
+    {
+      "id": "P018",
+      "name": "Back_Screw_6",
+      "status": "PASS"
+    },
+    {
+      "id": "P019",
+      "name": "Back_Screw_7",
+      "status": "PASS"
+    },
+    {
+      "id": "P020",
+      "name": "Back_Screw_8",
+      "status": "PASS"
+    },
+    {
+      "id": "P021",
+      "name": "Back_Screw_9",
+      "status": "PASS"
+    },
+    {
+      "id": "P022",
+      "name": "Back_Screw_10",
+      "status": "PASS"
+    },
+    {
+      "id": "P023",
+      "name": "Drawer_0_Front",
+      "status": "PASS"
+    },
+    {
+      "id": "P024",
+      "name": "Drawer_0_Box",
+      "status": "PASS"
+    },
+    {
+      "id": "P025",
+      "name": "Drawer_0_Runner_L",
+      "status": "PASS"
+    },
+    {
+      "id": "P026",
+      "name": "Drawer_0_Runner_R",
+      "status": "PASS"
+    },
+    {
+      "id": "P027",
+      "name": "Drawer_0_Bar",
+      "status": "PASS"
+    },
+    {
+      "id": "P028",
+      "name": "Drawer_0_Post_L",
+      "status": "PASS"
+    },
+    {
+      "id": "P029",
+      "name": "Drawer_0_Post_R",
+      "status": "PASS"
+    },
+    {
+      "id": "P030",
+      "name": "Drawer_1_Front",
+      "status": "PASS"
+    },
+    {
+      "id": "P031",
+      "name": "Drawer_1_Box",
+      "status": "PASS"
+    },
+    {
+      "id": "P032",
+      "name": "Drawer_1_Runner_L",
+      "status": "PASS"
+    },
+    {
+      "id": "P033",
+      "name": "Drawer_1_Runner_R",
+      "status": "PASS"
+    },
+    {
+      "id": "P034",
+      "name": "Drawer_1_Bar",
+      "status": "PASS"
+    },
+    {
+      "id": "P035",
+      "name": "Drawer_1_Post_L",
+      "status": "PASS"
+    },
+    {
+      "id": "P036",
+      "name": "Drawer_1_Post_R",
+      "status": "PASS"
+    },
+    {
+      "id": "P037",
+      "name": "Drawer_2_Front",
+      "status": "PASS"
+    },
+    {
+      "id": "P038",
+      "name": "Drawer_2_Box",
+      "status": "PASS"
+    },
+    {
+      "id": "P039",
+      "name": "Drawer_2_Runner_L",
+      "status": "PASS"
+    },
+    {
+      "id": "P040",
+      "name": "Drawer_2_Runner_R",
+      "status": "PASS"
+    },
+    {
+      "id": "P041",
+      "name": "Drawer_2_Bar",
+      "status": "PASS"
+    },
+    {
+      "id": "P042",
+      "name": "Drawer_2_Post_L",
+      "status": "PASS"
+    },
+    {
+      "id": "P043",
+      "name": "Drawer_2_Post_R",
+      "status": "PASS"
+    },
+    {
+      "id": "P044",
+      "name": "Leg_FL_Brass_Foot",
+      "status": "PASS"
+    },
+    {
+      "id": "P045",
+      "name": "Glide_FL",
+      "status": "PASS"
+    },
+    {
+      "id": "P046",
+      "name": "Leg_FR_Brass_Foot",
+      "status": "PASS"
+    },
+    {
+      "id": "P047",
+      "name": "Glide_FR",
+      "status": "PASS"
+    },
+    {
+      "id": "P048",
+      "name": "Leg_BL_Brass_Foot",
+      "status": "PASS"
+    },
+    {
+      "id": "P049",
+      "name": "Glide_BL",
+      "status": "PASS"
+    },
+    {
+      "id": "P050",
+      "name": "Leg_BR_Brass_Foot",
+      "status": "PASS"
+    },
+    {
+      "id": "P051",
+      "name": "Glide_BR",
+      "status": "PASS"
+    },
+    {
+      "id": "P052",
+      "name": "Apron_Front",
+      "status": "PASS"
+    },
+    {
+      "id": "P053",
+      "name": "Apron_Back",
+      "status": "PASS"
+    },
+    {
+      "id": "P054",
+      "name": "Apron_Left",
+      "status": "PASS"
+    },
+    {
+      "id": "P055",
+      "name": "Cross_Rail_Left",
+      "status": "PASS"
+    },
+    {
+      "id": "P056",
+      "name": "Case_Screw_Left_Front",
+      "status": "PASS"
+    },
+    {
+      "id": "P057",
+      "name": "Case_Screw_Left_Back",
+      "status": "PASS"
+    },
+    {
+      "id": "P058",
+      "name": "Apron_Right",
+      "status": "PASS"
+    },
+    {
+      "id": "P059",
+      "name": "Cross_Rail_Right",
+      "status": "PASS"
+    },
+    {
+      "id": "P060",
+      "name": "Case_Screw_Right_Front",
+      "status": "PASS"
+    },
+    {
+      "id": "P061",
+      "name": "Case_Screw_Right_Back",
+      "status": "PASS"
+    },
+    {
+      "id": "P062",
+      "name": "Door_Front_Tambour_L",
+      "status": "PASS"
+    },
+    {
+      "id": "P063",
+      "name": "Door_Front_Tambour_R",
+      "status": "PASS"
+    },
+    {
+      "id": "P064",
+      "name": "Door_Front_Tambour_Backing",
+      "status": "PASS"
+    },
+    {
+      "id": "P065",
+      "name": "Door_Front_Stile_L",
+      "status": "PASS"
+    },
+    {
+      "id": "P066",
+      "name": "Door_Front_Stile_R",
+      "status": "PASS"
+    },
+    {
+      "id": "P067",
+      "name": "Door_Front_Rail_Bottom",
+      "status": "PASS"
+    },
+    {
+      "id": "P068",
+      "name": "Door_Front_Rail_Top",
+      "status": "PASS"
+    },
+    {
+      "id": "P069",
+      "name": "Door_Front_Finger_Pull",
+      "status": "PASS"
+    },
+    {
+      "id": "P070",
+      "name": "Door_Rear_Tambour_L",
+      "status": "PASS"
+    },
+    {
+      "id": "P071",
+      "name": "Door_Rear_Tambour_R",
+      "status": "PASS"
+    },
+    {
+      "id": "P072",
+      "name": "Door_Rear_Tambour_Backing",
+      "status": "PASS"
+    },
+    {
+      "id": "P073",
+      "name": "Door_Rear_Stile_L",
+      "status": "PASS"
+    },
+    {
+      "id": "P074",
+      "name": "Door_Rear_Stile_R",
+      "status": "PASS"
+    },
+    {
+      "id": "P075",
+      "name": "Door_Rear_Rail_Bottom",
+      "status": "PASS"
+    },
+    {
+      "id": "P076",
+      "name": "Door_Rear_Rail_Top",
+      "status": "PASS"
+    },
+    {
+      "id": "P077",
+      "name": "Door_Rear_Finger_Pull",
+      "status": "PASS"
+    }
+  ],
+  "joints_checked": [
+    {
+      "id": "J001",
+      "pair": "Case_Left / Case_Top",
+      "intent": "mitre",
+      "status": "PASS",
+      "note": "The 22 mm members meet along the case corner with a continuous outer edge."
+    },
+    {
+      "id": "J002",
+      "pair": "Case_Left / Case_Bottom",
+      "intent": "mitre",
+      "status": "PASS",
+      "note": "The 22 mm members meet along the case corner with a continuous outer edge."
+    },
+    {
+      "id": "J003",
+      "pair": "Case_Right / Case_Top",
+      "intent": "mitre",
+      "status": "PASS",
+      "note": "The 22 mm members meet along the case corner with a continuous outer edge."
+    },
+    {
+      "id": "J004",
+      "pair": "Case_Right / Case_Bottom",
+      "intent": "mitre",
+      "status": "PASS",
+      "note": "The 22 mm members meet along the case corner with a continuous outer edge."
+    },
+    {
+      "id": "J005",
+      "pair": "Divider / Case_Top",
+      "intent": "house",
+      "status": "PASS",
+      "note": "The 18 mm divider enters the board by 6 mm."
+    },
+    {
+      "id": "J006",
+      "pair": "Divider / Case_Bottom",
+      "intent": "house",
+      "status": "PASS",
+      "note": "The 18 mm divider enters the board by 6 mm."
+    },
+    {
+      "id": "J007",
+      "pair": "Back_Panel / Case_Top",
+      "intent": "seat",
+      "status": "PASS",
+      "note": "The inset 8 mm back meets this member inside the perimeter."
+    },
+    {
+      "id": "J008",
+      "pair": "Back_Panel / Case_Bottom",
+      "intent": "seat",
+      "status": "PASS",
+      "note": "The inset 8 mm back meets this member inside the perimeter."
+    },
+    {
+      "id": "J009",
+      "pair": "Back_Panel / Case_Left",
+      "intent": "seat",
+      "status": "PASS",
+      "note": "The inset 8 mm back meets this member inside the perimeter."
+    },
+    {
+      "id": "J010",
+      "pair": "Back_Panel / Case_Right",
+      "intent": "seat",
+      "status": "PASS",
+      "note": "The inset 8 mm back meets this member inside the perimeter."
+    },
+    {
+      "id": "J011",
+      "pair": "Back_Panel / Divider",
+      "intent": "seat",
+      "status": "PASS",
+      "note": "The inset 8 mm back meets this member inside the perimeter."
+    },
+    {
+      "id": "J012",
+      "pair": "Back_Screw_0 / Back_Panel / Case_Bottom",
+      "intent": "fasten",
+      "status": "PASS",
+      "note": "The head sits outside the back. Its shank passes through the panel and ends at 190 mm depth inside the support."
+    },
+    {
+      "id": "J013",
+      "pair": "Back_Screw_1 / Back_Panel / Case_Bottom",
+      "intent": "fasten",
+      "status": "PASS",
+      "note": "The head sits outside the back. Its shank passes through the panel and ends at 190 mm depth inside the support."
+    },
+    {
+      "id": "J014",
+      "pair": "Back_Screw_2 / Back_Panel / Case_Bottom",
+      "intent": "fasten",
+      "status": "PASS",
+      "note": "The head sits outside the back. Its shank passes through the panel and ends at 190 mm depth inside the support."
+    },
+    {
+      "id": "J015",
+      "pair": "Back_Screw_3 / Back_Panel / Case_Bottom",
+      "intent": "fasten",
+      "status": "PASS",
+      "note": "The head sits outside the back. Its shank passes through the panel and ends at 190 mm depth inside the support."
+    },
+    {
+      "id": "J016",
+      "pair": "Back_Screw_4 / Back_Panel / Case_Top",
+      "intent": "fasten",
+      "status": "PASS",
+      "note": "The head sits outside the back. Its shank passes through the panel and ends at 190 mm depth inside the support."
+    },
+    {
+      "id": "J017",
+      "pair": "Back_Screw_5 / Back_Panel / Case_Top",
+      "intent": "fasten",
+      "status": "PASS",
+      "note": "The head sits outside the back. Its shank passes through the panel and ends at 190 mm depth inside the support."
+    },
+    {
+      "id": "J018",
+      "pair": "Back_Screw_6 / Back_Panel / Case_Top",
+      "intent": "fasten",
+      "status": "PASS",
+      "note": "The head sits outside the back. Its shank passes through the panel and ends at 190 mm depth inside the support."
+    },
+    {
+      "id": "J019",
+      "pair": "Back_Screw_7 / Back_Panel / Case_Top",
+      "intent": "fasten",
+      "status": "PASS",
+      "note": "The head sits outside the back. Its shank passes through the panel and ends at 190 mm depth inside the support."
+    },
+    {
+      "id": "J020",
+      "pair": "Back_Screw_8 / Back_Panel / Case_Left",
+      "intent": "fasten",
+      "status": "PASS",
+      "note": "The head sits outside the back. Its shank passes through the panel and ends at 190 mm depth inside the support."
+    },
+    {
+      "id": "J021",
+      "pair": "Back_Screw_9 / Back_Panel / Divider",
+      "intent": "fasten",
+      "status": "PASS",
+      "note": "The head sits outside the back. Its shank passes through the panel and ends at 190 mm depth inside the support."
+    },
+    {
+      "id": "J022",
+      "pair": "Back_Screw_10 / Back_Panel / Case_Right",
+      "intent": "fasten",
+      "status": "PASS",
+      "note": "The head sits outside the back. Its shank passes through the panel and ends at 190 mm depth inside the support."
+    },
+    {
+      "id": "J023",
+      "pair": "Shelf_Cleat_L / Case_Left",
+      "intent": "house",
+      "status": "PASS",
+      "note": "The cleat seats 5 mm into the vertical wall."
+    },
+    {
+      "id": "J024",
+      "pair": "Shelf / Shelf_Cleat_L / Case_Left",
+      "intent": "bear",
+      "status": "PASS",
+      "note": "The 16 mm shelf meets the vertical wall and bears on the cleat at 500 mm height with 15 mm support."
+    },
+    {
+      "id": "J025",
+      "pair": "Shelf_Cleat_R / Divider",
+      "intent": "house",
+      "status": "PASS",
+      "note": "The cleat seats 5 mm into the vertical wall."
+    },
+    {
+      "id": "J026",
+      "pair": "Shelf / Shelf_Cleat_R / Divider",
+      "intent": "bear",
+      "status": "PASS",
+      "note": "The 16 mm shelf meets the vertical wall and bears on the cleat at 500 mm height with 15 mm support."
+    },
+    {
+      "id": "J027",
+      "pair": "Drawer_0_Box / Drawer_0_Front",
+      "intent": "seat",
+      "status": "PASS",
+      "note": "The box meets a 5.5 mm recess behind the 20 mm face. Adjacent drawer fronts have 3 mm reveals."
+    },
+    {
+      "id": "J028",
+      "pair": "Drawer_0_Runner_L / Divider",
+      "intent": "house",
+      "status": "PASS",
+      "note": "The 10 mm runner enters the wall by 5 mm."
+    },
+    {
+      "id": "J029",
+      "pair": "Drawer_0_Box / Drawer_0_Runner_L",
+      "intent": "bear",
+      "status": "PASS",
+      "note": "The bottom of the box has a 10 mm bearing strip over the runner."
+    },
+    {
+      "id": "J030",
+      "pair": "Drawer_0_Post_L / Drawer_0_Front / Drawer_0_Box",
+      "intent": "fasten",
+      "status": "PASS",
+      "note": "A section through the post shows a fitted through-hole, front collar and inner retainer with no solid overlap."
+    },
+    {
+      "id": "J031",
+      "pair": "Drawer_0_Post_L / Drawer_0_Bar",
+      "intent": "seat",
+      "status": "PASS",
+      "note": "The post ends in the bar at a depth of -212.5 mm. Both post axes are aligned."
+    },
+    {
+      "id": "J032",
+      "pair": "Drawer_0_Runner_R / Case_Right",
+      "intent": "house",
+      "status": "PASS",
+      "note": "The 10 mm runner enters the wall by 5 mm."
+    },
+    {
+      "id": "J033",
+      "pair": "Drawer_0_Box / Drawer_0_Runner_R",
+      "intent": "bear",
+      "status": "PASS",
+      "note": "The bottom of the box has a 10 mm bearing strip over the runner."
+    },
+    {
+      "id": "J034",
+      "pair": "Drawer_0_Post_R / Drawer_0_Front / Drawer_0_Box",
+      "intent": "fasten",
+      "status": "PASS",
+      "note": "A section through the post shows a fitted through-hole, front collar and inner retainer with no solid overlap."
+    },
+    {
+      "id": "J035",
+      "pair": "Drawer_0_Post_R / Drawer_0_Bar",
+      "intent": "seat",
+      "status": "PASS",
+      "note": "The post ends in the bar at a depth of -212.5 mm. Both post axes are aligned."
+    },
+    {
+      "id": "J036",
+      "pair": "Drawer_1_Box / Drawer_1_Front",
+      "intent": "seat",
+      "status": "PASS",
+      "note": "The box meets a 5.5 mm recess behind the 20 mm face. Adjacent drawer fronts have 3 mm reveals."
+    },
+    {
+      "id": "J037",
+      "pair": "Drawer_1_Runner_L / Divider",
+      "intent": "house",
+      "status": "PASS",
+      "note": "The 10 mm runner enters the wall by 5 mm."
+    },
+    {
+      "id": "J038",
+      "pair": "Drawer_1_Box / Drawer_1_Runner_L",
+      "intent": "bear",
+      "status": "PASS",
+      "note": "The bottom of the box has a 10 mm bearing strip over the runner."
+    },
+    {
+      "id": "J039",
+      "pair": "Drawer_1_Post_L / Drawer_1_Front / Drawer_1_Box",
+      "intent": "fasten",
+      "status": "PASS",
+      "note": "A section through the post shows a fitted through-hole, front collar and inner retainer with no solid overlap."
+    },
+    {
+      "id": "J040",
+      "pair": "Drawer_1_Post_L / Drawer_1_Bar",
+      "intent": "seat",
+      "status": "PASS",
+      "note": "The post ends in the bar at a depth of -212.5 mm. Both post axes are aligned."
+    },
+    {
+      "id": "J041",
+      "pair": "Drawer_1_Runner_R / Case_Right",
+      "intent": "house",
+      "status": "PASS",
+      "note": "The 10 mm runner enters the wall by 5 mm."
+    },
+    {
+      "id": "J042",
+      "pair": "Drawer_1_Box / Drawer_1_Runner_R",
+      "intent": "bear",
+      "status": "PASS",
+      "note": "The bottom of the box has a 10 mm bearing strip over the runner."
+    },
+    {
+      "id": "J043",
+      "pair": "Drawer_1_Post_R / Drawer_1_Front / Drawer_1_Box",
+      "intent": "fasten",
+      "status": "PASS",
+      "note": "A section through the post shows a fitted through-hole, front collar and inner retainer with no solid overlap."
+    },
+    {
+      "id": "J044",
+      "pair": "Drawer_1_Post_R / Drawer_1_Bar",
+      "intent": "seat",
+      "status": "PASS",
+      "note": "The post ends in the bar at a depth of -212.5 mm. Both post axes are aligned."
+    },
+    {
+      "id": "J045",
+      "pair": "Drawer_2_Box / Drawer_2_Front",
+      "intent": "seat",
+      "status": "PASS",
+      "note": "The box meets a 5.5 mm recess behind the 20 mm face. Adjacent drawer fronts have 3 mm reveals."
+    },
+    {
+      "id": "J046",
+      "pair": "Drawer_2_Runner_L / Divider",
+      "intent": "house",
+      "status": "PASS",
+      "note": "The 10 mm runner enters the wall by 5 mm."
+    },
+    {
+      "id": "J047",
+      "pair": "Drawer_2_Box / Drawer_2_Runner_L",
+      "intent": "bear",
+      "status": "PASS",
+      "note": "The bottom of the box has a 10 mm bearing strip over the runner."
+    },
+    {
+      "id": "J048",
+      "pair": "Drawer_2_Post_L / Drawer_2_Front / Drawer_2_Box",
+      "intent": "fasten",
+      "status": "PASS",
+      "note": "A section through the post shows a fitted through-hole, front collar and inner retainer with no solid overlap."
+    },
+    {
+      "id": "J049",
+      "pair": "Drawer_2_Post_L / Drawer_2_Bar",
+      "intent": "seat",
+      "status": "PASS",
+      "note": "The post ends in the bar at a depth of -212.5 mm. Both post axes are aligned."
+    },
+    {
+      "id": "J050",
+      "pair": "Drawer_2_Runner_R / Case_Right",
+      "intent": "house",
+      "status": "PASS",
+      "note": "The 10 mm runner enters the wall by 5 mm."
+    },
+    {
+      "id": "J051",
+      "pair": "Drawer_2_Box / Drawer_2_Runner_R",
+      "intent": "bear",
+      "status": "PASS",
+      "note": "The bottom of the box has a 10 mm bearing strip over the runner."
+    },
+    {
+      "id": "J052",
+      "pair": "Drawer_2_Post_R / Drawer_2_Front / Drawer_2_Box",
+      "intent": "fasten",
+      "status": "PASS",
+      "note": "A section through the post shows a fitted through-hole, front collar and inner retainer with no solid overlap."
+    },
+    {
+      "id": "J053",
+      "pair": "Drawer_2_Post_R / Drawer_2_Bar",
+      "intent": "seat",
+      "status": "PASS",
+      "note": "The post ends in the bar at a depth of -212.5 mm. Both post axes are aligned."
+    },
+    {
+      "id": "J054",
+      "pair": "Leg_FL_Brass_Foot / Case_Bottom",
+      "intent": "support",
+      "status": "PASS",
+      "note": "The upper leg block meets the board and two perpendicular apron members at this corner."
+    },
+    {
+      "id": "J055",
+      "pair": "Leg_FL_Brass_Foot / Apron_Front",
+      "intent": "support",
+      "status": "PASS",
+      "note": "The upper leg block meets the board and two perpendicular apron members at this corner."
+    },
+    {
+      "id": "J056",
+      "pair": "Leg_FL_Brass_Foot / Apron_Left",
+      "intent": "support",
+      "status": "PASS",
+      "note": "The upper leg block meets the board and two perpendicular apron members at this corner."
+    },
+    {
+      "id": "J057",
+      "pair": "Leg_FL_Brass_Foot / Glide_FL",
+      "intent": "seat",
+      "status": "PASS",
+      "note": "The brass foot terminates on a matching dark glide."
+    },
+    {
+      "id": "J058",
+      "pair": "Glide_FL / ground",
+      "intent": "bear",
+      "status": "PASS",
+      "note": "The 3.4 mm glide has a level contact patch at zero."
+    },
+    {
+      "id": "J059",
+      "pair": "Leg_FR_Brass_Foot / Case_Bottom",
+      "intent": "support",
+      "status": "PASS",
+      "note": "The upper leg block meets the board and two perpendicular apron members at this corner."
+    },
+    {
+      "id": "J060",
+      "pair": "Leg_FR_Brass_Foot / Apron_Front",
+      "intent": "support",
+      "status": "PASS",
+      "note": "The upper leg block meets the board and two perpendicular apron members at this corner."
+    },
+    {
+      "id": "J061",
+      "pair": "Leg_FR_Brass_Foot / Apron_Right",
+      "intent": "support",
+      "status": "PASS",
+      "note": "The upper leg block meets the board and two perpendicular apron members at this corner."
+    },
+    {
+      "id": "J062",
+      "pair": "Leg_FR_Brass_Foot / Glide_FR",
+      "intent": "seat",
+      "status": "PASS",
+      "note": "The brass foot terminates on a matching dark glide."
+    },
+    {
+      "id": "J063",
+      "pair": "Glide_FR / ground",
+      "intent": "bear",
+      "status": "PASS",
+      "note": "The 3.4 mm glide has a level contact patch at zero."
+    },
+    {
+      "id": "J064",
+      "pair": "Leg_BL_Brass_Foot / Case_Bottom",
+      "intent": "support",
+      "status": "PASS",
+      "note": "The upper leg block meets the board and two perpendicular apron members at this corner."
+    },
+    {
+      "id": "J065",
+      "pair": "Leg_BL_Brass_Foot / Apron_Back",
+      "intent": "support",
+      "status": "PASS",
+      "note": "The upper leg block meets the board and two perpendicular apron members at this corner."
+    },
+    {
+      "id": "J066",
+      "pair": "Leg_BL_Brass_Foot / Apron_Left",
+      "intent": "support",
+      "status": "PASS",
+      "note": "The upper leg block meets the board and two perpendicular apron members at this corner."
+    },
+    {
+      "id": "J067",
+      "pair": "Leg_BL_Brass_Foot / Glide_BL",
+      "intent": "seat",
+      "status": "PASS",
+      "note": "The brass foot terminates on a matching dark glide."
+    },
+    {
+      "id": "J068",
+      "pair": "Glide_BL / ground",
+      "intent": "bear",
+      "status": "PASS",
+      "note": "The 3.4 mm glide has a level contact patch at zero."
+    },
+    {
+      "id": "J069",
+      "pair": "Leg_BR_Brass_Foot / Case_Bottom",
+      "intent": "support",
+      "status": "PASS",
+      "note": "The upper leg block meets the board and two perpendicular apron members at this corner."
+    },
+    {
+      "id": "J070",
+      "pair": "Leg_BR_Brass_Foot / Apron_Back",
+      "intent": "support",
+      "status": "PASS",
+      "note": "The upper leg block meets the board and two perpendicular apron members at this corner."
+    },
+    {
+      "id": "J071",
+      "pair": "Leg_BR_Brass_Foot / Apron_Right",
+      "intent": "support",
+      "status": "PASS",
+      "note": "The upper leg block meets the board and two perpendicular apron members at this corner."
+    },
+    {
+      "id": "J072",
+      "pair": "Leg_BR_Brass_Foot / Glide_BR",
+      "intent": "seat",
+      "status": "PASS",
+      "note": "The brass foot terminates on a matching dark glide."
+    },
+    {
+      "id": "J073",
+      "pair": "Glide_BR / ground",
+      "intent": "bear",
+      "status": "PASS",
+      "note": "The 3.4 mm glide has a level contact patch at zero."
+    },
+    {
+      "id": "J074",
+      "pair": "Apron_Front / Case_Bottom",
+      "intent": "support",
+      "status": "PASS",
+      "note": "The top of this frame member meets the underside at 255 mm."
+    },
+    {
+      "id": "J075",
+      "pair": "Apron_Back / Case_Bottom",
+      "intent": "support",
+      "status": "PASS",
+      "note": "The top of this frame member meets the underside at 255 mm."
+    },
+    {
+      "id": "J076",
+      "pair": "Apron_Left / Case_Bottom",
+      "intent": "support",
+      "status": "PASS",
+      "note": "The top of this frame member meets the underside at 255 mm."
+    },
+    {
+      "id": "J077",
+      "pair": "Apron_Right / Case_Bottom",
+      "intent": "support",
+      "status": "PASS",
+      "note": "The top of this frame member meets the underside at 255 mm."
+    },
+    {
+      "id": "J078",
+      "pair": "Cross_Rail_Left / Case_Bottom",
+      "intent": "support",
+      "status": "PASS",
+      "note": "The top of this frame member meets the underside at 255 mm."
+    },
+    {
+      "id": "J079",
+      "pair": "Cross_Rail_Right / Case_Bottom",
+      "intent": "support",
+      "status": "PASS",
+      "note": "The top of this frame member meets the underside at 255 mm."
+    },
+    {
+      "id": "J080",
+      "pair": "Cross_Rail_Left / Apron_Front",
+      "intent": "brace",
+      "status": "PASS",
+      "note": "The cross rail meets the inner face of the long apron."
+    },
+    {
+      "id": "J081",
+      "pair": "Case_Screw_Left_Front / Cross_Rail_Left / Case_Bottom",
+      "intent": "fasten",
+      "status": "PASS",
+      "note": "The screw passes through the rail and enters 12 mm into the bottom board without breaking the top surface."
+    },
+    {
+      "id": "J082",
+      "pair": "Cross_Rail_Left / Apron_Back",
+      "intent": "brace",
+      "status": "PASS",
+      "note": "The cross rail meets the inner face of the long apron."
+    },
+    {
+      "id": "J083",
+      "pair": "Case_Screw_Left_Back / Cross_Rail_Left / Case_Bottom",
+      "intent": "fasten",
+      "status": "PASS",
+      "note": "The screw passes through the rail and enters 12 mm into the bottom board without breaking the top surface."
+    },
+    {
+      "id": "J084",
+      "pair": "Cross_Rail_Right / Apron_Front",
+      "intent": "brace",
+      "status": "PASS",
+      "note": "The cross rail meets the inner face of the long apron."
+    },
+    {
+      "id": "J085",
+      "pair": "Case_Screw_Right_Front / Cross_Rail_Right / Case_Bottom",
+      "intent": "fasten",
+      "status": "PASS",
+      "note": "The screw passes through the rail and enters 12 mm into the bottom board without breaking the top surface."
+    },
+    {
+      "id": "J086",
+      "pair": "Cross_Rail_Right / Apron_Back",
+      "intent": "brace",
+      "status": "PASS",
+      "note": "The cross rail meets the inner face of the long apron."
+    },
+    {
+      "id": "J087",
+      "pair": "Case_Screw_Right_Back / Cross_Rail_Right / Case_Bottom",
+      "intent": "fasten",
+      "status": "PASS",
+      "note": "The screw passes through the rail and enters 12 mm into the bottom board without breaking the top surface."
+    },
+    {
+      "id": "J088",
+      "pair": "Track_Liner_0 / Case_Bottom",
+      "intent": "line",
+      "status": "PASS",
+      "note": "A 10 mm channel accepts the brass liner with 1 mm walls."
+    },
+    {
+      "id": "J089",
+      "pair": "Track_Liner_0 / Door_Front_Rail_Bottom",
+      "intent": "bear",
+      "status": "PASS",
+      "note": "The 6.4 mm tongue seats at 271.5 mm height inside the 8 mm track with 0.8 mm clearance each side."
+    },
+    {
+      "id": "J090",
+      "pair": "Door_Front_Rail_Top / Case_Top",
+      "intent": "guide",
+      "status": "PASS",
+      "note": "The upper tongue fits inside its groove with 4 mm headroom and 1.8 mm side clearance."
+    },
+    {
+      "id": "J091",
+      "pair": "Door_Front_Tambour_L / Door_Front_Tambour_Backing",
+      "intent": "bond",
+      "status": "PASS",
+      "note": "Eleven flutes meet the front of the backing with 3 mm gaps between strips."
+    },
+    {
+      "id": "J092",
+      "pair": "Door_Front_Tambour_L / Door_Front_Rail_Bottom",
+      "intent": "capture",
+      "status": "PASS",
+      "note": "The strip ends enter the rail by 6 mm."
+    },
+    {
+      "id": "J093",
+      "pair": "Door_Front_Tambour_L / Door_Front_Rail_Top",
+      "intent": "capture",
+      "status": "PASS",
+      "note": "The strip ends enter the rail by 6 mm."
+    },
+    {
+      "id": "J094",
+      "pair": "Door_Front_Tambour_R / Door_Front_Tambour_Backing",
+      "intent": "bond",
+      "status": "PASS",
+      "note": "Eleven flutes meet the front of the backing with 3 mm gaps between strips."
+    },
+    {
+      "id": "J095",
+      "pair": "Door_Front_Tambour_R / Door_Front_Rail_Bottom",
+      "intent": "capture",
+      "status": "PASS",
+      "note": "The strip ends enter the rail by 6 mm."
+    },
+    {
+      "id": "J096",
+      "pair": "Door_Front_Tambour_R / Door_Front_Rail_Top",
+      "intent": "capture",
+      "status": "PASS",
+      "note": "The strip ends enter the rail by 6 mm."
+    },
+    {
+      "id": "J097",
+      "pair": "Door_Front_Tambour_Backing / Door_Front_Stile_L",
+      "intent": "capture",
+      "status": "PASS",
+      "note": "The approximately 4.93 mm backing sits in a 6 mm rebate."
+    },
+    {
+      "id": "J098",
+      "pair": "Door_Front_Tambour_Backing / Door_Front_Stile_R",
+      "intent": "capture",
+      "status": "PASS",
+      "note": "The approximately 4.93 mm backing sits in a 6 mm rebate."
+    },
+    {
+      "id": "J099",
+      "pair": "Door_Front_Tambour_Backing / Door_Front_Rail_Bottom",
+      "intent": "capture",
+      "status": "PASS",
+      "note": "The approximately 4.93 mm backing sits in a 6 mm rebate."
+    },
+    {
+      "id": "J100",
+      "pair": "Door_Front_Tambour_Backing / Door_Front_Rail_Top",
+      "intent": "capture",
+      "status": "PASS",
+      "note": "The approximately 4.93 mm backing sits in a 6 mm rebate."
+    },
+    {
+      "id": "J101",
+      "pair": "Door_Front_Stile_L / Door_Front_Rail_Bottom",
+      "intent": "join",
+      "status": "PASS",
+      "note": "The rail end enters the upright and the external shoulders close."
+    },
+    {
+      "id": "J102",
+      "pair": "Door_Front_Stile_L / Door_Front_Rail_Top",
+      "intent": "join",
+      "status": "PASS",
+      "note": "The rail end enters the upright and the external shoulders close."
+    },
+    {
+      "id": "J103",
+      "pair": "Door_Front_Stile_R / Door_Front_Rail_Bottom",
+      "intent": "join",
+      "status": "PASS",
+      "note": "The rail end enters the upright and the external shoulders close."
+    },
+    {
+      "id": "J104",
+      "pair": "Door_Front_Stile_R / Door_Front_Rail_Top",
+      "intent": "join",
+      "status": "PASS",
+      "note": "The rail end enters the upright and the external shoulders close."
+    },
+    {
+      "id": "J105",
+      "pair": "Door_Front_Finger_Pull / Door_Front_Stile_L",
+      "intent": "recess",
+      "status": "PASS",
+      "note": "A section through the grip shows a seated flange, 0.2 mm side clearance and 0.5 mm spare depth."
+    },
+    {
+      "id": "J106",
+      "pair": "Track_Liner_1 / Case_Bottom",
+      "intent": "line",
+      "status": "PASS",
+      "note": "A 10 mm channel accepts the brass liner with 1 mm walls."
+    },
+    {
+      "id": "J107",
+      "pair": "Track_Liner_1 / Door_Rear_Rail_Bottom",
+      "intent": "bear",
+      "status": "PASS",
+      "note": "The 6.4 mm tongue seats at 271.5 mm height inside the 8 mm track with 0.8 mm clearance each side."
+    },
+    {
+      "id": "J108",
+      "pair": "Door_Rear_Rail_Top / Case_Top",
+      "intent": "guide",
+      "status": "PASS",
+      "note": "The upper tongue fits inside its groove with 4 mm headroom and 1.8 mm side clearance."
+    },
+    {
+      "id": "J109",
+      "pair": "Door_Rear_Tambour_L / Door_Rear_Tambour_Backing",
+      "intent": "bond",
+      "status": "PASS",
+      "note": "Eleven flutes meet the front of the backing with 3 mm gaps between strips."
+    },
+    {
+      "id": "J110",
+      "pair": "Door_Rear_Tambour_L / Door_Rear_Rail_Bottom",
+      "intent": "capture",
+      "status": "PASS",
+      "note": "The strip ends enter the rail by 6 mm."
+    },
+    {
+      "id": "J111",
+      "pair": "Door_Rear_Tambour_L / Door_Rear_Rail_Top",
+      "intent": "capture",
+      "status": "PASS",
+      "note": "The strip ends enter the rail by 6 mm."
+    },
+    {
+      "id": "J112",
+      "pair": "Door_Rear_Tambour_R / Door_Rear_Tambour_Backing",
+      "intent": "bond",
+      "status": "PASS",
+      "note": "Eleven flutes meet the front of the backing with 3 mm gaps between strips."
+    },
+    {
+      "id": "J113",
+      "pair": "Door_Rear_Tambour_R / Door_Rear_Rail_Bottom",
+      "intent": "capture",
+      "status": "PASS",
+      "note": "The strip ends enter the rail by 6 mm."
+    },
+    {
+      "id": "J114",
+      "pair": "Door_Rear_Tambour_R / Door_Rear_Rail_Top",
+      "intent": "capture",
+      "status": "PASS",
+      "note": "The strip ends enter the rail by 6 mm."
+    },
+    {
+      "id": "J115",
+      "pair": "Door_Rear_Tambour_Backing / Door_Rear_Stile_L",
+      "intent": "capture",
+      "status": "PASS",
+      "note": "The approximately 4.93 mm backing sits in a 6 mm rebate."
+    },
+    {
+      "id": "J116",
+      "pair": "Door_Rear_Tambour_Backing / Door_Rear_Stile_R",
+      "intent": "capture",
+      "status": "PASS",
+      "note": "The approximately 4.93 mm backing sits in a 6 mm rebate."
+    },
+    {
+      "id": "J117",
+      "pair": "Door_Rear_Tambour_Backing / Door_Rear_Rail_Bottom",
+      "intent": "capture",
+      "status": "PASS",
+      "note": "The approximately 4.93 mm backing sits in a 6 mm rebate."
+    },
+    {
+      "id": "J118",
+      "pair": "Door_Rear_Tambour_Backing / Door_Rear_Rail_Top",
+      "intent": "capture",
+      "status": "PASS",
+      "note": "The approximately 4.93 mm backing sits in a 6 mm rebate."
+    },
+    {
+      "id": "J119",
+      "pair": "Door_Rear_Stile_L / Door_Rear_Rail_Bottom",
+      "intent": "join",
+      "status": "PASS",
+      "note": "The rail end enters the upright and the external shoulders close."
+    },
+    {
+      "id": "J120",
+      "pair": "Door_Rear_Stile_L / Door_Rear_Rail_Top",
+      "intent": "join",
+      "status": "PASS",
+      "note": "The rail end enters the upright and the external shoulders close."
+    },
+    {
+      "id": "J121",
+      "pair": "Door_Rear_Stile_R / Door_Rear_Rail_Bottom",
+      "intent": "join",
+      "status": "PASS",
+      "note": "The rail end enters the upright and the external shoulders close."
+    },
+    {
+      "id": "J122",
+      "pair": "Door_Rear_Stile_R / Door_Rear_Rail_Top",
+      "intent": "join",
+      "status": "PASS",
+      "note": "The rail end enters the upright and the external shoulders close."
+    },
+    {
+      "id": "J123",
+      "pair": "Door_Rear_Finger_Pull / Door_Rear_Stile_R",
+      "intent": "recess",
+      "status": "PASS",
+      "note": "A section through the grip shows a seated flange, 0.2 mm side clearance and 0.5 mm spare depth."
+    },
+    {
+      "id": "J124",
+      "pair": "Front door / rear door / shelf",
+      "intent": "clear",
+      "status": "PASS",
+      "note": "The stiles overlap 40 mm in elevation but sit 5 mm apart in depth. The rear pull leaves 3.8 mm clearance and the rear door clears the shelf by 14 mm."
+    },
+    {
+      "id": "J125",
+      "pair": "Collision case / four leg hulls / ground",
+      "intent": "approximate",
+      "status": "PASS",
+      "note": "The five closed hulls use 60 triangles. The proxy simplifies the underside trim, retains separate ground pads and leaves the span between the legs open."
+    }
+  ],
+  "evidence_inspected": [
+    "01_hero_blind.png",
+    "02_multiview_sheet.png",
+    "03_clay_wire_sheet.png",
+    "04_closeup_joints.png",
+    "05_cross_section.png",
+    "06_export_reimport_compare.png",
+    "reimport_metrics.json",
+    "metrics.json",
+    "midcentury-sideboard.glb",
+    "midcentury-sideboard.fbx",
+    "midcentury-sideboard_lod1.fbx",
+    "midcentury-sideboard_collider.fbx",
+    "textures/albedo.png",
+    "textures/normal.png",
+    "textures/ao.png",
+    "textures/roughness.png",
+    "textures/metallic.png",
+    "textures/metallic_smoothness.png",
+    "previews/hero.webp",
+    "previews/closeup.webp",
+    "previews/front.webp",
+    "previews/back.webp",
+    "previews/side.webp",
+    "previews/top.webp"
+  ],
+  "artifact_sha256": {
+    "midcentury-sideboard.fbx": "6beca3004d625b655fa0bf1ff455f0d4eccd5b9847672da5839674d2a067501c",
+    "midcentury-sideboard.glb": "6af63bc7009393945bc1f6c05f018824452d89fda9a668bad1f8b60a598f6f88",
+    "midcentury-sideboard_collider.fbx": "70868058cb898c62ddde9cbf18dcc5d2b5257e52ee035fa197d0b75b2c1a6bac",
+    "midcentury-sideboard_lod1.fbx": "336dffe88a8b6627efdd4c872e31640c9234b118f782cd1822425b5e83c5200c"
+  }
+}

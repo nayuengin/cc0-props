@@ -1,0 +1,441 @@
+{
+  "prop_id": "oni-club-decoration",
+  "round": 2,
+  "reviewed_at": "2026-12-26T02:04:48.795418+00:00",
+  "verdict": "PASS",
+  "severity_counts": {
+    "S0": 0,
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+  },
+  "findings": [],
+  "blind_identification": "An upright miniature oni club, with a studded octagonal head, gilded bands, a plain wooden grip and a dark rounded knob.",
+  "summary": "The gilded relief has clean octagonal boundaries on every face, including oblique close-ups. All 192 root edges have separate UV0 coordinates for the two finishes. At 80 samples per edge, the metal channel on the gilded side is 255 throughout on both detail levels. The 1,984-triangle FBX and GLB and the 1,600-triangle LOD1 are closed, outward facing and free from nonadjacent intersections. Both UV channels have zero collapsed faces and zero area overlaps with either FBX diagonal.",
+  "structural_review": {
+    "fastening": "The 24 bosses are integral raised details. All eight edges around each root are shared with the main shell. The shoulder and two collars form a continuous section up to the knob. The flat end closes beneath the lower band.",
+    "load_path": "Each boss returns to the solid tapered octagon. The neck widens beneath the grip into a collar and then a shoulder. Load travels through this continuous body to the broad bevel at the base.",
+    "stability": "At 240 mm tall the carving has a centred volume centroid 78.24 mm above the floor, with a 22.17 mm margin to the support edge. The 76-triangle convex proxy has seven floor vertices at zero and retains a 16.97 mm margin. It gives a coarse envelope around the narrower grip.",
+    "material_grain_direction": "Dark longitudinal streaks wrap the head. The end grain is visible below the foot. The grip has lighter grain oriented along its length. Gold bands turn around the axis, and all three rows of relief retain a continuous metallic finish over the facets."
+  },
+  "parts_checked": [
+    {
+      "id": "P001",
+      "name": "Octagonal base",
+      "status": "PASS"
+    },
+    {
+      "id": "P002",
+      "name": "Gilded foot band",
+      "status": "PASS"
+    },
+    {
+      "id": "P003",
+      "name": "Carved octagonal head",
+      "status": "PASS"
+    },
+    {
+      "id": "P004",
+      "name": "Tapered shoulder",
+      "status": "PASS"
+    },
+    {
+      "id": "P005",
+      "name": "Lower collar",
+      "status": "PASS"
+    },
+    {
+      "id": "P006",
+      "name": "Wooden grip",
+      "status": "PASS"
+    },
+    {
+      "id": "P007",
+      "name": "Upper collar",
+      "status": "PASS"
+    },
+    {
+      "id": "P008",
+      "name": "Rounded cap",
+      "status": "PASS"
+    },
+    {
+      "id": "P009",
+      "name": "Convex collision hull",
+      "status": "PASS"
+    },
+    {
+      "id": "P010",
+      "name": "Gilded boss at 0 degrees and height 33 mm",
+      "status": "PASS"
+    },
+    {
+      "id": "P011",
+      "name": "Gilded boss at 0 degrees and height 70 mm",
+      "status": "PASS"
+    },
+    {
+      "id": "P012",
+      "name": "Gilded boss at 0 degrees and height 107 mm",
+      "status": "PASS"
+    },
+    {
+      "id": "P013",
+      "name": "Gilded boss at 45 degrees and height 40 mm",
+      "status": "PASS"
+    },
+    {
+      "id": "P014",
+      "name": "Gilded boss at 45 degrees and height 77 mm",
+      "status": "PASS"
+    },
+    {
+      "id": "P015",
+      "name": "Gilded boss at 45 degrees and height 114 mm",
+      "status": "PASS"
+    },
+    {
+      "id": "P016",
+      "name": "Gilded boss at 90 degrees and height 33 mm",
+      "status": "PASS"
+    },
+    {
+      "id": "P017",
+      "name": "Gilded boss at 90 degrees and height 70 mm",
+      "status": "PASS"
+    },
+    {
+      "id": "P018",
+      "name": "Gilded boss at 90 degrees and height 107 mm",
+      "status": "PASS"
+    },
+    {
+      "id": "P019",
+      "name": "Gilded boss at 135 degrees and height 40 mm",
+      "status": "PASS"
+    },
+    {
+      "id": "P020",
+      "name": "Gilded boss at 135 degrees and height 77 mm",
+      "status": "PASS"
+    },
+    {
+      "id": "P021",
+      "name": "Gilded boss at 135 degrees and height 114 mm",
+      "status": "PASS"
+    },
+    {
+      "id": "P022",
+      "name": "Gilded boss at 180 degrees and height 33 mm",
+      "status": "PASS"
+    },
+    {
+      "id": "P023",
+      "name": "Gilded boss at 180 degrees and height 70 mm",
+      "status": "PASS"
+    },
+    {
+      "id": "P024",
+      "name": "Gilded boss at 180 degrees and height 107 mm",
+      "status": "PASS"
+    },
+    {
+      "id": "P025",
+      "name": "Gilded boss at 225 degrees and height 40 mm",
+      "status": "PASS"
+    },
+    {
+      "id": "P026",
+      "name": "Gilded boss at 225 degrees and height 77 mm",
+      "status": "PASS"
+    },
+    {
+      "id": "P027",
+      "name": "Gilded boss at 225 degrees and height 114 mm",
+      "status": "PASS"
+    },
+    {
+      "id": "P028",
+      "name": "Gilded boss at 270 degrees and height 33 mm",
+      "status": "PASS"
+    },
+    {
+      "id": "P029",
+      "name": "Gilded boss at 270 degrees and height 70 mm",
+      "status": "PASS"
+    },
+    {
+      "id": "P030",
+      "name": "Gilded boss at 270 degrees and height 107 mm",
+      "status": "PASS"
+    },
+    {
+      "id": "P031",
+      "name": "Gilded boss at 315 degrees and height 40 mm",
+      "status": "PASS"
+    },
+    {
+      "id": "P032",
+      "name": "Gilded boss at 315 degrees and height 77 mm",
+      "status": "PASS"
+    },
+    {
+      "id": "P033",
+      "name": "Gilded boss at 315 degrees and height 114 mm",
+      "status": "PASS"
+    }
+  ],
+  "joints_checked": [
+    {
+      "id": "J001",
+      "pair": "Base / floor",
+      "intent": "Support the ornament",
+      "status": "PASS",
+      "note": "The flat at zero has 17 vertices including the centre. The surrounding bevel rises clear on every side."
+    },
+    {
+      "id": "J002",
+      "pair": "Base / foot band",
+      "intent": "Close the lower bevel",
+      "status": "PASS",
+      "note": "The outer radius expands from 24 to 31 mm in the first 3 mm of height. The underside has no open cap."
+    },
+    {
+      "id": "J003",
+      "pair": "Foot band / head",
+      "intent": "Blend into the tapered head",
+      "status": "PASS",
+      "note": "The radius increases through 36 mm at 9 mm height to 39 mm at 18 mm. The lower band follows this edge."
+    },
+    {
+      "id": "J004",
+      "pair": "Head / shoulder",
+      "intent": "Return to a narrow neck",
+      "status": "PASS",
+      "note": "The radius falls from 33 to 19.7 mm between heights 132 and 148 mm without a break in the section."
+    },
+    {
+      "id": "J005",
+      "pair": "Shoulder / lower collar",
+      "intent": "Form the stop below the grip",
+      "status": "PASS",
+      "note": "The collar rises to an 18.2 mm radius and returns to a dark upper bevel at 158 mm height."
+    },
+    {
+      "id": "J006",
+      "pair": "Lower collar / grip",
+      "intent": "Seat the wooden shaft",
+      "status": "PASS",
+      "note": "The lower end of the grip meets the neck at radius 12.7 mm. The macro view shows a closed transition above the gold."
+    },
+    {
+      "id": "J007",
+      "pair": "Grip / upper collar",
+      "intent": "Connect the handle to the top stop",
+      "status": "PASS",
+      "note": "The grip narrows to radius 10.1 mm at height 210 mm then flares into the upper ring."
+    },
+    {
+      "id": "J008",
+      "pair": "Upper collar / cap",
+      "intent": "Close the upper end",
+      "status": "PASS",
+      "note": "The ring at 219 mm rises into the rounded knob with maximum radius 14 mm and closes at 240 mm."
+    },
+    {
+      "id": "J009",
+      "pair": "Convex hull / ornament and ground",
+      "intent": "Provide a simplified collision envelope",
+      "status": "PASS",
+      "note": "The closed proxy matches the full 82 by 82 by 240 mm extents. Its ground patch covers 92.68 percent of the visible contact area. The single convex hull bridges the narrower neck. At 161 mm above the floor its half-width is 27.24 mm against 12 mm on the grip."
+    },
+    {
+      "id": "J010",
+      "pair": "Gilded boss at 0 degrees and height 33 mm / octagonal head",
+      "intent": "Anchor the relief and keep the gold edge continuous",
+      "status": "PASS",
+      "note": "Eight welded edges, each with a separate gold UV boundary. The 40-triangle relief reduces to 24 triangles at LOD1. Neither level shows colour teeth at the root."
+    },
+    {
+      "id": "J011",
+      "pair": "Gilded boss at 0 degrees and height 70 mm / octagonal head",
+      "intent": "Anchor the relief and keep the gold edge continuous",
+      "status": "PASS",
+      "note": "Eight welded edges, each with a separate gold UV boundary. The 40-triangle relief reduces to 24 triangles at LOD1. Neither level shows colour teeth at the root."
+    },
+    {
+      "id": "J012",
+      "pair": "Gilded boss at 0 degrees and height 107 mm / octagonal head",
+      "intent": "Anchor the relief and keep the gold edge continuous",
+      "status": "PASS",
+      "note": "Eight welded edges, each with a separate gold UV boundary. The 40-triangle relief reduces to 24 triangles at LOD1. Neither level shows colour teeth at the root."
+    },
+    {
+      "id": "J013",
+      "pair": "Gilded boss at 45 degrees and height 40 mm / octagonal head",
+      "intent": "Anchor the relief and keep the gold edge continuous",
+      "status": "PASS",
+      "note": "Eight welded edges, each with a separate gold UV boundary. The 40-triangle relief reduces to 24 triangles at LOD1. Neither level shows colour teeth at the root."
+    },
+    {
+      "id": "J014",
+      "pair": "Gilded boss at 45 degrees and height 77 mm / octagonal head",
+      "intent": "Anchor the relief and keep the gold edge continuous",
+      "status": "PASS",
+      "note": "Eight welded edges, each with a separate gold UV boundary. The 40-triangle relief reduces to 24 triangles at LOD1. Neither level shows colour teeth at the root."
+    },
+    {
+      "id": "J015",
+      "pair": "Gilded boss at 45 degrees and height 114 mm / octagonal head",
+      "intent": "Anchor the relief and keep the gold edge continuous",
+      "status": "PASS",
+      "note": "Eight welded edges, each with a separate gold UV boundary. The 40-triangle relief reduces to 24 triangles at LOD1. Neither level shows colour teeth at the root."
+    },
+    {
+      "id": "J016",
+      "pair": "Gilded boss at 90 degrees and height 33 mm / octagonal head",
+      "intent": "Anchor the relief and keep the gold edge continuous",
+      "status": "PASS",
+      "note": "Eight welded edges, each with a separate gold UV boundary. The 40-triangle relief reduces to 24 triangles at LOD1. Neither level shows colour teeth at the root."
+    },
+    {
+      "id": "J017",
+      "pair": "Gilded boss at 90 degrees and height 70 mm / octagonal head",
+      "intent": "Anchor the relief and keep the gold edge continuous",
+      "status": "PASS",
+      "note": "Eight welded edges, each with a separate gold UV boundary. The 40-triangle relief reduces to 24 triangles at LOD1. Neither level shows colour teeth at the root."
+    },
+    {
+      "id": "J018",
+      "pair": "Gilded boss at 90 degrees and height 107 mm / octagonal head",
+      "intent": "Anchor the relief and keep the gold edge continuous",
+      "status": "PASS",
+      "note": "Eight welded edges, each with a separate gold UV boundary. The 40-triangle relief reduces to 24 triangles at LOD1. Neither level shows colour teeth at the root."
+    },
+    {
+      "id": "J019",
+      "pair": "Gilded boss at 135 degrees and height 40 mm / octagonal head",
+      "intent": "Anchor the relief and keep the gold edge continuous",
+      "status": "PASS",
+      "note": "Eight welded edges, each with a separate gold UV boundary. The 40-triangle relief reduces to 24 triangles at LOD1. Neither level shows colour teeth at the root."
+    },
+    {
+      "id": "J020",
+      "pair": "Gilded boss at 135 degrees and height 77 mm / octagonal head",
+      "intent": "Anchor the relief and keep the gold edge continuous",
+      "status": "PASS",
+      "note": "Eight welded edges, each with a separate gold UV boundary. The 40-triangle relief reduces to 24 triangles at LOD1. Neither level shows colour teeth at the root."
+    },
+    {
+      "id": "J021",
+      "pair": "Gilded boss at 135 degrees and height 114 mm / octagonal head",
+      "intent": "Anchor the relief and keep the gold edge continuous",
+      "status": "PASS",
+      "note": "Eight welded edges, each with a separate gold UV boundary. The 40-triangle relief reduces to 24 triangles at LOD1. Neither level shows colour teeth at the root."
+    },
+    {
+      "id": "J022",
+      "pair": "Gilded boss at 180 degrees and height 33 mm / octagonal head",
+      "intent": "Anchor the relief and keep the gold edge continuous",
+      "status": "PASS",
+      "note": "Eight welded edges, each with a separate gold UV boundary. The 40-triangle relief reduces to 24 triangles at LOD1. Neither level shows colour teeth at the root."
+    },
+    {
+      "id": "J023",
+      "pair": "Gilded boss at 180 degrees and height 70 mm / octagonal head",
+      "intent": "Anchor the relief and keep the gold edge continuous",
+      "status": "PASS",
+      "note": "Eight welded edges, each with a separate gold UV boundary. The 40-triangle relief reduces to 24 triangles at LOD1. Neither level shows colour teeth at the root."
+    },
+    {
+      "id": "J024",
+      "pair": "Gilded boss at 180 degrees and height 107 mm / octagonal head",
+      "intent": "Anchor the relief and keep the gold edge continuous",
+      "status": "PASS",
+      "note": "Eight welded edges, each with a separate gold UV boundary. The 40-triangle relief reduces to 24 triangles at LOD1. Neither level shows colour teeth at the root."
+    },
+    {
+      "id": "J025",
+      "pair": "Gilded boss at 225 degrees and height 40 mm / octagonal head",
+      "intent": "Anchor the relief and keep the gold edge continuous",
+      "status": "PASS",
+      "note": "Eight welded edges, each with a separate gold UV boundary. The 40-triangle relief reduces to 24 triangles at LOD1. Neither level shows colour teeth at the root."
+    },
+    {
+      "id": "J026",
+      "pair": "Gilded boss at 225 degrees and height 77 mm / octagonal head",
+      "intent": "Anchor the relief and keep the gold edge continuous",
+      "status": "PASS",
+      "note": "Eight welded edges, each with a separate gold UV boundary. The 40-triangle relief reduces to 24 triangles at LOD1. Neither level shows colour teeth at the root."
+    },
+    {
+      "id": "J027",
+      "pair": "Gilded boss at 225 degrees and height 114 mm / octagonal head",
+      "intent": "Anchor the relief and keep the gold edge continuous",
+      "status": "PASS",
+      "note": "Eight welded edges, each with a separate gold UV boundary. The 40-triangle relief reduces to 24 triangles at LOD1. Neither level shows colour teeth at the root."
+    },
+    {
+      "id": "J028",
+      "pair": "Gilded boss at 270 degrees and height 33 mm / octagonal head",
+      "intent": "Anchor the relief and keep the gold edge continuous",
+      "status": "PASS",
+      "note": "Eight welded edges, each with a separate gold UV boundary. The 40-triangle relief reduces to 24 triangles at LOD1. Neither level shows colour teeth at the root."
+    },
+    {
+      "id": "J029",
+      "pair": "Gilded boss at 270 degrees and height 70 mm / octagonal head",
+      "intent": "Anchor the relief and keep the gold edge continuous",
+      "status": "PASS",
+      "note": "Eight welded edges, each with a separate gold UV boundary. The 40-triangle relief reduces to 24 triangles at LOD1. Neither level shows colour teeth at the root."
+    },
+    {
+      "id": "J030",
+      "pair": "Gilded boss at 270 degrees and height 107 mm / octagonal head",
+      "intent": "Anchor the relief and keep the gold edge continuous",
+      "status": "PASS",
+      "note": "Eight welded edges, each with a separate gold UV boundary. The 40-triangle relief reduces to 24 triangles at LOD1. Neither level shows colour teeth at the root."
+    },
+    {
+      "id": "J031",
+      "pair": "Gilded boss at 315 degrees and height 40 mm / octagonal head",
+      "intent": "Anchor the relief and keep the gold edge continuous",
+      "status": "PASS",
+      "note": "Eight welded edges, each with a separate gold UV boundary. The 40-triangle relief reduces to 24 triangles at LOD1. Neither level shows colour teeth at the root."
+    },
+    {
+      "id": "J032",
+      "pair": "Gilded boss at 315 degrees and height 77 mm / octagonal head",
+      "intent": "Anchor the relief and keep the gold edge continuous",
+      "status": "PASS",
+      "note": "Eight welded edges, each with a separate gold UV boundary. The 40-triangle relief reduces to 24 triangles at LOD1. Neither level shows colour teeth at the root."
+    },
+    {
+      "id": "J033",
+      "pair": "Gilded boss at 315 degrees and height 114 mm / octagonal head",
+      "intent": "Anchor the relief and keep the gold edge continuous",
+      "status": "PASS",
+      "note": "Eight welded edges, each with a separate gold UV boundary. The 40-triangle relief reduces to 24 triangles at LOD1. Neither level shows colour teeth at the root."
+    }
+  ],
+  "evidence_inspected": [
+    "01_hero_blind.png",
+    "02_multiview_sheet.png",
+    "03_clay_wire_sheet.png",
+    "04_closeup_joints.png",
+    "05_cross_section.png",
+    "06_export_reimport_compare.png",
+    "reimport_metrics.json",
+    "metrics.json",
+    "oni-club-decoration.glb",
+    "oni-club-decoration.fbx",
+    "oni-club-decoration_lod1.fbx",
+    "oni-club-decoration_collider.fbx"
+  ],
+  "artifact_sha256": {
+    "oni-club-decoration.fbx": "03f009aafda67d4125dd7b167deaab7960f63adc947422a94c81b19dce0a47cc",
+    "oni-club-decoration.glb": "1227d355e8f02196511d9e95d7ab34e913e7bdf55d26356d4898d0a03af1f41a",
+    "oni-club-decoration_collider.fbx": "e6a2ae06eec0fe17c9f0902b99bbaaf42f366eb918dce198669a7a75e7f6569e",
+    "oni-club-decoration_lod1.fbx": "ac4e42fc227f1ffc849f0a7f9e7c09b945fa9c934952e2804dd0d9e7910e7c15"
+  }
+}

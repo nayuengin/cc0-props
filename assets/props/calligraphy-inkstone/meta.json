@@ -1,0 +1,58 @@
+{
+  "id": "calligraphy-inkstone",
+  "name_ja": "書き初めの角硯",
+  "name_en": "Suzuri Inkstone for Kakizome",
+  "category": "new-year",
+  "budget_tier": "small",
+  "tags": [
+    "正月",
+    "新年",
+    "書き初め",
+    "書初め",
+    "習字",
+    "書道",
+    "すずり",
+    "硯",
+    "墨",
+    "calligraphy",
+    "inkstone",
+    "suzuri",
+    "new year",
+    "kakizome",
+    "slate"
+  ],
+  "description_ja": "書き初めに使う、長辺14.6cmの角硯です。墨をする左側の丘から、右端の深い海へなだらかな傾斜をつけました。",
+  "description_en": "A slate inkstone for the first calligraphy of the year. The broad grinding bed slopes into a rounded ink reservoir at the right.",
+  "license": "CC0-1.0",
+  "triangles": 1004,
+  "lod1_triangles": 672,
+  "collider_triangles": 60,
+  "dimensions_m": [
+    0.146,
+    0.076,
+    0.023
+  ],
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "has_glass": false,
+  "has_emission": false,
+  "formats": [
+    "fbx",
+    "glb",
+    "collider",
+    "lod1",
+    "unitypackage"
+  ],
+  "pbr_maps": [
+    "albedo",
+    "ao",
+    "metallic",
+    "metallic_smoothness",
+    "normal",
+    "roughness"
+  ],
+  "script_path": "scripts/props/new-year/calligraphy-inkstone.py",
+  "hard_gate_pass": true,
+  "unity_verified": true,
+  "unity_version": "2022.3.22f1"
+}

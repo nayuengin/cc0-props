@@ -1,0 +1,96 @@
+{
+  "prop_id": "otoshidama-envelope",
+  "round": 3,
+  "reviewed_at": "2026-12-26T11:41:24+09:00",
+  "blind_identification": "Flat Japanese gift-money packet or pochi envelope. Red plum blossom, gold stamens and parallel red and gold bands on ivory paper.",
+  "evidence_inspected": [
+    "01_hero_blind.png",
+    "02_multiview_sheet.png",
+    "03_clay_wire_sheet.png",
+    "04_closeup_joints.png",
+    "05_cross_section.png",
+    "06_export_reimport_compare.png"
+  ],
+  "parts_checked": [
+    {
+      "id": "0a",
+      "name": "Continuous packet body, two rounded sides and blossom print",
+      "status": "PASS"
+    },
+    {
+      "id": "0b",
+      "name": "Negative-Y end fold and returns",
+      "status": "PASS"
+    },
+    {
+      "id": "0c",
+      "name": "Positive-Y end fold and longitudinal lap",
+      "status": "PASS"
+    }
+  ],
+  "joints_checked": [
+    {
+      "id": "J01",
+      "pair": "0b / 0a",
+      "intent": "Folded short end",
+      "status": "PASS",
+      "note": "At X0.72 the underside goes from Z0 at Y -52.50 to Z0.34 at -43.51. Front remains continuous at Z3."
+    },
+    {
+      "id": "J02",
+      "pair": "0c / 0a",
+      "intent": "Opposite flap",
+      "status": "PASS",
+      "note": "At X0.72 Z0 at Y44.51 rises to 0.258 full or 0.242 reduced at 42.99. No separation or through slot."
+    },
+    {
+      "id": "J03",
+      "pair": "0c / 0a back",
+      "intent": "Center lap relief",
+      "status": "PASS",
+      "note": "At Y1.15 the groove near X -0.12 has Z0.496 full and 0.526 reduced versus 0.340 outside. Both ends meet the transverse folds."
+    },
+    {
+      "id": "J04",
+      "pair": "0b / floor",
+      "intent": "First bearing area",
+      "status": "PASS",
+      "note": "Z0 patch between Y -61.55 and -44.26 covers 914.862 full and 914.677 reduced."
+    },
+    {
+      "id": "J05",
+      "pair": "0c / floor",
+      "intent": "Second bearing area",
+      "status": "PASS",
+      "note": "Z0 patch between Y43.26 and 61.55 covers 966.826 full and 966.628 reduced."
+    }
+  ],
+  "findings": [],
+  "summary": "The plum and twin bands identify a small presentation packet. Both folded ends, their corner returns and the central back seam remain visible in low-angle underside views. The print registers around both sides even after reduction and remains distinct in small repeated and grayscale views.",
+  "structural_review": {
+    "fastening": "The front, side returns, recessed seam and folded ends form a single closed shell representing the sealed state. Color and foil stay on the paper surface.",
+    "load_path": "The broad top and sides connect to two wider end folds. Both folds bear on Z0 while the back field clears the floor by 0.34.",
+    "stability": "The support hull spans 7767.250 mm2. Its minimum margin about the uniform-volume centroid exceeds 31.549 at either level. Actual contact 1881.688 full and 1881.305 reduced, on two end patches.",
+    "material_grain_direction": "The ivory field has low-contrast paper fiber. Both colored rules run transversely and turn along the curved side edges. Gold and red remain separate at the flower center."
+  },
+  "measurements": {
+    "sha256": {
+      "otoshidama-envelope.glb": "2bd147605f66495e3c684440939147d4e08104bb348f7e7fee81a09d97c1c6e9",
+      "otoshidama-envelope.fbx": "3a3fe4c827aa9acbe4b44251e97b34733b0959b71a637ad9ade9c21471de177e",
+      "otoshidama-envelope_lod1.fbx": "fbdedd26a2c114cd958b2cba8d01fed744212b60f52c0d4adc9a5f2686020d9c",
+      "otoshidama-envelope_collider.fbx": "891621262257cb92fbf313a7a623b8ecbe597b02af3660d4db9edf60a833c432"
+    },
+    "method": "Six raw views and supplemental magnified projections, sections and bilinear map samples from the exports. Dimensions in mm, Y-up source metres converted by (X,-Z,Y) x 1000. Component indices are zero-based in FBX connectivity order. Triangle indices use polygon order and fan diagonals unless specified. Static mesh and texture assessment only.",
+    "geometry": "65 x 125 x 3. One closed positive volume each, 1616 and 688 triangles. All polygon edges paired, no duplicate directions, coplanar overlaps, repeated triangles, strict self crossings or negative corner normal dots. Minimum dots 0.729 and 0.583. GLB positions equal full FBX, maximum absolute UV and normal component deltas 2.98e-8 and 5.51e-5. Tangents within 0.000063 of unit length.",
+    "uv": "Both UV layers equal per mesh, inside 0-1. All six checks have no degenerate or overlapping triangles. Coverage 79.262% throughout. Peak principal ratios 4.671 at the full back fold transition and 2.208 on a reduced corner. Under 0.24% of surface exceeds 2. No visible distortion across the blossom.",
+    "maps": "1024 square. Embedded base, normal, packed ORM, separate metal and smoothness pixels agree. 153 sites per triangle give normal blue 254-255 and AO minima 145 and 150. At Y -12 and -7, Z2.23 both sides give red (191,33,35) metal 0 and gold (241,195,94) metal 173 at either level. No stray gold on back seam or unrelated corner.",
+    "collider": "Closed convex 13-point, 22-triangle proxy, six points at Z0 and seven at Z3. Contact hull 7742.370 mm2 with margin 31.550. It bridges the recessed center and omits up to 1.347 at the rounded sides and corners. Both end supports stay on the same plane."
+  },
+  "verdict": "PASS",
+  "severity_counts": {
+    "S0": 0,
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+  }
+}

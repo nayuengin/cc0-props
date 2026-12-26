@@ -983,13 +983,31 @@ def generate_collider(
                 colliders.append(cobj)
             return colliders
 
+    # Sample original support points before hulling. Decimation can tilt a flat foot.
+    if mode == "grounded_convex":
+        points = [obj.matrix_world @ v.co for obj in src_objs if obj.type == "MESH"
+                  for v in obj.data.vertices]
+        bottom, top = get_world_bbox(src_objs)
+        sx, sy, sz = top - bottom
+        foot = [p for p in points if p.z < bottom.z + 1e-6]
+        crown = [p for p in points if p.z > top.z - 1e-6]
+        samples = set()
+        for i in range(8):
+            angle = i * math.tau / 8
+            dx, dy = math.cos(angle) / sx, math.sin(angle) / sy
+            for cloud, slope in ((foot, 0), (crown, 0), (points, -1.7),
+                                 (points, -.42), (points, .42), (points, 1.7)):
+                direction = Vector((dx, dy, slope / sz))
+                samples.add(tuple(max(cloud, key=direction.dot)))
+        points = sorted(samples)
+    else:
+        points = (obj.matrix_world @ v.co for obj in src_objs if obj.type == "MESH"
+                  for v in obj.data.vertices)
+
     # Default: clean simplified convex hull
     bm = bmesh.new()
-    for obj in src_objs:
-        if obj.type != "MESH":
-            continue
-        for v in obj.data.vertices:
-            bm.verts.new(obj.matrix_world @ v.co)
+    for point in points:
+        bm.verts.new(point)
     if len(bm.verts) >= 4:
         bmesh.ops.convex_hull(bm, input=bm.verts)
         # Keep only outer hull geometry

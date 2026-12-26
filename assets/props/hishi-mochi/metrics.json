@@ -1,0 +1,181 @@
+{
+  "prop_id": "hishi-mochi",
+  "budget_tier": "small",
+  "budget_range_tris": [
+    150,
+    2000
+  ],
+  "triangles": 956,
+  "polygons": 500,
+  "vertices": 480,
+  "invalid_vertices": 0,
+  "degenerate_faces": 0,
+  "zero_length_edges": 0,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "loose_vertices": 0,
+  "missing_material_faces": 0,
+  "uv_layers_min": 2,
+  "bbox_min_m": [
+    -0.066,
+    -0.043,
+    0.0
+  ],
+  "bbox_max_m": [
+    0.066,
+    0.043,
+    0.044
+  ],
+  "dimensions_m": [
+    0.132,
+    0.086,
+    0.044
+  ],
+  "center_of_mass_m": [
+    0.0,
+    -0.0,
+    0.022
+  ],
+  "stability_margin_m": 0.03677,
+  "wall_mounted": false,
+  "grounded_ok": true,
+  "centered_ok": true,
+  "stable_ok": true,
+  "within_budget": true,
+  "hard_gate_pass": true,
+  "hard_gate_errors": [],
+  "parts": [
+    {
+      "name": "Hishi Mochi",
+      "triangles": 956,
+      "vertices": 480,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_hishi-mochi"
+      ],
+      "bbox_min_m": [
+        -0.066,
+        -0.043,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.066,
+        0.043,
+        0.044
+      ]
+    }
+  ],
+  "built_at_utc": "2026-12-26T02:29:16.051440+00:00",
+  "blender_version": "4.5.13 LTS",
+  "texture_resolution": 1024,
+  "has_lod1": false,
+  "lod1_triangles": 0,
+  "collider_triangles": 84,
+  "collider_mode": "grounded_convex",
+  "has_glass": false,
+  "has_emission": false,
+  "files": {
+    "fbx": {
+      "name": "hishi-mochi.fbx",
+      "bytes": 83420,
+      "sha256": "6a8874a7bda4d283c696e5d1aeecffb62ebaa3a6c5b6bf72161b75d90ddaffc8"
+    },
+    "glb": {
+      "name": "hishi-mochi.glb",
+      "bytes": 701468,
+      "sha256": "ed2984b514db209448f35c32664e8f696663a2e08b608b8f12938d18174cf4b5"
+    },
+    "collider": {
+      "name": "hishi-mochi_collider.fbx",
+      "bytes": 13372,
+      "sha256": "be8605432025a1bbfc0eafb4debe27721b78cd340454f813605d6282f853b038"
+    }
+  },
+  "textures": {
+    "albedo": {
+      "name": "albedo.png",
+      "bytes": 304644
+    },
+    "roughness": {
+      "name": "roughness.png",
+      "bytes": 10567
+    },
+    "metallic": {
+      "name": "metallic.png",
+      "bytes": 1097
+    },
+    "normal": {
+      "name": "normal.png",
+      "bytes": 296347
+    },
+    "ao": {
+      "name": "ao.png",
+      "bytes": 22008
+    },
+    "metallic_smoothness": {
+      "name": "metallic_smoothness.png",
+      "bytes": 15729
+    }
+  },
+  "reimport": {
+    "fbx": {
+      "ok": true,
+      "file": "hishi-mochi.fbx",
+      "file_bytes": 83420,
+      "mesh_objects": 1,
+      "vertices": 480,
+      "triangles": 956,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_hishi-mochi"
+      ],
+      "bbox_min_m": [
+        -0.066,
+        -0.043,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.066,
+        0.043,
+        0.044
+      ],
+      "dimensions_m": [
+        0.132,
+        0.086,
+        0.044
+      ]
+    },
+    "glb": {
+      "ok": true,
+      "file": "hishi-mochi.glb",
+      "file_bytes": 701468,
+      "mesh_objects": 1,
+      "vertices": 598,
+      "triangles": 956,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_hishi-mochi"
+      ],
+      "bbox_min_m": [
+        -0.066,
+        -0.043,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.066,
+        0.043,
+        0.044
+      ],
+      "dimensions_m": [
+        0.132,
+        0.086,
+        0.044
+      ]
+    }
+  }
+}

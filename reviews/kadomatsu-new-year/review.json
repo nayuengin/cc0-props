@@ -1,0 +1,306 @@
+{
+  "prop_id": "kadomatsu-new-year",
+  "round": 6,
+  "reviewed_at": "2026-12-26T02:31:42.871377+00:00",
+  "verdict": "PASS",
+  "severity_counts": {
+    "S0": 0,
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+  },
+  "findings": [],
+  "blind_identification": "A kadomatsu with three diagonal-cut bamboo stalks, pine sprays and a straw planter bound with a red and white cord.",
+  "summary": "The diagonal hollow cuts, pale rims, dark nodes, five sprays and twisted two-color binding remain distinct in the close views and reimports. The main files have 4998 triangles and the LOD has 4302. The 131 closed shells at either level have positive volume and no self-crossings. Both UV sets are free of zero-area faces and positive-area overlaps in GLB and on either diagonal in both FBXs. The textures match their packed channels. The tallest tip changes by less than 0.44 mm at the lower level.",
+  "structural_review": {
+    "fastening": "The soil is contained by a closed straw drum and supports three separately inserted culms and five stems. All 120 needles touch their own stems. The red and white tie is a single closed form cinched around the waist, with both hanging ends above the floor.",
+    "load_path": "The culms and stems enter the fill below its free surface. The fill bears against the drum walls and bottom, which transfers the weight to a flat continuous base.",
+    "stability": "The main export has 96 points on the ground and a projected uniform-volume centroid 118.7 mm inside its support hull. The LOD retains 24 points and a 119 mm margin. The proxy shares the floor plane.",
+    "material_grain_direction": "Green longitudinal streaks follow the bamboo and the cut edges turn into pale inner walls. Vertical straw fibers change to short end texture at the rim and base. The two cord colors have diagonal fiber marks. Stems and needles differ from the cut bamboo and soil."
+  },
+  "parts_checked": [
+    {
+      "id": "P001",
+      "name": "kadomatsu_straw_drum",
+      "status": "PASS"
+    },
+    {
+      "id": "P002",
+      "name": "kadomatsu_soil",
+      "status": "PASS"
+    },
+    {
+      "id": "P003",
+      "name": "kadomatsu_culm_tall",
+      "status": "PASS"
+    },
+    {
+      "id": "P004",
+      "name": "kadomatsu_culm_middle",
+      "status": "PASS"
+    },
+    {
+      "id": "P005",
+      "name": "kadomatsu_culm_short",
+      "status": "PASS"
+    },
+    {
+      "id": "P006",
+      "name": "kadomatsu_cinched_rope",
+      "status": "PASS"
+    },
+    {
+      "id": "P007",
+      "name": "kadomatsu_pine_stem_0",
+      "status": "PASS"
+    },
+    {
+      "id": "P008",
+      "name": "kadomatsu_pine_needles_0",
+      "status": "PASS"
+    },
+    {
+      "id": "P009",
+      "name": "kadomatsu_pine_stem_1",
+      "status": "PASS"
+    },
+    {
+      "id": "P010",
+      "name": "kadomatsu_pine_needles_1",
+      "status": "PASS"
+    },
+    {
+      "id": "P011",
+      "name": "kadomatsu_pine_stem_2",
+      "status": "PASS"
+    },
+    {
+      "id": "P012",
+      "name": "kadomatsu_pine_needles_2",
+      "status": "PASS"
+    },
+    {
+      "id": "P013",
+      "name": "kadomatsu_pine_stem_3",
+      "status": "PASS"
+    },
+    {
+      "id": "P014",
+      "name": "kadomatsu_pine_needles_3",
+      "status": "PASS"
+    },
+    {
+      "id": "P015",
+      "name": "kadomatsu_pine_stem_4",
+      "status": "PASS"
+    },
+    {
+      "id": "P016",
+      "name": "kadomatsu_pine_needles_4",
+      "status": "PASS"
+    },
+    {
+      "id": "P017",
+      "name": "Red loop and tail",
+      "status": "PASS"
+    },
+    {
+      "id": "P018",
+      "name": "White loop and tail",
+      "status": "PASS"
+    },
+    {
+      "id": "P019",
+      "name": "Convex collision hull",
+      "status": "PASS"
+    }
+  ],
+  "joints_checked": [
+    {
+      "id": "J001",
+      "pair": "Straw drum / ground",
+      "intent": "bear",
+      "status": "PASS",
+      "note": "The broad scalloped bottom rests at zero. The lowest point on the cord is 17 mm above the floor."
+    },
+    {
+      "id": "J002",
+      "pair": "Drum / soil",
+      "intent": "contain",
+      "status": "PASS",
+      "note": "The floor is 10 mm thick. Soil starts 0.5 mm inside the floor and overlaps the inner wall by about 1.5 mm, with the sloped surface below the straw lip."
+    },
+    {
+      "id": "J003",
+      "pair": "Tall bamboo / soil",
+      "intent": "embed",
+      "status": "PASS",
+      "note": "The foot ends at 22 mm height, over 140 mm below the soil surface. It contacts only fill and clears the other culms."
+    },
+    {
+      "id": "J004",
+      "pair": "Tall bamboo / nodes / open cut",
+      "intent": "form",
+      "status": "PASS",
+      "note": "The 31 mm outer radius continues into a sloping rim from 520 to 613 mm with a 6.4 mm radial wall. The cavity closes at the node near 480 mm."
+    },
+    {
+      "id": "J005",
+      "pair": "Middle bamboo / soil",
+      "intent": "embed",
+      "status": "PASS",
+      "note": "The foot ends at 22 mm height, over 140 mm below the soil surface. It contacts only fill and clears the other culms."
+    },
+    {
+      "id": "J006",
+      "pair": "Middle bamboo / nodes / open cut",
+      "intent": "form",
+      "status": "PASS",
+      "note": "The 30 mm outer radius continues into a sloping rim from 405 to 495 mm with a 6.4 mm radial wall. The cavity closes at the node near 370 mm."
+    },
+    {
+      "id": "J007",
+      "pair": "Short bamboo / soil",
+      "intent": "embed",
+      "status": "PASS",
+      "note": "The foot ends at 22 mm height, over 140 mm below the soil surface. It contacts only fill and clears the other culms."
+    },
+    {
+      "id": "J008",
+      "pair": "Short bamboo / nodes / open cut",
+      "intent": "form",
+      "status": "PASS",
+      "note": "The 29 mm outer radius continues into a sloping rim from 290 to 377 mm with a 6.4 mm radial wall. The cavity closes at the node near 256 mm."
+    },
+    {
+      "id": "J009",
+      "pair": "Pine stem 0 / fill",
+      "intent": "embed",
+      "status": "PASS",
+      "note": "The stem runs from 137.51 to 224.57 mm and passes through the fill without emerging through the drum."
+    },
+    {
+      "id": "J010",
+      "pair": "Pine needles 0 / stem 0",
+      "intent": "branch",
+      "status": "PASS",
+      "note": "All 24 needle solids in this spray meet their stem at both detail levels. Neighboring bases interleave in the tuft, with separate tapered tips and no detached foliage."
+    },
+    {
+      "id": "J011",
+      "pair": "Pine stem 1 / fill",
+      "intent": "embed",
+      "status": "PASS",
+      "note": "The stem runs from 137.51 to 255.32 mm and passes through the fill without emerging through the drum."
+    },
+    {
+      "id": "J012",
+      "pair": "Pine needles 1 / stem 1",
+      "intent": "branch",
+      "status": "PASS",
+      "note": "All 24 needle solids in this spray meet their stem at both detail levels. Neighboring bases interleave in the tuft, with separate tapered tips and no detached foliage."
+    },
+    {
+      "id": "J013",
+      "pair": "Pine stem 2 / fill",
+      "intent": "embed",
+      "status": "PASS",
+      "note": "The stem runs from 137.51 to 277.63 mm and passes through the fill without emerging through the drum."
+    },
+    {
+      "id": "J014",
+      "pair": "Pine needles 2 / stem 2",
+      "intent": "branch",
+      "status": "PASS",
+      "note": "All 24 needle solids in this spray meet their stem at both detail levels. Neighboring bases interleave in the tuft, with separate tapered tips and no detached foliage."
+    },
+    {
+      "id": "J015",
+      "pair": "Pine stem 3 / fill",
+      "intent": "embed",
+      "status": "PASS",
+      "note": "The stem runs from 137.51 to 271.44 mm and passes through the fill without emerging through the drum."
+    },
+    {
+      "id": "J016",
+      "pair": "Pine needles 3 / stem 3",
+      "intent": "branch",
+      "status": "PASS",
+      "note": "All 24 needle solids in this spray meet their stem at both detail levels. Neighboring bases interleave in the tuft, with separate tapered tips and no detached foliage."
+    },
+    {
+      "id": "J017",
+      "pair": "Pine stem 4 / fill",
+      "intent": "embed",
+      "status": "PASS",
+      "note": "The stem runs from 137.51 to 255.66 mm and passes through the fill without emerging through the drum."
+    },
+    {
+      "id": "J018",
+      "pair": "Pine needles 4 / stem 4",
+      "intent": "branch",
+      "status": "PASS",
+      "note": "All 24 needle solids in this spray meet their stem at both detail levels. Neighboring bases interleave in the tuft, with separate tapered tips and no detached foliage."
+    },
+    {
+      "id": "J019",
+      "pair": "Twisted cord / straw waist",
+      "intent": "bind",
+      "status": "PASS",
+      "note": "Contact samples extend around all 24 angular sectors of the waist. The tie presses into the ribbing without disappearing through the wall."
+    },
+    {
+      "id": "J020",
+      "pair": "Red return / twisted band",
+      "intent": "splice",
+      "status": "PASS",
+      "note": "The curved return meets the band and descends on the front. The close views from either side of the knot agree with a continuous shell and no self-crossings."
+    },
+    {
+      "id": "J021",
+      "pair": "White return / twisted band",
+      "intent": "splice",
+      "status": "PASS",
+      "note": "The curved return meets the band and descends on the front. The close views from either side of the knot agree with a continuous shell and no self-crossings."
+    },
+    {
+      "id": "J022",
+      "pair": "Collision hull / drum / foliage",
+      "intent": "approximate",
+      "status": "PASS",
+      "note": "The closed 44-triangle hull follows the base, outer sprays and tallest tip, spanning spaces between individual stems. Its floor footprint overlaps the support hull by 89.6 percent intersection over union."
+    }
+  ],
+  "evidence_inspected": [
+    "01_hero_blind.png",
+    "02_multiview_sheet.png",
+    "03_clay_wire_sheet.png",
+    "04_closeup_joints.png",
+    "05_cross_section.png",
+    "06_export_reimport_compare.png",
+    "reimport_metrics.json",
+    "metrics.json",
+    "kadomatsu-new-year.glb",
+    "kadomatsu-new-year.fbx",
+    "kadomatsu-new-year_lod1.fbx",
+    "kadomatsu-new-year_collider.fbx",
+    "textures/albedo.png",
+    "textures/normal.png",
+    "textures/ao.png",
+    "textures/roughness.png",
+    "textures/metallic.png",
+    "textures/metallic_smoothness.png",
+    "previews/hero.webp",
+    "previews/closeup.webp",
+    "previews/front.webp",
+    "previews/back.webp",
+    "previews/side.webp",
+    "previews/top.webp"
+  ],
+  "artifact_sha256": {
+    "kadomatsu-new-year.fbx": "ec8dcf47f829dd80deaf9f002206d11788af8c888dcd19d19ea54ac46a9aa5ec",
+    "kadomatsu-new-year.glb": "17e4e3cf66530919586a78378c191cfbe83b3d671edd4c3e85f2403733885cab",
+    "kadomatsu-new-year_collider.fbx": "02e3283ffd39ba1b3168b33f4838cd81b9c8fc21ad8281eb25d0d123ff6b40f8",
+    "kadomatsu-new-year_lod1.fbx": "b61f3f0767c1c94538c8dc1314ef4fccb8cda5944851efe414f78075f071b4e8"
+  }
+}

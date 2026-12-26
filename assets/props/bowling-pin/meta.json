@@ -1,0 +1,56 @@
+{
+  "id": "bowling-pin",
+  "name_ja": "赤い二本線のボウリングピン",
+  "name_en": "Twin Stripe Bowling Pin",
+  "category": "leisure",
+  "budget_tier": "small",
+  "tags": [
+    "ボウリング",
+    "ボーリング",
+    "ピン",
+    "スポーツ",
+    "レジャー",
+    "ゲーム",
+    "遊び",
+    "bowling",
+    "pin",
+    "tenpin",
+    "sports",
+    "leisure",
+    "arcade"
+  ],
+  "description_ja": "白いボディに赤い帯を2本あしらった、高さ38.1cmのボウリングピンです。底面の中央を浅くくぼませ、黒い縁で床に接する形にしました。",
+  "description_en": "A 38.1 cm tenpin with a glossy ivory finish and two red neck stripes. A dark, flat rim surrounds a shallow recess in the sole.",
+  "license": "CC0-1.0",
+  "triangles": 1984,
+  "lod1_triangles": 1328,
+  "collider_triangles": 78,
+  "dimensions_m": [
+    0.122,
+    0.122,
+    0.381
+  ],
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "has_glass": false,
+  "has_emission": false,
+  "formats": [
+    "fbx",
+    "glb",
+    "collider",
+    "lod1",
+    "unitypackage"
+  ],
+  "pbr_maps": [
+    "albedo",
+    "ao",
+    "metallic",
+    "metallic_smoothness",
+    "normal",
+    "roughness"
+  ],
+  "script_path": "scripts/props/leisure/bowling-pin.py",
+  "hard_gate_pass": true,
+  "unity_verified": true,
+  "unity_version": "2022.3.22f1"
+}

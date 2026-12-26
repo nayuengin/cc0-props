@@ -1,16 +1,16 @@
 {
-  "generated_at_utc": "2026-12-25T01:00:10.038290+00:00",
+  "generated_at_utc": "2026-12-26T02:50:38.170270+00:00",
   "license": "CC0-1.0",
-  "total_props": 66,
+  "total_props": 88,
   "categories": [
     {
       "id": "furniture",
       "name_ja": "家具",
       "name_en": "Furniture",
       "order": 1,
-      "count": 8,
-      "pack_zip_file": "https://github.com/nayuengin/cc0-props/releases/download/v1.1.0/cc0-props-furniture.zip",
-      "pack_zip_bytes": 231122672
+      "count": 9,
+      "pack_zip_file": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/cc0-props-furniture.zip",
+      "pack_zip_bytes": 242993876
     },
     {
       "id": "lighting",
@@ -18,7 +18,7 @@
       "name_en": "Lighting",
       "order": 2,
       "count": 8,
-      "pack_zip_file": "https://github.com/nayuengin/cc0-props/releases/download/v1.1.0/cc0-props-lighting.zip",
+      "pack_zip_file": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/cc0-props-lighting.zip",
       "pack_zip_bytes": 154432811
     },
     {
@@ -27,7 +27,7 @@
       "name_en": "Kitchen & Tableware",
       "order": 3,
       "count": 8,
-      "pack_zip_file": "https://github.com/nayuengin/cc0-props/releases/download/v1.1.0/cc0-props-kitchen.zip",
+      "pack_zip_file": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/cc0-props-kitchen.zip",
       "pack_zip_bytes": 116966278
     },
     {
@@ -36,7 +36,7 @@
       "name_en": "Food & Drink",
       "order": 4,
       "count": 2,
-      "pack_zip_file": "https://github.com/nayuengin/cc0-props/releases/download/v1.1.0/cc0-props-food.zip",
+      "pack_zip_file": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/cc0-props-food.zip",
       "pack_zip_bytes": 27172096
     },
     {
@@ -45,7 +45,7 @@
       "name_en": "Books & Stationery",
       "order": 5,
       "count": 5,
-      "pack_zip_file": "https://github.com/nayuengin/cc0-props/releases/download/v1.1.0/cc0-props-books-stationery.zip",
+      "pack_zip_file": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/cc0-props-books-stationery.zip",
       "pack_zip_bytes": 123550799
     },
     {
@@ -54,7 +54,7 @@
       "name_en": "Plants & Greenery",
       "order": 6,
       "count": 3,
-      "pack_zip_file": "https://github.com/nayuengin/cc0-props/releases/download/v1.1.0/cc0-props-plants.zip",
+      "pack_zip_file": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/cc0-props-plants.zip",
       "pack_zip_bytes": 60201440
     },
     {
@@ -63,7 +63,7 @@
       "name_en": "Tools & Workshop",
       "order": 7,
       "count": 6,
-      "pack_zip_file": "https://github.com/nayuengin/cc0-props/releases/download/v1.1.0/cc0-props-tools.zip",
+      "pack_zip_file": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/cc0-props-tools.zip",
       "pack_zip_bytes": 73431752
     },
     {
@@ -72,7 +72,7 @@
       "name_en": "Electronics & Appliances",
       "order": 8,
       "count": 7,
-      "pack_zip_file": "https://github.com/nayuengin/cc0-props/releases/download/v1.1.0/cc0-props-electronics.zip",
+      "pack_zip_file": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/cc0-props-electronics.zip",
       "pack_zip_bytes": 95282609
     },
     {
@@ -81,7 +81,7 @@
       "name_en": "Vehicle & Street Props",
       "order": 9,
       "count": 5,
-      "pack_zip_file": "https://github.com/nayuengin/cc0-props/releases/download/v1.1.0/cc0-props-vehicle-props.zip",
+      "pack_zip_file": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/cc0-props-vehicle-props.zip",
       "pack_zip_bytes": 46687080
     },
     {
@@ -90,7 +90,7 @@
       "name_en": "Fantasy & RPG",
       "order": 10,
       "count": 4,
-      "pack_zip_file": "https://github.com/nayuengin/cc0-props/releases/download/v1.1.0/cc0-props-fantasy.zip",
+      "pack_zip_file": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/cc0-props-fantasy.zip",
       "pack_zip_bytes": 87412275
     },
     {
@@ -99,7 +99,7 @@
       "name_en": "Japanese & Traditional",
       "order": 11,
       "count": 6,
-      "pack_zip_file": "https://github.com/nayuengin/cc0-props/releases/download/v1.1.0/cc0-props-japanese.zip",
+      "pack_zip_file": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/cc0-props-japanese.zip",
       "pack_zip_bytes": 151114016
     },
     {
@@ -107,9 +107,81 @@
       "name_ja": "季節物",
       "name_en": "Seasonal & Holiday",
       "order": 12,
+      "count": 6,
+      "pack_zip_file": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/cc0-props-seasonal.zip",
+      "pack_zip_bytes": 74351557
+    },
+    {
+      "id": "office",
+      "name_ja": "オフィス",
+      "name_en": "Office",
+      "order": 13,
       "count": 4,
-      "pack_zip_file": "https://github.com/nayuengin/cc0-props/releases/download/v1.1.0/cc0-props-seasonal.zip",
-      "pack_zip_bytes": 59137327
+      "pack_zip_file": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/cc0-props-office.zip",
+      "pack_zip_bytes": 41282459
+    },
+    {
+      "id": "new-year",
+      "name_ja": "正月",
+      "name_en": "Japanese New Year",
+      "order": 14,
+      "count": 6,
+      "pack_zip_file": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/cc0-props-new-year.zip",
+      "pack_zip_bytes": 33109406
+    },
+    {
+      "id": "setsubun",
+      "name_ja": "節分",
+      "name_en": "Setsubun",
+      "order": 15,
+      "count": 1,
+      "pack_zip_file": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/cc0-props-setsubun.zip",
+      "pack_zip_bytes": 6283484
+    },
+    {
+      "id": "hinamatsuri",
+      "name_ja": "ひな祭り",
+      "name_en": "Hinamatsuri",
+      "order": 16,
+      "count": 3,
+      "pack_zip_file": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/cc0-props-hinamatsuri.zip",
+      "pack_zip_bytes": 17888430
+    },
+    {
+      "id": "wellness",
+      "name_ja": "浴室・洗面",
+      "name_en": "Bath & Vanity",
+      "order": 17,
+      "count": 1,
+      "pack_zip_file": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/cc0-props-wellness.zip",
+      "pack_zip_bytes": 1941862
+    },
+    {
+      "id": "outdoors",
+      "name_ja": "アウトドア",
+      "name_en": "Outdoors",
+      "order": 18,
+      "count": 1,
+      "pack_zip_file": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/cc0-props-outdoors.zip",
+      "pack_zip_bytes": 2039437
+    },
+    {
+      "id": "leisure",
+      "name_ja": "スポーツ・楽器",
+      "name_en": "Sports & Music",
+      "order": 19,
+      "count": 2,
+      "pack_zip_file": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/cc0-props-leisure.zip",
+      "pack_zip_bytes": 8200309
+    },
+    {
+      "id": "laboratory",
+      "name_ja": "実験器具",
+      "name_en": "Laboratory",
+      "order": 20,
+      "count": 1,
+      "pack_zip_file": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/cc0-props-laboratory.zip",
+      "pack_zip_bytes": 3036914
     }
   ],
   "props": [
@@ -157,7 +229,6 @@
       "has_lod1": true,
       "has_glass": false,
       "has_emission": false,
-      "unity_verified": true,
       "formats": [
         "collider",
         "fbx",
@@ -195,20 +266,6 @@
         "top",
         "closeup"
       ],
-      "review": {
-        "verdict": "PASS",
-        "rounds": 2,
-        "reviewer_model": "claude-opus-5-6 (effort:max, independent)",
-        "reviewed_at": "2026-12-25T00:00:00Z",
-        "severity_counts": {
-          "S0": 0,
-          "S1": 0,
-          "S2": 0,
-          "S3": 3
-        },
-        "blind_identification": "Chrome adjustable (crescent) wrench lying flat with its jaws partly open, with a dark recessed handle panel marked 250, a hanging hole and an adjusting worm in the head window. Object and use were clear at once.",
-        "summary": "PASS: the jaw bevel is now even, the worm reads as a knurled helix that meets the rack, and the left view is free of speckle, so all three S2 findings from round 1 are resolved. What remains is optional: coarse curves on the rack and handle ends, stray dashes on the worm, and section views that are framed too widely."
-      },
       "provenance": {
         "origin": "Original procedural geometry & Cycles-baked procedural PBR textures",
         "license": "CC0-1.0",
@@ -216,7 +273,7 @@
         "script": "scripts/props/tools/adjustable-wrench.py"
       },
       "bundle_zip_bytes": 9997316,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.1.0/adjustable-wrench.zip"
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/adjustable-wrench.zip"
     },
     {
       "id": "alloy-wheel-tire",
@@ -261,7 +318,6 @@
       "has_lod1": true,
       "has_glass": false,
       "has_emission": false,
-      "unity_verified": true,
       "formats": [
         "collider",
         "fbx",
@@ -299,20 +355,6 @@
         "top",
         "closeup"
       ],
-      "review": {
-        "verdict": "PASS",
-        "rounds": 2,
-        "reviewer_model": "claude-opus-5-6 (effort:max, independent)",
-        "reviewed_at": "2026-12-25T00:00:00Z",
-        "severity_counts": {
-          "S0": 0,
-          "S1": 0,
-          "S2": 0,
-          "S3": 5
-        },
-        "blind_identification": "A passenger-car wheel: a black low-profile tire on a silver alloy rim with five pairs of spokes, five lug nuts in deep pockets, a round centre cap and a small brass valve stem. Recognised at once as a car part for a garage, workshop or tire shop.",
-        "summary": "PASS: all four round 1 S2 findings are fixed - the wheel reads as round at normal distance, the spokes flare into rim and hub, the hub has real stud holes, and the tread grooves are cut into the casing itself. Normals, grounding and exports are sound, and the five remaining S3 notes are optional, the most useful being a cleaner LOD1 tread and longer spoke flares."
-      },
       "provenance": {
         "origin": "Original procedural geometry & Cycles-baked procedural PBR textures",
         "license": "CC0-1.0",
@@ -320,7 +362,7 @@
         "script": "scripts/props/vehicle-props/alloy-wheel-tire.py"
       },
       "bundle_zip_bytes": 6744901,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.1.0/alloy-wheel-tire.zip"
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/alloy-wheel-tire.zip"
     },
     {
       "id": "andon-floor-lantern",
@@ -368,7 +410,6 @@
       "has_lod1": true,
       "has_glass": false,
       "has_emission": true,
-      "unity_verified": true,
       "formats": [
         "collider",
         "fbx",
@@ -406,20 +447,6 @@
         "top",
         "closeup"
       ],
-      "review": {
-        "verdict": "PASS",
-        "rounds": 1,
-        "reviewer_model": "claude-opus-5-6 (effort:max, independent)",
-        "reviewed_at": "2026-12-25T00:00:00Z",
-        "severity_counts": {
-          "S0": 0,
-          "S1": 0,
-          "S2": 0,
-          "S3": 6
-        },
-        "blind_identification": "A Japanese andon floor lantern: a square pale-wood frame with paper panels behind a thin lattice, a band of crossed bars at the top, an open top with warm light inside, a bent-wood carrying handle with a wrapped grip, and a low footed plinth. Its use is clear at first sight: a portable, internally lit lamp that stands on the floor of a Japanese-style room. The assignment text already contained the prop id, so this was not a fully blind test; the identification rests only on what the image shows.",
-        "summary": "The evidence shows a recognisable, grounded andon lantern with seated and pegged joints, no inverted faces in the normals view, and matching FBX, LOD1 and GLB re-imports; no S0, S1 or S2 defect was found. Six optional S3 items remain, mainly soft wood and washi detail, an under-defined rattan wrap and an overexposed lamp core."
-      },
       "provenance": {
         "origin": "Original procedural geometry & Cycles-baked procedural PBR textures",
         "license": "CC0-1.0",
@@ -427,7 +454,7 @@
         "script": "scripts/props/japanese/andon-floor-lantern.py"
       },
       "bundle_zip_bytes": 6601563,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.1.0/andon-floor-lantern.zip"
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/andon-floor-lantern.zip"
     },
     {
       "id": "beach-parasol-striped",
@@ -476,7 +503,6 @@
       "has_lod1": true,
       "has_glass": false,
       "has_emission": false,
-      "unity_verified": true,
       "formats": [
         "collider",
         "fbx",
@@ -514,20 +540,6 @@
         "top",
         "closeup"
       ],
-      "review": {
-        "verdict": "PASS",
-        "rounds": 2,
-        "reviewer_model": "claude-opus-5-6 (effort:max, independent)",
-        "reviewed_at": "2026-12-25T00:00:00Z",
-        "severity_counts": {
-          "S0": 0,
-          "S1": 0,
-          "S2": 0,
-          "S3": 4
-        },
-        "blind_identification": "A free-standing striped parasol for a beach, terrace or cafe: terracotta and cream canopy with a scalloped valance, dark wooden finial, slim pale pole with a brass coupler, and a brass collar on a round stone base. Recognised at once. The ribs and runner are hidden from this angle.",
-        "summary": "PASS: both round 1 S2 findings are fixed - stripe edges are clean on the top and the underside of the canopy, and the stretchers sit in real runner slots held by a brass wire ring. The four remaining S3 notes are optional, the most visible being the coarse finial and a coupler pin that looks like a nick."
-      },
       "provenance": {
         "origin": "Original procedural geometry & Cycles-baked procedural PBR textures",
         "license": "CC0-1.0",
@@ -535,7 +547,7 @@
         "script": "scripts/props/seasonal/beach-parasol-striped.py"
       },
       "bundle_zip_bytes": 15777959,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.1.0/beach-parasol-striped.zip"
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/beach-parasol-striped.zip"
     },
     {
       "id": "bicycle-wheel-rack",
@@ -580,7 +592,6 @@
       "has_lod1": true,
       "has_glass": false,
       "has_emission": false,
-      "unity_verified": true,
       "formats": [
         "collider",
         "fbx",
@@ -618,20 +629,6 @@
         "top",
         "closeup"
       ],
-      "review": {
-        "verdict": "PASS",
-        "rounds": 2,
-        "reviewer_model": "claude-opus-5-6 (effort:max, independent)",
-        "reviewed_at": "2026-12-25T00:00:00Z",
-        "severity_counts": {
-          "S0": 0,
-          "S1": 0,
-          "S2": 0,
-          "S3": 3
-        },
-        "blind_identification": "An inverted-U bicycle parking stand in galvanised steel tube, with a low crossbar and two base plates bolted to the ground. Recognised at once as street furniture for locking up bikes, although it could also pass for a short guard rail.",
-        "summary": "PASS: the only round 1 S2 finding is fixed - each arch bend now turns in steps of about 6 degrees and reads as a smooth curve, with only faint corners in the macro. Structure, welds, anchoring, normals, grounding and all three exports hold up, and the three remaining S3 notes are optional."
-      },
       "provenance": {
         "origin": "Original procedural geometry & Cycles-baked procedural PBR textures",
         "license": "CC0-1.0",
@@ -639,7 +636,193 @@
         "script": "scripts/props/vehicle-props/bicycle-wheel-rack.py"
       },
       "bundle_zip_bytes": 1912974,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.1.0/bicycle-wheel-rack.zip"
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/bicycle-wheel-rack.zip"
+    },
+    {
+      "id": "bonbori-lantern",
+      "name_ja": "紅梅のぼんぼり",
+      "name_en": "Plum Blossom Bonbori Lantern",
+      "category": "hinamatsuri",
+      "budget_tier": "small",
+      "tags": [
+        "ひな祭り",
+        "雛祭り",
+        "桃の節句",
+        "雛飾り",
+        "ぼんぼり",
+        "雪洞",
+        "和紙",
+        "梅",
+        "紅梅",
+        "灯り",
+        "hinamatsuri",
+        "doll festival",
+        "bonbori",
+        "paper lantern",
+        "plum blossom",
+        "washi"
+      ],
+      "description_ja": "桃色の張り子に紅梅の枝が伸びる、ひな飾り用のぼんぼりです。高さ24.5cm。黒塗りの台と八本の骨に、金の玉を合わせました。",
+      "description_en": "A 24.5 cm Japanese Doll Festival lantern with plum blossoms on pink paper. Eight black ribs run between the lacquer collars below a gold ball finial.",
+      "license": "CC0-1.0",
+      "triangles": 1976,
+      "lod1_triangles": 1240,
+      "collider_triangles": 96,
+      "dimensions_m": [
+        0.112,
+        0.112,
+        0.245
+      ],
+      "texture_resolution": 1024,
+      "pbr_maps": [
+        "albedo",
+        "ao",
+        "metallic",
+        "metallic_smoothness",
+        "normal",
+        "roughness"
+      ],
+      "has_lod1": true,
+      "has_glass": false,
+      "has_emission": false,
+      "formats": [
+        "collider",
+        "fbx",
+        "glb",
+        "lod1",
+        "unitypackage"
+      ],
+      "files": {
+        "fbx": {
+          "file": "bonbori-lantern.fbx",
+          "bytes": 150364,
+          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.2.0/assets/props/bonbori-lantern/bonbori-lantern.fbx"
+        },
+        "lod1": {
+          "file": "bonbori-lantern_lod1.fbx",
+          "bytes": 104236
+        },
+        "collider": {
+          "file": "bonbori-lantern_collider.fbx",
+          "bytes": 16220
+        },
+        "glb": {
+          "file": "bonbori-lantern.glb",
+          "bytes": 2222628,
+          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.2.0/assets/props/bonbori-lantern/bonbori-lantern.glb"
+        },
+        "unitypackage": {
+          "file": "bonbori-lantern.unitypackage",
+          "bytes": 2124224,
+          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.2.0/assets/props/bonbori-lantern/bonbori-lantern.unitypackage"
+        }
+      },
+      "previews": [
+        "hero",
+        "front",
+        "back",
+        "side",
+        "top",
+        "closeup"
+      ],
+      "provenance": {
+        "origin": "Original procedural geometry & Cycles-baked procedural PBR textures",
+        "license": "CC0-1.0",
+        "verified_date": "2026-12-26",
+        "script": "scripts/props/hinamatsuri/bonbori-lantern.py"
+      },
+      "bundle_zip_bytes": 6800014,
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/bonbori-lantern.zip"
+    },
+    {
+      "id": "bowling-pin",
+      "name_ja": "赤い二本線のボウリングピン",
+      "name_en": "Twin Stripe Bowling Pin",
+      "category": "leisure",
+      "budget_tier": "small",
+      "tags": [
+        "ボウリング",
+        "ボーリング",
+        "ピン",
+        "スポーツ",
+        "レジャー",
+        "ゲーム",
+        "遊び",
+        "bowling",
+        "pin",
+        "tenpin",
+        "sports",
+        "leisure",
+        "arcade"
+      ],
+      "description_ja": "白いボディに赤い帯を2本あしらった、高さ38.1cmのボウリングピンです。底面の中央を浅くくぼませ、黒い縁で床に接する形にしました。",
+      "description_en": "A 38.1 cm tenpin with a glossy ivory finish and two red neck stripes. A dark, flat rim surrounds a shallow recess in the sole.",
+      "license": "CC0-1.0",
+      "triangles": 1984,
+      "lod1_triangles": 1328,
+      "collider_triangles": 78,
+      "dimensions_m": [
+        0.122,
+        0.122,
+        0.381
+      ],
+      "texture_resolution": 1024,
+      "pbr_maps": [
+        "albedo",
+        "ao",
+        "metallic",
+        "metallic_smoothness",
+        "normal",
+        "roughness"
+      ],
+      "has_lod1": true,
+      "has_glass": false,
+      "has_emission": false,
+      "formats": [
+        "collider",
+        "fbx",
+        "glb",
+        "lod1",
+        "unitypackage"
+      ],
+      "files": {
+        "fbx": {
+          "file": "bowling-pin.fbx",
+          "bytes": 159084
+        },
+        "lod1": {
+          "file": "bowling-pin_lod1.fbx",
+          "bytes": 133420
+        },
+        "collider": {
+          "file": "bowling-pin_collider.fbx",
+          "bytes": 13180
+        },
+        "glb": {
+          "file": "bowling-pin.glb",
+          "bytes": 569048
+        },
+        "unitypackage": {
+          "file": "bowling-pin.unitypackage",
+          "bytes": 619153
+        }
+      },
+      "previews": [
+        "hero",
+        "front",
+        "back",
+        "side",
+        "top",
+        "closeup"
+      ],
+      "provenance": {
+        "origin": "Original procedural geometry & Cycles-baked procedural PBR textures",
+        "license": "CC0-1.0",
+        "verified_date": "2026-12-26",
+        "script": "scripts/props/leisure/bowling-pin.py"
+      },
+      "bundle_zip_bytes": 1738086,
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/bowling-pin.zip"
     },
     {
       "id": "brass-bankers-lamp",
@@ -689,7 +872,6 @@
       "has_lod1": true,
       "has_glass": true,
       "has_emission": true,
-      "unity_verified": true,
       "formats": [
         "collider",
         "fbx",
@@ -727,20 +909,6 @@
         "top",
         "closeup"
       ],
-      "review": {
-        "verdict": "PASS",
-        "rounds": 2,
-        "reviewer_model": "claude-opus-5-6 (effort:max, independent)",
-        "reviewed_at": "2026-12-25T00:00:00Z",
-        "severity_counts": {
-          "S0": 0,
-          "S1": 0,
-          "S2": 0,
-          "S3": 5
-        },
-        "blind_identification": "A brass banker's / library desk lamp: stepped oval base, S-curved stem, half-cylinder emerald green glass shade with a fluted pivot screw at its end, a lit bulb visible through the glass, a bead pull chain with a finial, and a coiled brown cord with a two-blade plug. Object and use were clear at once, and the green shade now identifies the lamp type immediately.",
-        "summary": "PASS: all three R1 S2 findings are resolved - the shade reads as emerald and matches across FBX, LOD1 and GLB, the gooseneck is a smooth curve, and the thumbscrews have clean, regular flutes. No new S0-S2 defect was found; five optional S3 items remain, mainly the flat bulb, the missing cord weave and the small LOD1 saving."
-      },
       "provenance": {
         "origin": "Original procedural geometry & Cycles-baked procedural PBR textures",
         "license": "CC0-1.0",
@@ -748,7 +916,102 @@
         "script": "scripts/props/lighting/brass-bankers-lamp.py"
       },
       "bundle_zip_bytes": 8378378,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.1.0/brass-bankers-lamp.zip"
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/brass-bankers-lamp.zip"
+    },
+    {
+      "id": "calligraphy-inkstone",
+      "name_ja": "書き初めの角硯",
+      "name_en": "Suzuri Inkstone for Kakizome",
+      "category": "new-year",
+      "budget_tier": "small",
+      "tags": [
+        "正月",
+        "新年",
+        "書き初め",
+        "書初め",
+        "習字",
+        "書道",
+        "すずり",
+        "硯",
+        "墨",
+        "calligraphy",
+        "inkstone",
+        "suzuri",
+        "new year",
+        "kakizome",
+        "slate"
+      ],
+      "description_ja": "書き初めに使う、長辺14.6cmの角硯です。墨をする左側の丘から、右端の深い海へなだらかな傾斜をつけました。",
+      "description_en": "A slate inkstone for the first calligraphy of the year. The broad grinding bed slopes into a rounded ink reservoir at the right.",
+      "license": "CC0-1.0",
+      "triangles": 1004,
+      "lod1_triangles": 672,
+      "collider_triangles": 60,
+      "dimensions_m": [
+        0.146,
+        0.076,
+        0.023
+      ],
+      "texture_resolution": 1024,
+      "pbr_maps": [
+        "albedo",
+        "ao",
+        "metallic",
+        "metallic_smoothness",
+        "normal",
+        "roughness"
+      ],
+      "has_lod1": true,
+      "has_glass": false,
+      "has_emission": false,
+      "formats": [
+        "collider",
+        "fbx",
+        "glb",
+        "lod1",
+        "unitypackage"
+      ],
+      "files": {
+        "fbx": {
+          "file": "calligraphy-inkstone.fbx",
+          "bytes": 91516,
+          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.2.0/assets/props/calligraphy-inkstone/calligraphy-inkstone.fbx"
+        },
+        "lod1": {
+          "file": "calligraphy-inkstone_lod1.fbx",
+          "bytes": 76428
+        },
+        "collider": {
+          "file": "calligraphy-inkstone_collider.fbx",
+          "bytes": 13132
+        },
+        "glb": {
+          "file": "calligraphy-inkstone.glb",
+          "bytes": 1488200,
+          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.2.0/assets/props/calligraphy-inkstone/calligraphy-inkstone.glb"
+        },
+        "unitypackage": {
+          "file": "calligraphy-inkstone.unitypackage",
+          "bytes": 1403469,
+          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.2.0/assets/props/calligraphy-inkstone/calligraphy-inkstone.unitypackage"
+        }
+      },
+      "previews": [
+        "hero",
+        "front",
+        "back",
+        "side",
+        "top",
+        "closeup"
+      ],
+      "provenance": {
+        "origin": "Original procedural geometry & Cycles-baked procedural PBR textures",
+        "license": "CC0-1.0",
+        "verified_date": "2026-12-26",
+        "script": "scripts/props/new-year/calligraphy-inkstone.py"
+      },
+      "bundle_zip_bytes": 4266950,
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/calligraphy-inkstone.zip"
     },
     {
       "id": "camping-led-lantern",
@@ -796,7 +1059,6 @@
       "has_lod1": true,
       "has_glass": true,
       "has_emission": true,
-      "unity_verified": true,
       "formats": [
         "collider",
         "fbx",
@@ -834,20 +1096,6 @@
         "top",
         "closeup"
       ],
-      "review": {
-        "verdict": "PASS",
-        "rounds": 3,
-        "reviewer_model": "claude-opus-5-6 (effort:max, independent)",
-        "reviewed_at": "2026-12-25T00:00:00Z",
-        "severity_counts": {
-          "S0": 0,
-          "S1": 0,
-          "S2": 0,
-          "S3": 4
-        },
-        "blind_identification": "A compact LED camping lantern: olive metal body and domed, vented cap, black rubber base, clear chimney with steel guard rods around glowing vertical light tubes, a brass knob, a charging port with an open rubber cover, and a wire carry handle. Object and use were clear at first glance.",
-        "summary": "The one blocking defect from round 2 is fixed: base and body now share an even, finer outline, and the dome reads as a curve in all four side views. Every joint is seated, no inverted normals are visible, and FBX, LOD1 and GLB match, so only four optional S3 points remain."
-      },
       "provenance": {
         "origin": "Original procedural geometry & Cycles-baked procedural PBR textures",
         "license": "CC0-1.0",
@@ -855,7 +1103,7 @@
         "script": "scripts/props/lighting/camping-led-lantern.py"
       },
       "bundle_zip_bytes": 7610483,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.1.0/camping-led-lantern.zip"
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/camping-led-lantern.zip"
     },
     {
       "id": "cast-iron-skillet",
@@ -900,7 +1148,6 @@
       "has_lod1": true,
       "has_glass": false,
       "has_emission": false,
-      "unity_verified": true,
       "formats": [
         "collider",
         "fbx",
@@ -938,20 +1185,6 @@
         "top",
         "closeup"
       ],
-      "review": {
-        "verdict": "PASS",
-        "rounds": 3,
-        "reviewer_model": "claude-opus-5-6 (effort:max, independent)",
-        "reviewed_at": "2026-12-25T00:00:00Z",
-        "severity_counts": {
-          "S0": 0,
-          "S1": 0,
-          "S2": 0,
-          "S3": 2
-        },
-        "blind_identification": "Black cast-iron frying pan with a sloped wall, a pour spout on the near rim, a long handle with a teardrop hanging hole and a small loop handle at the back. Object and use are clear at once.",
-        "summary": "Passed: the S2 defect from round 2 is fixed, and the cooking surface now has a smooth round edge in the hero view, the top view and all three exports. The two remaining findings are optional close-range polish (S3), and no regressions were found."
-      },
       "provenance": {
         "origin": "Original procedural geometry & Cycles-baked procedural PBR textures",
         "license": "CC0-1.0",
@@ -959,7 +1192,7 @@
         "script": "scripts/props/kitchen/cast-iron-skillet.py"
       },
       "bundle_zip_bytes": 2535464,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.1.0/cast-iron-skillet.zip"
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/cast-iron-skillet.zip"
     },
     {
       "id": "cast-iron-skillet-enameled",
@@ -1007,7 +1240,6 @@
       "has_lod1": true,
       "has_glass": false,
       "has_emission": false,
-      "unity_verified": true,
       "formats": [
         "collider",
         "fbx",
@@ -1045,20 +1277,6 @@
         "top",
         "closeup"
       ],
-      "review": {
-        "verdict": "PASS",
-        "rounds": 1,
-        "reviewer_model": "claude-opus-5-6 (effort:max, independent)",
-        "reviewed_at": "2026-12-25T00:00:00Z",
-        "severity_counts": {
-          "S0": 0,
-          "S1": 0,
-          "S2": 0,
-          "S3": 4
-        },
-        "blind_identification": "A red enamelled cast-iron skillet with a cream cooking surface, black rim, pour spout, helper loop and a long handle with a hanging hole. Its use as a stovetop frying pan was clear at first glance.",
-        "summary": "PASS: the skillet is recognisable at once, with real wall thickness, a real hanging hole that survives in LOD1, both handles rooted in the wall, clean and distinct materials, and matching FBX, LOD1 and GLB exports. Only four optional polish items remain, all visible at macro range only."
-      },
       "provenance": {
         "origin": "Original procedural geometry & Cycles-baked procedural PBR textures",
         "license": "CC0-1.0",
@@ -1066,7 +1284,7 @@
         "script": "scripts/props/kitchen/cast-iron-skillet-enameled.py"
       },
       "bundle_zip_bytes": 13504121,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.1.0/cast-iron-skillet-enameled.zip"
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/cast-iron-skillet-enameled.zip"
     },
     {
       "id": "ceramic-mug-speckled",
@@ -1117,7 +1335,6 @@
       "has_lod1": true,
       "has_glass": false,
       "has_emission": false,
-      "unity_verified": true,
       "formats": [
         "collider",
         "fbx",
@@ -1155,20 +1372,6 @@
         "top",
         "closeup"
       ],
-      "review": {
-        "verdict": "PASS",
-        "rounds": 2,
-        "reviewer_model": "claude-opus-5-6 (effort:max, independent)",
-        "reviewed_at": "2026-12-25T00:00:00Z",
-        "severity_counts": {
-          "S0": 0,
-          "S1": 0,
-          "S2": 0,
-          "S3": 5
-        },
-        "blind_identification": "貫入と鉄粉の斑点が入った、クリーム色の釉薬のマグカップ。無釉の茶色い高台とループ状の取っ手があり、コーヒーやお茶を飲む器だと画像だけで迷わず分かった。この判断はmeta.jsonを読む前に行った。ただし、依頼文に小道具のidと前回のレビューが含まれていたため、厳密なブラインドではない。",
-        "summary": "R1でS2とした取っ手の輪郭、腰の輪郭、釉薬テクスチャの3件は、R1の画像と見比べて、すべて解消を確認した。S0〜S2は0件で、残るのは拡大して初めて分かる輪郭の折れなどS3の5件だけなので、PASSとする。"
-      },
       "provenance": {
         "origin": "Original procedural geometry & Cycles-baked procedural PBR textures",
         "license": "CC0-1.0",
@@ -1176,7 +1379,7 @@
         "script": "scripts/props/kitchen/ceramic-mug-speckled.py"
       },
       "bundle_zip_bytes": 6560088,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.1.0/ceramic-mug-speckled.zip"
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/ceramic-mug-speckled.zip"
     },
     {
       "id": "chabudai-low-table",
@@ -1222,7 +1425,6 @@
       "has_lod1": true,
       "has_glass": false,
       "has_emission": false,
-      "unity_verified": true,
       "formats": [
         "collider",
         "fbx",
@@ -1260,20 +1462,6 @@
         "top",
         "closeup"
       ],
-      "review": {
-        "verdict": "PASS",
-        "rounds": 3,
-        "reviewer_model": "claude-opus-5-6 (effort:max, independent)",
-        "reviewed_at": "2026-12-25T00:00:00Z",
-        "severity_counts": {
-          "S0": 0,
-          "S1": 0,
-          "S2": 0,
-          "S3": 5
-        },
-        "blind_identification": "A round, low Japanese dining table (chabudai) in dark brown wood with four outward-bowed legs. Diagonal struts with small brass fittings behind the legs suggest that the legs fold. Object and purpose were clear at once.",
-        "summary": "PASS: the only round 2 blocker is fixed, because the brass line that crossed the strut foot no longer appears from the same camera. I found no S0, S1 or S2 issue in the structure, normals, UVs or exports, and the five remaining S3 items are optional polish."
-      },
       "provenance": {
         "origin": "Original procedural geometry & Cycles-baked procedural PBR textures",
         "license": "CC0-1.0",
@@ -1281,7 +1469,7 @@
         "script": "scripts/props/japanese/chabudai-low-table.py"
       },
       "bundle_zip_bytes": 31735992,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.1.0/chabudai-low-table.zip"
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/chabudai-low-table.zip"
     },
     {
       "id": "cheese-wheel-board",
@@ -1326,7 +1514,6 @@
       "has_lod1": true,
       "has_glass": false,
       "has_emission": false,
-      "unity_verified": true,
       "formats": [
         "collider",
         "fbx",
@@ -1364,20 +1551,6 @@
         "top",
         "closeup"
       ],
-      "review": {
-        "verdict": "PASS",
-        "rounds": 2,
-        "reviewer_model": "claude-opus-5-6 (effort:max, independent)",
-        "reviewed_at": "2026-12-25T00:00:00Z",
-        "severity_counts": {
-          "S0": 0,
-          "S1": 0,
-          "S2": 0,
-          "S3": 5
-        },
-        "blind_identification": "From 01_hero_blind.png alone: a yellow-waxed semi-hard cheese wheel (Gouda or Edam style) with a wedge cut out and set beside it, on a dark walnut serving board with rounded corners. A fork-tipped cheese knife with three holes in the blade, a steel ferrule and a pale wooden handle lies in front. Purpose: cutting and serving cheese. Recognition was immediate, but the task text had already given the prop name and the round 1 findings, so this round was not a fully blind test.",
-        "summary": "PASS with no S0, S1 or S2 findings: both round 1 S2 failures are fixed, because the wax shoulder and eye rims now read as smooth and the walnut board reads as flat, planed wood with fine pores. The blade mottling and mismatched eyes are also fixed, the knife joinery, seating, normals, stability and FBX/LOD1/GLB parity all hold, and the five S3 items are optional polish."
-      },
       "provenance": {
         "origin": "Original procedural geometry & Cycles-baked procedural PBR textures",
         "license": "CC0-1.0",
@@ -1385,7 +1558,7 @@
         "script": "scripts/props/food/cheese-wheel-board.py"
       },
       "bundle_zip_bytes": 14734342,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.1.0/cheese-wheel-board.zip"
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/cheese-wheel-board.zip"
     },
     {
       "id": "christmas-gift-boxes",
@@ -1430,7 +1603,6 @@
       "has_lod1": true,
       "has_glass": false,
       "has_emission": false,
-      "unity_verified": true,
       "formats": [
         "collider",
         "fbx",
@@ -1468,20 +1640,6 @@
         "top",
         "closeup"
       ],
-      "review": {
-        "verdict": "PASS",
-        "rounds": 3,
-        "reviewer_model": "claude-opus-5-6 (effort:max, independent)",
-        "reviewed_at": "2026-12-25T00:00:00Z",
-        "severity_counts": {
-          "S0": 0,
-          "S1": 0,
-          "S2": 0,
-          "S3": 4
-        },
-        "blind_identification": "Three lidded gift boxes with crossed ribbons and loop bows: a large crimson box with gold ribbon, a medium dark green box with cream ribbon and a small tan box with red ribbon. Recognised at once as wrapped Christmas presents.",
-        "summary": "The near-black notch edge behind the round 2 rejection is gone, and the notch edges on all six tails now match their ribbon colour. The six evidence images and the metrics show no S0, S1 or S2 defect, so the prop passes with four optional S3 notes."
-      },
       "provenance": {
         "origin": "Original procedural geometry & Cycles-baked procedural PBR textures",
         "license": "CC0-1.0",
@@ -1489,7 +1647,7 @@
         "script": "scripts/props/seasonal/christmas-gift-boxes.py"
       },
       "bundle_zip_bytes": 11167544,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.1.0/christmas-gift-boxes.zip"
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/christmas-gift-boxes.zip"
     },
     {
       "id": "claw-hammer-hickory",
@@ -1534,7 +1692,6 @@
       "has_lod1": true,
       "has_glass": false,
       "has_emission": false,
-      "unity_verified": true,
       "formats": [
         "collider",
         "fbx",
@@ -1572,20 +1729,6 @@
         "top",
         "closeup"
       ],
-      "review": {
-        "verdict": "PASS",
-        "rounds": 2,
-        "reviewer_model": "claude-opus-5-6 (effort:max, independent)",
-        "reviewed_at": "2026-12-25T00:00:00Z",
-        "severity_counts": {
-          "S0": 0,
-          "S1": 0,
-          "S2": 0,
-          "S3": 3
-        },
-        "blind_identification": "A claw hammer lying on its side: light wooden handle, dark forged head, bright octagonal striking poll and two split claws curving back. Its use, driving and pulling nails, is clear at first sight.",
-        "summary": "The saw-tooth edge between neck and poll that caused the round 1 rejection is gone: the boundary is clean in Macro 1, now baked at 1024 px. Joinery, grounding, normals and all three exports hold up with no regression, and only three optional S3 notes remain."
-      },
       "provenance": {
         "origin": "Original procedural geometry & Cycles-baked procedural PBR textures",
         "license": "CC0-1.0",
@@ -1593,7 +1736,7 @@
         "script": "scripts/props/tools/claw-hammer-hickory.py"
       },
       "bundle_zip_bytes": 5540971,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.1.0/claw-hammer-hickory.zip"
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/claw-hammer-hickory.zip"
     },
     {
       "id": "clipboard-notes",
@@ -1636,7 +1779,6 @@
       "has_lod1": true,
       "has_glass": false,
       "has_emission": false,
-      "unity_verified": true,
       "formats": [
         "collider",
         "fbx",
@@ -1674,20 +1816,6 @@
         "top",
         "closeup"
       ],
-      "review": {
-        "verdict": "PASS",
-        "rounds": 2,
-        "reviewer_model": "claude-opus-5-6 (effort:max, independent)",
-        "reviewed_at": "2026-12-25T00:00:00Z",
-        "severity_counts": {
-          "S0": 0,
-          "S1": 0,
-          "S2": 0,
-          "S3": 3
-        },
-        "blind_identification": "A light wooden clipboard lying flat, with a sprung metal lever clip holding a small stack of printed paper whose front corner curls up. Used for carrying and writing on documents. Identified immediately.",
-        "summary": "PASS: both round 1 S2 defects are fixed, with cream sheet edges free of black strips and clean ply lines around the board edge. The clip mechanism, seating, grounding, normals and exports are sound, and the three remaining points are optional polish."
-      },
       "provenance": {
         "origin": "Original procedural geometry & Cycles-baked procedural PBR textures",
         "license": "CC0-1.0",
@@ -1695,7 +1823,7 @@
         "script": "scripts/props/books-stationery/clipboard-notes.py"
       },
       "bundle_zip_bytes": 20557235,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.1.0/clipboard-notes.zip"
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/clipboard-notes.zip"
     },
     {
       "id": "crystal-pedestal-brazier",
@@ -1750,7 +1878,6 @@
       "has_lod1": true,
       "has_glass": false,
       "has_emission": true,
-      "unity_verified": true,
       "formats": [
         "collider",
         "fbx",
@@ -1788,20 +1915,6 @@
         "top",
         "closeup"
       ],
-      "review": {
-        "verdict": "PASS",
-        "rounds": 2,
-        "reviewer_model": "claude-opus-5-6 (effort:max, independent)",
-        "reviewed_at": "2026-12-25T00:00:00Z",
-        "severity_counts": {
-          "S0": 0,
-          "S1": 0,
-          "S2": 0,
-          "S3": 3
-        },
-        "blind_identification": "A fantasy stone pedestal: stepped octagonal plinth, fluted shaft with glowing cyan runes, and a flared capital carrying a cluster of glowing cyan crystals held by four thin iron claws. It reads as a magic light source or altar stand for a temple or dungeon.",
-        "summary": "PASS: the stair-stepped crystal edge lines that caused the round 1 rejection are gone, and the lines are now straight and sharp in both the hero view and Macro 4. Joints, grounding, normals and exports hold up, and the three remaining points are optional polish."
-      },
       "provenance": {
         "origin": "Original procedural geometry & Cycles-baked procedural PBR textures",
         "license": "CC0-1.0",
@@ -1809,7 +1922,7 @@
         "script": "scripts/props/fantasy/crystal-pedestal-brazier.py"
       },
       "bundle_zip_bytes": 13347170,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.1.0/crystal-pedestal-brazier.zip"
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/crystal-pedestal-brazier.zip"
     },
     {
       "id": "desk-fan-retro",
@@ -1852,7 +1965,6 @@
       "has_lod1": true,
       "has_glass": false,
       "has_emission": false,
-      "unity_verified": true,
       "formats": [
         "collider",
         "fbx",
@@ -1890,20 +2002,6 @@
         "top",
         "closeup"
       ],
-      "review": {
-        "verdict": "PASS",
-        "rounds": 3,
-        "reviewer_model": "claude-opus-5-6 (effort:max, independent)",
-        "reviewed_at": "2026-12-25T00:00:00Z",
-        "severity_counts": {
-          "S0": 0,
-          "S1": 0,
-          "S2": 0,
-          "S3": 3
-        },
-        "blind_identification": "A retro desk fan: chrome wire guard, four brass-coloured blades, sage-green motor housing with black vent slots, a leaning neck, and a round base with one red and three cream push buttons. The purpose was clear at once.",
-        "summary": "Both blocking defects from round 2 are fixed: the blades are smooth, even brass with no speckle in 02, 04 and 06, and the left side of the housing now shows five equal vent slots, which also read as real recesses in the untextured clay view. The guard, pivot and shaft joints are seated and the three exports match, so only three optional S3 points remain."
-      },
       "provenance": {
         "origin": "Original procedural geometry & Cycles-baked procedural PBR textures",
         "license": "CC0-1.0",
@@ -1911,7 +2009,7 @@
         "script": "scripts/props/electronics/desk-fan-retro.py"
       },
       "bundle_zip_bytes": 16575893,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.1.0/desk-fan-retro.zip"
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/desk-fan-retro.zip"
     },
     {
       "id": "dried-reed-ceramic-vase",
@@ -1956,7 +2054,6 @@
       "has_lod1": true,
       "has_glass": false,
       "has_emission": false,
-      "unity_verified": true,
       "formats": [
         "collider",
         "fbx",
@@ -1994,20 +2091,6 @@
         "top",
         "closeup"
       ],
-      "review": {
-        "verdict": "PASS",
-        "rounds": 2,
-        "reviewer_model": "claude-opus-5-6 (effort:max, independent)",
-        "reviewed_at": "2026-12-25T00:00:00Z",
-        "severity_counts": {
-          "S0": 0,
-          "S1": 0,
-          "S2": 0,
-          "S3": 3
-        },
-        "blind_identification": "A sand-coloured ceramic vase with two loop handles, a narrow neck and a bare reddish foot. It holds thin dry stems with grey-green leaves that look like eucalyptus, and stems with small red-brown seed pods. It reads at once as dried-branch home decor. No reeds are visible.",
-        "summary": "PASS: all four S2 findings from round 1 are fixed - the body and handles read as smooth curves, the handle ends blend into the wall, the glaze line follows the foot ring cleanly, and the pods and leaves now have tips, curved outlines and veins. The vase is truly hollow, stands flat and matches in FBX, LOD1 and GLB; three optional S3 notes remain."
-      },
       "provenance": {
         "origin": "Original procedural geometry & Cycles-baked procedural PBR textures",
         "license": "CC0-1.0",
@@ -2015,7 +2098,101 @@
         "script": "scripts/props/plants/dried-reed-ceramic-vase.py"
       },
       "bundle_zip_bytes": 18152348,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.1.0/dried-reed-ceramic-vase.zip"
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/dried-reed-ceramic-vase.zip"
+    },
+    {
+      "id": "dumbbell-rubber",
+      "name_ja": "ラバー六角ダンベル",
+      "name_en": "Rubber Hex Dumbbell",
+      "category": "leisure",
+      "budget_tier": "small",
+      "tags": [
+        "ダンベル",
+        "トレーニング",
+        "ジム",
+        "スポーツ",
+        "筋トレ",
+        "運動",
+        "フィットネス",
+        "fitness",
+        "dumbbell",
+        "rubber",
+        "gym",
+        "weights",
+        "sport",
+        "exercise"
+      ],
+      "description_ja": "両端に青緑のラインを入れた、幅26.6cmのダンベルです。六角形のおもりにはマットなゴムを使い、鋼の握りには細かな滑り止めを刻みました。",
+      "description_en": "A 26.6 cm dumbbell with teal stripes on two hexagonal rubber weights, recessed end faces and a textured steel grip.",
+      "license": "CC0-1.0",
+      "triangles": 1920,
+      "lod1_triangles": 960,
+      "collider_triangles": 36,
+      "dimensions_m": [
+        0.266,
+        0.122,
+        0.10779
+      ],
+      "texture_resolution": 1024,
+      "pbr_maps": [
+        "albedo",
+        "ao",
+        "metallic",
+        "metallic_smoothness",
+        "normal",
+        "roughness"
+      ],
+      "has_lod1": true,
+      "has_glass": false,
+      "has_emission": false,
+      "formats": [
+        "collider",
+        "fbx",
+        "glb",
+        "lod1",
+        "unitypackage"
+      ],
+      "files": {
+        "fbx": {
+          "file": "dumbbell-rubber.fbx",
+          "bytes": 130172,
+          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.2.0/assets/props/dumbbell-rubber/dumbbell-rubber.fbx"
+        },
+        "lod1": {
+          "file": "dumbbell-rubber_lod1.fbx",
+          "bytes": 79996
+        },
+        "collider": {
+          "file": "dumbbell-rubber_collider.fbx",
+          "bytes": 15308
+        },
+        "glb": {
+          "file": "dumbbell-rubber.glb",
+          "bytes": 2232816,
+          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.2.0/assets/props/dumbbell-rubber/dumbbell-rubber.glb"
+        },
+        "unitypackage": {
+          "file": "dumbbell-rubber.unitypackage",
+          "bytes": 2099406,
+          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.2.0/assets/props/dumbbell-rubber/dumbbell-rubber.unitypackage"
+        }
+      },
+      "previews": [
+        "hero",
+        "front",
+        "back",
+        "side",
+        "top",
+        "closeup"
+      ],
+      "provenance": {
+        "origin": "Original procedural geometry & Cycles-baked procedural PBR textures",
+        "license": "CC0-1.0",
+        "verified_date": "2026-12-26",
+        "script": "scripts/props/leisure/dumbbell-rubber.py"
+      },
+      "bundle_zip_bytes": 6464289,
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/dumbbell-rubber.zip"
     },
     {
       "id": "espresso-machine-compact",
@@ -2059,7 +2236,6 @@
       "has_lod1": true,
       "has_glass": true,
       "has_emission": true,
-      "unity_verified": true,
       "formats": [
         "collider",
         "fbx",
@@ -2097,20 +2273,6 @@
         "top",
         "closeup"
       ],
-      "review": {
-        "verdict": "PASS",
-        "rounds": 2,
-        "reviewer_model": "claude-opus-5-6 (effort:max, independent)",
-        "reviewed_at": "2026-12-25T00:00:00Z",
-        "severity_counts": {
-          "S0": 0,
-          "S1": 0,
-          "S2": 0,
-          "S3": 6
-        },
-        "blind_identification": "A compact home espresso machine in satin stainless steel: a pressure gauge, three indicator lamps and three toggles on a black fascia, a wooden-handled portafilter with two spouts above a slotted drip tray, a steam wand on the right and a cup rail on top.",
-        "summary": "All three round 1 S2 defects are resolved: the side panels shade evenly in clay and PBR, the walnut handle has clear lengthwise grain and a smooth outline, and LOD1 matches LOD0 from the same camera. No S0, S1 or S2 defects were found, and the six S3 items are optional polish."
-      },
       "provenance": {
         "origin": "Original procedural geometry & Cycles-baked procedural PBR textures",
         "license": "CC0-1.0",
@@ -2118,7 +2280,7 @@
         "script": "scripts/props/electronics/espresso-machine-compact.py"
       },
       "bundle_zip_bytes": 20261155,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.1.0/espresso-machine-compact.zip"
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/espresso-machine-compact.zip"
     },
     {
       "id": "espresso-machine-compact-cream",
@@ -2167,7 +2329,6 @@
       "has_lod1": true,
       "has_glass": true,
       "has_emission": true,
-      "unity_verified": true,
       "formats": [
         "collider",
         "fbx",
@@ -2205,20 +2366,6 @@
         "top",
         "closeup"
       ],
-      "review": {
-        "verdict": "PASS",
-        "rounds": 2,
-        "reviewer_model": "claude-opus-5-6 (effort:max, independent)",
-        "reviewed_at": "2026-12-25T00:00:00Z",
-        "severity_counts": {
-          "S0": 0,
-          "S1": 0,
-          "S2": 0,
-          "S3": 7
-        },
-        "blind_identification": "A compact retro home espresso machine with a cream-beige housing, a chrome group head, a wooden-handled portafilter with two spouts, a steam wand with a wooden grip, a slotted drip tray, a pressure gauge, three lamps, three toggles and a cup rail on top. The object and its purpose were obvious before I read any metadata.",
-        "summary": "PASS: the only round 1 S2 is resolved, because the walnut portafilter grip now has sharp, continuous grain and a smooth profile at close range, and I found no new S0, S1 or S2 defect. Load-bearing joints are seated, the tray cavity and grate slots are real, normals are clean, and FBX, LOD1 and GLB keep the authored shape and scale; seven optional S3 items remain."
-      },
       "provenance": {
         "origin": "Original procedural geometry & Cycles-baked procedural PBR textures",
         "license": "CC0-1.0",
@@ -2226,7 +2373,288 @@
         "script": "scripts/props/electronics/espresso-machine-compact-cream.py"
       },
       "bundle_zip_bytes": 16777914,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.1.0/espresso-machine-compact-cream.zip"
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/espresso-machine-compact-cream.zip"
+    },
+    {
+      "id": "fishing-float",
+      "name_ja": "朱の穂先の釣りウキ",
+      "name_en": "Vermilion Fishing Float",
+      "category": "outdoors",
+      "budget_tier": "small",
+      "tags": [
+        "釣り",
+        "浮き",
+        "ウキ",
+        "釣具",
+        "アウトドア",
+        "fishing",
+        "float",
+        "bobber",
+        "angling",
+        "tackle",
+        "outdoors"
+      ],
+      "description_ja": "白いしずく形の胴に黒と黄色の帯を入れた全長12.8cmのウキです。真鍮の糸通しと朱色の穂先が見えるように横に寝かせてあります。",
+      "description_en": "A 128 mm fishing float with a white body, black and yellow bands and a vermilion tip. Laid on its side with a brass wire eye at the heel.",
+      "license": "CC0-1.0",
+      "triangles": 1928,
+      "lod1_triangles": 1464,
+      "collider_triangles": 62,
+      "dimensions_m": [
+        0.128,
+        0.026,
+        0.0253
+      ],
+      "texture_resolution": 1024,
+      "pbr_maps": [
+        "albedo",
+        "ao",
+        "metallic",
+        "metallic_smoothness",
+        "normal",
+        "roughness"
+      ],
+      "has_lod1": true,
+      "has_glass": false,
+      "has_emission": false,
+      "formats": [
+        "collider",
+        "fbx",
+        "glb",
+        "lod1",
+        "unitypackage"
+      ],
+      "files": {
+        "fbx": {
+          "file": "fishing-float.fbx",
+          "bytes": 142988,
+          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.2.0/assets/props/fishing-float/fishing-float.fbx"
+        },
+        "lod1": {
+          "file": "fishing-float_lod1.fbx",
+          "bytes": 115004
+        },
+        "collider": {
+          "file": "fishing-float_collider.fbx",
+          "bytes": 13036
+        },
+        "glb": {
+          "file": "fishing-float.glb",
+          "bytes": 706428,
+          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.2.0/assets/props/fishing-float/fishing-float.glb"
+        },
+        "unitypackage": {
+          "file": "fishing-float.unitypackage",
+          "bytes": 675068,
+          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.2.0/assets/props/fishing-float/fishing-float.unitypackage"
+        }
+      },
+      "previews": [
+        "hero",
+        "front",
+        "back",
+        "side",
+        "top",
+        "closeup"
+      ],
+      "provenance": {
+        "origin": "Original procedural geometry & Cycles-baked procedural PBR textures",
+        "license": "CC0-1.0",
+        "verified_date": "2026-12-26",
+        "script": "scripts/props/outdoors/fishing-float.py"
+      },
+      "bundle_zip_bytes": 2038968,
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/fishing-float.zip"
+    },
+    {
+      "id": "gold-byobu-screen",
+      "name_ja": "桃の花の六曲金屏風",
+      "name_en": "Six-panel Gold Byobu Screen",
+      "category": "hinamatsuri",
+      "budget_tier": "small",
+      "tags": [
+        "ひな祭り",
+        "雛祭り",
+        "雛飾り",
+        "金屏風",
+        "屏風",
+        "桃の花",
+        "六曲",
+        "和室",
+        "hinamatsuri",
+        "hina dolls",
+        "byobu",
+        "folding screen",
+        "gold leaf",
+        "peach blossoms"
+      ],
+      "description_ja": "雛飾りに添える高さ21cmの六曲屏風です。黒い縁と真鍮の蝶番で金地を囲み、六面にわたる桃の枝に薄紅の花を咲かせました。",
+      "description_en": "A 21 cm tall folding screen for a Hina doll display. A flowering peach branch crosses six recessed gold panels set in black frames with brass hinges.",
+      "license": "CC0-1.0",
+      "triangles": 1960,
+      "lod1_triangles": 1616,
+      "collider_triangles": 36,
+      "dimensions_m": [
+        0.5245,
+        0.0292,
+        0.21
+      ],
+      "texture_resolution": 1024,
+      "pbr_maps": [
+        "albedo",
+        "ao",
+        "metallic",
+        "metallic_smoothness",
+        "normal",
+        "roughness"
+      ],
+      "has_lod1": true,
+      "has_glass": false,
+      "has_emission": false,
+      "formats": [
+        "collider",
+        "fbx",
+        "glb",
+        "lod1",
+        "unitypackage"
+      ],
+      "files": {
+        "fbx": {
+          "file": "gold-byobu-screen.fbx",
+          "bytes": 145148,
+          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.2.0/assets/props/gold-byobu-screen/gold-byobu-screen.fbx"
+        },
+        "lod1": {
+          "file": "gold-byobu-screen_lod1.fbx",
+          "bytes": 125324
+        },
+        "collider": {
+          "file": "gold-byobu-screen_collider.fbx",
+          "bytes": 12156
+        },
+        "glb": {
+          "file": "gold-byobu-screen.glb",
+          "bytes": 2973472,
+          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.2.0/assets/props/gold-byobu-screen/gold-byobu-screen.glb"
+        },
+        "unitypackage": {
+          "file": "gold-byobu-screen.unitypackage",
+          "bytes": 2837087,
+          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.2.0/assets/props/gold-byobu-screen/gold-byobu-screen.unitypackage"
+        }
+      },
+      "previews": [
+        "hero",
+        "front",
+        "back",
+        "side",
+        "top",
+        "closeup"
+      ],
+      "provenance": {
+        "origin": "Original procedural geometry & Cycles-baked procedural PBR textures",
+        "license": "CC0-1.0",
+        "verified_date": "2026-12-26",
+        "script": "scripts/props/hinamatsuri/gold-byobu-screen.py"
+      },
+      "bundle_zip_bytes": 9055072,
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/gold-byobu-screen.zip"
+    },
+    {
+      "id": "hagoita-paddle",
+      "name_ja": "紅梅と小鳥の羽子板",
+      "name_en": "Plum and Songbird Hagoita Paddle",
+      "category": "new-year",
+      "budget_tier": "small",
+      "tags": [
+        "正月",
+        "羽子板",
+        "羽根つき",
+        "羽根突き",
+        "梅",
+        "小鳥",
+        "紅梅",
+        "木のおもちゃ",
+        "昔遊び",
+        "new year",
+        "hagoita",
+        "hanetsuki",
+        "paddle",
+        "songbird",
+        "plum blossom",
+        "maple"
+      ],
+      "description_ja": "紅梅の枝に小鳥がとまる、長さ30cmの羽子板です。カエデの板に朱色の柄を合わせ、裏には木目を残しました。",
+      "description_en": "A 30 cm maple paddle for the Japanese New Year game of hanetsuki, with a songbird among plum blossoms, a vermilion grip and a plain wood back.",
+      "license": "CC0-1.0",
+      "triangles": 1972,
+      "lod1_triangles": 860,
+      "collider_triangles": 52,
+      "dimensions_m": [
+        0.14,
+        0.3,
+        0.016
+      ],
+      "texture_resolution": 1024,
+      "pbr_maps": [
+        "albedo",
+        "ao",
+        "metallic",
+        "metallic_smoothness",
+        "normal",
+        "roughness"
+      ],
+      "has_lod1": true,
+      "has_glass": false,
+      "has_emission": false,
+      "formats": [
+        "collider",
+        "fbx",
+        "glb",
+        "lod1",
+        "unitypackage"
+      ],
+      "files": {
+        "fbx": {
+          "file": "hagoita-paddle.fbx",
+          "bytes": 164140,
+          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.2.0/assets/props/hagoita-paddle/hagoita-paddle.fbx"
+        },
+        "lod1": {
+          "file": "hagoita-paddle_lod1.fbx",
+          "bytes": 85804
+        },
+        "collider": {
+          "file": "hagoita-paddle_collider.fbx",
+          "bytes": 12748
+        },
+        "glb": {
+          "file": "hagoita-paddle.glb",
+          "bytes": 1771208,
+          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.2.0/assets/props/hagoita-paddle/hagoita-paddle.glb"
+        },
+        "unitypackage": {
+          "file": "hagoita-paddle.unitypackage",
+          "bytes": 1738004,
+          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.2.0/assets/props/hagoita-paddle/hagoita-paddle.unitypackage"
+        }
+      },
+      "previews": [
+        "hero",
+        "front",
+        "back",
+        "side",
+        "top",
+        "closeup"
+      ],
+      "provenance": {
+        "origin": "Original procedural geometry & Cycles-baked procedural PBR textures",
+        "license": "CC0-1.0",
+        "verified_date": "2026-12-26",
+        "script": "scripts/props/new-year/hagoita-paddle.py"
+      },
+      "bundle_zip_bytes": 5543481,
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/hagoita-paddle.zip"
     },
     {
       "id": "hardcover-book-stack",
@@ -2273,7 +2701,6 @@
       "has_lod1": true,
       "has_glass": false,
       "has_emission": false,
-      "unity_verified": true,
       "formats": [
         "collider",
         "fbx",
@@ -2311,20 +2738,6 @@
         "top",
         "closeup"
       ],
-      "review": {
-        "verdict": "PASS",
-        "rounds": 2,
-        "reviewer_model": "claude-opus-5-6 (effort:max, independent)",
-        "reviewed_at": "2026-12-25T00:00:00Z",
-        "severity_counts": {
-          "S0": 0,
-          "S1": 0,
-          "S2": 0,
-          "S3": 5
-        },
-        "blind_identification": "Three old hardcover books, green, burgundy and navy, stacked at loose angles, with gold lines on the spines, a gold frame on the top cover and a yellow ribbon bookmark. Recognised at once as a stack of books for a desk or shelf.",
-        "summary": "Passed: the ribbon folds cleanly over the board edge, the page edges show leaf lines, and the covers read as leather and cloth, so all round-1 S1 and S2 findings are resolved. Five minor points remain, mainly an LOD1 that saves only 6.5 % of the triangles."
-      },
       "provenance": {
         "origin": "Original procedural geometry & Cycles-baked procedural PBR textures",
         "license": "CC0-1.0",
@@ -2332,7 +2745,97 @@
         "script": "scripts/props/books-stationery/hardcover-book-stack.py"
       },
       "bundle_zip_bytes": 27946045,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.1.0/hardcover-book-stack.zip"
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/hardcover-book-stack.zip"
+    },
+    {
+      "id": "hishi-mochi",
+      "name_ja": "桃の節句の三色菱餅",
+      "name_en": "Hishi Mochi · Three-Layer Rice Cake",
+      "category": "hinamatsuri",
+      "budget_tier": "small",
+      "tags": [
+        "ひな祭り",
+        "雛祭り",
+        "桃の節句",
+        "菱餅",
+        "ひしもち",
+        "よもぎ",
+        "和菓子",
+        "春",
+        "三色",
+        "hinamatsuri",
+        "hishi mochi",
+        "doll festival",
+        "rice cake",
+        "wagashi",
+        "spring"
+      ],
+      "description_ja": "よもぎ色、白、桃色の餅を重ねた、幅13.2cmの菱餅です。角には丸みをつけ、三色の境目に浅いくびれを入れました。",
+      "description_en": "A diamond of mugwort green, ivory and pink rice cake for the Doll Festival. The pressed layers meet at two shallow seams.",
+      "license": "CC0-1.0",
+      "triangles": 956,
+      "lod1_triangles": 0,
+      "collider_triangles": 84,
+      "dimensions_m": [
+        0.132,
+        0.086,
+        0.044
+      ],
+      "texture_resolution": 1024,
+      "pbr_maps": [
+        "albedo",
+        "ao",
+        "metallic",
+        "metallic_smoothness",
+        "normal",
+        "roughness"
+      ],
+      "has_lod1": false,
+      "has_glass": false,
+      "has_emission": false,
+      "formats": [
+        "collider",
+        "fbx",
+        "glb",
+        "unitypackage"
+      ],
+      "files": {
+        "fbx": {
+          "file": "hishi-mochi.fbx",
+          "bytes": 83420,
+          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.2.0/assets/props/hishi-mochi/hishi-mochi.fbx"
+        },
+        "collider": {
+          "file": "hishi-mochi_collider.fbx",
+          "bytes": 13372
+        },
+        "glb": {
+          "file": "hishi-mochi.glb",
+          "bytes": 701468,
+          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.2.0/assets/props/hishi-mochi/hishi-mochi.glb"
+        },
+        "unitypackage": {
+          "file": "hishi-mochi.unitypackage",
+          "bytes": 685144,
+          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.2.0/assets/props/hishi-mochi/hishi-mochi.unitypackage"
+        }
+      },
+      "previews": [
+        "hero",
+        "front",
+        "back",
+        "side",
+        "top",
+        "closeup"
+      ],
+      "provenance": {
+        "origin": "Original procedural geometry & Cycles-baked procedural PBR textures",
+        "license": "CC0-1.0",
+        "verified_date": "2026-12-26",
+        "script": "scripts/props/hinamatsuri/hishi-mochi.py"
+      },
+      "bundle_zip_bytes": 2037669,
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/hishi-mochi.zip"
     },
     {
       "id": "industrial-bookshelf",
@@ -2385,7 +2888,6 @@
       "has_lod1": true,
       "has_glass": false,
       "has_emission": false,
-      "unity_verified": true,
       "formats": [
         "collider",
         "fbx",
@@ -2423,20 +2925,6 @@
         "top",
         "closeup"
       ],
-      "review": {
-        "verdict": "PASS",
-        "rounds": 3,
-        "reviewer_model": "claude-opus-5-6 (effort:max, independent)",
-        "reviewed_at": "2026-12-25T00:00:00Z",
-        "severity_counts": {
-          "S0": 0,
-          "S1": 0,
-          "S2": 0,
-          "S3": 4
-        },
-        "blind_identification": "A four-tier open bookshelf or display rack: black square-tube steel frame, thick wooden shelves, a rear X-brace joined by a central ring, triangular corner plates, and small adjustable feet. The object and its purpose were clear from the hero image alone.",
-        "summary": "PASS: both round 2 S2 findings are fixed, because Macro 1 now shows separate grain lines and pore dashes on the top face and front edge of the board, and the black patch is gone from the foot in Macro 4. The structure, joints, grounding and exports still pass, and the four remaining S3 items are optional polish."
-      },
       "provenance": {
         "origin": "Original procedural geometry & Cycles-baked procedural PBR textures",
         "license": "CC0-1.0",
@@ -2444,7 +2932,7 @@
         "script": "scripts/props/furniture/industrial-bookshelf.py"
       },
       "bundle_zip_bytes": 27486824,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.1.0/industrial-bookshelf.zip"
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/industrial-bookshelf.zip"
     },
     {
       "id": "industrial-pendant-light",
@@ -2492,7 +2980,6 @@
       "has_lod1": true,
       "has_glass": true,
       "has_emission": true,
-      "unity_verified": true,
       "formats": [
         "collider",
         "fbx",
@@ -2530,20 +3017,6 @@
         "top",
         "closeup"
       ],
-      "review": {
-        "verdict": "PASS",
-        "rounds": 2,
-        "reviewer_model": "claude-opus-5-6 (effort:max, independent)",
-        "reviewed_at": "2026-12-25T00:00:00Z",
-        "severity_counts": {
-          "S0": 0,
-          "S1": 0,
-          "S2": 0,
-          "S3": 5
-        },
-        "blind_identification": "A ceiling pendant lamp: deep green enamel bell shade with brass rim bolts, a slotted brass neck, a dark two-tone braided cord, and a stepped green canopy with two brass screws pointing at the ceiling. Object and use were clear at once, and the cord now reads as fabric.",
-        "summary": "PASS: the three blocking findings from round 1 are resolved, because LOD1 keeps the rim bolts, collar slots and canopy, the cord shows a two-tone braid, and slotted screws now run up through the cup and plate. Only optional polish remains, although the underside of the guard has still not been shown in close-up."
-      },
       "provenance": {
         "origin": "Original procedural geometry & Cycles-baked procedural PBR textures",
         "license": "CC0-1.0",
@@ -2551,7 +3024,7 @@
         "script": "scripts/props/lighting/industrial-pendant-light.py"
       },
       "bundle_zip_bytes": 22423124,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.1.0/industrial-pendant-light.zip"
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/industrial-pendant-light.zip"
     },
     {
       "id": "industrial-pendant-light-copper",
@@ -2601,7 +3074,6 @@
       "has_lod1": true,
       "has_glass": true,
       "has_emission": true,
-      "unity_verified": true,
       "formats": [
         "collider",
         "fbx",
@@ -2639,20 +3111,6 @@
         "top",
         "closeup"
       ],
-      "review": {
-        "verdict": "PASS",
-        "rounds": 1,
-        "reviewer_model": "claude-opus-5-6 (effort:max, independent)",
-        "reviewed_at": "2026-12-25T00:00:00Z",
-        "severity_counts": {
-          "S0": 0,
-          "S1": 0,
-          "S2": 0,
-          "S3": 6
-        },
-        "blind_identification": "A ceiling pendant lamp with a copper bell shade, a slotted brass gallery, a dark cloth cord and a stepped brass ceiling canopy with two mounting screws. Its use as overhead lighting was clear at once, even though the bulb cannot be seen from this angle.",
-        "summary": "PASS: the lamp is recognisable at once, both cord ends are anchored in real fittings, the gallery slots and hollow canopy are true geometry, and an unbroken load path runs from the shade to the ceiling screws. Six optional items remain, of which the LOD1 underside check in F05 should be done first because the evidence does not show it."
-      },
       "provenance": {
         "origin": "Original procedural geometry & Cycles-baked procedural PBR textures",
         "license": "CC0-1.0",
@@ -2660,7 +3118,7 @@
         "script": "scripts/props/lighting/industrial-pendant-light-copper.py"
       },
       "bundle_zip_bytes": 16302634,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.1.0/industrial-pendant-light-copper.zip"
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/industrial-pendant-light-copper.zip"
     },
     {
       "id": "iron-bound-treasure-chest",
@@ -2709,7 +3167,6 @@
       "has_lod1": true,
       "has_glass": false,
       "has_emission": false,
-      "unity_verified": true,
       "formats": [
         "collider",
         "fbx",
@@ -2747,20 +3204,6 @@
         "top",
         "closeup"
       ],
-      "review": {
-        "verdict": "PASS",
-        "rounds": 3,
-        "reviewer_model": "claude-opus-5-6 (effort:max, independent)",
-        "reviewed_at": "2026-12-25T00:00:00Z",
-        "severity_counts": {
-          "S0": 0,
-          "S1": 0,
-          "S2": 0,
-          "S3": 6
-        },
-        "blind_identification": "Closed wooden treasure chest with a barrel-vault lid, bound in riveted dark iron straps, with a hasp and padlock over a keyhole plate on the front and a drop-ring handle on the visible end. Its use as lockable storage for valuables was clear at once, and the ironwork showed no camouflage-like pattern. The review brief had already named the prop, so this confirms that it reads clearly but is not a true blind test.",
-        "summary": "The camouflage-like iron surface that caused the round 2 rejection is gone, and the straps now read as dark iron with wear mostly on handled and knocked areas. No S0, S1 or S2 defect was found in structure, joinery, materials, normals or exports, so the prop passes with six optional polish items."
-      },
       "provenance": {
         "origin": "Original procedural geometry & Cycles-baked procedural PBR textures",
         "license": "CC0-1.0",
@@ -2768,7 +3211,7 @@
         "script": "scripts/props/fantasy/iron-bound-treasure-chest.py"
       },
       "bundle_zip_bytes": 30097559,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.1.0/iron-bound-treasure-chest.zip"
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/iron-bound-treasure-chest.zip"
     },
     {
       "id": "jack-o-lantern-carved",
@@ -2816,7 +3259,6 @@
       "has_lod1": true,
       "has_glass": false,
       "has_emission": true,
-      "unity_verified": true,
       "formats": [
         "collider",
         "fbx",
@@ -2854,20 +3296,6 @@
         "top",
         "closeup"
       ],
-      "review": {
-        "verdict": "PASS",
-        "rounds": 2,
-        "reviewer_model": "claude-opus-5-6 (effort:max, independent)",
-        "reviewed_at": "2026-12-25T00:00:00Z",
-        "severity_counts": {
-          "S0": 0,
-          "S1": 0,
-          "S2": 0,
-          "S3": 5
-        },
-        "blind_identification": "A carved Halloween pumpkin lantern (jack-o'-lantern): ribbed orange body with fine speckles, triangular eyes and nose, a zig-zag grin lit warmly from inside, a separately cut lid with a locating notch, and a curved fluted stem. The purpose was obvious at once. From the hero angle only the glow is visible, not the candle itself.",
-        "summary": "PASS: all four R1 S2 findings are resolved - the colour leak by the nose is gone, cut edges and stem fibres are clean, the body outline is smooth in every elevation, and the flame, wick and wax rim are visible through the mouth. No new S0-S2 defect was found; five optional S3 items remain, led by the flat white, angular flame."
-      },
       "provenance": {
         "origin": "Original procedural geometry & Cycles-baked procedural PBR textures",
         "license": "CC0-1.0",
@@ -2875,7 +3303,7 @@
         "script": "scripts/props/seasonal/jack-o-lantern-carved.py"
       },
       "bundle_zip_bytes": 23746561,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.1.0/jack-o-lantern-carved.zip"
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/jack-o-lantern-carved.zip"
     },
     {
       "id": "japanese-wind-chime-furin",
@@ -2923,7 +3351,6 @@
       "has_lod1": true,
       "has_glass": true,
       "has_emission": false,
-      "unity_verified": true,
       "formats": [
         "collider",
         "fbx",
@@ -2961,20 +3388,6 @@
         "top",
         "closeup"
       ],
-      "review": {
-        "verdict": "PASS",
-        "rounds": 2,
-        "reviewer_model": "claude-opus-5-6 (effort:max, independent)",
-        "reviewed_at": "2026-12-25T00:00:00Z",
-        "severity_counts": {
-          "S0": 0,
-          "S1": 0,
-          "S2": 0,
-          "S3": 5
-        },
-        "blind_identification": "A tabletop Japanese wind chime (furin): a clear glass dome hanging on a red cord from a small brass hook on an L-shaped wooden stand, with a pale blue paper strip (tanzaku) below and a dark round disc set into the square wooden base. The purpose was obvious at once. The glass bell is easy to find but low in contrast, and the job of the dark disc was unclear.",
-        "summary": "PASS: both S2 findings from round 1 are fixed - the glass bell now has a smooth dome outline, and the two exposed knots are wrapped cord with a crossing strand and a short tail. The joinery, the cord path from hook to tanzaku and all three exports are sound; five optional S3 notes remain."
-      },
       "provenance": {
         "origin": "Original procedural geometry & Cycles-baked procedural PBR textures",
         "license": "CC0-1.0",
@@ -2982,7 +3395,7 @@
         "script": "scripts/props/seasonal/japanese-wind-chime-furin.py"
       },
       "bundle_zip_bytes": 8452226,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.1.0/japanese-wind-chime-furin.zip"
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/japanese-wind-chime-furin.zip"
     },
     {
       "id": "jerrycan-steel-olive",
@@ -3025,7 +3438,6 @@
       "has_lod1": true,
       "has_glass": false,
       "has_emission": false,
-      "unity_verified": true,
       "formats": [
         "collider",
         "fbx",
@@ -3063,20 +3475,6 @@
         "top",
         "closeup"
       ],
-      "review": {
-        "verdict": "PASS",
-        "rounds": 1,
-        "reviewer_model": "claude-opus-5-6 (effort:max, independent)",
-        "reviewed_at": "2026-12-25T00:00:00Z",
-        "severity_counts": {
-          "S0": 0,
-          "S1": 0,
-          "S2": 0,
-          "S3": 4
-        },
-        "blind_identification": "A military-style olive steel fuel can (jerrycan) with three carry handles, pressed X ribs, a centre seam and a clamped spout cap on the sloped shoulder.",
-        "summary": "The can is recognised at once, its handles, seam, cap clamp and base are soundly built, and FBX, LOD1 and GLB match. No S0, S1 or S2 defects were found, so it passes with four optional S3 notes."
-      },
       "provenance": {
         "origin": "Original procedural geometry & Cycles-baked procedural PBR textures",
         "license": "CC0-1.0",
@@ -3084,7 +3482,7 @@
         "script": "scripts/props/vehicle-props/jerrycan-steel-olive.py"
       },
       "bundle_zip_bytes": 7106479,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.1.0/jerrycan-steel-olive.zip"
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/jerrycan-steel-olive.zip"
     },
     {
       "id": "jerrycan-steel-red",
@@ -3127,7 +3525,6 @@
       "has_lod1": true,
       "has_glass": false,
       "has_emission": false,
-      "unity_verified": true,
       "formats": [
         "collider",
         "fbx",
@@ -3165,20 +3562,6 @@
         "top",
         "closeup"
       ],
-      "review": {
-        "verdict": "PASS",
-        "rounds": 1,
-        "reviewer_model": "claude-opus-5-6 (effort:max, independent)",
-        "reviewed_at": "2026-12-25T00:00:00Z",
-        "severity_counts": {
-          "S0": 0,
-          "S1": 0,
-          "S2": 0,
-          "S3": 7
-        },
-        "blind_identification": "Before reading metadata: a red-painted pressed-steel jerrycan of the 20 L class, used to carry and pour fuel. Three parallel carry handles, X-pressed side panels, a centre seam flange, a 45-degree shoulder with a capped spout, and a bright metal cam latch with a pull ring made it unambiguous.",
-        "summary": "PASS: the can is instantly recognisable, all handles, lugs, pins and cap parts are seated and traceable, normals are clean, and the FBX, LOD1 and GLB re-imports match within budget with no S0, S1 or S2 defects found. Seven S3 notes remain, mainly paint mottling, coarse orange-peel detail, a weak LOD1 reduction and inconsistent section capping."
-      },
       "provenance": {
         "origin": "Original procedural geometry & Cycles-baked procedural PBR textures",
         "license": "CC0-1.0",
@@ -3186,7 +3569,500 @@
         "script": "scripts/props/vehicle-props/jerrycan-steel-red.py"
       },
       "bundle_zip_bytes": 15433203,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.1.0/jerrycan-steel-red.zip"
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/jerrycan-steel-red.zip"
+    },
+    {
+      "id": "kadomatsu-new-year",
+      "name_ja": "お正月飾り・門松（竹と藁巻き）",
+      "name_en": "Japanese New Year Kadomatsu",
+      "category": "seasonal",
+      "budget_tier": "medium",
+      "tags": [
+        "門松",
+        "お正月",
+        "正月",
+        "正月飾り",
+        "青竹",
+        "竹",
+        "若松",
+        "松",
+        "藁",
+        "紅白",
+        "縁起物",
+        "玄関",
+        "冬",
+        "kadomatsu",
+        "new year",
+        "bamboo",
+        "pine",
+        "straw",
+        "rope",
+        "japanese",
+        "entrance",
+        "winter",
+        "seasonal"
+      ],
+      "description_ja": "お正月の玄関を飾る門松です。斜めに切った青竹を三本、段違いに立て、足元に若松を添えました。藁巻きの胴には紅白の縄を結んでいます。左右一対で飾るときは、二つ並べてお使いください。",
+      "description_en": "A Japanese New Year decoration for an entrance. Pine sprigs frame three bamboo stalks with slanted cuts at different heights. A red and white cord ties the straw wrapping in place. Place one on each side of a doorway for a traditional pair.",
+      "license": "CC0-1.0",
+      "triangles": 4998,
+      "lod1_triangles": 4302,
+      "collider_triangles": 44,
+      "dimensions_m": [
+        0.32443,
+        0.30467,
+        0.613
+      ],
+      "texture_resolution": 1024,
+      "pbr_maps": [
+        "albedo",
+        "ao",
+        "metallic",
+        "metallic_smoothness",
+        "normal",
+        "roughness"
+      ],
+      "has_lod1": true,
+      "has_glass": false,
+      "has_emission": false,
+      "formats": [
+        "collider",
+        "fbx",
+        "glb",
+        "lod1",
+        "unitypackage"
+      ],
+      "files": {
+        "fbx": {
+          "file": "kadomatsu-new-year.fbx",
+          "bytes": 482940,
+          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.2.0/assets/props/kadomatsu-new-year/kadomatsu-new-year.fbx"
+        },
+        "lod1": {
+          "file": "kadomatsu-new-year_lod1.fbx",
+          "bytes": 446204
+        },
+        "collider": {
+          "file": "kadomatsu-new-year_collider.fbx",
+          "bytes": 12812
+        },
+        "glb": {
+          "file": "kadomatsu-new-year.glb",
+          "bytes": 3249452,
+          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.2.0/assets/props/kadomatsu-new-year/kadomatsu-new-year.glb"
+        },
+        "unitypackage": {
+          "file": "kadomatsu-new-year.unitypackage",
+          "bytes": 3465519,
+          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.2.0/assets/props/kadomatsu-new-year/kadomatsu-new-year.unitypackage"
+        }
+      },
+      "previews": [
+        "hero",
+        "front",
+        "back",
+        "side",
+        "top",
+        "closeup"
+      ],
+      "provenance": {
+        "origin": "Original procedural geometry & Cycles-baked procedural PBR textures",
+        "license": "CC0-1.0",
+        "verified_date": "2026-12-26",
+        "script": "scripts/props/seasonal/kadomatsu-new-year.py"
+      },
+      "bundle_zip_bytes": 10304318,
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/kadomatsu-new-year.zip"
+    },
+    {
+      "id": "kagami-mochi-sanbo",
+      "name_ja": "三方に飾る鏡餅と葉付きの橙",
+      "name_en": "New Year Kagami-Mochi on Sanbo Stand",
+      "category": "seasonal",
+      "budget_tier": "small",
+      "tags": [
+        "鏡餅",
+        "三方",
+        "橙",
+        "正月",
+        "お正月",
+        "正月飾り",
+        "お供え",
+        "餅",
+        "白木",
+        "四方紅",
+        "冬",
+        "kagami-mochi",
+        "sanbo",
+        "daidai",
+        "new-year",
+        "new year",
+        "mochi",
+        "offering",
+        "seasonal",
+        "winter",
+        "japanese"
+      ],
+      "description_ja": "白木の三方に四方紅の紙を敷き、大小二段の餅と葉付きの橙を重ねた正月飾りです。三方の胴は薄板を曲げて作り、正面と左右に宝珠形の透かしを入れています。紙は四隅を折り返し、折敷の縁から垂らしました。",
+      "description_en": "Two round rice cakes and a leafy daidai orange rest on red-edged paper for the Japanese New Year. The paper folds over the rim of a pale cypress sanbo stand. Its hollow base has jewel-shaped openings on the front and both sides.",
+      "license": "CC0-1.0",
+      "triangles": 2000,
+      "lod1_triangles": 1622,
+      "collider_triangles": 52,
+      "dimensions_m": [
+        0.216,
+        0.216,
+        0.25986
+      ],
+      "texture_resolution": 1024,
+      "pbr_maps": [
+        "albedo",
+        "ao",
+        "metallic",
+        "metallic_smoothness",
+        "normal",
+        "roughness"
+      ],
+      "has_lod1": true,
+      "has_glass": false,
+      "has_emission": false,
+      "formats": [
+        "collider",
+        "fbx",
+        "glb",
+        "lod1",
+        "unitypackage"
+      ],
+      "files": {
+        "fbx": {
+          "file": "kagami-mochi-sanbo.fbx",
+          "bytes": 190268,
+          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.2.0/assets/props/kagami-mochi-sanbo/kagami-mochi-sanbo.fbx"
+        },
+        "lod1": {
+          "file": "kagami-mochi-sanbo_lod1.fbx",
+          "bytes": 158604
+        },
+        "collider": {
+          "file": "kagami-mochi-sanbo_collider.fbx",
+          "bytes": 13148
+        },
+        "glb": {
+          "file": "kagami-mochi-sanbo.glb",
+          "bytes": 1672044,
+          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.2.0/assets/props/kagami-mochi-sanbo/kagami-mochi-sanbo.glb"
+        },
+        "unitypackage": {
+          "file": "kagami-mochi-sanbo.unitypackage",
+          "bytes": 1574996,
+          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.2.0/assets/props/kagami-mochi-sanbo/kagami-mochi-sanbo.unitypackage"
+        }
+      },
+      "previews": [
+        "hero",
+        "front",
+        "back",
+        "side",
+        "top",
+        "closeup"
+      ],
+      "provenance": {
+        "origin": "Original procedural geometry & Cycles-baked procedural PBR textures",
+        "license": "CC0-1.0",
+        "verified_date": "2026-12-26",
+        "script": "scripts/props/seasonal/kagami-mochi-sanbo.py"
+      },
+      "bundle_zip_bytes": 4914909,
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/kagami-mochi-sanbo.zip"
+    },
+    {
+      "id": "karuta-deck",
+      "name_ja": "松と鶴のかるた",
+      "name_en": "Pine and Crane Karuta Cards",
+      "category": "new-year",
+      "budget_tier": "small",
+      "tags": [
+        "正月",
+        "かるた",
+        "カルタ",
+        "絵札",
+        "鶴",
+        "松",
+        "市松模様",
+        "昔遊び",
+        "カード",
+        "和紙",
+        "new year",
+        "karuta",
+        "cards",
+        "crane",
+        "pine",
+        "checkerboard",
+        "japanese game"
+      ],
+      "description_ja": "市松模様で縁取った絵札に、松と丹頂鶴を描きました。幅15cmの紺色の箱に、札を二列に収めています。",
+      "description_en": "Two stacks of karuta cards in a divided navy box, 15 cm wide. The top cards show red-crowned cranes beneath pines, framed by red and white checks.",
+      "license": "CC0-1.0",
+      "triangles": 1910,
+      "lod1_triangles": 958,
+      "collider_triangles": 46,
+      "dimensions_m": [
+        0.15,
+        0.103,
+        0.042
+      ],
+      "texture_resolution": 1024,
+      "pbr_maps": [
+        "albedo",
+        "ao",
+        "metallic",
+        "metallic_smoothness",
+        "normal",
+        "roughness"
+      ],
+      "has_lod1": true,
+      "has_glass": false,
+      "has_emission": false,
+      "formats": [
+        "collider",
+        "fbx",
+        "glb",
+        "lod1",
+        "unitypackage"
+      ],
+      "files": {
+        "fbx": {
+          "file": "karuta-deck.fbx",
+          "bytes": 159468,
+          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.2.0/assets/props/karuta-deck/karuta-deck.fbx"
+        },
+        "lod1": {
+          "file": "karuta-deck_lod1.fbx",
+          "bytes": 92428
+        },
+        "collider": {
+          "file": "karuta-deck_collider.fbx",
+          "bytes": 12716
+        },
+        "glb": {
+          "file": "karuta-deck.glb",
+          "bytes": 3043300,
+          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.2.0/assets/props/karuta-deck/karuta-deck.glb"
+        },
+        "unitypackage": {
+          "file": "karuta-deck.unitypackage",
+          "bytes": 2923888,
+          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.2.0/assets/props/karuta-deck/karuta-deck.unitypackage"
+        }
+      },
+      "previews": [
+        "hero",
+        "front",
+        "back",
+        "side",
+        "top",
+        "closeup"
+      ],
+      "provenance": {
+        "origin": "Original procedural geometry & Cycles-baked procedural PBR textures",
+        "license": "CC0-1.0",
+        "verified_date": "2026-12-26",
+        "script": "scripts/props/new-year/karuta-deck.py"
+      },
+      "bundle_zip_bytes": 9348623,
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/karuta-deck.zip"
+    },
+    {
+      "id": "laboratory-mortar",
+      "name_ja": "片口の磁製乳鉢",
+      "name_en": "Porcelain Laboratory Mortar",
+      "category": "laboratory",
+      "budget_tier": "small",
+      "tags": [
+        "乳鉢",
+        "実験",
+        "理科室",
+        "薬局",
+        "磁器",
+        "片口",
+        "すり鉢",
+        "調剤",
+        "mortar",
+        "porcelain",
+        "chemistry",
+        "lab",
+        "pharmacy",
+        "ceramic",
+        "laboratory"
+      ],
+      "description_ja": "薬局や理科室に置く、片口の白い乳鉢です。高台を広く取り、外側にはつやを、すり面には細かなざらつきをつけました。乳棒は付属しません。",
+      "description_en": "A porcelain mortar with a broad foot and a pinched pouring lip. The glossy glaze stops just inside the rim to leave a matte grinding surface. Mortar only.",
+      "license": "CC0-1.0",
+      "triangles": 1920,
+      "lod1_triangles": 1440,
+      "collider_triangles": 64,
+      "dimensions_m": [
+        0.123,
+        0.112,
+        0.069
+      ],
+      "texture_resolution": 1024,
+      "pbr_maps": [
+        "albedo",
+        "ao",
+        "metallic",
+        "metallic_smoothness",
+        "normal",
+        "roughness"
+      ],
+      "has_lod1": true,
+      "has_glass": false,
+      "has_emission": false,
+      "formats": [
+        "collider",
+        "fbx",
+        "glb",
+        "lod1",
+        "unitypackage"
+      ],
+      "files": {
+        "fbx": {
+          "file": "laboratory-mortar.fbx",
+          "bytes": 143676,
+          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.2.0/assets/props/laboratory-mortar/laboratory-mortar.fbx"
+        },
+        "lod1": {
+          "file": "laboratory-mortar_lod1.fbx",
+          "bytes": 114476
+        },
+        "collider": {
+          "file": "laboratory-mortar_collider.fbx",
+          "bytes": 12988
+        },
+        "glb": {
+          "file": "laboratory-mortar.glb",
+          "bytes": 1133648,
+          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.2.0/assets/props/laboratory-mortar/laboratory-mortar.glb"
+        },
+        "unitypackage": {
+          "file": "laboratory-mortar.unitypackage",
+          "bytes": 982724,
+          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.2.0/assets/props/laboratory-mortar/laboratory-mortar.unitypackage"
+        }
+      },
+      "previews": [
+        "hero",
+        "front",
+        "back",
+        "side",
+        "top",
+        "closeup"
+      ],
+      "provenance": {
+        "origin": "Original procedural geometry & Cycles-baked procedural PBR textures",
+        "license": "CC0-1.0",
+        "verified_date": "2026-12-26",
+        "script": "scripts/props/laboratory/laboratory-mortar.py"
+      },
+      "bundle_zip_bytes": 3036412,
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/laboratory-mortar.zip"
+    },
+    {
+      "id": "lacquer-zoni-bowl",
+      "name_ja": "青海波の蓋付き雑煮椀",
+      "name_en": "Lidded Zoni Bowl with Gold Waves",
+      "category": "new-year",
+      "budget_tier": "small",
+      "tags": [
+        "正月",
+        "雑煮",
+        "お雑煮",
+        "雑煮椀",
+        "汁椀",
+        "漆器",
+        "朱塗り",
+        "青海波",
+        "蓋",
+        "和食器",
+        "new year",
+        "zoni",
+        "ozoni",
+        "soup bowl",
+        "lacquerware",
+        "seigaiha",
+        "wave"
+      ],
+      "description_ja": "朱塗りの雑煮椀に、金の青海波と二筋の縁取りをあしらいました。直径12.2cmで、丸い蓋には輪形のつまみが付いています。",
+      "description_en": "A 12.2 cm vermilion soup bowl for New Year zoni. The fitted lid has a raised ring grip, and gold waves and twin bands encircle the bowl.",
+      "license": "CC0-1.0",
+      "triangles": 1984,
+      "lod1_triangles": 1320,
+      "collider_triangles": 60,
+      "dimensions_m": [
+        0.122,
+        0.122,
+        0.114
+      ],
+      "texture_resolution": 1024,
+      "pbr_maps": [
+        "albedo",
+        "ao",
+        "metallic",
+        "metallic_smoothness",
+        "normal",
+        "roughness"
+      ],
+      "has_lod1": true,
+      "has_glass": false,
+      "has_emission": false,
+      "formats": [
+        "collider",
+        "fbx",
+        "glb",
+        "lod1",
+        "unitypackage"
+      ],
+      "files": {
+        "fbx": {
+          "file": "lacquer-zoni-bowl.fbx",
+          "bytes": 146892,
+          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.2.0/assets/props/lacquer-zoni-bowl/lacquer-zoni-bowl.fbx"
+        },
+        "lod1": {
+          "file": "lacquer-zoni-bowl_lod1.fbx",
+          "bytes": 108844
+        },
+        "collider": {
+          "file": "lacquer-zoni-bowl_collider.fbx",
+          "bytes": 12732
+        },
+        "glb": {
+          "file": "lacquer-zoni-bowl.glb",
+          "bytes": 1493976,
+          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.2.0/assets/props/lacquer-zoni-bowl/lacquer-zoni-bowl.glb"
+        },
+        "unitypackage": {
+          "file": "lacquer-zoni-bowl.unitypackage",
+          "bytes": 1369521,
+          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.2.0/assets/props/lacquer-zoni-bowl/lacquer-zoni-bowl.unitypackage"
+        }
+      },
+      "previews": [
+        "hero",
+        "front",
+        "back",
+        "side",
+        "top",
+        "closeup"
+      ],
+      "provenance": {
+        "origin": "Original procedural geometry & Cycles-baked procedural PBR textures",
+        "license": "CC0-1.0",
+        "verified_date": "2026-12-26",
+        "script": "scripts/props/new-year/lacquer-zoni-bowl.py"
+      },
+      "bundle_zip_bytes": 4516837,
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/lacquer-zoni-bowl.zip"
     },
     {
       "id": "lounge-armchair-linen",
@@ -3235,7 +4111,6 @@
       "has_lod1": true,
       "has_glass": false,
       "has_emission": false,
-      "unity_verified": true,
       "formats": [
         "collider",
         "fbx",
@@ -3273,20 +4148,6 @@
         "top",
         "closeup"
       ],
-      "review": {
-        "verdict": "PASS",
-        "rounds": 1,
-        "reviewer_model": "claude-opus-5-6 (effort:max, independent)",
-        "reviewed_at": "2026-12-25T00:00:00Z",
-        "severity_counts": {
-          "S0": 0,
-          "S1": 0,
-          "S2": 0,
-          "S3": 3
-        },
-        "blind_identification": "A Scandinavian mid-century lounge armchair with an oak frame, sloping armrests, a slatted back and seat, and two thick oatmeal-coloured linen cushions. Recognised at once as living-room or lounge seating.",
-        "summary": "Passes with no S0, S1 or S2 findings: every frame joint is seated, the cushions rest on real slats, and the materials and exports hold up across all six evidence images. The three S3 notes are optional polish."
-      },
       "provenance": {
         "origin": "Original procedural geometry & Cycles-baked procedural PBR textures",
         "license": "CC0-1.0",
@@ -3294,7 +4155,7 @@
         "script": "scripts/props/furniture/lounge-armchair-linen.py"
       },
       "bundle_zip_bytes": 26011220,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.1.0/lounge-armchair-linen.zip"
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/lounge-armchair-linen.zip"
     },
     {
       "id": "matcha-tea-whisk-set",
@@ -3341,7 +4202,6 @@
       "has_lod1": true,
       "has_glass": false,
       "has_emission": false,
-      "unity_verified": true,
       "formats": [
         "collider",
         "fbx",
@@ -3379,20 +4239,6 @@
         "top",
         "closeup"
       ],
-      "review": {
-        "verdict": "PASS",
-        "rounds": 2,
-        "reviewer_model": "claude-opus-5-6 (effort:max, independent)",
-        "reviewed_at": "2026-12-25T00:00:00Z",
-        "severity_counts": {
-          "S0": 0,
-          "S1": 0,
-          "S2": 0,
-          "S3": 7
-        },
-        "blind_identification": "A Japanese matcha set: a dark raku-style tea bowl holding green tea, a bamboo whisk (chasen) with separate tines standing tines-down on a celadon stand, and a bamboo scoop (chashaku), all on a corner-cut black lacquer tray with a vermilion rim. The hero image was opened before meta.json. The review request already named the prop, so this confirms that the picture is readable at first look rather than proving an unaided guess.",
-        "summary": "PASS: all three S2 defects from round 1 are fixed, with 32 separate tines and real gaps on the whisk, an open bamboo tube with a bore of about 35 mm for the culm, and a bowl lip and tea line that read as smooth curves in close-up. No S0, S1 or S2 defect was found in the rest of the set or its exports, and the seven S3 items are optional polish."
-      },
       "provenance": {
         "origin": "Original procedural geometry & Cycles-baked procedural PBR textures",
         "license": "CC0-1.0",
@@ -3400,7 +4246,7 @@
         "script": "scripts/props/japanese/matcha-tea-whisk-set.py"
       },
       "bundle_zip_bytes": 21399605,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.1.0/matcha-tea-whisk-set.zip"
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/matcha-tea-whisk-set.zip"
     },
     {
       "id": "mechanical-keyboard-65",
@@ -3451,7 +4297,6 @@
       "has_lod1": true,
       "has_glass": false,
       "has_emission": false,
-      "unity_verified": true,
       "formats": [
         "collider",
         "fbx",
@@ -3489,20 +4334,6 @@
         "top",
         "closeup"
       ],
-      "review": {
-        "verdict": "PASS",
-        "rounds": 2,
-        "reviewer_model": "claude-opus-5-6 (effort:max, independent)",
-        "reviewed_at": "2026-12-25T00:00:00Z",
-        "severity_counts": {
-          "S0": 0,
-          "S1": 0,
-          "S2": 0,
-          "S3": 3
-        },
-        "blind_identification": "Compact mechanical keyboard with cream keycaps, red Esc and Enter keys, a dark grey case and a brass rotary knob at the top right. Purpose: typing at a desk. Most key legends were already readable at this distance.",
-        "summary": "Passed: legends such as ESC and DEL are now sharp in close-up, and LOD1 keeps a regular key grid and a clean knob, so both round-1 S2 findings are resolved. The cable was traced to a fitting at both ends, the knob, port, foot and pads are properly seated, and three minor points remain."
-      },
       "provenance": {
         "origin": "Original procedural geometry & Cycles-baked procedural PBR textures",
         "license": "CC0-1.0",
@@ -3510,7 +4341,7 @@
         "script": "scripts/props/electronics/mechanical-keyboard-65.py"
       },
       "bundle_zip_bytes": 17149650,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.1.0/mechanical-keyboard-65.zip"
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/mechanical-keyboard-65.zip"
     },
     {
       "id": "mechanical-keyboard-65-retro",
@@ -3563,7 +4394,6 @@
       "has_lod1": true,
       "has_glass": false,
       "has_emission": false,
-      "unity_verified": true,
       "formats": [
         "collider",
         "fbx",
@@ -3601,20 +4431,6 @@
         "top",
         "closeup"
       ],
-      "review": {
-        "verdict": "PASS",
-        "rounds": 1,
-        "reviewer_model": "claude-opus-5-6 (effort:max, independent)",
-        "reviewed_at": "2026-12-25T00:00:00Z",
-        "severity_counts": {
-          "S0": 0,
-          "S1": 0,
-          "S2": 0,
-          "S3": 4
-        },
-        "blind_identification": "A compact retro 65 percent mechanical keyboard: beige case, off-white and grey keycaps, red Esc and Enter, and a knurled knob at top right. Object and purpose were obvious without metadata.",
-        "summary": "PASS with no S0, S1 or S2: caps, switch bars, case, knob, bar foot and cable fittings are all seated, normals are clean, and FBX, LOD1 and GLB match. Four optional S3 items cover USB legibility, keycap shape, section framing and connector finish."
-      },
       "provenance": {
         "origin": "Original procedural geometry & Cycles-baked procedural PBR textures",
         "license": "CC0-1.0",
@@ -3622,7 +4438,7 @@
         "script": "scripts/props/electronics/mechanical-keyboard-65-retro.py"
       },
       "bundle_zip_bytes": 15199769,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.1.0/mechanical-keyboard-65-retro.zip"
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/mechanical-keyboard-65-retro.zip"
     },
     {
       "id": "medieval-wall-torch",
@@ -3673,7 +4489,6 @@
       "has_lod1": true,
       "has_glass": false,
       "has_emission": true,
-      "unity_verified": true,
       "formats": [
         "collider",
         "fbx",
@@ -3711,20 +4526,6 @@
         "top",
         "closeup"
       ],
-      "review": {
-        "verdict": "PASS",
-        "rounds": 3,
-        "reviewer_model": "claude-opus-5-6 (effort:max, independent)",
-        "reviewed_at": "2026-12-25T00:00:00Z",
-        "severity_counts": {
-          "S0": 0,
-          "S1": 0,
-          "S2": 0,
-          "S3": 4
-        },
-        "blind_identification": "A wall-mounted medieval torch: an orange and yellow flame in an iron claw basket on a leaning dark wooden shaft, held by two ring brackets on a pointed diamond-shaped iron backplate with square bolts. Its purpose as a castle or dungeon light was clear at once, and the backplate looked like dark, worn iron. The request had already given the prop name and the round 2 findings, so this was not a fully blind test.",
-        "summary": "The round 2 S2 is resolved: the iron now shows irregular dents that catch the light instead of flat dark spots, and all four wall bolts can be made out in LOD1. Joints, load path, normals and exports are sound, and the four remaining findings are optional polish."
-      },
       "provenance": {
         "origin": "Original procedural geometry & Cycles-baked procedural PBR textures",
         "license": "CC0-1.0",
@@ -3732,7 +4533,115 @@
         "script": "scripts/props/fantasy/medieval-wall-torch.py"
       },
       "bundle_zip_bytes": 25160101,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.1.0/medieval-wall-torch.zip"
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/medieval-wall-torch.zip"
+    },
+    {
+      "id": "midcentury-sideboard",
+      "name_ja": "ミッドセンチュリー・サイドボード",
+      "name_en": "Mid-Century Walnut Sideboard",
+      "category": "furniture",
+      "budget_tier": "furniture",
+      "tags": [
+        "サイドボード",
+        "キャビネット",
+        "収納",
+        "リビング",
+        "ミッドセンチュリー",
+        "北欧",
+        "ウォールナット",
+        "木製家具",
+        "引き出し",
+        "引き戸",
+        "真鍮",
+        "オフィス",
+        "会議室",
+        "書類収納",
+        "sideboard",
+        "credenza",
+        "cabinet",
+        "storage",
+        "mid-century",
+        "walnut",
+        "furniture",
+        "drawer",
+        "sliding door",
+        "tambour",
+        "brass",
+        "office",
+        "meeting room",
+        "file storage"
+      ],
+      "description_ja": "オフィスの書類やリビングの小物をしまうのに向いた、幅142cmのウォールナット製サイドボードです。左側は縦桟の引き違い戸、右側は下段ほど深くなる3段の引き出しです。真鍮の引き手と脚先の金具が木目に映えます。扉と引き出しは閉じた状態で固定されています。",
+      "description_en": "A 142 cm walnut credenza for office files or living room storage. Two slatted sliding doors sit beside three drawers that get deeper toward the bottom. Brass pulls and matching caps on the tapered legs stand out against the walnut grain. The doors and drawers are fixed closed.",
+      "license": "CC0-1.0",
+      "triangles": 7806,
+      "lod1_triangles": 6544,
+      "collider_triangles": 60,
+      "dimensions_m": [
+        1.42,
+        0.44,
+        0.76
+      ],
+      "texture_resolution": 2048,
+      "pbr_maps": [
+        "albedo",
+        "ao",
+        "metallic",
+        "metallic_smoothness",
+        "normal",
+        "roughness"
+      ],
+      "has_lod1": true,
+      "has_glass": false,
+      "has_emission": false,
+      "formats": [
+        "collider",
+        "fbx",
+        "glb",
+        "lod1",
+        "unitypackage"
+      ],
+      "files": {
+        "fbx": {
+          "file": "midcentury-sideboard.fbx",
+          "bytes": 727132,
+          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.2.0/assets/props/midcentury-sideboard/midcentury-sideboard.fbx"
+        },
+        "lod1": {
+          "file": "midcentury-sideboard_lod1.fbx",
+          "bytes": 622252
+        },
+        "collider": {
+          "file": "midcentury-sideboard_collider.fbx",
+          "bytes": 19084
+        },
+        "glb": {
+          "file": "midcentury-sideboard.glb",
+          "bytes": 3738076,
+          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.2.0/assets/props/midcentury-sideboard/midcentury-sideboard.glb"
+        },
+        "unitypackage": {
+          "file": "midcentury-sideboard.unitypackage",
+          "bytes": 4012498,
+          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.2.0/assets/props/midcentury-sideboard/midcentury-sideboard.unitypackage"
+        }
+      },
+      "previews": [
+        "hero",
+        "front",
+        "back",
+        "side",
+        "top",
+        "closeup"
+      ],
+      "provenance": {
+        "origin": "Original procedural geometry & Cycles-baked procedural PBR textures",
+        "license": "CC0-1.0",
+        "verified_date": "2026-12-26",
+        "script": "scripts/props/furniture/midcentury-sideboard.py"
+      },
+      "bundle_zip_bytes": 11873690,
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/midcentury-sideboard.zip"
     },
     {
       "id": "nordic-dining-table",
@@ -3784,7 +4693,6 @@
       "has_lod1": true,
       "has_glass": false,
       "has_emission": false,
-      "unity_verified": true,
       "formats": [
         "collider",
         "fbx",
@@ -3822,20 +4730,6 @@
         "top",
         "closeup"
       ],
-      "review": {
-        "verdict": "PASS",
-        "rounds": 2,
-        "reviewer_model": "claude-opus-5-6 (effort:max, independent)",
-        "reviewed_at": "2026-12-25T00:00:00Z",
-        "severity_counts": {
-          "S0": 0,
-          "S1": 0,
-          "S2": 0,
-          "S3": 4
-        },
-        "blind_identification": "The task prompt had already named the prop, so this was a recognisability check and not a true blind test. From the hero image alone I see a rectangular Scandinavian / mid-century dining table in oak for about four people, with a recessed apron, splayed tapered legs, brass ferrules and small levelling feet. Object and purpose are clear at once, and the black line at the near apron corner from round 1 is no longer visible.",
-        "summary": "PASS: all four blocking findings from round 1 are resolved, with no black strip on the apron mitre, sharper oak on a 2048 px atlas, one grain scale across the six boards, and an LOD1 that matches LOD0 without dark streaks. No S0, S1 or S2 defect was found in the evidence, and the four S3 notes cover grain serration at macro range, a small LOD1 saving, missing section and underside normals views, and a single-box collider."
-      },
       "provenance": {
         "origin": "Original procedural geometry & Cycles-baked procedural PBR textures",
         "license": "CC0-1.0",
@@ -3843,7 +4737,7 @@
         "script": "scripts/props/furniture/nordic-dining-table.py"
       },
       "bundle_zip_bytes": 32142767,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.1.0/nordic-dining-table.zip"
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/nordic-dining-table.zip"
     },
     {
       "id": "nordic-dining-table-walnut",
@@ -3897,7 +4791,6 @@
       "has_lod1": true,
       "has_glass": false,
       "has_emission": false,
-      "unity_verified": true,
       "formats": [
         "collider",
         "fbx",
@@ -3935,20 +4828,6 @@
         "top",
         "closeup"
       ],
-      "review": {
-        "verdict": "PASS",
-        "rounds": 2,
-        "reviewer_model": "claude-opus-5-6 (effort:max, independent)",
-        "reviewed_at": "2026-12-25T00:00:00Z",
-        "severity_counts": {
-          "S0": 0,
-          "S1": 0,
-          "S2": 0,
-          "S3": 4
-        },
-        "blind_identification": "A rectangular dining table in brown, walnut-like wood: thin top with rounded corners, recessed apron and four splayed, tapered legs ending in brass-coloured caps. Object and purpose were clear at once. The prop id and the round 1 findings were in the assignment, so the test was not fully blind.",
-        "summary": "PASS: both round 1 blockers are resolved, with no dark patch left in the visible cuff groove and clear brushing on the brass, and no new S0, S1 or S2 defect was found. Four optional items remain: soft wood grain, a sheen step on one outer board, a single-box collider and plain brace screw heads."
-      },
       "provenance": {
         "origin": "Original procedural geometry & Cycles-baked procedural PBR textures",
         "license": "CC0-1.0",
@@ -3956,7 +4835,7 @@
         "script": "scripts/props/furniture/nordic-dining-table-walnut.py"
       },
       "bundle_zip_bytes": 31472056,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.1.0/nordic-dining-table-walnut.zip"
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/nordic-dining-table-walnut.zip"
     },
     {
       "id": "oak-cafe-chair",
@@ -4006,7 +4885,6 @@
       "has_lod1": true,
       "has_glass": false,
       "has_emission": false,
-      "unity_verified": true,
       "formats": [
         "collider",
         "fbx",
@@ -4044,20 +4922,6 @@
         "top",
         "closeup"
       ],
-      "review": {
-        "verdict": "PASS",
-        "rounds": 3,
-        "reviewer_model": "claude-opus-5-6 (effort:max, independent)",
-        "reviewed_at": "2026-12-25T00:00:00Z",
-        "severity_counts": {
-          "S0": 0,
-          "S1": 0,
-          "S2": 0,
-          "S3": 4
-        },
-        "blind_identification": "A light oak side chair for a cafe or dining room: shallow dished plank seat, curved crest rail on two raked back posts with three spindles, four tapered, splayed legs and an H-stretcher. The purpose (seating one adult) was clear at once. The dark line seen at the right end of the crest rail in round 2 is gone, the seat looks closed on its aprons, and the whole chair is in frame. The hero was opened before metrics.json and meta.json, but the task brief named the prop and included the round 2 review, so recognition was not fully blind.",
-        "summary": "Both blocking findings from round 2 are resolved: the LOD1 seat now sits closed on its aprons and front legs (round 2 F01), and the jagged lamination stripe on the crest is gone (round 2 F02). No S0, S1 or S2 defect was found in the rest of the model, so the chair passes with four optional S3 items."
-      },
       "provenance": {
         "origin": "Original procedural geometry & Cycles-baked procedural PBR textures",
         "license": "CC0-1.0",
@@ -4065,7 +4929,7 @@
         "script": "scripts/props/furniture/oak-cafe-chair.py"
       },
       "bundle_zip_bytes": 28528247,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.1.0/oak-cafe-chair.zip"
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/oak-cafe-chair.zip"
     },
     {
       "id": "oak-cafe-chair-walnut",
@@ -4114,7 +4978,6 @@
       "has_lod1": true,
       "has_glass": false,
       "has_emission": false,
-      "unity_verified": true,
       "formats": [
         "collider",
         "fbx",
@@ -4152,20 +5015,6 @@
         "top",
         "closeup"
       ],
-      "review": {
-        "verdict": "PASS",
-        "rounds": 3,
-        "reviewer_model": "claude-opus-5-6 (effort:max, independent)",
-        "reviewed_at": "2026-12-25T00:00:00Z",
-        "severity_counts": {
-          "S0": 0,
-          "S1": 0,
-          "S2": 0,
-          "S3": 2
-        },
-        "blind_identification": "A dark wooden cafe or dining chair with three curved back slats held by brass screws, a padded tan leather seat with cream stitching, tapered legs and an H-shaped stretcher. Purpose: seating at a table.",
-        "summary": "The only round 2 blocker is fixed: all eight brass screws now appear in LOD1, in the same positions as in the full-detail model. The evidence images and metrics show no S0, S1 or S2 problem, so the chair passes with two optional S3 notes."
-      },
       "provenance": {
         "origin": "Original procedural geometry & Cycles-baked procedural PBR textures",
         "license": "CC0-1.0",
@@ -4173,7 +5022,7 @@
         "script": "scripts/props/furniture/oak-cafe-chair-walnut.py"
       },
       "bundle_zip_bytes": 25702510,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.1.0/oak-cafe-chair-walnut.zip"
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/oak-cafe-chair-walnut.zip"
     },
     {
       "id": "oak-cutting-board-knife",
@@ -4220,7 +5069,6 @@
       "has_lod1": true,
       "has_glass": false,
       "has_emission": false,
-      "unity_verified": true,
       "formats": [
         "collider",
         "fbx",
@@ -4258,20 +5106,6 @@
         "top",
         "closeup"
       ],
-      "review": {
-        "verdict": "PASS",
-        "rounds": 2,
-        "reviewer_model": "claude-opus-5-6 (effort:max, independent)",
-        "reviewed_at": "2026-12-25T00:00:00Z",
-        "severity_counts": {
-          "S0": 0,
-          "S1": 0,
-          "S2": 0,
-          "S3": 4
-        },
-        "blind_identification": "Thick end-grain chopping board with a groove around the edge and a finger slot in the short side, with a wooden-handled, three-rivet kitchen knife lying on top. Purpose: food preparation. Recognised immediately.",
-        "summary": "All three round 1 S2 findings are resolved: the oak top is flat with fine end-grain figure, the blade has a clear grind line and edge bevel, and the walnut handle shows fine streaks without stair-steps. Structure, grounding, normals, UVs and all three exports are sound, and only four optional S3 points remain."
-      },
       "provenance": {
         "origin": "Original procedural geometry & Cycles-baked procedural PBR textures",
         "license": "CC0-1.0",
@@ -4279,7 +5113,7 @@
         "script": "scripts/props/kitchen/oak-cutting-board-knife.py"
       },
       "bundle_zip_bytes": 23528171,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.1.0/oak-cutting-board-knife.zip"
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/oak-cutting-board-knife.zip"
     },
     {
       "id": "oak-cutting-board-walnut",
@@ -4328,7 +5162,6 @@
       "has_lod1": true,
       "has_glass": false,
       "has_emission": false,
-      "unity_verified": true,
       "formats": [
         "collider",
         "fbx",
@@ -4366,20 +5199,6 @@
         "top",
         "closeup"
       ],
-      "review": {
-        "verdict": "PASS",
-        "rounds": 1,
-        "reviewer_model": "claude-opus-5-6 (effort:max, independent)",
-        "reviewed_at": "2026-12-25T00:00:00Z",
-        "severity_counts": {
-          "S0": 0,
-          "S1": 0,
-          "S2": 0,
-          "S3": 4
-        },
-        "blind_identification": "A thick dark walnut cutting board with a juice groove and a finger recess in the side, carrying a kitchen knife with a light riveted wooden handle. Object and purpose were obvious without metadata.",
-        "summary": "PASS with no S0, S1 or S2: the groove, finger recesses, feet, full tang and rivets are real geometry, the knife rests in contact with the board, and FBX, LOD1 and GLB match. Four optional S3 items cover groove contrast, bolster shape, minor curve segments and the 'oak' ID."
-      },
       "provenance": {
         "origin": "Original procedural geometry & Cycles-baked procedural PBR textures",
         "license": "CC0-1.0",
@@ -4387,7 +5206,197 @@
         "script": "scripts/props/kitchen/oak-cutting-board-walnut.py"
       },
       "bundle_zip_bytes": 14975425,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.1.0/oak-cutting-board-walnut.zip"
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/oak-cutting-board-walnut.zip"
+    },
+    {
+      "id": "office-footrest",
+      "name_ja": "カエデの丸い足置き",
+      "name_en": "Maple Office Footstool",
+      "category": "office",
+      "budget_tier": "furniture",
+      "tags": [
+        "オフィス",
+        "足置き",
+        "スツール",
+        "フットレスト",
+        "木製",
+        "椅子",
+        "家具",
+        "office",
+        "footstool",
+        "footrest",
+        "ottoman",
+        "maple",
+        "furniture",
+        "upholstery"
+      ],
+      "description_ja": "カエデの胴に、縁取りのあるチャコールグレーの布張りクッションを載せた高さ27cmの足置きです。側面には革の持ち手を付けました。",
+      "description_en": "A 27 cm footstool with a maple drum, a hand loop of saddle leather and a charcoal fabric cushion with a piped edge.",
+      "license": "CC0-1.0",
+      "triangles": 5232,
+      "lod1_triangles": 3048,
+      "collider_triangles": 62,
+      "dimensions_m": [
+        0.407,
+        0.39,
+        0.27
+      ],
+      "texture_resolution": 2048,
+      "pbr_maps": [
+        "albedo",
+        "ao",
+        "metallic",
+        "metallic_smoothness",
+        "normal",
+        "roughness"
+      ],
+      "has_lod1": true,
+      "has_glass": false,
+      "has_emission": false,
+      "formats": [
+        "collider",
+        "fbx",
+        "glb",
+        "lod1",
+        "unitypackage"
+      ],
+      "files": {
+        "fbx": {
+          "file": "office-footrest.fbx",
+          "bytes": 368044,
+          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.2.0/assets/props/office-footrest/office-footrest.fbx"
+        },
+        "lod1": {
+          "file": "office-footrest_lod1.fbx",
+          "bytes": 223308
+        },
+        "collider": {
+          "file": "office-footrest_collider.fbx",
+          "bytes": 13052
+        },
+        "glb": {
+          "file": "office-footrest.glb",
+          "bytes": 7884800,
+          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.2.0/assets/props/office-footrest/office-footrest.glb"
+        },
+        "unitypackage": {
+          "file": "office-footrest.unitypackage",
+          "bytes": 7436694,
+          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.2.0/assets/props/office-footrest/office-footrest.unitypackage"
+        }
+      },
+      "previews": [
+        "hero",
+        "front",
+        "back",
+        "side",
+        "top",
+        "closeup"
+      ],
+      "provenance": {
+        "origin": "Original procedural geometry & Cycles-baked procedural PBR textures",
+        "license": "CC0-1.0",
+        "verified_date": "2026-12-26",
+        "script": "scripts/props/office/office-footrest.py"
+      },
+      "bundle_zip_bytes": 23366033,
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/office-footrest.zip"
+    },
+    {
+      "id": "oni-club-decoration",
+      "name_ja": "鬼の金棒飾り",
+      "name_en": "Gilded Oni Club Ornament",
+      "category": "setsubun",
+      "budget_tier": "small",
+      "tags": [
+        "節分",
+        "豆まき",
+        "鬼",
+        "金棒",
+        "飾り",
+        "黒塗り",
+        "八角",
+        "置物",
+        "和風",
+        "setsubun",
+        "oni",
+        "kanabo",
+        "club",
+        "festival",
+        "Japan",
+        "wooden ornament"
+      ],
+      "description_ja": "節分の飾りに使える高さ24cmの木彫りの金棒です。黒塗りの八角の胴に、金色の飾り鋲を24個、段違いに彫り出しました。",
+      "description_en": "An upright 24 cm wooden ornament for Setsubun. Twenty-four gilt bosses rise in staggered rows from the eight black lacquered faces.",
+      "license": "CC0-1.0",
+      "triangles": 1984,
+      "lod1_triangles": 1600,
+      "collider_triangles": 76,
+      "dimensions_m": [
+        0.082,
+        0.082,
+        0.24
+      ],
+      "texture_resolution": 1024,
+      "pbr_maps": [
+        "albedo",
+        "ao",
+        "metallic",
+        "metallic_smoothness",
+        "normal",
+        "roughness"
+      ],
+      "has_lod1": true,
+      "has_glass": false,
+      "has_emission": false,
+      "formats": [
+        "collider",
+        "fbx",
+        "glb",
+        "lod1",
+        "unitypackage"
+      ],
+      "files": {
+        "fbx": {
+          "file": "oni-club-decoration.fbx",
+          "bytes": 157020,
+          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.2.0/assets/props/oni-club-decoration/oni-club-decoration.fbx"
+        },
+        "lod1": {
+          "file": "oni-club-decoration_lod1.fbx",
+          "bytes": 140300
+        },
+        "collider": {
+          "file": "oni-club-decoration_collider.fbx",
+          "bytes": 13292
+        },
+        "glb": {
+          "file": "oni-club-decoration.glb",
+          "bytes": 2071904,
+          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.2.0/assets/props/oni-club-decoration/oni-club-decoration.glb"
+        },
+        "unitypackage": {
+          "file": "oni-club-decoration.unitypackage",
+          "bytes": 1970853,
+          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.2.0/assets/props/oni-club-decoration/oni-club-decoration.unitypackage"
+        }
+      },
+      "previews": [
+        "hero",
+        "front",
+        "back",
+        "side",
+        "top",
+        "closeup"
+      ],
+      "provenance": {
+        "origin": "Original procedural geometry & Cycles-baked procedural PBR textures",
+        "license": "CC0-1.0",
+        "verified_date": "2026-12-26",
+        "script": "scripts/props/setsubun/oni-club-decoration.py"
+      },
+      "bundle_zip_bytes": 6283030,
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/oni-club-decoration.zip"
     },
     {
       "id": "open-leather-journal",
@@ -4435,7 +5444,6 @@
       "has_lod1": true,
       "has_glass": false,
       "has_emission": false,
-      "unity_verified": true,
       "formats": [
         "collider",
         "fbx",
@@ -4473,20 +5481,6 @@
         "top",
         "closeup"
       ],
-      "review": {
-        "verdict": "PASS",
-        "rounds": 2,
-        "reviewer_model": "claude-opus-5-6 (effort:max, independent)",
-        "reviewed_at": "2026-12-25T00:00:00Z",
-        "severity_counts": {
-          "S0": 0,
-          "S1": 0,
-          "S2": 0,
-          "S3": 5
-        },
-        "blind_identification": "An open journal with a brown stitched leather cover and cream pages, a red cord bookmark across the left page and a black-and-gold fountain pen on the right page. Its use for writing was clear at once, and leather, paper, cord and metal could be told apart.",
-        "summary": "All seven S1 and S2 findings from round 1 are resolved: LOD1 is clean, the gutter thread lies visibly on the fold, and the stitches, page edges, pen, cord and cover hold up at close range. No S0, S1 or S2 defect was found in the six evidence images, and the five remaining items are optional polish."
-      },
       "provenance": {
         "origin": "Original procedural geometry & Cycles-baked procedural PBR textures",
         "license": "CC0-1.0",
@@ -4494,7 +5488,104 @@
         "script": "scripts/props/books-stationery/open-leather-journal.py"
       },
       "bundle_zip_bytes": 38205423,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.1.0/open-leather-journal.zip"
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/open-leather-journal.zip"
+    },
+    {
+      "id": "otoshidama-envelope",
+      "name_ja": "紅梅のお年玉袋",
+      "name_en": "Plum Blossom Otoshidama Envelope",
+      "category": "new-year",
+      "budget_tier": "small",
+      "tags": [
+        "正月",
+        "お年玉",
+        "お年玉袋",
+        "ぽち袋",
+        "ポチ袋",
+        "封筒",
+        "梅",
+        "和紙",
+        "紅梅",
+        "和風",
+        "new year",
+        "otoshidama",
+        "pochi bukuro",
+        "envelope",
+        "gift",
+        "plum blossom",
+        "washi"
+      ],
+      "description_ja": "生成りの和紙に紅梅と金・紅の帯をあしらった、縦12.5cmのぽち袋です。封を閉じた形で、裏に上下の折り返しと紙の合わせ目があります。",
+      "description_en": "A 12.5 cm Japanese New Year gift envelope with a red plum blossom and two narrow bands. The closed packet rests on its folded flaps.",
+      "license": "CC0-1.0",
+      "triangles": 1616,
+      "lod1_triangles": 688,
+      "collider_triangles": 22,
+      "dimensions_m": [
+        0.065,
+        0.125,
+        0.003
+      ],
+      "texture_resolution": 1024,
+      "pbr_maps": [
+        "albedo",
+        "ao",
+        "metallic",
+        "metallic_smoothness",
+        "normal",
+        "roughness"
+      ],
+      "has_lod1": true,
+      "has_glass": false,
+      "has_emission": false,
+      "formats": [
+        "collider",
+        "fbx",
+        "glb",
+        "lod1",
+        "unitypackage"
+      ],
+      "files": {
+        "fbx": {
+          "file": "otoshidama-envelope.fbx",
+          "bytes": 116588,
+          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.2.0/assets/props/otoshidama-envelope/otoshidama-envelope.fbx"
+        },
+        "lod1": {
+          "file": "otoshidama-envelope_lod1.fbx",
+          "bytes": 65820
+        },
+        "collider": {
+          "file": "otoshidama-envelope_collider.fbx",
+          "bytes": 11836
+        },
+        "glb": {
+          "file": "otoshidama-envelope.glb",
+          "bytes": 1493796,
+          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.2.0/assets/props/otoshidama-envelope/otoshidama-envelope.glb"
+        },
+        "unitypackage": {
+          "file": "otoshidama-envelope.unitypackage",
+          "bytes": 1498886,
+          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.2.0/assets/props/otoshidama-envelope/otoshidama-envelope.unitypackage"
+        }
+      },
+      "previews": [
+        "hero",
+        "front",
+        "back",
+        "side",
+        "top",
+        "closeup"
+      ],
+      "provenance": {
+        "origin": "Original procedural geometry & Cycles-baked procedural PBR textures",
+        "license": "CC0-1.0",
+        "verified_date": "2026-12-26",
+        "script": "scripts/props/new-year/otoshidama-envelope.py"
+      },
+      "bundle_zip_bytes": 4455014,
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/otoshidama-envelope.zip"
     },
     {
       "id": "paper-chochin-lantern",
@@ -4543,7 +5634,6 @@
       "has_lod1": true,
       "has_glass": false,
       "has_emission": true,
-      "unity_verified": true,
       "formats": [
         "collider",
         "fbx",
@@ -4581,20 +5671,6 @@
         "top",
         "closeup"
       ],
-      "review": {
-        "verdict": "PASS",
-        "rounds": 2,
-        "reviewer_model": "claude-opus-5-6 (effort:max, independent)",
-        "reviewed_at": "2026-12-25T00:00:00Z",
-        "severity_counts": {
-          "S0": 0,
-          "S1": 0,
-          "S2": 0,
-          "S3": 5
-        },
-        "blind_identification": "A ribbed Japanese paper lantern (chochin) with red ends, a cream middle and black collars, hung by a brass wire from a peg on a wooden stand. Its use as Japanese-style festival or room lighting is clear at once. The task brief had already named the prop, so the test was not fully blind.",
-        "summary": "PASS: both round-1 S2 findings are resolved, because the ribs now show in the hero, clay and macro views and the paper reads as matte, fibrous washi that is brighter near the candle. No S0, S1 or S2 defect was found in the joints, normals or exports, and the five remaining points are optional S3 polish."
-      },
       "provenance": {
         "origin": "Original procedural geometry & Cycles-baked procedural PBR textures",
         "license": "CC0-1.0",
@@ -4602,7 +5678,7 @@
         "script": "scripts/props/japanese/paper-chochin-lantern.py"
       },
       "bundle_zip_bytes": 29900103,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.1.0/paper-chochin-lantern.zip"
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/paper-chochin-lantern.zip"
     },
     {
       "id": "paper-floor-lamp",
@@ -4657,7 +5733,6 @@
       "has_lod1": true,
       "has_glass": false,
       "has_emission": true,
-      "unity_verified": true,
       "formats": [
         "collider",
         "fbx",
@@ -4695,20 +5770,6 @@
         "top",
         "closeup"
       ],
-      "review": {
-        "verdict": "PASS",
-        "rounds": 2,
-        "reviewer_model": "claude-opus-5-6 (effort:max, independent)",
-        "reviewed_at": "2026-12-25T00:00:00Z",
-        "severity_counts": {
-          "S0": 0,
-          "S1": 0,
-          "S2": 0,
-          "S3": 5
-        },
-        "blind_identification": "Japanese andon-style floor lamp: a tall square wooden lattice frame around a glowing cylindrical paper shade, standing on a dark square plinth, with a power cord and plug at the back. Its use as a soft room light was clear at once.",
-        "summary": "The round 1 S2 defect is fixed: the cedar and the plinth now show clear grain and end grain at close range, with no stepped patches. Structure, cord routing and all three exports hold up, and only five optional S3 items remain."
-      },
       "provenance": {
         "origin": "Original procedural geometry & Cycles-baked procedural PBR textures",
         "license": "CC0-1.0",
@@ -4716,7 +5777,7 @@
         "script": "scripts/props/lighting/paper-floor-lamp.py"
       },
       "bundle_zip_bytes": 25676734,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.1.0/paper-floor-lamp.zip"
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/paper-floor-lamp.zip"
     },
     {
       "id": "paper-floor-lamp-walnut",
@@ -4772,7 +5833,6 @@
       "has_lod1": true,
       "has_glass": false,
       "has_emission": true,
-      "unity_verified": true,
       "formats": [
         "collider",
         "fbx",
@@ -4810,20 +5870,6 @@
         "top",
         "closeup"
       ],
-      "review": {
-        "verdict": "PASS",
-        "rounds": 1,
-        "reviewer_model": "claude-opus-5-6 (effort:max, independent)",
-        "reviewed_at": "2026-12-25T00:00:00Z",
-        "severity_counts": {
-          "S0": 0,
-          "S1": 0,
-          "S2": 0,
-          "S3": 3
-        },
-        "blind_identification": "A Japanese andon-style floor lamp: a square dark-wood lattice around a lit paper cylinder, on a square wooden base with a cord and two-blade plug. Its purpose, soft ambient room light, was clear before reading any metadata.",
-        "summary": "PASS: no S0, S1 or S2 defects were found, the lattice is properly jointed, the shade is carried and pinned, and the cord is continuous from socket to plug. Three optional S3 items remain: segmented cord and switch curves, soft texture up close, and a section render that fills the shade bore."
-      },
       "provenance": {
         "origin": "Original procedural geometry & Cycles-baked procedural PBR textures",
         "license": "CC0-1.0",
@@ -4831,7 +5877,7 @@
         "script": "scripts/props/lighting/paper-floor-lamp-walnut.py"
       },
       "bundle_zip_bytes": 34586562,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.1.0/paper-floor-lamp-walnut.zip"
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/paper-floor-lamp-walnut.zip"
     },
     {
       "id": "porcelain-teapot",
@@ -4880,7 +5926,6 @@
       "has_lod1": true,
       "has_glass": false,
       "has_emission": false,
-      "unity_verified": true,
       "formats": [
         "collider",
         "fbx",
@@ -4918,20 +5963,6 @@
         "top",
         "closeup"
       ],
-      "review": {
-        "verdict": "PASS",
-        "rounds": 3,
-        "reviewer_model": "claude-opus-5-6 (effort:max, independent)",
-        "reviewed_at": "2026-12-25T00:00:00Z",
-        "severity_counts": {
-          "S0": 0,
-          "S1": 0,
-          "S2": 0,
-          "S3": 3
-        },
-        "blind_identification": "White glazed porcelain teapot of the Japanese dobin type, with an arched bamboo handle bound with brass wire, a lid with a ball knob and steam hole, and a side spout. Recognised at once as a pot for brewing and pouring tea.",
-        "summary": "Passed: the S1 defect from round 2 is fixed, and the spout-side lug no longer breaks through the bamboo in any view or export. The three remaining findings are optional close-range polish (S3), and no regressions were found."
-      },
       "provenance": {
         "origin": "Original procedural geometry & Cycles-baked procedural PBR textures",
         "license": "CC0-1.0",
@@ -4939,7 +5970,7 @@
         "script": "scripts/props/kitchen/porcelain-teapot.py"
       },
       "bundle_zip_bytes": 10813045,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.1.0/porcelain-teapot.zip"
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/porcelain-teapot.zip"
     },
     {
       "id": "pour-over-kettle",
@@ -4984,7 +6015,6 @@
       "has_lod1": true,
       "has_glass": false,
       "has_emission": false,
-      "unity_verified": true,
       "formats": [
         "collider",
         "fbx",
@@ -5022,20 +6052,6 @@
         "top",
         "closeup"
       ],
-      "review": {
-        "verdict": "PASS",
-        "rounds": 2,
-        "reviewer_model": "claude-opus-5-6 (effort:max, independent)",
-        "reviewed_at": "2026-12-25T00:00:00Z",
-        "severity_counts": {
-          "S0": 0,
-          "S1": 0,
-          "S2": 0,
-          "S3": 2
-        },
-        "blind_identification": "Matte-black gooseneck kettle with a wooden lid knob and a side loop handle held by two bright metal sleeves. Purpose: pouring hot water slowly for drip coffee. The sleeves looked like clean, round fittings.",
-        "summary": "Passed: both handle flanges now sit evenly on the wall without shards, and the spout and lid curves are smooth enough for close viewing, so the round-1 S1 and S2 findings are resolved. The hollow spout, vents, lid seat, riveted handle and re-imports all check out, and two minor points remain."
-      },
       "provenance": {
         "origin": "Original procedural geometry & Cycles-baked procedural PBR textures",
         "license": "CC0-1.0",
@@ -5043,7 +6059,7 @@
         "script": "scripts/props/kitchen/pour-over-kettle.py"
       },
       "bundle_zip_bytes": 23163347,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.1.0/pour-over-kettle.zip"
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/pour-over-kettle.zip"
     },
     {
       "id": "pour-over-kettle-copper",
@@ -5092,7 +6108,6 @@
       "has_lod1": true,
       "has_glass": false,
       "has_emission": false,
-      "unity_verified": true,
       "formats": [
         "collider",
         "fbx",
@@ -5130,20 +6145,6 @@
         "top",
         "closeup"
       ],
-      "review": {
-        "verdict": "PASS",
-        "rounds": 2,
-        "reviewer_model": "claude-opus-5-6 (effort:max, independent)",
-        "reviewed_at": "2026-12-25T00:00:00Z",
-        "severity_counts": {
-          "S0": 0,
-          "S1": 0,
-          "S2": 0,
-          "S3": 8
-        },
-        "blind_identification": "A copper gooseneck kettle for pour-over coffee, with a stepped lid, a dark turned wooden knob, and a black handle that has a wooden grip, brass ferrules and brass wall fittings. The task text had already named the prop, so this was not strictly blind, but the image alone is unambiguous.",
-        "summary": "PASS: both round 1 S2 findings are resolved, because the grip, ferrules, handle rod and knob now read as round in Macro 2 and 3, and no S0, S1 or S2 defect was found in the rest of the model. The spout elbow, base bead, grip sides and body wall are slightly coarser than in round 1, but this shows only at macro range or as soft corners in the side views, so it is recorded as optional S3 polish."
-      },
       "provenance": {
         "origin": "Original procedural geometry & Cycles-baked procedural PBR textures",
         "license": "CC0-1.0",
@@ -5151,7 +6152,101 @@
         "script": "scripts/props/kitchen/pour-over-kettle-copper.py"
       },
       "bundle_zip_bytes": 21903929,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.1.0/pour-over-kettle-copper.zip"
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/pour-over-kettle-copper.zip"
+    },
+    {
+      "id": "reception-call-bell",
+      "name_ja": "真鍮の卓上呼び鈴",
+      "name_en": "Brass Counter Bell",
+      "category": "office",
+      "budget_tier": "small",
+      "tags": [
+        "受付",
+        "呼び鈴",
+        "卓上ベル",
+        "カウンター",
+        "ホテル",
+        "オフィス",
+        "事務所",
+        "front desk",
+        "service bell",
+        "counter",
+        "brass",
+        "office",
+        "reception",
+        "hotel"
+      ],
+      "description_ja": "受付カウンターに置く直径8.8cmの呼び鈴です。黒い台座の中心柱で真鍮のドームを支え、押しボタンは銀色に仕上げました。可動部と音は付属しません。",
+      "description_en": "An 88 mm desk bell with a brass dome, a polished steel button and a black stepped base. A static model without sound.",
+      "license": "CC0-1.0",
+      "triangles": 1976,
+      "lod1_triangles": 1560,
+      "collider_triangles": 60,
+      "dimensions_m": [
+        0.088,
+        0.088,
+        0.061
+      ],
+      "texture_resolution": 1024,
+      "pbr_maps": [
+        "albedo",
+        "ao",
+        "metallic",
+        "metallic_smoothness",
+        "normal",
+        "roughness"
+      ],
+      "has_lod1": true,
+      "has_glass": false,
+      "has_emission": false,
+      "formats": [
+        "collider",
+        "fbx",
+        "glb",
+        "lod1",
+        "unitypackage"
+      ],
+      "files": {
+        "fbx": {
+          "file": "reception-call-bell.fbx",
+          "bytes": 142332,
+          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.2.0/assets/props/reception-call-bell/reception-call-bell.fbx"
+        },
+        "lod1": {
+          "file": "reception-call-bell_lod1.fbx",
+          "bytes": 117644
+        },
+        "collider": {
+          "file": "reception-call-bell_collider.fbx",
+          "bytes": 12988
+        },
+        "glb": {
+          "file": "reception-call-bell.glb",
+          "bytes": 1677000,
+          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.2.0/assets/props/reception-call-bell/reception-call-bell.glb"
+        },
+        "unitypackage": {
+          "file": "reception-call-bell.unitypackage",
+          "bytes": 1526621,
+          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.2.0/assets/props/reception-call-bell/reception-call-bell.unitypackage"
+        }
+      },
+      "previews": [
+        "hero",
+        "front",
+        "back",
+        "side",
+        "top",
+        "closeup"
+      ],
+      "provenance": {
+        "origin": "Original procedural geometry & Cycles-baked procedural PBR textures",
+        "license": "CC0-1.0",
+        "verified_date": "2026-12-26",
+        "script": "scripts/props/office/reception-call-bell.py"
+      },
+      "bundle_zip_bytes": 4824790,
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/reception-call-bell.zip"
     },
     {
       "id": "retro-crt-monitor",
@@ -5201,7 +6296,6 @@
       "has_lod1": true,
       "has_glass": false,
       "has_emission": true,
-      "unity_verified": true,
       "formats": [
         "collider",
         "fbx",
@@ -5239,20 +6333,6 @@
         "top",
         "closeup"
       ],
-      "review": {
-        "verdict": "PASS",
-        "rounds": 2,
-        "reviewer_model": "claude-opus-5-6 (effort:max, independent)",
-        "reviewed_at": "2026-12-25T00:00:00Z",
-        "severity_counts": {
-          "S0": 0,
-          "S1": 0,
-          "S2": 0,
-          "S3": 4
-        },
-        "blind_identification": "A beige 1990s CRT computer monitor with a deep bezel, a dark screen, two small knobs, a green power light, a round power button, side vents and a swivel foot. Object and era were clear at once. The task brief had already named the prop, so the test was not fully blind.",
-        "summary": "PASS: both round-1 S2 findings are resolved, because baffles now make the side slots evenly dark and the screen is free of grain, with clear reflections in the Front and Underside views. No S0, S1 or S2 defect was found, and of the four optional S3 points the one-sided black line in the case seam is the most worthwhile to fix."
-      },
       "provenance": {
         "origin": "Original procedural geometry & Cycles-baked procedural PBR textures",
         "license": "CC0-1.0",
@@ -5260,7 +6340,7 @@
         "script": "scripts/props/electronics/retro-crt-monitor.py"
       },
       "bundle_zip_bytes": 4104981,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.1.0/retro-crt-monitor.zip"
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/retro-crt-monitor.zip"
     },
     {
       "id": "spellbook-lectern",
@@ -5309,7 +6389,6 @@
       "has_lod1": true,
       "has_glass": false,
       "has_emission": false,
-      "unity_verified": true,
       "formats": [
         "collider",
         "fbx",
@@ -5347,20 +6426,6 @@
         "top",
         "closeup"
       ],
-      "review": {
-        "verdict": "PASS",
-        "rounds": 2,
-        "reviewer_model": "claude-opus-5-6 (effort:max, independent)",
-        "reviewed_at": "2026-12-25T00:00:00Z",
-        "severity_counts": {
-          "S0": 0,
-          "S1": 0,
-          "S2": 0,
-          "S3": 6
-        },
-        "blind_identification": "Dark carved wooden lectern on a fluted column with brass collars and four scroll feet, holding a large open book with a decorated initial, handwritten script, a hexagram magic circle and ribbon markers. I read it at once as a wizard's spellbook stand, and the pages now read as real writing.",
-        "summary": "All three blocking findings from round 1 are fixed: the curled leaf shows no inverted faces, the pages carry real lettering and a smooth rune circle, and the brass and oak hold up in the macros. No S0, S1 or S2 defect was found in the six evidence images or the metrics, so the lectern passes with six optional S3 notes."
-      },
       "provenance": {
         "origin": "Original procedural geometry & Cycles-baked procedural PBR textures",
         "license": "CC0-1.0",
@@ -5368,7 +6433,197 @@
         "script": "scripts/props/fantasy/spellbook-lectern.py"
       },
       "bundle_zip_bytes": 18814524,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.1.0/spellbook-lectern.zip"
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/spellbook-lectern.zip"
+    },
+    {
+      "id": "spinning-koma",
+      "name_ja": "朱と青緑の手回し独楽",
+      "name_en": "Vermilion Koma Spinning Top",
+      "category": "new-year",
+      "budget_tier": "small",
+      "tags": [
+        "正月",
+        "新年",
+        "独楽",
+        "こま",
+        "コマ",
+        "木のおもちゃ",
+        "昔遊び",
+        "new year",
+        "koma",
+        "spinning top",
+        "wooden toy",
+        "Japan",
+        "oshogatsu"
+      ],
+      "description_ja": "朱と青緑の輪に金色を差した手回し独楽です。木目の見える胴は直径7.2cm。鋼の軸先を平らに仕上げ、立てて飾れる形にしました。",
+      "description_en": "A 72 mm wooden hand top for the Japanese New Year, painted in vermilion, gold and teal. The steel tip ends in a small flat to stand upright.",
+      "license": "CC0-1.0",
+      "triangles": 1856,
+      "lod1_triangles": 1160,
+      "collider_triangles": 96,
+      "dimensions_m": [
+        0.072,
+        0.072,
+        0.074
+      ],
+      "texture_resolution": 1024,
+      "pbr_maps": [
+        "albedo",
+        "ao",
+        "metallic",
+        "metallic_smoothness",
+        "normal",
+        "roughness"
+      ],
+      "has_lod1": true,
+      "has_glass": false,
+      "has_emission": false,
+      "formats": [
+        "collider",
+        "fbx",
+        "glb",
+        "lod1",
+        "unitypackage"
+      ],
+      "files": {
+        "fbx": {
+          "file": "spinning-koma.fbx",
+          "bytes": 133820,
+          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.2.0/assets/props/spinning-koma/spinning-koma.fbx"
+        },
+        "lod1": {
+          "file": "spinning-koma_lod1.fbx",
+          "bytes": 92076
+        },
+        "collider": {
+          "file": "spinning-koma_collider.fbx",
+          "bytes": 16204
+        },
+        "glb": {
+          "file": "spinning-koma.glb",
+          "bytes": 1742596,
+          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.2.0/assets/props/spinning-koma/spinning-koma.glb"
+        },
+        "unitypackage": {
+          "file": "spinning-koma.unitypackage",
+          "bytes": 1578189,
+          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.2.0/assets/props/spinning-koma/spinning-koma.unitypackage"
+        }
+      },
+      "previews": [
+        "hero",
+        "front",
+        "back",
+        "side",
+        "top",
+        "closeup"
+      ],
+      "provenance": {
+        "origin": "Original procedural geometry & Cycles-baked procedural PBR textures",
+        "license": "CC0-1.0",
+        "verified_date": "2026-12-26",
+        "script": "scripts/props/new-year/spinning-koma.py"
+      },
+      "bundle_zip_bytes": 4990521,
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/spinning-koma.zip"
+    },
+    {
+      "id": "standing-nameplate",
+      "name_ja": "ウォールナットの卓上ネームプレート",
+      "name_en": "Walnut Desk Nameplate",
+      "category": "office",
+      "budget_tier": "small",
+      "tags": [
+        "オフィス",
+        "受付",
+        "会議室",
+        "卓上",
+        "名札",
+        "席札",
+        "ネームプレート",
+        "案内板",
+        "木製",
+        "真鍮",
+        "office",
+        "reception",
+        "desk sign",
+        "nameplate",
+        "name tag",
+        "walnut",
+        "brass"
+      ],
+      "description_ja": "幅21cmのウォールナットの台に、無地のアイボリーの札を真鍮の鋲で留めました。受付の案内や会議の席札に使えます。",
+      "description_en": "Two domed brass pins hold a blank ivory plaque on a 21 cm walnut stand. Use it as a desk nameplate or reception sign.",
+      "license": "CC0-1.0",
+      "triangles": 1280,
+      "lod1_triangles": 848,
+      "collider_triangles": 60,
+      "dimensions_m": [
+        0.21,
+        0.073,
+        0.062
+      ],
+      "texture_resolution": 1024,
+      "pbr_maps": [
+        "albedo",
+        "ao",
+        "metallic",
+        "metallic_smoothness",
+        "normal",
+        "roughness"
+      ],
+      "has_lod1": true,
+      "has_glass": false,
+      "has_emission": false,
+      "formats": [
+        "collider",
+        "fbx",
+        "glb",
+        "lod1",
+        "unitypackage"
+      ],
+      "files": {
+        "fbx": {
+          "file": "standing-nameplate.fbx",
+          "bytes": 120348,
+          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.2.0/assets/props/standing-nameplate/standing-nameplate.fbx"
+        },
+        "lod1": {
+          "file": "standing-nameplate_lod1.fbx",
+          "bytes": 88796
+        },
+        "collider": {
+          "file": "standing-nameplate_collider.fbx",
+          "bytes": 13004
+        },
+        "glb": {
+          "file": "standing-nameplate.glb",
+          "bytes": 2189556,
+          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.2.0/assets/props/standing-nameplate/standing-nameplate.glb"
+        },
+        "unitypackage": {
+          "file": "standing-nameplate.unitypackage",
+          "bytes": 2044634,
+          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.2.0/assets/props/standing-nameplate/standing-nameplate.unitypackage"
+        }
+      },
+      "previews": [
+        "hero",
+        "front",
+        "back",
+        "side",
+        "top",
+        "closeup"
+      ],
+      "provenance": {
+        "origin": "Original procedural geometry & Cycles-baked procedural PBR textures",
+        "license": "CC0-1.0",
+        "verified_date": "2026-12-26",
+        "script": "scripts/props/office/standing-nameplate.py"
+      },
+      "bundle_zip_bytes": 6595462,
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/standing-nameplate.zip"
     },
     {
       "id": "steel-toolbox-olive",
@@ -5420,7 +6675,6 @@
       "has_lod1": true,
       "has_glass": false,
       "has_emission": false,
-      "unity_verified": true,
       "formats": [
         "collider",
         "fbx",
@@ -5458,20 +6712,6 @@
         "top",
         "closeup"
       ],
-      "review": {
-        "verdict": "PASS",
-        "rounds": 2,
-        "reviewer_model": "claude-opus-5-6 (effort:max, independent)",
-        "reviewed_at": "2026-12-25T00:00:00Z",
-        "severity_counts": {
-          "S0": 0,
-          "S1": 0,
-          "S2": 0,
-          "S3": 3
-        },
-        "blind_identification": "A hip-roof steel toolbox in olive paint, with a black-gripped carrying handle, two brass draw latches and a center padlock hasp. Its purpose, carrying and locking away hand tools, was clear from the hero image before opening any metadata.",
-        "summary": "PASS with no S0, S1 or S2 findings: the round 1 scuff problem is fixed, with clean panel centers and wear in varied directions gathered at the lower edges, corners, latches and handle saddles. Construction, normals, UVs and all three exports show no regressions, and the three S3 notes are optional polish."
-      },
       "provenance": {
         "origin": "Original procedural geometry & Cycles-baked procedural PBR textures",
         "license": "CC0-1.0",
@@ -5479,7 +6719,7 @@
         "script": "scripts/props/tools/steel-toolbox-olive.py"
       },
       "bundle_zip_bytes": 20107714,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.1.0/steel-toolbox-olive.zip"
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/steel-toolbox-olive.zip"
     },
     {
       "id": "steel-toolbox-red",
@@ -5527,7 +6767,6 @@
       "has_lod1": true,
       "has_glass": false,
       "has_emission": false,
-      "unity_verified": true,
       "formats": [
         "collider",
         "fbx",
@@ -5565,20 +6804,6 @@
         "top",
         "closeup"
       ],
-      "review": {
-        "verdict": "PASS",
-        "rounds": 2,
-        "reviewer_model": "claude-opus-5-6 (effort:max, independent)",
-        "reviewed_at": "2026-12-25T00:00:00Z",
-        "severity_counts": {
-          "S0": 0,
-          "S1": 0,
-          "S2": 0,
-          "S3": 3
-        },
-        "blind_identification": "Red-painted steel hip-roof toolbox with a tubular carry handle and black grip, two chrome draw latches and a centre padlock hasp. Purpose: storing and carrying hand tools.",
-        "summary": "Accepted: both prior S2 findings are resolved, with LOD1 panels now shading the same even red as the FBX and GLB, and rivets fastening both hinge leaves to the lid and tub. No S0-S2 defects were found in the rest of the model; three optional S3 notes cover LOD1 savings, close-range facets and section framing."
-      },
       "provenance": {
         "origin": "Original procedural geometry & Cycles-baked procedural PBR textures",
         "license": "CC0-1.0",
@@ -5586,7 +6811,7 @@
         "script": "scripts/props/tools/steel-toolbox-red.py"
       },
       "bundle_zip_bytes": 7130779,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.1.0/steel-toolbox-red.zip"
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/steel-toolbox-red.zip"
     },
     {
       "id": "stone-toro-lantern",
@@ -5637,7 +6862,6 @@
       "has_lod1": true,
       "has_glass": false,
       "has_emission": true,
-      "unity_verified": true,
       "formats": [
         "collider",
         "fbx",
@@ -5675,20 +6899,6 @@
         "top",
         "closeup"
       ],
-      "review": {
-        "verdict": "PASS",
-        "rounds": 2,
-        "reviewer_model": "claude-opus-5-6 (effort:max, independent)",
-        "reviewed_at": "2026-12-25T00:00:00Z",
-        "severity_counts": {
-          "S0": 0,
-          "S1": 0,
-          "S2": 0,
-          "S3": 4
-        },
-        "blind_identification": "A tall hexagonal Japanese stone lantern in speckled grey granite: stepped base, round banded post, wide platform, firebox with an arched window and a crescent moon, curved roof with curled corners, and an onion-shaped jewel on top. Its purpose as a garden or shrine light was clear at once.",
-        "summary": "Both round 1 S2 findings are fixed: the surface now reads as speckled granite, and the corner scrolls grow out of the roof mesh with tapered roots and no exposed ends. Structure, real openings, normals and LOD1 are sound, and the four remaining notes are optional polish."
-      },
       "provenance": {
         "origin": "Original procedural geometry & Cycles-baked procedural PBR textures",
         "license": "CC0-1.0",
@@ -5696,7 +6906,7 @@
         "script": "scripts/props/japanese/stone-toro-lantern.py"
       },
       "bundle_zip_bytes": 39485035,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.1.0/stone-toro-lantern.zip"
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/stone-toro-lantern.zip"
     },
     {
       "id": "strawberry-shortcake-slice",
@@ -5743,7 +6953,6 @@
       "has_lod1": true,
       "has_glass": false,
       "has_emission": false,
-      "unity_verified": true,
       "formats": [
         "collider",
         "fbx",
@@ -5781,20 +6990,6 @@
         "top",
         "closeup"
       ],
-      "review": {
-        "verdict": "PASS",
-        "rounds": 2,
-        "reviewer_model": "claude-opus-5-6 (effort:max, independent)",
-        "reviewed_at": "2026-12-25T00:00:00Z",
-        "severity_counts": {
-          "S0": 0,
-          "S1": 0,
-          "S2": 0,
-          "S3": 4
-        },
-        "blind_identification": "Slice of Japanese strawberry shortcake on a white plate: three sponge layers with cream and sliced strawberries between them, a whole strawberry with its leaves on top, piped cream beside it, and a metal cake fork across the front of the plate. Object and use were clear at once.",
-        "summary": "All round 1 S1 and S2 defects are fixed: LOD1 keeps a round plate and clean shading, the cream reads as piped cream, and the strawberry sections are flush with the cut faces. The slice is recognisable, stable and correctly seated, and only four optional S3 items remain."
-      },
       "provenance": {
         "origin": "Original procedural geometry & Cycles-baked procedural PBR textures",
         "license": "CC0-1.0",
@@ -5802,7 +6997,7 @@
         "script": "scripts/props/food/strawberry-shortcake-slice.py"
       },
       "bundle_zip_bytes": 12439958,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.1.0/strawberry-shortcake-slice.zip"
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/strawberry-shortcake-slice.zip"
     },
     {
       "id": "succulent-trio-tray",
@@ -5851,7 +7046,6 @@
       "has_lod1": true,
       "has_glass": false,
       "has_emission": false,
-      "unity_verified": true,
       "formats": [
         "collider",
         "fbx",
@@ -5889,20 +7083,6 @@
         "top",
         "closeup"
       ],
-      "review": {
-        "verdict": "PASS",
-        "rounds": 3,
-        "reviewer_model": "claude-opus-5-6 (effort:max, independent)",
-        "reviewed_at": "2026-12-25T00:00:00Z",
-        "severity_counts": {
-          "S0": 0,
-          "S1": 0,
-          "S2": 0,
-          "S3": 5
-        },
-        "blind_identification": "Three small potted succulents standing in a row in a shallow wooden tray: a sage-green rosette in a light grey six-sided pot, a white-banded spiky plant in a charcoal round pot, and a small red-edged jade tree in a beige pot. A windowsill or desk decoration, recognised immediately. The request had already given the prop name and the round 2 findings, so this was not a fully blind test.",
-        "summary": "The round 2 S2 is resolved: the tray now shows clean, straight cedar grain on its broad faces at macro range, and the black slit in the rosette is gone. Structure, grounding, normals and exports are sound, and the five remaining findings are optional polish."
-      },
       "provenance": {
         "origin": "Original procedural geometry & Cycles-baked procedural PBR textures",
         "license": "CC0-1.0",
@@ -5910,7 +7090,7 @@
         "script": "scripts/props/plants/succulent-trio-tray.py"
       },
       "bundle_zip_bytes": 20026238,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.1.0/succulent-trio-tray.zip"
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/succulent-trio-tray.zip"
     },
     {
       "id": "tatami-zaisu-chair",
@@ -5956,7 +7136,6 @@
       "has_lod1": true,
       "has_glass": false,
       "has_emission": false,
-      "unity_verified": true,
       "formats": [
         "collider",
         "fbx",
@@ -5994,20 +7173,6 @@
         "top",
         "closeup"
       ],
-      "review": {
-        "verdict": "PASS",
-        "rounds": 2,
-        "reviewer_model": "claude-opus-5-6 (effort:max, independent)",
-        "reviewed_at": "2026-12-25T00:00:00Z",
-        "severity_counts": {
-          "S0": 0,
-          "S1": 0,
-          "S2": 0,
-          "S3": 6
-        },
-        "blind_identification": "A Japanese legless floor chair (zaisu): an L-shaped bent plywood shell with a hand slot, a tatami mat with dark borders, and an indigo seat cushion and back pad tied on with cream tape. Object and purpose were clear at once. The task brief had already named the prop, so the test was not fully blind.",
-        "summary": "PASS: the round-1 S1 and all three S2 findings are resolved, because the cushion now beds on a longer mat with no daylight, the shell grain follows the bend, the ply lines are continuous and the cushion outlines are smooth. No S0, S1 or S2 defect was found, and the six remaining points are optional S3 polish, mostly texture detail seen at macro distance."
-      },
       "provenance": {
         "origin": "Original procedural geometry & Cycles-baked procedural PBR textures",
         "license": "CC0-1.0",
@@ -6015,7 +7180,103 @@
         "script": "scripts/props/japanese/tatami-zaisu-chair.py"
       },
       "bundle_zip_bytes": 22003638,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.1.0/tatami-zaisu-chair.zip"
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/tatami-zaisu-chair.zip"
+    },
+    {
+      "id": "toothbrush-holder",
+      "name_ja": "染付の歯ブラシ立て",
+      "name_en": "Cobalt Porcelain Toothbrush Holder",
+      "category": "wellness",
+      "budget_tier": "small",
+      "tags": [
+        "歯ブラシ立て",
+        "洗面台",
+        "洗面所",
+        "浴室",
+        "磁器",
+        "白磁",
+        "藍色",
+        "コップ",
+        "染付",
+        "bathroom",
+        "porcelain",
+        "toothbrush",
+        "toothbrush holder",
+        "washbasin",
+        "vanity",
+        "cup"
+      ],
+      "description_ja": "白磁に藍色の縦縞を引いた、高さ9.3cmの歯ブラシ立てです。口が少し広がり、底には釉薬を掛けずに仕上げた高台があります。",
+      "description_en": "A 93 mm porcelain toothbrush holder for a washstand, with tapered cobalt brush marks, a flared rim and an unglazed foot ring.",
+      "license": "CC0-1.0",
+      "triangles": 1984,
+      "lod1_triangles": 1488,
+      "collider_triangles": 76,
+      "dimensions_m": [
+        0.084,
+        0.084,
+        0.093
+      ],
+      "texture_resolution": 1024,
+      "pbr_maps": [
+        "albedo",
+        "ao",
+        "metallic",
+        "metallic_smoothness",
+        "normal",
+        "roughness"
+      ],
+      "has_lod1": true,
+      "has_glass": false,
+      "has_emission": false,
+      "formats": [
+        "collider",
+        "fbx",
+        "glb",
+        "lod1",
+        "unitypackage"
+      ],
+      "files": {
+        "fbx": {
+          "file": "toothbrush-holder.fbx",
+          "bytes": 141484,
+          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.2.0/assets/props/toothbrush-holder/toothbrush-holder.fbx"
+        },
+        "lod1": {
+          "file": "toothbrush-holder_lod1.fbx",
+          "bytes": 112492
+        },
+        "collider": {
+          "file": "toothbrush-holder_collider.fbx",
+          "bytes": 13244
+        },
+        "glb": {
+          "file": "toothbrush-holder.glb",
+          "bytes": 752188,
+          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.2.0/assets/props/toothbrush-holder/toothbrush-holder.glb"
+        },
+        "unitypackage": {
+          "file": "toothbrush-holder.unitypackage",
+          "bytes": 629331,
+          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.2.0/assets/props/toothbrush-holder/toothbrush-holder.unitypackage"
+        }
+      },
+      "previews": [
+        "hero",
+        "front",
+        "back",
+        "side",
+        "top",
+        "closeup"
+      ],
+      "provenance": {
+        "origin": "Original procedural geometry & Cycles-baked procedural PBR textures",
+        "license": "CC0-1.0",
+        "verified_date": "2026-12-26",
+        "script": "scripts/props/wellness/toothbrush-holder.py"
+      },
+      "bundle_zip_bytes": 1941390,
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/toothbrush-holder.zip"
     },
     {
       "id": "traffic-cone-reflective",
@@ -6064,7 +7325,6 @@
       "has_lod1": true,
       "has_glass": false,
       "has_emission": false,
-      "unity_verified": true,
       "formats": [
         "collider",
         "fbx",
@@ -6102,20 +7362,6 @@
         "top",
         "closeup"
       ],
-      "review": {
-        "verdict": "PASS",
-        "rounds": 2,
-        "reviewer_model": "claude-opus-5-6 (effort:max, independent)",
-        "reviewed_at": "2026-12-25T00:00:00Z",
-        "severity_counts": {
-          "S0": 0,
-          "S1": 0,
-          "S2": 0,
-          "S3": 4
-        },
-        "blind_identification": "An orange traffic safety cone with two light grey honeycomb reflective collars, an open top and a heavy black square base. Object and use were obvious, and the orange foot meets the base in a clean ring. The task brief had already named the prop, so the test was not fully blind.",
-        "summary": "All three blocking findings from round 1 are resolved: the foot meets the base in a clean ring, the LOD1 bands are intact, and the collars now show a prismatic honeycomb that catches the light. No S0, S1 or S2 defect was found, and the four remaining S3 items are optional polish."
-      },
       "provenance": {
         "origin": "Original procedural geometry & Cycles-baked procedural PBR textures",
         "license": "CC0-1.0",
@@ -6123,7 +7369,7 @@
         "script": "scripts/props/vehicle-props/traffic-cone-reflective.py"
       },
       "bundle_zip_bytes": 15498466,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.1.0/traffic-cone-reflective.zip"
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/traffic-cone-reflective.zip"
     },
     {
       "id": "vintage-cassette-radio",
@@ -6176,7 +7422,6 @@
       "has_lod1": true,
       "has_glass": true,
       "has_emission": false,
-      "unity_verified": true,
       "formats": [
         "collider",
         "fbx",
@@ -6214,20 +7459,6 @@
         "top",
         "closeup"
       ],
-      "review": {
-        "verdict": "PASS",
-        "rounds": 3,
-        "reviewer_model": "claude-opus-5-6 (effort:max, independent)",
-        "reviewed_at": "2026-12-25T00:00:00Z",
-        "severity_counts": {
-          "S0": 0,
-          "S1": 0,
-          "S2": 0,
-          "S3": 8
-        },
-        "blind_identification": "A 1980s-style portable stereo radio-cassette player (boombox). I saw two round speakers behind perforated silver rings, a cassette window with two reels, six piano-style keys with playback symbols, an FM/AM tuning scale with an orange needle, two knobs, a small slide switch, a metal carry handle with a black grip, and a telescopic antenna lying along the top. Use: playing tapes and listening to the radio. Recognised immediately.",
-        "summary": "The S1 defect from round 2 is fixed: the speaker cones now sit behind their surrounds with no visible black gaps, and the normals view is fully blue. I found no S0, S1 or S2 defects in the six evidence images or the metrics, so the prop passes with eight optional S3 items."
-      },
       "provenance": {
         "origin": "Original procedural geometry & Cycles-baked procedural PBR textures",
         "license": "CC0-1.0",
@@ -6235,7 +7466,7 @@
         "script": "scripts/props/electronics/vintage-cassette-radio.py"
       },
       "bundle_zip_bytes": 5227294,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.1.0/vintage-cassette-radio.zip"
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/vintage-cassette-radio.zip"
     },
     {
       "id": "vintage-globe-brass",
@@ -6282,7 +7513,6 @@
       "has_lod1": true,
       "has_glass": false,
       "has_emission": false,
-      "unity_verified": true,
       "formats": [
         "collider",
         "fbx",
@@ -6320,20 +7550,6 @@
         "top",
         "closeup"
       ],
-      "review": {
-        "verdict": "PASS",
-        "rounds": 2,
-        "reviewer_model": "claude-opus-5-6 (effort:max, independent)",
-        "reviewed_at": "2026-12-25T00:00:00Z",
-        "severity_counts": {
-          "S0": 0,
-          "S1": 0,
-          "S2": 0,
-          "S3": 6
-        },
-        "blind_identification": "A desktop globe of the Earth, tilted on a brass half-ring with a ball finial, a turned brass stem and a round dark wood base. It reads clearly as a globe for a study or classroom, and its outline looks round. The task brief had already named the prop, so the test was not fully blind.",
-        "summary": "Round 1 F01 is resolved, because the globe's outline now looks round at normal viewing distance, and round 1 F02 is reduced to fine ribbing on the walnut base that shows only up close (S3). The joints are sound, all three exports match and no S0, S1 or S2 defect was found."
-      },
       "provenance": {
         "origin": "Original procedural geometry & Cycles-baked procedural PBR textures",
         "license": "CC0-1.0",
@@ -6341,7 +7557,103 @@
         "script": "scripts/props/books-stationery/vintage-globe-brass.py"
       },
       "bundle_zip_bytes": 23808046,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.1.0/vintage-globe-brass.zip"
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/vintage-globe-brass.zip"
+    },
+    {
+      "id": "wall-clock-office",
+      "name_ja": "カエデの掛け時計",
+      "name_en": "Maple Wall Clock",
+      "category": "office",
+      "budget_tier": "small",
+      "tags": [
+        "オフィス",
+        "会議室",
+        "時計",
+        "掛け時計",
+        "壁掛け",
+        "アナログ時計",
+        "木目",
+        "カエデ",
+        "銅",
+        "office",
+        "meeting room",
+        "wall clock",
+        "analog clock",
+        "maple",
+        "wood grain",
+        "copper"
+      ],
+      "description_ja": "カエデの木目に銅色の目盛と赤い秒針が映える直径30cmの掛け時計です。針は10時8分35秒で固定。背面に壁掛け用の穴と4本のねじがあります。",
+      "description_en": "A 30 cm maple clock with copper indices and a red second hand. The three hands are fixed at 10:08:35. A keyhole hanger and four screws are set into the black back plate.",
+      "license": "CC0-1.0",
+      "triangles": 1926,
+      "lod1_triangles": 1546,
+      "collider_triangles": 64,
+      "dimensions_m": [
+        0.3,
+        0.048,
+        0.29919
+      ],
+      "texture_resolution": 1024,
+      "pbr_maps": [
+        "albedo",
+        "ao",
+        "metallic",
+        "metallic_smoothness",
+        "normal",
+        "roughness"
+      ],
+      "has_lod1": true,
+      "has_glass": false,
+      "has_emission": false,
+      "formats": [
+        "collider",
+        "fbx",
+        "glb",
+        "lod1",
+        "unitypackage"
+      ],
+      "files": {
+        "fbx": {
+          "file": "wall-clock-office.fbx",
+          "bytes": 164316,
+          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.2.0/assets/props/wall-clock-office/wall-clock-office.fbx"
+        },
+        "lod1": {
+          "file": "wall-clock-office_lod1.fbx",
+          "bytes": 137804
+        },
+        "collider": {
+          "file": "wall-clock-office_collider.fbx",
+          "bytes": 13132
+        },
+        "glb": {
+          "file": "wall-clock-office.glb",
+          "bytes": 2108040,
+          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.2.0/assets/props/wall-clock-office/wall-clock-office.glb"
+        },
+        "unitypackage": {
+          "file": "wall-clock-office.unitypackage",
+          "bytes": 2057438,
+          "url": "https://raw.githubusercontent.com/nayuengin/cc0-props/refs/tags/v1.2.0/assets/props/wall-clock-office/wall-clock-office.unitypackage"
+        }
+      },
+      "previews": [
+        "hero",
+        "front",
+        "back",
+        "side",
+        "top",
+        "closeup"
+      ],
+      "provenance": {
+        "origin": "Original procedural geometry & Cycles-baked procedural PBR textures",
+        "license": "CC0-1.0",
+        "verified_date": "2026-12-26",
+        "script": "scripts/props/office/wall-clock-office.py"
+      },
+      "bundle_zip_bytes": 6503425,
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/wall-clock-office.zip"
     },
     {
       "id": "wall-sconce-brass",
@@ -6389,7 +7701,6 @@
       "has_lod1": true,
       "has_glass": false,
       "has_emission": true,
-      "unity_verified": true,
       "formats": [
         "collider",
         "fbx",
@@ -6427,20 +7738,6 @@
         "top",
         "closeup"
       ],
-      "review": {
-        "verdict": "PASS",
-        "rounds": 2,
-        "reviewer_model": "claude-opus-5-6 (effort:max, independent)",
-        "reviewed_at": "2026-12-25T00:00:00Z",
-        "severity_counts": {
-          "S0": 0,
-          "S1": 0,
-          "S2": 0,
-          "S3": 3
-        },
-        "blind_identification": "A brass wall light with a round backplate and stepped hub, a gooseneck arm, a domed shade holder with a knurled ring and thumbscrews, and a ribbed, softly glowing milk-glass globe. Object and use are clear at first glance.",
-        "summary": "All three round 1 S2 defects are fixed: the globe shows clear ribs, highlights and a soft glow gradient, LOD1 matches the full model without damaged brass, and the knurled ring has fine, even teeth with no burnt patch at the thumbscrew. No S0, S1 or S2 issue was found in any of the six evidence images, and the three S3 notes are optional."
-      },
       "provenance": {
         "origin": "Original procedural geometry & Cycles-baked procedural PBR textures",
         "license": "CC0-1.0",
@@ -6448,7 +7745,7 @@
         "script": "scripts/props/lighting/wall-sconce-brass.py"
       },
       "bundle_zip_bytes": 19412670,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.1.0/wall-sconce-brass.zip"
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/wall-sconce-brass.zip"
     },
     {
       "id": "wall-sconce-matte-black",
@@ -6507,7 +7804,6 @@
       "has_lod1": true,
       "has_glass": false,
       "has_emission": true,
-      "unity_verified": true,
       "formats": [
         "collider",
         "fbx",
@@ -6545,20 +7841,6 @@
         "top",
         "closeup"
       ],
-      "review": {
-        "verdict": "PASS",
-        "rounds": 2,
-        "reviewer_model": "claude-opus-5-6 (effort:max, independent)",
-        "reviewed_at": "2026-12-25T00:00:00Z",
-        "severity_counts": {
-          "S0": 0,
-          "S1": 0,
-          "S2": 0,
-          "S3": 5
-        },
-        "blind_identification": "A wall-mounted sconce: a matte black gooseneck arm on a round screwed backplate, holding a ribbed milk-glass globe under a black cup with a toothed brass ring and thumbscrews. Its purpose, wall lighting, was clear before reading any metadata.",
-        "summary": "PASS: the round 1 S2 is resolved, because the hub collar, backplate rim and thumbscrew heads now read as round, and no S0, S1 or S2 defect was found in the rest of the model. Structure, normals and all three exports check out, and the five S3 notes are optional polish."
-      },
       "provenance": {
         "origin": "Original procedural geometry & Cycles-baked procedural PBR textures",
         "license": "CC0-1.0",
@@ -6566,7 +7848,7 @@
         "script": "scripts/props/lighting/wall-sconce-matte-black.py"
       },
       "bundle_zip_bytes": 20059232,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.1.0/wall-sconce-matte-black.zip"
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/wall-sconce-matte-black.zip"
     },
     {
       "id": "wooden-bar-stool",
@@ -6623,7 +7905,6 @@
       "has_lod1": true,
       "has_glass": false,
       "has_emission": false,
-      "unity_verified": true,
       "formats": [
         "collider",
         "fbx",
@@ -6661,20 +7942,6 @@
         "top",
         "closeup"
       ],
-      "review": {
-        "verdict": "PASS",
-        "rounds": 2,
-        "reviewer_model": "claude-opus-5-6 (effort:max, independent)",
-        "reviewed_at": "2026-12-25T00:00:00Z",
-        "severity_counts": {
-          "S0": 0,
-          "S1": 0,
-          "S2": 0,
-          "S3": 3
-        },
-        "blind_identification": "A tall bar stool for a high counter: pale round wooden seat on a dark wooden collar, four splayed dark wooden legs with a turned bead near the top, and a brass foot ring held to each leg by a brass band. The object and its purpose were clear before reading metadata, and all four feet are now in frame.",
-        "summary": "PASS: all five mandatory round 1 findings are fixed; the seat screws now run 15.4 mm into the seat, each bracket is one solid with a real bore for the foot ring, the screw heads and main curves are clean, and LOD1 matches the FBX. Three optional S3 items remain: faceted rivet heads, stair-stepped walnut grain up close, and a cross-section panel that is capped incorrectly."
-      },
       "provenance": {
         "origin": "Original procedural geometry & Cycles-baked procedural PBR textures",
         "license": "CC0-1.0",
@@ -6682,7 +7949,7 @@
         "script": "scripts/props/furniture/wooden-bar-stool.py"
       },
       "bundle_zip_bytes": 30654880,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.1.0/wooden-bar-stool.zip"
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/wooden-bar-stool.zip"
     },
     {
       "id": "wooden-bar-stool-espresso",
@@ -6743,7 +8010,6 @@
       "has_lod1": true,
       "has_glass": false,
       "has_emission": false,
-      "unity_verified": true,
       "formats": [
         "collider",
         "fbx",
@@ -6781,20 +8047,6 @@
         "top",
         "closeup"
       ],
-      "review": {
-        "verdict": "PASS",
-        "rounds": 3,
-        "reviewer_model": "claude-opus-5-6 (effort:max, independent)",
-        "reviewed_at": "2026-12-25T00:00:00Z",
-        "severity_counts": {
-          "S0": 0,
-          "S1": 0,
-          "S2": 0,
-          "S3": 6
-        },
-        "blind_identification": "Recorded before opening meta.json: a tall backless bar stool in dark espresso-stained wood with a round seat, four splayed turned legs with a bead near the top, and a brass foot ring held by a brass bracket on each leg. Purpose: seating at a bar or high counter. Recognized immediately, although the review brief had already named the prop.",
-        "summary": "PASS: the brackets were rebuilt with more geometry (256 vertices and 516 triangles each, up from 220 and 444) and chamfered rims, and they now read as round in Macro 1 and 2, which resolves prior F01, the only blocking finding. Structure, grounding, normals, UVs and export parity all pass with no regression against the saved round 2 clay, macro and re-import sheets, and the six remaining S3 items are optional polish."
-      },
       "provenance": {
         "origin": "Original procedural geometry & Cycles-baked procedural PBR textures",
         "license": "CC0-1.0",
@@ -6802,7 +8054,7 @@
         "script": "scripts/props/furniture/wooden-bar-stool-espresso.py"
       },
       "bundle_zip_bytes": 29141126,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.1.0/wooden-bar-stool-espresso.zip"
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/wooden-bar-stool-espresso.zip"
     },
     {
       "id": "wooden-desk-organizer",
@@ -6851,7 +8103,6 @@
       "has_lod1": true,
       "has_glass": false,
       "has_emission": false,
-      "unity_verified": true,
       "formats": [
         "collider",
         "fbx",
@@ -6889,20 +8140,6 @@
         "top",
         "closeup"
       ],
-      "review": {
-        "verdict": "PASS",
-        "rounds": 2,
-        "reviewer_model": "claude-opus-5-6 (effort:max, independent)",
-        "reviewed_at": "2026-12-25T00:00:00Z",
-        "severity_counts": {
-          "S0": 0,
-          "S1": 0,
-          "S2": 0,
-          "S3": 2
-        },
-        "blind_identification": "Recorded before opening meta.json: a walnut desktop organizer with three stepped compartments and a partly open drawer with a brass knob, holding pencils, a red-topped notepad and a brass ruler. Purpose: storing stationery on a desk. Recognized immediately.",
-        "summary": "PASS: both blocking findings from round 1 are resolved, since the front-lip finger joints no longer have open corners and the walnut grain now reads as flat boards. No new S0 to S2 defect was found, and the two remaining items (small LOD1 saving, dark patch on the ruler) are optional polish."
-      },
       "provenance": {
         "origin": "Original procedural geometry & Cycles-baked procedural PBR textures",
         "license": "CC0-1.0",
@@ -6910,7 +8147,7 @@
         "script": "scripts/props/books-stationery/wooden-desk-organizer.py"
       },
       "bundle_zip_bytes": 13042570,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.1.0/wooden-desk-organizer.zip"
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/wooden-desk-organizer.zip"
     },
     {
       "id": "wooden-mallet-chisel",
@@ -6958,7 +8195,6 @@
       "has_lod1": true,
       "has_glass": false,
       "has_emission": false,
-      "unity_verified": true,
       "formats": [
         "collider",
         "fbx",
@@ -6996,20 +8232,6 @@
         "top",
         "closeup"
       ],
-      "review": {
-        "verdict": "PASS",
-        "rounds": 2,
-        "reviewer_model": "claude-opus-5-6 (effort:max, independent)",
-        "reviewed_at": "2026-12-25T00:00:00Z",
-        "severity_counts": {
-          "S0": 0,
-          "S1": 0,
-          "S2": 0,
-          "S3": 4
-        },
-        "blind_identification": "A square-headed wooden joiner's mallet lying on its side, its handle passing through the head and locked by two dark wedges, next to a bevel-edge chisel with a pale turned handle, a brass ferrule and a steel blade. Use: striking the chisel to cut mortises and other wood joints. Recognised immediately.",
-        "summary": "The only blocking finding from round 1 is resolved: LOD1 shows the brass ferrule again, and no regression appears in the joints, normals, UVs, grounding or re-imports. Four optional S3 items remain, three of them carried over from round 1, so the prop passes."
-      },
       "provenance": {
         "origin": "Original procedural geometry & Cycles-baked procedural PBR textures",
         "license": "CC0-1.0",
@@ -7017,7 +8239,7 @@
         "script": "scripts/props/tools/wooden-mallet-chisel.py"
       },
       "bundle_zip_bytes": 7796485,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.1.0/wooden-mallet-chisel.zip"
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/wooden-mallet-chisel.zip"
     },
     {
       "id": "work-sawhorse",
@@ -7070,7 +8292,6 @@
       "has_lod1": true,
       "has_glass": false,
       "has_emission": false,
-      "unity_verified": true,
       "formats": [
         "collider",
         "fbx",
@@ -7108,20 +8329,6 @@
         "top",
         "closeup"
       ],
-      "review": {
-        "verdict": "PASS",
-        "rounds": 2,
-        "reviewer_model": "claude-opus-5-6 (effort:max, independent)",
-        "reviewed_at": "2026-12-25T00:00:00Z",
-        "severity_counts": {
-          "S0": 0,
-          "S1": 0,
-          "S2": 0,
-          "S3": 3
-        },
-        "blind_identification": "A wooden carpenter's sawhorse: a thick top beam held by galvanised metal brackets on four splayed legs, with side ties and a slatted lower shelf. Its use, supporting timber while cutting, is clear at first sight.",
-        "summary": "Both S2 findings from round 1 are fixed: the leg grain now runs along each leg, and LOD1 shows an intact beam with brackets in the same tone as FBX and GLB. The bolted saddles, notched leg shoulders, ties and shelf form a sound load path, and only three optional S3 notes remain."
-      },
       "provenance": {
         "origin": "Original procedural geometry & Cycles-baked procedural PBR textures",
         "license": "CC0-1.0",
@@ -7129,7 +8336,7 @@
         "script": "scripts/props/tools/work-sawhorse.py"
       },
       "bundle_zip_bytes": 22870967,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.1.0/work-sawhorse.zip"
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/work-sawhorse.zip"
     },
     {
       "id": "woven-basket-pothos",
@@ -7178,7 +8385,6 @@
       "has_lod1": true,
       "has_glass": false,
       "has_emission": false,
-      "unity_verified": true,
       "formats": [
         "collider",
         "fbx",
@@ -7216,20 +8422,6 @@
         "top",
         "closeup"
       ],
-      "review": {
-        "verdict": "PASS",
-        "rounds": 2,
-        "reviewer_model": "claude-opus-5-6 (effort:max, independent)",
-        "reviewed_at": "2026-12-25T00:00:00Z",
-        "severity_counts": {
-          "S0": 0,
-          "S1": 0,
-          "S2": 0,
-          "S3": 7
-        },
-        "blind_identification": "A variegated pothos houseplant, with a mound of heart-shaped leaves and a few trailing vines, in a round coiled basket with a rope rim. One rope loop handle shows on the right; the other is hidden behind leaves. It reads at once as indoor plant decor. The review request had already named the prop, so this confirms that it is recognisable but is not a true blind test.",
-        "summary": "All four blocking findings from round 1 are resolved: every handle end is lashed to the top coil with a three-turn binding, the rim and handles read as twisted rope, the leaves have curved heart outlines, and the black slivers at the leaf joints are gone from the Right, Left and Back views. No S0, S1 or S2 issue was found in the six evidence images or metrics; seven optional S3 polish items remain, including the vine bends and LOD1 pattern shift carried over from round 1."
-      },
       "provenance": {
         "origin": "Original procedural geometry & Cycles-baked procedural PBR textures",
         "license": "CC0-1.0",
@@ -7237,7 +8429,7 @@
         "script": "scripts/props/plants/woven-basket-pothos.py"
       },
       "bundle_zip_bytes": 22027501,
-      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.1.0/woven-basket-pothos.zip"
+      "bundle_zip_url": "https://github.com/nayuengin/cc0-props/releases/download/v1.2.0/woven-basket-pothos.zip"
     }
   ]
 }
