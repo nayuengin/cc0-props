@@ -1,8 +1,8 @@
 {
   "license": "CC0-1.0",
   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
-  "updated_at_utc": "2026-12-27T09:28:56.568639+00:00",
-  "total_verified_assets": 172,
+  "updated_at_utc": "2026-12-27T12:59:48.943355+00:00",
+  "total_verified_assets": 179,
   "policy": "All assets are 100% original procedural 3D geometry and procedural Cycles-baked PBR textures dedicated to CC0 1.0 Public Domain. No non-CC0 material, copyrighted designs, or trademarks are included.",
   "entries": [
     {
@@ -737,6 +737,23 @@
       "adversarial_review_rounds": 2
     },
     {
+      "id": "essential-oil-bottle",
+      "name_en": "Amber Essential Oil Bottle",
+      "category": "wellness",
+      "license": "CC0-1.0",
+      "geometry_source": "Original procedural Blender Python script (zero third-party meshes)",
+      "texture_source": "Original procedural Blender shader nodes baked in Cycles (zero external images)",
+      "source_url": "https://github.com/nayuengin/cc0-props/blob/main/scripts/props/wellness/essential-oil-bottle.py",
+      "license_verified_date": "2026-12-27",
+      "modifications": "Modeled from primitives, UV unwrapped, procedural shaders baked to PBR maps, exported as FBX and GLB. No third-party inputs.",
+      "trademark_ip_check": "PASS (generic real-world / original design, no third-party trademarks or IP)",
+      "script_path": "scripts/props/wellness/essential-oil-bottle.py",
+      "fbx_sha256": "053509b4831c43faedc8c1527840b0dd755d980bd845f440d56bddcd59b8e8cd",
+      "glb_sha256": "945e3e21dbc554ed18d452a0f06c8d22db90617b76654ea27dfdacd4bfffa80b",
+      "adversarial_review_verdict": "PASS",
+      "adversarial_review_rounds": 2
+    },
+    {
       "id": "fiddle-leaf-planter",
       "name_en": "Fiddle-Leaf Fig in Fluted Planter",
       "category": "plants",
@@ -1434,6 +1451,23 @@
       "adversarial_review_rounds": 2
     },
     {
+      "id": "matcha-dango-tray",
+      "name_en": "Three-Color Hanami Dango on Tray",
+      "category": "food",
+      "license": "CC0-1.0",
+      "geometry_source": "Original procedural Blender Python script (zero third-party meshes)",
+      "texture_source": "Original procedural Blender shader nodes baked in Cycles (zero external images)",
+      "source_url": "https://github.com/nayuengin/cc0-props/blob/main/scripts/props/food/matcha-dango-tray.py",
+      "license_verified_date": "2026-12-27",
+      "modifications": "Modeled from primitives, UV unwrapped, procedural shaders baked to PBR maps, exported as FBX and GLB. No third-party inputs.",
+      "trademark_ip_check": "PASS (generic real-world / original design, no third-party trademarks or IP)",
+      "script_path": "scripts/props/food/matcha-dango-tray.py",
+      "fbx_sha256": "fa801429a284bae442e43faca6187fa085b68aca8349dfba27b5500dc6700c29",
+      "glb_sha256": "80a36bbe29118f7467249dc17dd897b590e8cfcedb1ade07f00a5a944e6fbf75",
+      "adversarial_review_verdict": "PASS",
+      "adversarial_review_rounds": 8
+    },
+    {
       "id": "matcha-tea-whisk-set",
       "name_en": "Matcha Chawan & Bamboo Whisk Set",
       "category": "japanese",
@@ -1740,6 +1774,23 @@
       "adversarial_review_rounds": 3
     },
     {
+      "id": "office-wastebasket",
+      "name_en": "Fluted Steel Wastebasket",
+      "category": "office",
+      "license": "CC0-1.0",
+      "geometry_source": "Original procedural Blender Python script (zero third-party meshes)",
+      "texture_source": "Original procedural Blender shader nodes baked in Cycles (zero external images)",
+      "source_url": "https://github.com/nayuengin/cc0-props/blob/main/scripts/props/office/office-wastebasket.py",
+      "license_verified_date": "2026-12-27",
+      "modifications": "Modeled from primitives, UV unwrapped, procedural shaders baked to PBR maps, exported as FBX and GLB. No third-party inputs.",
+      "trademark_ip_check": "PASS (generic real-world / original design, no third-party trademarks or IP)",
+      "script_path": "scripts/props/office/office-wastebasket.py",
+      "fbx_sha256": "06bbd343ed396e2f75d248e266eb38813a7bfb604fe2cbfc1a1e933149f74d1f",
+      "glb_sha256": "3fc7fc3fd7cbb4126953797e041bb62b3ea0f51e394c8c0c81a9f79afff9dd4a",
+      "adversarial_review_verdict": "PASS",
+      "adversarial_review_rounds": 3
+    },
+    {
       "id": "office-writing-desk",
       "name_en": "Ash Writing Desk with Leather Pull",
       "category": "office",
@@ -1804,6 +1855,23 @@
       "script_path": "scripts/props/setsubun/oni-club-decoration.py",
       "fbx_sha256": "03f009aafda67d4125dd7b167deaab7960f63adc947422a94c81b19dce0a47cc",
       "glb_sha256": "1227d355e8f02196511d9e95d7ab34e913e7bdf55d26356d4898d0a03af1f41a",
+      "adversarial_review_verdict": "PASS",
+      "adversarial_review_rounds": 2
+    },
+    {
+      "id": "oni-drum",
+      "name_en": "Vermilion Oni Drum",
+      "category": "setsubun",
+      "license": "CC0-1.0",
+      "geometry_source": "Original procedural Blender Python script (zero third-party meshes)",
+      "texture_source": "Original procedural Blender shader nodes baked in Cycles (zero external images)",
+      "source_url": "https://github.com/nayuengin/cc0-props/blob/main/scripts/props/setsubun/oni-drum.py",
+      "license_verified_date": "2026-12-27",
+      "modifications": "Modeled from primitives, UV unwrapped, procedural shaders baked to PBR maps, exported as FBX and GLB. No third-party inputs.",
+      "trademark_ip_check": "PASS (generic real-world / original design, no third-party trademarks or IP)",
+      "script_path": "scripts/props/setsubun/oni-drum.py",
+      "fbx_sha256": "6e3e162d6c890d3ce6a3dda928ca23dcf3c727cdc841ef3d202cbc6da2dd0cdb",
+      "glb_sha256": "eaad0d4c65f1c87924c9bd7500f613c402e12e8fc596986696c641072e9c6c8e",
       "adversarial_review_verdict": "PASS",
       "adversarial_review_rounds": 2
     },
@@ -2080,6 +2148,23 @@
       "adversarial_review_rounds": 2
     },
     {
+      "id": "roadside-delineator",
+      "name_en": "Flexible Lane Post",
+      "category": "vehicle-props",
+      "license": "CC0-1.0",
+      "geometry_source": "Original procedural Blender Python script (zero third-party meshes)",
+      "texture_source": "Original procedural Blender shader nodes baked in Cycles (zero external images)",
+      "source_url": "https://github.com/nayuengin/cc0-props/blob/main/scripts/props/vehicle-props/roadside-delineator.py",
+      "license_verified_date": "2026-12-27",
+      "modifications": "Modeled from primitives, UV unwrapped, procedural shaders baked to PBR maps, exported as FBX and GLB. No third-party inputs.",
+      "trademark_ip_check": "PASS (generic real-world / original design, no third-party trademarks or IP)",
+      "script_path": "scripts/props/vehicle-props/roadside-delineator.py",
+      "fbx_sha256": "6dd08cc0677b54de13ad79a4bf9128fecc59b8f3cccae71c570c011bbaf41aa5",
+      "glb_sha256": "eabc7b47141d4c587b675f283fb5e299a5940f1d0b6ed2413f9ef46b051a8d1c",
+      "adversarial_review_verdict": "PASS",
+      "adversarial_review_rounds": 4
+    },
+    {
       "id": "roasted-bean-masu",
       "name_en": "Roasted Soybeans in a Masu",
       "category": "setsubun",
@@ -2095,6 +2180,23 @@
       "glb_sha256": "e7c6c964250ddd773b472f0a45752e81fc096aa1aba92baaa3703197dc7f74a3",
       "adversarial_review_verdict": "PASS",
       "adversarial_review_rounds": 2
+    },
+    {
+      "id": "round-pedestal-table",
+      "name_en": "Walnut Pedestal Table",
+      "category": "furniture",
+      "license": "CC0-1.0",
+      "geometry_source": "Original procedural Blender Python script (zero third-party meshes)",
+      "texture_source": "Original procedural Blender shader nodes baked in Cycles (zero external images)",
+      "source_url": "https://github.com/nayuengin/cc0-props/blob/main/scripts/props/furniture/round-pedestal-table.py",
+      "license_verified_date": "2026-12-27",
+      "modifications": "Modeled from primitives, UV unwrapped, procedural shaders baked to PBR maps, exported as FBX and GLB. No third-party inputs.",
+      "trademark_ip_check": "PASS (generic real-world / original design, no third-party trademarks or IP)",
+      "script_path": "scripts/props/furniture/round-pedestal-table.py",
+      "fbx_sha256": "54118a0d3e59c9720a4a5f700e48d510e54ac1279e704907292b4b20eb5d0e15",
+      "glb_sha256": "38c01832a4c209ba833e7ba626ccf8613337e472f3845d4f27d0ac6ab11ebd51",
+      "adversarial_review_verdict": "PASS",
+      "adversarial_review_rounds": 1
     },
     {
       "id": "sardine-platter",
@@ -2911,6 +3013,23 @@
       "glb_sha256": "80b2aeadad9a8234a8973c44a68297ee282b41c5e7c610404b0fc41af24d7981",
       "adversarial_review_verdict": "PASS",
       "adversarial_review_rounds": 2
+    },
+    {
+      "id": "yunomi-teacup",
+      "name_en": "Blue-Glazed Yunomi",
+      "category": "japanese",
+      "license": "CC0-1.0",
+      "geometry_source": "Original procedural Blender Python script (zero third-party meshes)",
+      "texture_source": "Original procedural Blender shader nodes baked in Cycles (zero external images)",
+      "source_url": "https://github.com/nayuengin/cc0-props/blob/main/scripts/props/japanese/yunomi-teacup.py",
+      "license_verified_date": "2026-12-27",
+      "modifications": "Modeled from primitives, UV unwrapped, procedural shaders baked to PBR maps, exported as FBX and GLB. No third-party inputs.",
+      "trademark_ip_check": "PASS (generic real-world / original design, no third-party trademarks or IP)",
+      "script_path": "scripts/props/japanese/yunomi-teacup.py",
+      "fbx_sha256": "f4201e1df3dd91cb5fff26d1de5013eba6a5fed551888bfa97d37a0141065c22",
+      "glb_sha256": "5388f8e079d65341723ef582a16eb82461f370fe5da443f473691069fdbf0d92",
+      "adversarial_review_verdict": "PASS",
+      "adversarial_review_rounds": 3
     },
     {
       "id": "zodiac-sheep-figurine",

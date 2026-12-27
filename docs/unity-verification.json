@@ -1,8 +1,8 @@
 {
   "unityVersion": "2022.3.22f1",
-  "verifiedAtUtc": "2026-12-27T09:28:01.4496441Z",
-  "totalProps": 172,
-  "passedProps": 172,
+  "verifiedAtUtc": "2026-12-27T12:30:53.0158877Z",
+  "totalProps": 179,
+  "passedProps": 179,
   "results": [
     {
       "propId": "acoustic-desk-divider",
@@ -1675,6 +1675,50 @@
       "unityPackageExported": true,
       "unityPackageBytes": 5153427,
       "materialsBound": true
+    },
+    {
+      "propId": "essential-oil-bottle",
+      "category": "wellness",
+      "ok": true,
+      "error": "",
+      "vertexCount": 1386,
+      "triangleCount": 1984,
+      "subMeshCount": 1,
+      "hasUV0": true,
+      "hasUV2": true,
+      "hasValidNormals": true,
+      "boundsMin": [
+        -0.014999999664723873,
+        0.0,
+        -0.014999999664723873
+      ],
+      "boundsMax": [
+        0.014999999664723873,
+        0.07500000298023224,
+        0.014999999664723873
+      ],
+      "dimensionsM": [
+        0.029999999329447746,
+        0.07500000298023224,
+        0.029999999329447746
+      ],
+      "groundedOk": true,
+      "hasLod1": true,
+      "hasCollider": true,
+      "colliderCount": 1,
+      "colliderMin": [
+        -0.015250000171363354,
+        0.0,
+        -0.015250000171363354
+      ],
+      "colliderMax": [
+        0.015250000171363354,
+        0.07500000298023224,
+        0.015250000171363354
+      ],
+      "materialsBound": true,
+      "unityPackageExported": true,
+      "unityPackageBytes": 1461973
     },
     {
       "propId": "fiddle-leaf-planter",
@@ -3371,6 +3415,50 @@
       "unityPackageBytes": 3200306
     },
     {
+      "propId": "matcha-dango-tray",
+      "category": "food",
+      "ok": true,
+      "error": "",
+      "vertexCount": 2015,
+      "triangleCount": 1984,
+      "subMeshCount": 1,
+      "hasUV0": true,
+      "hasUV2": true,
+      "hasValidNormals": true,
+      "boundsMin": [
+        -0.1200999990105629,
+        0.0,
+        -0.041099999099969864
+      ],
+      "boundsMax": [
+        0.1200999990105629,
+        0.04791000112891197,
+        0.041099999099969864
+      ],
+      "dimensionsM": [
+        0.2401999980211258,
+        0.04791000112891197,
+        0.08219999819993973
+      ],
+      "groundedOk": true,
+      "hasLod1": true,
+      "hasCollider": true,
+      "colliderCount": 1,
+      "colliderMin": [
+        -0.1201058179140091,
+        0.0,
+        -0.041078437119722366
+      ],
+      "colliderMax": [
+        0.12010587751865387,
+        0.047912318259477615,
+        0.04110586270689964
+      ],
+      "materialsBound": true,
+      "unityPackageExported": true,
+      "unityPackageBytes": 2095989
+    },
+    {
       "propId": "matcha-tea-whisk-set",
       "category": "japanese",
       "ok": true,
@@ -4053,6 +4141,50 @@
       "unityPackageBytes": 2793897
     },
     {
+      "propId": "office-wastebasket",
+      "category": "office",
+      "ok": true,
+      "error": "",
+      "vertexCount": 1087,
+      "triangleCount": 1960,
+      "subMeshCount": 1,
+      "hasUV0": true,
+      "hasUV2": true,
+      "hasValidNormals": true,
+      "boundsMin": [
+        -0.12700000405311584,
+        0.0,
+        -0.12700000405311584
+      ],
+      "boundsMax": [
+        0.12700000405311584,
+        0.30000001192092896,
+        0.12700000405311584
+      ],
+      "dimensionsM": [
+        0.2540000081062317,
+        0.30000001192092896,
+        0.2540000081062317
+      ],
+      "groundedOk": true,
+      "hasLod1": true,
+      "hasCollider": true,
+      "colliderCount": 1,
+      "colliderMin": [
+        -0.12890000641345978,
+        0.0,
+        -0.12890000641345978
+      ],
+      "colliderMax": [
+        0.12890000641345978,
+        0.30000001192092896,
+        0.12890000641345978
+      ],
+      "materialsBound": true,
+      "unityPackageExported": true,
+      "unityPackageBytes": 1985954
+    },
+    {
       "propId": "office-writing-desk",
       "category": "office",
       "ok": true,
@@ -4227,6 +4359,50 @@
       "materialsBound": true,
       "unityPackageExported": true,
       "unityPackageBytes": 1970853
+    },
+    {
+      "propId": "oni-drum",
+      "category": "setsubun",
+      "ok": true,
+      "error": "",
+      "vertexCount": 1369,
+      "triangleCount": 1984,
+      "subMeshCount": 1,
+      "hasUV0": true,
+      "hasUV2": true,
+      "hasValidNormals": true,
+      "boundsMin": [
+        -0.08699999749660492,
+        0.0,
+        -0.08699999749660492
+      ],
+      "boundsMax": [
+        0.08699999749660492,
+        0.18000000715255737,
+        0.08699999749660492
+      ],
+      "dimensionsM": [
+        0.17399999499320984,
+        0.18000000715255737,
+        0.17399999499320984
+      ],
+      "groundedOk": true,
+      "hasLod1": true,
+      "hasCollider": true,
+      "colliderCount": 1,
+      "colliderMin": [
+        -0.08829999715089798,
+        0.0,
+        -0.08829999715089798
+      ],
+      "colliderMax": [
+        0.08829999715089798,
+        0.18000000715255737,
+        0.08830001205205917
+      ],
+      "materialsBound": true,
+      "unityPackageExported": true,
+      "unityPackageBytes": 2056643
     },
     {
       "propId": "oni-festival-mask",
@@ -4845,6 +5021,50 @@
       "materialsBound": true
     },
     {
+      "propId": "roadside-delineator",
+      "category": "vehicle-props",
+      "ok": true,
+      "error": "",
+      "vertexCount": 1116,
+      "triangleCount": 1984,
+      "subMeshCount": 1,
+      "hasUV0": true,
+      "hasUV2": true,
+      "hasValidNormals": true,
+      "boundsMin": [
+        -0.12999999523162842,
+        0.0,
+        -0.12999999523162842
+      ],
+      "boundsMax": [
+        0.12999999523162842,
+        0.75,
+        0.12999999523162842
+      ],
+      "dimensionsM": [
+        0.25999999046325684,
+        0.75,
+        0.25999999046325684
+      ],
+      "groundedOk": true,
+      "hasLod1": true,
+      "hasCollider": true,
+      "colliderCount": 2,
+      "colliderMin": [
+        -0.13300000131130219,
+        0.0,
+        -0.13300000131130219
+      ],
+      "colliderMax": [
+        0.13300000131130219,
+        0.75,
+        0.13300000131130219
+      ],
+      "materialsBound": true,
+      "unityPackageExported": true,
+      "unityPackageBytes": 1551394
+    },
+    {
       "propId": "roasted-bean-masu",
       "category": "setsubun",
       "ok": true,
@@ -4887,6 +5107,50 @@
       "materialsBound": true,
       "unityPackageExported": true,
       "unityPackageBytes": 3001003
+    },
+    {
+      "propId": "round-pedestal-table",
+      "category": "furniture",
+      "ok": true,
+      "error": "",
+      "vertexCount": 4517,
+      "triangleCount": 7920,
+      "subMeshCount": 1,
+      "hasUV0": true,
+      "hasUV2": true,
+      "hasValidNormals": true,
+      "boundsMin": [
+        -0.42500001192092896,
+        0.0,
+        -0.42500001192092896
+      ],
+      "boundsMax": [
+        0.42500001192092896,
+        0.7200000286102295,
+        0.42500001192092896
+      ],
+      "dimensionsM": [
+        0.8500000238418579,
+        0.7200000286102295,
+        0.8500000238418579
+      ],
+      "groundedOk": true,
+      "hasLod1": true,
+      "hasCollider": true,
+      "colliderCount": 4,
+      "colliderMin": [
+        -0.4309999942779541,
+        0.0,
+        -0.4309999942779541
+      ],
+      "colliderMax": [
+        0.4309999942779541,
+        0.7200000286102295,
+        0.4309999942779541
+      ],
+      "materialsBound": true,
+      "unityPackageExported": true,
+      "unityPackageBytes": 11915033
     },
     {
       "propId": "sardine-platter",
@@ -6801,6 +7065,50 @@
       "unityPackageExported": true,
       "unityPackageBytes": 7261018,
       "materialsBound": true
+    },
+    {
+      "propId": "yunomi-teacup",
+      "category": "japanese",
+      "ok": true,
+      "error": "",
+      "vertexCount": 1073,
+      "triangleCount": 1944,
+      "subMeshCount": 1,
+      "hasUV0": true,
+      "hasUV2": true,
+      "hasValidNormals": true,
+      "boundsMin": [
+        -0.04100000113248825,
+        0.0,
+        -0.04100000113248825
+      ],
+      "boundsMax": [
+        0.04100000113248825,
+        0.09000000357627869,
+        0.04100000113248825
+      ],
+      "dimensionsM": [
+        0.0820000022649765,
+        0.09000000357627869,
+        0.0820000022649765
+      ],
+      "groundedOk": true,
+      "hasLod1": true,
+      "hasCollider": true,
+      "colliderCount": 1,
+      "colliderMin": [
+        -0.041600000113248825,
+        0.0,
+        -0.041600000113248825
+      ],
+      "colliderMax": [
+        0.041600000113248825,
+        0.09000000357627869,
+        0.04160000756382942
+      ],
+      "materialsBound": true,
+      "unityPackageExported": true,
+      "unityPackageBytes": 2242031
     },
     {
       "propId": "zodiac-sheep-figurine",

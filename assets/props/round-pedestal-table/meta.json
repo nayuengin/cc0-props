@@ -1,0 +1,60 @@
+{
+  "id": "round-pedestal-table",
+  "name_ja": "一本脚の丸テーブル",
+  "name_en": "Walnut Pedestal Table",
+  "category": "furniture",
+  "budget_tier": "furniture",
+  "tags": [
+    "カフェテーブル",
+    "丸テーブル",
+    "一本脚",
+    "机",
+    "テーブル",
+    "家具",
+    "くるみ",
+    "真鍮",
+    "食卓",
+    "cafe",
+    "bistro",
+    "round",
+    "table",
+    "walnut",
+    "pedestal",
+    "brass",
+    "furniture"
+  ],
+  "description_ja": "くるみ材の天板に濃い色の木を輪の形にはめ込んだカフェテーブル。真鍮の一本脚が支え、足元に椅子を寄せられる。",
+  "description_en": "A round walnut cafe table with a dark inlay, satin brass column and wide cast foot. The open space beneath the top leaves room for chairs.",
+  "license": "CC0-1.0",
+  "triangles": 7920,
+  "lod1_triangles": 4752,
+  "collider_triangles": 600,
+  "dimensions_m": [
+    0.85,
+    0.85,
+    0.72
+  ],
+  "texture_resolution": 2048,
+  "has_lod1": true,
+  "has_glass": false,
+  "has_emission": false,
+  "formats": [
+    "fbx",
+    "glb",
+    "collider",
+    "lod1",
+    "unitypackage"
+  ],
+  "pbr_maps": [
+    "albedo",
+    "ao",
+    "metallic",
+    "metallic_smoothness",
+    "normal",
+    "roughness"
+  ],
+  "script_path": "scripts/props/furniture/round-pedestal-table.py",
+  "hard_gate_pass": true,
+  "unity_verified": true,
+  "unity_version": "2022.3.22f1"
+}

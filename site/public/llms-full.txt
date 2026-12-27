@@ -4,7 +4,7 @@
 > Repository: https://github.com/nayuengin/cc0-props
 > License: CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/) — Commercial use OK, modification & redistribution OK, no credit/attribution required.
 > Curator: nayuengin (https://github.com/nayuengin)
-> Total Models: 172 across 21 categories (Release v1.6.1)
+> Total Models: 179 across 21 categories (Release v1.6.2)
 
 ## 1. Technical Standards Unified Across All Models
 
@@ -43,29 +43,29 @@
 
 ## 3. Category Bulk Packs (21 Categories)
 
-- **家具 (Furniture)** (`furniture`): 10 models | Page: https://nayuengin.github.io/cc0-props/category/furniture/ | Bulk ZIP (265.2 MB): https://cc0-assets.nayuengin.dev/packs/furniture/5d839282/cc0-props-furniture.zip
+- **家具 (Furniture)** (`furniture`): 11 models | Page: https://nayuengin.github.io/cc0-props/category/furniture/ | Bulk ZIP (301.7 MB): https://cc0-assets.nayuengin.dev/packs/furniture/551b1fa2/cc0-props-furniture.zip
 - **照明 (Lighting)** (`lighting`): 8 models | Page: https://nayuengin.github.io/cc0-props/category/lighting/ | Bulk ZIP (147.3 MB): https://cc0-assets.nayuengin.dev/packs/lighting/3e9c21a3/cc0-props-lighting.zip
 - **キッチン・食器 (Kitchen & Tableware)** (`kitchen`): 8 models | Page: https://nayuengin.github.io/cc0-props/category/kitchen/ | Bulk ZIP (111.6 MB): https://cc0-assets.nayuengin.dev/packs/kitchen/89cba311/cc0-props-kitchen.zip
-- **食品 (Food & Drink)** (`food`): 3 models | Page: https://nayuengin.github.io/cc0-props/category/food/ | Bulk ZIP (32.6 MB): https://cc0-assets.nayuengin.dev/packs/food/8abc92d4/cc0-props-food.zip
+- **食品 (Food & Drink)** (`food`): 4 models | Page: https://nayuengin.github.io/cc0-props/category/food/ | Bulk ZIP (38.7 MB): https://cc0-assets.nayuengin.dev/packs/food/c1c75ec4/cc0-props-food.zip
 - **本・文具 (Books & Stationery)** (`books-stationery`): 6 models | Page: https://nayuengin.github.io/cc0-props/category/books-stationery/ | Bulk ZIP (125.0 MB): https://cc0-assets.nayuengin.dev/packs/books-stationery/726b3d34/cc0-props-books-stationery.zip
 - **植物 (Plants & Greenery)** (`plants`): 4 models | Page: https://nayuengin.github.io/cc0-props/category/plants/ | Bulk ZIP (90.5 MB): https://cc0-assets.nayuengin.dev/packs/plants/7f1192ac/cc0-props-plants.zip
 - **工具 (Tools & Workshop)** (`tools`): 6 models | Page: https://nayuengin.github.io/cc0-props/category/tools/ | Bulk ZIP (70.0 MB): https://cc0-assets.nayuengin.dev/packs/tools/dde2b032/cc0-props-tools.zip
 - **家電 (Electronics & Appliances)** (`electronics`): 7 models | Page: https://nayuengin.github.io/cc0-props/category/electronics/ | Bulk ZIP (90.9 MB): https://cc0-assets.nayuengin.dev/packs/electronics/41de72e6/cc0-props-electronics.zip
-- **乗り物小物 (Vehicle & Street Props)** (`vehicle-props`): 5 models | Page: https://nayuengin.github.io/cc0-props/category/vehicle-props/ | Bulk ZIP (44.5 MB): https://cc0-assets.nayuengin.dev/packs/vehicle-props/3cf86cfc/cc0-props-vehicle-props.zip
+- **乗り物小物 (Vehicle & Street Props)** (`vehicle-props`): 6 models | Page: https://nayuengin.github.io/cc0-props/category/vehicle-props/ | Bulk ZIP (49.3 MB): https://cc0-assets.nayuengin.dev/packs/vehicle-props/ae25a6b2/cc0-props-vehicle-props.zip
 - **ファンタジー (Fantasy & RPG)** (`fantasy`): 4 models | Page: https://nayuengin.github.io/cc0-props/category/fantasy/ | Bulk ZIP (83.4 MB): https://cc0-assets.nayuengin.dev/packs/fantasy/35f66e6f/cc0-props-fantasy.zip
-- **和風 (Japanese & Traditional)** (`japanese`): 6 models | Page: https://nayuengin.github.io/cc0-props/category/japanese/ | Bulk ZIP (144.1 MB): https://cc0-assets.nayuengin.dev/packs/japanese/b5ba31eb/cc0-props-japanese.zip
+- **和風 (Japanese & Traditional)** (`japanese`): 7 models | Page: https://nayuengin.github.io/cc0-props/category/japanese/ | Bulk ZIP (150.9 MB): https://cc0-assets.nayuengin.dev/packs/japanese/5cf09f24/cc0-props-japanese.zip
 - **季節物 (Seasonal & Holiday)** (`seasonal`): 6 models | Page: https://nayuengin.github.io/cc0-props/category/seasonal/ | Bulk ZIP (70.9 MB): https://cc0-assets.nayuengin.dev/packs/seasonal/a794673a/cc0-props-seasonal.zip
-- **オフィス (Office)** (`office`): 23 models | Page: https://nayuengin.github.io/cc0-props/category/office/ | Bulk ZIP (327.3 MB): https://cc0-assets.nayuengin.dev/packs/office/2060d65b/cc0-props-office.zip
+- **オフィス (Office)** (`office`): 24 models | Page: https://nayuengin.github.io/cc0-props/category/office/ | Bulk ZIP (333.4 MB): https://cc0-assets.nayuengin.dev/packs/office/45565524/cc0-props-office.zip
 - **正月 (Japanese New Year)** (`new-year`): 18 models | Page: https://nayuengin.github.io/cc0-props/category/new-year/ | Bulk ZIP (114.2 MB): https://cc0-assets.nayuengin.dev/packs/new-year/c636390f/cc0-props-new-year.zip
-- **節分 (Setsubun)** (`setsubun`): 15 models | Page: https://nayuengin.github.io/cc0-props/category/setsubun/ | Bulk ZIP (127.2 MB): https://cc0-assets.nayuengin.dev/packs/setsubun/bb48ea57/cc0-props-setsubun.zip
+- **節分 (Setsubun)** (`setsubun`): 16 models | Page: https://nayuengin.github.io/cc0-props/category/setsubun/ | Bulk ZIP (133.4 MB): https://cc0-assets.nayuengin.dev/packs/setsubun/e90de698/cc0-props-setsubun.zip
 - **ひな祭り (Hinamatsuri)** (`hinamatsuri`): 15 models | Page: https://nayuengin.github.io/cc0-props/category/hinamatsuri/ | Bulk ZIP (93.7 MB): https://cc0-assets.nayuengin.dev/packs/hinamatsuri/1aec2671/cc0-props-hinamatsuri.zip
-- **浴室・洗面 (Bath & Vanity)** (`wellness`): 6 models | Page: https://nayuengin.github.io/cc0-props/category/wellness/ | Bulk ZIP (29.2 MB): https://cc0-assets.nayuengin.dev/packs/wellness/cfa82788/cc0-props-wellness.zip
+- **浴室・洗面 (Bath & Vanity)** (`wellness`): 7 models | Page: https://nayuengin.github.io/cc0-props/category/wellness/ | Bulk ZIP (33.7 MB): https://cc0-assets.nayuengin.dev/packs/wellness/8e062c6c/cc0-props-wellness.zip
 - **アウトドア (Outdoors)** (`outdoors`): 6 models | Page: https://nayuengin.github.io/cc0-props/category/outdoors/ | Bulk ZIP (73.9 MB): https://cc0-assets.nayuengin.dev/packs/outdoors/702dcd78/cc0-props-outdoors.zip
 - **スポーツ・楽器 (Sports & Music)** (`leisure`): 7 models | Page: https://nayuengin.github.io/cc0-props/category/leisure/ | Bulk ZIP (45.5 MB): https://cc0-assets.nayuengin.dev/packs/leisure/064d790d/cc0-props-leisure.zip
 - **実験器具 (Laboratory)** (`laboratory`): 4 models | Page: https://nayuengin.github.io/cc0-props/category/laboratory/ | Bulk ZIP (12.5 MB): https://cc0-assets.nayuengin.dev/packs/laboratory/7049a8c2/cc0-props-laboratory.zip
 - **うんこ (Poop)** (`unko`): 5 models | Page: https://nayuengin.github.io/cc0-props/category/unko/ | Bulk ZIP (34.9 MB): https://cc0-assets.nayuengin.dev/packs/unko/37df3a31/cc0-props-unko.zip
 
-## 4. Complete 3D Props Specifications (172 Models)
+## 4. Complete 3D Props Specifications (179 Models)
 
 ### 吸音フェルトの卓上仕切り / Acoustic Felt Desk Divider (`acoustic-desk-divider`)
 - **Canonical Page**: https://nayuengin.github.io/cc0-props/props/acoustic-desk-divider/
@@ -755,6 +755,22 @@
 - **Download GLB (5.4 MB)**: https://cc0-assets.nayuengin.dev/props/espresso-machine-compact-cream/a05f59d5/espresso-machine-compact-cream.glb
 - **Download FBX (462 KB)**: https://cc0-assets.nayuengin.dev/props/espresso-machine-compact-cream/a05f59d5/espresso-machine-compact-cream.fbx
 
+### 精油の遮光瓶 / Amber Essential Oil Bottle (`essential-oil-bottle`)
+- **Canonical Page**: https://nayuengin.github.io/cc0-props/props/essential-oil-bottle/
+- **Category**: 浴室・洗面 / Bath & Vanity (`wellness`)
+- **License**: CC0 1.0 Public Domain (Commercial OK, No Attribution Required)
+- **Description (JA)**: 三枚の葉を描いた生成りのラベルを巻いた、琥珀色の精油瓶。黒いキャップには指がかかる縦溝があり、根元に開封リングが付いている。
+- **Description (EN)**: Three leaves on an unbleached paper label wrap around a dark amber oil bottle. The black cap has a ribbed grip and a narrow tamper band.
+- **Geometry**: LOD0 `1,984 tris` | LOD1 `1,240 tris` | Collider `160 tris`
+- **Dimensions (W × D × H)**: `0.030 × 0.030 × 0.075 m` (3×3×7.5 cm)
+- **PBR Textures**: `1024px` (albedo, ao, metallic, metallic_smoothness, normal, roughness)
+- **Tags**: アロマ, 精油, オイル, 遮光瓶, 小瓶, 葉, 雑貨, aromatherapy, essential oil, amber, bottle, vial, spa
+- **Preview Image**: https://cc0-assets.nayuengin.dev/props/essential-oil-bottle/dd7f29d7/previews/hero.webp
+- **Download Complete ZIP (4.5 MB)**: https://cc0-assets.nayuengin.dev/props/essential-oil-bottle/dd7f29d7/essential-oil-bottle.zip
+- **Download UnityPackage (1.4 MB)**: https://cc0-assets.nayuengin.dev/props/essential-oil-bottle/dd7f29d7/essential-oil-bottle.unitypackage
+- **Download GLB (1.5 MB)**: https://cc0-assets.nayuengin.dev/props/essential-oil-bottle/dd7f29d7/essential-oil-bottle.glb
+- **Download FBX (141 KB)**: https://cc0-assets.nayuengin.dev/props/essential-oil-bottle/dd7f29d7/essential-oil-bottle.fbx
+
 ### 縦溝セラミック鉢のカシワバゴムノキ / Fiddle-Leaf Fig in Fluted Planter (`fiddle-leaf-planter`)
 - **Canonical Page**: https://nayuengin.github.io/cc0-props/props/fiddle-leaf-planter/
 - **Category**: 植物 / Plants & Greenery (`plants`)
@@ -1411,6 +1427,22 @@
 - **Download GLB (3.2 MB)**: https://cc0-assets.nayuengin.dev/props/maracas-pair/b630198a/maracas-pair.glb
 - **Download FBX (147 KB)**: https://cc0-assets.nayuengin.dev/props/maracas-pair/b630198a/maracas-pair.fbx
 
+### 杉の小盆にのせた三色団子 / Three-Color Hanami Dango on Tray (`matcha-dango-tray`)
+- **Canonical Page**: https://nayuengin.github.io/cc0-props/props/matcha-dango-tray/
+- **Category**: 食品 / Food & Drink (`food`)
+- **License**: CC0 1.0 Public Domain (Commercial OK, No Attribution Required)
+- **Description (JA)**: 桜色・白・抹茶色の三色団子を平たい持ち手の竹串に通し、二つ折りの懐紙を敷いた杉の角盆にのせた花見団子。盆の縁は留め継ぎで、底に低い桟足が付いている。
+- **Description (EN)**: A bamboo skewer of pink, white and matcha dango on folded kaishi paper in a cedar tray with a mitred lip, walnut corner keys and low runner feet.
+- **Geometry**: LOD0 `1,984 tris` | LOD1 `1,496 tris` | Collider `72 tris`
+- **Dimensions (W × D × H)**: `0.240 × 0.082 × 0.048 m` (24×8.2×4.8 cm)
+- **PBR Textures**: `1024px` (albedo, ao, metallic, metallic_smoothness, normal, roughness)
+- **Tags**: 団子, 三色団子, 花見, 和菓子, 木皿, 懐紙, 竹串, dango, hanami, wagashi, mochi, cedar tray, japanese food
+- **Preview Image**: https://cc0-assets.nayuengin.dev/props/matcha-dango-tray/b22b5751/previews/hero.webp
+- **Download Complete ZIP (6.1 MB)**: https://cc0-assets.nayuengin.dev/props/matcha-dango-tray/b22b5751/matcha-dango-tray.zip
+- **Download UnityPackage (2.0 MB)**: https://cc0-assets.nayuengin.dev/props/matcha-dango-tray/b22b5751/matcha-dango-tray.unitypackage
+- **Download GLB (1.9 MB)**: https://cc0-assets.nayuengin.dev/props/matcha-dango-tray/b22b5751/matcha-dango-tray.glb
+- **Download FBX (228 KB)**: https://cc0-assets.nayuengin.dev/props/matcha-dango-tray/b22b5751/matcha-dango-tray.fbx
+
 ### 黒楽茶碗と茶筅の茶道セット / Matcha Chawan & Bamboo Whisk Set (`matcha-tea-whisk-set`)
 - **Canonical Page**: https://nayuengin.github.io/cc0-props/props/matcha-tea-whisk-set/
 - **Category**: 和風 / Japanese & Traditional (`japanese`)
@@ -1699,6 +1731,22 @@
 - **Download GLB (2.7 MB)**: https://cc0-assets.nayuengin.dev/props/office-umbrella-stand/c0b84b0d/office-umbrella-stand.glb
 - **Download FBX (282 KB)**: https://cc0-assets.nayuengin.dev/props/office-umbrella-stand/c0b84b0d/office-umbrella-stand.fbx
 
+### 青緑のごみ箱 / Fluted Steel Wastebasket (`office-wastebasket`)
+- **Canonical Page**: https://nayuengin.github.io/cc0-props/props/office-wastebasket/
+- **Category**: オフィス / Office (`office`)
+- **License**: CC0 1.0 Public Domain (Commercial OK, No Attribution Required)
+- **Description (JA)**: 机の下に置ける鋼板製のごみ箱。細い縦筋を入れた胴に金の線を一周引き、底には黒いゴムを巻いた。
+- **Description (EN)**: A tapered steel wastebasket in deep teal, with fluted sides, a fine brass stripe and a rubber foot.
+- **Geometry**: LOD0 `1,960 tris` | LOD1 `1,400 tris` | Collider `120 tris`
+- **Dimensions (W × D × H)**: `0.254 × 0.254 × 0.300 m` (25.4×25.4×30 cm)
+- **PBR Textures**: `1024px` (albedo, ao, metallic, metallic_smoothness, normal, roughness)
+- **Tags**: ごみ箱, ゴミ箱, くずかご, 事務所, オフィス, スチール, wastebasket, bin, office, waste, trash, steel
+- **Preview Image**: https://cc0-assets.nayuengin.dev/props/office-wastebasket/af6b25ec/previews/hero.webp
+- **Download Complete ZIP (6.1 MB)**: https://cc0-assets.nayuengin.dev/props/office-wastebasket/af6b25ec/office-wastebasket.zip
+- **Download UnityPackage (1.9 MB)**: https://cc0-assets.nayuengin.dev/props/office-wastebasket/af6b25ec/office-wastebasket.unitypackage
+- **Download GLB (2.0 MB)**: https://cc0-assets.nayuengin.dev/props/office-wastebasket/af6b25ec/office-wastebasket.glb
+- **Download FBX (140 KB)**: https://cc0-assets.nayuengin.dev/props/office-wastebasket/af6b25ec/office-wastebasket.fbx
+
 ### 革の引き手の木製デスク / Ash Writing Desk with Leather Pull (`office-writing-desk`)
 - **Canonical Page**: https://nayuengin.github.io/cc0-props/props/office-writing-desk/
 - **Category**: オフィス / Office (`office`)
@@ -1762,6 +1810,22 @@
 - **Download UnityPackage (1.9 MB)**: https://cc0-assets.nayuengin.dev/props/oni-club-decoration/9039769b/oni-club-decoration.unitypackage
 - **Download GLB (2.0 MB)**: https://cc0-assets.nayuengin.dev/props/oni-club-decoration/9039769b/oni-club-decoration.glb
 - **Download FBX (153 KB)**: https://cc0-assets.nayuengin.dev/props/oni-club-decoration/9039769b/oni-club-decoration.fbx
+
+### 朱塗りの鬼太鼓 / Vermilion Oni Drum (`oni-drum`)
+- **Canonical Page**: https://nayuengin.github.io/cc0-props/props/oni-drum/
+- **Category**: 節分 / Setsubun (`setsubun`)
+- **License**: CC0 1.0 Public Domain (Commercial OK, No Attribution Required)
+- **Description (JA)**: 節分の鬼をイメージした小ぶりの太鼓。朱塗りの胴に金の山形を描き、上下の張り皮に黒い鋲を並べた。
+- **Description (EN)**: A small festival drum with tacked hide heads, a vermilion lacquered body and a band of gold chevrons.
+- **Geometry**: LOD0 `1,984 tris` | LOD1 `1,440 tris` | Collider `400 tris`
+- **Dimensions (W × D × H)**: `0.174 × 0.174 × 0.180 m` (17.4×17.4×18 cm)
+- **PBR Textures**: `1024px` (albedo, ao, metallic, metallic_smoothness, normal, roughness)
+- **Tags**: 節分, 鬼, 和太鼓, 太鼓, 祭り, 打楽器, 朱塗り, oni, drum, taiko, percussion, festival
+- **Preview Image**: https://cc0-assets.nayuengin.dev/props/oni-drum/fbe86f83/previews/hero.webp
+- **Download Complete ZIP (6.2 MB)**: https://cc0-assets.nayuengin.dev/props/oni-drum/fbe86f83/oni-drum.zip
+- **Download UnityPackage (2.0 MB)**: https://cc0-assets.nayuengin.dev/props/oni-drum/fbe86f83/oni-drum.unitypackage
+- **Download GLB (2.0 MB)**: https://cc0-assets.nayuengin.dev/props/oni-drum/fbe86f83/oni-drum.glb
+- **Download FBX (163 KB)**: https://cc0-assets.nayuengin.dev/props/oni-drum/fbe86f83/oni-drum.fbx
 
 ### 節分の赤鬼面 / Red Oni Festival Mask (`oni-festival-mask`)
 - **Canonical Page**: https://nayuengin.github.io/cc0-props/props/oni-festival-mask/
@@ -2019,6 +2083,22 @@
 - **Download GLB (1.1 MB)**: https://cc0-assets.nayuengin.dev/props/retro-crt-monitor/0088be4c/retro-crt-monitor.glb
 - **Download FBX (457 KB)**: https://cc0-assets.nayuengin.dev/props/retro-crt-monitor/0088be4c/retro-crt-monitor.fbx
 
+### 車線分離標 / Flexible Lane Post (`roadside-delineator`)
+- **Canonical Page**: https://nayuengin.github.io/cc0-props/props/roadside-delineator/
+- **Category**: 乗り物小物 / Vehicle & Street Props (`vehicle-props`)
+- **License**: CC0 1.0 Public Domain (Commercial OK, No Attribution Required)
+- **Description (JA)**: 丸みのあるオレンジ色のポールに白い反射帯を二本巻いた車線分離標。根元は蛇腹になっている。
+- **Description (EN)**: An orange lane post with two reflective bands and a flexible ribbed lower section set in a black rubber foot.
+- **Geometry**: LOD0 `1,984 tris` | LOD1 `1,488 tris` | Collider `360 tris`
+- **Dimensions (W × D × H)**: `0.260 × 0.260 × 0.750 m` (0.26×0.26×0.75 m)
+- **PBR Textures**: `1024px` (albedo, ao, metallic, metallic_smoothness, normal, roughness)
+- **Tags**: 車線分離標, 車線, 道路, ポール, 反射材, 駐車場, 駐車場用品, 交通, road, traffic, parking, bollard, flexible, delineator, marker
+- **Preview Image**: https://cc0-assets.nayuengin.dev/props/roadside-delineator/3ce4e3d2/previews/hero.webp
+- **Download Complete ZIP (4.8 MB)**: https://cc0-assets.nayuengin.dev/props/roadside-delineator/3ce4e3d2/roadside-delineator.zip
+- **Download UnityPackage (1.5 MB)**: https://cc0-assets.nayuengin.dev/props/roadside-delineator/3ce4e3d2/roadside-delineator.unitypackage
+- **Download GLB (1.6 MB)**: https://cc0-assets.nayuengin.dev/props/roadside-delineator/3ce4e3d2/roadside-delineator.glb
+- **Download FBX (131 KB)**: https://cc0-assets.nayuengin.dev/props/roadside-delineator/3ce4e3d2/roadside-delineator.fbx
+
 ### 福豆の枡 / Roasted Soybeans in a Masu (`roasted-bean-masu`)
 - **Canonical Page**: https://nayuengin.github.io/cc0-props/props/roasted-bean-masu/
 - **Category**: 節分 / Setsubun (`setsubun`)
@@ -2034,6 +2114,22 @@
 - **Download UnityPackage (2.9 MB)**: https://cc0-assets.nayuengin.dev/props/roasted-bean-masu/db5556c6/roasted-bean-masu.unitypackage
 - **Download GLB (2.9 MB)**: https://cc0-assets.nayuengin.dev/props/roasted-bean-masu/db5556c6/roasted-bean-masu.glb
 - **Download FBX (215 KB)**: https://cc0-assets.nayuengin.dev/props/roasted-bean-masu/db5556c6/roasted-bean-masu.fbx
+
+### 一本脚の丸テーブル / Walnut Pedestal Table (`round-pedestal-table`)
+- **Canonical Page**: https://nayuengin.github.io/cc0-props/props/round-pedestal-table/
+- **Category**: 家具 / Furniture (`furniture`)
+- **License**: CC0 1.0 Public Domain (Commercial OK, No Attribution Required)
+- **Description (JA)**: くるみ材の天板に濃い色の木を輪の形にはめ込んだカフェテーブル。真鍮の一本脚が支え、足元に椅子を寄せられる。
+- **Description (EN)**: A round walnut cafe table with a dark inlay, satin brass column and wide cast foot. The open space beneath the top leaves room for chairs.
+- **Geometry**: LOD0 `7,920 tris` | LOD1 `4,752 tris` | Collider `600 tris`
+- **Dimensions (W × D × H)**: `0.850 × 0.850 × 0.720 m` (0.85×0.85×0.72 m)
+- **PBR Textures**: `2048px` (albedo, ao, metallic, metallic_smoothness, normal, roughness)
+- **Tags**: カフェテーブル, 丸テーブル, 一本脚, 机, テーブル, 家具, くるみ, 真鍮, 食卓, cafe, bistro, round, table, walnut, pedestal, brass, furniture
+- **Preview Image**: https://cc0-assets.nayuengin.dev/props/round-pedestal-table/d3c4852a/previews/hero.webp
+- **Download Complete ZIP (36.5 MB)**: https://cc0-assets.nayuengin.dev/props/round-pedestal-table/d3c4852a/round-pedestal-table.zip
+- **Download UnityPackage (11.4 MB)**: https://cc0-assets.nayuengin.dev/props/round-pedestal-table/d3c4852a/round-pedestal-table.unitypackage
+- **Download GLB (11.8 MB)**: https://cc0-assets.nayuengin.dev/props/round-pedestal-table/d3c4852a/round-pedestal-table.glb
+- **Download FBX (496 KB)**: https://cc0-assets.nayuengin.dev/props/round-pedestal-table/d3c4852a/round-pedestal-table.fbx
 
 ### 鰯の塩焼きと長皿 / Grilled Sardines on a Stoneware Platter (`sardine-platter`)
 - **Canonical Page**: https://nayuengin.github.io/cc0-props/props/sardine-platter/
@@ -2802,6 +2898,22 @@
 - **Download UnityPackage (6.9 MB)**: https://cc0-assets.nayuengin.dev/props/woven-basket-pothos/68c12bb8/woven-basket-pothos.unitypackage
 - **Download GLB (7.1 MB)**: https://cc0-assets.nayuengin.dev/props/woven-basket-pothos/68c12bb8/woven-basket-pothos.glb
 - **Download FBX (574 KB)**: https://cc0-assets.nayuengin.dev/props/woven-basket-pothos/68c12bb8/woven-basket-pothos.fbx
+
+### 青釉の湯のみ / Blue-Glazed Yunomi (`yunomi-teacup`)
+- **Canonical Page**: https://nayuengin.github.io/cc0-props/props/yunomi-teacup/
+- **Category**: 和風 / Japanese & Traditional (`japanese`)
+- **License**: CC0 1.0 Public Domain (Commercial OK, No Attribution Required)
+- **Description (JA)**: 淡い釉薬が飲み口から流れ、深い藍色と重なった湯のみ。高台は土の色を残し、手に沿うように腰に丸みを持たせた。
+- **Description (EN)**: A handleless tea cup with a pale glaze running over deep blue stoneware, a rounded belly and a trimmed ring of bare clay at the foot.
+- **Geometry**: LOD0 `1,944 tris` | LOD1 `1,296 tris` | Collider `200 tris`
+- **Dimensions (W × D × H)**: `0.082 × 0.082 × 0.090 m` (8.2×8.2×9 cm)
+- **PBR Textures**: `1024px` (albedo, ao, metallic, metallic_smoothness, normal, roughness)
+- **Tags**: 湯飲み, 湯のみ, 陶器, 釉薬, 緑茶, 和食器, 茶器, yunomi, teacup, tea, ceramic, stoneware, blue glaze
+- **Preview Image**: https://cc0-assets.nayuengin.dev/props/yunomi-teacup/bb7bc9df/previews/hero.webp
+- **Download Complete ZIP (6.8 MB)**: https://cc0-assets.nayuengin.dev/props/yunomi-teacup/bb7bc9df/yunomi-teacup.zip
+- **Download UnityPackage (2.1 MB)**: https://cc0-assets.nayuengin.dev/props/yunomi-teacup/bb7bc9df/yunomi-teacup.unitypackage
+- **Download GLB (2.3 MB)**: https://cc0-assets.nayuengin.dev/props/yunomi-teacup/bb7bc9df/yunomi-teacup.glb
+- **Download FBX (135 KB)**: https://cc0-assets.nayuengin.dev/props/yunomi-teacup/bb7bc9df/yunomi-teacup.fbx
 
 ### 干支の置物・未 / Year of the Sheep Figurine (`zodiac-sheep-figurine`)
 - **Canonical Page**: https://nayuengin.github.io/cc0-props/props/zodiac-sheep-figurine/

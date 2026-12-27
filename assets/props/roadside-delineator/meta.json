@@ -1,0 +1,58 @@
+{
+  "id": "roadside-delineator",
+  "name_ja": "車線分離標",
+  "name_en": "Flexible Lane Post",
+  "category": "vehicle-props",
+  "budget_tier": "small",
+  "tags": [
+    "車線分離標",
+    "車線",
+    "道路",
+    "ポール",
+    "反射材",
+    "駐車場",
+    "駐車場用品",
+    "交通",
+    "road",
+    "traffic",
+    "parking",
+    "bollard",
+    "flexible",
+    "delineator",
+    "marker"
+  ],
+  "description_ja": "丸みのあるオレンジ色のポールに白い反射帯を二本巻いた車線分離標。根元は蛇腹になっている。",
+  "description_en": "An orange lane post with two reflective bands and a flexible ribbed lower section set in a black rubber foot.",
+  "license": "CC0-1.0",
+  "triangles": 1984,
+  "lod1_triangles": 1488,
+  "collider_triangles": 360,
+  "dimensions_m": [
+    0.26,
+    0.26,
+    0.75
+  ],
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "has_glass": false,
+  "has_emission": false,
+  "formats": [
+    "fbx",
+    "glb",
+    "collider",
+    "lod1",
+    "unitypackage"
+  ],
+  "pbr_maps": [
+    "albedo",
+    "ao",
+    "metallic",
+    "metallic_smoothness",
+    "normal",
+    "roughness"
+  ],
+  "script_path": "scripts/props/vehicle-props/roadside-delineator.py",
+  "hard_gate_pass": true,
+  "unity_verified": true,
+  "unity_version": "2022.3.22f1"
+}

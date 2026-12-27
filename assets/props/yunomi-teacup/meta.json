@@ -1,0 +1,56 @@
+{
+  "id": "yunomi-teacup",
+  "name_ja": "青釉の湯のみ",
+  "name_en": "Blue-Glazed Yunomi",
+  "category": "japanese",
+  "budget_tier": "small",
+  "tags": [
+    "湯飲み",
+    "湯のみ",
+    "陶器",
+    "釉薬",
+    "緑茶",
+    "和食器",
+    "茶器",
+    "yunomi",
+    "teacup",
+    "tea",
+    "ceramic",
+    "stoneware",
+    "blue glaze"
+  ],
+  "description_ja": "淡い釉薬が飲み口から流れ、深い藍色と重なった湯のみ。高台は土の色を残し、手に沿うように腰に丸みを持たせた。",
+  "description_en": "A handleless tea cup with a pale glaze running over deep blue stoneware, a rounded belly and a trimmed ring of bare clay at the foot.",
+  "license": "CC0-1.0",
+  "triangles": 1944,
+  "lod1_triangles": 1296,
+  "collider_triangles": 200,
+  "dimensions_m": [
+    0.082,
+    0.082,
+    0.09
+  ],
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "has_glass": false,
+  "has_emission": false,
+  "formats": [
+    "fbx",
+    "glb",
+    "collider",
+    "lod1",
+    "unitypackage"
+  ],
+  "pbr_maps": [
+    "albedo",
+    "ao",
+    "metallic",
+    "metallic_smoothness",
+    "normal",
+    "roughness"
+  ],
+  "script_path": "scripts/props/japanese/yunomi-teacup.py",
+  "hard_gate_pass": true,
+  "unity_verified": true,
+  "unity_version": "2022.3.22f1"
+}

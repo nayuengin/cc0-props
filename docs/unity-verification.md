@@ -1,8 +1,8 @@
 # Unity 2022.3 Real Import Verification Record
 
 - **Unity Version**: `2022.3.22f1`
-- **Verified At (UTC)**: `2026-12-27T09:28:01.4496441Z`
-- **Passed / Total**: `172 / 172`
+- **Verified At (UTC)**: `2026-12-27T12:30:53.0158877Z`
+- **Passed / Total**: `179 / 179`
 
 | Prop ID | Category | Tris | Dimensions (m) | Grounded (`min.y ≈ 0`) | UV0/UV2 | Normals | LOD1 | Collider | `.unitypackage` | Status |
 |---|---|---:|---|---|---|---|---|---|---|---|
@@ -49,6 +49,7 @@
 | `enamel-canteen` | outdoors | 1,960 | 0.192×0.152×0.072 | PASS | Y/Y | PASS | Y | Y | 2461 KB | **PASS** |
 | `espresso-machine-compact` | electronics | 4,988 | 0.240×0.340×0.280 | PASS | Y/Y | PASS | Y | Y | 6246 KB | **PASS** |
 | `espresso-machine-compact-cream` | electronics | 4,998 | 0.240×0.340×0.280 | PASS | Y/Y | PASS | Y | Y | 5033 KB | **PASS** |
+| `essential-oil-bottle` | wellness | 1,984 | 0.030×0.075×0.030 | PASS | Y/Y | PASS | Y | Y | 1428 KB | **PASS** |
 | `fiddle-leaf-planter` | plants | 4,930 | 0.519×1.076×0.496 | PASS | Y/Y | PASS | Y | Y | 10662 KB | **PASS** |
 | `file-magazine-holder` | office | 1,708 | 0.105×0.315×0.255 | PASS | Y/Y | PASS | Y | Y | 682 KB | **PASS** |
 | `fishing-float` | outdoors | 1,928 | 0.128×0.025×0.026 | PASS | Y/Y | PASS | Y | Y | 659 KB | **PASS** |
@@ -90,6 +91,7 @@
 | `letter-inbox-trays` | office | 1,952 | 0.360×0.139×0.268 | PASS | Y/Y | PASS | Y | Y | 3016 KB | **PASS** |
 | `lounge-armchair-linen` | furniture | 7,888 | 0.700×0.780×0.759 | PASS | Y/Y | PASS | Y | Y | 8146 KB | **PASS** |
 | `maracas-pair` | leisure | 1,920 | 0.204×0.098×0.230 | PASS | Y/Y | PASS | Y | Y | 3125 KB | **PASS** |
+| `matcha-dango-tray` | food | 1,984 | 0.240×0.048×0.082 | PASS | Y/Y | PASS | Y | Y | 2047 KB | **PASS** |
 | `matcha-tea-whisk-set` | japanese | 1,996 | 0.310×0.141×0.210 | PASS | Y/Y | PASS | Y | Y | 6491 KB | **PASS** |
 | `mechanical-keyboard-65` | electronics | 4,996 | 0.320×0.036×0.118 | PASS | Y/Y | PASS | Y | Y | 5380 KB | **PASS** |
 | `mechanical-keyboard-65-retro` | electronics | 4,996 | 0.320×0.036×0.118 | PASS | Y/Y | PASS | Y | Y | 4812 KB | **PASS** |
@@ -108,10 +110,12 @@
 | `office-paper-shredder` | office | 1,916 | 0.340×0.250×0.170 | PASS | Y/Y | PASS | Y | Y | 2372 KB | **PASS** |
 | `office-stapler` | office | 1,602 | 0.140×0.066×0.040 | PASS | Y/Y | PASS | Y | Y | 1575 KB | **PASS** |
 | `office-umbrella-stand` | office | 4,528 | 0.262×0.460×0.262 | PASS | Y/Y | PASS | Y | Y | 2728 KB | **PASS** |
+| `office-wastebasket` | office | 1,960 | 0.254×0.300×0.254 | PASS | Y/Y | PASS | Y | Y | 1939 KB | **PASS** |
 | `office-writing-desk` | office | 6,868 | 1.260×0.720×0.665 | PASS | Y/Y | PASS | Y | Y | 9115 KB | **PASS** |
 | `okame-mask` | setsubun | 1,988 | 0.182×0.206×0.082 | PASS | Y/Y | PASS | Y | Y | 2288 KB | **PASS** |
 | `omikuji-cylinder` | new-year | 1,872 | 0.089×0.186×0.089 | PASS | Y/Y | PASS | Y | Y | 1324 KB | **PASS** |
 | `oni-club-decoration` | setsubun | 1,984 | 0.082×0.240×0.082 | PASS | Y/Y | PASS | Y | Y | 1925 KB | **PASS** |
+| `oni-drum` | setsubun | 1,984 | 0.174×0.180×0.174 | PASS | Y/Y | PASS | Y | Y | 2008 KB | **PASS** |
 | `oni-festival-mask` | setsubun | 1,996 | 0.182×0.225×0.083 | PASS | Y/Y | PASS | Y | Y | 2707 KB | **PASS** |
 | `oni-horn-headband` | setsubun | 1,856 | 0.158×0.160×0.048 | PASS | Y/Y | PASS | Y | Y | 2759 KB | **PASS** |
 | `open-leather-journal` | books-stationery | 1,994 | 0.310×0.042×0.226 | PASS | Y/Y | PASS | Y | Y | 11829 KB | **PASS** |
@@ -128,7 +132,9 @@
 | `rainbow-xylophone` | leisure | 1,988 | 0.265×0.100×0.190 | PASS | Y/Y | PASS | Y | Y | 2145 KB | **PASS** |
 | `reception-call-bell` | office | 1,976 | 0.088×0.061×0.088 | PASS | Y/Y | PASS | Y | Y | 1491 KB | **PASS** |
 | `retro-crt-monitor` | electronics | 4,988 | 0.410×0.390×0.420 | PASS | Y/Y | PASS | Y | Y | 1493 KB | **PASS** |
+| `roadside-delineator` | vehicle-props | 1,984 | 0.260×0.750×0.260 | PASS | Y/Y | PASS | Y | Y | 1515 KB | **PASS** |
 | `roasted-bean-masu` | setsubun | 2,000 | 0.085×0.070×0.085 | PASS | Y/Y | PASS | Y | Y | 2931 KB | **PASS** |
+| `round-pedestal-table` | furniture | 7,920 | 0.850×0.720×0.850 | PASS | Y/Y | PASS | Y | Y | 11636 KB | **PASS** |
 | `sardine-platter` | setsubun | 1,968 | 0.285×0.038×0.106 | PASS | Y/Y | PASS | Y | Y | 3666 KB | **PASS** |
 | `setsubun-door-plaque` | setsubun | 1,860 | 0.110×0.174×0.026 | PASS | Y/Y | PASS | Y | Y | 2575 KB | **PASS** |
 | `setsubun-garland` | setsubun | 1,972 | 0.420×0.215×0.028 | PASS | Y/Y | PASS | Y | Y | 2562 KB | **PASS** |
@@ -177,4 +183,5 @@
 | `wooden-mallet-chisel` | tools | 1,892 | 0.300×0.068×0.209 | PASS | Y/Y | PASS | Y | Y | 2417 KB | **PASS** |
 | `work-sawhorse` | tools | 6,928 | 0.920×0.760×0.520 | PASS | Y/Y | PASS | Y | Y | 7018 KB | **PASS** |
 | `woven-basket-pothos` | plants | 4,994 | 0.350×0.335×0.356 | PASS | Y/Y | PASS | Y | Y | 7091 KB | **PASS** |
+| `yunomi-teacup` | japanese | 1,944 | 0.082×0.090×0.082 | PASS | Y/Y | PASS | Y | Y | 2189 KB | **PASS** |
 | `zodiac-sheep-figurine` | new-year | 1,928 | 0.138×0.150×0.156 | PASS | Y/Y | PASS | Y | Y | 1727 KB | **PASS** |

@@ -1,0 +1,215 @@
+{
+  "prop_id": "yunomi-teacup",
+  "budget_tier": "small",
+  "budget_range_tris": [
+    150,
+    2000
+  ],
+  "triangles": 1944,
+  "polygons": 1008,
+  "vertices": 974,
+  "invalid_vertices": 0,
+  "degenerate_faces": 0,
+  "zero_length_edges": 0,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "loose_vertices": 0,
+  "missing_material_faces": 0,
+  "uv_layers_min": 2,
+  "bbox_min_m": [
+    -0.041,
+    -0.041,
+    0.0
+  ],
+  "bbox_max_m": [
+    0.041,
+    0.041,
+    0.09
+  ],
+  "dimensions_m": [
+    0.082,
+    0.082,
+    0.09
+  ],
+  "center_of_mass_m": [
+    -0.0,
+    0.0,
+    0.04501
+  ],
+  "stability_margin_m": 0.02669,
+  "wall_mounted": false,
+  "grounded_ok": true,
+  "centered_ok": true,
+  "stable_ok": true,
+  "within_budget": true,
+  "hard_gate_pass": true,
+  "hard_gate_errors": [],
+  "parts": [
+    {
+      "name": "Yunomi",
+      "triangles": 1944,
+      "vertices": 974,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_yunomi-teacup"
+      ],
+      "bbox_min_m": [
+        -0.041,
+        -0.041,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.041,
+        0.041,
+        0.09
+      ]
+    }
+  ],
+  "built_at_utc": "2026-12-27T10:37:18.957687+00:00",
+  "blender_version": "4.5.13 LTS",
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "lod1_triangles": 1296,
+  "collider_triangles": 200,
+  "collider_mode": "grounded_convex",
+  "has_glass": false,
+  "has_emission": false,
+  "files": {
+    "fbx": {
+      "name": "yunomi-teacup.fbx",
+      "bytes": 138684,
+      "sha256": "f4201e1df3dd91cb5fff26d1de5013eba6a5fed551888bfa97d37a0141065c22"
+    },
+    "glb": {
+      "name": "yunomi-teacup.glb",
+      "bytes": 2373844,
+      "sha256": "5388f8e079d65341723ef582a16eb82461f370fe5da443f473691069fdbf0d92"
+    },
+    "collider": {
+      "name": "yunomi-teacup_collider.fbx",
+      "bytes": 14204,
+      "sha256": "fbeead9079b1c338b2a74c3841e88b850d24fab6d72e071ee69ba617f147b393"
+    },
+    "lod1": {
+      "name": "yunomi-teacup_lod1.fbx",
+      "bytes": 100636,
+      "sha256": "bd60223d2a3012fc41ff9d2d8dc7e779b5697e171d71df30cef72782b8ea942e"
+    }
+  },
+  "textures": {
+    "albedo": {
+      "name": "albedo.png",
+      "bytes": 990534
+    },
+    "roughness": {
+      "name": "roughness.png",
+      "bytes": 306780
+    },
+    "metallic": {
+      "name": "metallic.png",
+      "bytes": 1097
+    },
+    "normal": {
+      "name": "normal.png",
+      "bytes": 465198
+    },
+    "ao": {
+      "name": "ao.png",
+      "bytes": 208077
+    },
+    "metallic_smoothness": {
+      "name": "metallic_smoothness.png",
+      "bytes": 422214
+    }
+  },
+  "reimport": {
+    "fbx": {
+      "ok": true,
+      "file": "yunomi-teacup.fbx",
+      "file_bytes": 138684,
+      "mesh_objects": 1,
+      "vertices": 974,
+      "triangles": 1944,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_yunomi-teacup"
+      ],
+      "bbox_min_m": [
+        -0.041,
+        -0.041,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.041,
+        0.041,
+        0.09
+      ],
+      "dimensions_m": [
+        0.082,
+        0.082,
+        0.09
+      ]
+    },
+    "lod1": {
+      "ok": true,
+      "file": "yunomi-teacup_lod1.fbx",
+      "file_bytes": 100636,
+      "mesh_objects": 1,
+      "vertices": 650,
+      "triangles": 1296,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_yunomi-teacup"
+      ],
+      "bbox_min_m": [
+        -0.041,
+        -0.041,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.041,
+        0.041,
+        0.09
+      ],
+      "dimensions_m": [
+        0.082,
+        0.082,
+        0.09
+      ]
+    },
+    "glb": {
+      "ok": true,
+      "file": "yunomi-teacup.glb",
+      "file_bytes": 2373844,
+      "mesh_objects": 1,
+      "vertices": 1073,
+      "triangles": 1944,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_yunomi-teacup"
+      ],
+      "bbox_min_m": [
+        -0.041,
+        -0.041,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.041,
+        0.041,
+        0.09
+      ],
+      "dimensions_m": [
+        0.082,
+        0.082,
+        0.09
+      ]
+    }
+  }
+}

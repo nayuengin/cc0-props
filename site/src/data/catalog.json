@@ -1,17 +1,17 @@
 {
-  "generated_at_utc": "2026-12-27T09:28:56.576154+00:00",
+  "generated_at_utc": "2026-12-27T12:59:48.949067+00:00",
   "license": "CC0-1.0",
-  "total_props": 172,
+  "total_props": 179,
   "categories": [
     {
       "id": "furniture",
       "name_ja": "家具",
       "name_en": "Furniture",
       "order": 1,
-      "count": 10,
-      "pack_zip_file": "https://cc0-assets.nayuengin.dev/packs/furniture/5d839282/cc0-props-furniture.zip",
-      "pack_zip_bytes": 278067313,
-      "pack_zip_sha256": "26de87f8df0c9967dc0ff27564b1dbb8a274eef28bcd8c357b8d1338d85e1b23"
+      "count": 11,
+      "pack_zip_file": "https://cc0-assets.nayuengin.dev/packs/furniture/551b1fa2/cc0-props-furniture.zip",
+      "pack_zip_bytes": 316305715,
+      "pack_zip_sha256": "15c5668c6ab60deece843c19f524d7ac40325b5a17c8e2ad625c4fbc40da1d84"
     },
     {
       "id": "lighting",
@@ -38,10 +38,10 @@
       "name_ja": "食品",
       "name_en": "Food & Drink",
       "order": 4,
-      "count": 3,
-      "pack_zip_file": "https://cc0-assets.nayuengin.dev/packs/food/8abc92d4/cc0-props-food.zip",
-      "pack_zip_bytes": 34175275,
-      "pack_zip_sha256": "5c110cd8268afe5a627fc521c24cd90ada2a067ce213f43edbb291a798208e51"
+      "count": 4,
+      "pack_zip_file": "https://cc0-assets.nayuengin.dev/packs/food/c1c75ec4/cc0-props-food.zip",
+      "pack_zip_bytes": 40619433,
+      "pack_zip_sha256": "0af0af477205e91850abf1959ad33792320d30d8b9ec6f2e05275f33f4249275"
     },
     {
       "id": "books-stationery",
@@ -88,10 +88,10 @@
       "name_ja": "乗り物小物",
       "name_en": "Vehicle & Street Props",
       "order": 9,
-      "count": 5,
-      "pack_zip_file": "https://cc0-assets.nayuengin.dev/packs/vehicle-props/3cf86cfc/cc0-props-vehicle-props.zip",
-      "pack_zip_bytes": 46701020,
-      "pack_zip_sha256": "e6536aa3038d22f7c8a69ec9775db610140eba7adf6b155ce5b17276ffe885c9"
+      "count": 6,
+      "pack_zip_file": "https://cc0-assets.nayuengin.dev/packs/vehicle-props/ae25a6b2/cc0-props-vehicle-props.zip",
+      "pack_zip_bytes": 51736466,
+      "pack_zip_sha256": "5321a490a5c6409c75b4b56f154f048f01c4a273ca95f1a010cdac6781ed6664"
     },
     {
       "id": "fantasy",
@@ -108,10 +108,10 @@
       "name_ja": "和風",
       "name_en": "Japanese & Traditional",
       "order": 11,
-      "count": 6,
-      "pack_zip_file": "https://cc0-assets.nayuengin.dev/packs/japanese/b5ba31eb/cc0-props-japanese.zip",
-      "pack_zip_bytes": 151130684,
-      "pack_zip_sha256": "7efe16294721030d018b72cb81df2f11cb98f50b775f13fffa999a0d6b107b20"
+      "count": 7,
+      "pack_zip_file": "https://cc0-assets.nayuengin.dev/packs/japanese/5cf09f24/cc0-props-japanese.zip",
+      "pack_zip_bytes": 158238602,
+      "pack_zip_sha256": "06167e21c50521dbb44036adf1ea262c660fba9f565e3b23fd94ef7511215fe9"
     },
     {
       "id": "seasonal",
@@ -128,10 +128,10 @@
       "name_ja": "オフィス",
       "name_en": "Office",
       "order": 13,
-      "count": 23,
-      "pack_zip_file": "https://cc0-assets.nayuengin.dev/packs/office/2060d65b/cc0-props-office.zip",
-      "pack_zip_bytes": 343187796,
-      "pack_zip_sha256": "12ec6cc0f378735a59d6aaf5f1df45a3a7e06081eaf74982f5e4a6244aaa2e0a"
+      "count": 24,
+      "pack_zip_file": "https://cc0-assets.nayuengin.dev/packs/office/45565524/cc0-props-office.zip",
+      "pack_zip_bytes": 349619162,
+      "pack_zip_sha256": "2666e7e7e09afe288d1d1d967544b833270a011715a68281ec2ffbd13a57d7f9"
     },
     {
       "id": "new-year",
@@ -148,10 +148,10 @@
       "name_ja": "節分",
       "name_en": "Setsubun",
       "order": 15,
-      "count": 15,
-      "pack_zip_file": "https://cc0-assets.nayuengin.dev/packs/setsubun/bb48ea57/cc0-props-setsubun.zip",
-      "pack_zip_bytes": 133376253,
-      "pack_zip_sha256": "189ca119d243b6a32b0c3ddec4541ea98c4a0e98192cdc93cbd70c9248974efe"
+      "count": 16,
+      "pack_zip_file": "https://cc0-assets.nayuengin.dev/packs/setsubun/e90de698/cc0-props-setsubun.zip",
+      "pack_zip_bytes": 139847145,
+      "pack_zip_sha256": "d9fbde28c0d7e1f935316178ddbf8ec8263ac985f052dacad8f8990ce172f781"
     },
     {
       "id": "hinamatsuri",
@@ -168,10 +168,10 @@
       "name_ja": "浴室・洗面",
       "name_en": "Bath & Vanity",
       "order": 17,
-      "count": 6,
-      "pack_zip_file": "https://cc0-assets.nayuengin.dev/packs/wellness/cfa82788/cc0-props-wellness.zip",
-      "pack_zip_bytes": 30599048,
-      "pack_zip_sha256": "9bd1a3447f1aaa311d21299779dda3a446b2cc3ace6857f86e2b75fa036f9676"
+      "count": 7,
+      "pack_zip_file": "https://cc0-assets.nayuengin.dev/packs/wellness/8e062c6c/cc0-props-wellness.zip",
+      "pack_zip_bytes": 35330040,
+      "pack_zip_sha256": "c0499f4f02cec9ddfee70e03a703afe24ff17cc56577916cb7c4231dfa25495e"
     },
     {
       "id": "outdoors",
@@ -4968,6 +4968,115 @@
       "bundle_zip_url": "https://cc0-assets.nayuengin.dev/props/espresso-machine-compact-cream/a05f59d5/espresso-machine-compact-cream.zip"
     },
     {
+      "id": "essential-oil-bottle",
+      "name_ja": "精油の遮光瓶",
+      "name_en": "Amber Essential Oil Bottle",
+      "category": "wellness",
+      "budget_tier": "small",
+      "tags": [
+        "アロマ",
+        "精油",
+        "オイル",
+        "遮光瓶",
+        "小瓶",
+        "葉",
+        "雑貨",
+        "aromatherapy",
+        "essential oil",
+        "amber",
+        "bottle",
+        "vial",
+        "spa"
+      ],
+      "description_ja": "三枚の葉を描いた生成りのラベルを巻いた、琥珀色の精油瓶。黒いキャップには指がかかる縦溝があり、根元に開封リングが付いている。",
+      "description_en": "Three leaves on an unbleached paper label wrap around a dark amber oil bottle. The black cap has a ribbed grip and a narrow tamper band.",
+      "license": "CC0-1.0",
+      "triangles": 1984,
+      "lod1_triangles": 1240,
+      "collider_triangles": 160,
+      "dimensions_m": [
+        0.03,
+        0.03,
+        0.075
+      ],
+      "texture_resolution": 1024,
+      "pbr_maps": [
+        "albedo",
+        "ao",
+        "metallic",
+        "metallic_smoothness",
+        "normal",
+        "roughness"
+      ],
+      "has_lod1": true,
+      "has_glass": false,
+      "has_emission": false,
+      "formats": [
+        "collider",
+        "fbx",
+        "glb",
+        "lod1",
+        "unitypackage"
+      ],
+      "files": {
+        "fbx": {
+          "file": "essential-oil-bottle.fbx",
+          "bytes": 143932,
+          "sha256": "053509b4831c43faedc8c1527840b0dd755d980bd845f440d56bddcd59b8e8cd",
+          "url": "https://cc0-assets.nayuengin.dev/props/essential-oil-bottle/dd7f29d7/essential-oil-bottle.fbx"
+        },
+        "lod1": {
+          "file": "essential-oil-bottle_lod1.fbx",
+          "bytes": 98924,
+          "sha256": "a57a18c9648b7bde58de7464e0caec3d036bf61aaff795ebb4181cc0d1f0b976",
+          "url": "https://cc0-assets.nayuengin.dev/props/essential-oil-bottle/dd7f29d7/essential-oil-bottle_lod1.fbx"
+        },
+        "collider": {
+          "file": "essential-oil-bottle_collider.fbx",
+          "bytes": 13660,
+          "sha256": "a0a7d876fda565e4e2cf16adf1d033fcad5c56670d155796c02e95b0fd4a4a0e",
+          "url": "https://cc0-assets.nayuengin.dev/props/essential-oil-bottle/dd7f29d7/essential-oil-bottle_collider.fbx"
+        },
+        "glb": {
+          "file": "essential-oil-bottle.glb",
+          "bytes": 1589576,
+          "sha256": "945e3e21dbc554ed18d452a0f06c8d22db90617b76654ea27dfdacd4bfffa80b",
+          "url": "https://cc0-assets.nayuengin.dev/props/essential-oil-bottle/dd7f29d7/essential-oil-bottle.glb"
+        },
+        "unitypackage": {
+          "file": "essential-oil-bottle.unitypackage",
+          "bytes": 1461973,
+          "sha256": "ee0447e69feeeeb783ca2c6eadd8ae00a098fe3b4560a0ed9bf072a996084ae3",
+          "url": "https://cc0-assets.nayuengin.dev/props/essential-oil-bottle/dd7f29d7/essential-oil-bottle.unitypackage"
+        }
+      },
+      "previews": [
+        "hero",
+        "front",
+        "back",
+        "side",
+        "top",
+        "closeup"
+      ],
+      "provenance": {
+        "origin": "Original procedural geometry & Cycles-baked procedural PBR textures",
+        "license": "CC0-1.0",
+        "verified_date": "2026-12-27",
+        "script": "scripts/props/wellness/essential-oil-bottle.py"
+      },
+      "preview_urls": {
+        "back": "https://cc0-assets.nayuengin.dev/props/essential-oil-bottle/dd7f29d7/previews/back.webp",
+        "closeup": "https://cc0-assets.nayuengin.dev/props/essential-oil-bottle/dd7f29d7/previews/closeup.webp",
+        "front": "https://cc0-assets.nayuengin.dev/props/essential-oil-bottle/dd7f29d7/previews/front.webp",
+        "hero": "https://cc0-assets.nayuengin.dev/props/essential-oil-bottle/dd7f29d7/previews/hero.webp",
+        "side": "https://cc0-assets.nayuengin.dev/props/essential-oil-bottle/dd7f29d7/previews/side.webp",
+        "top": "https://cc0-assets.nayuengin.dev/props/essential-oil-bottle/dd7f29d7/previews/top.webp"
+      },
+      "bundle_zip_bytes": 4730736,
+      "bundle_zip_sha256": "b7bd7f4fea155bfe20ac3473aa0c10eda64eb9e04cf7b819cb3ad6dbddf5e018",
+      "bundle_zip_url": "https://cc0-assets.nayuengin.dev/props/essential-oil-bottle/dd7f29d7/essential-oil-bottle.zip"
+    },
+    {
       "id": "fiddle-leaf-planter",
       "name_ja": "縦溝セラミック鉢のカシワバゴムノキ",
       "name_en": "Fiddle-Leaf Fig in Fluted Planter",
@@ -9536,6 +9645,115 @@
       "bundle_zip_url": "https://cc0-assets.nayuengin.dev/props/maracas-pair/b630198a/maracas-pair.zip"
     },
     {
+      "id": "matcha-dango-tray",
+      "name_ja": "杉の小盆にのせた三色団子",
+      "name_en": "Three-Color Hanami Dango on Tray",
+      "category": "food",
+      "budget_tier": "small",
+      "tags": [
+        "団子",
+        "三色団子",
+        "花見",
+        "和菓子",
+        "木皿",
+        "懐紙",
+        "竹串",
+        "dango",
+        "hanami",
+        "wagashi",
+        "mochi",
+        "cedar tray",
+        "japanese food"
+      ],
+      "description_ja": "桜色・白・抹茶色の三色団子を平たい持ち手の竹串に通し、二つ折りの懐紙を敷いた杉の角盆にのせた花見団子。盆の縁は留め継ぎで、底に低い桟足が付いている。",
+      "description_en": "A bamboo skewer of pink, white and matcha dango on folded kaishi paper in a cedar tray with a mitred lip, walnut corner keys and low runner feet.",
+      "license": "CC0-1.0",
+      "triangles": 1984,
+      "lod1_triangles": 1496,
+      "collider_triangles": 72,
+      "dimensions_m": [
+        0.2402,
+        0.0822,
+        0.04791
+      ],
+      "texture_resolution": 1024,
+      "pbr_maps": [
+        "albedo",
+        "ao",
+        "metallic",
+        "metallic_smoothness",
+        "normal",
+        "roughness"
+      ],
+      "has_lod1": true,
+      "has_glass": false,
+      "has_emission": false,
+      "formats": [
+        "collider",
+        "fbx",
+        "glb",
+        "lod1",
+        "unitypackage"
+      ],
+      "files": {
+        "fbx": {
+          "file": "matcha-dango-tray.fbx",
+          "bytes": 233052,
+          "sha256": "fa801429a284bae442e43faca6187fa085b68aca8349dfba27b5500dc6700c29",
+          "url": "https://cc0-assets.nayuengin.dev/props/matcha-dango-tray/b22b5751/matcha-dango-tray.fbx"
+        },
+        "lod1": {
+          "file": "matcha-dango-tray_lod1.fbx",
+          "bytes": 186236,
+          "sha256": "50d9344a8bee7f2d4ee17d5cf967fca2fb49e1da93e712e1683b292ed5b289e9",
+          "url": "https://cc0-assets.nayuengin.dev/props/matcha-dango-tray/b22b5751/matcha-dango-tray_lod1.fbx"
+        },
+        "collider": {
+          "file": "matcha-dango-tray_collider.fbx",
+          "bytes": 13516,
+          "sha256": "a8b0ca8c0a2343e4b8288b117eb5bc0f54aad77f3b58c3fe813493564ce2e235",
+          "url": "https://cc0-assets.nayuengin.dev/props/matcha-dango-tray/b22b5751/matcha-dango-tray_collider.fbx"
+        },
+        "glb": {
+          "file": "matcha-dango-tray.glb",
+          "bytes": 2017848,
+          "sha256": "80a36bbe29118f7467249dc17dd897b590e8cfcedb1ade07f00a5a944e6fbf75",
+          "url": "https://cc0-assets.nayuengin.dev/props/matcha-dango-tray/b22b5751/matcha-dango-tray.glb"
+        },
+        "unitypackage": {
+          "file": "matcha-dango-tray.unitypackage",
+          "bytes": 2095989,
+          "sha256": "8a07e3e707dacd8ca8e5da28530465c0b4c0436ccc7fe96073ba7475444293ec",
+          "url": "https://cc0-assets.nayuengin.dev/props/matcha-dango-tray/b22b5751/matcha-dango-tray.unitypackage"
+        }
+      },
+      "previews": [
+        "hero",
+        "front",
+        "back",
+        "side",
+        "top",
+        "closeup"
+      ],
+      "provenance": {
+        "origin": "Original procedural geometry & Cycles-baked procedural PBR textures",
+        "license": "CC0-1.0",
+        "verified_date": "2026-12-27",
+        "script": "scripts/props/food/matcha-dango-tray.py"
+      },
+      "preview_urls": {
+        "back": "https://cc0-assets.nayuengin.dev/props/matcha-dango-tray/b22b5751/previews/back.webp",
+        "closeup": "https://cc0-assets.nayuengin.dev/props/matcha-dango-tray/b22b5751/previews/closeup.webp",
+        "front": "https://cc0-assets.nayuengin.dev/props/matcha-dango-tray/b22b5751/previews/front.webp",
+        "hero": "https://cc0-assets.nayuengin.dev/props/matcha-dango-tray/b22b5751/previews/hero.webp",
+        "side": "https://cc0-assets.nayuengin.dev/props/matcha-dango-tray/b22b5751/previews/side.webp",
+        "top": "https://cc0-assets.nayuengin.dev/props/matcha-dango-tray/b22b5751/previews/top.webp"
+      },
+      "bundle_zip_bytes": 6443972,
+      "bundle_zip_sha256": "024e78e708376eaa5cf75be277fef132b03d19af839f28399cd873227f581aa2",
+      "bundle_zip_url": "https://cc0-assets.nayuengin.dev/props/matcha-dango-tray/b22b5751/matcha-dango-tray.zip"
+    },
+    {
       "id": "matcha-tea-whisk-set",
       "name_ja": "黒楽茶碗と茶筅の茶道セット",
       "name_en": "Matcha Chawan & Bamboo Whisk Set",
@@ -11574,6 +11792,114 @@
       "bundle_zip_url": "https://cc0-assets.nayuengin.dev/props/office-umbrella-stand/c0b84b0d/office-umbrella-stand.zip"
     },
     {
+      "id": "office-wastebasket",
+      "name_ja": "青緑のごみ箱",
+      "name_en": "Fluted Steel Wastebasket",
+      "category": "office",
+      "budget_tier": "small",
+      "tags": [
+        "ごみ箱",
+        "ゴミ箱",
+        "くずかご",
+        "事務所",
+        "オフィス",
+        "スチール",
+        "wastebasket",
+        "bin",
+        "office",
+        "waste",
+        "trash",
+        "steel"
+      ],
+      "description_ja": "机の下に置ける鋼板製のごみ箱。細い縦筋を入れた胴に金の線を一周引き、底には黒いゴムを巻いた。",
+      "description_en": "A tapered steel wastebasket in deep teal, with fluted sides, a fine brass stripe and a rubber foot.",
+      "license": "CC0-1.0",
+      "triangles": 1960,
+      "lod1_triangles": 1400,
+      "collider_triangles": 120,
+      "dimensions_m": [
+        0.254,
+        0.254,
+        0.3
+      ],
+      "texture_resolution": 1024,
+      "pbr_maps": [
+        "albedo",
+        "ao",
+        "metallic",
+        "metallic_smoothness",
+        "normal",
+        "roughness"
+      ],
+      "has_lod1": true,
+      "has_glass": false,
+      "has_emission": false,
+      "formats": [
+        "collider",
+        "fbx",
+        "glb",
+        "lod1",
+        "unitypackage"
+      ],
+      "files": {
+        "fbx": {
+          "file": "office-wastebasket.fbx",
+          "bytes": 143212,
+          "sha256": "06bbd343ed396e2f75d248e266eb38813a7bfb604fe2cbfc1a1e933149f74d1f",
+          "url": "https://cc0-assets.nayuengin.dev/props/office-wastebasket/af6b25ec/office-wastebasket.fbx"
+        },
+        "lod1": {
+          "file": "office-wastebasket_lod1.fbx",
+          "bytes": 108620,
+          "sha256": "2ef65b4085fdfff6f9c3f2d8ce79d70183dba4c08c6d53b80ff1f6ac67a36530",
+          "url": "https://cc0-assets.nayuengin.dev/props/office-wastebasket/af6b25ec/office-wastebasket_lod1.fbx"
+        },
+        "collider": {
+          "file": "office-wastebasket_collider.fbx",
+          "bytes": 13036,
+          "sha256": "f0b8db11b3994a34f3240b54d36f693e3c64ed5e25c725f42dba49f69c12cdbc",
+          "url": "https://cc0-assets.nayuengin.dev/props/office-wastebasket/af6b25ec/office-wastebasket_collider.fbx"
+        },
+        "glb": {
+          "file": "office-wastebasket.glb",
+          "bytes": 2121552,
+          "sha256": "3fc7fc3fd7cbb4126953797e041bb62b3ea0f51e394c8c0c81a9f79afff9dd4a",
+          "url": "https://cc0-assets.nayuengin.dev/props/office-wastebasket/af6b25ec/office-wastebasket.glb"
+        },
+        "unitypackage": {
+          "file": "office-wastebasket.unitypackage",
+          "bytes": 1985954,
+          "sha256": "4ed8541e4a573b5408028186af8c996d6fb890105ed7bac465a17047cf305612",
+          "url": "https://cc0-assets.nayuengin.dev/props/office-wastebasket/af6b25ec/office-wastebasket.unitypackage"
+        }
+      },
+      "previews": [
+        "hero",
+        "front",
+        "back",
+        "side",
+        "top",
+        "closeup"
+      ],
+      "provenance": {
+        "origin": "Original procedural geometry & Cycles-baked procedural PBR textures",
+        "license": "CC0-1.0",
+        "verified_date": "2026-12-27",
+        "script": "scripts/props/office/office-wastebasket.py"
+      },
+      "preview_urls": {
+        "back": "https://cc0-assets.nayuengin.dev/props/office-wastebasket/af6b25ec/previews/back.webp",
+        "closeup": "https://cc0-assets.nayuengin.dev/props/office-wastebasket/af6b25ec/previews/closeup.webp",
+        "front": "https://cc0-assets.nayuengin.dev/props/office-wastebasket/af6b25ec/previews/front.webp",
+        "hero": "https://cc0-assets.nayuengin.dev/props/office-wastebasket/af6b25ec/previews/hero.webp",
+        "side": "https://cc0-assets.nayuengin.dev/props/office-wastebasket/af6b25ec/previews/side.webp",
+        "top": "https://cc0-assets.nayuengin.dev/props/office-wastebasket/af6b25ec/previews/top.webp"
+      },
+      "bundle_zip_bytes": 6431164,
+      "bundle_zip_sha256": "0a78564ef2f885d39fb5be4a6be239b36b55591d96eeef1895eacb68b006fd6e",
+      "bundle_zip_url": "https://cc0-assets.nayuengin.dev/props/office-wastebasket/af6b25ec/office-wastebasket.zip"
+    },
+    {
       "id": "office-writing-desk",
       "name_ja": "革の引き手の木製デスク",
       "name_en": "Ash Writing Desk with Leather Pull",
@@ -12023,6 +12349,114 @@
       "bundle_zip_bytes": 6283030,
       "bundle_zip_sha256": "c0c9d3169f7a80ebbc16465d295de372100d31c6dd7c2760d6ca5f0bf406cb02",
       "bundle_zip_url": "https://cc0-assets.nayuengin.dev/props/oni-club-decoration/9039769b/oni-club-decoration.zip"
+    },
+    {
+      "id": "oni-drum",
+      "name_ja": "朱塗りの鬼太鼓",
+      "name_en": "Vermilion Oni Drum",
+      "category": "setsubun",
+      "budget_tier": "small",
+      "tags": [
+        "節分",
+        "鬼",
+        "和太鼓",
+        "太鼓",
+        "祭り",
+        "打楽器",
+        "朱塗り",
+        "oni",
+        "drum",
+        "taiko",
+        "percussion",
+        "festival"
+      ],
+      "description_ja": "節分の鬼をイメージした小ぶりの太鼓。朱塗りの胴に金の山形を描き、上下の張り皮に黒い鋲を並べた。",
+      "description_en": "A small festival drum with tacked hide heads, a vermilion lacquered body and a band of gold chevrons.",
+      "license": "CC0-1.0",
+      "triangles": 1984,
+      "lod1_triangles": 1440,
+      "collider_triangles": 400,
+      "dimensions_m": [
+        0.174,
+        0.174,
+        0.18
+      ],
+      "texture_resolution": 1024,
+      "pbr_maps": [
+        "albedo",
+        "ao",
+        "metallic",
+        "metallic_smoothness",
+        "normal",
+        "roughness"
+      ],
+      "has_lod1": true,
+      "has_glass": false,
+      "has_emission": false,
+      "formats": [
+        "collider",
+        "fbx",
+        "glb",
+        "lod1",
+        "unitypackage"
+      ],
+      "files": {
+        "fbx": {
+          "file": "oni-drum.fbx",
+          "bytes": 166860,
+          "sha256": "6e3e162d6c890d3ce6a3dda928ca23dcf3c727cdc841ef3d202cbc6da2dd0cdb",
+          "url": "https://cc0-assets.nayuengin.dev/props/oni-drum/fbe86f83/oni-drum.fbx"
+        },
+        "lod1": {
+          "file": "oni-drum_lod1.fbx",
+          "bytes": 136684,
+          "sha256": "5c927aa050a208bb9d95a106916833fdb84d73aba1c291dd87970f813806311b",
+          "url": "https://cc0-assets.nayuengin.dev/props/oni-drum/fbe86f83/oni-drum_lod1.fbx"
+        },
+        "collider": {
+          "file": "oni-drum_collider.fbx",
+          "bytes": 16972,
+          "sha256": "b91f0d232164f5dcdbce416bc008232c7e07e4f50712796efb180f298eaf676e",
+          "url": "https://cc0-assets.nayuengin.dev/props/oni-drum/fbe86f83/oni-drum_collider.fbx"
+        },
+        "glb": {
+          "file": "oni-drum.glb",
+          "bytes": 2088836,
+          "sha256": "eaad0d4c65f1c87924c9bd7500f613c402e12e8fc596986696c641072e9c6c8e",
+          "url": "https://cc0-assets.nayuengin.dev/props/oni-drum/fbe86f83/oni-drum.glb"
+        },
+        "unitypackage": {
+          "file": "oni-drum.unitypackage",
+          "bytes": 2056643,
+          "sha256": "84c59d1eb09e01bdb59e9bdb8db424ec406f069824be683c79ef076250d211be",
+          "url": "https://cc0-assets.nayuengin.dev/props/oni-drum/fbe86f83/oni-drum.unitypackage"
+        }
+      },
+      "previews": [
+        "hero",
+        "front",
+        "back",
+        "side",
+        "top",
+        "closeup"
+      ],
+      "provenance": {
+        "origin": "Original procedural geometry & Cycles-baked procedural PBR textures",
+        "license": "CC0-1.0",
+        "verified_date": "2026-12-27",
+        "script": "scripts/props/setsubun/oni-drum.py"
+      },
+      "preview_urls": {
+        "back": "https://cc0-assets.nayuengin.dev/props/oni-drum/fbe86f83/previews/back.webp",
+        "closeup": "https://cc0-assets.nayuengin.dev/props/oni-drum/fbe86f83/previews/closeup.webp",
+        "front": "https://cc0-assets.nayuengin.dev/props/oni-drum/fbe86f83/previews/front.webp",
+        "hero": "https://cc0-assets.nayuengin.dev/props/oni-drum/fbe86f83/previews/hero.webp",
+        "side": "https://cc0-assets.nayuengin.dev/props/oni-drum/fbe86f83/previews/side.webp",
+        "top": "https://cc0-assets.nayuengin.dev/props/oni-drum/fbe86f83/previews/top.webp"
+      },
+      "bundle_zip_bytes": 6470645,
+      "bundle_zip_sha256": "a6661b0316f33bcaafc58eb15af03decb524e12001c09bfeb7fdcdb4b28e2b69",
+      "bundle_zip_url": "https://cc0-assets.nayuengin.dev/props/oni-drum/fbe86f83/oni-drum.zip"
     },
     {
       "id": "oni-festival-mask",
@@ -13825,6 +14259,117 @@
       "bundle_zip_url": "https://cc0-assets.nayuengin.dev/props/retro-crt-monitor/0088be4c/retro-crt-monitor.zip"
     },
     {
+      "id": "roadside-delineator",
+      "name_ja": "車線分離標",
+      "name_en": "Flexible Lane Post",
+      "category": "vehicle-props",
+      "budget_tier": "small",
+      "tags": [
+        "車線分離標",
+        "車線",
+        "道路",
+        "ポール",
+        "反射材",
+        "駐車場",
+        "駐車場用品",
+        "交通",
+        "road",
+        "traffic",
+        "parking",
+        "bollard",
+        "flexible",
+        "delineator",
+        "marker"
+      ],
+      "description_ja": "丸みのあるオレンジ色のポールに白い反射帯を二本巻いた車線分離標。根元は蛇腹になっている。",
+      "description_en": "An orange lane post with two reflective bands and a flexible ribbed lower section set in a black rubber foot.",
+      "license": "CC0-1.0",
+      "triangles": 1984,
+      "lod1_triangles": 1488,
+      "collider_triangles": 360,
+      "dimensions_m": [
+        0.26,
+        0.26,
+        0.75
+      ],
+      "texture_resolution": 1024,
+      "pbr_maps": [
+        "albedo",
+        "ao",
+        "metallic",
+        "metallic_smoothness",
+        "normal",
+        "roughness"
+      ],
+      "has_lod1": true,
+      "has_glass": false,
+      "has_emission": false,
+      "formats": [
+        "collider",
+        "fbx",
+        "glb",
+        "lod1",
+        "unitypackage"
+      ],
+      "files": {
+        "fbx": {
+          "file": "roadside-delineator.fbx",
+          "bytes": 133708,
+          "sha256": "6dd08cc0677b54de13ad79a4bf9128fecc59b8f3cccae71c570c011bbaf41aa5",
+          "url": "https://cc0-assets.nayuengin.dev/props/roadside-delineator/3ce4e3d2/roadside-delineator.fbx"
+        },
+        "lod1": {
+          "file": "roadside-delineator_lod1.fbx",
+          "bytes": 110700,
+          "sha256": "3f0926f3c2314e8c1ce9b0a1a5b14fcf7d02c71a4d3de516bf13eec238dd0ef8",
+          "url": "https://cc0-assets.nayuengin.dev/props/roadside-delineator/3ce4e3d2/roadside-delineator_lod1.fbx"
+        },
+        "collider": {
+          "file": "roadside-delineator_collider.fbx",
+          "bytes": 18220,
+          "sha256": "7d72d9f3694c7a03a60b42166197d4b1893247f198dc9357794b2f0d4c75bdb8",
+          "url": "https://cc0-assets.nayuengin.dev/props/roadside-delineator/3ce4e3d2/roadside-delineator_collider.fbx"
+        },
+        "glb": {
+          "file": "roadside-delineator.glb",
+          "bytes": 1695528,
+          "sha256": "eabc7b47141d4c587b675f283fb5e299a5940f1d0b6ed2413f9ef46b051a8d1c",
+          "url": "https://cc0-assets.nayuengin.dev/props/roadside-delineator/3ce4e3d2/roadside-delineator.glb"
+        },
+        "unitypackage": {
+          "file": "roadside-delineator.unitypackage",
+          "bytes": 1551394,
+          "sha256": "80e7154824878b1a4217b43dcd02fa0ef07d36c34dda7b6402258694e70f1c2c",
+          "url": "https://cc0-assets.nayuengin.dev/props/roadside-delineator/3ce4e3d2/roadside-delineator.unitypackage"
+        }
+      },
+      "previews": [
+        "hero",
+        "front",
+        "back",
+        "side",
+        "top",
+        "closeup"
+      ],
+      "provenance": {
+        "origin": "Original procedural geometry & Cycles-baked procedural PBR textures",
+        "license": "CC0-1.0",
+        "verified_date": "2026-12-27",
+        "script": "scripts/props/vehicle-props/roadside-delineator.py"
+      },
+      "preview_urls": {
+        "back": "https://cc0-assets.nayuengin.dev/props/roadside-delineator/3ce4e3d2/previews/back.webp",
+        "closeup": "https://cc0-assets.nayuengin.dev/props/roadside-delineator/3ce4e3d2/previews/closeup.webp",
+        "front": "https://cc0-assets.nayuengin.dev/props/roadside-delineator/3ce4e3d2/previews/front.webp",
+        "hero": "https://cc0-assets.nayuengin.dev/props/roadside-delineator/3ce4e3d2/previews/hero.webp",
+        "side": "https://cc0-assets.nayuengin.dev/props/roadside-delineator/3ce4e3d2/previews/side.webp",
+        "top": "https://cc0-assets.nayuengin.dev/props/roadside-delineator/3ce4e3d2/previews/top.webp"
+      },
+      "bundle_zip_bytes": 5035050,
+      "bundle_zip_sha256": "f6f9dd703527514282a0457771e6945856268fd4bad3adfc651dc494a735d969",
+      "bundle_zip_url": "https://cc0-assets.nayuengin.dev/props/roadside-delineator/3ce4e3d2/roadside-delineator.zip"
+    },
+    {
       "id": "roasted-bean-masu",
       "name_ja": "福豆の枡",
       "name_en": "Roasted Soybeans in a Masu",
@@ -13935,6 +14480,119 @@
       "bundle_zip_bytes": 9376200,
       "bundle_zip_sha256": "18078f72db9782de1c6d95d440b325711b5f7d23bb41efe5da18c19c5df8689b",
       "bundle_zip_url": "https://cc0-assets.nayuengin.dev/props/roasted-bean-masu/db5556c6/roasted-bean-masu.zip"
+    },
+    {
+      "id": "round-pedestal-table",
+      "name_ja": "一本脚の丸テーブル",
+      "name_en": "Walnut Pedestal Table",
+      "category": "furniture",
+      "budget_tier": "furniture",
+      "tags": [
+        "カフェテーブル",
+        "丸テーブル",
+        "一本脚",
+        "机",
+        "テーブル",
+        "家具",
+        "くるみ",
+        "真鍮",
+        "食卓",
+        "cafe",
+        "bistro",
+        "round",
+        "table",
+        "walnut",
+        "pedestal",
+        "brass",
+        "furniture"
+      ],
+      "description_ja": "くるみ材の天板に濃い色の木を輪の形にはめ込んだカフェテーブル。真鍮の一本脚が支え、足元に椅子を寄せられる。",
+      "description_en": "A round walnut cafe table with a dark inlay, satin brass column and wide cast foot. The open space beneath the top leaves room for chairs.",
+      "license": "CC0-1.0",
+      "triangles": 7920,
+      "lod1_triangles": 4752,
+      "collider_triangles": 600,
+      "dimensions_m": [
+        0.85,
+        0.85,
+        0.72
+      ],
+      "texture_resolution": 2048,
+      "pbr_maps": [
+        "albedo",
+        "ao",
+        "metallic",
+        "metallic_smoothness",
+        "normal",
+        "roughness"
+      ],
+      "has_lod1": true,
+      "has_glass": false,
+      "has_emission": false,
+      "formats": [
+        "collider",
+        "fbx",
+        "glb",
+        "lod1",
+        "unitypackage"
+      ],
+      "files": {
+        "fbx": {
+          "file": "round-pedestal-table.fbx",
+          "bytes": 508348,
+          "sha256": "54118a0d3e59c9720a4a5f700e48d510e54ac1279e704907292b4b20eb5d0e15",
+          "url": "https://cc0-assets.nayuengin.dev/props/round-pedestal-table/d3c4852a/round-pedestal-table.fbx"
+        },
+        "lod1": {
+          "file": "round-pedestal-table_lod1.fbx",
+          "bytes": 314156,
+          "sha256": "f1d9cbafe45cf475bca27f06c22214006f65318b9f4c977097fc4d04bd3f18ee",
+          "url": "https://cc0-assets.nayuengin.dev/props/round-pedestal-table/d3c4852a/round-pedestal-table_lod1.fbx"
+        },
+        "collider": {
+          "file": "round-pedestal-table_collider.fbx",
+          "bytes": 24620,
+          "sha256": "cc5cbcaa5bcdc50a9dff5f2c2358132428dd185885ea5ab1e4d69378af1fcf01",
+          "url": "https://cc0-assets.nayuengin.dev/props/round-pedestal-table/d3c4852a/round-pedestal-table_collider.fbx"
+        },
+        "glb": {
+          "file": "round-pedestal-table.glb",
+          "bytes": 12348588,
+          "sha256": "38c01832a4c209ba833e7ba626ccf8613337e472f3845d4f27d0ac6ab11ebd51",
+          "url": "https://cc0-assets.nayuengin.dev/props/round-pedestal-table/d3c4852a/round-pedestal-table.glb"
+        },
+        "unitypackage": {
+          "file": "round-pedestal-table.unitypackage",
+          "bytes": 11915033,
+          "sha256": "be36608e92bb7bd734dc5550028532ced673adade9f5914919156032c6092773",
+          "url": "https://cc0-assets.nayuengin.dev/props/round-pedestal-table/d3c4852a/round-pedestal-table.unitypackage"
+        }
+      },
+      "previews": [
+        "hero",
+        "front",
+        "back",
+        "side",
+        "top",
+        "closeup"
+      ],
+      "provenance": {
+        "origin": "Original procedural geometry & Cycles-baked procedural PBR textures",
+        "license": "CC0-1.0",
+        "verified_date": "2026-12-27",
+        "script": "scripts/props/furniture/round-pedestal-table.py"
+      },
+      "preview_urls": {
+        "back": "https://cc0-assets.nayuengin.dev/props/round-pedestal-table/d3c4852a/previews/back.webp",
+        "closeup": "https://cc0-assets.nayuengin.dev/props/round-pedestal-table/d3c4852a/previews/closeup.webp",
+        "front": "https://cc0-assets.nayuengin.dev/props/round-pedestal-table/d3c4852a/previews/front.webp",
+        "hero": "https://cc0-assets.nayuengin.dev/props/round-pedestal-table/d3c4852a/previews/hero.webp",
+        "side": "https://cc0-assets.nayuengin.dev/props/round-pedestal-table/d3c4852a/previews/side.webp",
+        "top": "https://cc0-assets.nayuengin.dev/props/round-pedestal-table/d3c4852a/previews/top.webp"
+      },
+      "bundle_zip_bytes": 38238122,
+      "bundle_zip_sha256": "ed8fda6306f73dd1e26c17c4c1e45a895e8553ce963aa26ccc3562c221945349",
+      "bundle_zip_url": "https://cc0-assets.nayuengin.dev/props/round-pedestal-table/d3c4852a/round-pedestal-table.zip"
     },
     {
       "id": "sardine-platter",
@@ -19344,6 +20002,115 @@
       "bundle_zip_bytes": 22027501,
       "bundle_zip_sha256": "2e8370eada6524a6265313f950fd14ccbc77bc2005cd9a86c6b80ef62bb8c072",
       "bundle_zip_url": "https://cc0-assets.nayuengin.dev/props/woven-basket-pothos/68c12bb8/woven-basket-pothos.zip"
+    },
+    {
+      "id": "yunomi-teacup",
+      "name_ja": "青釉の湯のみ",
+      "name_en": "Blue-Glazed Yunomi",
+      "category": "japanese",
+      "budget_tier": "small",
+      "tags": [
+        "湯飲み",
+        "湯のみ",
+        "陶器",
+        "釉薬",
+        "緑茶",
+        "和食器",
+        "茶器",
+        "yunomi",
+        "teacup",
+        "tea",
+        "ceramic",
+        "stoneware",
+        "blue glaze"
+      ],
+      "description_ja": "淡い釉薬が飲み口から流れ、深い藍色と重なった湯のみ。高台は土の色を残し、手に沿うように腰に丸みを持たせた。",
+      "description_en": "A handleless tea cup with a pale glaze running over deep blue stoneware, a rounded belly and a trimmed ring of bare clay at the foot.",
+      "license": "CC0-1.0",
+      "triangles": 1944,
+      "lod1_triangles": 1296,
+      "collider_triangles": 200,
+      "dimensions_m": [
+        0.082,
+        0.082,
+        0.09
+      ],
+      "texture_resolution": 1024,
+      "pbr_maps": [
+        "albedo",
+        "ao",
+        "metallic",
+        "metallic_smoothness",
+        "normal",
+        "roughness"
+      ],
+      "has_lod1": true,
+      "has_glass": false,
+      "has_emission": false,
+      "formats": [
+        "collider",
+        "fbx",
+        "glb",
+        "lod1",
+        "unitypackage"
+      ],
+      "files": {
+        "fbx": {
+          "file": "yunomi-teacup.fbx",
+          "bytes": 138684,
+          "sha256": "f4201e1df3dd91cb5fff26d1de5013eba6a5fed551888bfa97d37a0141065c22",
+          "url": "https://cc0-assets.nayuengin.dev/props/yunomi-teacup/bb7bc9df/yunomi-teacup.fbx"
+        },
+        "lod1": {
+          "file": "yunomi-teacup_lod1.fbx",
+          "bytes": 100636,
+          "sha256": "bd60223d2a3012fc41ff9d2d8dc7e779b5697e171d71df30cef72782b8ea942e",
+          "url": "https://cc0-assets.nayuengin.dev/props/yunomi-teacup/bb7bc9df/yunomi-teacup_lod1.fbx"
+        },
+        "collider": {
+          "file": "yunomi-teacup_collider.fbx",
+          "bytes": 14204,
+          "sha256": "fbeead9079b1c338b2a74c3841e88b850d24fab6d72e071ee69ba617f147b393",
+          "url": "https://cc0-assets.nayuengin.dev/props/yunomi-teacup/bb7bc9df/yunomi-teacup_collider.fbx"
+        },
+        "glb": {
+          "file": "yunomi-teacup.glb",
+          "bytes": 2373844,
+          "sha256": "5388f8e079d65341723ef582a16eb82461f370fe5da443f473691069fdbf0d92",
+          "url": "https://cc0-assets.nayuengin.dev/props/yunomi-teacup/bb7bc9df/yunomi-teacup.glb"
+        },
+        "unitypackage": {
+          "file": "yunomi-teacup.unitypackage",
+          "bytes": 2242031,
+          "sha256": "0da3004b1262bc76a64a0d4730aa4d553f81074657df4e80e60ba463d7b222e9",
+          "url": "https://cc0-assets.nayuengin.dev/props/yunomi-teacup/bb7bc9df/yunomi-teacup.unitypackage"
+        }
+      },
+      "previews": [
+        "hero",
+        "front",
+        "back",
+        "side",
+        "top",
+        "closeup"
+      ],
+      "provenance": {
+        "origin": "Original procedural geometry & Cycles-baked procedural PBR textures",
+        "license": "CC0-1.0",
+        "verified_date": "2026-12-27",
+        "script": "scripts/props/japanese/yunomi-teacup.py"
+      },
+      "preview_urls": {
+        "back": "https://cc0-assets.nayuengin.dev/props/yunomi-teacup/bb7bc9df/previews/back.webp",
+        "closeup": "https://cc0-assets.nayuengin.dev/props/yunomi-teacup/bb7bc9df/previews/closeup.webp",
+        "front": "https://cc0-assets.nayuengin.dev/props/yunomi-teacup/bb7bc9df/previews/front.webp",
+        "hero": "https://cc0-assets.nayuengin.dev/props/yunomi-teacup/bb7bc9df/previews/hero.webp",
+        "side": "https://cc0-assets.nayuengin.dev/props/yunomi-teacup/bb7bc9df/previews/side.webp",
+        "top": "https://cc0-assets.nayuengin.dev/props/yunomi-teacup/bb7bc9df/previews/top.webp"
+      },
+      "bundle_zip_bytes": 7107665,
+      "bundle_zip_sha256": "cd6af574d19563a4d56ecc5544a235c28a772cbd791bc03b63c61fd43b8cf91c",
+      "bundle_zip_url": "https://cc0-assets.nayuengin.dev/props/yunomi-teacup/bb7bc9df/yunomi-teacup.zip"
     },
     {
       "id": "zodiac-sheep-figurine",

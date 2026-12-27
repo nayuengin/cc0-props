@@ -1,0 +1,475 @@
+{
+  "prop_id": "matcha-dango-tray",
+  "budget_tier": "small",
+  "budget_range_tris": [
+    150,
+    2000
+  ],
+  "triangles": 1984,
+  "polygons": 1842,
+  "vertices": 1020,
+  "invalid_vertices": 0,
+  "degenerate_faces": 0,
+  "zero_length_edges": 0,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "loose_vertices": 0,
+  "missing_material_faces": 0,
+  "uv_layers_min": 2,
+  "bbox_min_m": [
+    -0.1201,
+    -0.0411,
+    0.0
+  ],
+  "bbox_max_m": [
+    0.1201,
+    0.0411,
+    0.04791
+  ],
+  "dimensions_m": [
+    0.2402,
+    0.0822,
+    0.04791
+  ],
+  "center_of_mass_m": [
+    -0.00528,
+    0.00018,
+    0.0153
+  ],
+  "stability_margin_m": 0.02882,
+  "wall_mounted": false,
+  "grounded_ok": true,
+  "centered_ok": true,
+  "stable_ok": true,
+  "within_budget": true,
+  "hard_gate_pass": true,
+  "hard_gate_errors": [],
+  "parts": [
+    {
+      "name": "board",
+      "triangles": 48,
+      "vertices": 26,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_matcha-dango-tray"
+      ],
+      "bbox_min_m": [
+        -0.115,
+        -0.036,
+        0.0085
+      ],
+      "bbox_max_m": [
+        0.115,
+        0.036,
+        0.0155
+      ]
+    },
+    {
+      "name": "lip_0",
+      "triangles": 76,
+      "vertices": 40,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_matcha-dango-tray"
+      ],
+      "bbox_min_m": [
+        -0.12,
+        -0.041,
+        0.006
+      ],
+      "bbox_max_m": [
+        0.12,
+        -0.032,
+        0.025
+      ]
+    },
+    {
+      "name": "corner_key_0",
+      "triangles": 8,
+      "vertices": 6,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_matcha-dango-tray"
+      ],
+      "bbox_min_m": [
+        -0.1201,
+        -0.0411,
+        0.0174
+      ],
+      "bbox_max_m": [
+        -0.109,
+        -0.03,
+        0.019
+      ]
+    },
+    {
+      "name": "lip_1",
+      "triangles": 76,
+      "vertices": 40,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_matcha-dango-tray"
+      ],
+      "bbox_min_m": [
+        0.111,
+        -0.041,
+        0.006
+      ],
+      "bbox_max_m": [
+        0.12,
+        0.041,
+        0.025
+      ]
+    },
+    {
+      "name": "corner_key_1",
+      "triangles": 8,
+      "vertices": 6,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_matcha-dango-tray"
+      ],
+      "bbox_min_m": [
+        0.109,
+        -0.0411,
+        0.0174
+      ],
+      "bbox_max_m": [
+        0.1201,
+        -0.03,
+        0.019
+      ]
+    },
+    {
+      "name": "lip_2",
+      "triangles": 76,
+      "vertices": 40,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_matcha-dango-tray"
+      ],
+      "bbox_min_m": [
+        -0.12,
+        0.032,
+        0.006
+      ],
+      "bbox_max_m": [
+        0.12,
+        0.041,
+        0.025
+      ]
+    },
+    {
+      "name": "corner_key_2",
+      "triangles": 8,
+      "vertices": 6,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_matcha-dango-tray"
+      ],
+      "bbox_min_m": [
+        0.109,
+        0.03,
+        0.0174
+      ],
+      "bbox_max_m": [
+        0.1201,
+        0.0411,
+        0.019
+      ]
+    },
+    {
+      "name": "lip_3",
+      "triangles": 76,
+      "vertices": 40,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_matcha-dango-tray"
+      ],
+      "bbox_min_m": [
+        -0.12,
+        -0.041,
+        0.006
+      ],
+      "bbox_max_m": [
+        -0.111,
+        0.041,
+        0.025
+      ]
+    },
+    {
+      "name": "corner_key_3",
+      "triangles": 8,
+      "vertices": 6,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_matcha-dango-tray"
+      ],
+      "bbox_min_m": [
+        -0.1201,
+        0.03,
+        0.0174
+      ],
+      "bbox_max_m": [
+        -0.109,
+        0.0411,
+        0.019
+      ]
+    },
+    {
+      "name": "runner_foot_0",
+      "triangles": 12,
+      "vertices": 8,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_matcha-dango-tray"
+      ],
+      "bbox_min_m": [
+        -0.0784,
+        -0.029,
+        0.0
+      ],
+      "bbox_max_m": [
+        -0.0656,
+        0.029,
+        0.0095
+      ]
+    },
+    {
+      "name": "runner_foot_1",
+      "triangles": 12,
+      "vertices": 8,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_matcha-dango-tray"
+      ],
+      "bbox_min_m": [
+        0.0656,
+        -0.029,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.0784,
+        0.029,
+        0.0095
+      ]
+    },
+    {
+      "name": "kaishi",
+      "triangles": 28,
+      "vertices": 16,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_matcha-dango-tray"
+      ],
+      "bbox_min_m": [
+        -0.1005,
+        -0.0266,
+        0.0155
+      ],
+      "bbox_max_m": [
+        0.0565,
+        0.0286,
+        0.0166
+      ]
+    },
+    {
+      "name": "skewer",
+      "triangles": 70,
+      "vertices": 37,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_matcha-dango-tray"
+      ],
+      "bbox_min_m": [
+        -0.0865,
+        -0.0026,
+        0.025
+      ],
+      "bbox_max_m": [
+        0.1182,
+        0.0076,
+        0.0336
+      ]
+    },
+    {
+      "name": "dango",
+      "triangles": 1478,
+      "vertices": 741,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_matcha-dango-tray"
+      ],
+      "bbox_min_m": [
+        -0.0807,
+        -0.0174,
+        0.0166
+      ],
+      "bbox_max_m": [
+        0.0147,
+        0.0173,
+        0.0479
+      ]
+    }
+  ],
+  "built_at_utc": "2026-12-27T10:07:10.942210+00:00",
+  "blender_version": "4.5.13 LTS",
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "lod1_triangles": 1496,
+  "collider_triangles": 72,
+  "collider_mode": "convex",
+  "has_glass": false,
+  "has_emission": false,
+  "files": {
+    "fbx": {
+      "name": "matcha-dango-tray.fbx",
+      "bytes": 233052,
+      "sha256": "fa801429a284bae442e43faca6187fa085b68aca8349dfba27b5500dc6700c29"
+    },
+    "glb": {
+      "name": "matcha-dango-tray.glb",
+      "bytes": 2017848,
+      "sha256": "80a36bbe29118f7467249dc17dd897b590e8cfcedb1ade07f00a5a944e6fbf75"
+    },
+    "collider": {
+      "name": "matcha-dango-tray_collider.fbx",
+      "bytes": 13516,
+      "sha256": "a8b0ca8c0a2343e4b8288b117eb5bc0f54aad77f3b58c3fe813493564ce2e235"
+    },
+    "lod1": {
+      "name": "matcha-dango-tray_lod1.fbx",
+      "bytes": 186236,
+      "sha256": "50d9344a8bee7f2d4ee17d5cf967fca2fb49e1da93e712e1683b292ed5b289e9"
+    }
+  },
+  "textures": {
+    "albedo": {
+      "name": "albedo.png",
+      "bytes": 590936
+    },
+    "roughness": {
+      "name": "roughness.png",
+      "bytes": 298992
+    },
+    "metallic": {
+      "name": "metallic.png",
+      "bytes": 1097
+    },
+    "normal": {
+      "name": "normal.png",
+      "bytes": 517150
+    },
+    "ao": {
+      "name": "ao.png",
+      "bytes": 171292
+    },
+    "metallic_smoothness": {
+      "name": "metallic_smoothness.png",
+      "bytes": 418559
+    }
+  },
+  "reimport": {
+    "fbx": {
+      "ok": true,
+      "file": "matcha-dango-tray.fbx",
+      "file_bytes": 233052,
+      "mesh_objects": 1,
+      "vertices": 1020,
+      "triangles": 1984,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_matcha-dango-tray"
+      ],
+      "bbox_min_m": [
+        -0.1201,
+        -0.0411,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.1201,
+        0.0411,
+        0.04791
+      ],
+      "dimensions_m": [
+        0.2402,
+        0.0822,
+        0.04791
+      ]
+    },
+    "lod1": {
+      "ok": true,
+      "file": "matcha-dango-tray_lod1.fbx",
+      "file_bytes": 186236,
+      "mesh_objects": 1,
+      "vertices": 776,
+      "triangles": 1496,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_matcha-dango-tray"
+      ],
+      "bbox_min_m": [
+        -0.1201,
+        -0.0411,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.1201,
+        0.0411,
+        0.04791
+      ],
+      "dimensions_m": [
+        0.2402,
+        0.0822,
+        0.04791
+      ]
+    },
+    "glb": {
+      "ok": true,
+      "file": "matcha-dango-tray.glb",
+      "file_bytes": 2017848,
+      "mesh_objects": 1,
+      "vertices": 2015,
+      "triangles": 1984,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_matcha-dango-tray"
+      ],
+      "bbox_min_m": [
+        -0.1201,
+        -0.0411,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.1201,
+        0.0411,
+        0.04791
+      ],
+      "dimensions_m": [
+        0.2402,
+        0.0822,
+        0.04791
+      ]
+    }
+  }
+}

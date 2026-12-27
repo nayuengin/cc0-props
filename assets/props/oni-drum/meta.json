@@ -1,0 +1,55 @@
+{
+  "id": "oni-drum",
+  "name_ja": "朱塗りの鬼太鼓",
+  "name_en": "Vermilion Oni Drum",
+  "category": "setsubun",
+  "budget_tier": "small",
+  "tags": [
+    "節分",
+    "鬼",
+    "和太鼓",
+    "太鼓",
+    "祭り",
+    "打楽器",
+    "朱塗り",
+    "oni",
+    "drum",
+    "taiko",
+    "percussion",
+    "festival"
+  ],
+  "description_ja": "節分の鬼をイメージした小ぶりの太鼓。朱塗りの胴に金の山形を描き、上下の張り皮に黒い鋲を並べた。",
+  "description_en": "A small festival drum with tacked hide heads, a vermilion lacquered body and a band of gold chevrons.",
+  "license": "CC0-1.0",
+  "triangles": 1984,
+  "lod1_triangles": 1440,
+  "collider_triangles": 400,
+  "dimensions_m": [
+    0.174,
+    0.174,
+    0.18
+  ],
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "has_glass": false,
+  "has_emission": false,
+  "formats": [
+    "fbx",
+    "glb",
+    "collider",
+    "lod1",
+    "unitypackage"
+  ],
+  "pbr_maps": [
+    "albedo",
+    "ao",
+    "metallic",
+    "metallic_smoothness",
+    "normal",
+    "roughness"
+  ],
+  "script_path": "scripts/props/setsubun/oni-drum.py",
+  "hard_gate_pass": true,
+  "unity_verified": true,
+  "unity_version": "2022.3.22f1"
+}

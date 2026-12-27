@@ -1,0 +1,215 @@
+{
+  "prop_id": "office-wastebasket",
+  "budget_tier": "small",
+  "budget_range_tris": [
+    150,
+    2000
+  ],
+  "triangles": 1960,
+  "polygons": 1092,
+  "vertices": 982,
+  "invalid_vertices": 0,
+  "degenerate_faces": 0,
+  "zero_length_edges": 0,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "loose_vertices": 0,
+  "missing_material_faces": 0,
+  "uv_layers_min": 2,
+  "bbox_min_m": [
+    -0.127,
+    -0.127,
+    0.0
+  ],
+  "bbox_max_m": [
+    0.127,
+    0.127,
+    0.3
+  ],
+  "dimensions_m": [
+    0.254,
+    0.254,
+    0.3
+  ],
+  "center_of_mass_m": [
+    0.0,
+    0.0,
+    0.14403
+  ],
+  "stability_margin_m": 0.08976,
+  "wall_mounted": false,
+  "grounded_ok": true,
+  "centered_ok": true,
+  "stable_ok": true,
+  "within_budget": true,
+  "hard_gate_pass": true,
+  "hard_gate_errors": [],
+  "parts": [
+    {
+      "name": "Wastebasket",
+      "triangles": 1960,
+      "vertices": 982,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_office-wastebasket"
+      ],
+      "bbox_min_m": [
+        -0.127,
+        -0.127,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.127,
+        0.127,
+        0.3
+      ]
+    }
+  ],
+  "built_at_utc": "2026-12-27T12:09:37.153203+00:00",
+  "blender_version": "4.5.13 LTS",
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "lod1_triangles": 1400,
+  "collider_triangles": 120,
+  "collider_mode": "grounded_convex",
+  "has_glass": false,
+  "has_emission": false,
+  "files": {
+    "fbx": {
+      "name": "office-wastebasket.fbx",
+      "bytes": 143212,
+      "sha256": "06bbd343ed396e2f75d248e266eb38813a7bfb604fe2cbfc1a1e933149f74d1f"
+    },
+    "glb": {
+      "name": "office-wastebasket.glb",
+      "bytes": 2121552,
+      "sha256": "3fc7fc3fd7cbb4126953797e041bb62b3ea0f51e394c8c0c81a9f79afff9dd4a"
+    },
+    "collider": {
+      "name": "office-wastebasket_collider.fbx",
+      "bytes": 13036,
+      "sha256": "f0b8db11b3994a34f3240b54d36f693e3c64ed5e25c725f42dba49f69c12cdbc"
+    },
+    "lod1": {
+      "name": "office-wastebasket_lod1.fbx",
+      "bytes": 108620,
+      "sha256": "2ef65b4085fdfff6f9c3f2d8ce79d70183dba4c08c6d53b80ff1f6ac67a36530"
+    }
+  },
+  "textures": {
+    "albedo": {
+      "name": "albedo.png",
+      "bytes": 514313
+    },
+    "roughness": {
+      "name": "roughness.png",
+      "bytes": 393377
+    },
+    "metallic": {
+      "name": "metallic.png",
+      "bytes": 5075
+    },
+    "normal": {
+      "name": "normal.png",
+      "bytes": 504374
+    },
+    "ao": {
+      "name": "ao.png",
+      "bytes": 253556
+    },
+    "metallic_smoothness": {
+      "name": "metallic_smoothness.png",
+      "bytes": 544872
+    }
+  },
+  "reimport": {
+    "fbx": {
+      "ok": true,
+      "file": "office-wastebasket.fbx",
+      "file_bytes": 143212,
+      "mesh_objects": 1,
+      "vertices": 982,
+      "triangles": 1960,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_office-wastebasket"
+      ],
+      "bbox_min_m": [
+        -0.127,
+        -0.127,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.127,
+        0.127,
+        0.3
+      ],
+      "dimensions_m": [
+        0.254,
+        0.254,
+        0.3
+      ]
+    },
+    "lod1": {
+      "ok": true,
+      "file": "office-wastebasket_lod1.fbx",
+      "file_bytes": 108620,
+      "mesh_objects": 1,
+      "vertices": 702,
+      "triangles": 1400,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_office-wastebasket"
+      ],
+      "bbox_min_m": [
+        -0.127,
+        -0.127,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.127,
+        0.127,
+        0.3
+      ],
+      "dimensions_m": [
+        0.254,
+        0.254,
+        0.3
+      ]
+    },
+    "glb": {
+      "ok": true,
+      "file": "office-wastebasket.glb",
+      "file_bytes": 2121552,
+      "mesh_objects": 1,
+      "vertices": 1087,
+      "triangles": 1960,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_office-wastebasket"
+      ],
+      "bbox_min_m": [
+        -0.127,
+        -0.127,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.127,
+        0.127,
+        0.3
+      ],
+      "dimensions_m": [
+        0.254,
+        0.254,
+        0.3
+      ]
+    }
+  }
+}

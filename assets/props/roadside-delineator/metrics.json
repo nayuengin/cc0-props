@@ -1,0 +1,215 @@
+{
+  "prop_id": "roadside-delineator",
+  "budget_tier": "small",
+  "budget_range_tris": [
+    150,
+    2000
+  ],
+  "triangles": 1984,
+  "polygons": 1040,
+  "vertices": 994,
+  "invalid_vertices": 0,
+  "degenerate_faces": 0,
+  "zero_length_edges": 0,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "loose_vertices": 0,
+  "missing_material_faces": 0,
+  "uv_layers_min": 2,
+  "bbox_min_m": [
+    -0.13,
+    -0.13,
+    0.0
+  ],
+  "bbox_max_m": [
+    0.13,
+    0.13,
+    0.75
+  ],
+  "dimensions_m": [
+    0.26,
+    0.26,
+    0.75
+  ],
+  "center_of_mass_m": [
+    -0.0,
+    -0.0,
+    0.27056
+  ],
+  "stability_margin_m": 0.12937,
+  "wall_mounted": false,
+  "grounded_ok": true,
+  "centered_ok": true,
+  "stable_ok": true,
+  "within_budget": true,
+  "hard_gate_pass": true,
+  "hard_gate_errors": [],
+  "parts": [
+    {
+      "name": "Marker",
+      "triangles": 1984,
+      "vertices": 994,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_roadside-delineator"
+      ],
+      "bbox_min_m": [
+        -0.13,
+        -0.13,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.13,
+        0.13,
+        0.75
+      ]
+    }
+  ],
+  "built_at_utc": "2026-12-27T12:16:13.555071+00:00",
+  "blender_version": "4.5.13 LTS",
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "lod1_triangles": 1488,
+  "collider_triangles": 360,
+  "collider_mode": "grounded_convex",
+  "has_glass": false,
+  "has_emission": false,
+  "files": {
+    "fbx": {
+      "name": "roadside-delineator.fbx",
+      "bytes": 133708,
+      "sha256": "6dd08cc0677b54de13ad79a4bf9128fecc59b8f3cccae71c570c011bbaf41aa5"
+    },
+    "glb": {
+      "name": "roadside-delineator.glb",
+      "bytes": 1695528,
+      "sha256": "eabc7b47141d4c587b675f283fb5e299a5940f1d0b6ed2413f9ef46b051a8d1c"
+    },
+    "collider": {
+      "name": "roadside-delineator_collider.fbx",
+      "bytes": 18220,
+      "sha256": "7d72d9f3694c7a03a60b42166197d4b1893247f198dc9357794b2f0d4c75bdb8"
+    },
+    "lod1": {
+      "name": "roadside-delineator_lod1.fbx",
+      "bytes": 110700,
+      "sha256": "3f0926f3c2314e8c1ce9b0a1a5b14fcf7d02c71a4d3de516bf13eec238dd0ef8"
+    }
+  },
+  "textures": {
+    "albedo": {
+      "name": "albedo.png",
+      "bytes": 501953
+    },
+    "roughness": {
+      "name": "roughness.png",
+      "bytes": 298792
+    },
+    "metallic": {
+      "name": "metallic.png",
+      "bytes": 3215
+    },
+    "normal": {
+      "name": "normal.png",
+      "bytes": 332920
+    },
+    "ao": {
+      "name": "ao.png",
+      "bytes": 149134
+    },
+    "metallic_smoothness": {
+      "name": "metallic_smoothness.png",
+      "bytes": 400448
+    }
+  },
+  "reimport": {
+    "fbx": {
+      "ok": true,
+      "file": "roadside-delineator.fbx",
+      "file_bytes": 133708,
+      "mesh_objects": 1,
+      "vertices": 994,
+      "triangles": 1984,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_roadside-delineator"
+      ],
+      "bbox_min_m": [
+        -0.13,
+        -0.13,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.13,
+        0.13,
+        0.75
+      ],
+      "dimensions_m": [
+        0.26,
+        0.26,
+        0.75
+      ]
+    },
+    "lod1": {
+      "ok": true,
+      "file": "roadside-delineator_lod1.fbx",
+      "file_bytes": 110700,
+      "mesh_objects": 1,
+      "vertices": 746,
+      "triangles": 1488,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_roadside-delineator"
+      ],
+      "bbox_min_m": [
+        -0.13,
+        -0.13,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.13,
+        0.13,
+        0.75
+      ],
+      "dimensions_m": [
+        0.26,
+        0.26,
+        0.75
+      ]
+    },
+    "glb": {
+      "ok": true,
+      "file": "roadside-delineator.glb",
+      "file_bytes": 1695528,
+      "mesh_objects": 1,
+      "vertices": 1116,
+      "triangles": 1984,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_roadside-delineator"
+      ],
+      "bbox_min_m": [
+        -0.13,
+        -0.13,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.13,
+        0.13,
+        0.75
+      ],
+      "dimensions_m": [
+        0.26,
+        0.26,
+        0.75
+      ]
+    }
+  }
+}

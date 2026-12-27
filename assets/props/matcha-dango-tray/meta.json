@@ -1,0 +1,56 @@
+{
+  "id": "matcha-dango-tray",
+  "name_ja": "杉の小盆にのせた三色団子",
+  "name_en": "Three-Color Hanami Dango on Tray",
+  "category": "food",
+  "budget_tier": "small",
+  "tags": [
+    "団子",
+    "三色団子",
+    "花見",
+    "和菓子",
+    "木皿",
+    "懐紙",
+    "竹串",
+    "dango",
+    "hanami",
+    "wagashi",
+    "mochi",
+    "cedar tray",
+    "japanese food"
+  ],
+  "description_ja": "桜色・白・抹茶色の三色団子を平たい持ち手の竹串に通し、二つ折りの懐紙を敷いた杉の角盆にのせた花見団子。盆の縁は留め継ぎで、底に低い桟足が付いている。",
+  "description_en": "A bamboo skewer of pink, white and matcha dango on folded kaishi paper in a cedar tray with a mitred lip, walnut corner keys and low runner feet.",
+  "license": "CC0-1.0",
+  "triangles": 1984,
+  "lod1_triangles": 1496,
+  "collider_triangles": 72,
+  "dimensions_m": [
+    0.2402,
+    0.0822,
+    0.04791
+  ],
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "has_glass": false,
+  "has_emission": false,
+  "formats": [
+    "fbx",
+    "glb",
+    "collider",
+    "lod1",
+    "unitypackage"
+  ],
+  "pbr_maps": [
+    "albedo",
+    "ao",
+    "metallic",
+    "metallic_smoothness",
+    "normal",
+    "roughness"
+  ],
+  "script_path": "scripts/props/food/matcha-dango-tray.py",
+  "hard_gate_pass": true,
+  "unity_verified": true,
+  "unity_version": "2022.3.22f1"
+}

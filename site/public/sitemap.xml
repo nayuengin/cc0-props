@@ -13,12 +13,12 @@
   </url>
   <url>
     <loc>https://nayuengin.github.io/cc0-props/category/furniture/</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
       <image:loc>https://nayuengin.github.io/cc0-props/og/categories/furniture.png</image:loc>
-      <image:title>家具（Furniture）— CC0 3Dモデル一覧（全10点）</image:title>
+      <image:title>家具（Furniture）— CC0 3Dモデル一覧（全11点）</image:title>
     </image:image>
   </url>
   <url>
@@ -43,12 +43,12 @@
   </url>
   <url>
     <loc>https://nayuengin.github.io/cc0-props/category/food/</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
       <image:loc>https://nayuengin.github.io/cc0-props/og/categories/food.png</image:loc>
-      <image:title>食品（Food &amp; Drink）— CC0 3Dモデル一覧（全3点）</image:title>
+      <image:title>食品（Food &amp; Drink）— CC0 3Dモデル一覧（全4点）</image:title>
     </image:image>
   </url>
   <url>
@@ -93,12 +93,12 @@
   </url>
   <url>
     <loc>https://nayuengin.github.io/cc0-props/category/vehicle-props/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
       <image:loc>https://nayuengin.github.io/cc0-props/og/categories/vehicle-props.png</image:loc>
-      <image:title>乗り物小物（Vehicle &amp; Street Props）— CC0 3Dモデル一覧（全5点）</image:title>
+      <image:title>乗り物小物（Vehicle &amp; Street Props）— CC0 3Dモデル一覧（全6点）</image:title>
     </image:image>
   </url>
   <url>
@@ -113,12 +113,12 @@
   </url>
   <url>
     <loc>https://nayuengin.github.io/cc0-props/category/japanese/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
       <image:loc>https://nayuengin.github.io/cc0-props/og/categories/japanese.png</image:loc>
-      <image:title>和風（Japanese &amp; Traditional）— CC0 3Dモデル一覧（全6点）</image:title>
+      <image:title>和風（Japanese &amp; Traditional）— CC0 3Dモデル一覧（全7点）</image:title>
     </image:image>
   </url>
   <url>
@@ -133,12 +133,12 @@
   </url>
   <url>
     <loc>https://nayuengin.github.io/cc0-props/category/office/</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
       <image:loc>https://nayuengin.github.io/cc0-props/og/categories/office.png</image:loc>
-      <image:title>オフィス（Office）— CC0 3Dモデル一覧（全23点）</image:title>
+      <image:title>オフィス（Office）— CC0 3Dモデル一覧（全24点）</image:title>
     </image:image>
   </url>
   <url>
@@ -153,12 +153,12 @@
   </url>
   <url>
     <loc>https://nayuengin.github.io/cc0-props/category/setsubun/</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
       <image:loc>https://nayuengin.github.io/cc0-props/og/categories/setsubun.png</image:loc>
-      <image:title>節分（Setsubun）— CC0 3Dモデル一覧（全15点）</image:title>
+      <image:title>節分（Setsubun）— CC0 3Dモデル一覧（全16点）</image:title>
     </image:image>
   </url>
   <url>
@@ -173,12 +173,12 @@
   </url>
   <url>
     <loc>https://nayuengin.github.io/cc0-props/category/wellness/</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
       <image:loc>https://nayuengin.github.io/cc0-props/og/categories/wellness.png</image:loc>
-      <image:title>浴室・洗面（Bath &amp; Vanity）— CC0 3Dモデル一覧（全6点）</image:title>
+      <image:title>浴室・洗面（Bath &amp; Vanity）— CC0 3Dモデル一覧（全7点）</image:title>
     </image:image>
   </url>
   <url>
@@ -695,6 +695,17 @@
     </image:image>
   </url>
   <url>
+    <loc>https://nayuengin.github.io/cc0-props/props/essential-oil-bottle/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://cc0-assets.nayuengin.dev/props/essential-oil-bottle/dd7f29d7/previews/hero.webp</image:loc>
+      <image:title>精油の遮光瓶 (Amber Essential Oil Bottle) — CC0 1.0 3D Model (浴室・洗面)</image:title>
+      <image:caption>三枚の葉を描いた生成りのラベルを巻いた、琥珀色の精油瓶。黒いキャップには指がかかる縦溝があり、根元に開封リングが付いている。</image:caption>
+    </image:image>
+  </url>
+  <url>
     <loc>https://nayuengin.github.io/cc0-props/props/fiddle-leaf-planter/</loc>
     <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
@@ -1146,6 +1157,17 @@
     </image:image>
   </url>
   <url>
+    <loc>https://nayuengin.github.io/cc0-props/props/matcha-dango-tray/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://cc0-assets.nayuengin.dev/props/matcha-dango-tray/b22b5751/previews/hero.webp</image:loc>
+      <image:title>杉の小盆にのせた三色団子 (Three-Color Hanami Dango on Tray) — CC0 1.0 3D Model (食品)</image:title>
+      <image:caption>桜色・白・抹茶色の三色団子を平たい持ち手の竹串に通し、二つ折りの懐紙を敷いた杉の角盆にのせた花見団子。盆の縁は留め継ぎで、底に低い桟足が付いている。</image:caption>
+    </image:image>
+  </url>
+  <url>
     <loc>https://nayuengin.github.io/cc0-props/props/matcha-tea-whisk-set/</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
@@ -1344,6 +1366,17 @@
     </image:image>
   </url>
   <url>
+    <loc>https://nayuengin.github.io/cc0-props/props/office-wastebasket/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://cc0-assets.nayuengin.dev/props/office-wastebasket/af6b25ec/previews/hero.webp</image:loc>
+      <image:title>青緑のごみ箱 (Fluted Steel Wastebasket) — CC0 1.0 3D Model (オフィス)</image:title>
+      <image:caption>机の下に置ける鋼板製のごみ箱。細い縦筋を入れた胴に金の線を一周引き、底には黒いゴムを巻いた。</image:caption>
+    </image:image>
+  </url>
+  <url>
     <loc>https://nayuengin.github.io/cc0-props/props/office-writing-desk/</loc>
     <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
@@ -1385,6 +1418,17 @@
       <image:loc>https://cc0-assets.nayuengin.dev/props/oni-club-decoration/9039769b/previews/hero.webp</image:loc>
       <image:title>鬼の金棒飾り (Gilded Oni Club Ornament) — CC0 1.0 3D Model (節分)</image:title>
       <image:caption>節分の飾りに使える高さ24cmの木彫りの金棒です。黒塗りの八角の胴に、金色の飾り鋲を24個、段違いに彫り出しました。</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nayuengin.github.io/cc0-props/props/oni-drum/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://cc0-assets.nayuengin.dev/props/oni-drum/fbe86f83/previews/hero.webp</image:loc>
+      <image:title>朱塗りの鬼太鼓 (Vermilion Oni Drum) — CC0 1.0 3D Model (節分)</image:title>
+      <image:caption>節分の鬼をイメージした小ぶりの太鼓。朱塗りの胴に金の山形を描き、上下の張り皮に黒い鋲を並べた。</image:caption>
     </image:image>
   </url>
   <url>
@@ -1564,6 +1608,17 @@
     </image:image>
   </url>
   <url>
+    <loc>https://nayuengin.github.io/cc0-props/props/roadside-delineator/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://cc0-assets.nayuengin.dev/props/roadside-delineator/3ce4e3d2/previews/hero.webp</image:loc>
+      <image:title>車線分離標 (Flexible Lane Post) — CC0 1.0 3D Model (乗り物小物)</image:title>
+      <image:caption>丸みのあるオレンジ色のポールに白い反射帯を二本巻いた車線分離標。根元は蛇腹になっている。</image:caption>
+    </image:image>
+  </url>
+  <url>
     <loc>https://nayuengin.github.io/cc0-props/props/roasted-bean-masu/</loc>
     <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
@@ -1572,6 +1627,17 @@
       <image:loc>https://cc0-assets.nayuengin.dev/props/roasted-bean-masu/db5556c6/previews/hero.webp</image:loc>
       <image:title>福豆の枡 (Roasted Soybeans in a Masu) — CC0 1.0 3D Model (節分)</image:title>
       <image:caption>節分の豆まきに使う炒り大豆を、ひのきの枡に山盛りにしました。一辺は8.5cmで、四隅には交互に組んだ板の木口が見えます。</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nayuengin.github.io/cc0-props/props/round-pedestal-table/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://cc0-assets.nayuengin.dev/props/round-pedestal-table/d3c4852a/previews/hero.webp</image:loc>
+      <image:title>一本脚の丸テーブル (Walnut Pedestal Table) — CC0 1.0 3D Model (家具)</image:title>
+      <image:caption>くるみ材の天板に濃い色の木を輪の形にはめ込んだカフェテーブル。真鍮の一本脚が支え、足元に椅子を寄せられる。</image:caption>
     </image:image>
   </url>
   <url>
@@ -2100,6 +2166,17 @@
       <image:loc>https://cc0-assets.nayuengin.dev/props/woven-basket-pothos/68c12bb8/previews/hero.webp</image:loc>
       <image:title>編みカゴ鉢のポトス観葉植物 (Pothos Plant in Woven Basket) — CC0 1.0 3D Model (植物)</image:title>
       <image:caption>シーグラスを巻き上げて編んだ、持ち手つきのカゴに入ったポトスです。縄を巻いた縁の内側には育苗ポットと土が見え、ハート形の斑入りの葉22枚が、こんもりと茂りながら縁を越えて垂れ下がります。</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nayuengin.github.io/cc0-props/props/yunomi-teacup/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://cc0-assets.nayuengin.dev/props/yunomi-teacup/bb7bc9df/previews/hero.webp</image:loc>
+      <image:title>青釉の湯のみ (Blue-Glazed Yunomi) — CC0 1.0 3D Model (和風)</image:title>
+      <image:caption>淡い釉薬が飲み口から流れ、深い藍色と重なった湯のみ。高台は土の色を残し、手に沿うように腰に丸みを持たせた。</image:caption>
     </image:image>
   </url>
   <url>

@@ -1,0 +1,55 @@
+{
+  "id": "office-wastebasket",
+  "name_ja": "青緑のごみ箱",
+  "name_en": "Fluted Steel Wastebasket",
+  "category": "office",
+  "budget_tier": "small",
+  "tags": [
+    "ごみ箱",
+    "ゴミ箱",
+    "くずかご",
+    "事務所",
+    "オフィス",
+    "スチール",
+    "wastebasket",
+    "bin",
+    "office",
+    "waste",
+    "trash",
+    "steel"
+  ],
+  "description_ja": "机の下に置ける鋼板製のごみ箱。細い縦筋を入れた胴に金の線を一周引き、底には黒いゴムを巻いた。",
+  "description_en": "A tapered steel wastebasket in deep teal, with fluted sides, a fine brass stripe and a rubber foot.",
+  "license": "CC0-1.0",
+  "triangles": 1960,
+  "lod1_triangles": 1400,
+  "collider_triangles": 120,
+  "dimensions_m": [
+    0.254,
+    0.254,
+    0.3
+  ],
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "has_glass": false,
+  "has_emission": false,
+  "formats": [
+    "fbx",
+    "glb",
+    "collider",
+    "lod1",
+    "unitypackage"
+  ],
+  "pbr_maps": [
+    "albedo",
+    "ao",
+    "metallic",
+    "metallic_smoothness",
+    "normal",
+    "roughness"
+  ],
+  "script_path": "scripts/props/office/office-wastebasket.py",
+  "hard_gate_pass": true,
+  "unity_verified": true,
+  "unity_version": "2022.3.22f1"
+}

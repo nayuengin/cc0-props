@@ -2,15 +2,15 @@
 
 **CC0 1.0 Public Domain** — Free to download. Commercial use OK. No attribution required.
 
-A Unity-ready library of **172 models across 21 categories**, authored procedurally in Blender 4.5 with Cycles-baked PBR textures, real-world metric scale, bottom-center origins, LOD1s for higher-poly meshes, and simplified colliders. Convex colliders span cavities. For objects that need to fit inside a vessel, replace the proxy with compound colliders.
+A Unity-ready library of **179 models across 21 categories**, authored procedurally in Blender 4.5 with Cycles-baked PBR textures, real-world metric scale, bottom-center origins, LOD1s for higher-poly meshes, and simplified colliders. Convex colliders span cavities. For objects that need to fit inside a vessel, replace the proxy with compound colliders.
 
 - **Live Interactive Catalog**: https://nayuengin.github.io/cc0-props/
 - **Downloads (GLB / FBX / UnityPackage / ZIP / previews)**: served from the distribution CDN `https://cc0-assets.nayuengin.dev/` at immutable per-model paths (`props/<id>/<hash>/<file>`). See [`data/catalog.json`](https://nayuengin.github.io/cc0-props/data/catalog.json) with a SHA-256 for every file
-- [**Release v1.6.1**](https://github.com/nayuengin/cc0-props/releases/tag/v1.6.1) · 172 individual ZIPs and 21 category packs
+- [**Release v1.6.2**](https://github.com/nayuengin/cc0-props/releases/tag/v1.6.2) · 179 individual ZIPs and 21 category packs
 - **Archived Release v1.5.0 (frozen)**: https://github.com/nayuengin/cc0-props/releases/tag/v1.5.0
 - **LLM / AI Retrieval Index (`llms.txt` / `llms-full.txt`)**: https://nayuengin.github.io/cc0-props/llms.txt / https://nayuengin.github.io/cc0-props/llms-full.txt
 - **XML Sitemap**: https://nayuengin.github.io/cc0-props/sitemap.xml
-- **Unity 2022.3 Import Record**: [`docs/unity-verification.md`](./docs/unity-verification.md) (**172 / 172**)
+- **Unity 2022.3 Import Record**: [`docs/unity-verification.md`](./docs/unity-verification.md) (**179 / 179**)
 - **CC0 Provenance Ledger**: [`ledger/cc0-provenance.json`](./ledger/cc0-provenance.json)
 - **License**: [CC0 1.0 Universal (Public Domain Dedication)](./LICENSE)
 - **Curator**: nayuengin
@@ -30,27 +30,27 @@ Open a model to rotate it, inspect the wireframe and check its dimensions before
 | Editable assets with separate textures | Individual ZIP | Unpack the model folder before opening the FBX. Keep its textures alongside it. |
 | A complete set for one scene | Category ZIP | Choose a pack below. Its `PACK_CONTENTS.txt` lists the included models. |
 
-## Included Categories (`v1.6.1` · 172 Props)
+## Included Categories (`v1.6.2` · 179 Props)
 
 | Category | 日本語 | Props | Download |
 |---|---|---:|---|
-| Furniture | 家具 | 10 | [cc0-props-furniture.zip](https://cc0-assets.nayuengin.dev/packs/furniture/5d839282/cc0-props-furniture.zip) · 265.2 MiB |
+| Furniture | 家具 | 11 | [cc0-props-furniture.zip](https://cc0-assets.nayuengin.dev/packs/furniture/551b1fa2/cc0-props-furniture.zip) · 301.7 MiB |
 | Lighting | 照明 | 8 | [cc0-props-lighting.zip](https://cc0-assets.nayuengin.dev/packs/lighting/3e9c21a3/cc0-props-lighting.zip) · 147.3 MiB |
 | Kitchen & Tableware | キッチン・食器 | 8 | [cc0-props-kitchen.zip](https://cc0-assets.nayuengin.dev/packs/kitchen/89cba311/cc0-props-kitchen.zip) · 111.6 MiB |
-| Food & Drink | 食品 | 3 | [cc0-props-food.zip](https://cc0-assets.nayuengin.dev/packs/food/8abc92d4/cc0-props-food.zip) · 32.6 MiB |
+| Food & Drink | 食品 | 4 | [cc0-props-food.zip](https://cc0-assets.nayuengin.dev/packs/food/c1c75ec4/cc0-props-food.zip) · 38.7 MiB |
 | Books & Stationery | 本・文具 | 6 | [cc0-props-books-stationery.zip](https://cc0-assets.nayuengin.dev/packs/books-stationery/726b3d34/cc0-props-books-stationery.zip) · 125.0 MiB |
 | Plants & Greenery | 植物 | 4 | [cc0-props-plants.zip](https://cc0-assets.nayuengin.dev/packs/plants/7f1192ac/cc0-props-plants.zip) · 90.5 MiB |
 | Tools & Workshop | 工具 | 6 | [cc0-props-tools.zip](https://cc0-assets.nayuengin.dev/packs/tools/dde2b032/cc0-props-tools.zip) · 70.0 MiB |
 | Electronics & Appliances | 家電 | 7 | [cc0-props-electronics.zip](https://cc0-assets.nayuengin.dev/packs/electronics/41de72e6/cc0-props-electronics.zip) · 90.9 MiB |
-| Vehicle & Street Props | 乗り物小物 | 5 | [cc0-props-vehicle-props.zip](https://cc0-assets.nayuengin.dev/packs/vehicle-props/3cf86cfc/cc0-props-vehicle-props.zip) · 44.5 MiB |
+| Vehicle & Street Props | 乗り物小物 | 6 | [cc0-props-vehicle-props.zip](https://cc0-assets.nayuengin.dev/packs/vehicle-props/ae25a6b2/cc0-props-vehicle-props.zip) · 49.3 MiB |
 | Fantasy & RPG | ファンタジー | 4 | [cc0-props-fantasy.zip](https://cc0-assets.nayuengin.dev/packs/fantasy/35f66e6f/cc0-props-fantasy.zip) · 83.4 MiB |
-| Japanese & Traditional | 和風 | 6 | [cc0-props-japanese.zip](https://cc0-assets.nayuengin.dev/packs/japanese/b5ba31eb/cc0-props-japanese.zip) · 144.1 MiB |
+| Japanese & Traditional | 和風 | 7 | [cc0-props-japanese.zip](https://cc0-assets.nayuengin.dev/packs/japanese/5cf09f24/cc0-props-japanese.zip) · 150.9 MiB |
 | Seasonal & Holiday | 季節物 | 6 | [cc0-props-seasonal.zip](https://cc0-assets.nayuengin.dev/packs/seasonal/a794673a/cc0-props-seasonal.zip) · 70.9 MiB |
-| Office | オフィス | 23 | [cc0-props-office.zip](https://cc0-assets.nayuengin.dev/packs/office/2060d65b/cc0-props-office.zip) · 327.3 MiB |
+| Office | オフィス | 24 | [cc0-props-office.zip](https://cc0-assets.nayuengin.dev/packs/office/45565524/cc0-props-office.zip) · 333.4 MiB |
 | Japanese New Year | 正月 | 18 | [cc0-props-new-year.zip](https://cc0-assets.nayuengin.dev/packs/new-year/c636390f/cc0-props-new-year.zip) · 114.2 MiB |
-| Setsubun | 節分 | 15 | [cc0-props-setsubun.zip](https://cc0-assets.nayuengin.dev/packs/setsubun/bb48ea57/cc0-props-setsubun.zip) · 127.2 MiB |
+| Setsubun | 節分 | 16 | [cc0-props-setsubun.zip](https://cc0-assets.nayuengin.dev/packs/setsubun/e90de698/cc0-props-setsubun.zip) · 133.4 MiB |
 | Hinamatsuri | ひな祭り | 15 | [cc0-props-hinamatsuri.zip](https://cc0-assets.nayuengin.dev/packs/hinamatsuri/1aec2671/cc0-props-hinamatsuri.zip) · 93.7 MiB |
-| Bath & Vanity | 浴室・洗面 | 6 | [cc0-props-wellness.zip](https://cc0-assets.nayuengin.dev/packs/wellness/cfa82788/cc0-props-wellness.zip) · 29.2 MiB |
+| Bath & Vanity | 浴室・洗面 | 7 | [cc0-props-wellness.zip](https://cc0-assets.nayuengin.dev/packs/wellness/8e062c6c/cc0-props-wellness.zip) · 33.7 MiB |
 | Outdoors | アウトドア | 6 | [cc0-props-outdoors.zip](https://cc0-assets.nayuengin.dev/packs/outdoors/702dcd78/cc0-props-outdoors.zip) · 73.9 MiB |
 | Sports & Music | スポーツ・楽器 | 7 | [cc0-props-leisure.zip](https://cc0-assets.nayuengin.dev/packs/leisure/064d790d/cc0-props-leisure.zip) · 45.5 MiB |
 | Laboratory | 実験器具 | 4 | [cc0-props-laboratory.zip](https://cc0-assets.nayuengin.dev/packs/laboratory/7049a8c2/cc0-props-laboratory.zip) · 12.5 MiB |

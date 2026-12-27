@@ -1,0 +1,56 @@
+{
+  "id": "essential-oil-bottle",
+  "name_ja": "精油の遮光瓶",
+  "name_en": "Amber Essential Oil Bottle",
+  "category": "wellness",
+  "budget_tier": "small",
+  "tags": [
+    "アロマ",
+    "精油",
+    "オイル",
+    "遮光瓶",
+    "小瓶",
+    "葉",
+    "雑貨",
+    "aromatherapy",
+    "essential oil",
+    "amber",
+    "bottle",
+    "vial",
+    "spa"
+  ],
+  "description_ja": "三枚の葉を描いた生成りのラベルを巻いた、琥珀色の精油瓶。黒いキャップには指がかかる縦溝があり、根元に開封リングが付いている。",
+  "description_en": "Three leaves on an unbleached paper label wrap around a dark amber oil bottle. The black cap has a ribbed grip and a narrow tamper band.",
+  "license": "CC0-1.0",
+  "triangles": 1984,
+  "lod1_triangles": 1240,
+  "collider_triangles": 160,
+  "dimensions_m": [
+    0.03,
+    0.03,
+    0.075
+  ],
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "has_glass": false,
+  "has_emission": false,
+  "formats": [
+    "fbx",
+    "glb",
+    "collider",
+    "lod1",
+    "unitypackage"
+  ],
+  "pbr_maps": [
+    "albedo",
+    "ao",
+    "metallic",
+    "metallic_smoothness",
+    "normal",
+    "roughness"
+  ],
+  "script_path": "scripts/props/wellness/essential-oil-bottle.py",
+  "hard_gate_pass": true,
+  "unity_verified": true,
+  "unity_version": "2022.3.22f1"
+}

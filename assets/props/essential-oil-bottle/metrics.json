@@ -1,0 +1,235 @@
+{
+  "prop_id": "essential-oil-bottle",
+  "budget_tier": "small",
+  "budget_range_tris": [
+    150,
+    2000
+  ],
+  "triangles": 1984,
+  "polygons": 1056,
+  "vertices": 996,
+  "invalid_vertices": 0,
+  "degenerate_faces": 0,
+  "zero_length_edges": 0,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "loose_vertices": 0,
+  "missing_material_faces": 0,
+  "uv_layers_min": 2,
+  "bbox_min_m": [
+    -0.015,
+    -0.015,
+    0.0
+  ],
+  "bbox_max_m": [
+    0.015,
+    0.015,
+    0.075
+  ],
+  "dimensions_m": [
+    0.03,
+    0.03,
+    0.075
+  ],
+  "center_of_mass_m": [
+    -0.0,
+    0.0,
+    0.03851
+  ],
+  "stability_margin_m": 0.01493,
+  "wall_mounted": false,
+  "grounded_ok": true,
+  "centered_ok": true,
+  "stable_ok": true,
+  "within_budget": true,
+  "hard_gate_pass": true,
+  "hard_gate_errors": [],
+  "parts": [
+    {
+      "name": "Amber",
+      "triangles": 1024,
+      "vertices": 514,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_essential-oil-bottle"
+      ],
+      "bbox_min_m": [
+        -0.015,
+        -0.015,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.015,
+        0.015,
+        0.0594
+      ]
+    },
+    {
+      "name": "Seal",
+      "triangles": 960,
+      "vertices": 482,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_essential-oil-bottle"
+      ],
+      "bbox_min_m": [
+        -0.012,
+        -0.012,
+        0.0523
+      ],
+      "bbox_max_m": [
+        0.012,
+        0.012,
+        0.075
+      ]
+    }
+  ],
+  "built_at_utc": "2026-12-27T10:36:11.273905+00:00",
+  "blender_version": "4.5.13 LTS",
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "lod1_triangles": 1240,
+  "collider_triangles": 160,
+  "collider_mode": "grounded_convex",
+  "has_glass": false,
+  "has_emission": false,
+  "files": {
+    "fbx": {
+      "name": "essential-oil-bottle.fbx",
+      "bytes": 143932,
+      "sha256": "053509b4831c43faedc8c1527840b0dd755d980bd845f440d56bddcd59b8e8cd"
+    },
+    "glb": {
+      "name": "essential-oil-bottle.glb",
+      "bytes": 1589576,
+      "sha256": "945e3e21dbc554ed18d452a0f06c8d22db90617b76654ea27dfdacd4bfffa80b"
+    },
+    "collider": {
+      "name": "essential-oil-bottle_collider.fbx",
+      "bytes": 13660,
+      "sha256": "a0a7d876fda565e4e2cf16adf1d033fcad5c56670d155796c02e95b0fd4a4a0e"
+    },
+    "lod1": {
+      "name": "essential-oil-bottle_lod1.fbx",
+      "bytes": 98924,
+      "sha256": "a57a18c9648b7bde58de7464e0caec3d036bf61aaff795ebb4181cc0d1f0b976"
+    }
+  },
+  "textures": {
+    "albedo": {
+      "name": "albedo.png",
+      "bytes": 418349
+    },
+    "roughness": {
+      "name": "roughness.png",
+      "bytes": 293321
+    },
+    "metallic": {
+      "name": "metallic.png",
+      "bytes": 1097
+    },
+    "normal": {
+      "name": "normal.png",
+      "bytes": 353885
+    },
+    "ao": {
+      "name": "ao.png",
+      "bytes": 129786
+    },
+    "metallic_smoothness": {
+      "name": "metallic_smoothness.png",
+      "bytes": 394863
+    }
+  },
+  "reimport": {
+    "fbx": {
+      "ok": true,
+      "file": "essential-oil-bottle.fbx",
+      "file_bytes": 143932,
+      "mesh_objects": 1,
+      "vertices": 996,
+      "triangles": 1984,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_essential-oil-bottle"
+      ],
+      "bbox_min_m": [
+        -0.015,
+        -0.015,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.015,
+        0.015,
+        0.075
+      ],
+      "dimensions_m": [
+        0.03,
+        0.03,
+        0.075
+      ]
+    },
+    "lod1": {
+      "ok": true,
+      "file": "essential-oil-bottle_lod1.fbx",
+      "file_bytes": 98924,
+      "mesh_objects": 1,
+      "vertices": 624,
+      "triangles": 1240,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_essential-oil-bottle"
+      ],
+      "bbox_min_m": [
+        -0.015,
+        -0.015,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.015,
+        0.015,
+        0.075
+      ],
+      "dimensions_m": [
+        0.03,
+        0.03,
+        0.075
+      ]
+    },
+    "glb": {
+      "ok": true,
+      "file": "essential-oil-bottle.glb",
+      "file_bytes": 1589576,
+      "mesh_objects": 1,
+      "vertices": 1386,
+      "triangles": 1984,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_essential-oil-bottle"
+      ],
+      "bbox_min_m": [
+        -0.015,
+        -0.015,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.015,
+        0.015,
+        0.075
+      ],
+      "dimensions_m": [
+        0.03,
+        0.03,
+        0.075
+      ]
+    }
+  }
+}

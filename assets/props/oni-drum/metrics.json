@@ -1,0 +1,215 @@
+{
+  "prop_id": "oni-drum",
+  "budget_tier": "small",
+  "budget_range_tris": [
+    150,
+    2000
+  ],
+  "triangles": 1984,
+  "polygons": 1312,
+  "vertices": 994,
+  "invalid_vertices": 0,
+  "degenerate_faces": 0,
+  "zero_length_edges": 0,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "loose_vertices": 0,
+  "missing_material_faces": 0,
+  "uv_layers_min": 2,
+  "bbox_min_m": [
+    -0.087,
+    -0.087,
+    0.0
+  ],
+  "bbox_max_m": [
+    0.087,
+    0.087,
+    0.18
+  ],
+  "dimensions_m": [
+    0.174,
+    0.174,
+    0.18
+  ],
+  "center_of_mass_m": [
+    -0.0,
+    -0.0,
+    0.09
+  ],
+  "stability_margin_m": 0.07364,
+  "wall_mounted": false,
+  "grounded_ok": true,
+  "centered_ok": true,
+  "stable_ok": true,
+  "within_budget": true,
+  "hard_gate_pass": true,
+  "hard_gate_errors": [],
+  "parts": [
+    {
+      "name": "Oni drum",
+      "triangles": 1984,
+      "vertices": 994,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_oni-drum"
+      ],
+      "bbox_min_m": [
+        -0.087,
+        -0.087,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.087,
+        0.087,
+        0.18
+      ]
+    }
+  ],
+  "built_at_utc": "2026-12-27T11:59:26.770434+00:00",
+  "blender_version": "4.5.13 LTS",
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "lod1_triangles": 1440,
+  "collider_triangles": 400,
+  "collider_mode": "grounded_convex",
+  "has_glass": false,
+  "has_emission": false,
+  "files": {
+    "fbx": {
+      "name": "oni-drum.fbx",
+      "bytes": 166860,
+      "sha256": "6e3e162d6c890d3ce6a3dda928ca23dcf3c727cdc841ef3d202cbc6da2dd0cdb"
+    },
+    "glb": {
+      "name": "oni-drum.glb",
+      "bytes": 2088836,
+      "sha256": "eaad0d4c65f1c87924c9bd7500f613c402e12e8fc596986696c641072e9c6c8e"
+    },
+    "collider": {
+      "name": "oni-drum_collider.fbx",
+      "bytes": 16972,
+      "sha256": "b91f0d232164f5dcdbce416bc008232c7e07e4f50712796efb180f298eaf676e"
+    },
+    "lod1": {
+      "name": "oni-drum_lod1.fbx",
+      "bytes": 136684,
+      "sha256": "5c927aa050a208bb9d95a106916833fdb84d73aba1c291dd87970f813806311b"
+    }
+  },
+  "textures": {
+    "albedo": {
+      "name": "albedo.png",
+      "bytes": 727989
+    },
+    "roughness": {
+      "name": "roughness.png",
+      "bytes": 290840
+    },
+    "metallic": {
+      "name": "metallic.png",
+      "bytes": 44750
+    },
+    "normal": {
+      "name": "normal.png",
+      "bytes": 502074
+    },
+    "ao": {
+      "name": "ao.png",
+      "bytes": 123126
+    },
+    "metallic_smoothness": {
+      "name": "metallic_smoothness.png",
+      "bytes": 466346
+    }
+  },
+  "reimport": {
+    "fbx": {
+      "ok": true,
+      "file": "oni-drum.fbx",
+      "file_bytes": 166860,
+      "mesh_objects": 1,
+      "vertices": 994,
+      "triangles": 1984,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_oni-drum"
+      ],
+      "bbox_min_m": [
+        -0.087,
+        -0.087,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.087,
+        0.087,
+        0.18
+      ],
+      "dimensions_m": [
+        0.174,
+        0.174,
+        0.18
+      ]
+    },
+    "lod1": {
+      "ok": true,
+      "file": "oni-drum_lod1.fbx",
+      "file_bytes": 136684,
+      "mesh_objects": 1,
+      "vertices": 722,
+      "triangles": 1440,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_oni-drum"
+      ],
+      "bbox_min_m": [
+        -0.087,
+        -0.087,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.087,
+        0.087,
+        0.18
+      ],
+      "dimensions_m": [
+        0.174,
+        0.174,
+        0.18
+      ]
+    },
+    "glb": {
+      "ok": true,
+      "file": "oni-drum.glb",
+      "file_bytes": 2088836,
+      "mesh_objects": 1,
+      "vertices": 1369,
+      "triangles": 1984,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_oni-drum"
+      ],
+      "bbox_min_m": [
+        -0.087,
+        -0.087,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.087,
+        0.087,
+        0.18
+      ],
+      "dimensions_m": [
+        0.174,
+        0.174,
+        0.18
+      ]
+    }
+  }
+}
