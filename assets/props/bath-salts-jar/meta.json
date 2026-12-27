@@ -1,0 +1,57 @@
+{
+  "id": "bath-salts-jar",
+  "name_ja": "貝殻模様のバスソルト容器",
+  "name_en": "Seashell Bath Salt Jar",
+  "category": "wellness",
+  "budget_tier": "small",
+  "tags": [
+    "風呂",
+    "バスソルト",
+    "保存容器",
+    "蓋",
+    "陶器",
+    "竹",
+    "貝",
+    "bath",
+    "salts",
+    "jar",
+    "spa",
+    "bamboo",
+    "stoneware",
+    "shell"
+  ],
+  "description_ja": "淡い青緑の陶器に竹のふたを合わせたバスソルト用の広口容器。正面の貝殻と細い波模様がアクセントになっている。",
+  "description_en": "A seafoam ceramic jar with a bamboo lid, a fine wave and a raised scallop emblem.",
+  "license": "CC0-1.0",
+  "triangles": 2000,
+  "lod1_triangles": 1400,
+  "collider_triangles": 200,
+  "dimensions_m": [
+    0.09,
+    0.09,
+    0.106
+  ],
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "has_glass": false,
+  "has_emission": false,
+  "formats": [
+    "fbx",
+    "glb",
+    "collider",
+    "lod1",
+    "unitypackage"
+  ],
+  "pbr_maps": [
+    "albedo",
+    "ao",
+    "metallic",
+    "metallic_smoothness",
+    "normal",
+    "roughness"
+  ],
+  "script_path": "scripts/props/wellness/bath-salts-jar.py",
+  "hard_gate_pass": true,
+  "unity_verified": true,
+  "unity_version": "2022.3.22f1"
+}

@@ -1,0 +1,57 @@
+{
+  "id": "sun-rune-monolith",
+  "name_ja": "太陽の紋章の石碑",
+  "name_en": "Sun Rune Monolith",
+  "category": "fantasy",
+  "budget_tier": "furniture",
+  "tags": [
+    "石碑",
+    "太陽",
+    "紋章",
+    "ルーン",
+    "玄武岩",
+    "遺跡",
+    "ファンタジー",
+    "sun",
+    "rune",
+    "fantasy",
+    "ruins",
+    "monolith",
+    "stone",
+    "gold"
+  ],
+  "description_ja": "黒っぽい玄武岩の石碑。台座から先端まで一つの石から彫り出してあり、正面には金色の太陽とひし形の紋章が入っている。",
+  "description_en": "A carved basalt marker with a stepped plinth, a low pyramidal crown and a gilded sun over a diamond motif.",
+  "license": "CC0-1.0",
+  "triangles": 6144,
+  "lod1_triangles": 3072,
+  "collider_triangles": 656,
+  "dimensions_m": [
+    0.72,
+    0.72,
+    1.12
+  ],
+  "texture_resolution": 2048,
+  "has_lod1": true,
+  "has_glass": false,
+  "has_emission": false,
+  "formats": [
+    "fbx",
+    "glb",
+    "collider",
+    "lod1",
+    "unitypackage"
+  ],
+  "pbr_maps": [
+    "albedo",
+    "ao",
+    "metallic",
+    "metallic_smoothness",
+    "normal",
+    "roughness"
+  ],
+  "script_path": "scripts/props/fantasy/sun-rune-monolith.py",
+  "hard_gate_pass": true,
+  "unity_verified": true,
+  "unity_version": "2022.3.22f1"
+}

@@ -1,0 +1,215 @@
+{
+  "prop_id": "mushroom-table-lamp",
+  "budget_tier": "small",
+  "budget_range_tris": [
+    150,
+    2000
+  ],
+  "triangles": 1976,
+  "polygons": 1178,
+  "vertices": 990,
+  "invalid_vertices": 0,
+  "degenerate_faces": 0,
+  "zero_length_edges": 0,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "loose_vertices": 0,
+  "missing_material_faces": 0,
+  "uv_layers_min": 2,
+  "bbox_min_m": [
+    -0.11959,
+    -0.12,
+    0.0
+  ],
+  "bbox_max_m": [
+    0.11959,
+    0.12,
+    0.26
+  ],
+  "dimensions_m": [
+    0.23918,
+    0.24,
+    0.26
+  ],
+  "center_of_mass_m": [
+    0.0,
+    0.0,
+    0.14886
+  ],
+  "stability_margin_m": 0.06577,
+  "wall_mounted": false,
+  "grounded_ok": true,
+  "centered_ok": true,
+  "stable_ok": true,
+  "within_budget": true,
+  "hard_gate_pass": true,
+  "hard_gate_errors": [],
+  "parts": [
+    {
+      "name": "Mushroom",
+      "triangles": 1976,
+      "vertices": 990,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_mushroom-table-lamp"
+      ],
+      "bbox_min_m": [
+        -0.1196,
+        -0.12,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.1196,
+        0.12,
+        0.26
+      ]
+    }
+  ],
+  "built_at_utc": "2026-12-27T15:00:13.919308+00:00",
+  "blender_version": "4.5.13 LTS",
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "lod1_triangles": 1352,
+  "collider_triangles": 452,
+  "collider_mode": "grounded_convex",
+  "has_glass": false,
+  "has_emission": false,
+  "files": {
+    "fbx": {
+      "name": "mushroom-table-lamp.fbx",
+      "bytes": 152572,
+      "sha256": "1f5f2511c28e8f074cb38941ed3ca7bfcfbb8f7b877014038171ab189af3ad04"
+    },
+    "glb": {
+      "name": "mushroom-table-lamp.glb",
+      "bytes": 1921800,
+      "sha256": "7e10da693afc85cd91d5a8c52066113a1a05407deae31cd9eedae17791b1e68d"
+    },
+    "collider": {
+      "name": "mushroom-table-lamp_collider.fbx",
+      "bytes": 21484,
+      "sha256": "158d36aca1be174dc56412d858974c440b29ef595a4e031c3e59727034c1c6f8"
+    },
+    "lod1": {
+      "name": "mushroom-table-lamp_lod1.fbx",
+      "bytes": 112636,
+      "sha256": "ab4512d19a96213dc22ae664a75773425a0ad228a407d2696a1cb69860905f0c"
+    }
+  },
+  "textures": {
+    "albedo": {
+      "name": "albedo.png",
+      "bytes": 465243
+    },
+    "roughness": {
+      "name": "roughness.png",
+      "bytes": 344676
+    },
+    "metallic": {
+      "name": "metallic.png",
+      "bytes": 6606
+    },
+    "normal": {
+      "name": "normal.png",
+      "bytes": 472638
+    },
+    "ao": {
+      "name": "ao.png",
+      "bytes": 217971
+    },
+    "metallic_smoothness": {
+      "name": "metallic_smoothness.png",
+      "bytes": 495927
+    }
+  },
+  "reimport": {
+    "fbx": {
+      "ok": true,
+      "file": "mushroom-table-lamp.fbx",
+      "file_bytes": 152572,
+      "mesh_objects": 1,
+      "vertices": 990,
+      "triangles": 1976,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_mushroom-table-lamp"
+      ],
+      "bbox_min_m": [
+        -0.11959,
+        -0.12,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.11959,
+        0.12,
+        0.26
+      ],
+      "dimensions_m": [
+        0.23918,
+        0.24,
+        0.26
+      ]
+    },
+    "lod1": {
+      "ok": true,
+      "file": "mushroom-table-lamp_lod1.fbx",
+      "file_bytes": 112636,
+      "mesh_objects": 1,
+      "vertices": 678,
+      "triangles": 1352,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_mushroom-table-lamp"
+      ],
+      "bbox_min_m": [
+        -0.11913,
+        -0.12,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.11913,
+        0.12,
+        0.26
+      ],
+      "dimensions_m": [
+        0.23825,
+        0.24,
+        0.26
+      ]
+    },
+    "glb": {
+      "ok": true,
+      "file": "mushroom-table-lamp.glb",
+      "file_bytes": 1921800,
+      "mesh_objects": 1,
+      "vertices": 1199,
+      "triangles": 1976,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_mushroom-table-lamp"
+      ],
+      "bbox_min_m": [
+        -0.11959,
+        -0.12,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.11959,
+        0.12,
+        0.26
+      ],
+      "dimensions_m": [
+        0.23918,
+        0.24,
+        0.26
+      ]
+    }
+  }
+}

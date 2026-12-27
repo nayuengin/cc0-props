@@ -1,0 +1,57 @@
+{
+  "id": "business-card-holder",
+  "name_ja": "アルミの名刺立て",
+  "name_en": "Aluminium Business Card Holder",
+  "category": "office",
+  "budget_tier": "small",
+  "tags": [
+    "名刺",
+    "名刺立て",
+    "名刺入れ",
+    "卓上",
+    "受付",
+    "カードスタンド",
+    "展示",
+    "アルミ",
+    "business",
+    "cards",
+    "holder",
+    "desk",
+    "stand",
+    "aluminium"
+  ],
+  "description_ja": "一枚のアルミ板を折り曲げたオレンジ色の名刺立て。背板は少し後ろに傾き、手前には低い縁が付いている。",
+  "description_en": "One piece of orange anodised aluminium bends into a low front lip and a gently sloping backrest for a stack of business cards.",
+  "license": "CC0-1.0",
+  "triangles": 1980,
+  "lod1_triangles": 1212,
+  "collider_triangles": 92,
+  "dimensions_m": [
+    0.1,
+    0.05067,
+    0.047
+  ],
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "has_glass": false,
+  "has_emission": false,
+  "formats": [
+    "fbx",
+    "glb",
+    "collider",
+    "lod1",
+    "unitypackage"
+  ],
+  "pbr_maps": [
+    "albedo",
+    "ao",
+    "metallic",
+    "metallic_smoothness",
+    "normal",
+    "roughness"
+  ],
+  "script_path": "scripts/props/office/business-card-holder.py",
+  "hard_gate_pass": true,
+  "unity_verified": true,
+  "unity_version": "2022.3.22f1"
+}

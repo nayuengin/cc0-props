@@ -1,0 +1,56 @@
+{
+  "id": "mushroom-table-lamp",
+  "name_ja": "きのこ形のテーブルランプ",
+  "name_en": "Meadow Mushroom Lamp",
+  "category": "lighting",
+  "budget_tier": "small",
+  "tags": [
+    "卓上ランプ",
+    "ライト",
+    "間接照明",
+    "きのこ",
+    "照明",
+    "ランプ",
+    "寝室",
+    "卓上",
+    "mushroom",
+    "shade",
+    "lamp",
+    "light",
+    "bedside"
+  ],
+  "description_ja": "若草色の丸いシェードと乳白色のカバーを合わせた卓上ランプ。首と台座に金色の縁をあしらっている。",
+  "description_en": "A cordless mushroom lamp with a meadow green shade, opal diffuser and gold-edged foot. Modelled with the light off.",
+  "license": "CC0-1.0",
+  "triangles": 1976,
+  "lod1_triangles": 1352,
+  "collider_triangles": 452,
+  "dimensions_m": [
+    0.23918,
+    0.24,
+    0.26
+  ],
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "has_glass": false,
+  "has_emission": false,
+  "formats": [
+    "fbx",
+    "glb",
+    "collider",
+    "lod1",
+    "unitypackage"
+  ],
+  "pbr_maps": [
+    "albedo",
+    "ao",
+    "metallic",
+    "metallic_smoothness",
+    "normal",
+    "roughness"
+  ],
+  "script_path": "scripts/props/lighting/mushroom-table-lamp.py",
+  "hard_gate_pass": true,
+  "unity_verified": true,
+  "unity_version": "2022.3.22f1"
+}

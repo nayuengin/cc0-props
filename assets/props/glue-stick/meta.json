@@ -1,0 +1,55 @@
+{
+  "id": "glue-stick",
+  "name_ja": "キャップ付きスティックのり",
+  "name_en": "Capped Glue Stick",
+  "category": "books-stationery",
+  "budget_tier": "small",
+  "tags": [
+    "文房具",
+    "スティックのり",
+    "糊",
+    "接着剤",
+    "文具",
+    "工作",
+    "glue",
+    "stick",
+    "stationery",
+    "adhesive",
+    "school",
+    "cap"
+  ],
+  "description_ja": "赤橙色のキャップと紺色の繰り出しつまみが付いたスティックのり。青緑のラベルに斜めの白いラインをあしらった。",
+  "description_en": "A capped glue stick with a vermilion fluted cap, a paper band and a navy twist wheel.",
+  "license": "CC0-1.0",
+  "triangles": 1920,
+  "lod1_triangles": 1248,
+  "collider_triangles": 200,
+  "dimensions_m": [
+    0.027,
+    0.027,
+    0.093
+  ],
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "has_glass": false,
+  "has_emission": false,
+  "formats": [
+    "fbx",
+    "glb",
+    "collider",
+    "lod1",
+    "unitypackage"
+  ],
+  "pbr_maps": [
+    "albedo",
+    "ao",
+    "metallic",
+    "metallic_smoothness",
+    "normal",
+    "roughness"
+  ],
+  "script_path": "scripts/props/books-stationery/glue-stick.py",
+  "hard_gate_pass": true,
+  "unity_verified": true,
+  "unity_version": "2022.3.22f1"
+}

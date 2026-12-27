@@ -1,0 +1,235 @@
+{
+  "prop_id": "flathead-screwdriver",
+  "budget_tier": "small",
+  "budget_range_tris": [
+    150,
+    2000
+  ],
+  "triangles": 1984,
+  "polygons": 1056,
+  "vertices": 996,
+  "invalid_vertices": 0,
+  "degenerate_faces": 0,
+  "zero_length_edges": 0,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "loose_vertices": 0,
+  "missing_material_faces": 0,
+  "uv_layers_min": 2,
+  "bbox_min_m": [
+    -0.018,
+    -0.018,
+    0.0
+  ],
+  "bbox_max_m": [
+    0.018,
+    0.018,
+    0.164
+  ],
+  "dimensions_m": [
+    0.036,
+    0.036,
+    0.164
+  ],
+  "center_of_mass_m": [
+    -0.0,
+    0.0,
+    0.05512
+  ],
+  "stability_margin_m": 0.01596,
+  "wall_mounted": false,
+  "grounded_ok": true,
+  "centered_ok": true,
+  "stable_ok": true,
+  "within_budget": true,
+  "hard_gate_pass": true,
+  "hard_gate_errors": [],
+  "parts": [
+    {
+      "name": "Socket grip",
+      "triangles": 1600,
+      "vertices": 802,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_flathead-screwdriver"
+      ],
+      "bbox_min_m": [
+        -0.018,
+        -0.018,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.018,
+        0.018,
+        0.091
+      ]
+    },
+    {
+      "name": "Forged blade",
+      "triangles": 384,
+      "vertices": 194,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_flathead-screwdriver"
+      ],
+      "bbox_min_m": [
+        -0.004,
+        -0.003,
+        0.0628
+      ],
+      "bbox_max_m": [
+        0.004,
+        0.003,
+        0.164
+      ]
+    }
+  ],
+  "built_at_utc": "2026-12-27T20:14:29.319015+00:00",
+  "blender_version": "4.5.13 LTS",
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "lod1_triangles": 1632,
+  "collider_triangles": 1316,
+  "collider_mode": "compound",
+  "has_glass": false,
+  "has_emission": false,
+  "files": {
+    "fbx": {
+      "name": "flathead-screwdriver.fbx",
+      "bytes": 145404,
+      "sha256": "e5643d9e55c91fffeb6492cf5fcae2050b90b4e2ccd45a89b7e92d7ffe5cbe8f"
+    },
+    "glb": {
+      "name": "flathead-screwdriver.glb",
+      "bytes": 3506988,
+      "sha256": "dab57a9d5063891f815eca0628e6cd9df308c37e08349d53dc3a001470e43520"
+    },
+    "collider": {
+      "name": "flathead-screwdriver_collider.fbx",
+      "bytes": 41804,
+      "sha256": "c784db75ed77a8c55e7f60089fa814409522446b8fb07fb953853414f825c594"
+    },
+    "lod1": {
+      "name": "flathead-screwdriver_lod1.fbx",
+      "bytes": 128492,
+      "sha256": "660d3e2e063dce4b2c803219be2477cb890e7afb0d47fbd63acfa3eb0fbc7148"
+    }
+  },
+  "textures": {
+    "albedo": {
+      "name": "albedo.png",
+      "bytes": 920594
+    },
+    "roughness": {
+      "name": "roughness.png",
+      "bytes": 519714
+    },
+    "metallic": {
+      "name": "metallic.png",
+      "bytes": 3869
+    },
+    "normal": {
+      "name": "normal.png",
+      "bytes": 1360732
+    },
+    "ao": {
+      "name": "ao.png",
+      "bytes": 180960
+    },
+    "metallic_smoothness": {
+      "name": "metallic_smoothness.png",
+      "bytes": 751042
+    }
+  },
+  "reimport": {
+    "fbx": {
+      "ok": true,
+      "file": "flathead-screwdriver.fbx",
+      "file_bytes": 145404,
+      "mesh_objects": 1,
+      "vertices": 996,
+      "triangles": 1984,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_flathead-screwdriver"
+      ],
+      "bbox_min_m": [
+        -0.018,
+        -0.018,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.018,
+        0.018,
+        0.164
+      ],
+      "dimensions_m": [
+        0.036,
+        0.036,
+        0.164
+      ]
+    },
+    "lod1": {
+      "ok": true,
+      "file": "flathead-screwdriver_lod1.fbx",
+      "file_bytes": 128492,
+      "mesh_objects": 1,
+      "vertices": 820,
+      "triangles": 1632,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_flathead-screwdriver"
+      ],
+      "bbox_min_m": [
+        -0.018,
+        -0.018,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.018,
+        0.018,
+        0.164
+      ],
+      "dimensions_m": [
+        0.036,
+        0.036,
+        0.164
+      ]
+    },
+    "glb": {
+      "ok": true,
+      "file": "flathead-screwdriver.glb",
+      "file_bytes": 3506988,
+      "mesh_objects": 1,
+      "vertices": 1231,
+      "triangles": 1984,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_flathead-screwdriver"
+      ],
+      "bbox_min_m": [
+        -0.018,
+        -0.018,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.018,
+        0.018,
+        0.164
+      ],
+      "dimensions_m": [
+        0.036,
+        0.036,
+        0.164
+      ]
+    }
+  }
+}

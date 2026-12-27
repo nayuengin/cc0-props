@@ -1,0 +1,57 @@
+{
+  "id": "wooden-handle-awl",
+  "name_ja": "クルミ材の柄の目打ち",
+  "name_en": "Walnut Handled Awl",
+  "category": "tools",
+  "budget_tier": "small",
+  "tags": [
+    "目打ち",
+    "千枚通し",
+    "革細工",
+    "レザークラフト",
+    "裁縫",
+    "工具",
+    "木製",
+    "真鍮",
+    "awl",
+    "leather",
+    "punch",
+    "sewing",
+    "walnut",
+    "steel"
+  ],
+  "description_ja": "革に穴を開ける目打ち。手のひらに収まる洋梨形の木の柄に、真鍮の口金と、先の細い鋼の針を合わせた。",
+  "description_en": "A leatherworking awl with a pear-shaped walnut handle, a brass ferrule and a finely tapered steel point.",
+  "license": "CC0-1.0",
+  "triangles": 1988,
+  "lod1_triangles": 1652,
+  "collider_triangles": 1012,
+  "dimensions_m": [
+    0.037,
+    0.037,
+    0.137
+  ],
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "has_glass": false,
+  "has_emission": false,
+  "formats": [
+    "fbx",
+    "glb",
+    "collider",
+    "lod1",
+    "unitypackage"
+  ],
+  "pbr_maps": [
+    "albedo",
+    "ao",
+    "metallic",
+    "metallic_smoothness",
+    "normal",
+    "roughness"
+  ],
+  "script_path": "scripts/props/tools/wooden-handle-awl.py",
+  "hard_gate_pass": true,
+  "unity_verified": true,
+  "unity_version": "2022.3.22f1"
+}

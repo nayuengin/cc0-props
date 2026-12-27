@@ -1,0 +1,56 @@
+{
+  "id": "pepper-mill",
+  "name_ja": "クルミ材のペッパーミル",
+  "name_en": "Walnut Pepper Mill",
+  "category": "kitchen",
+  "budget_tier": "small",
+  "tags": [
+    "胡椒",
+    "こしょう",
+    "ペッパーミル",
+    "調味料",
+    "挽き器",
+    "木製",
+    "真鍮",
+    "pepper",
+    "grinder",
+    "spice",
+    "seasoning",
+    "walnut",
+    "brass"
+  ],
+  "description_ja": "胴の中央を握りやすく削り出したクルミ材のペッパーミル。真鍮の帯と、挽き目を調節するつまみをあしらった。",
+  "description_en": "A turned walnut pepper mill with a narrow waist, twin beads at the foot and a knurled brass knob for adjusting the grind.",
+  "license": "CC0-1.0",
+  "triangles": 1980,
+  "lod1_triangles": 1584,
+  "collider_triangles": 200,
+  "dimensions_m": [
+    0.068,
+    0.068,
+    0.2
+  ],
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "has_glass": false,
+  "has_emission": false,
+  "formats": [
+    "fbx",
+    "glb",
+    "collider",
+    "lod1",
+    "unitypackage"
+  ],
+  "pbr_maps": [
+    "albedo",
+    "ao",
+    "metallic",
+    "metallic_smoothness",
+    "normal",
+    "roughness"
+  ],
+  "script_path": "scripts/props/kitchen/pepper-mill.py",
+  "hard_gate_pass": true,
+  "unity_verified": true,
+  "unity_version": "2022.3.22f1"
+}

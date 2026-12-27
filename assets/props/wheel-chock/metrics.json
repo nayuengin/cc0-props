@@ -1,0 +1,215 @@
+{
+  "prop_id": "wheel-chock",
+  "budget_tier": "small",
+  "budget_range_tris": [
+    150,
+    2000
+  ],
+  "triangles": 1852,
+  "polygons": 1046,
+  "vertices": 928,
+  "invalid_vertices": 0,
+  "degenerate_faces": 0,
+  "zero_length_edges": 0,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "loose_vertices": 0,
+  "missing_material_faces": 0,
+  "uv_layers_min": 2,
+  "bbox_min_m": [
+    -0.0975,
+    -0.05,
+    0.0
+  ],
+  "bbox_max_m": [
+    0.0975,
+    0.05,
+    0.11198
+  ],
+  "dimensions_m": [
+    0.195,
+    0.1,
+    0.11198
+  ],
+  "center_of_mass_m": [
+    0.022,
+    -0.0,
+    0.03616
+  ],
+  "stability_margin_m": 0.05,
+  "wall_mounted": false,
+  "grounded_ok": true,
+  "centered_ok": true,
+  "stable_ok": true,
+  "within_budget": true,
+  "hard_gate_pass": true,
+  "hard_gate_errors": [],
+  "parts": [
+    {
+      "name": "Moulded chock",
+      "triangles": 1852,
+      "vertices": 928,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_wheel-chock"
+      ],
+      "bbox_min_m": [
+        -0.0975,
+        -0.05,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.0975,
+        0.05,
+        0.112
+      ]
+    }
+  ],
+  "built_at_utc": "2026-12-27T17:28:52.002430+00:00",
+  "blender_version": "4.5.13 LTS",
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "lod1_triangles": 764,
+  "collider_triangles": 68,
+  "collider_mode": "compound",
+  "has_glass": false,
+  "has_emission": false,
+  "files": {
+    "fbx": {
+      "name": "wheel-chock.fbx",
+      "bytes": 158060,
+      "sha256": "e7e03e76545160b677830554fd1ece15536232aa55cd6c091a0e31cad08ea967"
+    },
+    "glb": {
+      "name": "wheel-chock.glb",
+      "bytes": 3843148,
+      "sha256": "f15fccadab4a474ed857c0fbe08c40001458eaac66740cd30eb594e92b024918"
+    },
+    "collider": {
+      "name": "wheel-chock_collider.fbx",
+      "bytes": 17308,
+      "sha256": "8add579cc48895e01d9d70e0f7275ba03c1d332ad5e880401ff2fcefc3c86e18"
+    },
+    "lod1": {
+      "name": "wheel-chock_lod1.fbx",
+      "bytes": 43964,
+      "sha256": "ec772939a96f33f6b8660695efa474ca88947bf535201e4795441c859490235d"
+    }
+  },
+  "textures": {
+    "albedo": {
+      "name": "albedo.png",
+      "bytes": 953738
+    },
+    "roughness": {
+      "name": "roughness.png",
+      "bytes": 611037
+    },
+    "metallic": {
+      "name": "metallic.png",
+      "bytes": 1097
+    },
+    "normal": {
+      "name": "normal.png",
+      "bytes": 1471272
+    },
+    "ao": {
+      "name": "ao.png",
+      "bytes": 298781
+    },
+    "metallic_smoothness": {
+      "name": "metallic_smoothness.png",
+      "bytes": 854703
+    }
+  },
+  "reimport": {
+    "fbx": {
+      "ok": true,
+      "file": "wheel-chock.fbx",
+      "file_bytes": 158060,
+      "mesh_objects": 1,
+      "vertices": 928,
+      "triangles": 1852,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_wheel-chock"
+      ],
+      "bbox_min_m": [
+        -0.0975,
+        -0.05,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.0975,
+        0.05,
+        0.11198
+      ],
+      "dimensions_m": [
+        0.195,
+        0.1,
+        0.11198
+      ]
+    },
+    "lod1": {
+      "ok": true,
+      "file": "wheel-chock_lod1.fbx",
+      "file_bytes": 43964,
+      "mesh_objects": 1,
+      "vertices": 384,
+      "triangles": 764,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_wheel-chock"
+      ],
+      "bbox_min_m": [
+        -0.0975,
+        -0.05,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.0975,
+        0.05,
+        0.1119
+      ],
+      "dimensions_m": [
+        0.195,
+        0.1,
+        0.1119
+      ]
+    },
+    "glb": {
+      "ok": true,
+      "file": "wheel-chock.glb",
+      "file_bytes": 3843148,
+      "mesh_objects": 1,
+      "vertices": 1040,
+      "triangles": 1852,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_wheel-chock"
+      ],
+      "bbox_min_m": [
+        -0.0975,
+        -0.05,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.0975,
+        0.05,
+        0.11198
+      ],
+      "dimensions_m": [
+        0.195,
+        0.1,
+        0.11198
+      ]
+    }
+  }
+}

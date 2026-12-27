@@ -1,0 +1,58 @@
+{
+  "id": "handheld-microphone",
+  "name_ja": "ワイヤレスボーカルマイク",
+  "name_en": "Wireless Vocal Microphone",
+  "category": "electronics",
+  "budget_tier": "small",
+  "tags": [
+    "マイク",
+    "ボーカル",
+    "歌",
+    "カラオケ",
+    "ワイヤレス",
+    "ライブ",
+    "音響",
+    "機材",
+    "microphone",
+    "wireless",
+    "karaoke",
+    "vocal",
+    "music",
+    "stage",
+    "audio"
+  ],
+  "description_ja": "銀色の金網で丸いヘッドを覆ったハンドマイク。黒いグリップは下に向かって細くなり、根元にゴムのリングが巻かれている。",
+  "description_en": "A handheld vocal mic with a woven steel grille, a narrow gold band and a rubber boot on the tapered black handle.",
+  "license": "CC0-1.0",
+  "triangles": 1980,
+  "lod1_triangles": 1320,
+  "collider_triangles": 252,
+  "dimensions_m": [
+    0.05,
+    0.05,
+    0.222
+  ],
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "has_glass": false,
+  "has_emission": false,
+  "formats": [
+    "fbx",
+    "glb",
+    "collider",
+    "lod1",
+    "unitypackage"
+  ],
+  "pbr_maps": [
+    "albedo",
+    "ao",
+    "metallic",
+    "metallic_smoothness",
+    "normal",
+    "roughness"
+  ],
+  "script_path": "scripts/props/electronics/handheld-microphone.py",
+  "hard_gate_pass": true,
+  "unity_verified": true,
+  "unity_version": "2022.3.22f1"
+}

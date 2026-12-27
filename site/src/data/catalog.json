@@ -1,7 +1,7 @@
 {
-  "generated_at_utc": "2026-12-27T12:59:48.949067+00:00",
+  "generated_at_utc": "2026-12-27T22:20:24.813062+00:00",
   "license": "CC0-1.0",
-  "total_props": 179,
+  "total_props": 195,
   "categories": [
     {
       "id": "furniture",
@@ -18,20 +18,20 @@
       "name_ja": "照明",
       "name_en": "Lighting",
       "order": 2,
-      "count": 8,
-      "pack_zip_file": "https://cc0-assets.nayuengin.dev/packs/lighting/3e9c21a3/cc0-props-lighting.zip",
-      "pack_zip_bytes": 154456070,
-      "pack_zip_sha256": "663d5ebe371719a682016aeab8baf7ebdc7abcf4f4e559fb11a699cdfa14081e"
+      "count": 9,
+      "pack_zip_file": "https://cc0-assets.nayuengin.dev/packs/lighting/41a6b020/cc0-props-lighting.zip",
+      "pack_zip_bytes": 160350039,
+      "pack_zip_sha256": "2990673e242960b6c6eabeed69ff44beba2c72fc2daccfde0477b2cca875b95e"
     },
     {
       "id": "kitchen",
       "name_ja": "キッチン・食器",
       "name_en": "Kitchen & Tableware",
       "order": 3,
-      "count": 8,
-      "pack_zip_file": "https://cc0-assets.nayuengin.dev/packs/kitchen/89cba311/cc0-props-kitchen.zip",
-      "pack_zip_bytes": 116988512,
-      "pack_zip_sha256": "e5b12c9042172a2ab29fdd77894686042ff0a07781d4d85431f6ee0a809b007f"
+      "count": 10,
+      "pack_zip_file": "https://cc0-assets.nayuengin.dev/packs/kitchen/9914a86c/cc0-props-kitchen.zip",
+      "pack_zip_bytes": 131183965,
+      "pack_zip_sha256": "c8d42ff8fe84281a3b7e609896e45dd66eadfb791f0dbb50f7fb1b7f2cd7ed15"
     },
     {
       "id": "food",
@@ -48,10 +48,10 @@
       "name_ja": "本・文具",
       "name_en": "Books & Stationery",
       "order": 5,
-      "count": 6,
-      "pack_zip_file": "https://cc0-assets.nayuengin.dev/packs/books-stationery/726b3d34/cc0-props-books-stationery.zip",
-      "pack_zip_bytes": 131056336,
-      "pack_zip_sha256": "7009cfbfd4e317e65b2f33954071850e4ffc694a8304dcf2913a40342ff5d01a"
+      "count": 8,
+      "pack_zip_file": "https://cc0-assets.nayuengin.dev/packs/books-stationery/08ecedc6/cc0-props-books-stationery.zip",
+      "pack_zip_bytes": 150014005,
+      "pack_zip_sha256": "5bbd9586a52ec41b9d99b2b8de792e1bc7d355fc4c461a72a915fde164d8a148"
     },
     {
       "id": "plants",
@@ -68,40 +68,40 @@
       "name_ja": "工具",
       "name_en": "Tools & Workshop",
       "order": 7,
-      "count": 6,
-      "pack_zip_file": "https://cc0-assets.nayuengin.dev/packs/tools/dde2b032/cc0-props-tools.zip",
-      "pack_zip_bytes": 73448366,
-      "pack_zip_sha256": "a3b3dc1745dbb79bb167a94cf68db3873228d4960ac3fd091a69571cca7d4b3a"
+      "count": 9,
+      "pack_zip_file": "https://cc0-assets.nayuengin.dev/packs/tools/23c9132f/cc0-props-tools.zip",
+      "pack_zip_bytes": 103258645,
+      "pack_zip_sha256": "0d802872aba4f9cfb553154cc31fcc2c1c9c803b46a894159d8152c7a68e7ea9"
     },
     {
       "id": "electronics",
       "name_ja": "家電",
       "name_en": "Electronics & Appliances",
       "order": 8,
-      "count": 7,
-      "pack_zip_file": "https://cc0-assets.nayuengin.dev/packs/electronics/41de72e6/cc0-props-electronics.zip",
-      "pack_zip_bytes": 95302198,
-      "pack_zip_sha256": "f1f08c865fc47ce2c3d81396881436d57ab48dc60e8ac2656ff190f08c902bcc"
+      "count": 8,
+      "pack_zip_file": "https://cc0-assets.nayuengin.dev/packs/electronics/e4e498e9/cc0-props-electronics.zip",
+      "pack_zip_bytes": 106477434,
+      "pack_zip_sha256": "76f7699165daf00324c6897f970b74eca816a7da3c44e6a59357218350b56ee2"
     },
     {
       "id": "vehicle-props",
       "name_ja": "乗り物小物",
       "name_en": "Vehicle & Street Props",
       "order": 9,
-      "count": 6,
-      "pack_zip_file": "https://cc0-assets.nayuengin.dev/packs/vehicle-props/ae25a6b2/cc0-props-vehicle-props.zip",
-      "pack_zip_bytes": 51736466,
-      "pack_zip_sha256": "5321a490a5c6409c75b4b56f154f048f01c4a273ca95f1a010cdac6781ed6664"
+      "count": 7,
+      "pack_zip_file": "https://cc0-assets.nayuengin.dev/packs/vehicle-props/50890b17/cc0-props-vehicle-props.zip",
+      "pack_zip_bytes": 63621720,
+      "pack_zip_sha256": "adb115a1fa42a583a06e90c39331fb052e66d58e346ddb884ef01ba7e29bc78a"
     },
     {
       "id": "fantasy",
       "name_ja": "ファンタジー",
       "name_en": "Fantasy & RPG",
       "order": 10,
-      "count": 4,
-      "pack_zip_file": "https://cc0-assets.nayuengin.dev/packs/fantasy/35f66e6f/cc0-props-fantasy.zip",
-      "pack_zip_bytes": 87423397,
-      "pack_zip_sha256": "49bc2a3b9e3d349bdf7568a952a28fd8934a7e615ae06d7e368d4e7eaa30835d"
+      "count": 5,
+      "pack_zip_file": "https://cc0-assets.nayuengin.dev/packs/fantasy/f29d3e2d/cc0-props-fantasy.zip",
+      "pack_zip_bytes": 137308235,
+      "pack_zip_sha256": "54a112fc46a595356137cb87e11204d28fc0641eb95e361f409f65bf61abb7dd"
     },
     {
       "id": "japanese",
@@ -118,20 +118,20 @@
       "name_ja": "季節物",
       "name_en": "Seasonal & Holiday",
       "order": 12,
-      "count": 6,
-      "pack_zip_file": "https://cc0-assets.nayuengin.dev/packs/seasonal/a794673a/cc0-props-seasonal.zip",
-      "pack_zip_bytes": 74368243,
-      "pack_zip_sha256": "3c8193d7c8e9c7ad3f5621b122ffe1d9c0a2e7a6c27995658b9ad01b9c608ccb"
+      "count": 7,
+      "pack_zip_file": "https://cc0-assets.nayuengin.dev/packs/seasonal/f249f573/cc0-props-seasonal.zip",
+      "pack_zip_bytes": 81462022,
+      "pack_zip_sha256": "9d6aea4ca68b4c9f5a618161c078c6cb6e639ef2969138747009bb96089ecb18"
     },
     {
       "id": "office",
       "name_ja": "オフィス",
       "name_en": "Office",
       "order": 13,
-      "count": 24,
-      "pack_zip_file": "https://cc0-assets.nayuengin.dev/packs/office/45565524/cc0-props-office.zip",
-      "pack_zip_bytes": 349619162,
-      "pack_zip_sha256": "2666e7e7e09afe288d1d1d967544b833270a011715a68281ec2ffbd13a57d7f9"
+      "count": 25,
+      "pack_zip_file": "https://cc0-assets.nayuengin.dev/packs/office/68e7ce01/cc0-props-office.zip",
+      "pack_zip_bytes": 359240930,
+      "pack_zip_sha256": "1e88d0b86d9d8a97ab558932f207854146a2224dec899bf799a752e2f63338ce"
     },
     {
       "id": "new-year",
@@ -168,20 +168,20 @@
       "name_ja": "浴室・洗面",
       "name_en": "Bath & Vanity",
       "order": 17,
-      "count": 7,
-      "pack_zip_file": "https://cc0-assets.nayuengin.dev/packs/wellness/8e062c6c/cc0-props-wellness.zip",
-      "pack_zip_bytes": 35330040,
-      "pack_zip_sha256": "c0499f4f02cec9ddfee70e03a703afe24ff17cc56577916cb7c4231dfa25495e"
+      "count": 9,
+      "pack_zip_file": "https://cc0-assets.nayuengin.dev/packs/wellness/8d5c50ad/cc0-props-wellness.zip",
+      "pack_zip_bytes": 54524064,
+      "pack_zip_sha256": "fe3621b81965c7a1de806783ab26ec01b7b6e58f36576a0ba261d500b50a48e7"
     },
     {
       "id": "outdoors",
       "name_ja": "アウトドア",
       "name_en": "Outdoors",
       "order": 18,
-      "count": 6,
-      "pack_zip_file": "https://cc0-assets.nayuengin.dev/packs/outdoors/702dcd78/cc0-props-outdoors.zip",
-      "pack_zip_bytes": 77498297,
-      "pack_zip_sha256": "754de15c8afd28f71586c232e3a5f5f42be5440e02983a7980ef6534e45339bf"
+      "count": 7,
+      "pack_zip_file": "https://cc0-assets.nayuengin.dev/packs/outdoors/2ca8c0ec/cc0-props-outdoors.zip",
+      "pack_zip_bytes": 85814912,
+      "pack_zip_sha256": "98812b21132ead322bdac82454a408c5ccdcdd586ec8872130c4f8862ccd915a"
     },
     {
       "id": "leisure",
@@ -764,6 +764,116 @@
       "bundle_zip_bytes": 6601563,
       "bundle_zip_sha256": "67829f038d767be6c18ece0b2ecdf6c68ae67d1a0a2dbbc09634b40427ace4f6",
       "bundle_zip_url": "https://cc0-assets.nayuengin.dev/props/andon-floor-lantern/a4c7a1db/andon-floor-lantern.zip"
+    },
+    {
+      "id": "bath-salts-jar",
+      "name_ja": "貝殻模様のバスソルト容器",
+      "name_en": "Seashell Bath Salt Jar",
+      "category": "wellness",
+      "budget_tier": "small",
+      "tags": [
+        "風呂",
+        "バスソルト",
+        "保存容器",
+        "蓋",
+        "陶器",
+        "竹",
+        "貝",
+        "bath",
+        "salts",
+        "jar",
+        "spa",
+        "bamboo",
+        "stoneware",
+        "shell"
+      ],
+      "description_ja": "淡い青緑の陶器に竹のふたを合わせたバスソルト用の広口容器。正面の貝殻と細い波模様がアクセントになっている。",
+      "description_en": "A seafoam ceramic jar with a bamboo lid, a fine wave and a raised scallop emblem.",
+      "license": "CC0-1.0",
+      "triangles": 2000,
+      "lod1_triangles": 1400,
+      "collider_triangles": 200,
+      "dimensions_m": [
+        0.09,
+        0.09,
+        0.106
+      ],
+      "texture_resolution": 1024,
+      "pbr_maps": [
+        "albedo",
+        "ao",
+        "metallic",
+        "metallic_smoothness",
+        "normal",
+        "roughness"
+      ],
+      "has_lod1": true,
+      "has_glass": false,
+      "has_emission": false,
+      "formats": [
+        "collider",
+        "fbx",
+        "glb",
+        "lod1",
+        "unitypackage"
+      ],
+      "files": {
+        "fbx": {
+          "file": "bath-salts-jar.fbx",
+          "bytes": 146748,
+          "sha256": "3c5e9ef7eac17f97eecbca46da763ec16e38d5c2d98c654dc576101e319b6018",
+          "url": "https://cc0-assets.nayuengin.dev/props/bath-salts-jar/77db2fa7/bath-salts-jar.fbx"
+        },
+        "lod1": {
+          "file": "bath-salts-jar_lod1.fbx",
+          "bytes": 110652,
+          "sha256": "57606bbed5001de222ce7f4b0f48f80ac08d22fd346ee58b5724a2095f837ded",
+          "url": "https://cc0-assets.nayuengin.dev/props/bath-salts-jar/77db2fa7/bath-salts-jar_lod1.fbx"
+        },
+        "collider": {
+          "file": "bath-salts-jar_collider.fbx",
+          "bytes": 14220,
+          "sha256": "08940e988fc1b4318fe52e020a69265118daca84a2b17e7cc02c090016a1b424",
+          "url": "https://cc0-assets.nayuengin.dev/props/bath-salts-jar/77db2fa7/bath-salts-jar_collider.fbx"
+        },
+        "glb": {
+          "file": "bath-salts-jar.glb",
+          "bytes": 2000256,
+          "sha256": "32bf016640a476ff89127b6095cb86b60181bb9c05aabd008eb5c140e5294722",
+          "url": "https://cc0-assets.nayuengin.dev/props/bath-salts-jar/77db2fa7/bath-salts-jar.glb"
+        },
+        "unitypackage": {
+          "file": "bath-salts-jar.unitypackage",
+          "bytes": 1871914,
+          "sha256": "26e7cc1f9aa21104dcfb387ea5ddbd44bcf97fe3c74ca024f567cff351f945c9",
+          "url": "https://cc0-assets.nayuengin.dev/props/bath-salts-jar/77db2fa7/bath-salts-jar.unitypackage"
+        }
+      },
+      "previews": [
+        "hero",
+        "front",
+        "back",
+        "side",
+        "top",
+        "closeup"
+      ],
+      "provenance": {
+        "origin": "Original procedural geometry & Cycles-baked procedural PBR textures",
+        "license": "CC0-1.0",
+        "verified_date": "2026-12-27",
+        "script": "scripts/props/wellness/bath-salts-jar.py"
+      },
+      "preview_urls": {
+        "back": "https://cc0-assets.nayuengin.dev/props/bath-salts-jar/77db2fa7/previews/back.webp",
+        "closeup": "https://cc0-assets.nayuengin.dev/props/bath-salts-jar/77db2fa7/previews/closeup.webp",
+        "front": "https://cc0-assets.nayuengin.dev/props/bath-salts-jar/77db2fa7/previews/front.webp",
+        "hero": "https://cc0-assets.nayuengin.dev/props/bath-salts-jar/77db2fa7/previews/hero.webp",
+        "side": "https://cc0-assets.nayuengin.dev/props/bath-salts-jar/77db2fa7/previews/side.webp",
+        "top": "https://cc0-assets.nayuengin.dev/props/bath-salts-jar/77db2fa7/previews/top.webp"
+      },
+      "bundle_zip_bytes": 5967544,
+      "bundle_zip_sha256": "ed7bc9dd8b52afd24aaf68d146a39ca6652d24d0fde498da9c866ba43cf5fd77",
+      "bundle_zip_url": "https://cc0-assets.nayuengin.dev/props/bath-salts-jar/77db2fa7/bath-salts-jar.zip"
     },
     {
       "id": "bath-water-bucket",
@@ -1769,6 +1879,225 @@
       "bundle_zip_bytes": 8378378,
       "bundle_zip_sha256": "82c4827b544ae2cd97391a4d7407f7f267ef79878c96762571ee639dbeedaeea",
       "bundle_zip_url": "https://cc0-assets.nayuengin.dev/props/brass-bankers-lamp/4edabe94/brass-bankers-lamp.zip"
+    },
+    {
+      "id": "brass-plumb-bob",
+      "name_ja": "真鍮の下げ振り",
+      "name_en": "Brass Plumb Bob",
+      "category": "tools",
+      "budget_tier": "small",
+      "tags": [
+        "下げ振り",
+        "下げ振り錘",
+        "垂直",
+        "墨出し",
+        "測量",
+        "真鍮",
+        "工具",
+        "plumb",
+        "bob",
+        "brass",
+        "carpentry",
+        "survey",
+        "weight"
+      ],
+      "description_ja": "垂直を確かめるためにひもの先につるすおもり。真鍮の本体に、鋼の先端と、滑り止めを刻んだキャップが付いている。ひもは付属しない。",
+      "description_en": "A brass plumb bob with a steel point and a knurled cap drilled for a line. Shown resting on its side without a cord.",
+      "license": "CC0-1.0",
+      "triangles": 1944,
+      "lod1_triangles": 1728,
+      "collider_triangles": 800,
+      "dimensions_m": [
+        0.08205,
+        0.031,
+        0.03061
+      ],
+      "texture_resolution": 1024,
+      "pbr_maps": [
+        "albedo",
+        "ao",
+        "metallic",
+        "metallic_smoothness",
+        "normal",
+        "roughness"
+      ],
+      "has_lod1": true,
+      "has_glass": false,
+      "has_emission": false,
+      "formats": [
+        "collider",
+        "fbx",
+        "glb",
+        "lod1",
+        "unitypackage"
+      ],
+      "files": {
+        "fbx": {
+          "file": "brass-plumb-bob.fbx",
+          "bytes": 151564,
+          "sha256": "809765d752265c556cf4b2cd84ba02f95225b21debfca3ffd80c7f79a9d23f91",
+          "url": "https://cc0-assets.nayuengin.dev/props/brass-plumb-bob/42bf3d25/brass-plumb-bob.fbx"
+        },
+        "lod1": {
+          "file": "brass-plumb-bob_lod1.fbx",
+          "bytes": 140028,
+          "sha256": "55355aee5fb99dee94cb5d251648173c9d090e745f8de677c96356fbbd46a6c4",
+          "url": "https://cc0-assets.nayuengin.dev/props/brass-plumb-bob/42bf3d25/brass-plumb-bob_lod1.fbx"
+        },
+        "collider": {
+          "file": "brass-plumb-bob_collider.fbx",
+          "bytes": 30332,
+          "sha256": "c12e9aa6d7e06b088bd922c9d5ebb121ee56b5163bcb42494b323c9213b0902e",
+          "url": "https://cc0-assets.nayuengin.dev/props/brass-plumb-bob/42bf3d25/brass-plumb-bob_collider.fbx"
+        },
+        "glb": {
+          "file": "brass-plumb-bob.glb",
+          "bytes": 2805092,
+          "sha256": "e097d1f6ff1a34cb0e86c3ac50d445e3ec27490b3185e05669f1c673511d9bca",
+          "url": "https://cc0-assets.nayuengin.dev/props/brass-plumb-bob/42bf3d25/brass-plumb-bob.glb"
+        },
+        "unitypackage": {
+          "file": "brass-plumb-bob.unitypackage",
+          "bytes": 2779574,
+          "sha256": "8c0bfafb83c5822f24865ffeccfc1963940fafc4006af9a3fad4ca75eea28f1f",
+          "url": "https://cc0-assets.nayuengin.dev/props/brass-plumb-bob/42bf3d25/brass-plumb-bob.unitypackage"
+        }
+      },
+      "previews": [
+        "hero",
+        "front",
+        "back",
+        "side",
+        "top",
+        "closeup"
+      ],
+      "provenance": {
+        "origin": "Original procedural geometry & Cycles-baked procedural PBR textures",
+        "license": "CC0-1.0",
+        "verified_date": "2026-12-27",
+        "script": "scripts/props/tools/brass-plumb-bob.py"
+      },
+      "preview_urls": {
+        "back": "https://cc0-assets.nayuengin.dev/props/brass-plumb-bob/42bf3d25/previews/back.webp",
+        "closeup": "https://cc0-assets.nayuengin.dev/props/brass-plumb-bob/42bf3d25/previews/closeup.webp",
+        "front": "https://cc0-assets.nayuengin.dev/props/brass-plumb-bob/42bf3d25/previews/front.webp",
+        "hero": "https://cc0-assets.nayuengin.dev/props/brass-plumb-bob/42bf3d25/previews/hero.webp",
+        "side": "https://cc0-assets.nayuengin.dev/props/brass-plumb-bob/42bf3d25/previews/side.webp",
+        "top": "https://cc0-assets.nayuengin.dev/props/brass-plumb-bob/42bf3d25/previews/top.webp"
+      },
+      "bundle_zip_bytes": 8775486,
+      "bundle_zip_sha256": "65d507006a2eaff176ed06ffdd402721cb269c246abb1098d8292b599797c796",
+      "bundle_zip_url": "https://cc0-assets.nayuengin.dev/props/brass-plumb-bob/42bf3d25/brass-plumb-bob.zip"
+    },
+    {
+      "id": "business-card-holder",
+      "name_ja": "アルミの名刺立て",
+      "name_en": "Aluminium Business Card Holder",
+      "category": "office",
+      "budget_tier": "small",
+      "tags": [
+        "名刺",
+        "名刺立て",
+        "名刺入れ",
+        "卓上",
+        "受付",
+        "カードスタンド",
+        "展示",
+        "アルミ",
+        "business",
+        "cards",
+        "holder",
+        "desk",
+        "stand",
+        "aluminium"
+      ],
+      "description_ja": "一枚のアルミ板を折り曲げたオレンジ色の名刺立て。背板は少し後ろに傾き、手前には低い縁が付いている。",
+      "description_en": "One piece of orange anodised aluminium bends into a low front lip and a gently sloping backrest for a stack of business cards.",
+      "license": "CC0-1.0",
+      "triangles": 1980,
+      "lod1_triangles": 1212,
+      "collider_triangles": 92,
+      "dimensions_m": [
+        0.1,
+        0.05067,
+        0.047
+      ],
+      "texture_resolution": 1024,
+      "pbr_maps": [
+        "albedo",
+        "ao",
+        "metallic",
+        "metallic_smoothness",
+        "normal",
+        "roughness"
+      ],
+      "has_lod1": true,
+      "has_glass": false,
+      "has_emission": false,
+      "formats": [
+        "collider",
+        "fbx",
+        "glb",
+        "lod1",
+        "unitypackage"
+      ],
+      "files": {
+        "fbx": {
+          "file": "business-card-holder.fbx",
+          "bytes": 157932,
+          "sha256": "157b68ca36b38cd3c099efa23315eabe387348a90534e58e1f5269cd98a25fbf",
+          "url": "https://cc0-assets.nayuengin.dev/props/business-card-holder/7a5484a7/business-card-holder.fbx"
+        },
+        "lod1": {
+          "file": "business-card-holder_lod1.fbx",
+          "bytes": 106924,
+          "sha256": "0e319690dcfa825ab189a9744c8bcda8a52a2fa9481b8c29493e8c9d68ebfad2",
+          "url": "https://cc0-assets.nayuengin.dev/props/business-card-holder/7a5484a7/business-card-holder_lod1.fbx"
+        },
+        "collider": {
+          "file": "business-card-holder_collider.fbx",
+          "bytes": 19116,
+          "sha256": "821b131f271d3325c625c9103e1918683a358aacc17b59563716ccf3de896871",
+          "url": "https://cc0-assets.nayuengin.dev/props/business-card-holder/7a5484a7/business-card-holder_collider.fbx"
+        },
+        "glb": {
+          "file": "business-card-holder.glb",
+          "bytes": 3170216,
+          "sha256": "e954e4493f64fd8c5f30d703e739d8659887e79300ff39ccd40c14e3b270003a",
+          "url": "https://cc0-assets.nayuengin.dev/props/business-card-holder/7a5484a7/business-card-holder.glb"
+        },
+        "unitypackage": {
+          "file": "business-card-holder.unitypackage",
+          "bytes": 3001819,
+          "sha256": "97d22c086ab2092f899c554407ddf94ce00763758ffb3467d7bc3960548ca7ed",
+          "url": "https://cc0-assets.nayuengin.dev/props/business-card-holder/7a5484a7/business-card-holder.unitypackage"
+        }
+      },
+      "previews": [
+        "hero",
+        "front",
+        "back",
+        "side",
+        "top",
+        "closeup"
+      ],
+      "provenance": {
+        "origin": "Original procedural geometry & Cycles-baked procedural PBR textures",
+        "license": "CC0-1.0",
+        "verified_date": "2026-12-27",
+        "script": "scripts/props/office/business-card-holder.py"
+      },
+      "preview_urls": {
+        "back": "https://cc0-assets.nayuengin.dev/props/business-card-holder/7a5484a7/previews/back.webp",
+        "closeup": "https://cc0-assets.nayuengin.dev/props/business-card-holder/7a5484a7/previews/closeup.webp",
+        "front": "https://cc0-assets.nayuengin.dev/props/business-card-holder/7a5484a7/previews/front.webp",
+        "hero": "https://cc0-assets.nayuengin.dev/props/business-card-holder/7a5484a7/previews/hero.webp",
+        "side": "https://cc0-assets.nayuengin.dev/props/business-card-holder/7a5484a7/previews/side.webp",
+        "top": "https://cc0-assets.nayuengin.dev/props/business-card-holder/7a5484a7/previews/top.webp"
+      },
+      "bundle_zip_bytes": 9621563,
+      "bundle_zip_sha256": "f790f74cd0fffd8097d5015a724af00c740d4893f82738cb700149691ccbd011",
+      "bundle_zip_url": "https://cc0-assets.nayuengin.dev/props/business-card-holder/7a5484a7/business-card-holder.zip"
     },
     {
       "id": "calligraphy-inkstone",
@@ -5407,6 +5736,115 @@
       "bundle_zip_url": "https://cc0-assets.nayuengin.dev/props/fishing-float/77cfe994/fishing-float.zip"
     },
     {
+      "id": "flathead-screwdriver",
+      "name_ja": "ゴムグリップのマイナスドライバー",
+      "name_en": "Flathead Screwdriver",
+      "category": "tools",
+      "budget_tier": "small",
+      "tags": [
+        "マイナスドライバー",
+        "ドライバー",
+        "ねじ",
+        "工具",
+        "作業台",
+        "グリップ",
+        "整備",
+        "flathead",
+        "screwdriver",
+        "tool",
+        "slotted",
+        "blade",
+        "repair"
+      ],
+      "description_ja": "赤みのあるオレンジの柄に、黒い滑り止めを付けたマイナスドライバー。金属の軸は先が平たく広がっている。",
+      "description_en": "An orange workshop screwdriver with six rubber ribs on each face of the handle and an 8 mm flat blade.",
+      "license": "CC0-1.0",
+      "triangles": 1984,
+      "lod1_triangles": 1632,
+      "collider_triangles": 1316,
+      "dimensions_m": [
+        0.036,
+        0.036,
+        0.164
+      ],
+      "texture_resolution": 1024,
+      "pbr_maps": [
+        "albedo",
+        "ao",
+        "metallic",
+        "metallic_smoothness",
+        "normal",
+        "roughness"
+      ],
+      "has_lod1": true,
+      "has_glass": false,
+      "has_emission": false,
+      "formats": [
+        "collider",
+        "fbx",
+        "glb",
+        "lod1",
+        "unitypackage"
+      ],
+      "files": {
+        "fbx": {
+          "file": "flathead-screwdriver.fbx",
+          "bytes": 145404,
+          "sha256": "e5643d9e55c91fffeb6492cf5fcae2050b90b4e2ccd45a89b7e92d7ffe5cbe8f",
+          "url": "https://cc0-assets.nayuengin.dev/props/flathead-screwdriver/7d86aca3/flathead-screwdriver.fbx"
+        },
+        "lod1": {
+          "file": "flathead-screwdriver_lod1.fbx",
+          "bytes": 128492,
+          "sha256": "660d3e2e063dce4b2c803219be2477cb890e7afb0d47fbd63acfa3eb0fbc7148",
+          "url": "https://cc0-assets.nayuengin.dev/props/flathead-screwdriver/7d86aca3/flathead-screwdriver_lod1.fbx"
+        },
+        "collider": {
+          "file": "flathead-screwdriver_collider.fbx",
+          "bytes": 41804,
+          "sha256": "c784db75ed77a8c55e7f60089fa814409522446b8fb07fb953853414f825c594",
+          "url": "https://cc0-assets.nayuengin.dev/props/flathead-screwdriver/7d86aca3/flathead-screwdriver_collider.fbx"
+        },
+        "glb": {
+          "file": "flathead-screwdriver.glb",
+          "bytes": 3506988,
+          "sha256": "dab57a9d5063891f815eca0628e6cd9df308c37e08349d53dc3a001470e43520",
+          "url": "https://cc0-assets.nayuengin.dev/props/flathead-screwdriver/7d86aca3/flathead-screwdriver.glb"
+        },
+        "unitypackage": {
+          "file": "flathead-screwdriver.unitypackage",
+          "bytes": 3445233,
+          "sha256": "99ce2c12d361635b541f10c5a0ca8dcfc904a0d704173ec5f79650d41cb334e9",
+          "url": "https://cc0-assets.nayuengin.dev/props/flathead-screwdriver/7d86aca3/flathead-screwdriver.unitypackage"
+        }
+      },
+      "previews": [
+        "hero",
+        "front",
+        "back",
+        "side",
+        "top",
+        "closeup"
+      ],
+      "provenance": {
+        "origin": "Original procedural geometry & Cycles-baked procedural PBR textures",
+        "license": "CC0-1.0",
+        "verified_date": "2026-12-27",
+        "script": "scripts/props/tools/flathead-screwdriver.py"
+      },
+      "preview_urls": {
+        "back": "https://cc0-assets.nayuengin.dev/props/flathead-screwdriver/7d86aca3/previews/back.webp",
+        "closeup": "https://cc0-assets.nayuengin.dev/props/flathead-screwdriver/7d86aca3/previews/closeup.webp",
+        "front": "https://cc0-assets.nayuengin.dev/props/flathead-screwdriver/7d86aca3/previews/front.webp",
+        "hero": "https://cc0-assets.nayuengin.dev/props/flathead-screwdriver/7d86aca3/previews/hero.webp",
+        "side": "https://cc0-assets.nayuengin.dev/props/flathead-screwdriver/7d86aca3/previews/side.webp",
+        "top": "https://cc0-assets.nayuengin.dev/props/flathead-screwdriver/7d86aca3/previews/top.webp"
+      },
+      "bundle_zip_bytes": 10851123,
+      "bundle_zip_sha256": "bf279eb67ad71c60d7834b75f0bfe33c6782eb745eb4168e2607c858c307be62",
+      "bundle_zip_url": "https://cc0-assets.nayuengin.dev/props/flathead-screwdriver/7d86aca3/flathead-screwdriver.zip"
+    },
+    {
       "id": "floor-coat-rack",
       "name_ja": "木製のポールハンガー",
       "name_en": "Walnut Coat Stand",
@@ -5855,6 +6293,114 @@
       "bundle_zip_bytes": 8078945,
       "bundle_zip_sha256": "90f7fc0489330c51509940947b78f46dca23ea65c3a7ba66119253c1c3d4c083",
       "bundle_zip_url": "https://cc0-assets.nayuengin.dev/props/fukubukuro-lucky-bag/4993ce1a/fukubukuro-lucky-bag.zip"
+    },
+    {
+      "id": "glue-stick",
+      "name_ja": "キャップ付きスティックのり",
+      "name_en": "Capped Glue Stick",
+      "category": "books-stationery",
+      "budget_tier": "small",
+      "tags": [
+        "文房具",
+        "スティックのり",
+        "糊",
+        "接着剤",
+        "文具",
+        "工作",
+        "glue",
+        "stick",
+        "stationery",
+        "adhesive",
+        "school",
+        "cap"
+      ],
+      "description_ja": "赤橙色のキャップと紺色の繰り出しつまみが付いたスティックのり。青緑のラベルに斜めの白いラインをあしらった。",
+      "description_en": "A capped glue stick with a vermilion fluted cap, a paper band and a navy twist wheel.",
+      "license": "CC0-1.0",
+      "triangles": 1920,
+      "lod1_triangles": 1248,
+      "collider_triangles": 200,
+      "dimensions_m": [
+        0.027,
+        0.027,
+        0.093
+      ],
+      "texture_resolution": 1024,
+      "pbr_maps": [
+        "albedo",
+        "ao",
+        "metallic",
+        "metallic_smoothness",
+        "normal",
+        "roughness"
+      ],
+      "has_lod1": true,
+      "has_glass": false,
+      "has_emission": false,
+      "formats": [
+        "collider",
+        "fbx",
+        "glb",
+        "lod1",
+        "unitypackage"
+      ],
+      "files": {
+        "fbx": {
+          "file": "glue-stick.fbx",
+          "bytes": 135932,
+          "sha256": "8518652c4a9c18a120bd4576ad1efbdb2da4d23fdb6bbd57fe7d3ce2fcacd86e",
+          "url": "https://cc0-assets.nayuengin.dev/props/glue-stick/7e3dbb89/glue-stick.fbx"
+        },
+        "lod1": {
+          "file": "glue-stick_lod1.fbx",
+          "bytes": 97468,
+          "sha256": "c07222cb1d0b1004add6bab75d1f58cb023ec5a36bfaf4519bfe723a73102c66",
+          "url": "https://cc0-assets.nayuengin.dev/props/glue-stick/7e3dbb89/glue-stick_lod1.fbx"
+        },
+        "collider": {
+          "file": "glue-stick_collider.fbx",
+          "bytes": 14220,
+          "sha256": "28c9b414b5fea29d3abe28425d1e5e6ac3f4b1ba6faa5975f8ea511ed6746ba3",
+          "url": "https://cc0-assets.nayuengin.dev/props/glue-stick/7e3dbb89/glue-stick_collider.fbx"
+        },
+        "glb": {
+          "file": "glue-stick.glb",
+          "bytes": 2393564,
+          "sha256": "a47d47a4b7c93a796d18577b150dffc6cb38f54e69af43c2b850441e36992650",
+          "url": "https://cc0-assets.nayuengin.dev/props/glue-stick/7e3dbb89/glue-stick.glb"
+        },
+        "unitypackage": {
+          "file": "glue-stick.unitypackage",
+          "bytes": 2262693,
+          "sha256": "ddfcf1b8f81181e8d7346f5ea28e0d0a85cb946f6df3779e0335eaa92d12f207",
+          "url": "https://cc0-assets.nayuengin.dev/props/glue-stick/7e3dbb89/glue-stick.unitypackage"
+        }
+      },
+      "previews": [
+        "hero",
+        "front",
+        "back",
+        "side",
+        "top",
+        "closeup"
+      ],
+      "provenance": {
+        "origin": "Original procedural geometry & Cycles-baked procedural PBR textures",
+        "license": "CC0-1.0",
+        "verified_date": "2026-12-27",
+        "script": "scripts/props/books-stationery/glue-stick.py"
+      },
+      "preview_urls": {
+        "back": "https://cc0-assets.nayuengin.dev/props/glue-stick/7e3dbb89/previews/back.webp",
+        "closeup": "https://cc0-assets.nayuengin.dev/props/glue-stick/7e3dbb89/previews/closeup.webp",
+        "front": "https://cc0-assets.nayuengin.dev/props/glue-stick/7e3dbb89/previews/front.webp",
+        "hero": "https://cc0-assets.nayuengin.dev/props/glue-stick/7e3dbb89/previews/hero.webp",
+        "side": "https://cc0-assets.nayuengin.dev/props/glue-stick/7e3dbb89/previews/side.webp",
+        "top": "https://cc0-assets.nayuengin.dev/props/glue-stick/7e3dbb89/previews/top.webp"
+      },
+      "bundle_zip_bytes": 7265469,
+      "bundle_zip_sha256": "85d4f046c7aab073ec170802435dc722d22012a0b167f328ff434e78c9226f63",
+      "bundle_zip_url": "https://cc0-assets.nayuengin.dev/props/glue-stick/7e3dbb89/glue-stick.zip"
     },
     {
       "id": "gold-byobu-screen",
@@ -6413,6 +6959,117 @@
       "bundle_zip_bytes": 3402641,
       "bundle_zip_sha256": "4f7a80e8a1068f908c760b8366f06aad67fda577cb5d812ab1ac997892243444",
       "bundle_zip_url": "https://cc0-assets.nayuengin.dev/props/hand-mirror/4abea352/hand-mirror.zip"
+    },
+    {
+      "id": "handheld-microphone",
+      "name_ja": "ワイヤレスボーカルマイク",
+      "name_en": "Wireless Vocal Microphone",
+      "category": "electronics",
+      "budget_tier": "small",
+      "tags": [
+        "マイク",
+        "ボーカル",
+        "歌",
+        "カラオケ",
+        "ワイヤレス",
+        "ライブ",
+        "音響",
+        "機材",
+        "microphone",
+        "wireless",
+        "karaoke",
+        "vocal",
+        "music",
+        "stage",
+        "audio"
+      ],
+      "description_ja": "銀色の金網で丸いヘッドを覆ったハンドマイク。黒いグリップは下に向かって細くなり、根元にゴムのリングが巻かれている。",
+      "description_en": "A handheld vocal mic with a woven steel grille, a narrow gold band and a rubber boot on the tapered black handle.",
+      "license": "CC0-1.0",
+      "triangles": 1980,
+      "lod1_triangles": 1320,
+      "collider_triangles": 252,
+      "dimensions_m": [
+        0.05,
+        0.05,
+        0.222
+      ],
+      "texture_resolution": 1024,
+      "pbr_maps": [
+        "albedo",
+        "ao",
+        "metallic",
+        "metallic_smoothness",
+        "normal",
+        "roughness"
+      ],
+      "has_lod1": true,
+      "has_glass": false,
+      "has_emission": false,
+      "formats": [
+        "collider",
+        "fbx",
+        "glb",
+        "lod1",
+        "unitypackage"
+      ],
+      "files": {
+        "fbx": {
+          "file": "handheld-microphone.fbx",
+          "bytes": 148780,
+          "sha256": "7fcac080e2e1820341dc1750c41c22231ad4baef38a0bfc2f4c20c4a5534fa2a",
+          "url": "https://cc0-assets.nayuengin.dev/props/handheld-microphone/c0b968a3/handheld-microphone.fbx"
+        },
+        "lod1": {
+          "file": "handheld-microphone_lod1.fbx",
+          "bytes": 106556,
+          "sha256": "853d195e28fb3c78e92a527f3e28a92b0a0dc23b34b5109428176f626059b1a2",
+          "url": "https://cc0-assets.nayuengin.dev/props/handheld-microphone/c0b968a3/handheld-microphone_lod1.fbx"
+        },
+        "collider": {
+          "file": "handheld-microphone_collider.fbx",
+          "bytes": 15132,
+          "sha256": "988335182e622ba09526027452d22c988b359e7df9c9788346e8429573551303",
+          "url": "https://cc0-assets.nayuengin.dev/props/handheld-microphone/c0b968a3/handheld-microphone_collider.fbx"
+        },
+        "glb": {
+          "file": "handheld-microphone.glb",
+          "bytes": 3427224,
+          "sha256": "157aa3c16a8903930232ccb05e543379fcc71640285e444aabd8b3c5736a74a9",
+          "url": "https://cc0-assets.nayuengin.dev/props/handheld-microphone/c0b968a3/handheld-microphone.glb"
+        },
+        "unitypackage": {
+          "file": "handheld-microphone.unitypackage",
+          "bytes": 3541240,
+          "sha256": "8b553b2a3920bcefd9926f566c5854344f6137390b9eecbf754857414a381165",
+          "url": "https://cc0-assets.nayuengin.dev/props/handheld-microphone/c0b968a3/handheld-microphone.unitypackage"
+        }
+      },
+      "previews": [
+        "hero",
+        "front",
+        "back",
+        "side",
+        "top",
+        "closeup"
+      ],
+      "provenance": {
+        "origin": "Original procedural geometry & Cycles-baked procedural PBR textures",
+        "license": "CC0-1.0",
+        "verified_date": "2026-12-27",
+        "script": "scripts/props/electronics/handheld-microphone.py"
+      },
+      "preview_urls": {
+        "back": "https://cc0-assets.nayuengin.dev/props/handheld-microphone/c0b968a3/previews/back.webp",
+        "closeup": "https://cc0-assets.nayuengin.dev/props/handheld-microphone/c0b968a3/previews/closeup.webp",
+        "front": "https://cc0-assets.nayuengin.dev/props/handheld-microphone/c0b968a3/previews/front.webp",
+        "hero": "https://cc0-assets.nayuengin.dev/props/handheld-microphone/c0b968a3/previews/hero.webp",
+        "side": "https://cc0-assets.nayuengin.dev/props/handheld-microphone/c0b968a3/previews/side.webp",
+        "top": "https://cc0-assets.nayuengin.dev/props/handheld-microphone/c0b968a3/previews/top.webp"
+      },
+      "bundle_zip_bytes": 11174894,
+      "bundle_zip_sha256": "6734442e23aaab87a5d6611f41a91a1b86a9fa1952c447f974d0e1bb0078c9ec",
+      "bundle_zip_url": "https://cc0-assets.nayuengin.dev/props/handheld-microphone/c0b968a3/handheld-microphone.zip"
     },
     {
       "id": "hardcover-book-stack",
@@ -7516,6 +8173,115 @@
       "bundle_zip_bytes": 2037669,
       "bundle_zip_sha256": "71318fab43b3ed5b55eba3b8851c2249a08ecbaa7da1424938c3898a355a1da4",
       "bundle_zip_url": "https://cc0-assets.nayuengin.dev/props/hishi-mochi/ab6b4214/hishi-mochi.zip"
+    },
+    {
+      "id": "holiday-tree-topper",
+      "name_ja": "銅のツリートッパー",
+      "name_en": "Copper Star Tree Topper",
+      "category": "seasonal",
+      "budget_tier": "small",
+      "tags": [
+        "星",
+        "ツリートッパー",
+        "クリスマス",
+        "銅",
+        "星飾り",
+        "冬",
+        "オーナメント",
+        "star",
+        "topper",
+        "Christmas",
+        "copper",
+        "ornament",
+        "holiday"
+      ],
+      "description_ja": "クリスマスツリーのてっぺんに飾る銅の星。表と裏に立体的な折り目があり、裾の広がった筒に枝を差し込める。",
+      "description_en": "A folded, five-point copper star with a tapered socket for the top branch of a Christmas tree.",
+      "license": "CC0-1.0",
+      "triangles": 1496,
+      "lod1_triangles": 968,
+      "collider_triangles": 1132,
+      "dimensions_m": [
+        0.1769,
+        0.049,
+        0.22
+      ],
+      "texture_resolution": 1024,
+      "pbr_maps": [
+        "albedo",
+        "ao",
+        "metallic",
+        "metallic_smoothness",
+        "normal",
+        "roughness"
+      ],
+      "has_lod1": true,
+      "has_glass": false,
+      "has_emission": false,
+      "formats": [
+        "collider",
+        "fbx",
+        "glb",
+        "lod1",
+        "unitypackage"
+      ],
+      "files": {
+        "fbx": {
+          "file": "holiday-tree-topper.fbx",
+          "bytes": 120844,
+          "sha256": "15edc20c12eab5c2d6cef7b3930c3cdfb29ea35944448df76f4e77ee1658270a",
+          "url": "https://cc0-assets.nayuengin.dev/props/holiday-tree-topper/21c67249/holiday-tree-topper.fbx"
+        },
+        "lod1": {
+          "file": "holiday-tree-topper_lod1.fbx",
+          "bytes": 88860,
+          "sha256": "f7a32a19d3375698fcb0803515225c1023553f479f0e30b337d7b45781dc4d4a",
+          "url": "https://cc0-assets.nayuengin.dev/props/holiday-tree-topper/21c67249/holiday-tree-topper_lod1.fbx"
+        },
+        "collider": {
+          "file": "holiday-tree-topper_collider.fbx",
+          "bytes": 104604,
+          "sha256": "f5413736d2e09fca03dce3268fb425912f349ba873ad1e74609e889d8b17ee6e",
+          "url": "https://cc0-assets.nayuengin.dev/props/holiday-tree-topper/21c67249/holiday-tree-topper_collider.fbx"
+        },
+        "glb": {
+          "file": "holiday-tree-topper.glb",
+          "bytes": 2212104,
+          "sha256": "5b536727d2af1a1e0711697fed0eb442cf39bd0d5c17144362bec47543fc5030",
+          "url": "https://cc0-assets.nayuengin.dev/props/holiday-tree-topper/21c67249/holiday-tree-topper.glb"
+        },
+        "unitypackage": {
+          "file": "holiday-tree-topper.unitypackage",
+          "bytes": 2261932,
+          "sha256": "b279ed74f225b1e0e290e65dfbfaa3f77319edaafc7d3dca8a2c86b94b3e2249",
+          "url": "https://cc0-assets.nayuengin.dev/props/holiday-tree-topper/21c67249/holiday-tree-topper.unitypackage"
+        }
+      },
+      "previews": [
+        "hero",
+        "front",
+        "back",
+        "side",
+        "top",
+        "closeup"
+      ],
+      "provenance": {
+        "origin": "Original procedural geometry & Cycles-baked procedural PBR textures",
+        "license": "CC0-1.0",
+        "verified_date": "2026-12-27",
+        "script": "scripts/props/seasonal/holiday-tree-topper.py"
+      },
+      "preview_urls": {
+        "back": "https://cc0-assets.nayuengin.dev/props/holiday-tree-topper/21c67249/previews/back.webp",
+        "closeup": "https://cc0-assets.nayuengin.dev/props/holiday-tree-topper/21c67249/previews/closeup.webp",
+        "front": "https://cc0-assets.nayuengin.dev/props/holiday-tree-topper/21c67249/previews/front.webp",
+        "hero": "https://cc0-assets.nayuengin.dev/props/holiday-tree-topper/21c67249/previews/hero.webp",
+        "side": "https://cc0-assets.nayuengin.dev/props/holiday-tree-topper/21c67249/previews/side.webp",
+        "top": "https://cc0-assets.nayuengin.dev/props/holiday-tree-topper/21c67249/previews/top.webp"
+      },
+      "bundle_zip_bytes": 7093518,
+      "bundle_zip_sha256": "efc1b7c42151286f59ece4f8b494d0db4eae402d87579f28f143c52082838724",
+      "bundle_zip_url": "https://cc0-assets.nayuengin.dev/props/holiday-tree-topper/21c67249/holiday-tree-topper.zip"
     },
     {
       "id": "industrial-bookshelf",
@@ -10442,6 +11208,115 @@
       "bundle_zip_bytes": 6053302,
       "bundle_zip_sha256": "89bcbae225b7962cfa0e816c775bcb1be3373148a33c62464b3b3cf8ccc72208",
       "bundle_zip_url": "https://cc0-assets.nayuengin.dev/props/miniature-hina-chest/0cf63fb0/miniature-hina-chest.zip"
+    },
+    {
+      "id": "mushroom-table-lamp",
+      "name_ja": "きのこ形のテーブルランプ",
+      "name_en": "Meadow Mushroom Lamp",
+      "category": "lighting",
+      "budget_tier": "small",
+      "tags": [
+        "卓上ランプ",
+        "ライト",
+        "間接照明",
+        "きのこ",
+        "照明",
+        "ランプ",
+        "寝室",
+        "卓上",
+        "mushroom",
+        "shade",
+        "lamp",
+        "light",
+        "bedside"
+      ],
+      "description_ja": "若草色の丸いシェードと乳白色のカバーを合わせた卓上ランプ。首と台座に金色の縁をあしらっている。",
+      "description_en": "A cordless mushroom lamp with a meadow green shade, opal diffuser and gold-edged foot. Modelled with the light off.",
+      "license": "CC0-1.0",
+      "triangles": 1976,
+      "lod1_triangles": 1352,
+      "collider_triangles": 452,
+      "dimensions_m": [
+        0.23918,
+        0.24,
+        0.26
+      ],
+      "texture_resolution": 1024,
+      "pbr_maps": [
+        "albedo",
+        "ao",
+        "metallic",
+        "metallic_smoothness",
+        "normal",
+        "roughness"
+      ],
+      "has_lod1": true,
+      "has_glass": false,
+      "has_emission": false,
+      "formats": [
+        "collider",
+        "fbx",
+        "glb",
+        "lod1",
+        "unitypackage"
+      ],
+      "files": {
+        "fbx": {
+          "file": "mushroom-table-lamp.fbx",
+          "bytes": 152572,
+          "sha256": "1f5f2511c28e8f074cb38941ed3ca7bfcfbb8f7b877014038171ab189af3ad04",
+          "url": "https://cc0-assets.nayuengin.dev/props/mushroom-table-lamp/ee3d4711/mushroom-table-lamp.fbx"
+        },
+        "lod1": {
+          "file": "mushroom-table-lamp_lod1.fbx",
+          "bytes": 112636,
+          "sha256": "ab4512d19a96213dc22ae664a75773425a0ad228a407d2696a1cb69860905f0c",
+          "url": "https://cc0-assets.nayuengin.dev/props/mushroom-table-lamp/ee3d4711/mushroom-table-lamp_lod1.fbx"
+        },
+        "collider": {
+          "file": "mushroom-table-lamp_collider.fbx",
+          "bytes": 21484,
+          "sha256": "158d36aca1be174dc56412d858974c440b29ef595a4e031c3e59727034c1c6f8",
+          "url": "https://cc0-assets.nayuengin.dev/props/mushroom-table-lamp/ee3d4711/mushroom-table-lamp_collider.fbx"
+        },
+        "glb": {
+          "file": "mushroom-table-lamp.glb",
+          "bytes": 1921800,
+          "sha256": "7e10da693afc85cd91d5a8c52066113a1a05407deae31cd9eedae17791b1e68d",
+          "url": "https://cc0-assets.nayuengin.dev/props/mushroom-table-lamp/ee3d4711/mushroom-table-lamp.glb"
+        },
+        "unitypackage": {
+          "file": "mushroom-table-lamp.unitypackage",
+          "bytes": 1843102,
+          "sha256": "1b9dac2a1f2afcc1f97dc7ef85fd9b8f6422c0cbc312f104fda512b8cd953eba",
+          "url": "https://cc0-assets.nayuengin.dev/props/mushroom-table-lamp/ee3d4711/mushroom-table-lamp.unitypackage"
+        }
+      },
+      "previews": [
+        "hero",
+        "front",
+        "back",
+        "side",
+        "top",
+        "closeup"
+      ],
+      "provenance": {
+        "origin": "Original procedural geometry & Cycles-baked procedural PBR textures",
+        "license": "CC0-1.0",
+        "verified_date": "2026-12-27",
+        "script": "scripts/props/lighting/mushroom-table-lamp.py"
+      },
+      "preview_urls": {
+        "back": "https://cc0-assets.nayuengin.dev/props/mushroom-table-lamp/ee3d4711/previews/back.webp",
+        "closeup": "https://cc0-assets.nayuengin.dev/props/mushroom-table-lamp/ee3d4711/previews/closeup.webp",
+        "front": "https://cc0-assets.nayuengin.dev/props/mushroom-table-lamp/ee3d4711/previews/front.webp",
+        "hero": "https://cc0-assets.nayuengin.dev/props/mushroom-table-lamp/ee3d4711/previews/hero.webp",
+        "side": "https://cc0-assets.nayuengin.dev/props/mushroom-table-lamp/ee3d4711/previews/side.webp",
+        "top": "https://cc0-assets.nayuengin.dev/props/mushroom-table-lamp/ee3d4711/previews/top.webp"
+      },
+      "bundle_zip_bytes": 5893705,
+      "bundle_zip_sha256": "8741e9d88917da104e33430cc2a5e009db38c3c8e3992df372a2639609acdaeb",
+      "bundle_zip_url": "https://cc0-assets.nayuengin.dev/props/mushroom-table-lamp/ee3d4711/mushroom-table-lamp.zip"
     },
     {
       "id": "new-year-kite",
@@ -13478,6 +14353,115 @@
       "bundle_zip_url": "https://cc0-assets.nayuengin.dev/props/peach-blossom-sprig/f12f7237/peach-blossom-sprig.zip"
     },
     {
+      "id": "pepper-mill",
+      "name_ja": "クルミ材のペッパーミル",
+      "name_en": "Walnut Pepper Mill",
+      "category": "kitchen",
+      "budget_tier": "small",
+      "tags": [
+        "胡椒",
+        "こしょう",
+        "ペッパーミル",
+        "調味料",
+        "挽き器",
+        "木製",
+        "真鍮",
+        "pepper",
+        "grinder",
+        "spice",
+        "seasoning",
+        "walnut",
+        "brass"
+      ],
+      "description_ja": "胴の中央を握りやすく削り出したクルミ材のペッパーミル。真鍮の帯と、挽き目を調節するつまみをあしらった。",
+      "description_en": "A turned walnut pepper mill with a narrow waist, twin beads at the foot and a knurled brass knob for adjusting the grind.",
+      "license": "CC0-1.0",
+      "triangles": 1980,
+      "lod1_triangles": 1584,
+      "collider_triangles": 200,
+      "dimensions_m": [
+        0.068,
+        0.068,
+        0.2
+      ],
+      "texture_resolution": 1024,
+      "pbr_maps": [
+        "albedo",
+        "ao",
+        "metallic",
+        "metallic_smoothness",
+        "normal",
+        "roughness"
+      ],
+      "has_lod1": true,
+      "has_glass": false,
+      "has_emission": false,
+      "formats": [
+        "collider",
+        "fbx",
+        "glb",
+        "lod1",
+        "unitypackage"
+      ],
+      "files": {
+        "fbx": {
+          "file": "pepper-mill.fbx",
+          "bytes": 146204,
+          "sha256": "60fc05cff2ddfd2a7d4f52faa7035e59468a830306f26bf4a6a94765b4e34cfe",
+          "url": "https://cc0-assets.nayuengin.dev/props/pepper-mill/f7c02577/pepper-mill.fbx"
+        },
+        "lod1": {
+          "file": "pepper-mill_lod1.fbx",
+          "bytes": 122444,
+          "sha256": "5c25f5e8bc97e9662b544f1308a3c1ca2a02ebdb3e2a05cc8223d65fb429dbf4",
+          "url": "https://cc0-assets.nayuengin.dev/props/pepper-mill/f7c02577/pepper-mill_lod1.fbx"
+        },
+        "collider": {
+          "file": "pepper-mill_collider.fbx",
+          "bytes": 14252,
+          "sha256": "397128ac58cdfe0b9d7b2af85f18d56d50a11546a646b0f851565e130854820f",
+          "url": "https://cc0-assets.nayuengin.dev/props/pepper-mill/f7c02577/pepper-mill_collider.fbx"
+        },
+        "glb": {
+          "file": "pepper-mill.glb",
+          "bytes": 1470140,
+          "sha256": "d94d19c50568d7e47f39b691d9f78962d9aa57b77a4bacae462a9fa09a7b93bc",
+          "url": "https://cc0-assets.nayuengin.dev/props/pepper-mill/f7c02577/pepper-mill.glb"
+        },
+        "unitypackage": {
+          "file": "pepper-mill.unitypackage",
+          "bytes": 1352204,
+          "sha256": "1eb7d7f5326171f4f587e0c7945c8b5a3874f69f351d83216d74f89df197b4aa",
+          "url": "https://cc0-assets.nayuengin.dev/props/pepper-mill/f7c02577/pepper-mill.unitypackage"
+        }
+      },
+      "previews": [
+        "hero",
+        "front",
+        "back",
+        "side",
+        "top",
+        "closeup"
+      ],
+      "provenance": {
+        "origin": "Original procedural geometry & Cycles-baked procedural PBR textures",
+        "license": "CC0-1.0",
+        "verified_date": "2026-12-27",
+        "script": "scripts/props/kitchen/pepper-mill.py"
+      },
+      "preview_urls": {
+        "back": "https://cc0-assets.nayuengin.dev/props/pepper-mill/f7c02577/previews/back.webp",
+        "closeup": "https://cc0-assets.nayuengin.dev/props/pepper-mill/f7c02577/previews/closeup.webp",
+        "front": "https://cc0-assets.nayuengin.dev/props/pepper-mill/f7c02577/previews/front.webp",
+        "hero": "https://cc0-assets.nayuengin.dev/props/pepper-mill/f7c02577/previews/hero.webp",
+        "side": "https://cc0-assets.nayuengin.dev/props/pepper-mill/f7c02577/previews/side.webp",
+        "top": "https://cc0-assets.nayuengin.dev/props/pepper-mill/f7c02577/previews/top.webp"
+      },
+      "bundle_zip_bytes": 4328365,
+      "bundle_zip_sha256": "e1744f4e8cb5ba627a2916b902aa3f0e643f223d30ed0dd39c73e4ab187749ee",
+      "bundle_zip_url": "https://cc0-assets.nayuengin.dev/props/pepper-mill/f7c02577/pepper-mill.zip"
+    },
+    {
       "id": "pine-chopstick-rest",
       "name_ja": "松の絵の白磁箸置き",
       "name_en": "Pine Motif Porcelain Chopstick Rest",
@@ -14482,6 +15466,117 @@
       "bundle_zip_url": "https://cc0-assets.nayuengin.dev/props/roasted-bean-masu/db5556c6/roasted-bean-masu.zip"
     },
     {
+      "id": "rolling-pin",
+      "name_ja": "カエデのめん棒",
+      "name_en": "Maple Rolling Pin",
+      "category": "kitchen",
+      "budget_tier": "small",
+      "tags": [
+        "めん棒",
+        "麺棒",
+        "パン作り",
+        "生地",
+        "菓子作り",
+        "木製",
+        "調理器具",
+        "カエデ",
+        "rolling",
+        "pin",
+        "dough",
+        "kitchen",
+        "baker",
+        "maple",
+        "pastry"
+      ],
+      "description_ja": "一本のカエデ材から持ち手まで削り出しためん棒。両端に丸みを持たせ、小さな節を残している。",
+      "description_en": "Turned from a single piece of maple, with a smooth barrel and a rounded bead at the end of each grip.",
+      "license": "CC0-1.0",
+      "triangles": 1984,
+      "lod1_triangles": 1536,
+      "collider_triangles": 1124,
+      "dimensions_m": [
+        0.368,
+        0.056,
+        0.056
+      ],
+      "texture_resolution": 1024,
+      "pbr_maps": [
+        "albedo",
+        "ao",
+        "metallic",
+        "metallic_smoothness",
+        "normal",
+        "roughness"
+      ],
+      "has_lod1": true,
+      "has_glass": false,
+      "has_emission": false,
+      "formats": [
+        "collider",
+        "fbx",
+        "glb",
+        "lod1",
+        "unitypackage"
+      ],
+      "files": {
+        "fbx": {
+          "file": "rolling-pin.fbx",
+          "bytes": 147868,
+          "sha256": "03e17be83f4178f800ac5d8a91c3d1a96ce182ed1503df5755a8950a4d365362",
+          "url": "https://cc0-assets.nayuengin.dev/props/rolling-pin/457efa99/rolling-pin.fbx"
+        },
+        "lod1": {
+          "file": "rolling-pin_lod1.fbx",
+          "bytes": 125276,
+          "sha256": "470602d360c0e4f07ec6a536d38fc7fb5bcf7e1e327c7fe2f16a4eedaa12d7ca",
+          "url": "https://cc0-assets.nayuengin.dev/props/rolling-pin/457efa99/rolling-pin_lod1.fbx"
+        },
+        "collider": {
+          "file": "rolling-pin_collider.fbx",
+          "bytes": 38972,
+          "sha256": "23cb96dc08f9ed6646ae7cf5bea73580c16b8a6111b136727a6fa0f790880900",
+          "url": "https://cc0-assets.nayuengin.dev/props/rolling-pin/457efa99/rolling-pin_collider.fbx"
+        },
+        "glb": {
+          "file": "rolling-pin.glb",
+          "bytes": 3196776,
+          "sha256": "b0a07d74a277348867790e0357d29c3cd6d25cc219cf1fc1de247306705a10de",
+          "url": "https://cc0-assets.nayuengin.dev/props/rolling-pin/457efa99/rolling-pin.glb"
+        },
+        "unitypackage": {
+          "file": "rolling-pin.unitypackage",
+          "bytes": 3109024,
+          "sha256": "9c41069d773a391670d3843c57333ef3727ab978a6c1f433fb1639ecf66414dd",
+          "url": "https://cc0-assets.nayuengin.dev/props/rolling-pin/457efa99/rolling-pin.unitypackage"
+        }
+      },
+      "previews": [
+        "hero",
+        "front",
+        "back",
+        "side",
+        "top",
+        "closeup"
+      ],
+      "provenance": {
+        "origin": "Original procedural geometry & Cycles-baked procedural PBR textures",
+        "license": "CC0-1.0",
+        "verified_date": "2026-12-27",
+        "script": "scripts/props/kitchen/rolling-pin.py"
+      },
+      "preview_urls": {
+        "back": "https://cc0-assets.nayuengin.dev/props/rolling-pin/457efa99/previews/back.webp",
+        "closeup": "https://cc0-assets.nayuengin.dev/props/rolling-pin/457efa99/previews/closeup.webp",
+        "front": "https://cc0-assets.nayuengin.dev/props/rolling-pin/457efa99/previews/front.webp",
+        "hero": "https://cc0-assets.nayuengin.dev/props/rolling-pin/457efa99/previews/hero.webp",
+        "side": "https://cc0-assets.nayuengin.dev/props/rolling-pin/457efa99/previews/side.webp",
+        "top": "https://cc0-assets.nayuengin.dev/props/rolling-pin/457efa99/previews/top.webp"
+      },
+      "bundle_zip_bytes": 9866637,
+      "bundle_zip_sha256": "351f945a2db176e03835b8b7aa151066b052e3e72ad40fe6a37f8d05355330fa",
+      "bundle_zip_url": "https://cc0-assets.nayuengin.dev/props/rolling-pin/457efa99/rolling-pin.zip"
+    },
+    {
       "id": "round-pedestal-table",
       "name_ja": "一本脚の丸テーブル",
       "name_en": "Walnut Pedestal Table",
@@ -14593,6 +15688,115 @@
       "bundle_zip_bytes": 38238122,
       "bundle_zip_sha256": "ed8fda6306f73dd1e26c17c4c1e45a895e8553ce963aa26ccc3562c221945349",
       "bundle_zip_url": "https://cc0-assets.nayuengin.dev/props/round-pedestal-table/d3c4852a/round-pedestal-table.zip"
+    },
+    {
+      "id": "rubber-eraser",
+      "name_ja": "ツートンの砂消しゴム",
+      "name_en": "Two-tone Ink and Pencil Eraser",
+      "category": "books-stationery",
+      "budget_tier": "small",
+      "tags": [
+        "消しゴム",
+        "砂消し",
+        "文具",
+        "製図",
+        "鉛筆",
+        "学校",
+        "インク",
+        "stationery",
+        "pencil",
+        "ink",
+        "abrasive",
+        "rubber",
+        "eraser"
+      ],
+      "description_ja": "片側に研磨材を混ぜた青とピンクの消しゴム。細かい部分を消しやすいよう、両端を斜めに切ってある。",
+      "description_en": "A pink pencil eraser with a blue abrasive end for ink. Both ends are cut on a slant to reach small marks.",
+      "license": "CC0-1.0",
+      "triangles": 1452,
+      "lod1_triangles": 588,
+      "collider_triangles": 44,
+      "dimensions_m": [
+        0.053,
+        0.009,
+        0.021
+      ],
+      "texture_resolution": 1024,
+      "pbr_maps": [
+        "albedo",
+        "ao",
+        "metallic",
+        "metallic_smoothness",
+        "normal",
+        "roughness"
+      ],
+      "has_lod1": true,
+      "has_glass": false,
+      "has_emission": false,
+      "formats": [
+        "collider",
+        "fbx",
+        "glb",
+        "lod1",
+        "unitypackage"
+      ],
+      "files": {
+        "fbx": {
+          "file": "rubber-eraser.fbx",
+          "bytes": 140220,
+          "sha256": "2482325138f52b92ec0194adde392014e6d88ad9503605233572b998f8ca914c",
+          "url": "https://cc0-assets.nayuengin.dev/props/rubber-eraser/ddfd7a1c/rubber-eraser.fbx"
+        },
+        "lod1": {
+          "file": "rubber-eraser_lod1.fbx",
+          "bytes": 70092,
+          "sha256": "9eace12be2a13d3ca19c426e44f0e3bf3de54368afba4112d053f18119a282e0",
+          "url": "https://cc0-assets.nayuengin.dev/props/rubber-eraser/ddfd7a1c/rubber-eraser_lod1.fbx"
+        },
+        "collider": {
+          "file": "rubber-eraser_collider.fbx",
+          "bytes": 12092,
+          "sha256": "ce22c9d5ad5f346d9e1dc8176738f4a47732086712cf6d3f3fb008f73383c537",
+          "url": "https://cc0-assets.nayuengin.dev/props/rubber-eraser/ddfd7a1c/rubber-eraser_collider.fbx"
+        },
+        "glb": {
+          "file": "rubber-eraser.glb",
+          "bytes": 3822668,
+          "sha256": "859870a0264d1a28f767fe0aa22ff1acadc6e89304f090c77877b04d240c67ba",
+          "url": "https://cc0-assets.nayuengin.dev/props/rubber-eraser/ddfd7a1c/rubber-eraser.glb"
+        },
+        "unitypackage": {
+          "file": "rubber-eraser.unitypackage",
+          "bytes": 3684141,
+          "sha256": "0dfdb6a7dc283a67cdb91cae20438dae01f2a3bdb6ca5babcdad8aaa129ad9a2",
+          "url": "https://cc0-assets.nayuengin.dev/props/rubber-eraser/ddfd7a1c/rubber-eraser.unitypackage"
+        }
+      },
+      "previews": [
+        "hero",
+        "front",
+        "back",
+        "side",
+        "top",
+        "closeup"
+      ],
+      "provenance": {
+        "origin": "Original procedural geometry & Cycles-baked procedural PBR textures",
+        "license": "CC0-1.0",
+        "verified_date": "2026-12-27",
+        "script": "scripts/props/books-stationery/rubber-eraser.py"
+      },
+      "preview_urls": {
+        "back": "https://cc0-assets.nayuengin.dev/props/rubber-eraser/ddfd7a1c/previews/back.webp",
+        "closeup": "https://cc0-assets.nayuengin.dev/props/rubber-eraser/ddfd7a1c/previews/closeup.webp",
+        "front": "https://cc0-assets.nayuengin.dev/props/rubber-eraser/ddfd7a1c/previews/front.webp",
+        "hero": "https://cc0-assets.nayuengin.dev/props/rubber-eraser/ddfd7a1c/previews/hero.webp",
+        "side": "https://cc0-assets.nayuengin.dev/props/rubber-eraser/ddfd7a1c/previews/side.webp",
+        "top": "https://cc0-assets.nayuengin.dev/props/rubber-eraser/ddfd7a1c/previews/top.webp"
+      },
+      "bundle_zip_bytes": 11691256,
+      "bundle_zip_sha256": "24f711855b29f5cb7c4bf415664d0841f8ee85019ca5a561496fd2e41d487928",
+      "bundle_zip_url": "https://cc0-assets.nayuengin.dev/props/rubber-eraser/ddfd7a1c/rubber-eraser.zip"
     },
     {
       "id": "sardine-platter",
@@ -16612,6 +17816,116 @@
       "bundle_zip_url": "https://cc0-assets.nayuengin.dev/props/succulent-trio-tray/31f4e509/succulent-trio-tray.zip"
     },
     {
+      "id": "sun-rune-monolith",
+      "name_ja": "太陽の紋章の石碑",
+      "name_en": "Sun Rune Monolith",
+      "category": "fantasy",
+      "budget_tier": "furniture",
+      "tags": [
+        "石碑",
+        "太陽",
+        "紋章",
+        "ルーン",
+        "玄武岩",
+        "遺跡",
+        "ファンタジー",
+        "sun",
+        "rune",
+        "fantasy",
+        "ruins",
+        "monolith",
+        "stone",
+        "gold"
+      ],
+      "description_ja": "黒っぽい玄武岩の石碑。台座から先端まで一つの石から彫り出してあり、正面には金色の太陽とひし形の紋章が入っている。",
+      "description_en": "A carved basalt marker with a stepped plinth, a low pyramidal crown and a gilded sun over a diamond motif.",
+      "license": "CC0-1.0",
+      "triangles": 6144,
+      "lod1_triangles": 3072,
+      "collider_triangles": 656,
+      "dimensions_m": [
+        0.72,
+        0.72,
+        1.12
+      ],
+      "texture_resolution": 2048,
+      "pbr_maps": [
+        "albedo",
+        "ao",
+        "metallic",
+        "metallic_smoothness",
+        "normal",
+        "roughness"
+      ],
+      "has_lod1": true,
+      "has_glass": false,
+      "has_emission": false,
+      "formats": [
+        "collider",
+        "fbx",
+        "glb",
+        "lod1",
+        "unitypackage"
+      ],
+      "files": {
+        "fbx": {
+          "file": "sun-rune-monolith.fbx",
+          "bytes": 322124,
+          "sha256": "030b12823b7777749cbd4244f32a6f4625bbf8ef78b8249ff9e80e9c00c608d2",
+          "url": "https://cc0-assets.nayuengin.dev/props/sun-rune-monolith/efd31a0e/sun-rune-monolith.fbx"
+        },
+        "lod1": {
+          "file": "sun-rune-monolith_lod1.fbx",
+          "bytes": 215900,
+          "sha256": "5004371b7ea8c2642d0310f4fcbeb3bdfbfcb9379fd98f94ea407a3ca0875dbd",
+          "url": "https://cc0-assets.nayuengin.dev/props/sun-rune-monolith/efd31a0e/sun-rune-monolith_lod1.fbx"
+        },
+        "collider": {
+          "file": "sun-rune-monolith_collider.fbx",
+          "bytes": 23884,
+          "sha256": "eff29ca3c2d1226a3a3e5c79ba84946a7b93df5fce55dfcb8e7096241d9f4b2f",
+          "url": "https://cc0-assets.nayuengin.dev/props/sun-rune-monolith/efd31a0e/sun-rune-monolith_collider.fbx"
+        },
+        "glb": {
+          "file": "sun-rune-monolith.glb",
+          "bytes": 16250104,
+          "sha256": "d6061927641e8dabbb9ab553bcbdfddfb8629d982e70e1fb2957e00e8a3d146b",
+          "url": "https://cc0-assets.nayuengin.dev/props/sun-rune-monolith/efd31a0e/sun-rune-monolith.glb"
+        },
+        "unitypackage": {
+          "file": "sun-rune-monolith.unitypackage",
+          "bytes": 15714671,
+          "sha256": "41038d384629ce3ea5e61be8eda9454e90bdcf6d8ce1935032cf7a9a53af0e2a",
+          "url": "https://cc0-assets.nayuengin.dev/props/sun-rune-monolith/efd31a0e/sun-rune-monolith.unitypackage"
+        }
+      },
+      "previews": [
+        "hero",
+        "front",
+        "back",
+        "side",
+        "top",
+        "closeup"
+      ],
+      "provenance": {
+        "origin": "Original procedural geometry & Cycles-baked procedural PBR textures",
+        "license": "CC0-1.0",
+        "verified_date": "2026-12-27",
+        "script": "scripts/props/fantasy/sun-rune-monolith.py"
+      },
+      "preview_urls": {
+        "back": "https://cc0-assets.nayuengin.dev/props/sun-rune-monolith/efd31a0e/previews/back.webp",
+        "closeup": "https://cc0-assets.nayuengin.dev/props/sun-rune-monolith/efd31a0e/previews/closeup.webp",
+        "front": "https://cc0-assets.nayuengin.dev/props/sun-rune-monolith/efd31a0e/previews/front.webp",
+        "hero": "https://cc0-assets.nayuengin.dev/props/sun-rune-monolith/efd31a0e/previews/hero.webp",
+        "side": "https://cc0-assets.nayuengin.dev/props/sun-rune-monolith/efd31a0e/previews/side.webp",
+        "top": "https://cc0-assets.nayuengin.dev/props/sun-rune-monolith/efd31a0e/previews/top.webp"
+      },
+      "bundle_zip_bytes": 49884600,
+      "bundle_zip_sha256": "1c33134d318499fd12b6c5452c3ba59464a20b94db33d10a785b3d146e06adba",
+      "bundle_zip_url": "https://cc0-assets.nayuengin.dev/props/sun-rune-monolith/efd31a0e/sun-rune-monolith.zip"
+    },
+    {
       "id": "swivel-task-chair",
       "name_ja": "肘掛け付き回転椅子",
       "name_en": "Swivel Task Chair",
@@ -17045,6 +18359,116 @@
       "bundle_zip_bytes": 22003638,
       "bundle_zip_sha256": "fdfd12ec03246c34b71f9a90fb0b317c55c90550dd17dae747438b0848cfaac3",
       "bundle_zip_url": "https://cc0-assets.nayuengin.dev/props/tatami-zaisu-chair/6c525ae5/tatami-zaisu-chair.zip"
+    },
+    {
+      "id": "tent-mallet",
+      "name_ja": "ゴム製のペグハンマー",
+      "name_en": "Rubber Tent Mallet",
+      "category": "outdoors",
+      "budget_tier": "small",
+      "tags": [
+        "ハンマー",
+        "ペグ",
+        "テント",
+        "金槌",
+        "キャンプ",
+        "ゴムハンマー",
+        "タモ",
+        "camping",
+        "mallet",
+        "stake",
+        "tent",
+        "hammer",
+        "rubber",
+        "ash"
+      ],
+      "description_ja": "テントのペグを打つハンマー。くびれのある赤いゴムの頭にタモ材の柄を取り付け、端にひもを通す穴を開けてある。",
+      "description_en": "A red octagonal mallet for driving tent pegs, with a waisted ash handle and an open lanyard eye.",
+      "license": "CC0-1.0",
+      "triangles": 1930,
+      "lod1_triangles": 1154,
+      "collider_triangles": 980,
+      "dimensions_m": [
+        0.102,
+        0.054,
+        0.215
+      ],
+      "texture_resolution": 1024,
+      "pbr_maps": [
+        "albedo",
+        "ao",
+        "metallic",
+        "metallic_smoothness",
+        "normal",
+        "roughness"
+      ],
+      "has_lod1": true,
+      "has_glass": false,
+      "has_emission": false,
+      "formats": [
+        "collider",
+        "fbx",
+        "glb",
+        "lod1",
+        "unitypackage"
+      ],
+      "files": {
+        "fbx": {
+          "file": "tent-mallet.fbx",
+          "bytes": 162108,
+          "sha256": "9d736b57ace85d45c10cd1a8063a0398f8b55493afaf37d448ce7c487658b382",
+          "url": "https://cc0-assets.nayuengin.dev/props/tent-mallet/0bb219c6/tent-mallet.fbx"
+        },
+        "lod1": {
+          "file": "tent-mallet_lod1.fbx",
+          "bytes": 107100,
+          "sha256": "c765faefe6e219a54aca4bc51e657d66fb6571a3872d4785c02df6b9a1edc194",
+          "url": "https://cc0-assets.nayuengin.dev/props/tent-mallet/0bb219c6/tent-mallet_lod1.fbx"
+        },
+        "collider": {
+          "file": "tent-mallet_collider.fbx",
+          "bytes": 45500,
+          "sha256": "480d4871b397cfdb8525eeba2fe637a95ab1b1dd49f3aa9eb628a967c91c0195",
+          "url": "https://cc0-assets.nayuengin.dev/props/tent-mallet/0bb219c6/tent-mallet_collider.fbx"
+        },
+        "glb": {
+          "file": "tent-mallet.glb",
+          "bytes": 2724860,
+          "sha256": "054c1f4361836562dd56140b45775b1d38b746331717d0c796b369bbea8f33dd",
+          "url": "https://cc0-assets.nayuengin.dev/props/tent-mallet/0bb219c6/tent-mallet.glb"
+        },
+        "unitypackage": {
+          "file": "tent-mallet.unitypackage",
+          "bytes": 2658385,
+          "sha256": "815e175f8fbba3bc714369c10f47f97625fa71e7875aac8a8cb11595d24dbb11",
+          "url": "https://cc0-assets.nayuengin.dev/props/tent-mallet/0bb219c6/tent-mallet.unitypackage"
+        }
+      },
+      "previews": [
+        "hero",
+        "front",
+        "back",
+        "side",
+        "top",
+        "closeup"
+      ],
+      "provenance": {
+        "origin": "Original procedural geometry & Cycles-baked procedural PBR textures",
+        "license": "CC0-1.0",
+        "verified_date": "2026-12-27",
+        "script": "scripts/props/outdoors/tent-mallet.py"
+      },
+      "preview_urls": {
+        "back": "https://cc0-assets.nayuengin.dev/props/tent-mallet/0bb219c6/previews/back.webp",
+        "closeup": "https://cc0-assets.nayuengin.dev/props/tent-mallet/0bb219c6/previews/closeup.webp",
+        "front": "https://cc0-assets.nayuengin.dev/props/tent-mallet/0bb219c6/previews/front.webp",
+        "hero": "https://cc0-assets.nayuengin.dev/props/tent-mallet/0bb219c6/previews/hero.webp",
+        "side": "https://cc0-assets.nayuengin.dev/props/tent-mallet/0bb219c6/previews/side.webp",
+        "top": "https://cc0-assets.nayuengin.dev/props/tent-mallet/0bb219c6/previews/top.webp"
+      },
+      "bundle_zip_bytes": 8316361,
+      "bundle_zip_sha256": "797e771171fafa3c7f02c3b9efda47b313e7434cb8b8a77f357b58c0e1d4a73b",
+      "bundle_zip_url": "https://cc0-assets.nayuengin.dev/props/tent-mallet/0bb219c6/tent-mallet.zip"
     },
     {
       "id": "tiger-stripe-pouch",
@@ -19197,6 +20621,117 @@
       "bundle_zip_url": "https://cc0-assets.nayuengin.dev/props/wax-seal-stamp/92b4f9fa/wax-seal-stamp.zip"
     },
     {
+      "id": "wheel-chock",
+      "name_ja": "反射板付きの輪止め",
+      "name_en": "Reflective Wheel Chock",
+      "category": "vehicle-props",
+      "budget_tier": "small",
+      "tags": [
+        "輪止め",
+        "タイヤ",
+        "車止め",
+        "駐車場",
+        "整備",
+        "傾斜",
+        "ゴム",
+        "反射板",
+        "wheel",
+        "chock",
+        "parking",
+        "garage",
+        "rubber",
+        "tyre",
+        "reflector"
+      ],
+      "description_ja": "斜面に滑り止めの突起が六つ並ぶゴム製の輪止め。左右の側面に黄色い反射板が付いている。",
+      "description_en": "A rubber wheel chock with a curved face, six integral grip bars and a yellow honeycomb reflector on each side.",
+      "license": "CC0-1.0",
+      "triangles": 1852,
+      "lod1_triangles": 764,
+      "collider_triangles": 68,
+      "dimensions_m": [
+        0.195,
+        0.1,
+        0.11198
+      ],
+      "texture_resolution": 1024,
+      "pbr_maps": [
+        "albedo",
+        "ao",
+        "metallic",
+        "metallic_smoothness",
+        "normal",
+        "roughness"
+      ],
+      "has_lod1": true,
+      "has_glass": false,
+      "has_emission": false,
+      "formats": [
+        "collider",
+        "fbx",
+        "glb",
+        "lod1",
+        "unitypackage"
+      ],
+      "files": {
+        "fbx": {
+          "file": "wheel-chock.fbx",
+          "bytes": 158060,
+          "sha256": "e7e03e76545160b677830554fd1ece15536232aa55cd6c091a0e31cad08ea967",
+          "url": "https://cc0-assets.nayuengin.dev/props/wheel-chock/d778d960/wheel-chock.fbx"
+        },
+        "lod1": {
+          "file": "wheel-chock_lod1.fbx",
+          "bytes": 43964,
+          "sha256": "ec772939a96f33f6b8660695efa474ca88947bf535201e4795441c859490235d",
+          "url": "https://cc0-assets.nayuengin.dev/props/wheel-chock/d778d960/wheel-chock_lod1.fbx"
+        },
+        "collider": {
+          "file": "wheel-chock_collider.fbx",
+          "bytes": 17308,
+          "sha256": "8add579cc48895e01d9d70e0f7275ba03c1d332ad5e880401ff2fcefc3c86e18",
+          "url": "https://cc0-assets.nayuengin.dev/props/wheel-chock/d778d960/wheel-chock_collider.fbx"
+        },
+        "glb": {
+          "file": "wheel-chock.glb",
+          "bytes": 3843148,
+          "sha256": "f15fccadab4a474ed857c0fbe08c40001458eaac66740cd30eb594e92b024918",
+          "url": "https://cc0-assets.nayuengin.dev/props/wheel-chock/d778d960/wheel-chock.glb"
+        },
+        "unitypackage": {
+          "file": "wheel-chock.unitypackage",
+          "bytes": 3738063,
+          "sha256": "03180ed38e4167d1363aee91e0dbe0717e5302bb78abf89bd006e5f1e8871314",
+          "url": "https://cc0-assets.nayuengin.dev/props/wheel-chock/d778d960/wheel-chock.unitypackage"
+        }
+      },
+      "previews": [
+        "hero",
+        "front",
+        "back",
+        "side",
+        "top",
+        "closeup"
+      ],
+      "provenance": {
+        "origin": "Original procedural geometry & Cycles-baked procedural PBR textures",
+        "license": "CC0-1.0",
+        "verified_date": "2026-12-27",
+        "script": "scripts/props/vehicle-props/wheel-chock.py"
+      },
+      "preview_urls": {
+        "back": "https://cc0-assets.nayuengin.dev/props/wheel-chock/d778d960/previews/back.webp",
+        "closeup": "https://cc0-assets.nayuengin.dev/props/wheel-chock/d778d960/previews/closeup.webp",
+        "front": "https://cc0-assets.nayuengin.dev/props/wheel-chock/d778d960/previews/front.webp",
+        "hero": "https://cc0-assets.nayuengin.dev/props/wheel-chock/d778d960/previews/hero.webp",
+        "side": "https://cc0-assets.nayuengin.dev/props/wheel-chock/d778d960/previews/side.webp",
+        "top": "https://cc0-assets.nayuengin.dev/props/wheel-chock/d778d960/previews/top.webp"
+      },
+      "bundle_zip_bytes": 11884874,
+      "bundle_zip_sha256": "9baaed4b493e8d1ed922118dc6d4e54727e1fe2d52fb57ff49465fe1d940717e",
+      "bundle_zip_url": "https://cc0-assets.nayuengin.dev/props/wheel-chock/d778d960/wheel-chock.zip"
+    },
+    {
       "id": "wooden-bar-stool",
       "name_ja": "真鍮フットリング木製バースツール",
       "name_en": "Wooden Bar Stool with Brass Ring",
@@ -19665,6 +21200,116 @@
       "bundle_zip_url": "https://cc0-assets.nayuengin.dev/props/wooden-ema-board/2912f097/wooden-ema-board.zip"
     },
     {
+      "id": "wooden-handle-awl",
+      "name_ja": "クルミ材の柄の目打ち",
+      "name_en": "Walnut Handled Awl",
+      "category": "tools",
+      "budget_tier": "small",
+      "tags": [
+        "目打ち",
+        "千枚通し",
+        "革細工",
+        "レザークラフト",
+        "裁縫",
+        "工具",
+        "木製",
+        "真鍮",
+        "awl",
+        "leather",
+        "punch",
+        "sewing",
+        "walnut",
+        "steel"
+      ],
+      "description_ja": "革に穴を開ける目打ち。手のひらに収まる洋梨形の木の柄に、真鍮の口金と、先の細い鋼の針を合わせた。",
+      "description_en": "A leatherworking awl with a pear-shaped walnut handle, a brass ferrule and a finely tapered steel point.",
+      "license": "CC0-1.0",
+      "triangles": 1988,
+      "lod1_triangles": 1652,
+      "collider_triangles": 1012,
+      "dimensions_m": [
+        0.037,
+        0.037,
+        0.137
+      ],
+      "texture_resolution": 1024,
+      "pbr_maps": [
+        "albedo",
+        "ao",
+        "metallic",
+        "metallic_smoothness",
+        "normal",
+        "roughness"
+      ],
+      "has_lod1": true,
+      "has_glass": false,
+      "has_emission": false,
+      "formats": [
+        "collider",
+        "fbx",
+        "glb",
+        "lod1",
+        "unitypackage"
+      ],
+      "files": {
+        "fbx": {
+          "file": "wooden-handle-awl.fbx",
+          "bytes": 147564,
+          "sha256": "3dc30d3c4880cbe4306e31144a466db2407869f52114ad41fd8e9aed280648a1",
+          "url": "https://cc0-assets.nayuengin.dev/props/wooden-handle-awl/b8d4f497/wooden-handle-awl.fbx"
+        },
+        "lod1": {
+          "file": "wooden-handle-awl_lod1.fbx",
+          "bytes": 126652,
+          "sha256": "b69b1af63cb21e0b1caf72cc410a8bbf7b8bd460d50dc0eeed6ff47dd27c3afc",
+          "url": "https://cc0-assets.nayuengin.dev/props/wooden-handle-awl/b8d4f497/wooden-handle-awl_lod1.fbx"
+        },
+        "collider": {
+          "file": "wooden-handle-awl_collider.fbx",
+          "bytes": 33740,
+          "sha256": "4d19b7ec668d452a401cf4946b9a8f09bae9f525dffe0c9d364298416a27a017",
+          "url": "https://cc0-assets.nayuengin.dev/props/wooden-handle-awl/b8d4f497/wooden-handle-awl_collider.fbx"
+        },
+        "glb": {
+          "file": "wooden-handle-awl.glb",
+          "bytes": 3262484,
+          "sha256": "eb4b99950637dbcb3313ee032f11bb19425e2b959741ac25e94698c440b321d9",
+          "url": "https://cc0-assets.nayuengin.dev/props/wooden-handle-awl/b8d4f497/wooden-handle-awl.glb"
+        },
+        "unitypackage": {
+          "file": "wooden-handle-awl.unitypackage",
+          "bytes": 3225259,
+          "sha256": "3e1027645295a6e9646a7105dc3219d419b6dde36548abb09bb2b8e7a9828c2c",
+          "url": "https://cc0-assets.nayuengin.dev/props/wooden-handle-awl/b8d4f497/wooden-handle-awl.unitypackage"
+        }
+      },
+      "previews": [
+        "hero",
+        "front",
+        "back",
+        "side",
+        "top",
+        "closeup"
+      ],
+      "provenance": {
+        "origin": "Original procedural geometry & Cycles-baked procedural PBR textures",
+        "license": "CC0-1.0",
+        "verified_date": "2026-12-27",
+        "script": "scripts/props/tools/wooden-handle-awl.py"
+      },
+      "preview_urls": {
+        "back": "https://cc0-assets.nayuengin.dev/props/wooden-handle-awl/b8d4f497/previews/back.webp",
+        "closeup": "https://cc0-assets.nayuengin.dev/props/wooden-handle-awl/b8d4f497/previews/closeup.webp",
+        "front": "https://cc0-assets.nayuengin.dev/props/wooden-handle-awl/b8d4f497/previews/front.webp",
+        "hero": "https://cc0-assets.nayuengin.dev/props/wooden-handle-awl/b8d4f497/previews/hero.webp",
+        "side": "https://cc0-assets.nayuengin.dev/props/wooden-handle-awl/b8d4f497/previews/side.webp",
+        "top": "https://cc0-assets.nayuengin.dev/props/wooden-handle-awl/b8d4f497/previews/top.webp"
+      },
+      "bundle_zip_bytes": 10183116,
+      "bundle_zip_sha256": "e4ee830c39a96f84579e0bfeb657f6c91ede23a2331ee0fc66d1be38d9c96fe8",
+      "bundle_zip_url": "https://cc0-assets.nayuengin.dev/props/wooden-handle-awl/b8d4f497/wooden-handle-awl.zip"
+    },
+    {
       "id": "wooden-mallet-chisel",
       "name_ja": "木工用木槌と鑿（ノミ）セット",
       "name_en": "Joiner Mallet & Bevel Chisel Set",
@@ -20002,6 +21647,115 @@
       "bundle_zip_bytes": 22027501,
       "bundle_zip_sha256": "2e8370eada6524a6265313f950fd14ccbc77bc2005cd9a86c6b80ef62bb8c072",
       "bundle_zip_url": "https://cc0-assets.nayuengin.dev/props/woven-basket-pothos/68c12bb8/woven-basket-pothos.zip"
+    },
+    {
+      "id": "yoga-block",
+      "name_ja": "コルクのヨガブロック",
+      "name_en": "Cork Yoga Block",
+      "category": "wellness",
+      "budget_tier": "small",
+      "tags": [
+        "ヨガ",
+        "補助具",
+        "ストレッチ",
+        "運動",
+        "コルク",
+        "瞑想",
+        "体操",
+        "トレーニング",
+        "yoga",
+        "fitness",
+        "cork",
+        "stretching",
+        "block"
+      ],
+      "description_ja": "コルクの間に青緑のゴムを挟んだヨガブロック。手のひらに当たる角を大きく丸めてある。",
+      "description_en": "A firm cork yoga block with a teal rubber layer through the middle and softly rounded edges for the palms.",
+      "license": "CC0-1.0",
+      "triangles": 1452,
+      "lod1_triangles": 588,
+      "collider_triangles": 44,
+      "dimensions_m": [
+        0.23,
+        0.09,
+        0.15
+      ],
+      "texture_resolution": 1024,
+      "pbr_maps": [
+        "albedo",
+        "ao",
+        "metallic",
+        "metallic_smoothness",
+        "normal",
+        "roughness"
+      ],
+      "has_lod1": true,
+      "has_glass": false,
+      "has_emission": false,
+      "formats": [
+        "collider",
+        "fbx",
+        "glb",
+        "lod1",
+        "unitypackage"
+      ],
+      "files": {
+        "fbx": {
+          "file": "yoga-block.fbx",
+          "bytes": 130812,
+          "sha256": "6214ecb9c23913c774e505abf8e01023dfbd6c4166ec84ce6572bb32c67493a4",
+          "url": "https://cc0-assets.nayuengin.dev/props/yoga-block/268f75b3/yoga-block.fbx"
+        },
+        "lod1": {
+          "file": "yoga-block_lod1.fbx",
+          "bytes": 66524,
+          "sha256": "b89b792130ae5f31611e298355b190a107dad129cee3b5bb497a38406a160be4",
+          "url": "https://cc0-assets.nayuengin.dev/props/yoga-block/268f75b3/yoga-block_lod1.fbx"
+        },
+        "collider": {
+          "file": "yoga-block_collider.fbx",
+          "bytes": 11980,
+          "sha256": "371cab86c5ab3729f2c7dcbc7798fd866fa3332b8a9ad936a6fcb1bad73c3577",
+          "url": "https://cc0-assets.nayuengin.dev/props/yoga-block/268f75b3/yoga-block_collider.fbx"
+        },
+        "glb": {
+          "file": "yoga-block.glb",
+          "bytes": 4333600,
+          "sha256": "8b03018b44f61644ffcda78078ec9ff07d047dfa17525037d1de3fef7ab65a7c",
+          "url": "https://cc0-assets.nayuengin.dev/props/yoga-block/268f75b3/yoga-block.glb"
+        },
+        "unitypackage": {
+          "file": "yoga-block.unitypackage",
+          "bytes": 4192396,
+          "sha256": "90e35054ed8f8af7ad2c8949c6b360fd322ac5bb7d6c4607c4c700b7ff101281",
+          "url": "https://cc0-assets.nayuengin.dev/props/yoga-block/268f75b3/yoga-block.unitypackage"
+        }
+      },
+      "previews": [
+        "hero",
+        "front",
+        "back",
+        "side",
+        "top",
+        "closeup"
+      ],
+      "provenance": {
+        "origin": "Original procedural geometry & Cycles-baked procedural PBR textures",
+        "license": "CC0-1.0",
+        "verified_date": "2026-12-27",
+        "script": "scripts/props/wellness/yoga-block.py"
+      },
+      "preview_urls": {
+        "back": "https://cc0-assets.nayuengin.dev/props/yoga-block/268f75b3/previews/back.webp",
+        "closeup": "https://cc0-assets.nayuengin.dev/props/yoga-block/268f75b3/previews/closeup.webp",
+        "front": "https://cc0-assets.nayuengin.dev/props/yoga-block/268f75b3/previews/front.webp",
+        "hero": "https://cc0-assets.nayuengin.dev/props/yoga-block/268f75b3/previews/hero.webp",
+        "side": "https://cc0-assets.nayuengin.dev/props/yoga-block/268f75b3/previews/side.webp",
+        "top": "https://cc0-assets.nayuengin.dev/props/yoga-block/268f75b3/previews/top.webp"
+      },
+      "bundle_zip_bytes": 13225952,
+      "bundle_zip_sha256": "5f17f3b0586391d4d9ba54d8153c268adc8ee25ba67497ffdee041deb29c61df",
+      "bundle_zip_url": "https://cc0-assets.nayuengin.dev/props/yoga-block/268f75b3/yoga-block.zip"
     },
     {
       "id": "yunomi-teacup",

@@ -1,0 +1,56 @@
+{
+  "id": "yoga-block",
+  "name_ja": "コルクのヨガブロック",
+  "name_en": "Cork Yoga Block",
+  "category": "wellness",
+  "budget_tier": "small",
+  "tags": [
+    "ヨガ",
+    "補助具",
+    "ストレッチ",
+    "運動",
+    "コルク",
+    "瞑想",
+    "体操",
+    "トレーニング",
+    "yoga",
+    "fitness",
+    "cork",
+    "stretching",
+    "block"
+  ],
+  "description_ja": "コルクの間に青緑のゴムを挟んだヨガブロック。手のひらに当たる角を大きく丸めてある。",
+  "description_en": "A firm cork yoga block with a teal rubber layer through the middle and softly rounded edges for the palms.",
+  "license": "CC0-1.0",
+  "triangles": 1452,
+  "lod1_triangles": 588,
+  "collider_triangles": 44,
+  "dimensions_m": [
+    0.23,
+    0.09,
+    0.15
+  ],
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "has_glass": false,
+  "has_emission": false,
+  "formats": [
+    "fbx",
+    "glb",
+    "collider",
+    "lod1",
+    "unitypackage"
+  ],
+  "pbr_maps": [
+    "albedo",
+    "ao",
+    "metallic",
+    "metallic_smoothness",
+    "normal",
+    "roughness"
+  ],
+  "script_path": "scripts/props/wellness/yoga-block.py",
+  "hard_gate_pass": true,
+  "unity_verified": true,
+  "unity_version": "2022.3.22f1"
+}

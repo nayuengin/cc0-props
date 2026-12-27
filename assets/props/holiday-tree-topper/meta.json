@@ -1,0 +1,56 @@
+{
+  "id": "holiday-tree-topper",
+  "name_ja": "銅のツリートッパー",
+  "name_en": "Copper Star Tree Topper",
+  "category": "seasonal",
+  "budget_tier": "small",
+  "tags": [
+    "星",
+    "ツリートッパー",
+    "クリスマス",
+    "銅",
+    "星飾り",
+    "冬",
+    "オーナメント",
+    "star",
+    "topper",
+    "Christmas",
+    "copper",
+    "ornament",
+    "holiday"
+  ],
+  "description_ja": "クリスマスツリーのてっぺんに飾る銅の星。表と裏に立体的な折り目があり、裾の広がった筒に枝を差し込める。",
+  "description_en": "A folded, five-point copper star with a tapered socket for the top branch of a Christmas tree.",
+  "license": "CC0-1.0",
+  "triangles": 1496,
+  "lod1_triangles": 968,
+  "collider_triangles": 1132,
+  "dimensions_m": [
+    0.1769,
+    0.049,
+    0.22
+  ],
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "has_glass": false,
+  "has_emission": false,
+  "formats": [
+    "fbx",
+    "glb",
+    "collider",
+    "lod1",
+    "unitypackage"
+  ],
+  "pbr_maps": [
+    "albedo",
+    "ao",
+    "metallic",
+    "metallic_smoothness",
+    "normal",
+    "roughness"
+  ],
+  "script_path": "scripts/props/seasonal/holiday-tree-topper.py",
+  "hard_gate_pass": true,
+  "unity_verified": true,
+  "unity_version": "2022.3.22f1"
+}

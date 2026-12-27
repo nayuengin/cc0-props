@@ -1,0 +1,56 @@
+{
+  "id": "rubber-eraser",
+  "name_ja": "ツートンの砂消しゴム",
+  "name_en": "Two-tone Ink and Pencil Eraser",
+  "category": "books-stationery",
+  "budget_tier": "small",
+  "tags": [
+    "消しゴム",
+    "砂消し",
+    "文具",
+    "製図",
+    "鉛筆",
+    "学校",
+    "インク",
+    "stationery",
+    "pencil",
+    "ink",
+    "abrasive",
+    "rubber",
+    "eraser"
+  ],
+  "description_ja": "片側に研磨材を混ぜた青とピンクの消しゴム。細かい部分を消しやすいよう、両端を斜めに切ってある。",
+  "description_en": "A pink pencil eraser with a blue abrasive end for ink. Both ends are cut on a slant to reach small marks.",
+  "license": "CC0-1.0",
+  "triangles": 1452,
+  "lod1_triangles": 588,
+  "collider_triangles": 44,
+  "dimensions_m": [
+    0.053,
+    0.009,
+    0.021
+  ],
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "has_glass": false,
+  "has_emission": false,
+  "formats": [
+    "fbx",
+    "glb",
+    "collider",
+    "lod1",
+    "unitypackage"
+  ],
+  "pbr_maps": [
+    "albedo",
+    "ao",
+    "metallic",
+    "metallic_smoothness",
+    "normal",
+    "roughness"
+  ],
+  "script_path": "scripts/props/books-stationery/rubber-eraser.py",
+  "hard_gate_pass": true,
+  "unity_verified": true,
+  "unity_version": "2022.3.22f1"
+}

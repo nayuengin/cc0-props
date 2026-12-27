@@ -1,0 +1,215 @@
+{
+  "prop_id": "handheld-microphone",
+  "budget_tier": "small",
+  "budget_range_tris": [
+    150,
+    2000
+  ],
+  "triangles": 1980,
+  "polygons": 1044,
+  "vertices": 992,
+  "invalid_vertices": 0,
+  "degenerate_faces": 0,
+  "zero_length_edges": 0,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "loose_vertices": 0,
+  "missing_material_faces": 0,
+  "uv_layers_min": 2,
+  "bbox_min_m": [
+    -0.025,
+    -0.025,
+    0.0
+  ],
+  "bbox_max_m": [
+    0.025,
+    0.025,
+    0.222
+  ],
+  "dimensions_m": [
+    0.05,
+    0.05,
+    0.222
+  ],
+  "center_of_mass_m": [
+    0.0,
+    0.0,
+    0.11913
+  ],
+  "stability_margin_m": 0.01445,
+  "wall_mounted": false,
+  "grounded_ok": true,
+  "centered_ok": true,
+  "stable_ok": true,
+  "within_budget": true,
+  "hard_gate_pass": true,
+  "hard_gate_errors": [],
+  "parts": [
+    {
+      "name": "VocalMic",
+      "triangles": 1980,
+      "vertices": 992,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_handheld-microphone"
+      ],
+      "bbox_min_m": [
+        -0.025,
+        -0.025,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.025,
+        0.025,
+        0.222
+      ]
+    }
+  ],
+  "built_at_utc": "2026-12-27T15:56:07.418746+00:00",
+  "blender_version": "4.5.13 LTS",
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "lod1_triangles": 1320,
+  "collider_triangles": 252,
+  "collider_mode": "grounded_convex",
+  "has_glass": false,
+  "has_emission": false,
+  "files": {
+    "fbx": {
+      "name": "handheld-microphone.fbx",
+      "bytes": 148780,
+      "sha256": "7fcac080e2e1820341dc1750c41c22231ad4baef38a0bfc2f4c20c4a5534fa2a"
+    },
+    "glb": {
+      "name": "handheld-microphone.glb",
+      "bytes": 3427224,
+      "sha256": "157aa3c16a8903930232ccb05e543379fcc71640285e444aabd8b3c5736a74a9"
+    },
+    "collider": {
+      "name": "handheld-microphone_collider.fbx",
+      "bytes": 15132,
+      "sha256": "988335182e622ba09526027452d22c988b359e7df9c9788346e8429573551303"
+    },
+    "lod1": {
+      "name": "handheld-microphone_lod1.fbx",
+      "bytes": 106556,
+      "sha256": "853d195e28fb3c78e92a527f3e28a92b0a0dc23b34b5109428176f626059b1a2"
+    }
+  },
+  "textures": {
+    "albedo": {
+      "name": "albedo.png",
+      "bytes": 977409
+    },
+    "roughness": {
+      "name": "roughness.png",
+      "bytes": 480365
+    },
+    "metallic": {
+      "name": "metallic.png",
+      "bytes": 200842
+    },
+    "normal": {
+      "name": "normal.png",
+      "bytes": 1067582
+    },
+    "ao": {
+      "name": "ao.png",
+      "bytes": 233531
+    },
+    "metallic_smoothness": {
+      "name": "metallic_smoothness.png",
+      "bytes": 1184745
+    }
+  },
+  "reimport": {
+    "fbx": {
+      "ok": true,
+      "file": "handheld-microphone.fbx",
+      "file_bytes": 148780,
+      "mesh_objects": 1,
+      "vertices": 992,
+      "triangles": 1980,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_handheld-microphone"
+      ],
+      "bbox_min_m": [
+        -0.025,
+        -0.025,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.025,
+        0.025,
+        0.222
+      ],
+      "dimensions_m": [
+        0.05,
+        0.05,
+        0.222
+      ]
+    },
+    "lod1": {
+      "ok": true,
+      "file": "handheld-microphone_lod1.fbx",
+      "file_bytes": 106556,
+      "mesh_objects": 1,
+      "vertices": 662,
+      "triangles": 1320,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_handheld-microphone"
+      ],
+      "bbox_min_m": [
+        -0.025,
+        -0.025,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.025,
+        0.025,
+        0.222
+      ],
+      "dimensions_m": [
+        0.05,
+        0.05,
+        0.222
+      ]
+    },
+    "glb": {
+      "ok": true,
+      "file": "handheld-microphone.glb",
+      "file_bytes": 3427224,
+      "mesh_objects": 1,
+      "vertices": 1158,
+      "triangles": 1980,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_handheld-microphone"
+      ],
+      "bbox_min_m": [
+        -0.025,
+        -0.025,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.025,
+        0.025,
+        0.222
+      ],
+      "dimensions_m": [
+        0.05,
+        0.05,
+        0.222
+      ]
+    }
+  }
+}

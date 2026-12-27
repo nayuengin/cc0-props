@@ -1,0 +1,235 @@
+{
+  "prop_id": "pepper-mill",
+  "budget_tier": "small",
+  "budget_range_tris": [
+    150,
+    2000
+  ],
+  "triangles": 1980,
+  "polygons": 1060,
+  "vertices": 992,
+  "invalid_vertices": 0,
+  "degenerate_faces": 0,
+  "zero_length_edges": 0,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "loose_vertices": 0,
+  "missing_material_faces": 0,
+  "uv_layers_min": 2,
+  "bbox_min_m": [
+    -0.034,
+    -0.034,
+    0.0
+  ],
+  "bbox_max_m": [
+    0.034,
+    0.034,
+    0.2
+  ],
+  "dimensions_m": [
+    0.068,
+    0.068,
+    0.2
+  ],
+  "center_of_mass_m": [
+    0.0,
+    -0.0,
+    0.08733
+  ],
+  "stability_margin_m": 0.03358,
+  "wall_mounted": false,
+  "grounded_ok": true,
+  "centered_ok": true,
+  "stable_ok": true,
+  "within_budget": true,
+  "hard_gate_pass": true,
+  "hard_gate_errors": [],
+  "parts": [
+    {
+      "name": "Body",
+      "triangles": 1200,
+      "vertices": 600,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_pepper-mill"
+      ],
+      "bbox_min_m": [
+        -0.034,
+        -0.034,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.034,
+        0.034,
+        0.1614
+      ]
+    },
+    {
+      "name": "Drive",
+      "triangles": 780,
+      "vertices": 392,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_pepper-mill"
+      ],
+      "bbox_min_m": [
+        -0.032,
+        -0.032,
+        0.0037
+      ],
+      "bbox_max_m": [
+        0.032,
+        0.032,
+        0.2
+      ]
+    }
+  ],
+  "built_at_utc": "2026-12-27T12:37:43.276458+00:00",
+  "blender_version": "4.5.13 LTS",
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "lod1_triangles": 1584,
+  "collider_triangles": 200,
+  "collider_mode": "grounded_convex",
+  "has_glass": false,
+  "has_emission": false,
+  "files": {
+    "fbx": {
+      "name": "pepper-mill.fbx",
+      "bytes": 146204,
+      "sha256": "60fc05cff2ddfd2a7d4f52faa7035e59468a830306f26bf4a6a94765b4e34cfe"
+    },
+    "glb": {
+      "name": "pepper-mill.glb",
+      "bytes": 1470140,
+      "sha256": "d94d19c50568d7e47f39b691d9f78962d9aa57b77a4bacae462a9fa09a7b93bc"
+    },
+    "collider": {
+      "name": "pepper-mill_collider.fbx",
+      "bytes": 14252,
+      "sha256": "397128ac58cdfe0b9d7b2af85f18d56d50a11546a646b0f851565e130854820f"
+    },
+    "lod1": {
+      "name": "pepper-mill_lod1.fbx",
+      "bytes": 122444,
+      "sha256": "5c25f5e8bc97e9662b544f1308a3c1ca2a02ebdb3e2a05cc8223d65fb429dbf4"
+    }
+  },
+  "textures": {
+    "albedo": {
+      "name": "albedo.png",
+      "bytes": 460031
+    },
+    "roughness": {
+      "name": "roughness.png",
+      "bytes": 223051
+    },
+    "metallic": {
+      "name": "metallic.png",
+      "bytes": 8142
+    },
+    "normal": {
+      "name": "normal.png",
+      "bytes": 208730
+    },
+    "ao": {
+      "name": "ao.png",
+      "bytes": 194221
+    },
+    "metallic_smoothness": {
+      "name": "metallic_smoothness.png",
+      "bytes": 307753
+    }
+  },
+  "reimport": {
+    "fbx": {
+      "ok": true,
+      "file": "pepper-mill.fbx",
+      "file_bytes": 146204,
+      "mesh_objects": 1,
+      "vertices": 992,
+      "triangles": 1980,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_pepper-mill"
+      ],
+      "bbox_min_m": [
+        -0.034,
+        -0.034,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.034,
+        0.034,
+        0.2
+      ],
+      "dimensions_m": [
+        0.068,
+        0.068,
+        0.2
+      ]
+    },
+    "lod1": {
+      "ok": true,
+      "file": "pepper-mill_lod1.fbx",
+      "file_bytes": 122444,
+      "mesh_objects": 1,
+      "vertices": 794,
+      "triangles": 1584,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_pepper-mill"
+      ],
+      "bbox_min_m": [
+        -0.034,
+        -0.034,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.034,
+        0.034,
+        0.2
+      ],
+      "dimensions_m": [
+        0.068,
+        0.068,
+        0.2
+      ]
+    },
+    "glb": {
+      "ok": true,
+      "file": "pepper-mill.glb",
+      "file_bytes": 1470140,
+      "mesh_objects": 1,
+      "vertices": 1333,
+      "triangles": 1980,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_pepper-mill"
+      ],
+      "bbox_min_m": [
+        -0.034,
+        -0.034,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.034,
+        0.034,
+        0.2
+      ],
+      "dimensions_m": [
+        0.068,
+        0.068,
+        0.2
+      ]
+    }
+  }
+}

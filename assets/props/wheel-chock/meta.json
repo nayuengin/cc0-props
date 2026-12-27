@@ -1,0 +1,58 @@
+{
+  "id": "wheel-chock",
+  "name_ja": "反射板付きの輪止め",
+  "name_en": "Reflective Wheel Chock",
+  "category": "vehicle-props",
+  "budget_tier": "small",
+  "tags": [
+    "輪止め",
+    "タイヤ",
+    "車止め",
+    "駐車場",
+    "整備",
+    "傾斜",
+    "ゴム",
+    "反射板",
+    "wheel",
+    "chock",
+    "parking",
+    "garage",
+    "rubber",
+    "tyre",
+    "reflector"
+  ],
+  "description_ja": "斜面に滑り止めの突起が六つ並ぶゴム製の輪止め。左右の側面に黄色い反射板が付いている。",
+  "description_en": "A rubber wheel chock with a curved face, six integral grip bars and a yellow honeycomb reflector on each side.",
+  "license": "CC0-1.0",
+  "triangles": 1852,
+  "lod1_triangles": 764,
+  "collider_triangles": 68,
+  "dimensions_m": [
+    0.195,
+    0.1,
+    0.11198
+  ],
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "has_glass": false,
+  "has_emission": false,
+  "formats": [
+    "fbx",
+    "glb",
+    "collider",
+    "lod1",
+    "unitypackage"
+  ],
+  "pbr_maps": [
+    "albedo",
+    "ao",
+    "metallic",
+    "metallic_smoothness",
+    "normal",
+    "roughness"
+  ],
+  "script_path": "scripts/props/vehicle-props/wheel-chock.py",
+  "hard_gate_pass": true,
+  "unity_verified": true,
+  "unity_version": "2022.3.22f1"
+}

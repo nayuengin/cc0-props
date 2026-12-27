@@ -1,0 +1,215 @@
+{
+  "prop_id": "rolling-pin",
+  "budget_tier": "small",
+  "budget_range_tris": [
+    150,
+    2000
+  ],
+  "triangles": 1984,
+  "polygons": 1072,
+  "vertices": 994,
+  "invalid_vertices": 0,
+  "degenerate_faces": 0,
+  "zero_length_edges": 0,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "loose_vertices": 0,
+  "missing_material_faces": 0,
+  "uv_layers_min": 2,
+  "bbox_min_m": [
+    -0.184,
+    -0.028,
+    0.0
+  ],
+  "bbox_max_m": [
+    0.184,
+    0.028,
+    0.056
+  ],
+  "dimensions_m": [
+    0.368,
+    0.056,
+    0.056
+  ],
+  "center_of_mass_m": [
+    -0.0,
+    0.0,
+    0.028
+  ],
+  "stability_margin_m": 0.00817,
+  "wall_mounted": false,
+  "grounded_ok": true,
+  "centered_ok": true,
+  "stable_ok": true,
+  "within_budget": true,
+  "hard_gate_pass": true,
+  "hard_gate_errors": [],
+  "parts": [
+    {
+      "name": "Carved pin",
+      "triangles": 1984,
+      "vertices": 994,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_rolling-pin"
+      ],
+      "bbox_min_m": [
+        -0.184,
+        -0.028,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.184,
+        0.028,
+        0.056
+      ]
+    }
+  ],
+  "built_at_utc": "2026-12-27T18:18:31.706363+00:00",
+  "blender_version": "4.5.13 LTS",
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "lod1_triangles": 1536,
+  "collider_triangles": 1124,
+  "collider_mode": "compound",
+  "has_glass": false,
+  "has_emission": false,
+  "files": {
+    "fbx": {
+      "name": "rolling-pin.fbx",
+      "bytes": 147868,
+      "sha256": "03e17be83f4178f800ac5d8a91c3d1a96ce182ed1503df5755a8950a4d365362"
+    },
+    "glb": {
+      "name": "rolling-pin.glb",
+      "bytes": 3196776,
+      "sha256": "b0a07d74a277348867790e0357d29c3cd6d25cc219cf1fc1de247306705a10de"
+    },
+    "collider": {
+      "name": "rolling-pin_collider.fbx",
+      "bytes": 38972,
+      "sha256": "23cb96dc08f9ed6646ae7cf5bea73580c16b8a6111b136727a6fa0f790880900"
+    },
+    "lod1": {
+      "name": "rolling-pin_lod1.fbx",
+      "bytes": 125276,
+      "sha256": "470602d360c0e4f07ec6a536d38fc7fb5bcf7e1e327c7fe2f16a4eedaa12d7ca"
+    }
+  },
+  "textures": {
+    "albedo": {
+      "name": "albedo.png",
+      "bytes": 896385
+    },
+    "roughness": {
+      "name": "roughness.png",
+      "bytes": 512784
+    },
+    "metallic": {
+      "name": "metallic.png",
+      "bytes": 1097
+    },
+    "normal": {
+      "name": "normal.png",
+      "bytes": 1089149
+    },
+    "ao": {
+      "name": "ao.png",
+      "bytes": 195570
+    },
+    "metallic_smoothness": {
+      "name": "metallic_smoothness.png",
+      "bytes": 720520
+    }
+  },
+  "reimport": {
+    "fbx": {
+      "ok": true,
+      "file": "rolling-pin.fbx",
+      "file_bytes": 147868,
+      "mesh_objects": 1,
+      "vertices": 994,
+      "triangles": 1984,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_rolling-pin"
+      ],
+      "bbox_min_m": [
+        -0.184,
+        -0.028,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.184,
+        0.028,
+        0.056
+      ],
+      "dimensions_m": [
+        0.368,
+        0.056,
+        0.056
+      ]
+    },
+    "lod1": {
+      "ok": true,
+      "file": "rolling-pin_lod1.fbx",
+      "file_bytes": 125276,
+      "mesh_objects": 1,
+      "vertices": 770,
+      "triangles": 1536,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_rolling-pin"
+      ],
+      "bbox_min_m": [
+        -0.184,
+        -0.028,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.184,
+        0.028,
+        0.056
+      ],
+      "dimensions_m": [
+        0.368,
+        0.056,
+        0.056
+      ]
+    },
+    "glb": {
+      "ok": true,
+      "file": "rolling-pin.glb",
+      "file_bytes": 3196776,
+      "mesh_objects": 1,
+      "vertices": 1134,
+      "triangles": 1984,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_rolling-pin"
+      ],
+      "bbox_min_m": [
+        -0.184,
+        -0.028,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.184,
+        0.028,
+        0.056
+      ],
+      "dimensions_m": [
+        0.368,
+        0.056,
+        0.056
+      ]
+    }
+  }
+}

@@ -4,7 +4,7 @@
 > Repository: https://github.com/nayuengin/cc0-props
 > License: CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/) — Commercial use OK, modification & redistribution OK, no credit/attribution required.
 > Curator: nayuengin (https://github.com/nayuengin)
-> Total Models: 179 across 21 categories (Release v1.6.2)
+> Total Models: 195 across 21 categories (Release v1.6.3)
 
 ## 1. Technical Standards Unified Across All Models
 
@@ -44,28 +44,28 @@
 ## 3. Category Bulk Packs (21 Categories)
 
 - **家具 (Furniture)** (`furniture`): 11 models | Page: https://nayuengin.github.io/cc0-props/category/furniture/ | Bulk ZIP (301.7 MB): https://cc0-assets.nayuengin.dev/packs/furniture/551b1fa2/cc0-props-furniture.zip
-- **照明 (Lighting)** (`lighting`): 8 models | Page: https://nayuengin.github.io/cc0-props/category/lighting/ | Bulk ZIP (147.3 MB): https://cc0-assets.nayuengin.dev/packs/lighting/3e9c21a3/cc0-props-lighting.zip
-- **キッチン・食器 (Kitchen & Tableware)** (`kitchen`): 8 models | Page: https://nayuengin.github.io/cc0-props/category/kitchen/ | Bulk ZIP (111.6 MB): https://cc0-assets.nayuengin.dev/packs/kitchen/89cba311/cc0-props-kitchen.zip
+- **照明 (Lighting)** (`lighting`): 9 models | Page: https://nayuengin.github.io/cc0-props/category/lighting/ | Bulk ZIP (152.9 MB): https://cc0-assets.nayuengin.dev/packs/lighting/41a6b020/cc0-props-lighting.zip
+- **キッチン・食器 (Kitchen & Tableware)** (`kitchen`): 10 models | Page: https://nayuengin.github.io/cc0-props/category/kitchen/ | Bulk ZIP (125.1 MB): https://cc0-assets.nayuengin.dev/packs/kitchen/9914a86c/cc0-props-kitchen.zip
 - **食品 (Food & Drink)** (`food`): 4 models | Page: https://nayuengin.github.io/cc0-props/category/food/ | Bulk ZIP (38.7 MB): https://cc0-assets.nayuengin.dev/packs/food/c1c75ec4/cc0-props-food.zip
-- **本・文具 (Books & Stationery)** (`books-stationery`): 6 models | Page: https://nayuengin.github.io/cc0-props/category/books-stationery/ | Bulk ZIP (125.0 MB): https://cc0-assets.nayuengin.dev/packs/books-stationery/726b3d34/cc0-props-books-stationery.zip
+- **本・文具 (Books & Stationery)** (`books-stationery`): 8 models | Page: https://nayuengin.github.io/cc0-props/category/books-stationery/ | Bulk ZIP (143.1 MB): https://cc0-assets.nayuengin.dev/packs/books-stationery/08ecedc6/cc0-props-books-stationery.zip
 - **植物 (Plants & Greenery)** (`plants`): 4 models | Page: https://nayuengin.github.io/cc0-props/category/plants/ | Bulk ZIP (90.5 MB): https://cc0-assets.nayuengin.dev/packs/plants/7f1192ac/cc0-props-plants.zip
-- **工具 (Tools & Workshop)** (`tools`): 6 models | Page: https://nayuengin.github.io/cc0-props/category/tools/ | Bulk ZIP (70.0 MB): https://cc0-assets.nayuengin.dev/packs/tools/dde2b032/cc0-props-tools.zip
-- **家電 (Electronics & Appliances)** (`electronics`): 7 models | Page: https://nayuengin.github.io/cc0-props/category/electronics/ | Bulk ZIP (90.9 MB): https://cc0-assets.nayuengin.dev/packs/electronics/41de72e6/cc0-props-electronics.zip
-- **乗り物小物 (Vehicle & Street Props)** (`vehicle-props`): 6 models | Page: https://nayuengin.github.io/cc0-props/category/vehicle-props/ | Bulk ZIP (49.3 MB): https://cc0-assets.nayuengin.dev/packs/vehicle-props/ae25a6b2/cc0-props-vehicle-props.zip
-- **ファンタジー (Fantasy & RPG)** (`fantasy`): 4 models | Page: https://nayuengin.github.io/cc0-props/category/fantasy/ | Bulk ZIP (83.4 MB): https://cc0-assets.nayuengin.dev/packs/fantasy/35f66e6f/cc0-props-fantasy.zip
+- **工具 (Tools & Workshop)** (`tools`): 9 models | Page: https://nayuengin.github.io/cc0-props/category/tools/ | Bulk ZIP (98.5 MB): https://cc0-assets.nayuengin.dev/packs/tools/23c9132f/cc0-props-tools.zip
+- **家電 (Electronics & Appliances)** (`electronics`): 8 models | Page: https://nayuengin.github.io/cc0-props/category/electronics/ | Bulk ZIP (101.5 MB): https://cc0-assets.nayuengin.dev/packs/electronics/e4e498e9/cc0-props-electronics.zip
+- **乗り物小物 (Vehicle & Street Props)** (`vehicle-props`): 7 models | Page: https://nayuengin.github.io/cc0-props/category/vehicle-props/ | Bulk ZIP (60.7 MB): https://cc0-assets.nayuengin.dev/packs/vehicle-props/50890b17/cc0-props-vehicle-props.zip
+- **ファンタジー (Fantasy & RPG)** (`fantasy`): 5 models | Page: https://nayuengin.github.io/cc0-props/category/fantasy/ | Bulk ZIP (130.9 MB): https://cc0-assets.nayuengin.dev/packs/fantasy/f29d3e2d/cc0-props-fantasy.zip
 - **和風 (Japanese & Traditional)** (`japanese`): 7 models | Page: https://nayuengin.github.io/cc0-props/category/japanese/ | Bulk ZIP (150.9 MB): https://cc0-assets.nayuengin.dev/packs/japanese/5cf09f24/cc0-props-japanese.zip
-- **季節物 (Seasonal & Holiday)** (`seasonal`): 6 models | Page: https://nayuengin.github.io/cc0-props/category/seasonal/ | Bulk ZIP (70.9 MB): https://cc0-assets.nayuengin.dev/packs/seasonal/a794673a/cc0-props-seasonal.zip
-- **オフィス (Office)** (`office`): 24 models | Page: https://nayuengin.github.io/cc0-props/category/office/ | Bulk ZIP (333.4 MB): https://cc0-assets.nayuengin.dev/packs/office/45565524/cc0-props-office.zip
+- **季節物 (Seasonal & Holiday)** (`seasonal`): 7 models | Page: https://nayuengin.github.io/cc0-props/category/seasonal/ | Bulk ZIP (77.7 MB): https://cc0-assets.nayuengin.dev/packs/seasonal/f249f573/cc0-props-seasonal.zip
+- **オフィス (Office)** (`office`): 25 models | Page: https://nayuengin.github.io/cc0-props/category/office/ | Bulk ZIP (342.6 MB): https://cc0-assets.nayuengin.dev/packs/office/68e7ce01/cc0-props-office.zip
 - **正月 (Japanese New Year)** (`new-year`): 18 models | Page: https://nayuengin.github.io/cc0-props/category/new-year/ | Bulk ZIP (114.2 MB): https://cc0-assets.nayuengin.dev/packs/new-year/c636390f/cc0-props-new-year.zip
 - **節分 (Setsubun)** (`setsubun`): 16 models | Page: https://nayuengin.github.io/cc0-props/category/setsubun/ | Bulk ZIP (133.4 MB): https://cc0-assets.nayuengin.dev/packs/setsubun/e90de698/cc0-props-setsubun.zip
 - **ひな祭り (Hinamatsuri)** (`hinamatsuri`): 15 models | Page: https://nayuengin.github.io/cc0-props/category/hinamatsuri/ | Bulk ZIP (93.7 MB): https://cc0-assets.nayuengin.dev/packs/hinamatsuri/1aec2671/cc0-props-hinamatsuri.zip
-- **浴室・洗面 (Bath & Vanity)** (`wellness`): 7 models | Page: https://nayuengin.github.io/cc0-props/category/wellness/ | Bulk ZIP (33.7 MB): https://cc0-assets.nayuengin.dev/packs/wellness/8e062c6c/cc0-props-wellness.zip
-- **アウトドア (Outdoors)** (`outdoors`): 6 models | Page: https://nayuengin.github.io/cc0-props/category/outdoors/ | Bulk ZIP (73.9 MB): https://cc0-assets.nayuengin.dev/packs/outdoors/702dcd78/cc0-props-outdoors.zip
+- **浴室・洗面 (Bath & Vanity)** (`wellness`): 9 models | Page: https://nayuengin.github.io/cc0-props/category/wellness/ | Bulk ZIP (52.0 MB): https://cc0-assets.nayuengin.dev/packs/wellness/8d5c50ad/cc0-props-wellness.zip
+- **アウトドア (Outdoors)** (`outdoors`): 7 models | Page: https://nayuengin.github.io/cc0-props/category/outdoors/ | Bulk ZIP (81.8 MB): https://cc0-assets.nayuengin.dev/packs/outdoors/2ca8c0ec/cc0-props-outdoors.zip
 - **スポーツ・楽器 (Sports & Music)** (`leisure`): 7 models | Page: https://nayuengin.github.io/cc0-props/category/leisure/ | Bulk ZIP (45.5 MB): https://cc0-assets.nayuengin.dev/packs/leisure/064d790d/cc0-props-leisure.zip
 - **実験器具 (Laboratory)** (`laboratory`): 4 models | Page: https://nayuengin.github.io/cc0-props/category/laboratory/ | Bulk ZIP (12.5 MB): https://cc0-assets.nayuengin.dev/packs/laboratory/7049a8c2/cc0-props-laboratory.zip
 - **うんこ (Poop)** (`unko`): 5 models | Page: https://nayuengin.github.io/cc0-props/category/unko/ | Bulk ZIP (34.9 MB): https://cc0-assets.nayuengin.dev/packs/unko/37df3a31/cc0-props-unko.zip
 
-## 4. Complete 3D Props Specifications (179 Models)
+## 4. Complete 3D Props Specifications (195 Models)
 
 ### 吸音フェルトの卓上仕切り / Acoustic Felt Desk Divider (`acoustic-desk-divider`)
 - **Canonical Page**: https://nayuengin.github.io/cc0-props/props/acoustic-desk-divider/
@@ -146,6 +146,22 @@
 - **Download UnityPackage (2.1 MB)**: https://cc0-assets.nayuengin.dev/props/andon-floor-lantern/a4c7a1db/andon-floor-lantern.unitypackage
 - **Download GLB (2.0 MB)**: https://cc0-assets.nayuengin.dev/props/andon-floor-lantern/a4c7a1db/andon-floor-lantern.glb
 - **Download FBX (380 KB)**: https://cc0-assets.nayuengin.dev/props/andon-floor-lantern/a4c7a1db/andon-floor-lantern.fbx
+
+### 貝殻模様のバスソルト容器 / Seashell Bath Salt Jar (`bath-salts-jar`)
+- **Canonical Page**: https://nayuengin.github.io/cc0-props/props/bath-salts-jar/
+- **Category**: 浴室・洗面 / Bath & Vanity (`wellness`)
+- **License**: CC0 1.0 Public Domain (Commercial OK, No Attribution Required)
+- **Description (JA)**: 淡い青緑の陶器に竹のふたを合わせたバスソルト用の広口容器。正面の貝殻と細い波模様がアクセントになっている。
+- **Description (EN)**: A seafoam ceramic jar with a bamboo lid, a fine wave and a raised scallop emblem.
+- **Geometry**: LOD0 `2,000 tris` | LOD1 `1,400 tris` | Collider `200 tris`
+- **Dimensions (W × D × H)**: `0.090 × 0.090 × 0.106 m` (9×9×10.6 cm)
+- **PBR Textures**: `1024px` (albedo, ao, metallic, metallic_smoothness, normal, roughness)
+- **Tags**: 風呂, バスソルト, 保存容器, 蓋, 陶器, 竹, 貝, bath, salts, jar, spa, bamboo, stoneware, shell
+- **Preview Image**: https://cc0-assets.nayuengin.dev/props/bath-salts-jar/77db2fa7/previews/hero.webp
+- **Download Complete ZIP (5.7 MB)**: https://cc0-assets.nayuengin.dev/props/bath-salts-jar/77db2fa7/bath-salts-jar.zip
+- **Download UnityPackage (1.8 MB)**: https://cc0-assets.nayuengin.dev/props/bath-salts-jar/77db2fa7/bath-salts-jar.unitypackage
+- **Download GLB (1.9 MB)**: https://cc0-assets.nayuengin.dev/props/bath-salts-jar/77db2fa7/bath-salts-jar.glb
+- **Download FBX (143 KB)**: https://cc0-assets.nayuengin.dev/props/bath-salts-jar/77db2fa7/bath-salts-jar.fbx
 
 ### 真鍮たがの湯桶 / Brass-Bound Wooden Bath Pail (`bath-water-bucket`)
 - **Canonical Page**: https://nayuengin.github.io/cc0-props/props/bath-water-bucket/
@@ -290,6 +306,38 @@
 - **Download UnityPackage (2.8 MB)**: https://cc0-assets.nayuengin.dev/props/brass-bankers-lamp/4edabe94/brass-bankers-lamp.unitypackage
 - **Download GLB (2.4 MB)**: https://cc0-assets.nayuengin.dev/props/brass-bankers-lamp/4edabe94/brass-bankers-lamp.glb
 - **Download FBX (513 KB)**: https://cc0-assets.nayuengin.dev/props/brass-bankers-lamp/4edabe94/brass-bankers-lamp.fbx
+
+### 真鍮の下げ振り / Brass Plumb Bob (`brass-plumb-bob`)
+- **Canonical Page**: https://nayuengin.github.io/cc0-props/props/brass-plumb-bob/
+- **Category**: 工具 / Tools & Workshop (`tools`)
+- **License**: CC0 1.0 Public Domain (Commercial OK, No Attribution Required)
+- **Description (JA)**: 垂直を確かめるためにひもの先につるすおもり。真鍮の本体に、鋼の先端と、滑り止めを刻んだキャップが付いている。ひもは付属しない。
+- **Description (EN)**: A brass plumb bob with a steel point and a knurled cap drilled for a line. Shown resting on its side without a cord.
+- **Geometry**: LOD0 `1,944 tris` | LOD1 `1,728 tris` | Collider `800 tris`
+- **Dimensions (W × D × H)**: `0.082 × 0.031 × 0.031 m` (8.2×3.1×3.1 cm)
+- **PBR Textures**: `1024px` (albedo, ao, metallic, metallic_smoothness, normal, roughness)
+- **Tags**: 下げ振り, 下げ振り錘, 垂直, 墨出し, 測量, 真鍮, 工具, plumb, bob, brass, carpentry, survey, weight
+- **Preview Image**: https://cc0-assets.nayuengin.dev/props/brass-plumb-bob/42bf3d25/previews/hero.webp
+- **Download Complete ZIP (8.4 MB)**: https://cc0-assets.nayuengin.dev/props/brass-plumb-bob/42bf3d25/brass-plumb-bob.zip
+- **Download UnityPackage (2.7 MB)**: https://cc0-assets.nayuengin.dev/props/brass-plumb-bob/42bf3d25/brass-plumb-bob.unitypackage
+- **Download GLB (2.7 MB)**: https://cc0-assets.nayuengin.dev/props/brass-plumb-bob/42bf3d25/brass-plumb-bob.glb
+- **Download FBX (148 KB)**: https://cc0-assets.nayuengin.dev/props/brass-plumb-bob/42bf3d25/brass-plumb-bob.fbx
+
+### アルミの名刺立て / Aluminium Business Card Holder (`business-card-holder`)
+- **Canonical Page**: https://nayuengin.github.io/cc0-props/props/business-card-holder/
+- **Category**: オフィス / Office (`office`)
+- **License**: CC0 1.0 Public Domain (Commercial OK, No Attribution Required)
+- **Description (JA)**: 一枚のアルミ板を折り曲げたオレンジ色の名刺立て。背板は少し後ろに傾き、手前には低い縁が付いている。
+- **Description (EN)**: One piece of orange anodised aluminium bends into a low front lip and a gently sloping backrest for a stack of business cards.
+- **Geometry**: LOD0 `1,980 tris` | LOD1 `1,212 tris` | Collider `92 tris`
+- **Dimensions (W × D × H)**: `0.100 × 0.051 × 0.047 m` (10×5.1×4.7 cm)
+- **PBR Textures**: `1024px` (albedo, ao, metallic, metallic_smoothness, normal, roughness)
+- **Tags**: 名刺, 名刺立て, 名刺入れ, 卓上, 受付, カードスタンド, 展示, アルミ, business, cards, holder, desk, stand, aluminium
+- **Preview Image**: https://cc0-assets.nayuengin.dev/props/business-card-holder/7a5484a7/previews/hero.webp
+- **Download Complete ZIP (9.2 MB)**: https://cc0-assets.nayuengin.dev/props/business-card-holder/7a5484a7/business-card-holder.zip
+- **Download UnityPackage (2.9 MB)**: https://cc0-assets.nayuengin.dev/props/business-card-holder/7a5484a7/business-card-holder.unitypackage
+- **Download GLB (3.0 MB)**: https://cc0-assets.nayuengin.dev/props/business-card-holder/7a5484a7/business-card-holder.glb
+- **Download FBX (154 KB)**: https://cc0-assets.nayuengin.dev/props/business-card-holder/7a5484a7/business-card-holder.fbx
 
 ### 書き初めの角硯 / Suzuri Inkstone for Kakizome (`calligraphy-inkstone`)
 - **Canonical Page**: https://nayuengin.github.io/cc0-props/props/calligraphy-inkstone/
@@ -819,6 +867,22 @@
 - **Download GLB (690 KB)**: https://cc0-assets.nayuengin.dev/props/fishing-float/77cfe994/fishing-float.glb
 - **Download FBX (140 KB)**: https://cc0-assets.nayuengin.dev/props/fishing-float/77cfe994/fishing-float.fbx
 
+### ゴムグリップのマイナスドライバー / Flathead Screwdriver (`flathead-screwdriver`)
+- **Canonical Page**: https://nayuengin.github.io/cc0-props/props/flathead-screwdriver/
+- **Category**: 工具 / Tools & Workshop (`tools`)
+- **License**: CC0 1.0 Public Domain (Commercial OK, No Attribution Required)
+- **Description (JA)**: 赤みのあるオレンジの柄に、黒い滑り止めを付けたマイナスドライバー。金属の軸は先が平たく広がっている。
+- **Description (EN)**: An orange workshop screwdriver with six rubber ribs on each face of the handle and an 8 mm flat blade.
+- **Geometry**: LOD0 `1,984 tris` | LOD1 `1,632 tris` | Collider `1,316 tris`
+- **Dimensions (W × D × H)**: `0.036 × 0.036 × 0.164 m` (3.6×3.6×16.4 cm)
+- **PBR Textures**: `1024px` (albedo, ao, metallic, metallic_smoothness, normal, roughness)
+- **Tags**: マイナスドライバー, ドライバー, ねじ, 工具, 作業台, グリップ, 整備, flathead, screwdriver, tool, slotted, blade, repair
+- **Preview Image**: https://cc0-assets.nayuengin.dev/props/flathead-screwdriver/7d86aca3/previews/hero.webp
+- **Download Complete ZIP (10.3 MB)**: https://cc0-assets.nayuengin.dev/props/flathead-screwdriver/7d86aca3/flathead-screwdriver.zip
+- **Download UnityPackage (3.3 MB)**: https://cc0-assets.nayuengin.dev/props/flathead-screwdriver/7d86aca3/flathead-screwdriver.unitypackage
+- **Download GLB (3.3 MB)**: https://cc0-assets.nayuengin.dev/props/flathead-screwdriver/7d86aca3/flathead-screwdriver.glb
+- **Download FBX (142 KB)**: https://cc0-assets.nayuengin.dev/props/flathead-screwdriver/7d86aca3/flathead-screwdriver.fbx
+
 ### 木製のポールハンガー / Walnut Coat Stand (`floor-coat-rack`)
 - **Canonical Page**: https://nayuengin.github.io/cc0-props/props/floor-coat-rack/
 - **Category**: オフィス / Office (`office`)
@@ -882,6 +946,22 @@
 - **Download UnityPackage (2.4 MB)**: https://cc0-assets.nayuengin.dev/props/fukubukuro-lucky-bag/4993ce1a/fukubukuro-lucky-bag.unitypackage
 - **Download GLB (2.5 MB)**: https://cc0-assets.nayuengin.dev/props/fukubukuro-lucky-bag/4993ce1a/fukubukuro-lucky-bag.glb
 - **Download FBX (147 KB)**: https://cc0-assets.nayuengin.dev/props/fukubukuro-lucky-bag/4993ce1a/fukubukuro-lucky-bag.fbx
+
+### キャップ付きスティックのり / Capped Glue Stick (`glue-stick`)
+- **Canonical Page**: https://nayuengin.github.io/cc0-props/props/glue-stick/
+- **Category**: 本・文具 / Books & Stationery (`books-stationery`)
+- **License**: CC0 1.0 Public Domain (Commercial OK, No Attribution Required)
+- **Description (JA)**: 赤橙色のキャップと紺色の繰り出しつまみが付いたスティックのり。青緑のラベルに斜めの白いラインをあしらった。
+- **Description (EN)**: A capped glue stick with a vermilion fluted cap, a paper band and a navy twist wheel.
+- **Geometry**: LOD0 `1,920 tris` | LOD1 `1,248 tris` | Collider `200 tris`
+- **Dimensions (W × D × H)**: `0.027 × 0.027 × 0.093 m` (2.7×2.7×9.3 cm)
+- **PBR Textures**: `1024px` (albedo, ao, metallic, metallic_smoothness, normal, roughness)
+- **Tags**: 文房具, スティックのり, 糊, 接着剤, 文具, 工作, glue, stick, stationery, adhesive, school, cap
+- **Preview Image**: https://cc0-assets.nayuengin.dev/props/glue-stick/7e3dbb89/previews/hero.webp
+- **Download Complete ZIP (6.9 MB)**: https://cc0-assets.nayuengin.dev/props/glue-stick/7e3dbb89/glue-stick.zip
+- **Download UnityPackage (2.2 MB)**: https://cc0-assets.nayuengin.dev/props/glue-stick/7e3dbb89/glue-stick.unitypackage
+- **Download GLB (2.3 MB)**: https://cc0-assets.nayuengin.dev/props/glue-stick/7e3dbb89/glue-stick.glb
+- **Download FBX (133 KB)**: https://cc0-assets.nayuengin.dev/props/glue-stick/7e3dbb89/glue-stick.fbx
 
 ### 桃の花の六曲金屏風 / Six-panel Gold Byobu Screen (`gold-byobu-screen`)
 - **Canonical Page**: https://nayuengin.github.io/cc0-props/props/gold-byobu-screen/
@@ -962,6 +1042,22 @@
 - **Download UnityPackage (1.0 MB)**: https://cc0-assets.nayuengin.dev/props/hand-mirror/4abea352/hand-mirror.unitypackage
 - **Download GLB (1.1 MB)**: https://cc0-assets.nayuengin.dev/props/hand-mirror/4abea352/hand-mirror.glb
 - **Download FBX (159 KB)**: https://cc0-assets.nayuengin.dev/props/hand-mirror/4abea352/hand-mirror.fbx
+
+### ワイヤレスボーカルマイク / Wireless Vocal Microphone (`handheld-microphone`)
+- **Canonical Page**: https://nayuengin.github.io/cc0-props/props/handheld-microphone/
+- **Category**: 家電 / Electronics & Appliances (`electronics`)
+- **License**: CC0 1.0 Public Domain (Commercial OK, No Attribution Required)
+- **Description (JA)**: 銀色の金網で丸いヘッドを覆ったハンドマイク。黒いグリップは下に向かって細くなり、根元にゴムのリングが巻かれている。
+- **Description (EN)**: A handheld vocal mic with a woven steel grille, a narrow gold band and a rubber boot on the tapered black handle.
+- **Geometry**: LOD0 `1,980 tris` | LOD1 `1,320 tris` | Collider `252 tris`
+- **Dimensions (W × D × H)**: `0.050 × 0.050 × 0.222 m` (5×5×22.2 cm)
+- **PBR Textures**: `1024px` (albedo, ao, metallic, metallic_smoothness, normal, roughness)
+- **Tags**: マイク, ボーカル, 歌, カラオケ, ワイヤレス, ライブ, 音響, 機材, microphone, wireless, karaoke, vocal, music, stage, audio
+- **Preview Image**: https://cc0-assets.nayuengin.dev/props/handheld-microphone/c0b968a3/previews/hero.webp
+- **Download Complete ZIP (10.7 MB)**: https://cc0-assets.nayuengin.dev/props/handheld-microphone/c0b968a3/handheld-microphone.zip
+- **Download UnityPackage (3.4 MB)**: https://cc0-assets.nayuengin.dev/props/handheld-microphone/c0b968a3/handheld-microphone.unitypackage
+- **Download GLB (3.3 MB)**: https://cc0-assets.nayuengin.dev/props/handheld-microphone/c0b968a3/handheld-microphone.glb
+- **Download FBX (145 KB)**: https://cc0-assets.nayuengin.dev/props/handheld-microphone/c0b968a3/handheld-microphone.fbx
 
 ### 洋書ハードカバー3冊スタック / Hardcover Book Stack (3 Volumes) (`hardcover-book-stack`)
 - **Canonical Page**: https://nayuengin.github.io/cc0-props/props/hardcover-book-stack/
@@ -1122,6 +1218,22 @@
 - **Download UnityPackage (669 KB)**: https://cc0-assets.nayuengin.dev/props/hishi-mochi/ab6b4214/hishi-mochi.unitypackage
 - **Download GLB (685 KB)**: https://cc0-assets.nayuengin.dev/props/hishi-mochi/ab6b4214/hishi-mochi.glb
 - **Download FBX (81 KB)**: https://cc0-assets.nayuengin.dev/props/hishi-mochi/ab6b4214/hishi-mochi.fbx
+
+### 銅のツリートッパー / Copper Star Tree Topper (`holiday-tree-topper`)
+- **Canonical Page**: https://nayuengin.github.io/cc0-props/props/holiday-tree-topper/
+- **Category**: 季節物 / Seasonal & Holiday (`seasonal`)
+- **License**: CC0 1.0 Public Domain (Commercial OK, No Attribution Required)
+- **Description (JA)**: クリスマスツリーのてっぺんに飾る銅の星。表と裏に立体的な折り目があり、裾の広がった筒に枝を差し込める。
+- **Description (EN)**: A folded, five-point copper star with a tapered socket for the top branch of a Christmas tree.
+- **Geometry**: LOD0 `1,496 tris` | LOD1 `968 tris` | Collider `1,132 tris`
+- **Dimensions (W × D × H)**: `0.177 × 0.049 × 0.220 m` (17.7×4.9×22 cm)
+- **PBR Textures**: `1024px` (albedo, ao, metallic, metallic_smoothness, normal, roughness)
+- **Tags**: 星, ツリートッパー, クリスマス, 銅, 星飾り, 冬, オーナメント, star, topper, Christmas, copper, ornament, holiday
+- **Preview Image**: https://cc0-assets.nayuengin.dev/props/holiday-tree-topper/21c67249/previews/hero.webp
+- **Download Complete ZIP (6.8 MB)**: https://cc0-assets.nayuengin.dev/props/holiday-tree-topper/21c67249/holiday-tree-topper.zip
+- **Download UnityPackage (2.2 MB)**: https://cc0-assets.nayuengin.dev/props/holiday-tree-topper/21c67249/holiday-tree-topper.unitypackage
+- **Download GLB (2.1 MB)**: https://cc0-assets.nayuengin.dev/props/holiday-tree-topper/21c67249/holiday-tree-topper.glb
+- **Download FBX (118 KB)**: https://cc0-assets.nayuengin.dev/props/holiday-tree-topper/21c67249/holiday-tree-topper.fbx
 
 ### アイアンフレーム4段本棚 / Industrial Steel Bookshelf (`industrial-bookshelf`)
 - **Canonical Page**: https://nayuengin.github.io/cc0-props/props/industrial-bookshelf/
@@ -1538,6 +1650,22 @@
 - **Download UnityPackage (1.8 MB)**: https://cc0-assets.nayuengin.dev/props/miniature-hina-chest/0cf63fb0/miniature-hina-chest.unitypackage
 - **Download GLB (1.9 MB)**: https://cc0-assets.nayuengin.dev/props/miniature-hina-chest/0cf63fb0/miniature-hina-chest.glb
 - **Download FBX (142 KB)**: https://cc0-assets.nayuengin.dev/props/miniature-hina-chest/0cf63fb0/miniature-hina-chest.fbx
+
+### きのこ形のテーブルランプ / Meadow Mushroom Lamp (`mushroom-table-lamp`)
+- **Canonical Page**: https://nayuengin.github.io/cc0-props/props/mushroom-table-lamp/
+- **Category**: 照明 / Lighting (`lighting`)
+- **License**: CC0 1.0 Public Domain (Commercial OK, No Attribution Required)
+- **Description (JA)**: 若草色の丸いシェードと乳白色のカバーを合わせた卓上ランプ。首と台座に金色の縁をあしらっている。
+- **Description (EN)**: A cordless mushroom lamp with a meadow green shade, opal diffuser and gold-edged foot. Modelled with the light off.
+- **Geometry**: LOD0 `1,976 tris` | LOD1 `1,352 tris` | Collider `452 tris`
+- **Dimensions (W × D × H)**: `0.239 × 0.240 × 0.260 m` (23.9×24×26 cm)
+- **PBR Textures**: `1024px` (albedo, ao, metallic, metallic_smoothness, normal, roughness)
+- **Tags**: 卓上ランプ, ライト, 間接照明, きのこ, 照明, ランプ, 寝室, 卓上, mushroom, shade, lamp, light, bedside
+- **Preview Image**: https://cc0-assets.nayuengin.dev/props/mushroom-table-lamp/ee3d4711/previews/hero.webp
+- **Download Complete ZIP (5.6 MB)**: https://cc0-assets.nayuengin.dev/props/mushroom-table-lamp/ee3d4711/mushroom-table-lamp.zip
+- **Download UnityPackage (1.8 MB)**: https://cc0-assets.nayuengin.dev/props/mushroom-table-lamp/ee3d4711/mushroom-table-lamp.unitypackage
+- **Download GLB (1.8 MB)**: https://cc0-assets.nayuengin.dev/props/mushroom-table-lamp/ee3d4711/mushroom-table-lamp.glb
+- **Download FBX (149 KB)**: https://cc0-assets.nayuengin.dev/props/mushroom-table-lamp/ee3d4711/mushroom-table-lamp.fbx
 
 ### 富士と日の丸の角凧 / Mount Fuji New Year Kite (`new-year-kite`)
 - **Canonical Page**: https://nayuengin.github.io/cc0-props/props/new-year-kite/
@@ -1971,6 +2099,22 @@
 - **Download GLB (1.4 MB)**: https://cc0-assets.nayuengin.dev/props/peach-blossom-sprig/f12f7237/peach-blossom-sprig.glb
 - **Download FBX (203 KB)**: https://cc0-assets.nayuengin.dev/props/peach-blossom-sprig/f12f7237/peach-blossom-sprig.fbx
 
+### クルミ材のペッパーミル / Walnut Pepper Mill (`pepper-mill`)
+- **Canonical Page**: https://nayuengin.github.io/cc0-props/props/pepper-mill/
+- **Category**: キッチン・食器 / Kitchen & Tableware (`kitchen`)
+- **License**: CC0 1.0 Public Domain (Commercial OK, No Attribution Required)
+- **Description (JA)**: 胴の中央を握りやすく削り出したクルミ材のペッパーミル。真鍮の帯と、挽き目を調節するつまみをあしらった。
+- **Description (EN)**: A turned walnut pepper mill with a narrow waist, twin beads at the foot and a knurled brass knob for adjusting the grind.
+- **Geometry**: LOD0 `1,980 tris` | LOD1 `1,584 tris` | Collider `200 tris`
+- **Dimensions (W × D × H)**: `0.068 × 0.068 × 0.200 m` (6.8×6.8×20 cm)
+- **PBR Textures**: `1024px` (albedo, ao, metallic, metallic_smoothness, normal, roughness)
+- **Tags**: 胡椒, こしょう, ペッパーミル, 調味料, 挽き器, 木製, 真鍮, pepper, grinder, spice, seasoning, walnut, brass
+- **Preview Image**: https://cc0-assets.nayuengin.dev/props/pepper-mill/f7c02577/previews/hero.webp
+- **Download Complete ZIP (4.1 MB)**: https://cc0-assets.nayuengin.dev/props/pepper-mill/f7c02577/pepper-mill.zip
+- **Download UnityPackage (1.3 MB)**: https://cc0-assets.nayuengin.dev/props/pepper-mill/f7c02577/pepper-mill.unitypackage
+- **Download GLB (1.4 MB)**: https://cc0-assets.nayuengin.dev/props/pepper-mill/f7c02577/pepper-mill.glb
+- **Download FBX (143 KB)**: https://cc0-assets.nayuengin.dev/props/pepper-mill/f7c02577/pepper-mill.fbx
+
 ### 松の絵の白磁箸置き / Pine Motif Porcelain Chopstick Rest (`pine-chopstick-rest`)
 - **Canonical Page**: https://nayuengin.github.io/cc0-props/props/pine-chopstick-rest/
 - **Category**: 正月 / Japanese New Year (`new-year`)
@@ -2115,6 +2259,22 @@
 - **Download GLB (2.9 MB)**: https://cc0-assets.nayuengin.dev/props/roasted-bean-masu/db5556c6/roasted-bean-masu.glb
 - **Download FBX (215 KB)**: https://cc0-assets.nayuengin.dev/props/roasted-bean-masu/db5556c6/roasted-bean-masu.fbx
 
+### カエデのめん棒 / Maple Rolling Pin (`rolling-pin`)
+- **Canonical Page**: https://nayuengin.github.io/cc0-props/props/rolling-pin/
+- **Category**: キッチン・食器 / Kitchen & Tableware (`kitchen`)
+- **License**: CC0 1.0 Public Domain (Commercial OK, No Attribution Required)
+- **Description (JA)**: 一本のカエデ材から持ち手まで削り出しためん棒。両端に丸みを持たせ、小さな節を残している。
+- **Description (EN)**: Turned from a single piece of maple, with a smooth barrel and a rounded bead at the end of each grip.
+- **Geometry**: LOD0 `1,984 tris` | LOD1 `1,536 tris` | Collider `1,124 tris`
+- **Dimensions (W × D × H)**: `0.368 × 0.056 × 0.056 m` (36.8×5.6×5.6 cm)
+- **PBR Textures**: `1024px` (albedo, ao, metallic, metallic_smoothness, normal, roughness)
+- **Tags**: めん棒, 麺棒, パン作り, 生地, 菓子作り, 木製, 調理器具, カエデ, rolling, pin, dough, kitchen, baker, maple, pastry
+- **Preview Image**: https://cc0-assets.nayuengin.dev/props/rolling-pin/457efa99/previews/hero.webp
+- **Download Complete ZIP (9.4 MB)**: https://cc0-assets.nayuengin.dev/props/rolling-pin/457efa99/rolling-pin.zip
+- **Download UnityPackage (3.0 MB)**: https://cc0-assets.nayuengin.dev/props/rolling-pin/457efa99/rolling-pin.unitypackage
+- **Download GLB (3.0 MB)**: https://cc0-assets.nayuengin.dev/props/rolling-pin/457efa99/rolling-pin.glb
+- **Download FBX (144 KB)**: https://cc0-assets.nayuengin.dev/props/rolling-pin/457efa99/rolling-pin.fbx
+
 ### 一本脚の丸テーブル / Walnut Pedestal Table (`round-pedestal-table`)
 - **Canonical Page**: https://nayuengin.github.io/cc0-props/props/round-pedestal-table/
 - **Category**: 家具 / Furniture (`furniture`)
@@ -2130,6 +2290,22 @@
 - **Download UnityPackage (11.4 MB)**: https://cc0-assets.nayuengin.dev/props/round-pedestal-table/d3c4852a/round-pedestal-table.unitypackage
 - **Download GLB (11.8 MB)**: https://cc0-assets.nayuengin.dev/props/round-pedestal-table/d3c4852a/round-pedestal-table.glb
 - **Download FBX (496 KB)**: https://cc0-assets.nayuengin.dev/props/round-pedestal-table/d3c4852a/round-pedestal-table.fbx
+
+### ツートンの砂消しゴム / Two-tone Ink and Pencil Eraser (`rubber-eraser`)
+- **Canonical Page**: https://nayuengin.github.io/cc0-props/props/rubber-eraser/
+- **Category**: 本・文具 / Books & Stationery (`books-stationery`)
+- **License**: CC0 1.0 Public Domain (Commercial OK, No Attribution Required)
+- **Description (JA)**: 片側に研磨材を混ぜた青とピンクの消しゴム。細かい部分を消しやすいよう、両端を斜めに切ってある。
+- **Description (EN)**: A pink pencil eraser with a blue abrasive end for ink. Both ends are cut on a slant to reach small marks.
+- **Geometry**: LOD0 `1,452 tris` | LOD1 `588 tris` | Collider `44 tris`
+- **Dimensions (W × D × H)**: `0.053 × 0.009 × 0.021 m` (5.3×0.9×2.1 cm)
+- **PBR Textures**: `1024px` (albedo, ao, metallic, metallic_smoothness, normal, roughness)
+- **Tags**: 消しゴム, 砂消し, 文具, 製図, 鉛筆, 学校, インク, stationery, pencil, ink, abrasive, rubber, eraser
+- **Preview Image**: https://cc0-assets.nayuengin.dev/props/rubber-eraser/ddfd7a1c/previews/hero.webp
+- **Download Complete ZIP (11.1 MB)**: https://cc0-assets.nayuengin.dev/props/rubber-eraser/ddfd7a1c/rubber-eraser.zip
+- **Download UnityPackage (3.5 MB)**: https://cc0-assets.nayuengin.dev/props/rubber-eraser/ddfd7a1c/rubber-eraser.unitypackage
+- **Download GLB (3.6 MB)**: https://cc0-assets.nayuengin.dev/props/rubber-eraser/ddfd7a1c/rubber-eraser.glb
+- **Download FBX (137 KB)**: https://cc0-assets.nayuengin.dev/props/rubber-eraser/ddfd7a1c/rubber-eraser.fbx
 
 ### 鰯の塩焼きと長皿 / Grilled Sardines on a Stoneware Platter (`sardine-platter`)
 - **Canonical Page**: https://nayuengin.github.io/cc0-props/props/sardine-platter/
@@ -2419,6 +2595,22 @@
 - **Download GLB (6.2 MB)**: https://cc0-assets.nayuengin.dev/props/succulent-trio-tray/31f4e509/succulent-trio-tray.glb
 - **Download FBX (630 KB)**: https://cc0-assets.nayuengin.dev/props/succulent-trio-tray/31f4e509/succulent-trio-tray.fbx
 
+### 太陽の紋章の石碑 / Sun Rune Monolith (`sun-rune-monolith`)
+- **Canonical Page**: https://nayuengin.github.io/cc0-props/props/sun-rune-monolith/
+- **Category**: ファンタジー / Fantasy & RPG (`fantasy`)
+- **License**: CC0 1.0 Public Domain (Commercial OK, No Attribution Required)
+- **Description (JA)**: 黒っぽい玄武岩の石碑。台座から先端まで一つの石から彫り出してあり、正面には金色の太陽とひし形の紋章が入っている。
+- **Description (EN)**: A carved basalt marker with a stepped plinth, a low pyramidal crown and a gilded sun over a diamond motif.
+- **Geometry**: LOD0 `6,144 tris` | LOD1 `3,072 tris` | Collider `656 tris`
+- **Dimensions (W × D × H)**: `0.720 × 0.720 × 1.120 m` (0.72×0.72×1.12 m)
+- **PBR Textures**: `2048px` (albedo, ao, metallic, metallic_smoothness, normal, roughness)
+- **Tags**: 石碑, 太陽, 紋章, ルーン, 玄武岩, 遺跡, ファンタジー, sun, rune, fantasy, ruins, monolith, stone, gold
+- **Preview Image**: https://cc0-assets.nayuengin.dev/props/sun-rune-monolith/efd31a0e/previews/hero.webp
+- **Download Complete ZIP (47.6 MB)**: https://cc0-assets.nayuengin.dev/props/sun-rune-monolith/efd31a0e/sun-rune-monolith.zip
+- **Download UnityPackage (15.0 MB)**: https://cc0-assets.nayuengin.dev/props/sun-rune-monolith/efd31a0e/sun-rune-monolith.unitypackage
+- **Download GLB (15.5 MB)**: https://cc0-assets.nayuengin.dev/props/sun-rune-monolith/efd31a0e/sun-rune-monolith.glb
+- **Download FBX (315 KB)**: https://cc0-assets.nayuengin.dev/props/sun-rune-monolith/efd31a0e/sun-rune-monolith.fbx
+
 ### 肘掛け付き回転椅子 / Swivel Task Chair (`swivel-task-chair`)
 - **Canonical Page**: https://nayuengin.github.io/cc0-props/props/swivel-task-chair/
 - **Category**: オフィス / Office (`office`)
@@ -2482,6 +2674,22 @@
 - **Download UnityPackage (6.8 MB)**: https://cc0-assets.nayuengin.dev/props/tatami-zaisu-chair/6c525ae5/tatami-zaisu-chair.unitypackage
 - **Download GLB (6.9 MB)**: https://cc0-assets.nayuengin.dev/props/tatami-zaisu-chair/6c525ae5/tatami-zaisu-chair.glb
 - **Download FBX (466 KB)**: https://cc0-assets.nayuengin.dev/props/tatami-zaisu-chair/6c525ae5/tatami-zaisu-chair.fbx
+
+### ゴム製のペグハンマー / Rubber Tent Mallet (`tent-mallet`)
+- **Canonical Page**: https://nayuengin.github.io/cc0-props/props/tent-mallet/
+- **Category**: アウトドア / Outdoors (`outdoors`)
+- **License**: CC0 1.0 Public Domain (Commercial OK, No Attribution Required)
+- **Description (JA)**: テントのペグを打つハンマー。くびれのある赤いゴムの頭にタモ材の柄を取り付け、端にひもを通す穴を開けてある。
+- **Description (EN)**: A red octagonal mallet for driving tent pegs, with a waisted ash handle and an open lanyard eye.
+- **Geometry**: LOD0 `1,930 tris` | LOD1 `1,154 tris` | Collider `980 tris`
+- **Dimensions (W × D × H)**: `0.102 × 0.054 × 0.215 m` (10.2×5.4×21.5 cm)
+- **PBR Textures**: `1024px` (albedo, ao, metallic, metallic_smoothness, normal, roughness)
+- **Tags**: ハンマー, ペグ, テント, 金槌, キャンプ, ゴムハンマー, タモ, camping, mallet, stake, tent, hammer, rubber, ash
+- **Preview Image**: https://cc0-assets.nayuengin.dev/props/tent-mallet/0bb219c6/previews/hero.webp
+- **Download Complete ZIP (7.9 MB)**: https://cc0-assets.nayuengin.dev/props/tent-mallet/0bb219c6/tent-mallet.zip
+- **Download UnityPackage (2.5 MB)**: https://cc0-assets.nayuengin.dev/props/tent-mallet/0bb219c6/tent-mallet.unitypackage
+- **Download GLB (2.6 MB)**: https://cc0-assets.nayuengin.dev/props/tent-mallet/0bb219c6/tent-mallet.glb
+- **Download FBX (158 KB)**: https://cc0-assets.nayuengin.dev/props/tent-mallet/0bb219c6/tent-mallet.fbx
 
 ### 節分の虎柄巾着 / Tiger-Stripe Drawstring Pouch (`tiger-stripe-pouch`)
 - **Canonical Page**: https://nayuengin.github.io/cc0-props/props/tiger-stripe-pouch/
@@ -2787,6 +2995,22 @@
 - **Download GLB (2.3 MB)**: https://cc0-assets.nayuengin.dev/props/wax-seal-stamp/92b4f9fa/wax-seal-stamp.glb
 - **Download FBX (153 KB)**: https://cc0-assets.nayuengin.dev/props/wax-seal-stamp/92b4f9fa/wax-seal-stamp.fbx
 
+### 反射板付きの輪止め / Reflective Wheel Chock (`wheel-chock`)
+- **Canonical Page**: https://nayuengin.github.io/cc0-props/props/wheel-chock/
+- **Category**: 乗り物小物 / Vehicle & Street Props (`vehicle-props`)
+- **License**: CC0 1.0 Public Domain (Commercial OK, No Attribution Required)
+- **Description (JA)**: 斜面に滑り止めの突起が六つ並ぶゴム製の輪止め。左右の側面に黄色い反射板が付いている。
+- **Description (EN)**: A rubber wheel chock with a curved face, six integral grip bars and a yellow honeycomb reflector on each side.
+- **Geometry**: LOD0 `1,852 tris` | LOD1 `764 tris` | Collider `68 tris`
+- **Dimensions (W × D × H)**: `0.195 × 0.100 × 0.112 m` (19.5×10×11.2 cm)
+- **PBR Textures**: `1024px` (albedo, ao, metallic, metallic_smoothness, normal, roughness)
+- **Tags**: 輪止め, タイヤ, 車止め, 駐車場, 整備, 傾斜, ゴム, 反射板, wheel, chock, parking, garage, rubber, tyre, reflector
+- **Preview Image**: https://cc0-assets.nayuengin.dev/props/wheel-chock/d778d960/previews/hero.webp
+- **Download Complete ZIP (11.3 MB)**: https://cc0-assets.nayuengin.dev/props/wheel-chock/d778d960/wheel-chock.zip
+- **Download UnityPackage (3.6 MB)**: https://cc0-assets.nayuengin.dev/props/wheel-chock/d778d960/wheel-chock.unitypackage
+- **Download GLB (3.7 MB)**: https://cc0-assets.nayuengin.dev/props/wheel-chock/d778d960/wheel-chock.glb
+- **Download FBX (154 KB)**: https://cc0-assets.nayuengin.dev/props/wheel-chock/d778d960/wheel-chock.fbx
+
 ### 真鍮フットリング木製バースツール / Wooden Bar Stool with Brass Ring (`wooden-bar-stool`)
 - **Canonical Page**: https://nayuengin.github.io/cc0-props/props/wooden-bar-stool/
 - **Category**: 家具 / Furniture (`furniture`)
@@ -2851,6 +3075,22 @@
 - **Download GLB (2.2 MB)**: https://cc0-assets.nayuengin.dev/props/wooden-ema-board/2912f097/wooden-ema-board.glb
 - **Download FBX (134 KB)**: https://cc0-assets.nayuengin.dev/props/wooden-ema-board/2912f097/wooden-ema-board.fbx
 
+### クルミ材の柄の目打ち / Walnut Handled Awl (`wooden-handle-awl`)
+- **Canonical Page**: https://nayuengin.github.io/cc0-props/props/wooden-handle-awl/
+- **Category**: 工具 / Tools & Workshop (`tools`)
+- **License**: CC0 1.0 Public Domain (Commercial OK, No Attribution Required)
+- **Description (JA)**: 革に穴を開ける目打ち。手のひらに収まる洋梨形の木の柄に、真鍮の口金と、先の細い鋼の針を合わせた。
+- **Description (EN)**: A leatherworking awl with a pear-shaped walnut handle, a brass ferrule and a finely tapered steel point.
+- **Geometry**: LOD0 `1,988 tris` | LOD1 `1,652 tris` | Collider `1,012 tris`
+- **Dimensions (W × D × H)**: `0.037 × 0.037 × 0.137 m` (3.7×3.7×13.7 cm)
+- **PBR Textures**: `1024px` (albedo, ao, metallic, metallic_smoothness, normal, roughness)
+- **Tags**: 目打ち, 千枚通し, 革細工, レザークラフト, 裁縫, 工具, 木製, 真鍮, awl, leather, punch, sewing, walnut, steel
+- **Preview Image**: https://cc0-assets.nayuengin.dev/props/wooden-handle-awl/b8d4f497/previews/hero.webp
+- **Download Complete ZIP (9.7 MB)**: https://cc0-assets.nayuengin.dev/props/wooden-handle-awl/b8d4f497/wooden-handle-awl.zip
+- **Download UnityPackage (3.1 MB)**: https://cc0-assets.nayuengin.dev/props/wooden-handle-awl/b8d4f497/wooden-handle-awl.unitypackage
+- **Download GLB (3.1 MB)**: https://cc0-assets.nayuengin.dev/props/wooden-handle-awl/b8d4f497/wooden-handle-awl.glb
+- **Download FBX (144 KB)**: https://cc0-assets.nayuengin.dev/props/wooden-handle-awl/b8d4f497/wooden-handle-awl.fbx
+
 ### 木工用木槌と鑿（ノミ）セット / Joiner Mallet & Bevel Chisel Set (`wooden-mallet-chisel`)
 - **Canonical Page**: https://nayuengin.github.io/cc0-props/props/wooden-mallet-chisel/
 - **Category**: 工具 / Tools & Workshop (`tools`)
@@ -2898,6 +3138,22 @@
 - **Download UnityPackage (6.9 MB)**: https://cc0-assets.nayuengin.dev/props/woven-basket-pothos/68c12bb8/woven-basket-pothos.unitypackage
 - **Download GLB (7.1 MB)**: https://cc0-assets.nayuengin.dev/props/woven-basket-pothos/68c12bb8/woven-basket-pothos.glb
 - **Download FBX (574 KB)**: https://cc0-assets.nayuengin.dev/props/woven-basket-pothos/68c12bb8/woven-basket-pothos.fbx
+
+### コルクのヨガブロック / Cork Yoga Block (`yoga-block`)
+- **Canonical Page**: https://nayuengin.github.io/cc0-props/props/yoga-block/
+- **Category**: 浴室・洗面 / Bath & Vanity (`wellness`)
+- **License**: CC0 1.0 Public Domain (Commercial OK, No Attribution Required)
+- **Description (JA)**: コルクの間に青緑のゴムを挟んだヨガブロック。手のひらに当たる角を大きく丸めてある。
+- **Description (EN)**: A firm cork yoga block with a teal rubber layer through the middle and softly rounded edges for the palms.
+- **Geometry**: LOD0 `1,452 tris` | LOD1 `588 tris` | Collider `44 tris`
+- **Dimensions (W × D × H)**: `0.230 × 0.090 × 0.150 m` (23×9×15 cm)
+- **PBR Textures**: `1024px` (albedo, ao, metallic, metallic_smoothness, normal, roughness)
+- **Tags**: ヨガ, 補助具, ストレッチ, 運動, コルク, 瞑想, 体操, トレーニング, yoga, fitness, cork, stretching, block
+- **Preview Image**: https://cc0-assets.nayuengin.dev/props/yoga-block/268f75b3/previews/hero.webp
+- **Download Complete ZIP (12.6 MB)**: https://cc0-assets.nayuengin.dev/props/yoga-block/268f75b3/yoga-block.zip
+- **Download UnityPackage (4.0 MB)**: https://cc0-assets.nayuengin.dev/props/yoga-block/268f75b3/yoga-block.unitypackage
+- **Download GLB (4.1 MB)**: https://cc0-assets.nayuengin.dev/props/yoga-block/268f75b3/yoga-block.glb
+- **Download FBX (128 KB)**: https://cc0-assets.nayuengin.dev/props/yoga-block/268f75b3/yoga-block.fbx
 
 ### 青釉の湯のみ / Blue-Glazed Yunomi (`yunomi-teacup`)
 - **Canonical Page**: https://nayuengin.github.io/cc0-props/props/yunomi-teacup/

@@ -1,0 +1,235 @@
+{
+  "prop_id": "bath-salts-jar",
+  "budget_tier": "small",
+  "budget_range_tris": [
+    150,
+    2000
+  ],
+  "triangles": 2000,
+  "polygons": 1140,
+  "vertices": 1004,
+  "invalid_vertices": 0,
+  "degenerate_faces": 0,
+  "zero_length_edges": 0,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "loose_vertices": 0,
+  "missing_material_faces": 0,
+  "uv_layers_min": 2,
+  "bbox_min_m": [
+    -0.045,
+    -0.045,
+    0.0
+  ],
+  "bbox_max_m": [
+    0.045,
+    0.045,
+    0.106
+  ],
+  "dimensions_m": [
+    0.09,
+    0.09,
+    0.106
+  ],
+  "center_of_mass_m": [
+    -0.0,
+    -0.0,
+    0.05121
+  ],
+  "stability_margin_m": 0.03738,
+  "wall_mounted": false,
+  "grounded_ok": true,
+  "centered_ok": true,
+  "stable_ok": true,
+  "within_budget": true,
+  "hard_gate_pass": true,
+  "hard_gate_errors": [],
+  "parts": [
+    {
+      "name": "Stoneware",
+      "triangles": 1480,
+      "vertices": 742,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_bath-salts-jar"
+      ],
+      "bbox_min_m": [
+        -0.045,
+        -0.045,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.045,
+        0.045,
+        0.0851
+      ]
+    },
+    {
+      "name": "Bamboo",
+      "triangles": 520,
+      "vertices": 262,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_bath-salts-jar"
+      ],
+      "bbox_min_m": [
+        -0.0405,
+        -0.0405,
+        0.0768
+      ],
+      "bbox_max_m": [
+        0.0405,
+        0.0405,
+        0.106
+      ]
+    }
+  ],
+  "built_at_utc": "2026-12-27T14:45:37.391296+00:00",
+  "blender_version": "4.5.13 LTS",
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "lod1_triangles": 1400,
+  "collider_triangles": 200,
+  "collider_mode": "grounded_convex",
+  "has_glass": false,
+  "has_emission": false,
+  "files": {
+    "fbx": {
+      "name": "bath-salts-jar.fbx",
+      "bytes": 146748,
+      "sha256": "3c5e9ef7eac17f97eecbca46da763ec16e38d5c2d98c654dc576101e319b6018"
+    },
+    "glb": {
+      "name": "bath-salts-jar.glb",
+      "bytes": 2000256,
+      "sha256": "32bf016640a476ff89127b6095cb86b60181bb9c05aabd008eb5c140e5294722"
+    },
+    "collider": {
+      "name": "bath-salts-jar_collider.fbx",
+      "bytes": 14220,
+      "sha256": "08940e988fc1b4318fe52e020a69265118daca84a2b17e7cc02c090016a1b424"
+    },
+    "lod1": {
+      "name": "bath-salts-jar_lod1.fbx",
+      "bytes": 110652,
+      "sha256": "57606bbed5001de222ce7f4b0f48f80ac08d22fd346ee58b5724a2095f837ded"
+    }
+  },
+  "textures": {
+    "albedo": {
+      "name": "albedo.png",
+      "bytes": 723992
+    },
+    "roughness": {
+      "name": "roughness.png",
+      "bytes": 300501
+    },
+    "metallic": {
+      "name": "metallic.png",
+      "bytes": 1097
+    },
+    "normal": {
+      "name": "normal.png",
+      "bytes": 486540
+    },
+    "ao": {
+      "name": "ao.png",
+      "bytes": 91661
+    },
+    "metallic_smoothness": {
+      "name": "metallic_smoothness.png",
+      "bytes": 392752
+    }
+  },
+  "reimport": {
+    "fbx": {
+      "ok": true,
+      "file": "bath-salts-jar.fbx",
+      "file_bytes": 146748,
+      "mesh_objects": 1,
+      "vertices": 1004,
+      "triangles": 2000,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_bath-salts-jar"
+      ],
+      "bbox_min_m": [
+        -0.045,
+        -0.045,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.045,
+        0.045,
+        0.106
+      ],
+      "dimensions_m": [
+        0.09,
+        0.09,
+        0.106
+      ]
+    },
+    "lod1": {
+      "ok": true,
+      "file": "bath-salts-jar_lod1.fbx",
+      "file_bytes": 110652,
+      "mesh_objects": 1,
+      "vertices": 704,
+      "triangles": 1400,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_bath-salts-jar"
+      ],
+      "bbox_min_m": [
+        -0.045,
+        -0.045,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.045,
+        0.045,
+        0.106
+      ],
+      "dimensions_m": [
+        0.09,
+        0.09,
+        0.106
+      ]
+    },
+    "glb": {
+      "ok": true,
+      "file": "bath-salts-jar.glb",
+      "file_bytes": 2000256,
+      "mesh_objects": 1,
+      "vertices": 1444,
+      "triangles": 2000,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_bath-salts-jar"
+      ],
+      "bbox_min_m": [
+        -0.045,
+        -0.045,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.045,
+        0.045,
+        0.106
+      ],
+      "dimensions_m": [
+        0.09,
+        0.09,
+        0.106
+      ]
+    }
+  }
+}

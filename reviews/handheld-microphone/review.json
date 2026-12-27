@@ -1,0 +1,207 @@
+{
+  "prop_id": "handheld-microphone",
+  "round": 3,
+  "reviewed_at": "2026-12-27T16:05:23Z",
+  "verdict": "PASS",
+  "blind_identification": "e19cc46447.png　手で柄を握り、丸い頭を口に向けて声や歌を拾うハンドマイクに見える。頭は銀色の細かい金網で、中央を金属の帯が一周する。黒い艶消しの柄は下へ細くなり、首元に金色の輪、底に濃い灰色のゴムのようなキャップがある。全景では部品の浮きや大きな欠けは見えない。網目が頭の上寄りで斜めに流れて見え、頂部でのつながりと底の接地はこの角度では判別できない。",
+  "independent_review": {
+    "skill": "3d-adversarial-review",
+    "anonymous_image": "e19cc46447.png",
+    "first_impression": "e19cc46447.png　手で柄を握り、丸い頭を口に向けて声や歌を拾うハンドマイクに見える。頭は銀色の細かい金網で、中央を金属の帯が一周する。黒い艶消しの柄は下へ細くなり、首元に金色の輪、底に濃い灰色のゴムのようなキャップがある。全景では部品の浮きや大きな欠けは見えない。網目が頭の上寄りで斜めに流れて見え、頂部でのつながりと底の接地はこの角度では判別できない。",
+    "blind_first": true,
+    "scope": "r3の静止小物と配布メッシュの実物審査1回。座標は書き出し座標 (X,Y,Z) を (X,−Z,Y) に変換したZ上、長さは特記以外mm、rは軸からの半径。画像座標は左上原点。各部は一体形状の検査区分。主形状、同形のGLB、LOD1、別ファイルのコライダーを区別した。",
+    "sha256": {
+      "01_hero_blind.png": "c65d3fc709c351befe0dbef28ce476a85714cdd1d3c63d1ee1c12f5a39fa809c",
+      "02_multiview_sheet.png": "d968e6b8c89d8162d92d762080d43180df1badc1e65e4100f31e92a7cc7f5d5c",
+      "03_clay_wire_sheet.png": "3d214922096b0099b12ab2387f459111a448a2fb4f759d169c9b85b31f1cdbb0",
+      "04_closeup_joints.png": "c32a9d33a83675c000ef6fcdf2682e0d96496c932cf7dd871f3cb91c188b965d",
+      "05_cross_section.png": "e1f9b363355761a28c7f7af8d866fb1f85ca9935d0d6a92c4cce15b95b6979c8",
+      "06_export_reimport_compare.png": "93b24c2f0f074219ffc3b3221d2c7ffa33bd4654e685e944a2127fa228a536a7",
+      "cu_00.png": "1abb02bf92e0582eaf2dde35a8c81e01860c02f15ca17bec5b2bc7b2a989354d",
+      "cu_01.png": "dd49938f3b299632a11f2f3ef6f4bd40124317ee6ef172311f0ea076ac6003c4",
+      "cu_02.png": "76a48bad77921a98dff1282cd61c08e5d3cb91904a9300b248ba304ad2abffb3",
+      "cu_03.png": "8c37dd4a6b537b0faf2d2a2f804c7532fa99137e6f5f0a708813ef71da952292",
+      "reimport_metrics.json": "263a812f7dc7f6ef97684c5c775ec076f9c195fe56cdd60f0672497a68ae3e2f",
+      "metrics.json": "76c2d182a0a322bce47c2ccd25e5a73d229ccd23842b5c7f5b687e3e9e9a5baa",
+      "handheld-microphone.fbx": "7fcac080e2e1820341dc1750c41c22231ad4baef38a0bfc2f4c20c4a5534fa2a",
+      "handheld-microphone.glb": "157aa3c16a8903930232ccb05e543379fcc71640285e444aabd8b3c5736a74a9",
+      "handheld-microphone_lod1.fbx": "853d195e28fb3c78e92a527f3e28a92b0a0dc23b34b5109428176f626059b1a2",
+      "handheld-microphone_collider.fbx": "988335182e622ba09526027452d22c988b359e7df9c9788346e8429573551303",
+      "albedo.png": "9fd81df37b8f65ad590bc7635632393b250e585732f7fd9cad75e63c33260128",
+      "normal.png": "75c922a431cb504e4fd3ca18e4ce3685fa2923f2fa3246e13ad07784ca843b4f",
+      "roughness.png": "5a430faed6c5685366f2f4d98a5c404a4dbcac519f12c15c841ee36369c66791",
+      "metallic.png": "e27cb981637eb039d35309c70003266060cb6b893f4ea7a86fdbe62054d16068",
+      "ao.png": "e7f408fd68c819ba85d411d2eacbde06bd8d926bc0062e9ecf4276c22db87546",
+      "metallic_smoothness.png": "5be57bd919ce155810d367905dff1f678e11ab78d24335d55bca7a3a922cc52a"
+    },
+    "geometry": "FBXはUnitScaleFactor=100、+Y上、軸変換以外の個別変形なし。GLBも+Y上、ノード変形なし。全描画版の寸法0.050×0.050×0.222 m、底中心(0,0,0)、長軸鉛直。02の正面−Yは変換前の+Z。小物上限2000に対しFBX/GLBは1980、LOD1は1320 tris。FBX・LOD1・凸体の頂点リンクは閉じ、境界・非多様体・重複・縮退・共有辺と共有点以外の自己交差は0。配布4ファイルのサイズとSHA-256、再読込値とmetrics内のreimportは一致。",
+    "normals_exports": "GLBは1158頂点。FBXの1980面と循環順を含む全位置一致、法線成分の最大差0.00005925、UV各層の最大差2.99e-8以下。面法線と各隅の法線の最小内積はFBX 0.90439、GLB 0.90438、LOD1 0.76435。GLBの接線と法線の内積絶対値は最大0.000100802。1e-4超は5940隅中24隅でz=204.268に局在し、03の外面で赤い反転や近接で筋を認めず。06の各440×380画像内[x185,255)×[y50,320)のRGB平均絶対差はFBX対GLB 0.0034、対LOD1 1.187/255。",
+    "uv": "全描画版のUV0・UV1を三角形同士の正面積交差で全数照合。各層で重複0、反転0、縮退0、4島。1024換算で島間最短約30.72 px。主形状2970辺、LOD1の1980辺の両面を照合し、UV分割127辺と91辺は両端を含め間隔0.05 mm以下で追跡。最大異方性は押さえ帯上縁の斜面で1.9003、LOD1で1.9058。網中央が放射状に潰れる現象はない。",
+    "pole": "極点 (0,0,222) で主形状18面、LOD1の12面が単一UV (0.75,0.75) を共有。頂部の半径2.134の環はUV半径13.893 px。極点を含む扇の密度は6.5102～6.5103 px/mmで伸縮比約1。z=199.30の外周から上に内部UV分割0。方位+Y、仰角90度と42度で実三角形に正投影し、法線による斜光も確認。中心を通るX・Y測線を画面に投影して各1441点を面上に戻した。GLBとLOD1の両視点で極点の両隣の暗部は表面距離X −1.37/+1.30、Y −1.37/+1.33 mm。間隔は2.67/2.70 mm。1ステップのUV移動は最大0.1119 texel。網線に沿った測線は線間隔の測定から分けた。中央にピンチ、欠け、折り返しなし。",
+    "closeups": "cu_00～03は各640×480を等倍で開き04との画素差0。OpenCVのCanny(14,42)のエッジ画素は1186、46333、6281、1356。輝度範囲は27～154、36～217、14～150、37～173。各RGBチャンネルの0/255張り付きなし。cu_01のx210～509、y20～259の輝度p5/50/95は55/137/183。cu_02のx185～264、y142・324・434付近のRGB中央値は首43/49/53、溝18/20/21、金帯147/122/60。",
+    "materials": "GLBの色、接空間法線、AO、粗さ、金属度は外部画像と各チャンネル最大差0。FBXとLOD1の参照ファイル4点と接続を確認。ゴム状の裾、柄、銀帯で粗さ中央値156.5/118/72、金属度0/0/232。金色部中央の金属度232。上下の網は暗い裏打ち上の細かな織りとして色・法線・粗さで表現し、外形と押さえ帯は実形状。独立した針金や貫通孔はない。無彩色斜光と光源方向を変えた10体の診断で同一箇所に残る強い照りや不自然な傷の反復は見られない。",
+    "limits": "静止した形状と材質の範囲で判定。内部の機器・実製品の殻厚や強度・集音性能は判定対象外。エンジン実行、実機上の反射や動的接触、ライトマップ焼成、別ラウンドや他作品との比較は未検証。",
+    "session_sha256": "251bd40000b4674f91a835569a055f61df128e1f4d5ea2a7f013aeabe17ccc0c"
+  },
+  "evidence_inspected": [
+    "01_hero_blind.png",
+    "02_multiview_sheet.png",
+    "03_clay_wire_sheet.png",
+    "04_closeup_joints.png",
+    "05_cross_section.png",
+    "06_export_reimport_compare.png",
+    "metrics.json",
+    "reimport_metrics.json",
+    "_tiles/cu_00.png",
+    "_tiles/cu_01.png",
+    "_tiles/cu_02.png",
+    "_tiles/cu_03.png",
+    "handheld-microphone.fbx",
+    "handheld-microphone.glb",
+    "handheld-microphone_lod1.fbx",
+    "handheld-microphone_collider.fbx",
+    "textures/albedo.png",
+    "textures/normal.png",
+    "textures/roughness.png",
+    "textures/metallic.png",
+    "textures/ao.png",
+    "textures/metallic_smoothness.png",
+    ".tmp/cat100/mic03-eyes.png",
+    ".tmp/cat100/mic03-poles.png",
+    ".tmp/cat100/mic03-lighting.png",
+    ".tmp/cat100/mic03-rim.png"
+  ],
+  "parts_checked": [
+    {
+      "id": "P01",
+      "name": "底面の接地環と中央のくぼみ",
+      "status": "PASS"
+    },
+    {
+      "id": "P02",
+      "name": "下端のゴム状カバー",
+      "status": "PASS"
+    },
+    {
+      "id": "P03",
+      "name": "テーパー付きグリップ",
+      "status": "PASS"
+    },
+    {
+      "id": "P04",
+      "name": "金色の帯を含むカラー",
+      "status": "PASS"
+    },
+    {
+      "id": "P05",
+      "name": "首筒と環状の溝",
+      "status": "PASS"
+    },
+    {
+      "id": "P06",
+      "name": "下側グリル",
+      "status": "PASS"
+    },
+    {
+      "id": "P07",
+      "name": "銀色の押さえ帯",
+      "status": "PASS"
+    },
+    {
+      "id": "P08",
+      "name": "上側グリルと極点",
+      "status": "PASS"
+    },
+    {
+      "id": "P09",
+      "name": "凸コライダー",
+      "status": "PASS"
+    }
+  ],
+  "joints_checked": [
+    {
+      "id": "J01",
+      "pair": "P01 ↔ 水平面",
+      "intent": "grounding",
+      "status": "PASS",
+      "note": "04左上・05右。z=0 の接地環は内半径13.02、外半径13.82、半径差0.80 mm。中央は半径11.90 mmまでz=0.88。接地全域を連続投影し、主形状72面で67.114 mm²、LOD1は48面で66.688 mm²。中央の逃げは床に触れない。"
+    },
+    {
+      "id": "J02",
+      "pair": "P01 ↔ P02",
+      "intent": "continuous bevel",
+      "status": "PASS",
+      "note": "外縁 (r,z)=(13.82,0) から (14.50,0.76) まで実形状の面取り。全周で頂点を共有し、下面と外周の間に開放端なし。"
+    },
+    {
+      "id": "J03",
+      "pair": "P02 ↔ P03",
+      "intent": "continuous shoulder",
+      "status": "PASS",
+      "note": "cu_00、cu_03。半径14.50の円筒から (14.50,14.77) → (14.00,15.44) → (13.95,15.93) と絞る。段差は周方向に閉じ、カバーが別体で浮く箇所なし。"
+    },
+    {
+      "id": "J04",
+      "pair": "P03 ↔ 手の把持域",
+      "intent": "grip clearance",
+      "status": "PASS",
+      "note": "z=15.93～159.55、長さ143.62 mm、径27.90～33.30 mm。中間断面z=107.20で半径15.62。把持を遮る出っ張りや線材なし。形状による確認。"
+    },
+    {
+      "id": "J05",
+      "pair": "P03 ↔ P04",
+      "intent": "integral collar",
+      "status": "PASS",
+      "note": "(16.65,159.55) → (17.50,160.55)。半径方向に0.85 mm張り出す一体段。金色部はz約161.41～164.63の表面仕上げで別の浮いた板なし。"
+    },
+    {
+      "id": "J06",
+      "pair": "P04 ↔ P05",
+      "intent": "annular groove",
+      "status": "PASS",
+      "note": "cu_02の暗線は (17.50,167.20) → (16.83,167.92) → (17.78,168.88) の谷に対応。谷で法線が約87.64度切り替わる。主形状36辺、LOD1は24辺。共通の環状稜線で断面がつながる。"
+    },
+    {
+      "id": "J07",
+      "pair": "P05 ↔ P06",
+      "intent": "continuous flare",
+      "status": "PASS",
+      "note": "首上端 (17.95,180.81) から (20.295,183.831) へ全周で広がる。05左の軸断面と整合し、細い接点だけに荷重が集中する構造や別の閉面同士の密着なし。"
+    },
+    {
+      "id": "J08",
+      "pair": "P06 ↔ P07",
+      "intent": "integral lower rim",
+      "status": "PASS",
+      "note": "cu_01。下網は (24.355,195.046) から (25.00,195.73) へ広がり、押さえ帯の外周に連続。下網の背面側の縦UV境界4辺、各版324点で両側RGB・ORM差0。"
+    },
+    {
+      "id": "J09",
+      "pair": "P07 ↔ P08",
+      "intent": "integral upper rim",
+      "status": "PASS",
+      "note": "半径25.00の帯はz=195.73～199.30、高さ3.57 mm。上端で網に切り替わり (24.355,199.994) へ絞る。境界の両側でRGB最大差80、LOD1は95。周方向0.1度、z方向0.01 mmの走査でz=199.29ではRGB平均100未満が両版0/3600、199.31では489/3600と744/3600。素材境界に沿った差で、帯を横切る欠けや網の途中の切断なし。"
+    },
+    {
+      "id": "J10",
+      "pair": "P09 ↔ 水平面・外形",
+      "intent": "convex envelope",
+      "status": "PASS",
+      "note": "252面、128頂点。z=0の18面は半径14.85 mmの平坦な18角形、面積678.808 mm²。上端222.00 mm。視覚形状のくぼみを覆う凸近似。面の外側への最大超過は主形状992/992点とLOD1の662/662点でともに0 mm。コライダー自身の最大面外差は約0.00000157 mm。"
+    }
+  ],
+  "structural_review": {
+    "fastening": "PASS - 05の縦断面と実メッシュを照合。両LODとも軸断面の31位置を結ぶ30区間全てで隣接する環が面と辺を共有する単一の閉じた立体。カバー、首、帯に独立部品を表面だけで固定した箇所なし。",
+    "load_path": "PASS - P08から押さえ帯、下網、首、カラー、柄、裾、接地環まで連続。把持時はP03が支持部。接合部の軸断面は連続し、グリップの最小外径27.90 mm。反復する固定具、別体配線、可動部はない。9区分、10接合・接触条件を全件確認、保留0。",
+    "stability": "PASS - 水平静置の等密度体積重心はFBX/GLB (0,0,127.688)、LOD1 (0,0,127.683) mm。接地環の凸包内で縁まで13.767/13.702 mm。幾何上の静的な転倒限界は約6.15/6.13度。metrics.jsonの重心高119.13、余裕14.45 mmとは異なる。z=0.76の面取りまで含めた凸包なら14.445 mmになるが、採用したのはz=0だけ。静置の判定は変わらない。",
+    "material_grain_direction": "N/A - 木材なし。網目は真上・斜め・側面で頂部から銀帯の両縁、下網から首まで追跡。金色の仕上げは全周に沿う。"
+  },
+  "severity_counts": {
+    "S0": 0,
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+  },
+  "findings": [],
+  "summary": "匿名の全景で手持ちマイクと用途を識別でき、接地環から頭頂部まで一体の断面と網目の連続性を確認した。主形状とLOD1は小物の予算内で、保存された各形式に差し戻しを要する破綻は認めなかった。"
+}

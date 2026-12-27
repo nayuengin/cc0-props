@@ -1,8 +1,8 @@
 {
   "license": "CC0-1.0",
   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
-  "updated_at_utc": "2026-12-27T12:59:48.943355+00:00",
-  "total_verified_assets": 179,
+  "updated_at_utc": "2026-12-27T22:20:24.808051+00:00",
+  "total_verified_assets": 195,
   "policy": "All assets are 100% original procedural 3D geometry and procedural Cycles-baked PBR textures dedicated to CC0 1.0 Public Domain. No non-CC0 material, copyrighted designs, or trademarks are included.",
   "entries": [
     {
@@ -89,6 +89,23 @@
       "glb_sha256": "533670aeea25cd515da788793b37452a5889bbeee49e69f7a7291fd33e36916f",
       "adversarial_review_verdict": "PASS",
       "adversarial_review_rounds": 1
+    },
+    {
+      "id": "bath-salts-jar",
+      "name_en": "Seashell Bath Salt Jar",
+      "category": "wellness",
+      "license": "CC0-1.0",
+      "geometry_source": "Original procedural Blender Python script (zero third-party meshes)",
+      "texture_source": "Original procedural Blender shader nodes baked in Cycles (zero external images)",
+      "source_url": "https://github.com/nayuengin/cc0-props/blob/main/scripts/props/wellness/bath-salts-jar.py",
+      "license_verified_date": "2026-12-27",
+      "modifications": "Modeled from primitives, UV unwrapped, procedural shaders baked to PBR maps, exported as FBX and GLB. No third-party inputs.",
+      "trademark_ip_check": "PASS (generic real-world / original design, no third-party trademarks or IP)",
+      "script_path": "scripts/props/wellness/bath-salts-jar.py",
+      "fbx_sha256": "3c5e9ef7eac17f97eecbca46da763ec16e38d5c2d98c654dc576101e319b6018",
+      "glb_sha256": "32bf016640a476ff89127b6095cb86b60181bb9c05aabd008eb5c140e5294722",
+      "adversarial_review_verdict": "PASS",
+      "adversarial_review_rounds": 2
     },
     {
       "id": "bath-water-bucket",
@@ -240,6 +257,40 @@
       "script_path": "scripts/props/lighting/brass-bankers-lamp.py",
       "fbx_sha256": "e1ef0dc246ecc1be22d3fa890b664a11f0c2811b7243e012448f70a86b78dd4f",
       "glb_sha256": "7cc647afa01acd2ab56c7f7d74a9804f6988a27c95db2340fde54454d7b27ef5",
+      "adversarial_review_verdict": "PASS",
+      "adversarial_review_rounds": 2
+    },
+    {
+      "id": "brass-plumb-bob",
+      "name_en": "Brass Plumb Bob",
+      "category": "tools",
+      "license": "CC0-1.0",
+      "geometry_source": "Original procedural Blender Python script (zero third-party meshes)",
+      "texture_source": "Original procedural Blender shader nodes baked in Cycles (zero external images)",
+      "source_url": "https://github.com/nayuengin/cc0-props/blob/main/scripts/props/tools/brass-plumb-bob.py",
+      "license_verified_date": "2026-12-27",
+      "modifications": "Modeled from primitives, UV unwrapped, procedural shaders baked to PBR maps, exported as FBX and GLB. No third-party inputs.",
+      "trademark_ip_check": "PASS (generic real-world / original design, no third-party trademarks or IP)",
+      "script_path": "scripts/props/tools/brass-plumb-bob.py",
+      "fbx_sha256": "809765d752265c556cf4b2cd84ba02f95225b21debfca3ffd80c7f79a9d23f91",
+      "glb_sha256": "e097d1f6ff1a34cb0e86c3ac50d445e3ec27490b3185e05669f1c673511d9bca",
+      "adversarial_review_verdict": "PASS",
+      "adversarial_review_rounds": 2
+    },
+    {
+      "id": "business-card-holder",
+      "name_en": "Aluminium Business Card Holder",
+      "category": "office",
+      "license": "CC0-1.0",
+      "geometry_source": "Original procedural Blender Python script (zero third-party meshes)",
+      "texture_source": "Original procedural Blender shader nodes baked in Cycles (zero external images)",
+      "source_url": "https://github.com/nayuengin/cc0-props/blob/main/scripts/props/office/business-card-holder.py",
+      "license_verified_date": "2026-12-27",
+      "modifications": "Modeled from primitives, UV unwrapped, procedural shaders baked to PBR maps, exported as FBX and GLB. No third-party inputs.",
+      "trademark_ip_check": "PASS (generic real-world / original design, no third-party trademarks or IP)",
+      "script_path": "scripts/props/office/business-card-holder.py",
+      "fbx_sha256": "157b68ca36b38cd3c099efa23315eabe387348a90534e58e1f5269cd98a25fbf",
+      "glb_sha256": "e954e4493f64fd8c5f30d703e739d8659887e79300ff39ccd40c14e3b270003a",
       "adversarial_review_verdict": "PASS",
       "adversarial_review_rounds": 2
     },
@@ -805,6 +856,23 @@
       "adversarial_review_rounds": 2
     },
     {
+      "id": "flathead-screwdriver",
+      "name_en": "Flathead Screwdriver",
+      "category": "tools",
+      "license": "CC0-1.0",
+      "geometry_source": "Original procedural Blender Python script (zero third-party meshes)",
+      "texture_source": "Original procedural Blender shader nodes baked in Cycles (zero external images)",
+      "source_url": "https://github.com/nayuengin/cc0-props/blob/main/scripts/props/tools/flathead-screwdriver.py",
+      "license_verified_date": "2026-12-27",
+      "modifications": "Modeled from primitives, UV unwrapped, procedural shaders baked to PBR maps, exported as FBX and GLB. No third-party inputs.",
+      "trademark_ip_check": "PASS (generic real-world / original design, no third-party trademarks or IP)",
+      "script_path": "scripts/props/tools/flathead-screwdriver.py",
+      "fbx_sha256": "e5643d9e55c91fffeb6492cf5fcae2050b90b4e2ccd45a89b7e92d7ffe5cbe8f",
+      "glb_sha256": "dab57a9d5063891f815eca0628e6cd9df308c37e08349d53dc3a001470e43520",
+      "adversarial_review_verdict": "PASS",
+      "adversarial_review_rounds": 3
+    },
+    {
       "id": "floor-coat-rack",
       "name_en": "Walnut Coat Stand",
       "category": "office",
@@ -869,6 +937,23 @@
       "script_path": "scripts/props/new-year/fukubukuro-lucky-bag.py",
       "fbx_sha256": "9926926995fd395a8ba435e0e36065a50e620ed296c3891b56493c5afbdd5cb7",
       "glb_sha256": "31d397c02a5ccbb6e4d7b7b5121ff55f13c6ef8273d2f8f7d599876b2a45127f",
+      "adversarial_review_verdict": "PASS",
+      "adversarial_review_rounds": 2
+    },
+    {
+      "id": "glue-stick",
+      "name_en": "Capped Glue Stick",
+      "category": "books-stationery",
+      "license": "CC0-1.0",
+      "geometry_source": "Original procedural Blender Python script (zero third-party meshes)",
+      "texture_source": "Original procedural Blender shader nodes baked in Cycles (zero external images)",
+      "source_url": "https://github.com/nayuengin/cc0-props/blob/main/scripts/props/books-stationery/glue-stick.py",
+      "license_verified_date": "2026-12-27",
+      "modifications": "Modeled from primitives, UV unwrapped, procedural shaders baked to PBR maps, exported as FBX and GLB. No third-party inputs.",
+      "trademark_ip_check": "PASS (generic real-world / original design, no third-party trademarks or IP)",
+      "script_path": "scripts/props/books-stationery/glue-stick.py",
+      "fbx_sha256": "8518652c4a9c18a120bd4576ad1efbdb2da4d23fdb6bbd57fe7d3ce2fcacd86e",
+      "glb_sha256": "a47d47a4b7c93a796d18577b150dffc6cb38f54e69af43c2b850441e36992650",
       "adversarial_review_verdict": "PASS",
       "adversarial_review_rounds": 2
     },
@@ -956,6 +1041,23 @@
       "glb_sha256": "3614897fc5b557463037ae15eea156597d4427c5b7112b6a28ae6a0e4bd4b34c",
       "adversarial_review_verdict": "PASS",
       "adversarial_review_rounds": 2
+    },
+    {
+      "id": "handheld-microphone",
+      "name_en": "Wireless Vocal Microphone",
+      "category": "electronics",
+      "license": "CC0-1.0",
+      "geometry_source": "Original procedural Blender Python script (zero third-party meshes)",
+      "texture_source": "Original procedural Blender shader nodes baked in Cycles (zero external images)",
+      "source_url": "https://github.com/nayuengin/cc0-props/blob/main/scripts/props/electronics/handheld-microphone.py",
+      "license_verified_date": "2026-12-27",
+      "modifications": "Modeled from primitives, UV unwrapped, procedural shaders baked to PBR maps, exported as FBX and GLB. No third-party inputs.",
+      "trademark_ip_check": "PASS (generic real-world / original design, no third-party trademarks or IP)",
+      "script_path": "scripts/props/electronics/handheld-microphone.py",
+      "fbx_sha256": "7fcac080e2e1820341dc1750c41c22231ad4baef38a0bfc2f4c20c4a5534fa2a",
+      "glb_sha256": "157aa3c16a8903930232ccb05e543379fcc71640285e444aabd8b3c5736a74a9",
+      "adversarial_review_verdict": "PASS",
+      "adversarial_review_rounds": 3
     },
     {
       "id": "hardcover-book-stack",
@@ -1126,6 +1228,23 @@
       "glb_sha256": "ed2984b514db209448f35c32664e8f696663a2e08b608b8f12938d18174cf4b5",
       "adversarial_review_verdict": "PASS",
       "adversarial_review_rounds": 4
+    },
+    {
+      "id": "holiday-tree-topper",
+      "name_en": "Copper Star Tree Topper",
+      "category": "seasonal",
+      "license": "CC0-1.0",
+      "geometry_source": "Original procedural Blender Python script (zero third-party meshes)",
+      "texture_source": "Original procedural Blender shader nodes baked in Cycles (zero external images)",
+      "source_url": "https://github.com/nayuengin/cc0-props/blob/main/scripts/props/seasonal/holiday-tree-topper.py",
+      "license_verified_date": "2026-12-27",
+      "modifications": "Modeled from primitives, UV unwrapped, procedural shaders baked to PBR maps, exported as FBX and GLB. No third-party inputs.",
+      "trademark_ip_check": "PASS (generic real-world / original design, no third-party trademarks or IP)",
+      "script_path": "scripts/props/seasonal/holiday-tree-topper.py",
+      "fbx_sha256": "15edc20c12eab5c2d6cef7b3930c3cdfb29ea35944448df76f4e77ee1658270a",
+      "glb_sha256": "5b536727d2af1a1e0711697fed0eb442cf39bd0d5c17144362bec47543fc5030",
+      "adversarial_review_verdict": "PASS",
+      "adversarial_review_rounds": 3
     },
     {
       "id": "industrial-bookshelf",
@@ -1568,6 +1687,23 @@
       "glb_sha256": "cedc8e6c157a72f8694ba1ede9894006da529727f13ed56c8b32eff47975a7b2",
       "adversarial_review_verdict": "PASS",
       "adversarial_review_rounds": 2
+    },
+    {
+      "id": "mushroom-table-lamp",
+      "name_en": "Meadow Mushroom Lamp",
+      "category": "lighting",
+      "license": "CC0-1.0",
+      "geometry_source": "Original procedural Blender Python script (zero third-party meshes)",
+      "texture_source": "Original procedural Blender shader nodes baked in Cycles (zero external images)",
+      "source_url": "https://github.com/nayuengin/cc0-props/blob/main/scripts/props/lighting/mushroom-table-lamp.py",
+      "license_verified_date": "2026-12-27",
+      "modifications": "Modeled from primitives, UV unwrapped, procedural shaders baked to PBR maps, exported as FBX and GLB. No third-party inputs.",
+      "trademark_ip_check": "PASS (generic real-world / original design, no third-party trademarks or IP)",
+      "script_path": "scripts/props/lighting/mushroom-table-lamp.py",
+      "fbx_sha256": "1f5f2511c28e8f074cb38941ed3ca7bfcfbb8f7b877014038171ab189af3ad04",
+      "glb_sha256": "7e10da693afc85cd91d5a8c52066113a1a05407deae31cd9eedae17791b1e68d",
+      "adversarial_review_verdict": "PASS",
+      "adversarial_review_rounds": 3
     },
     {
       "id": "new-year-kite",
@@ -2029,6 +2165,23 @@
       "adversarial_review_rounds": 3
     },
     {
+      "id": "pepper-mill",
+      "name_en": "Walnut Pepper Mill",
+      "category": "kitchen",
+      "license": "CC0-1.0",
+      "geometry_source": "Original procedural Blender Python script (zero third-party meshes)",
+      "texture_source": "Original procedural Blender shader nodes baked in Cycles (zero external images)",
+      "source_url": "https://github.com/nayuengin/cc0-props/blob/main/scripts/props/kitchen/pepper-mill.py",
+      "license_verified_date": "2026-12-27",
+      "modifications": "Modeled from primitives, UV unwrapped, procedural shaders baked to PBR maps, exported as FBX and GLB. No third-party inputs.",
+      "trademark_ip_check": "PASS (generic real-world / original design, no third-party trademarks or IP)",
+      "script_path": "scripts/props/kitchen/pepper-mill.py",
+      "fbx_sha256": "60fc05cff2ddfd2a7d4f52faa7035e59468a830306f26bf4a6a94765b4e34cfe",
+      "glb_sha256": "d94d19c50568d7e47f39b691d9f78962d9aa57b77a4bacae462a9fa09a7b93bc",
+      "adversarial_review_verdict": "PASS",
+      "adversarial_review_rounds": 6
+    },
+    {
       "id": "pine-chopstick-rest",
       "name_en": "Pine Motif Porcelain Chopstick Rest",
       "category": "new-year",
@@ -2182,6 +2335,23 @@
       "adversarial_review_rounds": 2
     },
     {
+      "id": "rolling-pin",
+      "name_en": "Maple Rolling Pin",
+      "category": "kitchen",
+      "license": "CC0-1.0",
+      "geometry_source": "Original procedural Blender Python script (zero third-party meshes)",
+      "texture_source": "Original procedural Blender shader nodes baked in Cycles (zero external images)",
+      "source_url": "https://github.com/nayuengin/cc0-props/blob/main/scripts/props/kitchen/rolling-pin.py",
+      "license_verified_date": "2026-12-27",
+      "modifications": "Modeled from primitives, UV unwrapped, procedural shaders baked to PBR maps, exported as FBX and GLB. No third-party inputs.",
+      "trademark_ip_check": "PASS (generic real-world / original design, no third-party trademarks or IP)",
+      "script_path": "scripts/props/kitchen/rolling-pin.py",
+      "fbx_sha256": "03e17be83f4178f800ac5d8a91c3d1a96ce182ed1503df5755a8950a4d365362",
+      "glb_sha256": "b0a07d74a277348867790e0357d29c3cd6d25cc219cf1fc1de247306705a10de",
+      "adversarial_review_verdict": "PASS",
+      "adversarial_review_rounds": 4
+    },
+    {
       "id": "round-pedestal-table",
       "name_en": "Walnut Pedestal Table",
       "category": "furniture",
@@ -2197,6 +2367,23 @@
       "glb_sha256": "38c01832a4c209ba833e7ba626ccf8613337e472f3845d4f27d0ac6ab11ebd51",
       "adversarial_review_verdict": "PASS",
       "adversarial_review_rounds": 1
+    },
+    {
+      "id": "rubber-eraser",
+      "name_en": "Two-tone Ink and Pencil Eraser",
+      "category": "books-stationery",
+      "license": "CC0-1.0",
+      "geometry_source": "Original procedural Blender Python script (zero third-party meshes)",
+      "texture_source": "Original procedural Blender shader nodes baked in Cycles (zero external images)",
+      "source_url": "https://github.com/nayuengin/cc0-props/blob/main/scripts/props/books-stationery/rubber-eraser.py",
+      "license_verified_date": "2026-12-27",
+      "modifications": "Modeled from primitives, UV unwrapped, procedural shaders baked to PBR maps, exported as FBX and GLB. No third-party inputs.",
+      "trademark_ip_check": "PASS (generic real-world / original design, no third-party trademarks or IP)",
+      "script_path": "scripts/props/books-stationery/rubber-eraser.py",
+      "fbx_sha256": "2482325138f52b92ec0194adde392014e6d88ad9503605233572b998f8ca914c",
+      "glb_sha256": "859870a0264d1a28f767fe0aa22ff1acadc6e89304f090c77877b04d240c67ba",
+      "adversarial_review_verdict": "PASS",
+      "adversarial_review_rounds": 2
     },
     {
       "id": "sardine-platter",
@@ -2505,6 +2692,23 @@
       "adversarial_review_rounds": 3
     },
     {
+      "id": "sun-rune-monolith",
+      "name_en": "Sun Rune Monolith",
+      "category": "fantasy",
+      "license": "CC0-1.0",
+      "geometry_source": "Original procedural Blender Python script (zero third-party meshes)",
+      "texture_source": "Original procedural Blender shader nodes baked in Cycles (zero external images)",
+      "source_url": "https://github.com/nayuengin/cc0-props/blob/main/scripts/props/fantasy/sun-rune-monolith.py",
+      "license_verified_date": "2026-12-27",
+      "modifications": "Modeled from primitives, UV unwrapped, procedural shaders baked to PBR maps, exported as FBX and GLB. No third-party inputs.",
+      "trademark_ip_check": "PASS (generic real-world / original design, no third-party trademarks or IP)",
+      "script_path": "scripts/props/fantasy/sun-rune-monolith.py",
+      "fbx_sha256": "030b12823b7777749cbd4244f32a6f4625bbf8ef78b8249ff9e80e9c00c608d2",
+      "glb_sha256": "d6061927641e8dabbb9ab553bcbdfddfb8629d982e70e1fb2957e00e8a3d146b",
+      "adversarial_review_verdict": "PASS",
+      "adversarial_review_rounds": 3
+    },
+    {
       "id": "swivel-task-chair",
       "name_en": "Swivel Task Chair",
       "category": "office",
@@ -2571,6 +2775,23 @@
       "glb_sha256": "54783cc9844b689dd2030d3e3259092ce2ce5c0f1986b66861c2ec194c0caa2a",
       "adversarial_review_verdict": "PASS",
       "adversarial_review_rounds": 2
+    },
+    {
+      "id": "tent-mallet",
+      "name_en": "Rubber Tent Mallet",
+      "category": "outdoors",
+      "license": "CC0-1.0",
+      "geometry_source": "Original procedural Blender Python script (zero third-party meshes)",
+      "texture_source": "Original procedural Blender shader nodes baked in Cycles (zero external images)",
+      "source_url": "https://github.com/nayuengin/cc0-props/blob/main/scripts/props/outdoors/tent-mallet.py",
+      "license_verified_date": "2026-12-27",
+      "modifications": "Modeled from primitives, UV unwrapped, procedural shaders baked to PBR maps, exported as FBX and GLB. No third-party inputs.",
+      "trademark_ip_check": "PASS (generic real-world / original design, no third-party trademarks or IP)",
+      "script_path": "scripts/props/outdoors/tent-mallet.py",
+      "fbx_sha256": "9d736b57ace85d45c10cd1a8063a0398f8b55493afaf37d448ce7c487658b382",
+      "glb_sha256": "054c1f4361836562dd56140b45775b1d38b746331717d0c796b369bbea8f33dd",
+      "adversarial_review_verdict": "PASS",
+      "adversarial_review_rounds": 3
     },
     {
       "id": "tiger-stripe-pouch",
@@ -2896,6 +3117,23 @@
       "adversarial_review_rounds": 3
     },
     {
+      "id": "wheel-chock",
+      "name_en": "Reflective Wheel Chock",
+      "category": "vehicle-props",
+      "license": "CC0-1.0",
+      "geometry_source": "Original procedural Blender Python script (zero third-party meshes)",
+      "texture_source": "Original procedural Blender shader nodes baked in Cycles (zero external images)",
+      "source_url": "https://github.com/nayuengin/cc0-props/blob/main/scripts/props/vehicle-props/wheel-chock.py",
+      "license_verified_date": "2026-12-27",
+      "modifications": "Modeled from primitives, UV unwrapped, procedural shaders baked to PBR maps, exported as FBX and GLB. No third-party inputs.",
+      "trademark_ip_check": "PASS (generic real-world / original design, no third-party trademarks or IP)",
+      "script_path": "scripts/props/vehicle-props/wheel-chock.py",
+      "fbx_sha256": "e7e03e76545160b677830554fd1ece15536232aa55cd6c091a0e31cad08ea967",
+      "glb_sha256": "f15fccadab4a474ed857c0fbe08c40001458eaac66740cd30eb594e92b024918",
+      "adversarial_review_verdict": "PASS",
+      "adversarial_review_rounds": 2
+    },
+    {
       "id": "wooden-bar-stool",
       "name_en": "Wooden Bar Stool with Brass Ring",
       "category": "furniture",
@@ -2964,6 +3202,23 @@
       "adversarial_review_rounds": 1
     },
     {
+      "id": "wooden-handle-awl",
+      "name_en": "Walnut Handled Awl",
+      "category": "tools",
+      "license": "CC0-1.0",
+      "geometry_source": "Original procedural Blender Python script (zero third-party meshes)",
+      "texture_source": "Original procedural Blender shader nodes baked in Cycles (zero external images)",
+      "source_url": "https://github.com/nayuengin/cc0-props/blob/main/scripts/props/tools/wooden-handle-awl.py",
+      "license_verified_date": "2026-12-27",
+      "modifications": "Modeled from primitives, UV unwrapped, procedural shaders baked to PBR maps, exported as FBX and GLB. No third-party inputs.",
+      "trademark_ip_check": "PASS (generic real-world / original design, no third-party trademarks or IP)",
+      "script_path": "scripts/props/tools/wooden-handle-awl.py",
+      "fbx_sha256": "3dc30d3c4880cbe4306e31144a466db2407869f52114ad41fd8e9aed280648a1",
+      "glb_sha256": "eb4b99950637dbcb3313ee032f11bb19425e2b959741ac25e94698c440b321d9",
+      "adversarial_review_verdict": "PASS",
+      "adversarial_review_rounds": 5
+    },
+    {
       "id": "wooden-mallet-chisel",
       "name_en": "Joiner Mallet & Bevel Chisel Set",
       "category": "tools",
@@ -3013,6 +3268,23 @@
       "glb_sha256": "80b2aeadad9a8234a8973c44a68297ee282b41c5e7c610404b0fc41af24d7981",
       "adversarial_review_verdict": "PASS",
       "adversarial_review_rounds": 2
+    },
+    {
+      "id": "yoga-block",
+      "name_en": "Cork Yoga Block",
+      "category": "wellness",
+      "license": "CC0-1.0",
+      "geometry_source": "Original procedural Blender Python script (zero third-party meshes)",
+      "texture_source": "Original procedural Blender shader nodes baked in Cycles (zero external images)",
+      "source_url": "https://github.com/nayuengin/cc0-props/blob/main/scripts/props/wellness/yoga-block.py",
+      "license_verified_date": "2026-12-27",
+      "modifications": "Modeled from primitives, UV unwrapped, procedural shaders baked to PBR maps, exported as FBX and GLB. No third-party inputs.",
+      "trademark_ip_check": "PASS (generic real-world / original design, no third-party trademarks or IP)",
+      "script_path": "scripts/props/wellness/yoga-block.py",
+      "fbx_sha256": "6214ecb9c23913c774e505abf8e01023dfbd6c4166ec84ce6572bb32c67493a4",
+      "glb_sha256": "8b03018b44f61644ffcda78078ec9ff07d047dfa17525037d1de3fef7ab65a7c",
+      "adversarial_review_verdict": "PASS",
+      "adversarial_review_rounds": 3
     },
     {
       "id": "yunomi-teacup",

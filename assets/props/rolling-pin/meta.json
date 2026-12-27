@@ -1,0 +1,58 @@
+{
+  "id": "rolling-pin",
+  "name_ja": "カエデのめん棒",
+  "name_en": "Maple Rolling Pin",
+  "category": "kitchen",
+  "budget_tier": "small",
+  "tags": [
+    "めん棒",
+    "麺棒",
+    "パン作り",
+    "生地",
+    "菓子作り",
+    "木製",
+    "調理器具",
+    "カエデ",
+    "rolling",
+    "pin",
+    "dough",
+    "kitchen",
+    "baker",
+    "maple",
+    "pastry"
+  ],
+  "description_ja": "一本のカエデ材から持ち手まで削り出しためん棒。両端に丸みを持たせ、小さな節を残している。",
+  "description_en": "Turned from a single piece of maple, with a smooth barrel and a rounded bead at the end of each grip.",
+  "license": "CC0-1.0",
+  "triangles": 1984,
+  "lod1_triangles": 1536,
+  "collider_triangles": 1124,
+  "dimensions_m": [
+    0.368,
+    0.056,
+    0.056
+  ],
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "has_glass": false,
+  "has_emission": false,
+  "formats": [
+    "fbx",
+    "glb",
+    "collider",
+    "lod1",
+    "unitypackage"
+  ],
+  "pbr_maps": [
+    "albedo",
+    "ao",
+    "metallic",
+    "metallic_smoothness",
+    "normal",
+    "roughness"
+  ],
+  "script_path": "scripts/props/kitchen/rolling-pin.py",
+  "hard_gate_pass": true,
+  "unity_verified": true,
+  "unity_version": "2022.3.22f1"
+}

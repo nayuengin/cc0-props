@@ -1,0 +1,215 @@
+{
+  "prop_id": "rubber-eraser",
+  "budget_tier": "small",
+  "budget_range_tris": [
+    150,
+    2000
+  ],
+  "triangles": 1452,
+  "polygons": 726,
+  "vertices": 728,
+  "invalid_vertices": 0,
+  "degenerate_faces": 0,
+  "zero_length_edges": 0,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "loose_vertices": 0,
+  "missing_material_faces": 0,
+  "uv_layers_min": 2,
+  "bbox_min_m": [
+    -0.0265,
+    -0.0045,
+    0.0
+  ],
+  "bbox_max_m": [
+    0.0265,
+    0.0045,
+    0.021
+  ],
+  "dimensions_m": [
+    0.053,
+    0.009,
+    0.021
+  ],
+  "center_of_mass_m": [
+    0.0,
+    0.0,
+    0.0105
+  ],
+  "stability_margin_m": 0.0045,
+  "wall_mounted": false,
+  "grounded_ok": true,
+  "centered_ok": true,
+  "stable_ok": true,
+  "within_budget": true,
+  "hard_gate_pass": true,
+  "hard_gate_errors": [],
+  "parts": [
+    {
+      "name": "Compound",
+      "triangles": 1452,
+      "vertices": 728,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_rubber-eraser"
+      ],
+      "bbox_min_m": [
+        -0.0265,
+        -0.0045,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.0265,
+        0.0045,
+        0.021
+      ]
+    }
+  ],
+  "built_at_utc": "2026-12-27T14:02:03.561634+00:00",
+  "blender_version": "4.5.13 LTS",
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "lod1_triangles": 588,
+  "collider_triangles": 44,
+  "collider_mode": "grounded_convex",
+  "has_glass": false,
+  "has_emission": false,
+  "files": {
+    "fbx": {
+      "name": "rubber-eraser.fbx",
+      "bytes": 140220,
+      "sha256": "2482325138f52b92ec0194adde392014e6d88ad9503605233572b998f8ca914c"
+    },
+    "glb": {
+      "name": "rubber-eraser.glb",
+      "bytes": 3822668,
+      "sha256": "859870a0264d1a28f767fe0aa22ff1acadc6e89304f090c77877b04d240c67ba"
+    },
+    "collider": {
+      "name": "rubber-eraser_collider.fbx",
+      "bytes": 12092,
+      "sha256": "ce22c9d5ad5f346d9e1dc8176738f4a47732086712cf6d3f3fb008f73383c537"
+    },
+    "lod1": {
+      "name": "rubber-eraser_lod1.fbx",
+      "bytes": 70092,
+      "sha256": "9eace12be2a13d3ca19c426e44f0e3bf3de54368afba4112d053f18119a282e0"
+    }
+  },
+  "textures": {
+    "albedo": {
+      "name": "albedo.png",
+      "bytes": 1456535
+    },
+    "roughness": {
+      "name": "roughness.png",
+      "bytes": 536812
+    },
+    "metallic": {
+      "name": "metallic.png",
+      "bytes": 1097
+    },
+    "normal": {
+      "name": "normal.png",
+      "bytes": 1235969
+    },
+    "ao": {
+      "name": "ao.png",
+      "bytes": 83425
+    },
+    "metallic_smoothness": {
+      "name": "metallic_smoothness.png",
+      "bytes": 747654
+    }
+  },
+  "reimport": {
+    "fbx": {
+      "ok": true,
+      "file": "rubber-eraser.fbx",
+      "file_bytes": 140220,
+      "mesh_objects": 1,
+      "vertices": 728,
+      "triangles": 1452,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_rubber-eraser"
+      ],
+      "bbox_min_m": [
+        -0.0265,
+        -0.0045,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.0265,
+        0.0045,
+        0.021
+      ],
+      "dimensions_m": [
+        0.053,
+        0.009,
+        0.021
+      ]
+    },
+    "lod1": {
+      "ok": true,
+      "file": "rubber-eraser_lod1.fbx",
+      "file_bytes": 70092,
+      "mesh_objects": 1,
+      "vertices": 296,
+      "triangles": 588,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_rubber-eraser"
+      ],
+      "bbox_min_m": [
+        -0.0265,
+        -0.0045,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.0265,
+        0.0045,
+        0.021
+      ],
+      "dimensions_m": [
+        0.053,
+        0.009,
+        0.021
+      ]
+    },
+    "glb": {
+      "ok": true,
+      "file": "rubber-eraser.glb",
+      "file_bytes": 3822668,
+      "mesh_objects": 1,
+      "vertices": 864,
+      "triangles": 1452,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_rubber-eraser"
+      ],
+      "bbox_min_m": [
+        -0.0265,
+        -0.0045,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.0265,
+        0.0045,
+        0.021
+      ],
+      "dimensions_m": [
+        0.053,
+        0.009,
+        0.021
+      ]
+    }
+  }
+}

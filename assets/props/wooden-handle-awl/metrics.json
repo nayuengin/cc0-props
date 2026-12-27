@@ -1,0 +1,235 @@
+{
+  "prop_id": "wooden-handle-awl",
+  "budget_tier": "small",
+  "budget_range_tris": [
+    150,
+    2000
+  ],
+  "triangles": 1988,
+  "polygons": 1092,
+  "vertices": 998,
+  "invalid_vertices": 0,
+  "degenerate_faces": 0,
+  "zero_length_edges": 0,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "loose_vertices": 0,
+  "missing_material_faces": 0,
+  "uv_layers_min": 2,
+  "bbox_min_m": [
+    -0.0185,
+    -0.0185,
+    0.0
+  ],
+  "bbox_max_m": [
+    0.0185,
+    0.0185,
+    0.137
+  ],
+  "dimensions_m": [
+    0.037,
+    0.037,
+    0.137
+  ],
+  "center_of_mass_m": [
+    -0.0,
+    0.0,
+    0.04123
+  ],
+  "stability_margin_m": 0.01354,
+  "wall_mounted": false,
+  "grounded_ok": true,
+  "centered_ok": true,
+  "stable_ok": true,
+  "within_budget": true,
+  "hard_gate_pass": true,
+  "hard_gate_errors": [],
+  "parts": [
+    {
+      "name": "Hollow grip",
+      "triangles": 1176,
+      "vertices": 590,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_wooden-handle-awl"
+      ],
+      "bbox_min_m": [
+        -0.0185,
+        -0.0185,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.0185,
+        0.0185,
+        0.0767
+      ]
+    },
+    {
+      "name": "Ferrule and point",
+      "triangles": 812,
+      "vertices": 408,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_wooden-handle-awl"
+      ],
+      "bbox_min_m": [
+        -0.0071,
+        -0.0071,
+        0.0552
+      ],
+      "bbox_max_m": [
+        0.0071,
+        0.0071,
+        0.137
+      ]
+    }
+  ],
+  "built_at_utc": "2026-12-27T19:31:33.375775+00:00",
+  "blender_version": "4.5.13 LTS",
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "lod1_triangles": 1652,
+  "collider_triangles": 1012,
+  "collider_mode": "compound",
+  "has_glass": false,
+  "has_emission": false,
+  "files": {
+    "fbx": {
+      "name": "wooden-handle-awl.fbx",
+      "bytes": 147564,
+      "sha256": "3dc30d3c4880cbe4306e31144a466db2407869f52114ad41fd8e9aed280648a1"
+    },
+    "glb": {
+      "name": "wooden-handle-awl.glb",
+      "bytes": 3262484,
+      "sha256": "eb4b99950637dbcb3313ee032f11bb19425e2b959741ac25e94698c440b321d9"
+    },
+    "collider": {
+      "name": "wooden-handle-awl_collider.fbx",
+      "bytes": 33740,
+      "sha256": "4d19b7ec668d452a401cf4946b9a8f09bae9f525dffe0c9d364298416a27a017"
+    },
+    "lod1": {
+      "name": "wooden-handle-awl_lod1.fbx",
+      "bytes": 126652,
+      "sha256": "b69b1af63cb21e0b1caf72cc410a8bbf7b8bd460d50dc0eeed6ff47dd27c3afc"
+    }
+  },
+  "textures": {
+    "albedo": {
+      "name": "albedo.png",
+      "bytes": 989025
+    },
+    "roughness": {
+      "name": "roughness.png",
+      "bytes": 537713
+    },
+    "metallic": {
+      "name": "metallic.png",
+      "bytes": 3543
+    },
+    "normal": {
+      "name": "normal.png",
+      "bytes": 1172489
+    },
+    "ao": {
+      "name": "ao.png",
+      "bytes": 78344
+    },
+    "metallic_smoothness": {
+      "name": "metallic_smoothness.png",
+      "bytes": 760061
+    }
+  },
+  "reimport": {
+    "fbx": {
+      "ok": true,
+      "file": "wooden-handle-awl.fbx",
+      "file_bytes": 147564,
+      "mesh_objects": 1,
+      "vertices": 998,
+      "triangles": 1988,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_wooden-handle-awl"
+      ],
+      "bbox_min_m": [
+        -0.0185,
+        -0.0185,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.0185,
+        0.0185,
+        0.137
+      ],
+      "dimensions_m": [
+        0.037,
+        0.037,
+        0.137
+      ]
+    },
+    "lod1": {
+      "ok": true,
+      "file": "wooden-handle-awl_lod1.fbx",
+      "file_bytes": 126652,
+      "mesh_objects": 1,
+      "vertices": 830,
+      "triangles": 1652,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_wooden-handle-awl"
+      ],
+      "bbox_min_m": [
+        -0.0185,
+        -0.0185,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.0185,
+        0.0185,
+        0.137
+      ],
+      "dimensions_m": [
+        0.037,
+        0.037,
+        0.137
+      ]
+    },
+    "glb": {
+      "ok": true,
+      "file": "wooden-handle-awl.glb",
+      "file_bytes": 3262484,
+      "mesh_objects": 1,
+      "vertices": 1205,
+      "triangles": 1988,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_wooden-handle-awl"
+      ],
+      "bbox_min_m": [
+        -0.0185,
+        -0.0185,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.0185,
+        0.0185,
+        0.137
+      ],
+      "dimensions_m": [
+        0.037,
+        0.037,
+        0.137
+      ]
+    }
+  }
+}

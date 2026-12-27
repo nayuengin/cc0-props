@@ -1,0 +1,235 @@
+{
+  "prop_id": "brass-plumb-bob",
+  "budget_tier": "small",
+  "budget_range_tris": [
+    150,
+    2000
+  ],
+  "triangles": 1944,
+  "polygons": 1008,
+  "vertices": 974,
+  "invalid_vertices": 0,
+  "degenerate_faces": 0,
+  "zero_length_edges": 0,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "loose_vertices": 0,
+  "missing_material_faces": 0,
+  "uv_layers_min": 2,
+  "bbox_min_m": [
+    -0.04102,
+    -0.0155,
+    0.0
+  ],
+  "bbox_max_m": [
+    0.04102,
+    0.0155,
+    0.03061
+  ],
+  "dimensions_m": [
+    0.08205,
+    0.031,
+    0.03061
+  ],
+  "center_of_mass_m": [
+    0.00847,
+    -0.0,
+    0.01454
+  ],
+  "stability_margin_m": 0.00768,
+  "wall_mounted": false,
+  "grounded_ok": true,
+  "centered_ok": true,
+  "stable_ok": true,
+  "within_budget": true,
+  "hard_gate_pass": true,
+  "hard_gate_errors": [],
+  "parts": [
+    {
+      "name": "Plummet",
+      "triangles": 1176,
+      "vertices": 590,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_brass-plumb-bob"
+      ],
+      "bbox_min_m": [
+        -0.041,
+        -0.0155,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.0256,
+        0.0155,
+        0.0306
+      ]
+    },
+    {
+      "name": "Cord seat",
+      "triangles": 768,
+      "vertices": 384,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_brass-plumb-bob"
+      ],
+      "bbox_min_m": [
+        0.0192,
+        -0.0071,
+        0.0107
+      ],
+      "bbox_max_m": [
+        0.041,
+        0.0071,
+        0.0265
+      ]
+    }
+  ],
+  "built_at_utc": "2026-12-27T20:02:25.603249+00:00",
+  "blender_version": "4.5.13 LTS",
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "lod1_triangles": 1728,
+  "collider_triangles": 800,
+  "collider_mode": "compound",
+  "has_glass": false,
+  "has_emission": false,
+  "files": {
+    "fbx": {
+      "name": "brass-plumb-bob.fbx",
+      "bytes": 151564,
+      "sha256": "809765d752265c556cf4b2cd84ba02f95225b21debfca3ffd80c7f79a9d23f91"
+    },
+    "glb": {
+      "name": "brass-plumb-bob.glb",
+      "bytes": 2805092,
+      "sha256": "e097d1f6ff1a34cb0e86c3ac50d445e3ec27490b3185e05669f1c673511d9bca"
+    },
+    "collider": {
+      "name": "brass-plumb-bob_collider.fbx",
+      "bytes": 30332,
+      "sha256": "c12e9aa6d7e06b088bd922c9d5ebb121ee56b5163bcb42494b323c9213b0902e"
+    },
+    "lod1": {
+      "name": "brass-plumb-bob_lod1.fbx",
+      "bytes": 140028,
+      "sha256": "55355aee5fb99dee94cb5d251648173c9d090e745f8de677c96356fbbd46a6c4"
+    }
+  },
+  "textures": {
+    "albedo": {
+      "name": "albedo.png",
+      "bytes": 847584
+    },
+    "roughness": {
+      "name": "roughness.png",
+      "bytes": 475342
+    },
+    "metallic": {
+      "name": "metallic.png",
+      "bytes": 4304
+    },
+    "normal": {
+      "name": "normal.png",
+      "bytes": 909619
+    },
+    "ao": {
+      "name": "ao.png",
+      "bytes": 107526
+    },
+    "metallic_smoothness": {
+      "name": "metallic_smoothness.png",
+      "bytes": 671135
+    }
+  },
+  "reimport": {
+    "fbx": {
+      "ok": true,
+      "file": "brass-plumb-bob.fbx",
+      "file_bytes": 151564,
+      "mesh_objects": 1,
+      "vertices": 974,
+      "triangles": 1944,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_brass-plumb-bob"
+      ],
+      "bbox_min_m": [
+        -0.04102,
+        -0.0155,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.04102,
+        0.0155,
+        0.03061
+      ],
+      "dimensions_m": [
+        0.08205,
+        0.031,
+        0.03061
+      ]
+    },
+    "lod1": {
+      "ok": true,
+      "file": "brass-plumb-bob_lod1.fbx",
+      "file_bytes": 140028,
+      "mesh_objects": 1,
+      "vertices": 866,
+      "triangles": 1728,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_brass-plumb-bob"
+      ],
+      "bbox_min_m": [
+        -0.04102,
+        -0.0155,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.04102,
+        0.0155,
+        0.03061
+      ],
+      "dimensions_m": [
+        0.08205,
+        0.031,
+        0.03061
+      ]
+    },
+    "glb": {
+      "ok": true,
+      "file": "brass-plumb-bob.glb",
+      "file_bytes": 2805092,
+      "mesh_objects": 1,
+      "vertices": 1227,
+      "triangles": 1944,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_brass-plumb-bob"
+      ],
+      "bbox_min_m": [
+        -0.04102,
+        -0.0155,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.04102,
+        0.0155,
+        0.03061
+      ],
+      "dimensions_m": [
+        0.08205,
+        0.031,
+        0.03061
+      ]
+    }
+  }
+}

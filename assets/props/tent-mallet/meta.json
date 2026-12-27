@@ -1,0 +1,57 @@
+{
+  "id": "tent-mallet",
+  "name_ja": "ゴム製のペグハンマー",
+  "name_en": "Rubber Tent Mallet",
+  "category": "outdoors",
+  "budget_tier": "small",
+  "tags": [
+    "ハンマー",
+    "ペグ",
+    "テント",
+    "金槌",
+    "キャンプ",
+    "ゴムハンマー",
+    "タモ",
+    "camping",
+    "mallet",
+    "stake",
+    "tent",
+    "hammer",
+    "rubber",
+    "ash"
+  ],
+  "description_ja": "テントのペグを打つハンマー。くびれのある赤いゴムの頭にタモ材の柄を取り付け、端にひもを通す穴を開けてある。",
+  "description_en": "A red octagonal mallet for driving tent pegs, with a waisted ash handle and an open lanyard eye.",
+  "license": "CC0-1.0",
+  "triangles": 1930,
+  "lod1_triangles": 1154,
+  "collider_triangles": 980,
+  "dimensions_m": [
+    0.102,
+    0.054,
+    0.215
+  ],
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "has_glass": false,
+  "has_emission": false,
+  "formats": [
+    "fbx",
+    "glb",
+    "collider",
+    "lod1",
+    "unitypackage"
+  ],
+  "pbr_maps": [
+    "albedo",
+    "ao",
+    "metallic",
+    "metallic_smoothness",
+    "normal",
+    "roughness"
+  ],
+  "script_path": "scripts/props/outdoors/tent-mallet.py",
+  "hard_gate_pass": true,
+  "unity_verified": true,
+  "unity_version": "2022.3.22f1"
+}

@@ -1,0 +1,215 @@
+{
+  "prop_id": "glue-stick",
+  "budget_tier": "small",
+  "budget_range_tris": [
+    150,
+    2000
+  ],
+  "triangles": 1920,
+  "polygons": 1000,
+  "vertices": 962,
+  "invalid_vertices": 0,
+  "degenerate_faces": 0,
+  "zero_length_edges": 0,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "loose_vertices": 0,
+  "missing_material_faces": 0,
+  "uv_layers_min": 2,
+  "bbox_min_m": [
+    -0.0135,
+    -0.0135,
+    0.0
+  ],
+  "bbox_max_m": [
+    0.0135,
+    0.0135,
+    0.093
+  ],
+  "dimensions_m": [
+    0.027,
+    0.027,
+    0.093
+  ],
+  "center_of_mass_m": [
+    -0.0,
+    0.0,
+    0.0469
+  ],
+  "stability_margin_m": 0.01246,
+  "wall_mounted": false,
+  "grounded_ok": true,
+  "centered_ok": true,
+  "stable_ok": true,
+  "within_budget": true,
+  "hard_gate_pass": true,
+  "hard_gate_errors": [],
+  "parts": [
+    {
+      "name": "Adhesive",
+      "triangles": 1920,
+      "vertices": 962,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_glue-stick"
+      ],
+      "bbox_min_m": [
+        -0.0135,
+        -0.0135,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.0135,
+        0.0135,
+        0.093
+      ]
+    }
+  ],
+  "built_at_utc": "2026-12-27T12:34:24.465581+00:00",
+  "blender_version": "4.5.13 LTS",
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "lod1_triangles": 1248,
+  "collider_triangles": 200,
+  "collider_mode": "grounded_convex",
+  "has_glass": false,
+  "has_emission": false,
+  "files": {
+    "fbx": {
+      "name": "glue-stick.fbx",
+      "bytes": 135932,
+      "sha256": "8518652c4a9c18a120bd4576ad1efbdb2da4d23fdb6bbd57fe7d3ce2fcacd86e"
+    },
+    "glb": {
+      "name": "glue-stick.glb",
+      "bytes": 2393564,
+      "sha256": "a47d47a4b7c93a796d18577b150dffc6cb38f54e69af43c2b850441e36992650"
+    },
+    "collider": {
+      "name": "glue-stick_collider.fbx",
+      "bytes": 14220,
+      "sha256": "28c9b414b5fea29d3abe28425d1e5e6ac3f4b1ba6faa5975f8ea511ed6746ba3"
+    },
+    "lod1": {
+      "name": "glue-stick_lod1.fbx",
+      "bytes": 97468,
+      "sha256": "c07222cb1d0b1004add6bab75d1f58cb023ec5a36bfaf4519bfe723a73102c66"
+    }
+  },
+  "textures": {
+    "albedo": {
+      "name": "albedo.png",
+      "bytes": 764546
+    },
+    "roughness": {
+      "name": "roughness.png",
+      "bytes": 417877
+    },
+    "metallic": {
+      "name": "metallic.png",
+      "bytes": 1097
+    },
+    "normal": {
+      "name": "normal.png",
+      "bytes": 582594
+    },
+    "ao": {
+      "name": "ao.png",
+      "bytes": 170250
+    },
+    "metallic_smoothness": {
+      "name": "metallic_smoothness.png",
+      "bytes": 586718
+    }
+  },
+  "reimport": {
+    "fbx": {
+      "ok": true,
+      "file": "glue-stick.fbx",
+      "file_bytes": 135932,
+      "mesh_objects": 1,
+      "vertices": 962,
+      "triangles": 1920,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_glue-stick"
+      ],
+      "bbox_min_m": [
+        -0.0135,
+        -0.0135,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.0135,
+        0.0135,
+        0.093
+      ],
+      "dimensions_m": [
+        0.027,
+        0.027,
+        0.093
+      ]
+    },
+    "lod1": {
+      "ok": true,
+      "file": "glue-stick_lod1.fbx",
+      "file_bytes": 97468,
+      "mesh_objects": 1,
+      "vertices": 626,
+      "triangles": 1248,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_glue-stick"
+      ],
+      "bbox_min_m": [
+        -0.0134,
+        -0.0135,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.0134,
+        0.0135,
+        0.093
+      ],
+      "dimensions_m": [
+        0.0268,
+        0.027,
+        0.093
+      ]
+    },
+    "glb": {
+      "ok": true,
+      "file": "glue-stick.glb",
+      "file_bytes": 2393564,
+      "mesh_objects": 1,
+      "vertices": 1271,
+      "triangles": 1920,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_glue-stick"
+      ],
+      "bbox_min_m": [
+        -0.0135,
+        -0.0135,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.0135,
+        0.0135,
+        0.093
+      ],
+      "dimensions_m": [
+        0.027,
+        0.027,
+        0.093
+      ]
+    }
+  }
+}

@@ -397,6 +397,85 @@
         "url": "https://cc0-assets.nayuengin.dev/props/andon-floor-lantern/a4c7a1db/andon-floor-lantern.zip"
       }
     },
+    "bath-salts-jar": {
+      "hash": "77db2fa7",
+      "files": {
+        "fbx": {
+          "file": "bath-salts-jar.fbx",
+          "bytes": 146748,
+          "sha256": "3c5e9ef7eac17f97eecbca46da763ec16e38d5c2d98c654dc576101e319b6018",
+          "url": "https://cc0-assets.nayuengin.dev/props/bath-salts-jar/77db2fa7/bath-salts-jar.fbx"
+        },
+        "lod1": {
+          "file": "bath-salts-jar_lod1.fbx",
+          "bytes": 110652,
+          "sha256": "57606bbed5001de222ce7f4b0f48f80ac08d22fd346ee58b5724a2095f837ded",
+          "url": "https://cc0-assets.nayuengin.dev/props/bath-salts-jar/77db2fa7/bath-salts-jar_lod1.fbx"
+        },
+        "collider": {
+          "file": "bath-salts-jar_collider.fbx",
+          "bytes": 14220,
+          "sha256": "08940e988fc1b4318fe52e020a69265118daca84a2b17e7cc02c090016a1b424",
+          "url": "https://cc0-assets.nayuengin.dev/props/bath-salts-jar/77db2fa7/bath-salts-jar_collider.fbx"
+        },
+        "glb": {
+          "file": "bath-salts-jar.glb",
+          "bytes": 2000256,
+          "sha256": "32bf016640a476ff89127b6095cb86b60181bb9c05aabd008eb5c140e5294722",
+          "url": "https://cc0-assets.nayuengin.dev/props/bath-salts-jar/77db2fa7/bath-salts-jar.glb"
+        },
+        "unitypackage": {
+          "file": "bath-salts-jar.unitypackage",
+          "bytes": 1871914,
+          "sha256": "26e7cc1f9aa21104dcfb387ea5ddbd44bcf97fe3c74ca024f567cff351f945c9",
+          "url": "https://cc0-assets.nayuengin.dev/props/bath-salts-jar/77db2fa7/bath-salts-jar.unitypackage"
+        }
+      },
+      "previews": {
+        "back": {
+          "file": "back.webp",
+          "bytes": 4436,
+          "sha256": "e4436ac7b44e9617c17c658e2bc42ed2c52cd6b5d571bd5325b4a41b13e60825",
+          "url": "https://cc0-assets.nayuengin.dev/props/bath-salts-jar/77db2fa7/previews/back.webp"
+        },
+        "closeup": {
+          "file": "closeup.webp",
+          "bytes": 4278,
+          "sha256": "762585ab75a3b7b16f2181500b91f853639f156e829ea86f615e5f546d23c7fe",
+          "url": "https://cc0-assets.nayuengin.dev/props/bath-salts-jar/77db2fa7/previews/closeup.webp"
+        },
+        "front": {
+          "file": "front.webp",
+          "bytes": 4696,
+          "sha256": "d7ea39c4b2af2e2abe3141b6308cebf4de78dc001df23526ccbf4b4272eadffa",
+          "url": "https://cc0-assets.nayuengin.dev/props/bath-salts-jar/77db2fa7/previews/front.webp"
+        },
+        "hero": {
+          "file": "hero.webp",
+          "bytes": 9418,
+          "sha256": "c580d1b332e353e5899005001d4673100a520720e0a3ed29dff12a5ac4d8a336",
+          "url": "https://cc0-assets.nayuengin.dev/props/bath-salts-jar/77db2fa7/previews/hero.webp"
+        },
+        "side": {
+          "file": "side.webp",
+          "bytes": 4248,
+          "sha256": "edb27e01367cdd44029555b234127b51dc174c09b4d0c629ee0cfacf6c1c8486",
+          "url": "https://cc0-assets.nayuengin.dev/props/bath-salts-jar/77db2fa7/previews/side.webp"
+        },
+        "top": {
+          "file": "top.webp",
+          "bytes": 4510,
+          "sha256": "e7d21f86518e77901a1150d0751da9cab7ccec9217a7d2b8cd4a6b5418784a0e",
+          "url": "https://cc0-assets.nayuengin.dev/props/bath-salts-jar/77db2fa7/previews/top.webp"
+        }
+      },
+      "bundle_zip": {
+        "file": "bath-salts-jar.zip",
+        "bytes": 5967544,
+        "sha256": "ed7bc9dd8b52afd24aaf68d146a39ca6652d24d0fde498da9c866ba43cf5fd77",
+        "url": "https://cc0-assets.nayuengin.dev/props/bath-salts-jar/77db2fa7/bath-salts-jar.zip"
+      }
+    },
     "bath-water-bucket": {
       "hash": "2ccffd6f",
       "files": {
@@ -1106,6 +1185,164 @@
         "bytes": 8378378,
         "sha256": "82c4827b544ae2cd97391a4d7407f7f267ef79878c96762571ee639dbeedaeea",
         "url": "https://cc0-assets.nayuengin.dev/props/brass-bankers-lamp/4edabe94/brass-bankers-lamp.zip"
+      }
+    },
+    "brass-plumb-bob": {
+      "hash": "42bf3d25",
+      "files": {
+        "fbx": {
+          "file": "brass-plumb-bob.fbx",
+          "bytes": 151564,
+          "sha256": "809765d752265c556cf4b2cd84ba02f95225b21debfca3ffd80c7f79a9d23f91",
+          "url": "https://cc0-assets.nayuengin.dev/props/brass-plumb-bob/42bf3d25/brass-plumb-bob.fbx"
+        },
+        "lod1": {
+          "file": "brass-plumb-bob_lod1.fbx",
+          "bytes": 140028,
+          "sha256": "55355aee5fb99dee94cb5d251648173c9d090e745f8de677c96356fbbd46a6c4",
+          "url": "https://cc0-assets.nayuengin.dev/props/brass-plumb-bob/42bf3d25/brass-plumb-bob_lod1.fbx"
+        },
+        "collider": {
+          "file": "brass-plumb-bob_collider.fbx",
+          "bytes": 30332,
+          "sha256": "c12e9aa6d7e06b088bd922c9d5ebb121ee56b5163bcb42494b323c9213b0902e",
+          "url": "https://cc0-assets.nayuengin.dev/props/brass-plumb-bob/42bf3d25/brass-plumb-bob_collider.fbx"
+        },
+        "glb": {
+          "file": "brass-plumb-bob.glb",
+          "bytes": 2805092,
+          "sha256": "e097d1f6ff1a34cb0e86c3ac50d445e3ec27490b3185e05669f1c673511d9bca",
+          "url": "https://cc0-assets.nayuengin.dev/props/brass-plumb-bob/42bf3d25/brass-plumb-bob.glb"
+        },
+        "unitypackage": {
+          "file": "brass-plumb-bob.unitypackage",
+          "bytes": 2779574,
+          "sha256": "8c0bfafb83c5822f24865ffeccfc1963940fafc4006af9a3fad4ca75eea28f1f",
+          "url": "https://cc0-assets.nayuengin.dev/props/brass-plumb-bob/42bf3d25/brass-plumb-bob.unitypackage"
+        }
+      },
+      "previews": {
+        "back": {
+          "file": "back.webp",
+          "bytes": 3658,
+          "sha256": "70f6d9b83aaf4c8007399d893e4d232f7aaa70a43cd5dad62f2f73765aaf6f0e",
+          "url": "https://cc0-assets.nayuengin.dev/props/brass-plumb-bob/42bf3d25/previews/back.webp"
+        },
+        "closeup": {
+          "file": "closeup.webp",
+          "bytes": 4552,
+          "sha256": "a5276b3d5f3595577ac62fce56ddf7273fc547a4b7538a12eab48c66abdd8435",
+          "url": "https://cc0-assets.nayuengin.dev/props/brass-plumb-bob/42bf3d25/previews/closeup.webp"
+        },
+        "front": {
+          "file": "front.webp",
+          "bytes": 3836,
+          "sha256": "51533a8a4b51448dfdaba7f3055db6965a157b9bbdbffda5addd2acb59fbc596",
+          "url": "https://cc0-assets.nayuengin.dev/props/brass-plumb-bob/42bf3d25/previews/front.webp"
+        },
+        "hero": {
+          "file": "hero.webp",
+          "bytes": 6364,
+          "sha256": "47cafb7cd48f3a4606e42916aa3dcb6acab875781f05627c8451a092b9893916",
+          "url": "https://cc0-assets.nayuengin.dev/props/brass-plumb-bob/42bf3d25/previews/hero.webp"
+        },
+        "side": {
+          "file": "side.webp",
+          "bytes": 2630,
+          "sha256": "39ed8bf0116c3d290e13d9b798b12b72ba7b9041f8c9e144b7bbec55420ccca4",
+          "url": "https://cc0-assets.nayuengin.dev/props/brass-plumb-bob/42bf3d25/previews/side.webp"
+        },
+        "top": {
+          "file": "top.webp",
+          "bytes": 3234,
+          "sha256": "63e781db5433cf29e729e1f80bf6713f68d35dcfb7452bd3043af510f05af06d",
+          "url": "https://cc0-assets.nayuengin.dev/props/brass-plumb-bob/42bf3d25/previews/top.webp"
+        }
+      },
+      "bundle_zip": {
+        "file": "brass-plumb-bob.zip",
+        "bytes": 8775486,
+        "sha256": "65d507006a2eaff176ed06ffdd402721cb269c246abb1098d8292b599797c796",
+        "url": "https://cc0-assets.nayuengin.dev/props/brass-plumb-bob/42bf3d25/brass-plumb-bob.zip"
+      }
+    },
+    "business-card-holder": {
+      "hash": "7a5484a7",
+      "files": {
+        "fbx": {
+          "file": "business-card-holder.fbx",
+          "bytes": 157932,
+          "sha256": "157b68ca36b38cd3c099efa23315eabe387348a90534e58e1f5269cd98a25fbf",
+          "url": "https://cc0-assets.nayuengin.dev/props/business-card-holder/7a5484a7/business-card-holder.fbx"
+        },
+        "lod1": {
+          "file": "business-card-holder_lod1.fbx",
+          "bytes": 106924,
+          "sha256": "0e319690dcfa825ab189a9744c8bcda8a52a2fa9481b8c29493e8c9d68ebfad2",
+          "url": "https://cc0-assets.nayuengin.dev/props/business-card-holder/7a5484a7/business-card-holder_lod1.fbx"
+        },
+        "collider": {
+          "file": "business-card-holder_collider.fbx",
+          "bytes": 19116,
+          "sha256": "821b131f271d3325c625c9103e1918683a358aacc17b59563716ccf3de896871",
+          "url": "https://cc0-assets.nayuengin.dev/props/business-card-holder/7a5484a7/business-card-holder_collider.fbx"
+        },
+        "glb": {
+          "file": "business-card-holder.glb",
+          "bytes": 3170216,
+          "sha256": "e954e4493f64fd8c5f30d703e739d8659887e79300ff39ccd40c14e3b270003a",
+          "url": "https://cc0-assets.nayuengin.dev/props/business-card-holder/7a5484a7/business-card-holder.glb"
+        },
+        "unitypackage": {
+          "file": "business-card-holder.unitypackage",
+          "bytes": 3001819,
+          "sha256": "97d22c086ab2092f899c554407ddf94ce00763758ffb3467d7bc3960548ca7ed",
+          "url": "https://cc0-assets.nayuengin.dev/props/business-card-holder/7a5484a7/business-card-holder.unitypackage"
+        }
+      },
+      "previews": {
+        "back": {
+          "file": "back.webp",
+          "bytes": 3062,
+          "sha256": "901ba17a6130c8b43340989f2cdf20963dbbb5bb0b4a08d476f3423740cee8a5",
+          "url": "https://cc0-assets.nayuengin.dev/props/business-card-holder/7a5484a7/previews/back.webp"
+        },
+        "closeup": {
+          "file": "closeup.webp",
+          "bytes": 12528,
+          "sha256": "b28258cc45ce1826d5a0acfe22258dd92259e387f589a2d0651346cb4c91aa25",
+          "url": "https://cc0-assets.nayuengin.dev/props/business-card-holder/7a5484a7/previews/closeup.webp"
+        },
+        "front": {
+          "file": "front.webp",
+          "bytes": 3324,
+          "sha256": "7cf535f3e12edfbad980c5417cbe2213796ac57fe1126de1f147a7195cc36e03",
+          "url": "https://cc0-assets.nayuengin.dev/props/business-card-holder/7a5484a7/previews/front.webp"
+        },
+        "hero": {
+          "file": "hero.webp",
+          "bytes": 11034,
+          "sha256": "d8c25b63bf4b5828a63f444db49c38dc6c65c50c007141bfef527079d26b69f1",
+          "url": "https://cc0-assets.nayuengin.dev/props/business-card-holder/7a5484a7/previews/hero.webp"
+        },
+        "side": {
+          "file": "side.webp",
+          "bytes": 3416,
+          "sha256": "ec36bef86f31031b7650d972344bfc8a322a8ce335baee88631ffee66c178bf0",
+          "url": "https://cc0-assets.nayuengin.dev/props/business-card-holder/7a5484a7/previews/side.webp"
+        },
+        "top": {
+          "file": "top.webp",
+          "bytes": 3410,
+          "sha256": "81824b6476f1b35db652f2401bcce8795c9cf8b48a2df5e198256d4e341d802c",
+          "url": "https://cc0-assets.nayuengin.dev/props/business-card-holder/7a5484a7/previews/top.webp"
+        }
+      },
+      "bundle_zip": {
+        "file": "business-card-holder.zip",
+        "bytes": 9621563,
+        "sha256": "f790f74cd0fffd8097d5015a724af00c740d4893f82738cb700149691ccbd011",
+        "url": "https://cc0-assets.nayuengin.dev/props/business-card-holder/7a5484a7/business-card-holder.zip"
       }
     },
     "calligraphy-inkstone": {
@@ -3715,6 +3952,85 @@
         "url": "https://cc0-assets.nayuengin.dev/props/fishing-float/77cfe994/fishing-float.zip"
       }
     },
+    "flathead-screwdriver": {
+      "hash": "7d86aca3",
+      "files": {
+        "fbx": {
+          "file": "flathead-screwdriver.fbx",
+          "bytes": 145404,
+          "sha256": "e5643d9e55c91fffeb6492cf5fcae2050b90b4e2ccd45a89b7e92d7ffe5cbe8f",
+          "url": "https://cc0-assets.nayuengin.dev/props/flathead-screwdriver/7d86aca3/flathead-screwdriver.fbx"
+        },
+        "lod1": {
+          "file": "flathead-screwdriver_lod1.fbx",
+          "bytes": 128492,
+          "sha256": "660d3e2e063dce4b2c803219be2477cb890e7afb0d47fbd63acfa3eb0fbc7148",
+          "url": "https://cc0-assets.nayuengin.dev/props/flathead-screwdriver/7d86aca3/flathead-screwdriver_lod1.fbx"
+        },
+        "collider": {
+          "file": "flathead-screwdriver_collider.fbx",
+          "bytes": 41804,
+          "sha256": "c784db75ed77a8c55e7f60089fa814409522446b8fb07fb953853414f825c594",
+          "url": "https://cc0-assets.nayuengin.dev/props/flathead-screwdriver/7d86aca3/flathead-screwdriver_collider.fbx"
+        },
+        "glb": {
+          "file": "flathead-screwdriver.glb",
+          "bytes": 3506988,
+          "sha256": "dab57a9d5063891f815eca0628e6cd9df308c37e08349d53dc3a001470e43520",
+          "url": "https://cc0-assets.nayuengin.dev/props/flathead-screwdriver/7d86aca3/flathead-screwdriver.glb"
+        },
+        "unitypackage": {
+          "file": "flathead-screwdriver.unitypackage",
+          "bytes": 3445233,
+          "sha256": "99ce2c12d361635b541f10c5a0ca8dcfc904a0d704173ec5f79650d41cb334e9",
+          "url": "https://cc0-assets.nayuengin.dev/props/flathead-screwdriver/7d86aca3/flathead-screwdriver.unitypackage"
+        }
+      },
+      "previews": {
+        "back": {
+          "file": "back.webp",
+          "bytes": 3802,
+          "sha256": "de26fe08d310b48dc2f66e038161ebdb85d18d422b14080aaa125cee357a7b07",
+          "url": "https://cc0-assets.nayuengin.dev/props/flathead-screwdriver/7d86aca3/previews/back.webp"
+        },
+        "closeup": {
+          "file": "closeup.webp",
+          "bytes": 9154,
+          "sha256": "94a7fcfabedc0c93b3968c007126e4ef0c4441c5e52888db798f50cb5ee65cd0",
+          "url": "https://cc0-assets.nayuengin.dev/props/flathead-screwdriver/7d86aca3/previews/closeup.webp"
+        },
+        "front": {
+          "file": "front.webp",
+          "bytes": 3820,
+          "sha256": "83ddc2c6159c0cba608243b2b7af109cd464978572eece64992c3bcfa0cb2787",
+          "url": "https://cc0-assets.nayuengin.dev/props/flathead-screwdriver/7d86aca3/previews/front.webp"
+        },
+        "hero": {
+          "file": "hero.webp",
+          "bytes": 6678,
+          "sha256": "54f544c077c0c33e8d169745b81b204ef16deffb47fa9075815a9c4c70fc24d7",
+          "url": "https://cc0-assets.nayuengin.dev/props/flathead-screwdriver/7d86aca3/previews/hero.webp"
+        },
+        "side": {
+          "file": "side.webp",
+          "bytes": 3798,
+          "sha256": "3966ccc852c60bdaa9063c60ecc5d6355cd7bc21a1cf2f4fd1d71ff05844aae9",
+          "url": "https://cc0-assets.nayuengin.dev/props/flathead-screwdriver/7d86aca3/previews/side.webp"
+        },
+        "top": {
+          "file": "top.webp",
+          "bytes": 2416,
+          "sha256": "9174231d93ae22722c20da4636fad82660b5db2fb520c11cd93c475b80d359f8",
+          "url": "https://cc0-assets.nayuengin.dev/props/flathead-screwdriver/7d86aca3/previews/top.webp"
+        }
+      },
+      "bundle_zip": {
+        "file": "flathead-screwdriver.zip",
+        "bytes": 10851123,
+        "sha256": "bf279eb67ad71c60d7834b75f0bfe33c6782eb745eb4168e2607c858c307be62",
+        "url": "https://cc0-assets.nayuengin.dev/props/flathead-screwdriver/7d86aca3/flathead-screwdriver.zip"
+      }
+    },
     "floor-coat-rack": {
       "hash": "5a4fad4a",
       "files": {
@@ -4029,6 +4345,85 @@
         "bytes": 8078945,
         "sha256": "90f7fc0489330c51509940947b78f46dca23ea65c3a7ba66119253c1c3d4c083",
         "url": "https://cc0-assets.nayuengin.dev/props/fukubukuro-lucky-bag/4993ce1a/fukubukuro-lucky-bag.zip"
+      }
+    },
+    "glue-stick": {
+      "hash": "7e3dbb89",
+      "files": {
+        "fbx": {
+          "file": "glue-stick.fbx",
+          "bytes": 135932,
+          "sha256": "8518652c4a9c18a120bd4576ad1efbdb2da4d23fdb6bbd57fe7d3ce2fcacd86e",
+          "url": "https://cc0-assets.nayuengin.dev/props/glue-stick/7e3dbb89/glue-stick.fbx"
+        },
+        "lod1": {
+          "file": "glue-stick_lod1.fbx",
+          "bytes": 97468,
+          "sha256": "c07222cb1d0b1004add6bab75d1f58cb023ec5a36bfaf4519bfe723a73102c66",
+          "url": "https://cc0-assets.nayuengin.dev/props/glue-stick/7e3dbb89/glue-stick_lod1.fbx"
+        },
+        "collider": {
+          "file": "glue-stick_collider.fbx",
+          "bytes": 14220,
+          "sha256": "28c9b414b5fea29d3abe28425d1e5e6ac3f4b1ba6faa5975f8ea511ed6746ba3",
+          "url": "https://cc0-assets.nayuengin.dev/props/glue-stick/7e3dbb89/glue-stick_collider.fbx"
+        },
+        "glb": {
+          "file": "glue-stick.glb",
+          "bytes": 2393564,
+          "sha256": "a47d47a4b7c93a796d18577b150dffc6cb38f54e69af43c2b850441e36992650",
+          "url": "https://cc0-assets.nayuengin.dev/props/glue-stick/7e3dbb89/glue-stick.glb"
+        },
+        "unitypackage": {
+          "file": "glue-stick.unitypackage",
+          "bytes": 2262693,
+          "sha256": "ddfcf1b8f81181e8d7346f5ea28e0d0a85cb946f6df3779e0335eaa92d12f207",
+          "url": "https://cc0-assets.nayuengin.dev/props/glue-stick/7e3dbb89/glue-stick.unitypackage"
+        }
+      },
+      "previews": {
+        "back": {
+          "file": "back.webp",
+          "bytes": 4196,
+          "sha256": "8d35ff6314ee4ed650428e7b06ac56ba8e29436f1458286bfaf39a9449bee39d",
+          "url": "https://cc0-assets.nayuengin.dev/props/glue-stick/7e3dbb89/previews/back.webp"
+        },
+        "closeup": {
+          "file": "closeup.webp",
+          "bytes": 5388,
+          "sha256": "0cdf84292030ce3ec8e5958e110f81dd463a8ee2a80d38674054c9dfbccd3b59",
+          "url": "https://cc0-assets.nayuengin.dev/props/glue-stick/7e3dbb89/previews/closeup.webp"
+        },
+        "front": {
+          "file": "front.webp",
+          "bytes": 4430,
+          "sha256": "bfdbcbe4eeb946691f60873a19892641fbd1c87b62cc220f488eb692a9842594",
+          "url": "https://cc0-assets.nayuengin.dev/props/glue-stick/7e3dbb89/previews/front.webp"
+        },
+        "hero": {
+          "file": "hero.webp",
+          "bytes": 7650,
+          "sha256": "93814dfb89dad17762b3c2c7b29bd9e5095588212edadd7287a4e8e5af05599b",
+          "url": "https://cc0-assets.nayuengin.dev/props/glue-stick/7e3dbb89/previews/hero.webp"
+        },
+        "side": {
+          "file": "side.webp",
+          "bytes": 3942,
+          "sha256": "117df35a312b38a4b6597af902a70ccfd2d6e86d56896b9a0643418ac960ed7b",
+          "url": "https://cc0-assets.nayuengin.dev/props/glue-stick/7e3dbb89/previews/side.webp"
+        },
+        "top": {
+          "file": "top.webp",
+          "bytes": 3532,
+          "sha256": "ae7d1b977c96c4404d4c1063948a9aee388ab0428c413889676baf78b53bcb12",
+          "url": "https://cc0-assets.nayuengin.dev/props/glue-stick/7e3dbb89/previews/top.webp"
+        }
+      },
+      "bundle_zip": {
+        "file": "glue-stick.zip",
+        "bytes": 7265469,
+        "sha256": "85d4f046c7aab073ec170802435dc722d22012a0b167f328ff434e78c9226f63",
+        "url": "https://cc0-assets.nayuengin.dev/props/glue-stick/7e3dbb89/glue-stick.zip"
       }
     },
     "gold-byobu-screen": {
@@ -4424,6 +4819,85 @@
         "bytes": 3402641,
         "sha256": "4f7a80e8a1068f908c760b8366f06aad67fda577cb5d812ab1ac997892243444",
         "url": "https://cc0-assets.nayuengin.dev/props/hand-mirror/4abea352/hand-mirror.zip"
+      }
+    },
+    "handheld-microphone": {
+      "hash": "c0b968a3",
+      "files": {
+        "fbx": {
+          "file": "handheld-microphone.fbx",
+          "bytes": 148780,
+          "sha256": "7fcac080e2e1820341dc1750c41c22231ad4baef38a0bfc2f4c20c4a5534fa2a",
+          "url": "https://cc0-assets.nayuengin.dev/props/handheld-microphone/c0b968a3/handheld-microphone.fbx"
+        },
+        "lod1": {
+          "file": "handheld-microphone_lod1.fbx",
+          "bytes": 106556,
+          "sha256": "853d195e28fb3c78e92a527f3e28a92b0a0dc23b34b5109428176f626059b1a2",
+          "url": "https://cc0-assets.nayuengin.dev/props/handheld-microphone/c0b968a3/handheld-microphone_lod1.fbx"
+        },
+        "collider": {
+          "file": "handheld-microphone_collider.fbx",
+          "bytes": 15132,
+          "sha256": "988335182e622ba09526027452d22c988b359e7df9c9788346e8429573551303",
+          "url": "https://cc0-assets.nayuengin.dev/props/handheld-microphone/c0b968a3/handheld-microphone_collider.fbx"
+        },
+        "glb": {
+          "file": "handheld-microphone.glb",
+          "bytes": 3427224,
+          "sha256": "157aa3c16a8903930232ccb05e543379fcc71640285e444aabd8b3c5736a74a9",
+          "url": "https://cc0-assets.nayuengin.dev/props/handheld-microphone/c0b968a3/handheld-microphone.glb"
+        },
+        "unitypackage": {
+          "file": "handheld-microphone.unitypackage",
+          "bytes": 3541240,
+          "sha256": "8b553b2a3920bcefd9926f566c5854344f6137390b9eecbf754857414a381165",
+          "url": "https://cc0-assets.nayuengin.dev/props/handheld-microphone/c0b968a3/handheld-microphone.unitypackage"
+        }
+      },
+      "previews": {
+        "back": {
+          "file": "back.webp",
+          "bytes": 3400,
+          "sha256": "ee71916f34eecd416cef61cf4241b2719b6376a64a7dfd54665c0c2141c9aded",
+          "url": "https://cc0-assets.nayuengin.dev/props/handheld-microphone/c0b968a3/previews/back.webp"
+        },
+        "closeup": {
+          "file": "closeup.webp",
+          "bytes": 32368,
+          "sha256": "23be560e85303cce74b90b2d577b554e925bc8170e16c7221d49683f7c16428b",
+          "url": "https://cc0-assets.nayuengin.dev/props/handheld-microphone/c0b968a3/previews/closeup.webp"
+        },
+        "front": {
+          "file": "front.webp",
+          "bytes": 3222,
+          "sha256": "b425ceb50395eadee8e0563dd92757f5b79e5e524ad2f4b7f9a482790378022a",
+          "url": "https://cc0-assets.nayuengin.dev/props/handheld-microphone/c0b968a3/previews/front.webp"
+        },
+        "hero": {
+          "file": "hero.webp",
+          "bytes": 7786,
+          "sha256": "4deb79eddaa7fc5a0a757c97c6bef7a00b279bf6b84cd3e277f44de8066891a9",
+          "url": "https://cc0-assets.nayuengin.dev/props/handheld-microphone/c0b968a3/previews/hero.webp"
+        },
+        "side": {
+          "file": "side.webp",
+          "bytes": 3438,
+          "sha256": "e8e61d9aaee810ad19c7574bd2e3c54d8d3e9a6d64f0ff5fbff55440cf2e2c2b",
+          "url": "https://cc0-assets.nayuengin.dev/props/handheld-microphone/c0b968a3/previews/side.webp"
+        },
+        "top": {
+          "file": "top.webp",
+          "bytes": 3628,
+          "sha256": "e1416a0026b3f5326feb8101dd5ebad8580d1f7ac796b2680e921d63d073d799",
+          "url": "https://cc0-assets.nayuengin.dev/props/handheld-microphone/c0b968a3/previews/top.webp"
+        }
+      },
+      "bundle_zip": {
+        "file": "handheld-microphone.zip",
+        "bytes": 11174894,
+        "sha256": "6734442e23aaab87a5d6611f41a91a1b86a9fa1952c447f974d0e1bb0078c9ec",
+        "url": "https://cc0-assets.nayuengin.dev/props/handheld-microphone/c0b968a3/handheld-microphone.zip"
       }
     },
     "hardcover-book-stack": {
@@ -5208,6 +5682,85 @@
         "bytes": 2037669,
         "sha256": "71318fab43b3ed5b55eba3b8851c2249a08ecbaa7da1424938c3898a355a1da4",
         "url": "https://cc0-assets.nayuengin.dev/props/hishi-mochi/ab6b4214/hishi-mochi.zip"
+      }
+    },
+    "holiday-tree-topper": {
+      "hash": "21c67249",
+      "files": {
+        "fbx": {
+          "file": "holiday-tree-topper.fbx",
+          "bytes": 120844,
+          "sha256": "15edc20c12eab5c2d6cef7b3930c3cdfb29ea35944448df76f4e77ee1658270a",
+          "url": "https://cc0-assets.nayuengin.dev/props/holiday-tree-topper/21c67249/holiday-tree-topper.fbx"
+        },
+        "lod1": {
+          "file": "holiday-tree-topper_lod1.fbx",
+          "bytes": 88860,
+          "sha256": "f7a32a19d3375698fcb0803515225c1023553f479f0e30b337d7b45781dc4d4a",
+          "url": "https://cc0-assets.nayuengin.dev/props/holiday-tree-topper/21c67249/holiday-tree-topper_lod1.fbx"
+        },
+        "collider": {
+          "file": "holiday-tree-topper_collider.fbx",
+          "bytes": 104604,
+          "sha256": "f5413736d2e09fca03dce3268fb425912f349ba873ad1e74609e889d8b17ee6e",
+          "url": "https://cc0-assets.nayuengin.dev/props/holiday-tree-topper/21c67249/holiday-tree-topper_collider.fbx"
+        },
+        "glb": {
+          "file": "holiday-tree-topper.glb",
+          "bytes": 2212104,
+          "sha256": "5b536727d2af1a1e0711697fed0eb442cf39bd0d5c17144362bec47543fc5030",
+          "url": "https://cc0-assets.nayuengin.dev/props/holiday-tree-topper/21c67249/holiday-tree-topper.glb"
+        },
+        "unitypackage": {
+          "file": "holiday-tree-topper.unitypackage",
+          "bytes": 2261932,
+          "sha256": "b279ed74f225b1e0e290e65dfbfaa3f77319edaafc7d3dca8a2c86b94b3e2249",
+          "url": "https://cc0-assets.nayuengin.dev/props/holiday-tree-topper/21c67249/holiday-tree-topper.unitypackage"
+        }
+      },
+      "previews": {
+        "back": {
+          "file": "back.webp",
+          "bytes": 5872,
+          "sha256": "e5b38ef48fa65c3e17481e49227adf3aa5b03b422903d3e49805c218eefe37e3",
+          "url": "https://cc0-assets.nayuengin.dev/props/holiday-tree-topper/21c67249/previews/back.webp"
+        },
+        "closeup": {
+          "file": "closeup.webp",
+          "bytes": 10436,
+          "sha256": "db3ae23ac9d568852f61e279edf05dc762febc704d217cbdbb2916d8e4eba5d9",
+          "url": "https://cc0-assets.nayuengin.dev/props/holiday-tree-topper/21c67249/previews/closeup.webp"
+        },
+        "front": {
+          "file": "front.webp",
+          "bytes": 5940,
+          "sha256": "792339fa492c01faeef491d0c1faf68d9fac62253a50094b5a5f03c8d5d711a3",
+          "url": "https://cc0-assets.nayuengin.dev/props/holiday-tree-topper/21c67249/previews/front.webp"
+        },
+        "hero": {
+          "file": "hero.webp",
+          "bytes": 9236,
+          "sha256": "45374185626f2de1d05884f1e18a5f67859fbf3c37c309c3898564195867e31c",
+          "url": "https://cc0-assets.nayuengin.dev/props/holiday-tree-topper/21c67249/previews/hero.webp"
+        },
+        "side": {
+          "file": "side.webp",
+          "bytes": 3526,
+          "sha256": "0b4e370d4e2b579df05e30363dbad0b5328426de53815a2518cd9441d4b31583",
+          "url": "https://cc0-assets.nayuengin.dev/props/holiday-tree-topper/21c67249/previews/side.webp"
+        },
+        "top": {
+          "file": "top.webp",
+          "bytes": 3410,
+          "sha256": "8bee2bab9d5ae54429008e81415299c9549f08242052b403af770da9f2c4449b",
+          "url": "https://cc0-assets.nayuengin.dev/props/holiday-tree-topper/21c67249/previews/top.webp"
+        }
+      },
+      "bundle_zip": {
+        "file": "holiday-tree-topper.zip",
+        "bytes": 7093518,
+        "sha256": "efc1b7c42151286f59ece4f8b494d0db4eae402d87579f28f143c52082838724",
+        "url": "https://cc0-assets.nayuengin.dev/props/holiday-tree-topper/21c67249/holiday-tree-topper.zip"
       }
     },
     "industrial-bookshelf": {
@@ -7262,6 +7815,85 @@
         "bytes": 6053302,
         "sha256": "89bcbae225b7962cfa0e816c775bcb1be3373148a33c62464b3b3cf8ccc72208",
         "url": "https://cc0-assets.nayuengin.dev/props/miniature-hina-chest/0cf63fb0/miniature-hina-chest.zip"
+      }
+    },
+    "mushroom-table-lamp": {
+      "hash": "ee3d4711",
+      "files": {
+        "fbx": {
+          "file": "mushroom-table-lamp.fbx",
+          "bytes": 152572,
+          "sha256": "1f5f2511c28e8f074cb38941ed3ca7bfcfbb8f7b877014038171ab189af3ad04",
+          "url": "https://cc0-assets.nayuengin.dev/props/mushroom-table-lamp/ee3d4711/mushroom-table-lamp.fbx"
+        },
+        "lod1": {
+          "file": "mushroom-table-lamp_lod1.fbx",
+          "bytes": 112636,
+          "sha256": "ab4512d19a96213dc22ae664a75773425a0ad228a407d2696a1cb69860905f0c",
+          "url": "https://cc0-assets.nayuengin.dev/props/mushroom-table-lamp/ee3d4711/mushroom-table-lamp_lod1.fbx"
+        },
+        "collider": {
+          "file": "mushroom-table-lamp_collider.fbx",
+          "bytes": 21484,
+          "sha256": "158d36aca1be174dc56412d858974c440b29ef595a4e031c3e59727034c1c6f8",
+          "url": "https://cc0-assets.nayuengin.dev/props/mushroom-table-lamp/ee3d4711/mushroom-table-lamp_collider.fbx"
+        },
+        "glb": {
+          "file": "mushroom-table-lamp.glb",
+          "bytes": 1921800,
+          "sha256": "7e10da693afc85cd91d5a8c52066113a1a05407deae31cd9eedae17791b1e68d",
+          "url": "https://cc0-assets.nayuengin.dev/props/mushroom-table-lamp/ee3d4711/mushroom-table-lamp.glb"
+        },
+        "unitypackage": {
+          "file": "mushroom-table-lamp.unitypackage",
+          "bytes": 1843102,
+          "sha256": "1b9dac2a1f2afcc1f97dc7ef85fd9b8f6422c0cbc312f104fda512b8cd953eba",
+          "url": "https://cc0-assets.nayuengin.dev/props/mushroom-table-lamp/ee3d4711/mushroom-table-lamp.unitypackage"
+        }
+      },
+      "previews": {
+        "back": {
+          "file": "back.webp",
+          "bytes": 3484,
+          "sha256": "4dfd75b73e130dd172419a2bfe279c51e992b3d66e63275e2f2e32413a834640",
+          "url": "https://cc0-assets.nayuengin.dev/props/mushroom-table-lamp/ee3d4711/previews/back.webp"
+        },
+        "closeup": {
+          "file": "closeup.webp",
+          "bytes": 4260,
+          "sha256": "98b749129deec3b371af8d6d0ebed34b31cbf003e96e197bd63456279b45d9c6",
+          "url": "https://cc0-assets.nayuengin.dev/props/mushroom-table-lamp/ee3d4711/previews/closeup.webp"
+        },
+        "front": {
+          "file": "front.webp",
+          "bytes": 3402,
+          "sha256": "3c465d9834c3292cec64715bce8e636b2a84ec656c84418f6a870c60a87bdd6e",
+          "url": "https://cc0-assets.nayuengin.dev/props/mushroom-table-lamp/ee3d4711/previews/front.webp"
+        },
+        "hero": {
+          "file": "hero.webp",
+          "bytes": 5864,
+          "sha256": "1da0ff61daabdcc402cdcfcc6a9d9bab48bcfec94d28c8c0cd317be8beec0d77",
+          "url": "https://cc0-assets.nayuengin.dev/props/mushroom-table-lamp/ee3d4711/previews/hero.webp"
+        },
+        "side": {
+          "file": "side.webp",
+          "bytes": 3266,
+          "sha256": "a1232468db6b34e40f79b9e92ff0ee5572c7611a582daeb18d9dede6d3bf74f2",
+          "url": "https://cc0-assets.nayuengin.dev/props/mushroom-table-lamp/ee3d4711/previews/side.webp"
+        },
+        "top": {
+          "file": "top.webp",
+          "bytes": 2630,
+          "sha256": "d2d866801c22f529889fe88fe9b7a1d53442ab5a5f68d0bb38ec7a1695b78115",
+          "url": "https://cc0-assets.nayuengin.dev/props/mushroom-table-lamp/ee3d4711/previews/top.webp"
+        }
+      },
+      "bundle_zip": {
+        "file": "mushroom-table-lamp.zip",
+        "bytes": 5893705,
+        "sha256": "8741e9d88917da104e33430cc2a5e009db38c3c8e3992df372a2639609acdaeb",
+        "url": "https://cc0-assets.nayuengin.dev/props/mushroom-table-lamp/ee3d4711/mushroom-table-lamp.zip"
       }
     },
     "new-year-kite": {
@@ -9397,6 +10029,85 @@
         "url": "https://cc0-assets.nayuengin.dev/props/peach-blossom-sprig/f12f7237/peach-blossom-sprig.zip"
       }
     },
+    "pepper-mill": {
+      "hash": "f7c02577",
+      "files": {
+        "fbx": {
+          "file": "pepper-mill.fbx",
+          "bytes": 146204,
+          "sha256": "60fc05cff2ddfd2a7d4f52faa7035e59468a830306f26bf4a6a94765b4e34cfe",
+          "url": "https://cc0-assets.nayuengin.dev/props/pepper-mill/f7c02577/pepper-mill.fbx"
+        },
+        "lod1": {
+          "file": "pepper-mill_lod1.fbx",
+          "bytes": 122444,
+          "sha256": "5c25f5e8bc97e9662b544f1308a3c1ca2a02ebdb3e2a05cc8223d65fb429dbf4",
+          "url": "https://cc0-assets.nayuengin.dev/props/pepper-mill/f7c02577/pepper-mill_lod1.fbx"
+        },
+        "collider": {
+          "file": "pepper-mill_collider.fbx",
+          "bytes": 14252,
+          "sha256": "397128ac58cdfe0b9d7b2af85f18d56d50a11546a646b0f851565e130854820f",
+          "url": "https://cc0-assets.nayuengin.dev/props/pepper-mill/f7c02577/pepper-mill_collider.fbx"
+        },
+        "glb": {
+          "file": "pepper-mill.glb",
+          "bytes": 1470140,
+          "sha256": "d94d19c50568d7e47f39b691d9f78962d9aa57b77a4bacae462a9fa09a7b93bc",
+          "url": "https://cc0-assets.nayuengin.dev/props/pepper-mill/f7c02577/pepper-mill.glb"
+        },
+        "unitypackage": {
+          "file": "pepper-mill.unitypackage",
+          "bytes": 1352204,
+          "sha256": "1eb7d7f5326171f4f587e0c7945c8b5a3874f69f351d83216d74f89df197b4aa",
+          "url": "https://cc0-assets.nayuengin.dev/props/pepper-mill/f7c02577/pepper-mill.unitypackage"
+        }
+      },
+      "previews": {
+        "back": {
+          "file": "back.webp",
+          "bytes": 4420,
+          "sha256": "e5fa54a294481330f2d5b90c4d8b4c636aacd3e44baea6179db298c410d90e13",
+          "url": "https://cc0-assets.nayuengin.dev/props/pepper-mill/f7c02577/previews/back.webp"
+        },
+        "closeup": {
+          "file": "closeup.webp",
+          "bytes": 9122,
+          "sha256": "7ed26f0713ab86fde1f797a46537fb0e6d8d85ee7a3fc8205d35a053296a6a52",
+          "url": "https://cc0-assets.nayuengin.dev/props/pepper-mill/f7c02577/previews/closeup.webp"
+        },
+        "front": {
+          "file": "front.webp",
+          "bytes": 4474,
+          "sha256": "9f5346b0e74acdc49441ba5f2b4c01edc7fa12f08f56c7760231e30ed6ad7f34",
+          "url": "https://cc0-assets.nayuengin.dev/props/pepper-mill/f7c02577/previews/front.webp"
+        },
+        "hero": {
+          "file": "hero.webp",
+          "bytes": 7710,
+          "sha256": "6744a37acd3572447c96a7aab8bcfac0b840f8f7648954390b587aa6bcf2d04b",
+          "url": "https://cc0-assets.nayuengin.dev/props/pepper-mill/f7c02577/previews/hero.webp"
+        },
+        "side": {
+          "file": "side.webp",
+          "bytes": 4404,
+          "sha256": "55bd84423624bb6f7bef32b6866d306c4494410df20cb3dd42803c61277c981d",
+          "url": "https://cc0-assets.nayuengin.dev/props/pepper-mill/f7c02577/previews/side.webp"
+        },
+        "top": {
+          "file": "top.webp",
+          "bytes": 2872,
+          "sha256": "cb82071b0c2a5d4cbe636c5c2a6dc5b988da2d68175d9bda444d55805a8a708f",
+          "url": "https://cc0-assets.nayuengin.dev/props/pepper-mill/f7c02577/previews/top.webp"
+        }
+      },
+      "bundle_zip": {
+        "file": "pepper-mill.zip",
+        "bytes": 4328365,
+        "sha256": "e1744f4e8cb5ba627a2916b902aa3f0e643f223d30ed0dd39c73e4ab187749ee",
+        "url": "https://cc0-assets.nayuengin.dev/props/pepper-mill/f7c02577/pepper-mill.zip"
+      }
+    },
     "pine-chopstick-rest": {
       "hash": "e038ab6c",
       "files": {
@@ -10108,6 +10819,85 @@
         "url": "https://cc0-assets.nayuengin.dev/props/roasted-bean-masu/db5556c6/roasted-bean-masu.zip"
       }
     },
+    "rolling-pin": {
+      "hash": "457efa99",
+      "files": {
+        "fbx": {
+          "file": "rolling-pin.fbx",
+          "bytes": 147868,
+          "sha256": "03e17be83f4178f800ac5d8a91c3d1a96ce182ed1503df5755a8950a4d365362",
+          "url": "https://cc0-assets.nayuengin.dev/props/rolling-pin/457efa99/rolling-pin.fbx"
+        },
+        "lod1": {
+          "file": "rolling-pin_lod1.fbx",
+          "bytes": 125276,
+          "sha256": "470602d360c0e4f07ec6a536d38fc7fb5bcf7e1e327c7fe2f16a4eedaa12d7ca",
+          "url": "https://cc0-assets.nayuengin.dev/props/rolling-pin/457efa99/rolling-pin_lod1.fbx"
+        },
+        "collider": {
+          "file": "rolling-pin_collider.fbx",
+          "bytes": 38972,
+          "sha256": "23cb96dc08f9ed6646ae7cf5bea73580c16b8a6111b136727a6fa0f790880900",
+          "url": "https://cc0-assets.nayuengin.dev/props/rolling-pin/457efa99/rolling-pin_collider.fbx"
+        },
+        "glb": {
+          "file": "rolling-pin.glb",
+          "bytes": 3196776,
+          "sha256": "b0a07d74a277348867790e0357d29c3cd6d25cc219cf1fc1de247306705a10de",
+          "url": "https://cc0-assets.nayuengin.dev/props/rolling-pin/457efa99/rolling-pin.glb"
+        },
+        "unitypackage": {
+          "file": "rolling-pin.unitypackage",
+          "bytes": 3109024,
+          "sha256": "9c41069d773a391670d3843c57333ef3727ab978a6c1f433fb1639ecf66414dd",
+          "url": "https://cc0-assets.nayuengin.dev/props/rolling-pin/457efa99/rolling-pin.unitypackage"
+        }
+      },
+      "previews": {
+        "back": {
+          "file": "back.webp",
+          "bytes": 2410,
+          "sha256": "d62dfc523fe0e8604cf300f091cc16d679b9e775fe6f21e5eca88a4b34e4781e",
+          "url": "https://cc0-assets.nayuengin.dev/props/rolling-pin/457efa99/previews/back.webp"
+        },
+        "closeup": {
+          "file": "closeup.webp",
+          "bytes": 5560,
+          "sha256": "d410bf320e71067a6216288e5c667f221a49fa0f8a555f86c478a80612e33803",
+          "url": "https://cc0-assets.nayuengin.dev/props/rolling-pin/457efa99/previews/closeup.webp"
+        },
+        "front": {
+          "file": "front.webp",
+          "bytes": 2558,
+          "sha256": "9be7d6043e360fc74cf8f9875de32a370d5b0c3595e77ea92784bad23f5fe405",
+          "url": "https://cc0-assets.nayuengin.dev/props/rolling-pin/457efa99/previews/front.webp"
+        },
+        "hero": {
+          "file": "hero.webp",
+          "bytes": 4598,
+          "sha256": "5cc3005cf530231a3f9c0ca65afac652be064a5ebe2a1335830b1f2d98011652",
+          "url": "https://cc0-assets.nayuengin.dev/props/rolling-pin/457efa99/previews/hero.webp"
+        },
+        "side": {
+          "file": "side.webp",
+          "bytes": 1848,
+          "sha256": "fd93430f55f374a56e9c719f3876ca429ef10be6ba5779a42942e960d0b300ab",
+          "url": "https://cc0-assets.nayuengin.dev/props/rolling-pin/457efa99/previews/side.webp"
+        },
+        "top": {
+          "file": "top.webp",
+          "bytes": 2286,
+          "sha256": "949f055d561fa3ce51c6097a1fd75a0d5eab3b3da5b25f39fb8ae1dd17d813b5",
+          "url": "https://cc0-assets.nayuengin.dev/props/rolling-pin/457efa99/previews/top.webp"
+        }
+      },
+      "bundle_zip": {
+        "file": "rolling-pin.zip",
+        "bytes": 9866637,
+        "sha256": "351f945a2db176e03835b8b7aa151066b052e3e72ad40fe6a37f8d05355330fa",
+        "url": "https://cc0-assets.nayuengin.dev/props/rolling-pin/457efa99/rolling-pin.zip"
+      }
+    },
     "round-pedestal-table": {
       "hash": "d3c4852a",
       "files": {
@@ -10185,6 +10975,85 @@
         "bytes": 38238122,
         "sha256": "ed8fda6306f73dd1e26c17c4c1e45a895e8553ce963aa26ccc3562c221945349",
         "url": "https://cc0-assets.nayuengin.dev/props/round-pedestal-table/d3c4852a/round-pedestal-table.zip"
+      }
+    },
+    "rubber-eraser": {
+      "hash": "ddfd7a1c",
+      "files": {
+        "fbx": {
+          "file": "rubber-eraser.fbx",
+          "bytes": 140220,
+          "sha256": "2482325138f52b92ec0194adde392014e6d88ad9503605233572b998f8ca914c",
+          "url": "https://cc0-assets.nayuengin.dev/props/rubber-eraser/ddfd7a1c/rubber-eraser.fbx"
+        },
+        "lod1": {
+          "file": "rubber-eraser_lod1.fbx",
+          "bytes": 70092,
+          "sha256": "9eace12be2a13d3ca19c426e44f0e3bf3de54368afba4112d053f18119a282e0",
+          "url": "https://cc0-assets.nayuengin.dev/props/rubber-eraser/ddfd7a1c/rubber-eraser_lod1.fbx"
+        },
+        "collider": {
+          "file": "rubber-eraser_collider.fbx",
+          "bytes": 12092,
+          "sha256": "ce22c9d5ad5f346d9e1dc8176738f4a47732086712cf6d3f3fb008f73383c537",
+          "url": "https://cc0-assets.nayuengin.dev/props/rubber-eraser/ddfd7a1c/rubber-eraser_collider.fbx"
+        },
+        "glb": {
+          "file": "rubber-eraser.glb",
+          "bytes": 3822668,
+          "sha256": "859870a0264d1a28f767fe0aa22ff1acadc6e89304f090c77877b04d240c67ba",
+          "url": "https://cc0-assets.nayuengin.dev/props/rubber-eraser/ddfd7a1c/rubber-eraser.glb"
+        },
+        "unitypackage": {
+          "file": "rubber-eraser.unitypackage",
+          "bytes": 3684141,
+          "sha256": "0dfdb6a7dc283a67cdb91cae20438dae01f2a3bdb6ca5babcdad8aaa129ad9a2",
+          "url": "https://cc0-assets.nayuengin.dev/props/rubber-eraser/ddfd7a1c/rubber-eraser.unitypackage"
+        }
+      },
+      "previews": {
+        "back": {
+          "file": "back.webp",
+          "bytes": 2276,
+          "sha256": "3043d2116f28bec7922e85b8945c69fdedbf2f7d03d6be22431ea885c750726d",
+          "url": "https://cc0-assets.nayuengin.dev/props/rubber-eraser/ddfd7a1c/previews/back.webp"
+        },
+        "closeup": {
+          "file": "closeup.webp",
+          "bytes": 9932,
+          "sha256": "44249a0e80b6843f574bc1e0a65f2b49583b7bb5ed3ed101544e91092b82d016",
+          "url": "https://cc0-assets.nayuengin.dev/props/rubber-eraser/ddfd7a1c/previews/closeup.webp"
+        },
+        "front": {
+          "file": "front.webp",
+          "bytes": 2374,
+          "sha256": "ae56aa6701da1adfb284162766e2ea334647145cb1dc533ac9877f30c5b45d74",
+          "url": "https://cc0-assets.nayuengin.dev/props/rubber-eraser/ddfd7a1c/previews/front.webp"
+        },
+        "hero": {
+          "file": "hero.webp",
+          "bytes": 5720,
+          "sha256": "be46d99d0fc5161cd42b0b95a9af01e3ee3f0bf0f6fb64ed5b69767c2622fd66",
+          "url": "https://cc0-assets.nayuengin.dev/props/rubber-eraser/ddfd7a1c/previews/hero.webp"
+        },
+        "side": {
+          "file": "side.webp",
+          "bytes": 1572,
+          "sha256": "3e718e046fd56862da894cd39ebfa39b6c621309c253c6c5808cb663376a3b7e",
+          "url": "https://cc0-assets.nayuengin.dev/props/rubber-eraser/ddfd7a1c/previews/side.webp"
+        },
+        "top": {
+          "file": "top.webp",
+          "bytes": 2294,
+          "sha256": "9a3264214a971c58e3035cefd5d6e54e966e83a1b096b4ff184c5ddfd9da6b8f",
+          "url": "https://cc0-assets.nayuengin.dev/props/rubber-eraser/ddfd7a1c/previews/top.webp"
+        }
+      },
+      "bundle_zip": {
+        "file": "rubber-eraser.zip",
+        "bytes": 11691256,
+        "sha256": "24f711855b29f5cb7c4bf415664d0841f8ee85019ca5a561496fd2e41d487928",
+        "url": "https://cc0-assets.nayuengin.dev/props/rubber-eraser/ddfd7a1c/rubber-eraser.zip"
       }
     },
     "sardine-platter": {
@@ -11609,6 +12478,85 @@
         "url": "https://cc0-assets.nayuengin.dev/props/succulent-trio-tray/31f4e509/succulent-trio-tray.zip"
       }
     },
+    "sun-rune-monolith": {
+      "hash": "efd31a0e",
+      "files": {
+        "fbx": {
+          "file": "sun-rune-monolith.fbx",
+          "bytes": 322124,
+          "sha256": "030b12823b7777749cbd4244f32a6f4625bbf8ef78b8249ff9e80e9c00c608d2",
+          "url": "https://cc0-assets.nayuengin.dev/props/sun-rune-monolith/efd31a0e/sun-rune-monolith.fbx"
+        },
+        "lod1": {
+          "file": "sun-rune-monolith_lod1.fbx",
+          "bytes": 215900,
+          "sha256": "5004371b7ea8c2642d0310f4fcbeb3bdfbfcb9379fd98f94ea407a3ca0875dbd",
+          "url": "https://cc0-assets.nayuengin.dev/props/sun-rune-monolith/efd31a0e/sun-rune-monolith_lod1.fbx"
+        },
+        "collider": {
+          "file": "sun-rune-monolith_collider.fbx",
+          "bytes": 23884,
+          "sha256": "eff29ca3c2d1226a3a3e5c79ba84946a7b93df5fce55dfcb8e7096241d9f4b2f",
+          "url": "https://cc0-assets.nayuengin.dev/props/sun-rune-monolith/efd31a0e/sun-rune-monolith_collider.fbx"
+        },
+        "glb": {
+          "file": "sun-rune-monolith.glb",
+          "bytes": 16250104,
+          "sha256": "d6061927641e8dabbb9ab553bcbdfddfb8629d982e70e1fb2957e00e8a3d146b",
+          "url": "https://cc0-assets.nayuengin.dev/props/sun-rune-monolith/efd31a0e/sun-rune-monolith.glb"
+        },
+        "unitypackage": {
+          "file": "sun-rune-monolith.unitypackage",
+          "bytes": 15714671,
+          "sha256": "41038d384629ce3ea5e61be8eda9454e90bdcf6d8ce1935032cf7a9a53af0e2a",
+          "url": "https://cc0-assets.nayuengin.dev/props/sun-rune-monolith/efd31a0e/sun-rune-monolith.unitypackage"
+        }
+      },
+      "previews": {
+        "back": {
+          "file": "back.webp",
+          "bytes": 6378,
+          "sha256": "2cbd5f1a825b4700b76209f218c2f42b90ce062e7ebdfa6a2dfd0246c6448a28",
+          "url": "https://cc0-assets.nayuengin.dev/props/sun-rune-monolith/efd31a0e/previews/back.webp"
+        },
+        "closeup": {
+          "file": "closeup.webp",
+          "bytes": 20152,
+          "sha256": "eb451b589a826b487e577b955375dd0c1eb6bc8abcb706a9b9374cd01732a8cd",
+          "url": "https://cc0-assets.nayuengin.dev/props/sun-rune-monolith/efd31a0e/previews/closeup.webp"
+        },
+        "front": {
+          "file": "front.webp",
+          "bytes": 9382,
+          "sha256": "26a3b8488b77a4409257a0b09dd254c30f914d3a0f18f891e34b8c484dfacff8",
+          "url": "https://cc0-assets.nayuengin.dev/props/sun-rune-monolith/efd31a0e/previews/front.webp"
+        },
+        "hero": {
+          "file": "hero.webp",
+          "bytes": 21914,
+          "sha256": "a875730c9139a783a9773e5e93b0710259923b359efa1aea93fcba0defdf1907",
+          "url": "https://cc0-assets.nayuengin.dev/props/sun-rune-monolith/efd31a0e/previews/hero.webp"
+        },
+        "side": {
+          "file": "side.webp",
+          "bytes": 6288,
+          "sha256": "1224b14b9859abb8c82788a3e66f69c95c5eec91ce2cb3e9330d2e1db7ab42fe",
+          "url": "https://cc0-assets.nayuengin.dev/props/sun-rune-monolith/efd31a0e/previews/side.webp"
+        },
+        "top": {
+          "file": "top.webp",
+          "bytes": 5456,
+          "sha256": "08cab227e297e72d90de034986e305bddc5f11554b0a5b9fbf0484e61bac5c28",
+          "url": "https://cc0-assets.nayuengin.dev/props/sun-rune-monolith/efd31a0e/previews/top.webp"
+        }
+      },
+      "bundle_zip": {
+        "file": "sun-rune-monolith.zip",
+        "bytes": 49884600,
+        "sha256": "1c33134d318499fd12b6c5452c3ba59464a20b94db33d10a785b3d146e06adba",
+        "url": "https://cc0-assets.nayuengin.dev/props/sun-rune-monolith/efd31a0e/sun-rune-monolith.zip"
+      }
+    },
     "swivel-task-chair": {
       "hash": "7f446d33",
       "files": {
@@ -11923,6 +12871,85 @@
         "bytes": 22003638,
         "sha256": "fdfd12ec03246c34b71f9a90fb0b317c55c90550dd17dae747438b0848cfaac3",
         "url": "https://cc0-assets.nayuengin.dev/props/tatami-zaisu-chair/6c525ae5/tatami-zaisu-chair.zip"
+      }
+    },
+    "tent-mallet": {
+      "hash": "0bb219c6",
+      "files": {
+        "fbx": {
+          "file": "tent-mallet.fbx",
+          "bytes": 162108,
+          "sha256": "9d736b57ace85d45c10cd1a8063a0398f8b55493afaf37d448ce7c487658b382",
+          "url": "https://cc0-assets.nayuengin.dev/props/tent-mallet/0bb219c6/tent-mallet.fbx"
+        },
+        "lod1": {
+          "file": "tent-mallet_lod1.fbx",
+          "bytes": 107100,
+          "sha256": "c765faefe6e219a54aca4bc51e657d66fb6571a3872d4785c02df6b9a1edc194",
+          "url": "https://cc0-assets.nayuengin.dev/props/tent-mallet/0bb219c6/tent-mallet_lod1.fbx"
+        },
+        "collider": {
+          "file": "tent-mallet_collider.fbx",
+          "bytes": 45500,
+          "sha256": "480d4871b397cfdb8525eeba2fe637a95ab1b1dd49f3aa9eb628a967c91c0195",
+          "url": "https://cc0-assets.nayuengin.dev/props/tent-mallet/0bb219c6/tent-mallet_collider.fbx"
+        },
+        "glb": {
+          "file": "tent-mallet.glb",
+          "bytes": 2724860,
+          "sha256": "054c1f4361836562dd56140b45775b1d38b746331717d0c796b369bbea8f33dd",
+          "url": "https://cc0-assets.nayuengin.dev/props/tent-mallet/0bb219c6/tent-mallet.glb"
+        },
+        "unitypackage": {
+          "file": "tent-mallet.unitypackage",
+          "bytes": 2658385,
+          "sha256": "815e175f8fbba3bc714369c10f47f97625fa71e7875aac8a8cb11595d24dbb11",
+          "url": "https://cc0-assets.nayuengin.dev/props/tent-mallet/0bb219c6/tent-mallet.unitypackage"
+        }
+      },
+      "previews": {
+        "back": {
+          "file": "back.webp",
+          "bytes": 2970,
+          "sha256": "f60a86e590c7ca9094bcc7a3583483366a8f39b79f9db0d35bc355decedf228a",
+          "url": "https://cc0-assets.nayuengin.dev/props/tent-mallet/0bb219c6/previews/back.webp"
+        },
+        "closeup": {
+          "file": "closeup.webp",
+          "bytes": 7014,
+          "sha256": "d8ea85b92a3c89b176ed211bb418ea40d8e57873f0d695661b0fef869f3f1335",
+          "url": "https://cc0-assets.nayuengin.dev/props/tent-mallet/0bb219c6/previews/closeup.webp"
+        },
+        "front": {
+          "file": "front.webp",
+          "bytes": 2926,
+          "sha256": "68cd219c972700e453d4a4c5089befd8182b7076407c41cc069e5408ff0146bd",
+          "url": "https://cc0-assets.nayuengin.dev/props/tent-mallet/0bb219c6/previews/front.webp"
+        },
+        "hero": {
+          "file": "hero.webp",
+          "bytes": 5462,
+          "sha256": "bdd6cb097cac3a95abc025b1cc1574b3a3b69bddad628b9bfe977eafac0cb038",
+          "url": "https://cc0-assets.nayuengin.dev/props/tent-mallet/0bb219c6/previews/hero.webp"
+        },
+        "side": {
+          "file": "side.webp",
+          "bytes": 2518,
+          "sha256": "29953b11cb0991e51c7c49476c9684761d541f2b6dfa633af3e77b15e722380e",
+          "url": "https://cc0-assets.nayuengin.dev/props/tent-mallet/0bb219c6/previews/side.webp"
+        },
+        "top": {
+          "file": "top.webp",
+          "bytes": 2172,
+          "sha256": "9c598f790f624e4f3c18f7c55a5d5ace07adbfccf73173add1e6a0174f10e6b8",
+          "url": "https://cc0-assets.nayuengin.dev/props/tent-mallet/0bb219c6/previews/top.webp"
+        }
+      },
+      "bundle_zip": {
+        "file": "tent-mallet.zip",
+        "bytes": 8316361,
+        "sha256": "797e771171fafa3c7f02c3b9efda47b313e7434cb8b8a77f357b58c0e1d4a73b",
+        "url": "https://cc0-assets.nayuengin.dev/props/tent-mallet/0bb219c6/tent-mallet.zip"
       }
     },
     "tiger-stripe-pouch": {
@@ -13426,6 +14453,85 @@
         "url": "https://cc0-assets.nayuengin.dev/props/wax-seal-stamp/92b4f9fa/wax-seal-stamp.zip"
       }
     },
+    "wheel-chock": {
+      "hash": "d778d960",
+      "files": {
+        "fbx": {
+          "file": "wheel-chock.fbx",
+          "bytes": 158060,
+          "sha256": "e7e03e76545160b677830554fd1ece15536232aa55cd6c091a0e31cad08ea967",
+          "url": "https://cc0-assets.nayuengin.dev/props/wheel-chock/d778d960/wheel-chock.fbx"
+        },
+        "lod1": {
+          "file": "wheel-chock_lod1.fbx",
+          "bytes": 43964,
+          "sha256": "ec772939a96f33f6b8660695efa474ca88947bf535201e4795441c859490235d",
+          "url": "https://cc0-assets.nayuengin.dev/props/wheel-chock/d778d960/wheel-chock_lod1.fbx"
+        },
+        "collider": {
+          "file": "wheel-chock_collider.fbx",
+          "bytes": 17308,
+          "sha256": "8add579cc48895e01d9d70e0f7275ba03c1d332ad5e880401ff2fcefc3c86e18",
+          "url": "https://cc0-assets.nayuengin.dev/props/wheel-chock/d778d960/wheel-chock_collider.fbx"
+        },
+        "glb": {
+          "file": "wheel-chock.glb",
+          "bytes": 3843148,
+          "sha256": "f15fccadab4a474ed857c0fbe08c40001458eaac66740cd30eb594e92b024918",
+          "url": "https://cc0-assets.nayuengin.dev/props/wheel-chock/d778d960/wheel-chock.glb"
+        },
+        "unitypackage": {
+          "file": "wheel-chock.unitypackage",
+          "bytes": 3738063,
+          "sha256": "03180ed38e4167d1363aee91e0dbe0717e5302bb78abf89bd006e5f1e8871314",
+          "url": "https://cc0-assets.nayuengin.dev/props/wheel-chock/d778d960/wheel-chock.unitypackage"
+        }
+      },
+      "previews": {
+        "back": {
+          "file": "back.webp",
+          "bytes": 4432,
+          "sha256": "48b0af4779b277c34d58e37aa505013ee69345feb4ea4351fe2743ec3576af97",
+          "url": "https://cc0-assets.nayuengin.dev/props/wheel-chock/d778d960/previews/back.webp"
+        },
+        "closeup": {
+          "file": "closeup.webp",
+          "bytes": 5134,
+          "sha256": "34e4caab3a8c26040f208de0a9004e0ece3b1adc7ff61329efea7eb9b9cb9c03",
+          "url": "https://cc0-assets.nayuengin.dev/props/wheel-chock/d778d960/previews/closeup.webp"
+        },
+        "front": {
+          "file": "front.webp",
+          "bytes": 4848,
+          "sha256": "b9e15e2f0749e299bf46a4d17c5be948e5e1d3940edc5dbb3cf9ae96f0a1d0a5",
+          "url": "https://cc0-assets.nayuengin.dev/props/wheel-chock/d778d960/previews/front.webp"
+        },
+        "hero": {
+          "file": "hero.webp",
+          "bytes": 8770,
+          "sha256": "dd54963dcb67c35d20dfb0af0b6b90d8526a8daef217ccad027ccd84df32a320",
+          "url": "https://cc0-assets.nayuengin.dev/props/wheel-chock/d778d960/previews/hero.webp"
+        },
+        "side": {
+          "file": "side.webp",
+          "bytes": 1860,
+          "sha256": "b6fe874af61c3741c6b608d9cecd2389b696527425446ad2c272640c50221b17",
+          "url": "https://cc0-assets.nayuengin.dev/props/wheel-chock/d778d960/previews/side.webp"
+        },
+        "top": {
+          "file": "top.webp",
+          "bytes": 3628,
+          "sha256": "5dc2d8f07087a37d61aa28497721ccefa6bafde117ea0d2385bd968ea11b2022",
+          "url": "https://cc0-assets.nayuengin.dev/props/wheel-chock/d778d960/previews/top.webp"
+        }
+      },
+      "bundle_zip": {
+        "file": "wheel-chock.zip",
+        "bytes": 11884874,
+        "sha256": "9baaed4b493e8d1ed922118dc6d4e54727e1fe2d52fb57ff49465fe1d940717e",
+        "url": "https://cc0-assets.nayuengin.dev/props/wheel-chock/d778d960/wheel-chock.zip"
+      }
+    },
     "wooden-bar-stool": {
       "hash": "af5138c0",
       "files": {
@@ -13742,6 +14848,85 @@
         "url": "https://cc0-assets.nayuengin.dev/props/wooden-ema-board/2912f097/wooden-ema-board.zip"
       }
     },
+    "wooden-handle-awl": {
+      "hash": "b8d4f497",
+      "files": {
+        "fbx": {
+          "file": "wooden-handle-awl.fbx",
+          "bytes": 147564,
+          "sha256": "3dc30d3c4880cbe4306e31144a466db2407869f52114ad41fd8e9aed280648a1",
+          "url": "https://cc0-assets.nayuengin.dev/props/wooden-handle-awl/b8d4f497/wooden-handle-awl.fbx"
+        },
+        "lod1": {
+          "file": "wooden-handle-awl_lod1.fbx",
+          "bytes": 126652,
+          "sha256": "b69b1af63cb21e0b1caf72cc410a8bbf7b8bd460d50dc0eeed6ff47dd27c3afc",
+          "url": "https://cc0-assets.nayuengin.dev/props/wooden-handle-awl/b8d4f497/wooden-handle-awl_lod1.fbx"
+        },
+        "collider": {
+          "file": "wooden-handle-awl_collider.fbx",
+          "bytes": 33740,
+          "sha256": "4d19b7ec668d452a401cf4946b9a8f09bae9f525dffe0c9d364298416a27a017",
+          "url": "https://cc0-assets.nayuengin.dev/props/wooden-handle-awl/b8d4f497/wooden-handle-awl_collider.fbx"
+        },
+        "glb": {
+          "file": "wooden-handle-awl.glb",
+          "bytes": 3262484,
+          "sha256": "eb4b99950637dbcb3313ee032f11bb19425e2b959741ac25e94698c440b321d9",
+          "url": "https://cc0-assets.nayuengin.dev/props/wooden-handle-awl/b8d4f497/wooden-handle-awl.glb"
+        },
+        "unitypackage": {
+          "file": "wooden-handle-awl.unitypackage",
+          "bytes": 3225259,
+          "sha256": "3e1027645295a6e9646a7105dc3219d419b6dde36548abb09bb2b8e7a9828c2c",
+          "url": "https://cc0-assets.nayuengin.dev/props/wooden-handle-awl/b8d4f497/wooden-handle-awl.unitypackage"
+        }
+      },
+      "previews": {
+        "back": {
+          "file": "back.webp",
+          "bytes": 3126,
+          "sha256": "15e807f734386214ab979ff648a639992b9c5ab54681ace11c8774c2d972e7af",
+          "url": "https://cc0-assets.nayuengin.dev/props/wooden-handle-awl/b8d4f497/previews/back.webp"
+        },
+        "closeup": {
+          "file": "closeup.webp",
+          "bytes": 9092,
+          "sha256": "dcf747f66a8a811777fea741ed13836f3b6e1d2add85d6e429d1585f51da415c",
+          "url": "https://cc0-assets.nayuengin.dev/props/wooden-handle-awl/b8d4f497/previews/closeup.webp"
+        },
+        "front": {
+          "file": "front.webp",
+          "bytes": 3166,
+          "sha256": "d0050260f2adb082fbdfb7b3bed987417ccf028131d9f8007ce7e4089e77171c",
+          "url": "https://cc0-assets.nayuengin.dev/props/wooden-handle-awl/b8d4f497/previews/front.webp"
+        },
+        "hero": {
+          "file": "hero.webp",
+          "bytes": 6630,
+          "sha256": "9e56bf6c4a1ce0b96c926d32468821839efcd444cbdf090b1a395b4e1b9a2a41",
+          "url": "https://cc0-assets.nayuengin.dev/props/wooden-handle-awl/b8d4f497/previews/hero.webp"
+        },
+        "side": {
+          "file": "side.webp",
+          "bytes": 3218,
+          "sha256": "8653b7ae7d2c749f9400917ed852460a22159176f3007fdc3547f99b76bfd21a",
+          "url": "https://cc0-assets.nayuengin.dev/props/wooden-handle-awl/b8d4f497/previews/side.webp"
+        },
+        "top": {
+          "file": "top.webp",
+          "bytes": 2446,
+          "sha256": "f07dd5dbda449c990d3633043523e77aa4aa68c715f60658d712421daaa56042",
+          "url": "https://cc0-assets.nayuengin.dev/props/wooden-handle-awl/b8d4f497/previews/top.webp"
+        }
+      },
+      "bundle_zip": {
+        "file": "wooden-handle-awl.zip",
+        "bytes": 10183116,
+        "sha256": "e4ee830c39a96f84579e0bfeb657f6c91ede23a2331ee0fc66d1be38d9c96fe8",
+        "url": "https://cc0-assets.nayuengin.dev/props/wooden-handle-awl/b8d4f497/wooden-handle-awl.zip"
+      }
+    },
     "wooden-mallet-chisel": {
       "hash": "ac41d1e4",
       "files": {
@@ -13979,6 +15164,85 @@
         "url": "https://cc0-assets.nayuengin.dev/props/woven-basket-pothos/68c12bb8/woven-basket-pothos.zip"
       }
     },
+    "yoga-block": {
+      "hash": "268f75b3",
+      "files": {
+        "fbx": {
+          "file": "yoga-block.fbx",
+          "bytes": 130812,
+          "sha256": "6214ecb9c23913c774e505abf8e01023dfbd6c4166ec84ce6572bb32c67493a4",
+          "url": "https://cc0-assets.nayuengin.dev/props/yoga-block/268f75b3/yoga-block.fbx"
+        },
+        "lod1": {
+          "file": "yoga-block_lod1.fbx",
+          "bytes": 66524,
+          "sha256": "b89b792130ae5f31611e298355b190a107dad129cee3b5bb497a38406a160be4",
+          "url": "https://cc0-assets.nayuengin.dev/props/yoga-block/268f75b3/yoga-block_lod1.fbx"
+        },
+        "collider": {
+          "file": "yoga-block_collider.fbx",
+          "bytes": 11980,
+          "sha256": "371cab86c5ab3729f2c7dcbc7798fd866fa3332b8a9ad936a6fcb1bad73c3577",
+          "url": "https://cc0-assets.nayuengin.dev/props/yoga-block/268f75b3/yoga-block_collider.fbx"
+        },
+        "glb": {
+          "file": "yoga-block.glb",
+          "bytes": 4333600,
+          "sha256": "8b03018b44f61644ffcda78078ec9ff07d047dfa17525037d1de3fef7ab65a7c",
+          "url": "https://cc0-assets.nayuengin.dev/props/yoga-block/268f75b3/yoga-block.glb"
+        },
+        "unitypackage": {
+          "file": "yoga-block.unitypackage",
+          "bytes": 4192396,
+          "sha256": "90e35054ed8f8af7ad2c8949c6b360fd322ac5bb7d6c4607c4c700b7ff101281",
+          "url": "https://cc0-assets.nayuengin.dev/props/yoga-block/268f75b3/yoga-block.unitypackage"
+        }
+      },
+      "previews": {
+        "back": {
+          "file": "back.webp",
+          "bytes": 15308,
+          "sha256": "8ab6b1ca0339f6942fb398f391ad322cae21d5fd9d94e86e78043c11565df884",
+          "url": "https://cc0-assets.nayuengin.dev/props/yoga-block/268f75b3/previews/back.webp"
+        },
+        "closeup": {
+          "file": "closeup.webp",
+          "bytes": 19428,
+          "sha256": "9b7f860459de4768278fca87f1388c00c124b26d88cb502b035e701e96c46b39",
+          "url": "https://cc0-assets.nayuengin.dev/props/yoga-block/268f75b3/previews/closeup.webp"
+        },
+        "front": {
+          "file": "front.webp",
+          "bytes": 15178,
+          "sha256": "265508585d9f7bc65c408a11cf0671bae935980dd7a28ad5caefb3f359839e31",
+          "url": "https://cc0-assets.nayuengin.dev/props/yoga-block/268f75b3/previews/front.webp"
+        },
+        "hero": {
+          "file": "hero.webp",
+          "bytes": 33176,
+          "sha256": "66c4c04cee1a4f8d11e704c42dd44f17396bda2f8da69cfc7c8a5a1b230b456e",
+          "url": "https://cc0-assets.nayuengin.dev/props/yoga-block/268f75b3/previews/hero.webp"
+        },
+        "side": {
+          "file": "side.webp",
+          "bytes": 8544,
+          "sha256": "1088955d1cca744ce64326dbf24e7acdd8748f8b00a213186fb596c5bc24cad5",
+          "url": "https://cc0-assets.nayuengin.dev/props/yoga-block/268f75b3/previews/side.webp"
+        },
+        "top": {
+          "file": "top.webp",
+          "bytes": 11820,
+          "sha256": "68ee91d9c68850d4d55575ab4c8e3d1b2a0c1282816897339b986c43abd285a6",
+          "url": "https://cc0-assets.nayuengin.dev/props/yoga-block/268f75b3/previews/top.webp"
+        }
+      },
+      "bundle_zip": {
+        "file": "yoga-block.zip",
+        "bytes": 13225952,
+        "sha256": "5f17f3b0586391d4d9ba54d8153c268adc8ee25ba67497ffdee041deb29c61df",
+        "url": "https://cc0-assets.nayuengin.dev/props/yoga-block/268f75b3/yoga-block.zip"
+      }
+    },
     "yunomi-teacup": {
       "hash": "bb7bc9df",
       "files": {
@@ -14147,18 +15411,18 @@
       "url": "https://cc0-assets.nayuengin.dev/packs/furniture/551b1fa2/cc0-props-furniture.zip"
     },
     "lighting": {
-      "hash": "3e9c21a3",
+      "hash": "41a6b020",
       "file": "cc0-props-lighting.zip",
-      "bytes": 154456070,
-      "sha256": "663d5ebe371719a682016aeab8baf7ebdc7abcf4f4e559fb11a699cdfa14081e",
-      "url": "https://cc0-assets.nayuengin.dev/packs/lighting/3e9c21a3/cc0-props-lighting.zip"
+      "bytes": 160350039,
+      "sha256": "2990673e242960b6c6eabeed69ff44beba2c72fc2daccfde0477b2cca875b95e",
+      "url": "https://cc0-assets.nayuengin.dev/packs/lighting/41a6b020/cc0-props-lighting.zip"
     },
     "kitchen": {
-      "hash": "89cba311",
+      "hash": "9914a86c",
       "file": "cc0-props-kitchen.zip",
-      "bytes": 116988512,
-      "sha256": "e5b12c9042172a2ab29fdd77894686042ff0a07781d4d85431f6ee0a809b007f",
-      "url": "https://cc0-assets.nayuengin.dev/packs/kitchen/89cba311/cc0-props-kitchen.zip"
+      "bytes": 131183965,
+      "sha256": "c8d42ff8fe84281a3b7e609896e45dd66eadfb791f0dbb50f7fb1b7f2cd7ed15",
+      "url": "https://cc0-assets.nayuengin.dev/packs/kitchen/9914a86c/cc0-props-kitchen.zip"
     },
     "food": {
       "hash": "c1c75ec4",
@@ -14168,11 +15432,11 @@
       "url": "https://cc0-assets.nayuengin.dev/packs/food/c1c75ec4/cc0-props-food.zip"
     },
     "books-stationery": {
-      "hash": "726b3d34",
+      "hash": "08ecedc6",
       "file": "cc0-props-books-stationery.zip",
-      "bytes": 131056336,
-      "sha256": "7009cfbfd4e317e65b2f33954071850e4ffc694a8304dcf2913a40342ff5d01a",
-      "url": "https://cc0-assets.nayuengin.dev/packs/books-stationery/726b3d34/cc0-props-books-stationery.zip"
+      "bytes": 150014005,
+      "sha256": "5bbd9586a52ec41b9d99b2b8de792e1bc7d355fc4c461a72a915fde164d8a148",
+      "url": "https://cc0-assets.nayuengin.dev/packs/books-stationery/08ecedc6/cc0-props-books-stationery.zip"
     },
     "plants": {
       "hash": "7f1192ac",
@@ -14182,32 +15446,32 @@
       "url": "https://cc0-assets.nayuengin.dev/packs/plants/7f1192ac/cc0-props-plants.zip"
     },
     "tools": {
-      "hash": "dde2b032",
+      "hash": "23c9132f",
       "file": "cc0-props-tools.zip",
-      "bytes": 73448366,
-      "sha256": "a3b3dc1745dbb79bb167a94cf68db3873228d4960ac3fd091a69571cca7d4b3a",
-      "url": "https://cc0-assets.nayuengin.dev/packs/tools/dde2b032/cc0-props-tools.zip"
+      "bytes": 103258645,
+      "sha256": "0d802872aba4f9cfb553154cc31fcc2c1c9c803b46a894159d8152c7a68e7ea9",
+      "url": "https://cc0-assets.nayuengin.dev/packs/tools/23c9132f/cc0-props-tools.zip"
     },
     "electronics": {
-      "hash": "41de72e6",
+      "hash": "e4e498e9",
       "file": "cc0-props-electronics.zip",
-      "bytes": 95302198,
-      "sha256": "f1f08c865fc47ce2c3d81396881436d57ab48dc60e8ac2656ff190f08c902bcc",
-      "url": "https://cc0-assets.nayuengin.dev/packs/electronics/41de72e6/cc0-props-electronics.zip"
+      "bytes": 106477434,
+      "sha256": "76f7699165daf00324c6897f970b74eca816a7da3c44e6a59357218350b56ee2",
+      "url": "https://cc0-assets.nayuengin.dev/packs/electronics/e4e498e9/cc0-props-electronics.zip"
     },
     "vehicle-props": {
-      "hash": "ae25a6b2",
+      "hash": "50890b17",
       "file": "cc0-props-vehicle-props.zip",
-      "bytes": 51736466,
-      "sha256": "5321a490a5c6409c75b4b56f154f048f01c4a273ca95f1a010cdac6781ed6664",
-      "url": "https://cc0-assets.nayuengin.dev/packs/vehicle-props/ae25a6b2/cc0-props-vehicle-props.zip"
+      "bytes": 63621720,
+      "sha256": "adb115a1fa42a583a06e90c39331fb052e66d58e346ddb884ef01ba7e29bc78a",
+      "url": "https://cc0-assets.nayuengin.dev/packs/vehicle-props/50890b17/cc0-props-vehicle-props.zip"
     },
     "fantasy": {
-      "hash": "35f66e6f",
+      "hash": "f29d3e2d",
       "file": "cc0-props-fantasy.zip",
-      "bytes": 87423397,
-      "sha256": "49bc2a3b9e3d349bdf7568a952a28fd8934a7e615ae06d7e368d4e7eaa30835d",
-      "url": "https://cc0-assets.nayuengin.dev/packs/fantasy/35f66e6f/cc0-props-fantasy.zip"
+      "bytes": 137308235,
+      "sha256": "54a112fc46a595356137cb87e11204d28fc0641eb95e361f409f65bf61abb7dd",
+      "url": "https://cc0-assets.nayuengin.dev/packs/fantasy/f29d3e2d/cc0-props-fantasy.zip"
     },
     "japanese": {
       "hash": "5cf09f24",
@@ -14217,18 +15481,18 @@
       "url": "https://cc0-assets.nayuengin.dev/packs/japanese/5cf09f24/cc0-props-japanese.zip"
     },
     "seasonal": {
-      "hash": "a794673a",
+      "hash": "f249f573",
       "file": "cc0-props-seasonal.zip",
-      "bytes": 74368243,
-      "sha256": "3c8193d7c8e9c7ad3f5621b122ffe1d9c0a2e7a6c27995658b9ad01b9c608ccb",
-      "url": "https://cc0-assets.nayuengin.dev/packs/seasonal/a794673a/cc0-props-seasonal.zip"
+      "bytes": 81462022,
+      "sha256": "9d6aea4ca68b4c9f5a618161c078c6cb6e639ef2969138747009bb96089ecb18",
+      "url": "https://cc0-assets.nayuengin.dev/packs/seasonal/f249f573/cc0-props-seasonal.zip"
     },
     "office": {
-      "hash": "45565524",
+      "hash": "68e7ce01",
       "file": "cc0-props-office.zip",
-      "bytes": 349619162,
-      "sha256": "2666e7e7e09afe288d1d1d967544b833270a011715a68281ec2ffbd13a57d7f9",
-      "url": "https://cc0-assets.nayuengin.dev/packs/office/45565524/cc0-props-office.zip"
+      "bytes": 359240930,
+      "sha256": "1e88d0b86d9d8a97ab558932f207854146a2224dec899bf799a752e2f63338ce",
+      "url": "https://cc0-assets.nayuengin.dev/packs/office/68e7ce01/cc0-props-office.zip"
     },
     "new-year": {
       "hash": "c636390f",
@@ -14252,18 +15516,18 @@
       "url": "https://cc0-assets.nayuengin.dev/packs/hinamatsuri/1aec2671/cc0-props-hinamatsuri.zip"
     },
     "wellness": {
-      "hash": "8e062c6c",
+      "hash": "8d5c50ad",
       "file": "cc0-props-wellness.zip",
-      "bytes": 35330040,
-      "sha256": "c0499f4f02cec9ddfee70e03a703afe24ff17cc56577916cb7c4231dfa25495e",
-      "url": "https://cc0-assets.nayuengin.dev/packs/wellness/8e062c6c/cc0-props-wellness.zip"
+      "bytes": 54524064,
+      "sha256": "fe3621b81965c7a1de806783ab26ec01b7b6e58f36576a0ba261d500b50a48e7",
+      "url": "https://cc0-assets.nayuengin.dev/packs/wellness/8d5c50ad/cc0-props-wellness.zip"
     },
     "outdoors": {
-      "hash": "702dcd78",
+      "hash": "2ca8c0ec",
       "file": "cc0-props-outdoors.zip",
-      "bytes": 77498297,
-      "sha256": "754de15c8afd28f71586c232e3a5f5f42be5440e02983a7980ef6534e45339bf",
-      "url": "https://cc0-assets.nayuengin.dev/packs/outdoors/702dcd78/cc0-props-outdoors.zip"
+      "bytes": 85814912,
+      "sha256": "98812b21132ead322bdac82454a408c5ccdcdd586ec8872130c4f8862ccd915a",
+      "url": "https://cc0-assets.nayuengin.dev/packs/outdoors/2ca8c0ec/cc0-props-outdoors.zip"
     },
     "leisure": {
       "hash": "064d790d",

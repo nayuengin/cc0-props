@@ -1,0 +1,215 @@
+{
+  "prop_id": "yoga-block",
+  "budget_tier": "small",
+  "budget_range_tris": [
+    150,
+    2000
+  ],
+  "triangles": 1452,
+  "polygons": 726,
+  "vertices": 728,
+  "invalid_vertices": 0,
+  "degenerate_faces": 0,
+  "zero_length_edges": 0,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "loose_vertices": 0,
+  "missing_material_faces": 0,
+  "uv_layers_min": 2,
+  "bbox_min_m": [
+    -0.115,
+    -0.045,
+    0.0
+  ],
+  "bbox_max_m": [
+    0.115,
+    0.045,
+    0.15
+  ],
+  "dimensions_m": [
+    0.23,
+    0.09,
+    0.15
+  ],
+  "center_of_mass_m": [
+    -0.0,
+    -0.0,
+    0.075
+  ],
+  "stability_margin_m": 0.03476,
+  "wall_mounted": false,
+  "grounded_ok": true,
+  "centered_ok": true,
+  "stable_ok": true,
+  "within_budget": true,
+  "hard_gate_pass": true,
+  "hard_gate_errors": [],
+  "parts": [
+    {
+      "name": "Laminate",
+      "triangles": 1452,
+      "vertices": 728,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_yoga-block"
+      ],
+      "bbox_min_m": [
+        -0.115,
+        -0.045,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.115,
+        0.045,
+        0.15
+      ]
+    }
+  ],
+  "built_at_utc": "2026-12-27T16:52:44.706647+00:00",
+  "blender_version": "4.5.13 LTS",
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "lod1_triangles": 588,
+  "collider_triangles": 44,
+  "collider_mode": "grounded_convex",
+  "has_glass": false,
+  "has_emission": false,
+  "files": {
+    "fbx": {
+      "name": "yoga-block.fbx",
+      "bytes": 130812,
+      "sha256": "6214ecb9c23913c774e505abf8e01023dfbd6c4166ec84ce6572bb32c67493a4"
+    },
+    "glb": {
+      "name": "yoga-block.glb",
+      "bytes": 4333600,
+      "sha256": "8b03018b44f61644ffcda78078ec9ff07d047dfa17525037d1de3fef7ab65a7c"
+    },
+    "collider": {
+      "name": "yoga-block_collider.fbx",
+      "bytes": 11980,
+      "sha256": "371cab86c5ab3729f2c7dcbc7798fd866fa3332b8a9ad936a6fcb1bad73c3577"
+    },
+    "lod1": {
+      "name": "yoga-block_lod1.fbx",
+      "bytes": 66524,
+      "sha256": "b89b792130ae5f31611e298355b190a107dad129cee3b5bb497a38406a160be4"
+    }
+  },
+  "textures": {
+    "albedo": {
+      "name": "albedo.png",
+      "bytes": 1653384
+    },
+    "roughness": {
+      "name": "roughness.png",
+      "bytes": 541221
+    },
+    "metallic": {
+      "name": "metallic.png",
+      "bytes": 1097
+    },
+    "normal": {
+      "name": "normal.png",
+      "bytes": 1392434
+    },
+    "ao": {
+      "name": "ao.png",
+      "bytes": 267480
+    },
+    "metallic_smoothness": {
+      "name": "metallic_smoothness.png",
+      "bytes": 756892
+    }
+  },
+  "reimport": {
+    "fbx": {
+      "ok": true,
+      "file": "yoga-block.fbx",
+      "file_bytes": 130812,
+      "mesh_objects": 1,
+      "vertices": 728,
+      "triangles": 1452,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_yoga-block"
+      ],
+      "bbox_min_m": [
+        -0.115,
+        -0.045,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.115,
+        0.045,
+        0.15
+      ],
+      "dimensions_m": [
+        0.23,
+        0.09,
+        0.15
+      ]
+    },
+    "lod1": {
+      "ok": true,
+      "file": "yoga-block_lod1.fbx",
+      "file_bytes": 66524,
+      "mesh_objects": 1,
+      "vertices": 296,
+      "triangles": 588,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_yoga-block"
+      ],
+      "bbox_min_m": [
+        -0.115,
+        -0.045,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.115,
+        0.045,
+        0.15
+      ],
+      "dimensions_m": [
+        0.23,
+        0.09,
+        0.15
+      ]
+    },
+    "glb": {
+      "ok": true,
+      "file": "yoga-block.glb",
+      "file_bytes": 4333600,
+      "mesh_objects": 1,
+      "vertices": 864,
+      "triangles": 1452,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_yoga-block"
+      ],
+      "bbox_min_m": [
+        -0.115,
+        -0.045,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.115,
+        0.045,
+        0.15
+      ],
+      "dimensions_m": [
+        0.23,
+        0.09,
+        0.15
+      ]
+    }
+  }
+}

@@ -1,0 +1,235 @@
+{
+  "prop_id": "tent-mallet",
+  "budget_tier": "small",
+  "budget_range_tris": [
+    150,
+    2000
+  ],
+  "triangles": 1930,
+  "polygons": 1031,
+  "vertices": 967,
+  "invalid_vertices": 0,
+  "degenerate_faces": 0,
+  "zero_length_edges": 0,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "loose_vertices": 0,
+  "missing_material_faces": 0,
+  "uv_layers_min": 2,
+  "bbox_min_m": [
+    -0.051,
+    -0.027,
+    0.0
+  ],
+  "bbox_max_m": [
+    0.051,
+    0.027,
+    0.215
+  ],
+  "dimensions_m": [
+    0.102,
+    0.054,
+    0.215
+  ],
+  "center_of_mass_m": [
+    0.0,
+    -0.0,
+    0.0608
+  ],
+  "stability_margin_m": 0.01214,
+  "wall_mounted": false,
+  "grounded_ok": true,
+  "centered_ok": true,
+  "stable_ok": true,
+  "within_budget": true,
+  "hard_gate_pass": true,
+  "hard_gate_errors": [],
+  "parts": [
+    {
+      "name": "Rubber",
+      "triangles": 674,
+      "vertices": 339,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_tent-mallet"
+      ],
+      "bbox_min_m": [
+        -0.051,
+        -0.027,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.051,
+        0.027,
+        0.054
+      ]
+    },
+    {
+      "name": "Ash",
+      "triangles": 1256,
+      "vertices": 628,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_tent-mallet"
+      ],
+      "bbox_min_m": [
+        -0.0118,
+        -0.0096,
+        0.0143
+      ],
+      "bbox_max_m": [
+        0.0118,
+        0.0096,
+        0.215
+      ]
+    }
+  ],
+  "built_at_utc": "2026-12-27T21:09:35.664709+00:00",
+  "blender_version": "4.5.13 LTS",
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "lod1_triangles": 1154,
+  "collider_triangles": 980,
+  "collider_mode": "compound",
+  "has_glass": false,
+  "has_emission": false,
+  "files": {
+    "fbx": {
+      "name": "tent-mallet.fbx",
+      "bytes": 162108,
+      "sha256": "9d736b57ace85d45c10cd1a8063a0398f8b55493afaf37d448ce7c487658b382"
+    },
+    "glb": {
+      "name": "tent-mallet.glb",
+      "bytes": 2724860,
+      "sha256": "054c1f4361836562dd56140b45775b1d38b746331717d0c796b369bbea8f33dd"
+    },
+    "collider": {
+      "name": "tent-mallet_collider.fbx",
+      "bytes": 45500,
+      "sha256": "480d4871b397cfdb8525eeba2fe637a95ab1b1dd49f3aa9eb628a967c91c0195"
+    },
+    "lod1": {
+      "name": "tent-mallet_lod1.fbx",
+      "bytes": 107100,
+      "sha256": "c765faefe6e219a54aca4bc51e657d66fb6571a3872d4785c02df6b9a1edc194"
+    }
+  },
+  "textures": {
+    "albedo": {
+      "name": "albedo.png",
+      "bytes": 832938
+    },
+    "roughness": {
+      "name": "roughness.png",
+      "bytes": 357646
+    },
+    "metallic": {
+      "name": "metallic.png",
+      "bytes": 1097
+    },
+    "normal": {
+      "name": "normal.png",
+      "bytes": 903650
+    },
+    "ao": {
+      "name": "ao.png",
+      "bytes": 196257
+    },
+    "metallic_smoothness": {
+      "name": "metallic_smoothness.png",
+      "bytes": 509057
+    }
+  },
+  "reimport": {
+    "fbx": {
+      "ok": true,
+      "file": "tent-mallet.fbx",
+      "file_bytes": 162108,
+      "mesh_objects": 1,
+      "vertices": 967,
+      "triangles": 1930,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_tent-mallet"
+      ],
+      "bbox_min_m": [
+        -0.051,
+        -0.027,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.051,
+        0.027,
+        0.215
+      ],
+      "dimensions_m": [
+        0.102,
+        0.054,
+        0.215
+      ]
+    },
+    "lod1": {
+      "ok": true,
+      "file": "tent-mallet_lod1.fbx",
+      "file_bytes": 107100,
+      "mesh_objects": 1,
+      "vertices": 579,
+      "triangles": 1154,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_tent-mallet"
+      ],
+      "bbox_min_m": [
+        -0.051,
+        -0.027,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.051,
+        0.027,
+        0.215
+      ],
+      "dimensions_m": [
+        0.102,
+        0.054,
+        0.215
+      ]
+    },
+    "glb": {
+      "ok": true,
+      "file": "tent-mallet.glb",
+      "file_bytes": 2724860,
+      "mesh_objects": 1,
+      "vertices": 1619,
+      "triangles": 1930,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_tent-mallet"
+      ],
+      "bbox_min_m": [
+        -0.051,
+        -0.027,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.051,
+        0.027,
+        0.215
+      ],
+      "dimensions_m": [
+        0.102,
+        0.054,
+        0.215
+      ]
+    }
+  }
+}

@@ -1,0 +1,215 @@
+{
+  "prop_id": "business-card-holder",
+  "budget_tier": "small",
+  "budget_range_tris": [
+    150,
+    2000
+  ],
+  "triangles": 1980,
+  "polygons": 990,
+  "vertices": 992,
+  "invalid_vertices": 0,
+  "degenerate_faces": 0,
+  "zero_length_edges": 0,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "loose_vertices": 0,
+  "missing_material_faces": 0,
+  "uv_layers_min": 2,
+  "bbox_min_m": [
+    -0.05,
+    -0.02533,
+    0.0
+  ],
+  "bbox_max_m": [
+    0.05,
+    0.02533,
+    0.047
+  ],
+  "dimensions_m": [
+    0.1,
+    0.05067,
+    0.047
+  ],
+  "center_of_mass_m": [
+    -0.0,
+    0.00334,
+    0.01385
+  ],
+  "stability_margin_m": 0.01184,
+  "wall_mounted": false,
+  "grounded_ok": true,
+  "centered_ok": true,
+  "stable_ok": true,
+  "within_budget": true,
+  "hard_gate_pass": true,
+  "hard_gate_errors": [],
+  "parts": [
+    {
+      "name": "Bent blank",
+      "triangles": 1980,
+      "vertices": 992,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_business-card-holder"
+      ],
+      "bbox_min_m": [
+        -0.05,
+        -0.0253,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.05,
+        0.0253,
+        0.047
+      ]
+    }
+  ],
+  "built_at_utc": "2026-12-27T17:13:33.886138+00:00",
+  "blender_version": "4.5.13 LTS",
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "lod1_triangles": 1212,
+  "collider_triangles": 92,
+  "collider_mode": "compound",
+  "has_glass": false,
+  "has_emission": false,
+  "files": {
+    "fbx": {
+      "name": "business-card-holder.fbx",
+      "bytes": 157932,
+      "sha256": "157b68ca36b38cd3c099efa23315eabe387348a90534e58e1f5269cd98a25fbf"
+    },
+    "glb": {
+      "name": "business-card-holder.glb",
+      "bytes": 3170216,
+      "sha256": "e954e4493f64fd8c5f30d703e739d8659887e79300ff39ccd40c14e3b270003a"
+    },
+    "collider": {
+      "name": "business-card-holder_collider.fbx",
+      "bytes": 19116,
+      "sha256": "821b131f271d3325c625c9103e1918683a358aacc17b59563716ccf3de896871"
+    },
+    "lod1": {
+      "name": "business-card-holder_lod1.fbx",
+      "bytes": 106924,
+      "sha256": "0e319690dcfa825ab189a9744c8bcda8a52a2fa9481b8c29493e8c9d68ebfad2"
+    }
+  },
+  "textures": {
+    "albedo": {
+      "name": "albedo.png",
+      "bytes": 1007941
+    },
+    "roughness": {
+      "name": "roughness.png",
+      "bytes": 504702
+    },
+    "metallic": {
+      "name": "metallic.png",
+      "bytes": 5525
+    },
+    "normal": {
+      "name": "normal.png",
+      "bytes": 865936
+    },
+    "ao": {
+      "name": "ao.png",
+      "bytes": 216816
+    },
+    "metallic_smoothness": {
+      "name": "metallic_smoothness.png",
+      "bytes": 724387
+    }
+  },
+  "reimport": {
+    "fbx": {
+      "ok": true,
+      "file": "business-card-holder.fbx",
+      "file_bytes": 157932,
+      "mesh_objects": 1,
+      "vertices": 992,
+      "triangles": 1980,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_business-card-holder"
+      ],
+      "bbox_min_m": [
+        -0.05,
+        -0.02533,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.05,
+        0.02533,
+        0.047
+      ],
+      "dimensions_m": [
+        0.1,
+        0.05067,
+        0.047
+      ]
+    },
+    "lod1": {
+      "ok": true,
+      "file": "business-card-holder_lod1.fbx",
+      "file_bytes": 106924,
+      "mesh_objects": 1,
+      "vertices": 608,
+      "triangles": 1212,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_business-card-holder"
+      ],
+      "bbox_min_m": [
+        -0.05,
+        -0.02533,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.05,
+        0.02533,
+        0.047
+      ],
+      "dimensions_m": [
+        0.1,
+        0.05067,
+        0.047
+      ]
+    },
+    "glb": {
+      "ok": true,
+      "file": "business-card-holder.glb",
+      "file_bytes": 3170216,
+      "mesh_objects": 1,
+      "vertices": 1272,
+      "triangles": 1980,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_business-card-holder"
+      ],
+      "bbox_min_m": [
+        -0.05,
+        -0.02533,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.05,
+        0.02533,
+        0.047
+      ],
+      "dimensions_m": [
+        0.1,
+        0.05067,
+        0.047
+      ]
+    }
+  }
+}

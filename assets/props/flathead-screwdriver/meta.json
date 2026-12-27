@@ -1,0 +1,56 @@
+{
+  "id": "flathead-screwdriver",
+  "name_ja": "ゴムグリップのマイナスドライバー",
+  "name_en": "Flathead Screwdriver",
+  "category": "tools",
+  "budget_tier": "small",
+  "tags": [
+    "マイナスドライバー",
+    "ドライバー",
+    "ねじ",
+    "工具",
+    "作業台",
+    "グリップ",
+    "整備",
+    "flathead",
+    "screwdriver",
+    "tool",
+    "slotted",
+    "blade",
+    "repair"
+  ],
+  "description_ja": "赤みのあるオレンジの柄に、黒い滑り止めを付けたマイナスドライバー。金属の軸は先が平たく広がっている。",
+  "description_en": "An orange workshop screwdriver with six rubber ribs on each face of the handle and an 8 mm flat blade.",
+  "license": "CC0-1.0",
+  "triangles": 1984,
+  "lod1_triangles": 1632,
+  "collider_triangles": 1316,
+  "dimensions_m": [
+    0.036,
+    0.036,
+    0.164
+  ],
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "has_glass": false,
+  "has_emission": false,
+  "formats": [
+    "fbx",
+    "glb",
+    "collider",
+    "lod1",
+    "unitypackage"
+  ],
+  "pbr_maps": [
+    "albedo",
+    "ao",
+    "metallic",
+    "metallic_smoothness",
+    "normal",
+    "roughness"
+  ],
+  "script_path": "scripts/props/tools/flathead-screwdriver.py",
+  "hard_gate_pass": true,
+  "unity_verified": true,
+  "unity_version": "2022.3.22f1"
+}

@@ -1,0 +1,215 @@
+{
+  "prop_id": "holiday-tree-topper",
+  "budget_tier": "small",
+  "budget_range_tris": [
+    150,
+    2000
+  ],
+  "triangles": 1496,
+  "polygons": 804,
+  "vertices": 750,
+  "invalid_vertices": 0,
+  "degenerate_faces": 0,
+  "zero_length_edges": 0,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "loose_vertices": 0,
+  "missing_material_faces": 0,
+  "uv_layers_min": 2,
+  "bbox_min_m": [
+    -0.08845,
+    -0.0245,
+    0.0
+  ],
+  "bbox_max_m": [
+    0.08845,
+    0.0245,
+    0.22
+  ],
+  "dimensions_m": [
+    0.1769,
+    0.049,
+    0.22
+  ],
+  "center_of_mass_m": [
+    0.0,
+    -0.0,
+    0.09853
+  ],
+  "stability_margin_m": 0.02388,
+  "wall_mounted": false,
+  "grounded_ok": true,
+  "centered_ok": true,
+  "stable_ok": true,
+  "within_budget": true,
+  "hard_gate_pass": true,
+  "hard_gate_errors": [],
+  "parts": [
+    {
+      "name": "Spun copper star",
+      "triangles": 1496,
+      "vertices": 750,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_holiday-tree-topper"
+      ],
+      "bbox_min_m": [
+        -0.0884,
+        -0.0245,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.0884,
+        0.0245,
+        0.22
+      ]
+    }
+  ],
+  "built_at_utc": "2026-12-27T20:47:18.527056+00:00",
+  "blender_version": "4.5.13 LTS",
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "lod1_triangles": 968,
+  "collider_triangles": 1132,
+  "collider_mode": "compound",
+  "has_glass": false,
+  "has_emission": false,
+  "files": {
+    "fbx": {
+      "name": "holiday-tree-topper.fbx",
+      "bytes": 120844,
+      "sha256": "15edc20c12eab5c2d6cef7b3930c3cdfb29ea35944448df76f4e77ee1658270a"
+    },
+    "glb": {
+      "name": "holiday-tree-topper.glb",
+      "bytes": 2212104,
+      "sha256": "5b536727d2af1a1e0711697fed0eb442cf39bd0d5c17144362bec47543fc5030"
+    },
+    "collider": {
+      "name": "holiday-tree-topper_collider.fbx",
+      "bytes": 104604,
+      "sha256": "f5413736d2e09fca03dce3268fb425912f349ba873ad1e74609e889d8b17ee6e"
+    },
+    "lod1": {
+      "name": "holiday-tree-topper_lod1.fbx",
+      "bytes": 88860,
+      "sha256": "f7a32a19d3375698fcb0803515225c1023553f479f0e30b337d7b45781dc4d4a"
+    }
+  },
+  "textures": {
+    "albedo": {
+      "name": "albedo.png",
+      "bytes": 666392
+    },
+    "roughness": {
+      "name": "roughness.png",
+      "bytes": 335758
+    },
+    "metallic": {
+      "name": "metallic.png",
+      "bytes": 83319
+    },
+    "normal": {
+      "name": "normal.png",
+      "bytes": 590347
+    },
+    "ao": {
+      "name": "ao.png",
+      "bytes": 205183
+    },
+    "metallic_smoothness": {
+      "name": "metallic_smoothness.png",
+      "bytes": 645887
+    }
+  },
+  "reimport": {
+    "fbx": {
+      "ok": true,
+      "file": "holiday-tree-topper.fbx",
+      "file_bytes": 120844,
+      "mesh_objects": 1,
+      "vertices": 750,
+      "triangles": 1496,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_holiday-tree-topper"
+      ],
+      "bbox_min_m": [
+        -0.08845,
+        -0.0245,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.08845,
+        0.0245,
+        0.22
+      ],
+      "dimensions_m": [
+        0.1769,
+        0.049,
+        0.22
+      ]
+    },
+    "lod1": {
+      "ok": true,
+      "file": "holiday-tree-topper_lod1.fbx",
+      "file_bytes": 88860,
+      "mesh_objects": 1,
+      "vertices": 486,
+      "triangles": 968,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_holiday-tree-topper"
+      ],
+      "bbox_min_m": [
+        -0.08845,
+        -0.0245,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.08845,
+        0.0245,
+        0.22
+      ],
+      "dimensions_m": [
+        0.1769,
+        0.049,
+        0.22
+      ]
+    },
+    "glb": {
+      "ok": true,
+      "file": "holiday-tree-topper.glb",
+      "file_bytes": 2212104,
+      "mesh_objects": 1,
+      "vertices": 1030,
+      "triangles": 1496,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_holiday-tree-topper"
+      ],
+      "bbox_min_m": [
+        -0.08845,
+        -0.0245,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.08845,
+        0.0245,
+        0.22
+      ],
+      "dimensions_m": [
+        0.1769,
+        0.049,
+        0.22
+      ]
+    }
+  }
+}
