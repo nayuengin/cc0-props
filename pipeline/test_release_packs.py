@@ -58,6 +58,31 @@ class ReleasePacksTest(unittest.TestCase):
                 release.verify(self.catalog, self.ledger, output=output)
             connection.return_value.request.assert_called_once()
 
+    @patch("release_packs.time.sleep")
+    @patch("release_packs.http.client.HTTPSConnection")
+    def test_rate_limit_before_download(self, connection, sleep):
+        response = connection.return_value.getresponse.return_value.__enter__.return_value
+        response.getheader.return_value = "92"
+        info = next(iter(release.release_plan(self.catalog, self.ledger)[0].values()))
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp) / "sample.zip"
+            response.status = 429
+            with self.assertRaisesRegex(ValueError, "HTTP 429"):
+                release.download(info, path)
+            self.assertFalse(path.exists())
+            self.assertEqual(connection.call_count, 4)
+            self.assertEqual([c.args[0] for c in sleep.call_args_list], [92, 130, 195])
+
+            def recover(_):
+                response.status = 200
+
+            sleep.side_effect = recover
+            response.read.side_effect = [b"zip", b""]
+            release.download(info, path)
+            self.assertEqual(path.read_bytes(), b"zip")
+            self.assertEqual(connection.call_count, 6)
+            self.assertEqual(connection.return_value.close.call_count, 6)
+
     def test_corrupt_local_header_with_matching_archive_hash(self):
         with tempfile.TemporaryDirectory() as tmp:
             path = Path(tmp) / "sample.zip"

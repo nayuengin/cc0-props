@@ -8,12 +8,19 @@ import http.client
 import json
 import re
 import stat
+import time
 import zipfile
 from pathlib import Path
 from urllib.parse import urlsplit
 
 from r2_publish import (
-    BASE_URL, BUCKET, CATALOG_JSON, FILE_KEYS, LEDGER_JSON, composite_hash8, sha256_file,
+    BASE_URL,
+    BUCKET,
+    CATALOG_JSON,
+    FILE_KEYS,
+    LEDGER_JSON,
+    composite_hash8,
+    sha256_file,
 )
 
 
@@ -88,11 +95,24 @@ def release_plan(catalog, ledger):
 
 
 def download(info, path):
+    for attempt in range(4):
+        delay = fetch(info, path, attempt)
+        if delay is None:
+            return
+        print(f"{path.name}: HTTP 429, waiting {delay} seconds", flush=True)
+        time.sleep(delay)
+
+
+def fetch(info, path, attempt):
     # HTTPSConnection never follows redirects. The origin is fixed even for a bad ledger.
     conn = http.client.HTTPSConnection(urlsplit(BASE_URL).hostname, timeout=120)
     try:
         conn.request("GET", urlsplit(info["url"]).path)
         with conn.getresponse() as response:
+            if response.status == 429 and attempt < 3:
+                retry = (response.getheader("Retry-After") or "").strip()
+                if not retry or (retry.isdecimal() and int(retry) <= 300):
+                    return max(65 * (attempt + 1), int(retry or 0))
             if response.status != 200:
                 raise ValueError(f"{path.name}: HTTP {response.status}")
             with path.open("xb") as out:
@@ -139,6 +159,7 @@ def verify(catalog, ledger, *, stage=None, output=None):
             path = stage / info["url"].removeprefix(BASE_URL + "/")
         else:
             path = output / name
+            time.sleep(1)  # Pace consecutive requests to the public CDN.
             download(info, path)
         return check_zip(path, info, expected)
 

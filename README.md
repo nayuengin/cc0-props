@@ -6,7 +6,7 @@ A Unity-ready library of **172 models across 21 categories**, authored procedura
 
 - **Live Interactive Catalog**: https://nayuengin.github.io/cc0-props/
 - **Downloads (GLB / FBX / UnityPackage / ZIP / previews)**: served from the distribution CDN `https://cc0-assets.nayuengin.dev/` at immutable per-model paths (`props/<id>/<hash>/<file>`). See [`data/catalog.json`](https://nayuengin.github.io/cc0-props/data/catalog.json) with a SHA-256 for every file
-- [**Release v1.6.0**](https://github.com/nayuengin/cc0-props/releases/tag/v1.6.0) · 172 individual ZIPs and 21 category packs
+- [**Release v1.6.1**](https://github.com/nayuengin/cc0-props/releases/tag/v1.6.1) · 172 individual ZIPs and 21 category packs
 - **Archived Release v1.5.0 (frozen)**: https://github.com/nayuengin/cc0-props/releases/tag/v1.5.0
 - **LLM / AI Retrieval Index (`llms.txt` / `llms-full.txt`)**: https://nayuengin.github.io/cc0-props/llms.txt / https://nayuengin.github.io/cc0-props/llms-full.txt
 - **XML Sitemap**: https://nayuengin.github.io/cc0-props/sitemap.xml
@@ -30,7 +30,7 @@ Open a model to rotate it, inspect the wireframe and check its dimensions before
 | Editable assets with separate textures | Individual ZIP | Unpack the model folder before opening the FBX. Keep its textures alongside it. |
 | A complete set for one scene | Category ZIP | Choose a pack below. Its `PACK_CONTENTS.txt` lists the included models. |
 
-## Included Categories (`v1.6.0` · 172 Props)
+## Included Categories (`v1.6.1` · 172 Props)
 
 | Category | 日本語 | Props | Download |
 |---|---|---:|---|
