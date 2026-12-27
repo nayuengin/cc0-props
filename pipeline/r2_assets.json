@@ -12873,6 +12873,85 @@
         "url": "https://cc0-assets.nayuengin.dev/props/watermelon-wedge/856275cb/watermelon-wedge.zip"
       }
     },
+    "wax-seal-stamp": {
+      "hash": "92b4f9fa",
+      "files": {
+        "fbx": {
+          "file": "wax-seal-stamp.fbx",
+          "bytes": 156684,
+          "sha256": "98cc3559ac0bf6689376d3a193137a285460755a2030525ac6a34fe2feaef9f0",
+          "url": "https://cc0-assets.nayuengin.dev/props/wax-seal-stamp/92b4f9fa/wax-seal-stamp.fbx"
+        },
+        "lod1": {
+          "file": "wax-seal-stamp_lod1.fbx",
+          "bytes": 109532,
+          "sha256": "f8cd8038bced5eb6844f6d073ca5a14dc2ebbafe65d62ceeb9d0baaf47a318bc",
+          "url": "https://cc0-assets.nayuengin.dev/props/wax-seal-stamp/92b4f9fa/wax-seal-stamp_lod1.fbx"
+        },
+        "collider": {
+          "file": "wax-seal-stamp_collider.fbx",
+          "bytes": 13116,
+          "sha256": "b93530cce455850e0601896fba0a150887c4212ff4e77e871f307f64fb27d264",
+          "url": "https://cc0-assets.nayuengin.dev/props/wax-seal-stamp/92b4f9fa/wax-seal-stamp_collider.fbx"
+        },
+        "glb": {
+          "file": "wax-seal-stamp.glb",
+          "bytes": 2454472,
+          "sha256": "a12deb215b652fae99fb139ab09291a813803521310aa0d91e521d91987563dd",
+          "url": "https://cc0-assets.nayuengin.dev/props/wax-seal-stamp/92b4f9fa/wax-seal-stamp.glb"
+        },
+        "unitypackage": {
+          "file": "wax-seal-stamp.unitypackage",
+          "bytes": 2348258,
+          "sha256": "097bce701a9754ec8be9ba9d8a16274da0f2a2e74a8bd5acc99ae478479677b9",
+          "url": "https://cc0-assets.nayuengin.dev/props/wax-seal-stamp/92b4f9fa/wax-seal-stamp.unitypackage"
+        }
+      },
+      "previews": {
+        "back": {
+          "file": "back.webp",
+          "bytes": 3380,
+          "sha256": "7d25b68a7020a136d45de148689734338d27ef25e07ff25f8aab25a953cec0b7",
+          "url": "https://cc0-assets.nayuengin.dev/props/wax-seal-stamp/92b4f9fa/previews/back.webp"
+        },
+        "closeup": {
+          "file": "closeup.webp",
+          "bytes": 7248,
+          "sha256": "2ba7c5f280131dcbcb0dd110d24c69e4a52386b03ba15d72f0b987574451fe4f",
+          "url": "https://cc0-assets.nayuengin.dev/props/wax-seal-stamp/92b4f9fa/previews/closeup.webp"
+        },
+        "front": {
+          "file": "front.webp",
+          "bytes": 3438,
+          "sha256": "63b6f61401e131effb278a8b8ef3356740572ad10720f8523f805dc2ce422a2a",
+          "url": "https://cc0-assets.nayuengin.dev/props/wax-seal-stamp/92b4f9fa/previews/front.webp"
+        },
+        "hero": {
+          "file": "hero.webp",
+          "bytes": 6136,
+          "sha256": "862fcf2fa3f67e36337db3e9850f475b0a7f488b540dcfc10cf6aef453b7dc82",
+          "url": "https://cc0-assets.nayuengin.dev/props/wax-seal-stamp/92b4f9fa/previews/hero.webp"
+        },
+        "side": {
+          "file": "side.webp",
+          "bytes": 3188,
+          "sha256": "30b61a001a1fbb953bf15dbdf12cc849cb068d96359ccfb83d7ae518f0d7d1d4",
+          "url": "https://cc0-assets.nayuengin.dev/props/wax-seal-stamp/92b4f9fa/previews/side.webp"
+        },
+        "top": {
+          "file": "top.webp",
+          "bytes": 2234,
+          "sha256": "f4b7dbbfb9f4ca0b5281132dd44fa46424624e9b8958c7798553af80be9d77d9",
+          "url": "https://cc0-assets.nayuengin.dev/props/wax-seal-stamp/92b4f9fa/previews/top.webp"
+        }
+      },
+      "bundle_zip": {
+        "file": "wax-seal-stamp.zip",
+        "bytes": 7491097,
+        "sha256": "1ab3b19f0cd3e310af208e51be41433776208e71b6b653f878183e40935b8870",
+        "url": "https://cc0-assets.nayuengin.dev/props/wax-seal-stamp/92b4f9fa/wax-seal-stamp.zip"
+      }
+    },
     "wooden-bar-stool": {
       "hash": "af5138c0",
       "files": {
@@ -13536,11 +13615,11 @@
       "url": "https://cc0-assets.nayuengin.dev/packs/food/8abc92d4/cc0-props-food.zip"
     },
     "books-stationery": {
-      "hash": "185e6c01",
+      "hash": "726b3d34",
       "file": "cc0-props-books-stationery.zip",
-      "bytes": 123564769,
-      "sha256": "4867b476ba086338857475ee431374ecf1aa747d0b2469cade745d957893d253",
-      "url": "https://cc0-assets.nayuengin.dev/packs/books-stationery/185e6c01/cc0-props-books-stationery.zip"
+      "bytes": 131056336,
+      "sha256": "7009cfbfd4e317e65b2f33954071850e4ffc694a8304dcf2913a40342ff5d01a",
+      "url": "https://cc0-assets.nayuengin.dev/packs/books-stationery/726b3d34/cc0-props-books-stationery.zip"
     },
     "plants": {
       "hash": "7f1192ac",

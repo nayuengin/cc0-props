@@ -1,8 +1,8 @@
 {
   "unityVersion": "2022.3.22f1",
-  "verifiedAtUtc": "2026-12-26T11:33:13.9552923Z",
-  "totalProps": 171,
-  "passedProps": 171,
+  "verifiedAtUtc": "2026-12-27T09:28:01.4496441Z",
+  "totalProps": 172,
+  "passedProps": 172,
   "results": [
     {
       "propId": "acoustic-desk-divider",
@@ -6515,6 +6515,50 @@
       "materialsBound": true,
       "unityPackageExported": true,
       "unityPackageBytes": 2230844
+    },
+    {
+      "propId": "wax-seal-stamp",
+      "category": "books-stationery",
+      "ok": true,
+      "error": "",
+      "vertexCount": 1515,
+      "triangleCount": 1992,
+      "subMeshCount": 1,
+      "hasUV0": true,
+      "hasUV2": true,
+      "hasValidNormals": true,
+      "boundsMin": [
+        -0.014000000432133675,
+        0.0,
+        -0.014000000432133675
+      ],
+      "boundsMax": [
+        0.014000000432133675,
+        0.08500000089406967,
+        0.014000000432133675
+      ],
+      "dimensionsM": [
+        0.02800000086426735,
+        0.08500000089406967,
+        0.02800000086426735
+      ],
+      "groundedOk": true,
+      "hasLod1": true,
+      "hasCollider": true,
+      "colliderCount": 1,
+      "colliderMin": [
+        -0.014700000174343586,
+        0.0,
+        -0.014700000174343586
+      ],
+      "colliderMax": [
+        0.014700000174343586,
+        0.08500000089406967,
+        0.014700000174343586
+      ],
+      "materialsBound": true,
+      "unityPackageExported": true,
+      "unityPackageBytes": 2348258
     },
     {
       "propId": "wooden-bar-stool",

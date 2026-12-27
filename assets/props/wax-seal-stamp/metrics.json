@@ -1,0 +1,235 @@
+{
+  "prop_id": "wax-seal-stamp",
+  "budget_tier": "small",
+  "budget_range_tris": [
+    150,
+    2000
+  ],
+  "triangles": 1992,
+  "polygons": 1330,
+  "vertices": 1000,
+  "invalid_vertices": 0,
+  "degenerate_faces": 0,
+  "zero_length_edges": 0,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "loose_vertices": 0,
+  "missing_material_faces": 0,
+  "uv_layers_min": 2,
+  "bbox_min_m": [
+    -0.014,
+    -0.014,
+    0.0
+  ],
+  "bbox_max_m": [
+    0.014,
+    0.014,
+    0.085
+  ],
+  "dimensions_m": [
+    0.028,
+    0.028,
+    0.085
+  ],
+  "center_of_mass_m": [
+    0.0,
+    0.0,
+    0.03763
+  ],
+  "stability_margin_m": 0.01298,
+  "wall_mounted": false,
+  "grounded_ok": true,
+  "centered_ok": true,
+  "stable_ok": true,
+  "within_budget": true,
+  "hard_gate_pass": true,
+  "hard_gate_errors": [],
+  "parts": [
+    {
+      "name": "Cherry",
+      "triangles": 976,
+      "vertices": 490,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_wax-seal-stamp"
+      ],
+      "bbox_min_m": [
+        -0.014,
+        -0.014,
+        0.0113
+      ],
+      "bbox_max_m": [
+        0.014,
+        0.014,
+        0.085
+      ]
+    },
+    {
+      "name": "Brass",
+      "triangles": 1016,
+      "vertices": 510,
+      "uv_layers": 2,
+      "smooth_ratio": 0.9765,
+      "materials": [
+        "M_wax-seal-stamp"
+      ],
+      "bbox_min_m": [
+        -0.013,
+        -0.013,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.013,
+        0.013,
+        0.021
+      ]
+    }
+  ],
+  "built_at_utc": "2026-12-27T09:16:10.854090+00:00",
+  "blender_version": "4.5.13 LTS",
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "lod1_triangles": 1376,
+  "collider_triangles": 120,
+  "collider_mode": "grounded_convex",
+  "has_glass": false,
+  "has_emission": false,
+  "files": {
+    "fbx": {
+      "name": "wax-seal-stamp.fbx",
+      "bytes": 156684,
+      "sha256": "98cc3559ac0bf6689376d3a193137a285460755a2030525ac6a34fe2feaef9f0"
+    },
+    "glb": {
+      "name": "wax-seal-stamp.glb",
+      "bytes": 2454472,
+      "sha256": "a12deb215b652fae99fb139ab09291a813803521310aa0d91e521d91987563dd"
+    },
+    "collider": {
+      "name": "wax-seal-stamp_collider.fbx",
+      "bytes": 13116,
+      "sha256": "b93530cce455850e0601896fba0a150887c4212ff4e77e871f307f64fb27d264"
+    },
+    "lod1": {
+      "name": "wax-seal-stamp_lod1.fbx",
+      "bytes": 109532,
+      "sha256": "f8cd8038bced5eb6844f6d073ca5a14dc2ebbafe65d62ceeb9d0baaf47a318bc"
+    }
+  },
+  "textures": {
+    "albedo": {
+      "name": "albedo.png",
+      "bytes": 606676
+    },
+    "roughness": {
+      "name": "roughness.png",
+      "bytes": 413971
+    },
+    "metallic": {
+      "name": "metallic.png",
+      "bytes": 7355
+    },
+    "normal": {
+      "name": "normal.png",
+      "bytes": 778322
+    },
+    "ao": {
+      "name": "ao.png",
+      "bytes": 184257
+    },
+    "metallic_smoothness": {
+      "name": "metallic_smoothness.png",
+      "bytes": 587248
+    }
+  },
+  "reimport": {
+    "fbx": {
+      "ok": true,
+      "file": "wax-seal-stamp.fbx",
+      "file_bytes": 156684,
+      "mesh_objects": 1,
+      "vertices": 1000,
+      "triangles": 1992,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_wax-seal-stamp"
+      ],
+      "bbox_min_m": [
+        -0.014,
+        -0.014,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.014,
+        0.014,
+        0.085
+      ],
+      "dimensions_m": [
+        0.028,
+        0.028,
+        0.085
+      ]
+    },
+    "lod1": {
+      "ok": true,
+      "file": "wax-seal-stamp_lod1.fbx",
+      "file_bytes": 109532,
+      "mesh_objects": 1,
+      "vertices": 692,
+      "triangles": 1376,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_wax-seal-stamp"
+      ],
+      "bbox_min_m": [
+        -0.014,
+        -0.014,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.014,
+        0.014,
+        0.085
+      ],
+      "dimensions_m": [
+        0.028,
+        0.028,
+        0.085
+      ]
+    },
+    "glb": {
+      "ok": true,
+      "file": "wax-seal-stamp.glb",
+      "file_bytes": 2454472,
+      "mesh_objects": 1,
+      "vertices": 1515,
+      "triangles": 1992,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_wax-seal-stamp"
+      ],
+      "bbox_min_m": [
+        -0.014,
+        -0.014,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.014,
+        0.014,
+        0.085
+      ],
+      "dimensions_m": [
+        0.028,
+        0.028,
+        0.085
+      ]
+    }
+  }
+}

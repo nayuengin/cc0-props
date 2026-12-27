@@ -1,0 +1,57 @@
+{
+  "id": "wax-seal-stamp",
+  "name_ja": "真鍮と桜の封蝋スタンプ",
+  "name_en": "Cherry and Brass Wax Seal Stamp",
+  "category": "books-stationery",
+  "budget_tier": "small",
+  "tags": [
+    "封蝋",
+    "封ろう",
+    "シーリングスタンプ",
+    "印章",
+    "手紙",
+    "真鍮",
+    "八芒星",
+    "sealing wax",
+    "stamp",
+    "seal",
+    "brass",
+    "cherry wood",
+    "letter",
+    "compass rose"
+  ],
+  "description_ja": "八芒星を彫り込んだ直径26 mmの真鍮の印面に、桜の木を削り出した持ち手を組み合わせた封蝋用のスタンプ。高さは85 mm。",
+  "description_en": "An 85 mm tall wax seal with a turned cherry handle. The 26 mm brass die leaves an eight-point compass rose and a fine raised rim in the wax.",
+  "license": "CC0-1.0",
+  "triangles": 1992,
+  "lod1_triangles": 1376,
+  "collider_triangles": 120,
+  "dimensions_m": [
+    0.028,
+    0.028,
+    0.085
+  ],
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "has_glass": false,
+  "has_emission": false,
+  "formats": [
+    "fbx",
+    "glb",
+    "collider",
+    "lod1",
+    "unitypackage"
+  ],
+  "pbr_maps": [
+    "albedo",
+    "ao",
+    "metallic",
+    "metallic_smoothness",
+    "normal",
+    "roughness"
+  ],
+  "script_path": "scripts/props/books-stationery/wax-seal-stamp.py",
+  "hard_gate_pass": true,
+  "unity_verified": true,
+  "unity_version": "2022.3.22f1"
+}

@@ -1,4 +1,4 @@
-name: Build and Publish CC0 Release ZIP Packs
+name: Publish CC0 Release ZIP Packs from R2
 
 on:
   push:
@@ -7,52 +7,117 @@ on:
   workflow_dispatch:
     inputs:
       tag:
-        description: "Release tag to publish (e.g. v1.0.0)"
+        description: "Existing vMAJOR.MINOR.PATCH tag newer than v1.5.0"
+        type: string
         required: true
-        default: "v1.0.0"
 
 permissions:
   contents: write
 
+concurrency:
+  group: release-packs-${{ inputs.tag || github.ref_name }}
+  cancel-in-progress: false
+
 jobs:
   publish-release:
     runs-on: ubuntu-latest
+    env:
+      TAG: ${{ github.event_name == 'push' && github.ref_name || inputs.tag }}
     steps:
-      - name: Checkout repository
-        uses: actions/checkout@v4
-
       - name: Setup Python
         uses: actions/setup-python@v5
         with:
           python-version: "3.11"
 
-      - name: Determine release tag
-        id: meta
-        shell: bash
+      - name: Accept only new release versions
+        env:
+          CREATED: ${{ github.event.created }}
         run: |
-          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
-            TAG="${{ inputs.tag }}"
-          else
-            TAG="${GITHUB_REF_NAME}"
-          fi
-          echo "tag=${TAG}" >> "$GITHUB_OUTPUT"
+          python - <<'PY'
+          import os, re
+          if os.environ["GITHUB_EVENT_NAME"] == "push" and os.environ["CREATED"] != "true":
+              raise SystemExit("Only tag creation can trigger a release")
+          part = r"(0|[1-9][0-9]*)"
+          version = re.fullmatch(rf"v{part}\.{part}\.{part}", os.environ["TAG"])
+          if not version or tuple(map(int, version.groups())) <= (1, 5, 0):
+              raise SystemExit("Expected a vMAJOR.MINOR.PATCH tag newer than v1.5.0")
+          PY
 
-      - name: Free runner disk space for large release packs
-        shell: bash
-        run: |
-          sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /opt/hostedtoolcache/CodeQL || true
-          df -h
-
-      - name: Build all prop ZIP bundles and category packs
-        run: |
-          python3 pipeline/update_ledger_and_catalog.py
-          python3 pipeline/stage_site_assets.py --release-tag "${{ steps.meta.outputs.tag }}" --release-zips-dir dist-zips --zips-only
-          ls -lh dist-zips
-
-      - name: Publish GitHub Release with ZIP assets
-        uses: softprops/action-gh-release@v2
+      - name: Checkout the requested tag
+        uses: actions/checkout@v4
         with:
-          tag_name: ${{ steps.meta.outputs.tag }}
-          name: "CC0 Props Library ${{ steps.meta.outputs.tag }}"
-          generate_release_notes: true
-          files: dist-zips/*.zip
+          ref: refs/tags/${{ env.TAG }}
+          persist-credentials: false
+
+      - name: Verify checkout and fetch every catalog ZIP
+        id: verified
+        shell: bash
+        run: |
+          ref="refs/tags/$TAG"
+          oid=$(git rev-parse "$ref")
+          head=$(git rev-parse HEAD)
+          [[ "$head" == "$(git rev-parse "$ref^{commit}")" ]]
+          if [[ "$GITHUB_EVENT_NAME" == push ]]; then
+            [[ "$GITHUB_SHA" == "$head" || "$GITHUB_SHA" == "$oid" ]]
+          fi
+          echo "oid=$oid" >> "$GITHUB_OUTPUT"
+          echo "head=$head" >> "$GITHUB_OUTPUT"
+          python pipeline/release_packs.py --output "$RUNNER_TEMP/release-zips"
+
+      - name: Create a draft and publish only its complete asset set
+        uses: actions/github-script@v7
+        env:
+          TAG_OID: ${{ steps.verified.outputs.oid }}
+          HEAD_SHA: ${{ steps.verified.outputs.head }}
+        with:
+          script: |
+            const fs = require('node:fs')
+            const { TAG: tag, TAG_OID, HEAD_SHA, RUNNER_TEMP } = process.env
+            const dir = RUNNER_TEMP + '/release-zips/'
+            const manifest = JSON.parse(fs.readFileSync(dir + 'manifest.json', 'utf8'))
+            const names = Object.keys(manifest)
+            if (!names.length || names.some(name => !/^[a-z0-9-]+\.zip$/.test(name))) {
+              throw new Error('Empty or invalid ZIP manifest')
+            }
+            const repo = context.repo
+            const api = github.rest.repos
+            async function verifyTag() {
+              const { data } = await github.rest.git.getRef({ ...repo, ref: 'tags/' + tag })
+              if (data.object.sha !== TAG_OID) throw new Error('Release tag changed')
+            }
+            const releases = await github.paginate(api.listReleases, { ...repo, per_page: 100 })
+            if (releases.some(r => r.tag_name === tag)) throw new Error('Release or draft already exists')
+            await verifyTag()
+            const { data: draft } = await api.createRelease({
+              ...repo, tag_name: tag, target_commitish: HEAD_SHA, draft: true,
+              name: 'CC0 Props Library ' + tag
+            })
+            if (!draft.draft || !draft.id || draft.tag_name !== tag) throw new Error('Unexpected draft')
+            const release = { ...repo, release_id: draft.id }
+            for (const name of names) {
+              await api.uploadReleaseAsset({
+                ...release, name, data: fs.readFileSync(dir + name),
+                headers: { 'content-type': 'application/zip', 'content-length': manifest[name].bytes }
+              })
+            }
+            async function verifyAssets() {
+              const assets = await github.paginate(api.listReleaseAssets, { ...release, per_page: 100 })
+              const byName = new Map(assets.map(a => [a.name, a]))
+              if (assets.length !== names.length) throw new Error('Unexpected asset count')
+              for (const name of names) {
+                const asset = byName.get(name)
+                if (asset?.state !== 'uploaded' || asset.size !== manifest[name].bytes ||
+                    asset.digest !== 'sha256:' + manifest[name].sha256) {
+                  throw new Error('Missing or inconsistent asset: ' + name)
+                }
+              }
+            }
+            await verifyAssets()
+            await verifyTag()
+            // The draft can change while the tag is checked. Re-read every page, then the draft itself.
+            await verifyAssets()
+            const { data: current } = await api.getRelease(release)
+            if (current.id !== draft.id || current.draft !== true || current.tag_name !== tag) {
+              throw new Error('Release draft changed')
+            }
+            await api.updateRelease({ ...release, draft: false })

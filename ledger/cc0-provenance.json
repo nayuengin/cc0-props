@@ -1,8 +1,8 @@
 {
   "license": "CC0-1.0",
   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
-  "updated_at_utc": "2026-12-26T11:33:34.991185+00:00",
-  "total_verified_assets": 171,
+  "updated_at_utc": "2026-12-27T09:28:56.568639+00:00",
+  "total_verified_assets": 172,
   "policy": "All assets are 100% original procedural 3D geometry and procedural Cycles-baked PBR textures dedicated to CC0 1.0 Public Domain. No non-CC0 material, copyrighted designs, or trademarks are included.",
   "entries": [
     {
@@ -2775,6 +2775,23 @@
       "glb_sha256": "729929341b362d0d6fe2b6e73b74458fd1db1576b3c462b36e5a4e0ce612f109",
       "adversarial_review_verdict": "PASS",
       "adversarial_review_rounds": 1
+    },
+    {
+      "id": "wax-seal-stamp",
+      "name_en": "Cherry and Brass Wax Seal Stamp",
+      "category": "books-stationery",
+      "license": "CC0-1.0",
+      "geometry_source": "Original procedural Blender Python script (zero third-party meshes)",
+      "texture_source": "Original procedural Blender shader nodes baked in Cycles (zero external images)",
+      "source_url": "https://github.com/nayuengin/cc0-props/blob/main/scripts/props/books-stationery/wax-seal-stamp.py",
+      "license_verified_date": "2026-12-27",
+      "modifications": "Modeled from primitives, UV unwrapped, procedural shaders baked to PBR maps, exported as FBX and GLB. No third-party inputs.",
+      "trademark_ip_check": "PASS (generic real-world / original design, no third-party trademarks or IP)",
+      "script_path": "scripts/props/books-stationery/wax-seal-stamp.py",
+      "fbx_sha256": "98cc3559ac0bf6689376d3a193137a285460755a2030525ac6a34fe2feaef9f0",
+      "glb_sha256": "a12deb215b652fae99fb139ab09291a813803521310aa0d91e521d91987563dd",
+      "adversarial_review_verdict": "PASS",
+      "adversarial_review_rounds": 3
     },
     {
       "id": "wooden-bar-stool",

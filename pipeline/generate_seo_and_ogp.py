@@ -122,7 +122,7 @@ def fmt_bytes(num_bytes: int | float | None) -> str:
 def fmt_dims(dims: list[float]) -> str:
     w, d, h = dims[0], dims[1], dims[2]
     if max(w, d, h) < 0.6:
-        return f"{round(w * 100)}×{round(d * 100)}×{round(h * 100)} cm"
+        return "×".join(f"{int(n * 1000 + 0.5) / 10:g}" for n in dims) + " cm"
     return f"{w:.2f}×{d:.2f}×{h:.2f} m"
 
 

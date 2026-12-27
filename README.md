@@ -1,44 +1,60 @@
 # CC0 Props Library
 
-**CC0 1.0 Public Domain** — Free forever. Commercial use OK. No attribution required.
+**CC0 1.0 Public Domain** — Free to download. Commercial use OK. No attribution required.
 
-A curated, Unity-ready 3D props library of **171 models across 21 categories**, authored procedurally in Blender 4.5 with Cycles-baked PBR textures, real-world metric scale, bottom-center origins, LOD1s for higher-poly meshes, and simplified colliders. Convex colliders span cavities. For objects that need to fit inside a vessel, replace the proxy with compound colliders.
+A Unity-ready library of **172 models across 21 categories**, authored procedurally in Blender 4.5 with Cycles-baked PBR textures, real-world metric scale, bottom-center origins, LOD1s for higher-poly meshes, and simplified colliders. Convex colliders span cavities. For objects that need to fit inside a vessel, replace the proxy with compound colliders.
 
 - **Live Interactive Catalog**: https://nayuengin.github.io/cc0-props/
-- **Downloads (GLB / FBX / UnityPackage / ZIP / previews)**: served from the distribution CDN `https://cc0-assets.nayuengin.dev/` at immutable per-model paths (`props/<id>/<hash>/<file>`); the machine-readable index is [`data/catalog.json`](https://nayuengin.github.io/cc0-props/data/catalog.json) with a SHA-256 for every file
+- **Downloads (GLB / FBX / UnityPackage / ZIP / previews)**: served from the distribution CDN `https://cc0-assets.nayuengin.dev/` at immutable per-model paths (`props/<id>/<hash>/<file>`). See [`data/catalog.json`](https://nayuengin.github.io/cc0-props/data/catalog.json) with a SHA-256 for every file
+- [**Release v1.6.0**](https://github.com/nayuengin/cc0-props/releases/tag/v1.6.0) · 172 individual ZIPs and 21 category packs
 - **Archived Release v1.5.0 (frozen)**: https://github.com/nayuengin/cc0-props/releases/tag/v1.5.0
 - **LLM / AI Retrieval Index (`llms.txt` / `llms-full.txt`)**: https://nayuengin.github.io/cc0-props/llms.txt / https://nayuengin.github.io/cc0-props/llms-full.txt
 - **XML Sitemap**: https://nayuengin.github.io/cc0-props/sitemap.xml
-- **Unity 2022.3 Import Record**: [`docs/unity-verification.md`](./docs/unity-verification.md) (**171 / 171**)
+- **Unity 2022.3 Import Record**: [`docs/unity-verification.md`](./docs/unity-verification.md) (**172 / 172**)
 - **CC0 Provenance Ledger**: [`ledger/cc0-provenance.json`](./ledger/cc0-provenance.json)
 - **License**: [CC0 1.0 Universal (Public Domain Dedication)](./LICENSE)
 - **Curator**: nayuengin
 
-## Included Categories (`v1.5.0` — 171 Props)
+## At the writing desk
 
-| Category | 日本語 | Props | Release Pack |
+[![Cherry and Brass Wax Seal Stamp](https://cc0-assets.nayuengin.dev/props/wax-seal-stamp/92b4f9fa/previews/hero.webp)](https://nayuengin.github.io/cc0-props/props/wax-seal-stamp/) | [![Open Leather Journal & Fountain Pen](https://cc0-assets.nayuengin.dev/props/open-leather-journal/00f88fd3/previews/hero.webp)](https://nayuengin.github.io/cc0-props/props/open-leather-journal/) | [![Vintage Brass Desktop Globe](https://cc0-assets.nayuengin.dev/props/vintage-globe-brass/2cdba010/previews/hero.webp)](https://nayuengin.github.io/cc0-props/props/vintage-globe-brass/)
+:---: | :---: | :---:
+[Cherry and Brass Wax Seal Stamp](https://nayuengin.github.io/cc0-props/props/wax-seal-stamp/) · 1,992 tris | [Open Leather Journal & Fountain Pen](https://nayuengin.github.io/cc0-props/props/open-leather-journal/) · 1,994 tris | [Vintage Brass Desktop Globe](https://nayuengin.github.io/cc0-props/props/vintage-globe-brass/) · 4,990 tris
+
+Open a model to rotate it, inspect the wireframe and check its dimensions before downloading.
+
+| What you need | What to download | First step |
+|---|---|---|
+| A ready-to-place Unity object | `.unitypackage` | Import the package and drag the prefab from `Assets/CC0Props/<category>/<id>/` into a scene. Materials use the Built-in Render Pipeline’s Standard shader. |
+| A self-contained preview for a WebGL scene | `.glb` | Load the file in a glTF 2.0 viewer. One unit represents one metre. |
+| Editable assets with separate textures | Individual ZIP | Unpack the model folder before opening the FBX. Keep its textures alongside it. |
+| A complete set for one scene | Category ZIP | Choose a pack below. Its `PACK_CONTENTS.txt` lists the included models. |
+
+## Included Categories (`v1.6.0` · 172 Props)
+
+| Category | 日本語 | Props | Download |
 |---|---|---:|---|
-| Furniture | 家具 | 10 | `cc0-props-furniture.zip` |
-| Lighting | 照明 | 8 | `cc0-props-lighting.zip` |
-| Kitchen & Tableware | キッチン・食器 | 8 | `cc0-props-kitchen.zip` |
-| Food & Drink | 食品 | 3 | `cc0-props-food.zip` |
-| Books & Stationery | 本・文具 | 5 | `cc0-props-books-stationery.zip` |
-| Plants & Greenery | 植物 | 4 | `cc0-props-plants.zip` |
-| Tools & Workshop | 工具 | 6 | `cc0-props-tools.zip` |
-| Electronics & Appliances | 家電 | 7 | `cc0-props-electronics.zip` |
-| Vehicle & Street Props | 乗り物小物 | 5 | `cc0-props-vehicle-props.zip` |
-| Fantasy & RPG | ファンタジー | 4 | `cc0-props-fantasy.zip` |
-| Japanese & Traditional | 和風 | 6 | `cc0-props-japanese.zip` |
-| Seasonal & Holiday | 季節物 | 6 | `cc0-props-seasonal.zip` |
-| Office | オフィス | 23 | `cc0-props-office.zip` |
-| Japanese New Year | 正月 | 18 | `cc0-props-new-year.zip` |
-| Setsubun | 節分 | 15 | `cc0-props-setsubun.zip` |
-| Hinamatsuri | ひな祭り | 15 | `cc0-props-hinamatsuri.zip` |
-| Bath & Vanity | 浴室・洗面 | 6 | `cc0-props-wellness.zip` |
-| Outdoors | アウトドア | 6 | `cc0-props-outdoors.zip` |
-| Sports & Music | スポーツ・楽器 | 7 | `cc0-props-leisure.zip` |
-| Laboratory | 実験器具 | 4 | `cc0-props-laboratory.zip` |
-| Poop | うんこ | 5 | `cc0-props-unko.zip` |
+| Furniture | 家具 | 10 | [cc0-props-furniture.zip](https://cc0-assets.nayuengin.dev/packs/furniture/5d839282/cc0-props-furniture.zip) · 265.2 MiB |
+| Lighting | 照明 | 8 | [cc0-props-lighting.zip](https://cc0-assets.nayuengin.dev/packs/lighting/3e9c21a3/cc0-props-lighting.zip) · 147.3 MiB |
+| Kitchen & Tableware | キッチン・食器 | 8 | [cc0-props-kitchen.zip](https://cc0-assets.nayuengin.dev/packs/kitchen/89cba311/cc0-props-kitchen.zip) · 111.6 MiB |
+| Food & Drink | 食品 | 3 | [cc0-props-food.zip](https://cc0-assets.nayuengin.dev/packs/food/8abc92d4/cc0-props-food.zip) · 32.6 MiB |
+| Books & Stationery | 本・文具 | 6 | [cc0-props-books-stationery.zip](https://cc0-assets.nayuengin.dev/packs/books-stationery/726b3d34/cc0-props-books-stationery.zip) · 125.0 MiB |
+| Plants & Greenery | 植物 | 4 | [cc0-props-plants.zip](https://cc0-assets.nayuengin.dev/packs/plants/7f1192ac/cc0-props-plants.zip) · 90.5 MiB |
+| Tools & Workshop | 工具 | 6 | [cc0-props-tools.zip](https://cc0-assets.nayuengin.dev/packs/tools/dde2b032/cc0-props-tools.zip) · 70.0 MiB |
+| Electronics & Appliances | 家電 | 7 | [cc0-props-electronics.zip](https://cc0-assets.nayuengin.dev/packs/electronics/41de72e6/cc0-props-electronics.zip) · 90.9 MiB |
+| Vehicle & Street Props | 乗り物小物 | 5 | [cc0-props-vehicle-props.zip](https://cc0-assets.nayuengin.dev/packs/vehicle-props/3cf86cfc/cc0-props-vehicle-props.zip) · 44.5 MiB |
+| Fantasy & RPG | ファンタジー | 4 | [cc0-props-fantasy.zip](https://cc0-assets.nayuengin.dev/packs/fantasy/35f66e6f/cc0-props-fantasy.zip) · 83.4 MiB |
+| Japanese & Traditional | 和風 | 6 | [cc0-props-japanese.zip](https://cc0-assets.nayuengin.dev/packs/japanese/b5ba31eb/cc0-props-japanese.zip) · 144.1 MiB |
+| Seasonal & Holiday | 季節物 | 6 | [cc0-props-seasonal.zip](https://cc0-assets.nayuengin.dev/packs/seasonal/a794673a/cc0-props-seasonal.zip) · 70.9 MiB |
+| Office | オフィス | 23 | [cc0-props-office.zip](https://cc0-assets.nayuengin.dev/packs/office/2060d65b/cc0-props-office.zip) · 327.3 MiB |
+| Japanese New Year | 正月 | 18 | [cc0-props-new-year.zip](https://cc0-assets.nayuengin.dev/packs/new-year/c636390f/cc0-props-new-year.zip) · 114.2 MiB |
+| Setsubun | 節分 | 15 | [cc0-props-setsubun.zip](https://cc0-assets.nayuengin.dev/packs/setsubun/bb48ea57/cc0-props-setsubun.zip) · 127.2 MiB |
+| Hinamatsuri | ひな祭り | 15 | [cc0-props-hinamatsuri.zip](https://cc0-assets.nayuengin.dev/packs/hinamatsuri/1aec2671/cc0-props-hinamatsuri.zip) · 93.7 MiB |
+| Bath & Vanity | 浴室・洗面 | 6 | [cc0-props-wellness.zip](https://cc0-assets.nayuengin.dev/packs/wellness/cfa82788/cc0-props-wellness.zip) · 29.2 MiB |
+| Outdoors | アウトドア | 6 | [cc0-props-outdoors.zip](https://cc0-assets.nayuengin.dev/packs/outdoors/702dcd78/cc0-props-outdoors.zip) · 73.9 MiB |
+| Sports & Music | スポーツ・楽器 | 7 | [cc0-props-leisure.zip](https://cc0-assets.nayuengin.dev/packs/leisure/064d790d/cc0-props-leisure.zip) · 45.5 MiB |
+| Laboratory | 実験器具 | 4 | [cc0-props-laboratory.zip](https://cc0-assets.nayuengin.dev/packs/laboratory/7049a8c2/cc0-props-laboratory.zip) · 12.5 MiB |
+| Poop | うんこ | 5 | [cc0-props-unko.zip](https://cc0-assets.nayuengin.dev/packs/unko/37df3a31/cc0-props-unko.zip) · 34.9 MiB |
 
 ## Technical Specification
 

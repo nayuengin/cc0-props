@@ -1987,6 +1987,20 @@ body {
 }
 
 @media (max-width: 559px) {
+  .hero-title {
+    font-size: clamp(1.45rem, 7.65vw, 2rem);
+  }
+  .stage-kicker {
+    white-space: normal;
+    text-wrap: balance;
+  }
+  .subpage-hero .btn[download] {
+    font-size: 0.875rem;
+    padding: 4px 12px;
+    line-height: 1.3;
+    text-align: center;
+    text-wrap: balance;
+  }
   .hero-metrics {
     display: none;
   }

@@ -19,15 +19,16 @@ Staging a model recreates its Unity folder and can change asset GUIDs. For a mat
 
 ## Site and downloads
 
-Distribution files are served from Cloudflare R2 at `https://cc0-assets.nayuengin.dev/` under immutable per-model paths (`props/<id>/<hash>/<file>`, `packs/<category>/<hash>/cc0-props-<category>.zip`). Git keeps only scripts, the catalog, and the asset ledger (`pipeline/r2_assets.json`); model binaries are local masters and are gitignored. The GitHub Release `v1.5.0` and its tag are frozen for direct-link compatibility and are not updated.
+Distribution files are served from Cloudflare R2 at `https://cc0-assets.nayuengin.dev/` under immutable paths (`props/<id>/<hash>/<file>`, `packs/<category>/<hash>/cc0-props-<category>.zip`). Git tracks the catalog and the asset ledger (`pipeline/r2_assets.json`). Model binaries stay in the local master checkout. Keep all releases and tags through `v1.5.0` frozen for direct-link compatibility.
 
 Publish flow, from the master checkout that holds `assets/`:
 
 ```shell
 python pipeline/update_ledger_and_catalog.py
 python pipeline/r2_publish.py --stage
-python pipeline/r2_publish.py --upload
 python pipeline/r2_publish.py --apply-catalog
+python pipeline/release_packs.py --stage .tmp/r2-stage
+python pipeline/r2_publish.py --upload
 python pipeline/stage_site_assets.py --use-r2-config
 python pipeline/generate_seo_and_ogp.py --prebuild
 python pipeline/check_leaks.py
@@ -36,6 +37,13 @@ pnpm --dir site run build
 python pipeline/generate_seo_and_ogp.py --postbuild
 ```
 
-`--stage` builds the individual and category ZIPs, computes SHA-256 hashes, and writes the ledger. `--upload` copies the staging tree to the bucket with rclone (`--ignore-existing`; nothing is deleted). It uses the rclone remote named by `R2_RCLONE_REMOTE` (default `r2-cc0:cc0-props-assets`) and the binary named by `RCLONE_BIN`. Upload credentials must be scoped to the single bucket without delete permission: create a bucket-scoped object read/write R2 API token in the dashboard, mint temporary credentials limited to put/get/head/list actions, configure them as the rclone remote, and delete the parent token after the upload. Never commit credentials.
+`r2_publish.py --stage` rebuilds the staging tree, computes SHA-256 hashes and writes the ledger. `--apply-catalog` updates the catalog with the new R2 paths and hashes. `--upload` copies the staging tree to the bucket with rclone (`--ignore-existing`). It uses the rclone remote named by `R2_RCLONE_REMOTE` (default `r2-cc0:cc0-props-assets`) and the binary named by `RCLONE_BIN`. Scope upload credentials to the single bucket without delete permission. Create a bucket-scoped object read/write R2 API token in the dashboard, mint temporary credentials limited to put/get/head/list actions, configure them as the rclone remote and delete the parent token after verification. Never commit credentials.
 
-Verify representative URLs return 200 with `cf-cache-status: HIT`, CORS headers, Range support, and matching SHA-256, and check every catalog URL for reachability before pushing. Pushing `main` deploys GitHub Pages, which serves only HTML, catalog data, OGP cards, and text indexes; downloads and previews come from the CDN. After the deploy, verify the live catalog, filters, category links, individual pages, viewer, and all download links.
+Verify representative URLs return 200 with `cf-cache-status: HIT`, CORS headers, Range support, and matching SHA-256, and check every catalog URL for reachability before pushing.
+
+## GitHub Release
+
+1. Run `python pipeline/test_release_packs.py` for the offline tests. The `release_packs.py --stage .tmp/r2-stage` step above reads the existing staging tree without changing it. It checks the exact model and category lists, category counts, immutable paths, sizes and SHA-256 values against `site/src/data/catalog.json` and `pipeline/r2_assets.json`. It checks each local ZIP header against the central directory, reads every member through its CRC check, compares each packed model with its individual ZIP and verifies `PACK_CONTENTS.txt` against the catalog.
+2. Include both JSON files and the workflow in the release commit. After the R2 upload and URL checks, push a new version tag such as `v1.6.0` on that commit. Only canonical `vMAJOR.MINOR.PATCH` versions above `v1.5.0` qualify. For a manual run, select the current `release-packs.yml` on `main` and enter the existing new tag. Both triggers check out that tag. Never move a tag or run an older workflow revision.
+3. The workflow runs `python pipeline/release_packs.py --output <new-directory>` against public R2 without upload credentials. Redirects, stale output directories and incomplete downloads fail the run. Only a fully verified set produces the upload manifest. The workflow refuses an existing release or draft for the tag, creates one new draft and attaches only the listed ZIPs. It checks all attachment names, counts, upload states, sizes and SHA-256 digests. After confirming the Git tag still points to the original object, it checks every page of attachments again and reloads the release by ID. It publishes only if the same release is still a draft for the requested tag. Leave the draft and tag untouched during the run. The final checks and publication are separate API calls. If an upload fails, inspect the unpublished draft. Use a fresh version for a corrected release. A retry with the same tag is possible only while the tag is unchanged and no draft or release exists.
+4. Verify the published release has one ZIP per catalog model and one per category. Download every attachment, compare its size and SHA-256 with the ledger and open each archive. Then advance `main` to the same commit to deploy GitHub Pages. Check the live catalog, filters, category links, individual pages, viewer and all download links. The site continues to serve downloads and previews from R2.

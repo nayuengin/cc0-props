@@ -96,7 +96,7 @@ function fmtBytes(bytes?: number): string {
 function fmtDims(dims: [number, number, number]): string {
   const [w, d, h] = dims;
   if (Math.max(w, d, h) < 0.6) {
-    return `${Math.round(w * 100)}×${Math.round(d * 100)}×${Math.round(h * 100)} cm`;
+    return dims.map(n => Math.round(n * 1000) / 10).join('×') + ' cm';
   }
   return `${w.toFixed(2)}×${d.toFixed(2)}×${h.toFixed(2)} m`;
 }

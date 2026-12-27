@@ -1,8 +1,8 @@
 # Unity 2022.3 Real Import Verification Record
 
 - **Unity Version**: `2022.3.22f1`
-- **Verified At (UTC)**: `2026-12-26T11:33:13.9552923Z`
-- **Passed / Total**: `171 / 171`
+- **Verified At (UTC)**: `2026-12-27T09:28:01.4496441Z`
+- **Passed / Total**: `172 / 172`
 
 | Prop ID | Category | Tris | Dimensions (m) | Grounded (`min.y ≈ 0`) | UV0/UV2 | Normals | LOD1 | Collider | `.unitypackage` | Status |
 |---|---|---:|---|---|---|---|---|---|---|---|
@@ -169,6 +169,7 @@
 | `wall-sconce-brass` | lighting | 4,990 | 0.149×0.300×0.220 | PASS | Y/Y | PASS | Y | Y | 6134 KB | **PASS** |
 | `wall-sconce-matte-black` | lighting | 4,982 | 0.149×0.300×0.220 | PASS | Y/Y | PASS | Y | Y | 6333 KB | **PASS** |
 | `watermelon-wedge` | food | 1,784 | 0.200×0.126×0.082 | PASS | Y/Y | PASS | Y | Y | 2179 KB | **PASS** |
+| `wax-seal-stamp` | books-stationery | 1,992 | 0.028×0.085×0.028 | PASS | Y/Y | PASS | Y | Y | 2293 KB | **PASS** |
 | `wooden-bar-stool` | furniture | 7,964 | 0.400×0.750×0.400 | PASS | Y/Y | PASS | Y | Y | 9505 KB | **PASS** |
 | `wooden-bar-stool-espresso` | furniture | 7,988 | 0.400×0.750×0.400 | PASS | Y/Y | PASS | Y | Y | 9100 KB | **PASS** |
 | `wooden-desk-organizer` | books-stationery | 4,644 | 0.239×0.180×0.130 | PASS | Y/Y | PASS | Y | Y | 4114 KB | **PASS** |
