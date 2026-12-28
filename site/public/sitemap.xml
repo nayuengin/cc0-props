@@ -38,17 +38,17 @@
     <priority>0.8</priority>
     <image:image>
       <image:loc>https://nayuengin.github.io/cc0-props/og/categories/kitchen.png</image:loc>
-      <image:title>キッチン・食器（Kitchen &amp; Tableware）— CC0 3Dモデル一覧（全11点）</image:title>
+      <image:title>キッチン・食器（Kitchen &amp; Tableware）— CC0 3Dモデル一覧（全12点）</image:title>
     </image:image>
   </url>
   <url>
     <loc>https://nayuengin.github.io/cc0-props/category/food/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
       <image:loc>https://nayuengin.github.io/cc0-props/og/categories/food.png</image:loc>
-      <image:title>食品（Food &amp; Drink）— CC0 3Dモデル一覧（全4点）</image:title>
+      <image:title>食品（Food &amp; Drink）— CC0 3Dモデル一覧（全5点）</image:title>
     </image:image>
   </url>
   <url>
@@ -93,12 +93,12 @@
   </url>
   <url>
     <loc>https://nayuengin.github.io/cc0-props/category/vehicle-props/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
       <image:loc>https://nayuengin.github.io/cc0-props/og/categories/vehicle-props.png</image:loc>
-      <image:title>乗り物小物（Vehicle &amp; Street Props）— CC0 3Dモデル一覧（全7点）</image:title>
+      <image:title>乗り物小物（Vehicle &amp; Street Props）— CC0 3Dモデル一覧（全8点）</image:title>
     </image:image>
   </url>
   <url>
@@ -143,12 +143,12 @@
   </url>
   <url>
     <loc>https://nayuengin.github.io/cc0-props/category/new-year/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
       <image:loc>https://nayuengin.github.io/cc0-props/og/categories/new-year.png</image:loc>
-      <image:title>正月（Japanese New Year）— CC0 3Dモデル一覧（全19点）</image:title>
+      <image:title>正月（Japanese New Year）— CC0 3Dモデル一覧（全20点）</image:title>
     </image:image>
   </url>
   <url>
@@ -183,12 +183,12 @@
   </url>
   <url>
     <loc>https://nayuengin.github.io/cc0-props/category/outdoors/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
       <image:loc>https://nayuengin.github.io/cc0-props/og/categories/outdoors.png</image:loc>
-      <image:title>アウトドア（Outdoors）— CC0 3Dモデル一覧（全7点）</image:title>
+      <image:title>アウトドア（Outdoors）— CC0 3Dモデル一覧（全8点）</image:title>
     </image:image>
   </url>
   <url>
@@ -585,6 +585,17 @@
     </image:image>
   </url>
   <url>
+    <loc>https://nayuengin.github.io/cc0-props/props/citrus-reamer/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://cc0-assets.nayuengin.dev/props/citrus-reamer/2d42dcd7/previews/hero.webp</image:loc>
+      <image:title>木製のレモン絞り (Beech Citrus Reamer) — CC0 1.0 3D Model (キッチン・食器)</image:title>
+      <image:caption>ブナの木から削り出した手持ちの果汁絞り。先端に十二本の溝があり、持ち手を下にして立てられる。</image:caption>
+    </image:image>
+  </url>
+  <url>
     <loc>https://nayuengin.github.io/cc0-props/props/clam-shell-game/</loc>
     <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
@@ -838,6 +849,17 @@
     </image:image>
   </url>
   <url>
+    <loc>https://nayuengin.github.io/cc0-props/props/folding-stove-windscreen/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://cc0-assets.nayuengin.dev/props/folding-stove-windscreen/05072e8f/previews/hero.webp</image:loc>
+      <image:title>折り畳み式の風防 (Folding Camp Stove Windscreen) — CC0 1.0 3D Model (アウトドア)</image:title>
+      <image:caption>キャンプ用のコンロを三方から囲む風防。下端に半円形の通気口が並ぶ。</image:caption>
+    </image:image>
+  </url>
+  <url>
     <loc>https://nayuengin.github.io/cc0-props/props/fortune-bean-packets/</loc>
     <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
@@ -868,6 +890,17 @@
       <image:loc>https://cc0-assets.nayuengin.dev/props/freestanding-whiteboard/4919c5a3/previews/hero.webp</image:loc>
       <image:title>キャスター付き両面ホワイトボード (Double-Sided Mobile Whiteboard) — CC0 1.0 3D Model (オフィス)</image:title>
       <image:caption>幅153cm、奥行62cm、高さ141cmの両面ホワイトボードです。左右の支柱と4個のキャスターで幅140cmの板を支え、手前にマーカー用の受け皿を付けました。板と車輪は固定しています。</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nayuengin.github.io/cc0-props/props/fried-egg-toast/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://cc0-assets.nayuengin.dev/props/fried-egg-toast/b27d4f92/previews/hero.webp</image:loc>
+      <image:title>目玉焼きトースト (Fried Egg Toast) — CC0 1.0 3D Model (食品)</image:title>
+      <image:caption>こんがり焼いた厚切りの山型食パンに、縁がカリッとした目玉焼きが一つのっている。</image:caption>
     </image:image>
   </url>
   <url>
@@ -1220,6 +1253,17 @@
       <image:loc>https://cc0-assets.nayuengin.dev/props/karuta-deck/50ac316d/previews/hero.webp</image:loc>
       <image:title>松と鶴のかるた (Pine and Crane Karuta Cards) — CC0 1.0 3D Model (正月)</image:title>
       <image:caption>市松模様で縁取った絵札に、松と丹頂鶴を描きました。幅15cmの紺色の箱に、札を二列に収めています。</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nayuengin.github.io/cc0-props/props/kirimochi-grill/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://cc0-assets.nayuengin.dev/props/kirimochi-grill/0830cf1a/previews/hero.webp</image:loc>
+      <image:title>切り餅の焼き網 (Kirimochi Grill) — CC0 1.0 3D Model (正月)</image:title>
+      <image:caption>脚付きの小さな焼き網。ふっくら膨らんだ切り餅二つにこんがり焼き色がついている。</image:caption>
     </image:image>
   </url>
   <url>
@@ -1671,6 +1715,17 @@
       <image:loc>https://cc0-assets.nayuengin.dev/props/park-bench-cast-iron/054afeb7/previews/hero.webp</image:loc>
       <image:title>鋳鉄脚パークベンチ (Cast-Iron Park Bench) — CC0 1.0 3D Model (家具)</image:title>
       <image:caption>渦巻き装飾をあしらった鋳鉄の側枠2枚に、シダー材の細板9枚を渡したクラシックな公園ベンチです。座面の5枚と背もたれの4枚は体に沿うゆるやかな曲面に並び、丸頭の角根ボルトで1枚ずつ留めています。幅広の脚座にはアンカーボルト用の貫通穴があります。座面の下では、つなぎ棒が左右の側枠を結び、中央の支柱が細板を下から支えます。</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nayuengin.github.io/cc0-props/props/parking-wheel-stop/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://cc0-assets.nayuengin.dev/props/parking-wheel-stop/f7fe665f/previews/hero.webp</image:loc>
+      <image:title>コンクリートの車止め (Concrete Parking Stop) — CC0 1.0 3D Model (乗り物小物)</image:title>
+      <image:caption>正面に琥珀色の反射板が二枚ついた駐車場用の車止め。上面に固定用の穴が二つある。</image:caption>
     </image:image>
   </url>
   <url>

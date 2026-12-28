@@ -1,0 +1,59 @@
+{
+  "id": "fried-egg-toast",
+  "name_ja": "目玉焼きトースト",
+  "name_en": "Fried Egg Toast",
+  "category": "food",
+  "budget_tier": "small",
+  "tags": [
+    "目玉焼き",
+    "食パン",
+    "朝食",
+    "トースト",
+    "パン",
+    "卵",
+    "軽食",
+    "カフェ",
+    "egg",
+    "toast",
+    "breakfast",
+    "bread",
+    "brunch",
+    "cafe",
+    "fried",
+    "yolk"
+  ],
+  "description_ja": "こんがり焼いた厚切りの山型食パンに、縁がカリッとした目玉焼きが一つのっている。",
+  "description_en": "A thick slice of toasted milk bread with two rounded shoulders and a crisp-edged fried egg.",
+  "license": "CC0-1.0",
+  "triangles": 1988,
+  "lod1_triangles": 1166,
+  "collider_triangles": 338,
+  "dimensions_m": [
+    0.111,
+    0.117,
+    0.046
+  ],
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "has_glass": false,
+  "has_emission": false,
+  "formats": [
+    "fbx",
+    "glb",
+    "collider",
+    "lod1",
+    "unitypackage"
+  ],
+  "pbr_maps": [
+    "albedo",
+    "ao",
+    "metallic",
+    "metallic_smoothness",
+    "normal",
+    "roughness"
+  ],
+  "script_path": "scripts/props/food/fried-egg-toast.py",
+  "hard_gate_pass": true,
+  "unity_verified": true,
+  "unity_version": "2022.3.22f1"
+}

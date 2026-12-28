@@ -1,8 +1,8 @@
 {
   "unityVersion": "2022.3.22f1",
-  "verifiedAtUtc": "2026-12-28T04:57:16.3128245Z",
-  "totalProps": 204,
-  "passedProps": 204,
+  "verifiedAtUtc": "2026-12-28T12:07:35.1010442Z",
+  "totalProps": 209,
+  "passedProps": 209,
   "results": [
     {
       "propId": "acoustic-desk-divider",
@@ -1314,6 +1314,50 @@
       "materialsBound": true
     },
     {
+      "propId": "citrus-reamer",
+      "category": "kitchen",
+      "ok": true,
+      "error": "",
+      "vertexCount": 1246,
+      "triangleCount": 1968,
+      "subMeshCount": 1,
+      "hasUV0": true,
+      "hasUV2": true,
+      "hasValidNormals": true,
+      "boundsMin": [
+        -0.026000000536441803,
+        0.0,
+        -0.026000000536441803
+      ],
+      "boundsMax": [
+        0.026000000536441803,
+        0.1509999930858612,
+        0.026000000536441803
+      ],
+      "dimensionsM": [
+        0.052000001072883606,
+        0.1509999930858612,
+        0.052000001072883606
+      ],
+      "groundedOk": true,
+      "hasLod1": true,
+      "hasCollider": true,
+      "colliderCount": 4,
+      "colliderMin": [
+        -0.026000000536441803,
+        0.0,
+        -0.026000000536441803
+      ],
+      "colliderMax": [
+        0.026000000536441803,
+        0.1509999930858612,
+        0.026000000536441803
+      ],
+      "materialsBound": true,
+      "unityPackageExported": true,
+      "unityPackageBytes": 3183275
+    },
+    {
       "propId": "clam-shell-game",
       "category": "hinamatsuri",
       "ok": true,
@@ -2249,6 +2293,50 @@
       "unityPackageBytes": 9726887
     },
     {
+      "propId": "folding-stove-windscreen",
+      "category": "outdoors",
+      "ok": true,
+      "error": "",
+      "vertexCount": 2066,
+      "triangleCount": 1984,
+      "subMeshCount": 1,
+      "hasUV0": true,
+      "hasUV2": true,
+      "hasValidNormals": true,
+      "boundsMin": [
+        -0.15963000059127808,
+        0.0,
+        -0.059689998626708984
+      ],
+      "boundsMax": [
+        0.15963000059127808,
+        0.1850000023841858,
+        0.059689998626708984
+      ],
+      "dimensionsM": [
+        0.31926000118255615,
+        0.1850000023841858,
+        0.11937999725341797
+      ],
+      "groundedOk": true,
+      "hasLod1": true,
+      "hasCollider": true,
+      "colliderCount": 16,
+      "colliderMin": [
+        -0.1596297174692154,
+        0.0,
+        -0.05968751013278961
+      ],
+      "colliderMax": [
+        0.15962974727153778,
+        0.1850000023841858,
+        0.05968751013278961
+      ],
+      "materialsBound": true,
+      "unityPackageExported": true,
+      "unityPackageBytes": 2931560
+    },
+    {
       "propId": "fortune-bean-packets",
       "category": "setsubun",
       "ok": true,
@@ -2379,6 +2467,50 @@
       "materialsBound": true,
       "unityPackageExported": true,
       "unityPackageBytes": 6917941
+    },
+    {
+      "propId": "fried-egg-toast",
+      "category": "food",
+      "ok": true,
+      "error": "",
+      "vertexCount": 1233,
+      "triangleCount": 1988,
+      "subMeshCount": 1,
+      "hasUV0": true,
+      "hasUV2": true,
+      "hasValidNormals": true,
+      "boundsMin": [
+        -0.05550000071525574,
+        0.0,
+        -0.05849999934434891
+      ],
+      "boundsMax": [
+        0.05550000071525574,
+        0.04600000008940697,
+        0.05849999934434891
+      ],
+      "dimensionsM": [
+        0.11100000143051147,
+        0.04600000008940697,
+        0.11699999868869781
+      ],
+      "groundedOk": true,
+      "hasLod1": true,
+      "hasCollider": true,
+      "colliderCount": 2,
+      "colliderMin": [
+        -0.05550000071525574,
+        0.0,
+        -0.05849999934434891
+      ],
+      "colliderMax": [
+        0.05550000071525574,
+        0.04600000008940697,
+        0.05849999934434891
+      ],
+      "materialsBound": true,
+      "unityPackageExported": true,
+      "unityPackageBytes": 3081277
     },
     {
       "propId": "fukubukuro-lucky-bag",
@@ -3688,6 +3820,50 @@
       "materialsBound": true,
       "unityPackageExported": true,
       "unityPackageBytes": 2923888
+    },
+    {
+      "propId": "kirimochi-grill",
+      "category": "new-year",
+      "ok": true,
+      "error": "",
+      "vertexCount": 1540,
+      "triangleCount": 1996,
+      "subMeshCount": 1,
+      "hasUV0": true,
+      "hasUV2": true,
+      "hasValidNormals": true,
+      "boundsMin": [
+        -0.09000000357627869,
+        0.0,
+        -0.06499999761581421
+      ],
+      "boundsMax": [
+        0.09000000357627869,
+        0.08295000344514847,
+        0.06499999761581421
+      ],
+      "dimensionsM": [
+        0.18000000715255737,
+        0.08295000344514847,
+        0.12999999523162842
+      ],
+      "groundedOk": true,
+      "hasLod1": true,
+      "hasCollider": true,
+      "colliderCount": 19,
+      "colliderMin": [
+        -0.09000000357627869,
+        0.0,
+        -0.06499999761581421
+      ],
+      "colliderMax": [
+        0.09000000357627869,
+        0.08295000344514847,
+        0.06499999761581421
+      ],
+      "materialsBound": true,
+      "unityPackageExported": true,
+      "unityPackageBytes": 2773494
     },
     {
       "propId": "laboratory-mortar",
@@ -5327,6 +5503,50 @@
       "materialsBound": true,
       "unityPackageExported": true,
       "unityPackageBytes": 11012336
+    },
+    {
+      "propId": "parking-wheel-stop",
+      "category": "vehicle-props",
+      "ok": true,
+      "error": "",
+      "vertexCount": 1566,
+      "triangleCount": 1956,
+      "subMeshCount": 1,
+      "hasUV0": true,
+      "hasUV2": true,
+      "hasValidNormals": true,
+      "boundsMin": [
+        -0.30000001192092896,
+        0.0,
+        -0.07999999821186066
+      ],
+      "boundsMax": [
+        0.30000001192092896,
+        0.11500000208616257,
+        0.07999999821186066
+      ],
+      "dimensionsM": [
+        0.6000000238418579,
+        0.11500000208616257,
+        0.1599999964237213
+      ],
+      "groundedOk": true,
+      "hasLod1": true,
+      "hasCollider": true,
+      "colliderCount": 1,
+      "colliderMin": [
+        -0.30000001192092896,
+        0.0,
+        -0.07999999821186066
+      ],
+      "colliderMax": [
+        0.30000001192092896,
+        0.11499999463558197,
+        0.07999999821186066
+      ],
+      "materialsBound": true,
+      "unityPackageExported": true,
+      "unityPackageBytes": 4117367
     },
     {
       "propId": "peach-blossom-sprig",

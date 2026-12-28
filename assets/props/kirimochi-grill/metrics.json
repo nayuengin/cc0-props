@@ -1,0 +1,215 @@
+{
+  "prop_id": "kirimochi-grill",
+  "budget_tier": "small",
+  "budget_range_tris": [
+    150,
+    2000
+  ],
+  "triangles": 1996,
+  "polygons": 1252,
+  "vertices": 1008,
+  "invalid_vertices": 0,
+  "degenerate_faces": 0,
+  "zero_length_edges": 0,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "loose_vertices": 0,
+  "missing_material_faces": 0,
+  "uv_layers_min": 2,
+  "bbox_min_m": [
+    -0.09,
+    -0.065,
+    0.0
+  ],
+  "bbox_max_m": [
+    0.09,
+    0.065,
+    0.08295
+  ],
+  "dimensions_m": [
+    0.18,
+    0.13,
+    0.08295
+  ],
+  "center_of_mass_m": [
+    -0.00033,
+    -0.00015,
+    0.04606
+  ],
+  "stability_margin_m": 0.05996,
+  "wall_mounted": false,
+  "grounded_ok": true,
+  "centered_ok": true,
+  "stable_ok": true,
+  "within_budget": true,
+  "hard_gate_pass": true,
+  "hard_gate_errors": [],
+  "parts": [
+    {
+      "name": "Kirimochi",
+      "triangles": 1996,
+      "vertices": 1008,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_kirimochi-grill"
+      ],
+      "bbox_min_m": [
+        -0.09,
+        -0.065,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.09,
+        0.065,
+        0.083
+      ]
+    }
+  ],
+  "built_at_utc": "2026-12-28T07:18:57.471532+00:00",
+  "blender_version": "4.5.13 LTS",
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "lod1_triangles": 1580,
+  "collider_triangles": 1538,
+  "collider_mode": "compound",
+  "has_glass": false,
+  "has_emission": false,
+  "files": {
+    "fbx": {
+      "name": "kirimochi-grill.fbx",
+      "bytes": 149628,
+      "sha256": "1544a624d074db1a89f1269b630a52b071b762b60a9dc155cf5c28e896dae2e1"
+    },
+    "glb": {
+      "name": "kirimochi-grill.glb",
+      "bytes": 2914988,
+      "sha256": "fb68fbc47602afee2602c093617b48f73fa2ea8183bef1d351fbbda2709adab8"
+    },
+    "collider": {
+      "name": "kirimochi-grill_collider.fbx",
+      "bytes": 78012,
+      "sha256": "27fdfa4fec5176c902884d2295cdf214e782e0f8ebb4afe843b0930b20bd16bc"
+    },
+    "lod1": {
+      "name": "kirimochi-grill_lod1.fbx",
+      "bytes": 63916,
+      "sha256": "8a6440335f283b10e2917473b2e096a918928248998fa344bc7afd1a38346386"
+    }
+  },
+  "textures": {
+    "albedo": {
+      "name": "albedo.png",
+      "bytes": 837190
+    },
+    "roughness": {
+      "name": "roughness.png",
+      "bytes": 451022
+    },
+    "metallic": {
+      "name": "metallic.png",
+      "bytes": 6963
+    },
+    "normal": {
+      "name": "normal.png",
+      "bytes": 672343
+    },
+    "ao": {
+      "name": "ao.png",
+      "bytes": 334228
+    },
+    "metallic_smoothness": {
+      "name": "metallic_smoothness.png",
+      "bytes": 728421
+    }
+  },
+  "reimport": {
+    "fbx": {
+      "ok": true,
+      "file": "kirimochi-grill.fbx",
+      "file_bytes": 149628,
+      "mesh_objects": 1,
+      "vertices": 1008,
+      "triangles": 1996,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_kirimochi-grill"
+      ],
+      "bbox_min_m": [
+        -0.09,
+        -0.065,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.09,
+        0.065,
+        0.08295
+      ],
+      "dimensions_m": [
+        0.18,
+        0.13,
+        0.08295
+      ]
+    },
+    "lod1": {
+      "ok": true,
+      "file": "kirimochi-grill_lod1.fbx",
+      "file_bytes": 63916,
+      "mesh_objects": 1,
+      "vertices": 800,
+      "triangles": 1580,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_kirimochi-grill"
+      ],
+      "bbox_min_m": [
+        -0.09,
+        -0.065,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.09,
+        0.065,
+        0.08295
+      ],
+      "dimensions_m": [
+        0.18,
+        0.13,
+        0.08295
+      ]
+    },
+    "glb": {
+      "ok": true,
+      "file": "kirimochi-grill.glb",
+      "file_bytes": 2914988,
+      "mesh_objects": 1,
+      "vertices": 1540,
+      "triangles": 1996,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_kirimochi-grill"
+      ],
+      "bbox_min_m": [
+        -0.09,
+        -0.065,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.09,
+        0.065,
+        0.08295
+      ],
+      "dimensions_m": [
+        0.18,
+        0.13,
+        0.08295
+      ]
+    }
+  }
+}

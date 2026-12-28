@@ -1,0 +1,215 @@
+{
+  "prop_id": "folding-stove-windscreen",
+  "budget_tier": "small",
+  "budget_range_tris": [
+    150,
+    2000
+  ],
+  "triangles": 1984,
+  "polygons": 1368,
+  "vertices": 1008,
+  "invalid_vertices": 0,
+  "degenerate_faces": 0,
+  "zero_length_edges": 0,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "loose_vertices": 0,
+  "missing_material_faces": 0,
+  "uv_layers_min": 2,
+  "bbox_min_m": [
+    -0.15963,
+    -0.05969,
+    0.0
+  ],
+  "bbox_max_m": [
+    0.15963,
+    0.05969,
+    0.185
+  ],
+  "dimensions_m": [
+    0.31926,
+    0.11938,
+    0.185
+  ],
+  "center_of_mass_m": [
+    -0.00091,
+    0.02556,
+    0.09865
+  ],
+  "stability_margin_m": 0.03146,
+  "wall_mounted": false,
+  "grounded_ok": true,
+  "centered_ok": true,
+  "stable_ok": true,
+  "within_budget": true,
+  "hard_gate_pass": true,
+  "hard_gate_errors": [],
+  "parts": [
+    {
+      "name": "Wind guard",
+      "triangles": 1984,
+      "vertices": 1008,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_folding-stove-windscreen"
+      ],
+      "bbox_min_m": [
+        -0.1596,
+        -0.0597,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.1596,
+        0.0597,
+        0.185
+      ]
+    }
+  ],
+  "built_at_utc": "2026-12-28T08:33:19.280781+00:00",
+  "blender_version": "4.5.13 LTS",
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "lod1_triangles": 1456,
+  "collider_triangles": 584,
+  "collider_mode": "compound",
+  "has_glass": false,
+  "has_emission": false,
+  "files": {
+    "fbx": {
+      "name": "folding-stove-windscreen.fbx",
+      "bytes": 173068,
+      "sha256": "8628144192d2d396d7003d571c1b949ea05752497934bb44e82d7fe5afd80d03"
+    },
+    "glb": {
+      "name": "folding-stove-windscreen.glb",
+      "bytes": 2936740,
+      "sha256": "6fe83770018bd29f9f2498dbb9bbfd4fbd9b7f754c4f90012c028036fc40bdeb"
+    },
+    "collider": {
+      "name": "folding-stove-windscreen_collider.fbx",
+      "bytes": 51404,
+      "sha256": "4d4c94910e37e784ba1cfd53369b10778fb5e2950f963f00b0848097501df804"
+    },
+    "lod1": {
+      "name": "folding-stove-windscreen_lod1.fbx",
+      "bytes": 132732,
+      "sha256": "44b3c6a75284eef31b0181d1f538ee0d50cc3db8e7fce72d31a2965682ecbf98"
+    }
+  },
+  "textures": {
+    "albedo": {
+      "name": "albedo.png",
+      "bytes": 802703
+    },
+    "roughness": {
+      "name": "roughness.png",
+      "bytes": 524012
+    },
+    "metallic": {
+      "name": "metallic.png",
+      "bytes": 71075
+    },
+    "normal": {
+      "name": "normal.png",
+      "bytes": 769114
+    },
+    "ao": {
+      "name": "ao.png",
+      "bytes": 227694
+    },
+    "metallic_smoothness": {
+      "name": "metallic_smoothness.png",
+      "bytes": 856525
+    }
+  },
+  "reimport": {
+    "fbx": {
+      "ok": true,
+      "file": "folding-stove-windscreen.fbx",
+      "file_bytes": 173068,
+      "mesh_objects": 1,
+      "vertices": 1008,
+      "triangles": 1984,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_folding-stove-windscreen"
+      ],
+      "bbox_min_m": [
+        -0.15963,
+        -0.05969,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.15963,
+        0.05969,
+        0.185
+      ],
+      "dimensions_m": [
+        0.31926,
+        0.11938,
+        0.185
+      ]
+    },
+    "lod1": {
+      "ok": true,
+      "file": "folding-stove-windscreen_lod1.fbx",
+      "file_bytes": 132732,
+      "mesh_objects": 1,
+      "vertices": 744,
+      "triangles": 1456,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_folding-stove-windscreen"
+      ],
+      "bbox_min_m": [
+        -0.15963,
+        -0.05969,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.15963,
+        0.05969,
+        0.185
+      ],
+      "dimensions_m": [
+        0.31926,
+        0.11938,
+        0.185
+      ]
+    },
+    "glb": {
+      "ok": true,
+      "file": "folding-stove-windscreen.glb",
+      "file_bytes": 2936740,
+      "mesh_objects": 1,
+      "vertices": 2066,
+      "triangles": 1984,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_folding-stove-windscreen"
+      ],
+      "bbox_min_m": [
+        -0.15963,
+        -0.05969,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.15963,
+        0.05969,
+        0.185
+      ],
+      "dimensions_m": [
+        0.31926,
+        0.11938,
+        0.185
+      ]
+    }
+  }
+}

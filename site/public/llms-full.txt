@@ -4,7 +4,7 @@
 > Repository: https://github.com/nayuengin/cc0-props
 > License: CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/) — Commercial use OK, modification & redistribution OK, no credit/attribution required.
 > Curator: nayuengin (https://github.com/nayuengin)
-> Total Models: 204 across 21 categories (Release v1.6.5)
+> Total Models: 209 across 21 categories (Release v1.6.6)
 
 ## 1. Technical Standards Unified Across All Models
 
@@ -45,27 +45,27 @@
 
 - **家具 (Furniture)** (`furniture`): 11 models | Page: https://nayuengin.github.io/cc0-props/category/furniture/ | Bulk ZIP (301.7 MB): https://cc0-assets.nayuengin.dev/packs/furniture/551b1fa2/cc0-props-furniture.zip
 - **照明 (Lighting)** (`lighting`): 9 models | Page: https://nayuengin.github.io/cc0-props/category/lighting/ | Bulk ZIP (152.9 MB): https://cc0-assets.nayuengin.dev/packs/lighting/41a6b020/cc0-props-lighting.zip
-- **キッチン・食器 (Kitchen & Tableware)** (`kitchen`): 11 models | Page: https://nayuengin.github.io/cc0-props/category/kitchen/ | Bulk ZIP (133.0 MB): https://cc0-assets.nayuengin.dev/packs/kitchen/f6e0641c/cc0-props-kitchen.zip
-- **食品 (Food & Drink)** (`food`): 4 models | Page: https://nayuengin.github.io/cc0-props/category/food/ | Bulk ZIP (38.7 MB): https://cc0-assets.nayuengin.dev/packs/food/c1c75ec4/cc0-props-food.zip
+- **キッチン・食器 (Kitchen & Tableware)** (`kitchen`): 12 models | Page: https://nayuengin.github.io/cc0-props/category/kitchen/ | Bulk ZIP (142.6 MB): https://cc0-assets.nayuengin.dev/packs/kitchen/18b87a8d/cc0-props-kitchen.zip
+- **食品 (Food & Drink)** (`food`): 5 models | Page: https://nayuengin.github.io/cc0-props/category/food/ | Bulk ZIP (47.9 MB): https://cc0-assets.nayuengin.dev/packs/food/5c722b05/cc0-props-food.zip
 - **本・文具 (Books & Stationery)** (`books-stationery`): 8 models | Page: https://nayuengin.github.io/cc0-props/category/books-stationery/ | Bulk ZIP (143.1 MB): https://cc0-assets.nayuengin.dev/packs/books-stationery/08ecedc6/cc0-props-books-stationery.zip
 - **植物 (Plants & Greenery)** (`plants`): 5 models | Page: https://nayuengin.github.io/cc0-props/category/plants/ | Bulk ZIP (101.0 MB): https://cc0-assets.nayuengin.dev/packs/plants/02d74df5/cc0-props-plants.zip
 - **工具 (Tools & Workshop)** (`tools`): 9 models | Page: https://nayuengin.github.io/cc0-props/category/tools/ | Bulk ZIP (98.5 MB): https://cc0-assets.nayuengin.dev/packs/tools/23c9132f/cc0-props-tools.zip
 - **家電 (Electronics & Appliances)** (`electronics`): 8 models | Page: https://nayuengin.github.io/cc0-props/category/electronics/ | Bulk ZIP (101.5 MB): https://cc0-assets.nayuengin.dev/packs/electronics/e4e498e9/cc0-props-electronics.zip
-- **乗り物小物 (Vehicle & Street Props)** (`vehicle-props`): 7 models | Page: https://nayuengin.github.io/cc0-props/category/vehicle-props/ | Bulk ZIP (60.7 MB): https://cc0-assets.nayuengin.dev/packs/vehicle-props/50890b17/cc0-props-vehicle-props.zip
+- **乗り物小物 (Vehicle & Street Props)** (`vehicle-props`): 8 models | Page: https://nayuengin.github.io/cc0-props/category/vehicle-props/ | Bulk ZIP (73.0 MB): https://cc0-assets.nayuengin.dev/packs/vehicle-props/493d4a65/cc0-props-vehicle-props.zip
 - **ファンタジー (Fantasy & RPG)** (`fantasy`): 5 models | Page: https://nayuengin.github.io/cc0-props/category/fantasy/ | Bulk ZIP (130.9 MB): https://cc0-assets.nayuengin.dev/packs/fantasy/f29d3e2d/cc0-props-fantasy.zip
 - **和風 (Japanese & Traditional)** (`japanese`): 8 models | Page: https://nayuengin.github.io/cc0-props/category/japanese/ | Bulk ZIP (159.7 MB): https://cc0-assets.nayuengin.dev/packs/japanese/1d6b5f95/cc0-props-japanese.zip
 - **季節物 (Seasonal & Holiday)** (`seasonal`): 7 models | Page: https://nayuengin.github.io/cc0-props/category/seasonal/ | Bulk ZIP (77.7 MB): https://cc0-assets.nayuengin.dev/packs/seasonal/f249f573/cc0-props-seasonal.zip
 - **オフィス (Office)** (`office`): 25 models | Page: https://nayuengin.github.io/cc0-props/category/office/ | Bulk ZIP (342.6 MB): https://cc0-assets.nayuengin.dev/packs/office/68e7ce01/cc0-props-office.zip
-- **正月 (Japanese New Year)** (`new-year`): 19 models | Page: https://nayuengin.github.io/cc0-props/category/new-year/ | Bulk ZIP (148.8 MB): https://cc0-assets.nayuengin.dev/packs/new-year/8da8b7a5/cc0-props-new-year.zip
+- **正月 (Japanese New Year)** (`new-year`): 20 models | Page: https://nayuengin.github.io/cc0-props/category/new-year/ | Bulk ZIP (157.3 MB): https://cc0-assets.nayuengin.dev/packs/new-year/8008eb59/cc0-props-new-year.zip
 - **節分 (Setsubun)** (`setsubun`): 16 models | Page: https://nayuengin.github.io/cc0-props/category/setsubun/ | Bulk ZIP (133.4 MB): https://cc0-assets.nayuengin.dev/packs/setsubun/e90de698/cc0-props-setsubun.zip
 - **ひな祭り (Hinamatsuri)** (`hinamatsuri`): 16 models | Page: https://nayuengin.github.io/cc0-props/category/hinamatsuri/ | Bulk ZIP (99.7 MB): https://cc0-assets.nayuengin.dev/packs/hinamatsuri/e128ef4f/cc0-props-hinamatsuri.zip
 - **浴室・洗面 (Bath & Vanity)** (`wellness`): 9 models | Page: https://nayuengin.github.io/cc0-props/category/wellness/ | Bulk ZIP (52.0 MB): https://cc0-assets.nayuengin.dev/packs/wellness/8d5c50ad/cc0-props-wellness.zip
-- **アウトドア (Outdoors)** (`outdoors`): 7 models | Page: https://nayuengin.github.io/cc0-props/category/outdoors/ | Bulk ZIP (81.8 MB): https://cc0-assets.nayuengin.dev/packs/outdoors/2ca8c0ec/cc0-props-outdoors.zip
+- **アウトドア (Outdoors)** (`outdoors`): 8 models | Page: https://nayuengin.github.io/cc0-props/category/outdoors/ | Bulk ZIP (90.7 MB): https://cc0-assets.nayuengin.dev/packs/outdoors/f7c4bbf6/cc0-props-outdoors.zip
 - **スポーツ・楽器 (Sports & Music)** (`leisure`): 9 models | Page: https://nayuengin.github.io/cc0-props/category/leisure/ | Bulk ZIP (60.4 MB): https://cc0-assets.nayuengin.dev/packs/leisure/0149f533/cc0-props-leisure.zip
 - **実験器具 (Laboratory)** (`laboratory`): 5 models | Page: https://nayuengin.github.io/cc0-props/category/laboratory/ | Bulk ZIP (23.7 MB): https://cc0-assets.nayuengin.dev/packs/laboratory/6fdb4577/cc0-props-laboratory.zip
 - **うんこ (Poop)** (`unko`): 6 models | Page: https://nayuengin.github.io/cc0-props/category/unko/ | Bulk ZIP (47.7 MB): https://cc0-assets.nayuengin.dev/packs/unko/7aa57587/cc0-props-unko.zip
 
-## 4. Complete 3D Props Specifications (204 Models)
+## 4. Complete 3D Props Specifications (209 Models)
 
 ### 吸音フェルトの卓上仕切り / Acoustic Felt Desk Divider (`acoustic-desk-divider`)
 - **Canonical Page**: https://nayuengin.github.io/cc0-props/props/acoustic-desk-divider/
@@ -595,6 +595,22 @@
 - **Download GLB (3.5 MB)**: https://cc0-assets.nayuengin.dev/props/christmas-gift-boxes/fdc7a97d/christmas-gift-boxes.glb
 - **Download FBX (528 KB)**: https://cc0-assets.nayuengin.dev/props/christmas-gift-boxes/fdc7a97d/christmas-gift-boxes.fbx
 
+### 木製のレモン絞り / Beech Citrus Reamer (`citrus-reamer`)
+- **Canonical Page**: https://nayuengin.github.io/cc0-props/props/citrus-reamer/
+- **Category**: キッチン・食器 / Kitchen & Tableware (`kitchen`)
+- **License**: CC0 1.0 Public Domain (Commercial OK, No Attribution Required)
+- **Description (JA)**: ブナの木から削り出した手持ちの果汁絞り。先端に十二本の溝があり、持ち手を下にして立てられる。
+- **Description (EN)**: A hand reamer carved from one piece of beech, with twelve flutes and a flat heel for standing it upright.
+- **Geometry**: LOD0 `1,968 tris` | LOD1 `1,392 tris` | Collider `656 tris`
+- **Dimensions (W × D × H)**: `0.052 × 0.052 × 0.151 m` (5.2×5.2×15.1 cm)
+- **PBR Textures**: `1024px` (albedo, ao, metallic, metallic_smoothness, normal, roughness)
+- **Tags**: 絞り器, レモン, 果汁, 柑橘, ブナ, 木製, 調理器具, 台所, citrus, juicer, lemon, reamer, beech, wood, kitchen
+- **Preview Image**: https://cc0-assets.nayuengin.dev/props/citrus-reamer/2d42dcd7/previews/hero.webp
+- **Download Complete ZIP (9.6 MB)**: https://cc0-assets.nayuengin.dev/props/citrus-reamer/2d42dcd7/citrus-reamer.zip
+- **Download UnityPackage (3.0 MB)**: https://cc0-assets.nayuengin.dev/props/citrus-reamer/2d42dcd7/citrus-reamer.unitypackage
+- **Download GLB (3.1 MB)**: https://cc0-assets.nayuengin.dev/props/citrus-reamer/2d42dcd7/citrus-reamer.glb
+- **Download FBX (150 KB)**: https://cc0-assets.nayuengin.dev/props/citrus-reamer/2d42dcd7/citrus-reamer.fbx
+
 ### 松と桜の貝合わせ / Painted Shell Pair with Pine and Cherry (`clam-shell-game`)
 - **Canonical Page**: https://nayuengin.github.io/cc0-props/props/clam-shell-game/
 - **Category**: ひな祭り / Hinamatsuri (`hinamatsuri`)
@@ -963,6 +979,22 @@
 - **Download GLB (9.7 MB)**: https://cc0-assets.nayuengin.dev/props/floor-coat-rack/5a4fad4a/floor-coat-rack.glb
 - **Download FBX (545 KB)**: https://cc0-assets.nayuengin.dev/props/floor-coat-rack/5a4fad4a/floor-coat-rack.fbx
 
+### 折り畳み式の風防 / Folding Camp Stove Windscreen (`folding-stove-windscreen`)
+- **Canonical Page**: https://nayuengin.github.io/cc0-props/props/folding-stove-windscreen/
+- **Category**: アウトドア / Outdoors (`outdoors`)
+- **License**: CC0 1.0 Public Domain (Commercial OK, No Attribution Required)
+- **Description (JA)**: キャンプ用のコンロを三方から囲む風防。下端に半円形の通気口が並ぶ。
+- **Description (EN)**: A three-panel camp stove windscreen with a row of arched vents. Static model in the open position.
+- **Geometry**: LOD0 `1,984 tris` | LOD1 `1,456 tris` | Collider `584 tris`
+- **Dimensions (W × D × H)**: `0.319 × 0.119 × 0.185 m` (31.9×11.9×18.5 cm)
+- **PBR Textures**: `1024px` (albedo, ao, metallic, metallic_smoothness, normal, roughness)
+- **Tags**: 風防, ウインドスクリーン, 風よけ, コンロ, 焚き火, キャンプ, 野外, アウトドア, camping, windshield, windscreen, stove, folding, outdoors, cooking
+- **Preview Image**: https://cc0-assets.nayuengin.dev/props/folding-stove-windscreen/05072e8f/previews/hero.webp
+- **Download Complete ZIP (8.9 MB)**: https://cc0-assets.nayuengin.dev/props/folding-stove-windscreen/05072e8f/folding-stove-windscreen.zip
+- **Download UnityPackage (2.8 MB)**: https://cc0-assets.nayuengin.dev/props/folding-stove-windscreen/05072e8f/folding-stove-windscreen.unitypackage
+- **Download GLB (2.8 MB)**: https://cc0-assets.nayuengin.dev/props/folding-stove-windscreen/05072e8f/folding-stove-windscreen.glb
+- **Download FBX (169 KB)**: https://cc0-assets.nayuengin.dev/props/folding-stove-windscreen/05072e8f/folding-stove-windscreen.fbx
+
 ### 梅柄の福豆の三角袋 / Plum Blossom Setsubun Bean Packets (`fortune-bean-packets`)
 - **Canonical Page**: https://nayuengin.github.io/cc0-props/props/fortune-bean-packets/
 - **Category**: 節分 / Setsubun (`setsubun`)
@@ -1010,6 +1042,22 @@
 - **Download UnityPackage (6.6 MB)**: https://cc0-assets.nayuengin.dev/props/freestanding-whiteboard/4919c5a3/freestanding-whiteboard.unitypackage
 - **Download GLB (7.0 MB)**: https://cc0-assets.nayuengin.dev/props/freestanding-whiteboard/4919c5a3/freestanding-whiteboard.glb
 - **Download FBX (571 KB)**: https://cc0-assets.nayuengin.dev/props/freestanding-whiteboard/4919c5a3/freestanding-whiteboard.fbx
+
+### 目玉焼きトースト / Fried Egg Toast (`fried-egg-toast`)
+- **Canonical Page**: https://nayuengin.github.io/cc0-props/props/fried-egg-toast/
+- **Category**: 食品 / Food & Drink (`food`)
+- **License**: CC0 1.0 Public Domain (Commercial OK, No Attribution Required)
+- **Description (JA)**: こんがり焼いた厚切りの山型食パンに、縁がカリッとした目玉焼きが一つのっている。
+- **Description (EN)**: A thick slice of toasted milk bread with two rounded shoulders and a crisp-edged fried egg.
+- **Geometry**: LOD0 `1,988 tris` | LOD1 `1,166 tris` | Collider `338 tris`
+- **Dimensions (W × D × H)**: `0.111 × 0.117 × 0.046 m` (11.1×11.7×4.6 cm)
+- **PBR Textures**: `1024px` (albedo, ao, metallic, metallic_smoothness, normal, roughness)
+- **Tags**: 目玉焼き, 食パン, 朝食, トースト, パン, 卵, 軽食, カフェ, egg, toast, breakfast, bread, brunch, cafe, fried, yolk
+- **Preview Image**: https://cc0-assets.nayuengin.dev/props/fried-egg-toast/b27d4f92/previews/hero.webp
+- **Download Complete ZIP (9.1 MB)**: https://cc0-assets.nayuengin.dev/props/fried-egg-toast/b27d4f92/fried-egg-toast.zip
+- **Download UnityPackage (2.9 MB)**: https://cc0-assets.nayuengin.dev/props/fried-egg-toast/b27d4f92/fried-egg-toast.unitypackage
+- **Download GLB (2.9 MB)**: https://cc0-assets.nayuengin.dev/props/fried-egg-toast/b27d4f92/fried-egg-toast.glb
+- **Download FBX (183 KB)**: https://cc0-assets.nayuengin.dev/props/fried-egg-toast/b27d4f92/fried-egg-toast.fbx
 
 ### 扇と梅の紅い福袋 / New Year Lucky Bag with Fan and Plum Blossoms (`fukubukuro-lucky-bag`)
 - **Canonical Page**: https://nayuengin.github.io/cc0-props/props/fukubukuro-lucky-bag/
@@ -1522,6 +1570,22 @@
 - **Download UnityPackage (2.8 MB)**: https://cc0-assets.nayuengin.dev/props/karuta-deck/50ac316d/karuta-deck.unitypackage
 - **Download GLB (2.9 MB)**: https://cc0-assets.nayuengin.dev/props/karuta-deck/50ac316d/karuta-deck.glb
 - **Download FBX (156 KB)**: https://cc0-assets.nayuengin.dev/props/karuta-deck/50ac316d/karuta-deck.fbx
+
+### 切り餅の焼き網 / Kirimochi Grill (`kirimochi-grill`)
+- **Canonical Page**: https://nayuengin.github.io/cc0-props/props/kirimochi-grill/
+- **Category**: 正月 / Japanese New Year (`new-year`)
+- **License**: CC0 1.0 Public Domain (Commercial OK, No Attribution Required)
+- **Description (JA)**: 脚付きの小さな焼き網。ふっくら膨らんだ切り餅二つにこんがり焼き色がついている。
+- **Description (EN)**: Two puffed, golden-brown rice cakes on a small stainless steel rack with bent loop legs.
+- **Geometry**: LOD0 `1,996 tris` | LOD1 `1,580 tris` | Collider `1,538 tris`
+- **Dimensions (W × D × H)**: `0.180 × 0.130 × 0.083 m` (18×13×8.3 cm)
+- **PBR Textures**: `1024px` (albedo, ao, metallic, metallic_smoothness, normal, roughness)
+- **Tags**: 餅, おもち, 焼き餅, 切り餅, 焼き網, 正月, 和食, 網, ステンレス, mochi, rice cake, grill, mesh, rack, Japanese, new year, food
+- **Preview Image**: https://cc0-assets.nayuengin.dev/props/kirimochi-grill/0830cf1a/previews/hero.webp
+- **Download Complete ZIP (8.4 MB)**: https://cc0-assets.nayuengin.dev/props/kirimochi-grill/0830cf1a/kirimochi-grill.zip
+- **Download UnityPackage (2.6 MB)**: https://cc0-assets.nayuengin.dev/props/kirimochi-grill/0830cf1a/kirimochi-grill.unitypackage
+- **Download GLB (2.8 MB)**: https://cc0-assets.nayuengin.dev/props/kirimochi-grill/0830cf1a/kirimochi-grill.glb
+- **Download FBX (146 KB)**: https://cc0-assets.nayuengin.dev/props/kirimochi-grill/0830cf1a/kirimochi-grill.fbx
 
 ### 片口の磁製乳鉢 / Porcelain Laboratory Mortar (`laboratory-mortar`)
 - **Canonical Page**: https://nayuengin.github.io/cc0-props/props/laboratory-mortar/
@@ -2178,6 +2242,22 @@
 - **Download UnityPackage (10.5 MB)**: https://cc0-assets.nayuengin.dev/props/park-bench-cast-iron/054afeb7/park-bench-cast-iron.unitypackage
 - **Download GLB (11.1 MB)**: https://cc0-assets.nayuengin.dev/props/park-bench-cast-iron/054afeb7/park-bench-cast-iron.glb
 - **Download FBX (614 KB)**: https://cc0-assets.nayuengin.dev/props/park-bench-cast-iron/054afeb7/park-bench-cast-iron.fbx
+
+### コンクリートの車止め / Concrete Parking Stop (`parking-wheel-stop`)
+- **Canonical Page**: https://nayuengin.github.io/cc0-props/props/parking-wheel-stop/
+- **Category**: 乗り物小物 / Vehicle & Street Props (`vehicle-props`)
+- **License**: CC0 1.0 Public Domain (Commercial OK, No Attribution Required)
+- **Description (JA)**: 正面に琥珀色の反射板が二枚ついた駐車場用の車止め。上面に固定用の穴が二つある。
+- **Description (EN)**: A precast parking stop with two recessed amber reflectors and a pair of counterbored anchor holes.
+- **Geometry**: LOD0 `1,956 tris` | LOD1 `1,148 tris` | Collider `156 tris`
+- **Dimensions (W × D × H)**: `0.600 × 0.160 × 0.115 m` (0.60×0.16×0.12 m)
+- **PBR Textures**: `1024px` (albedo, ao, metallic, metallic_smoothness, normal, roughness)
+- **Tags**: 車止め, 輪止め, 駐車場, 反射板, 駐車, コンクリート, 外構, アンカー, concrete, parking, wheel, stop, kerb, reflector, anchor, garage
+- **Preview Image**: https://cc0-assets.nayuengin.dev/props/parking-wheel-stop/f7fe665f/previews/hero.webp
+- **Download Complete ZIP (12.4 MB)**: https://cc0-assets.nayuengin.dev/props/parking-wheel-stop/f7fe665f/parking-wheel-stop.zip
+- **Download UnityPackage (3.9 MB)**: https://cc0-assets.nayuengin.dev/props/parking-wheel-stop/f7fe665f/parking-wheel-stop.unitypackage
+- **Download GLB (4.0 MB)**: https://cc0-assets.nayuengin.dev/props/parking-wheel-stop/f7fe665f/parking-wheel-stop.glb
+- **Download FBX (157 KB)**: https://cc0-assets.nayuengin.dev/props/parking-wheel-stop/f7fe665f/parking-wheel-stop.fbx
 
 ### 桃の花の小枝 / Peach Blossom Sprig (`peach-blossom-sprig`)
 - **Canonical Page**: https://nayuengin.github.io/cc0-props/props/peach-blossom-sprig/

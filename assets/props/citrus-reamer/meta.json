@@ -1,0 +1,58 @@
+{
+  "id": "citrus-reamer",
+  "name_ja": "木製のレモン絞り",
+  "name_en": "Beech Citrus Reamer",
+  "category": "kitchen",
+  "budget_tier": "small",
+  "tags": [
+    "絞り器",
+    "レモン",
+    "果汁",
+    "柑橘",
+    "ブナ",
+    "木製",
+    "調理器具",
+    "台所",
+    "citrus",
+    "juicer",
+    "lemon",
+    "reamer",
+    "beech",
+    "wood",
+    "kitchen"
+  ],
+  "description_ja": "ブナの木から削り出した手持ちの果汁絞り。先端に十二本の溝があり、持ち手を下にして立てられる。",
+  "description_en": "A hand reamer carved from one piece of beech, with twelve flutes and a flat heel for standing it upright.",
+  "license": "CC0-1.0",
+  "triangles": 1968,
+  "lod1_triangles": 1392,
+  "collider_triangles": 656,
+  "dimensions_m": [
+    0.052,
+    0.052,
+    0.151
+  ],
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "has_glass": false,
+  "has_emission": false,
+  "formats": [
+    "fbx",
+    "glb",
+    "collider",
+    "lod1",
+    "unitypackage"
+  ],
+  "pbr_maps": [
+    "albedo",
+    "ao",
+    "metallic",
+    "metallic_smoothness",
+    "normal",
+    "roughness"
+  ],
+  "script_path": "scripts/props/kitchen/citrus-reamer.py",
+  "hard_gate_pass": true,
+  "unity_verified": true,
+  "unity_version": "2022.3.22f1"
+}

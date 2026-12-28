@@ -1,0 +1,215 @@
+{
+  "prop_id": "parking-wheel-stop",
+  "budget_tier": "small",
+  "budget_range_tris": [
+    150,
+    2000
+  ],
+  "triangles": 1956,
+  "polygons": 1085,
+  "vertices": 976,
+  "invalid_vertices": 0,
+  "degenerate_faces": 0,
+  "zero_length_edges": 0,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "loose_vertices": 0,
+  "missing_material_faces": 0,
+  "uv_layers_min": 2,
+  "bbox_min_m": [
+    -0.3,
+    -0.08,
+    0.0
+  ],
+  "bbox_max_m": [
+    0.3,
+    0.08,
+    0.115
+  ],
+  "dimensions_m": [
+    0.6,
+    0.16,
+    0.115
+  ],
+  "center_of_mass_m": [
+    -0.0,
+    -0.00035,
+    0.04613
+  ],
+  "stability_margin_m": 0.07865,
+  "wall_mounted": false,
+  "grounded_ok": true,
+  "centered_ok": true,
+  "stable_ok": true,
+  "within_budget": true,
+  "hard_gate_pass": true,
+  "hard_gate_errors": [],
+  "parts": [
+    {
+      "name": "Precast stop",
+      "triangles": 1956,
+      "vertices": 976,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_parking-wheel-stop"
+      ],
+      "bbox_min_m": [
+        -0.3,
+        -0.08,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.3,
+        0.08,
+        0.115
+      ]
+    }
+  ],
+  "built_at_utc": "2026-12-28T10:25:16.217509+00:00",
+  "blender_version": "4.5.13 LTS",
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "lod1_triangles": 1148,
+  "collider_triangles": 156,
+  "collider_mode": "compound",
+  "has_glass": false,
+  "has_emission": false,
+  "files": {
+    "fbx": {
+      "name": "parking-wheel-stop.fbx",
+      "bytes": 160620,
+      "sha256": "00a8df499c0d872de37cdbf38f7d0c798472c4ed1096b2fea7a543c204bdc081"
+    },
+    "glb": {
+      "name": "parking-wheel-stop.glb",
+      "bytes": 4234056,
+      "sha256": "403f0f18a794a4eb3bce07398a1227a2bea9e163c8ef90610785a6022844fa71"
+    },
+    "collider": {
+      "name": "parking-wheel-stop_collider.fbx",
+      "bytes": 14076,
+      "sha256": "90cad94a23df1186cea3375e77816d04a126750fdda05665be93dddf3f1b678b"
+    },
+    "lod1": {
+      "name": "parking-wheel-stop_lod1.fbx",
+      "bytes": 52956,
+      "sha256": "d2927a99efca53be2f8209e9309aed5e4a4eac4b0861eb7c5ad668aec14ef3b3"
+    }
+  },
+  "textures": {
+    "albedo": {
+      "name": "albedo.png",
+      "bytes": 1430249
+    },
+    "roughness": {
+      "name": "roughness.png",
+      "bytes": 577543
+    },
+    "metallic": {
+      "name": "metallic.png",
+      "bytes": 1097
+    },
+    "normal": {
+      "name": "normal.png",
+      "bytes": 1359679
+    },
+    "ao": {
+      "name": "ao.png",
+      "bytes": 341799
+    },
+    "metallic_smoothness": {
+      "name": "metallic_smoothness.png",
+      "bytes": 833375
+    }
+  },
+  "reimport": {
+    "fbx": {
+      "ok": true,
+      "file": "parking-wheel-stop.fbx",
+      "file_bytes": 160620,
+      "mesh_objects": 1,
+      "vertices": 976,
+      "triangles": 1956,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_parking-wheel-stop"
+      ],
+      "bbox_min_m": [
+        -0.3,
+        -0.08,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.3,
+        0.08,
+        0.115
+      ],
+      "dimensions_m": [
+        0.6,
+        0.16,
+        0.115
+      ]
+    },
+    "lod1": {
+      "ok": true,
+      "file": "parking-wheel-stop_lod1.fbx",
+      "file_bytes": 52956,
+      "mesh_objects": 1,
+      "vertices": 572,
+      "triangles": 1148,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_parking-wheel-stop"
+      ],
+      "bbox_min_m": [
+        -0.3,
+        -0.08,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.3,
+        0.08,
+        0.115
+      ],
+      "dimensions_m": [
+        0.6,
+        0.16,
+        0.115
+      ]
+    },
+    "glb": {
+      "ok": true,
+      "file": "parking-wheel-stop.glb",
+      "file_bytes": 4234056,
+      "mesh_objects": 1,
+      "vertices": 1566,
+      "triangles": 1956,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_parking-wheel-stop"
+      ],
+      "bbox_min_m": [
+        -0.3,
+        -0.08,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.3,
+        0.08,
+        0.115
+      ],
+      "dimensions_m": [
+        0.6,
+        0.16,
+        0.115
+      ]
+    }
+  }
+}

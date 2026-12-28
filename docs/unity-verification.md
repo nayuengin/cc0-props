@@ -1,8 +1,8 @@
 # Unity 2022.3 Real Import Verification Record
 
 - **Unity Version**: `2022.3.22f1`
-- **Verified At (UTC)**: `2026-12-28T04:57:16.3128245Z`
-- **Passed / Total**: `204 / 204`
+- **Verified At (UTC)**: `2026-12-28T12:07:35.1010442Z`
+- **Passed / Total**: `209 / 209`
 
 | Prop ID | Category | Tris | Dimensions (m) | Grounded (`min.y ≈ 0`) | UV0/UV2 | Normals | LOD1 | Collider | `.unitypackage` | Status |
 |---|---|---:|---|---|---|---|---|---|---|---|
@@ -39,6 +39,7 @@
 | `chabudai-low-table` | japanese | 7,964 | 0.850×0.330×0.850 | PASS | Y/Y | PASS | Y | Y | 9822 KB | **PASS** |
 | `cheese-wheel-board` | food | 1,996 | 0.360×0.074×0.250 | PASS | Y/Y | PASS | Y | Y | 4443 KB | **PASS** |
 | `christmas-gift-boxes` | seasonal | 4,980 | 0.459×0.315×0.379 | PASS | Y/Y | PASS | Y | Y | 3684 KB | **PASS** |
+| `citrus-reamer` | kitchen | 1,968 | 0.052×0.151×0.052 | PASS | Y/Y | PASS | Y | Y | 3109 KB | **PASS** |
 | `clam-shell-game` | hinamatsuri | 1,904 | 0.135×0.030×0.053 | PASS | Y/Y | PASS | Y | Y | 2374 KB | **PASS** |
 | `claw-hammer-hickory` | tools | 1,938 | 0.330×0.035×0.135 | PASS | Y/Y | PASS | Y | Y | 1756 KB | **PASS** |
 | `clipboard-notes` | books-stationery | 1,988 | 0.230×0.032×0.320 | PASS | Y/Y | PASS | Y | Y | 6420 KB | **PASS** |
@@ -62,9 +63,11 @@
 | `fishing-float` | outdoors | 1,928 | 0.128×0.025×0.026 | PASS | Y/Y | PASS | Y | Y | 659 KB | **PASS** |
 | `flathead-screwdriver` | tools | 1,984 | 0.036×0.164×0.036 | PASS | Y/Y | PASS | Y | Y | 3364 KB | **PASS** |
 | `floor-coat-rack` | office | 7,944 | 0.590×1.740×0.590 | PASS | Y/Y | PASS | Y | Y | 9499 KB | **PASS** |
+| `folding-stove-windscreen` | outdoors | 1,984 | 0.319×0.185×0.119 | PASS | Y/Y | PASS | Y | Y | 2863 KB | **PASS** |
 | `fortune-bean-packets` | setsubun | 1,920 | 0.106×0.055×0.038 | PASS | Y/Y | PASS | Y | Y | 2525 KB | **PASS** |
 | `fossil-coprolite` | unko | 1,960 | 0.100×0.040×0.043 | PASS | Y/Y | PASS | Y | Y | 4172 KB | **PASS** |
 | `freestanding-whiteboard` | office | 7,994 | 1.530×1.410×0.620 | PASS | Y/Y | PASS | Y | Y | 6756 KB | **PASS** |
+| `fried-egg-toast` | food | 1,988 | 0.111×0.046×0.117 | PASS | Y/Y | PASS | Y | Y | 3009 KB | **PASS** |
 | `fukubukuro-lucky-bag` | new-year | 1,972 | 0.270×0.365×0.120 | PASS | Y/Y | PASS | Y | Y | 2497 KB | **PASS** |
 | `glue-stick` | books-stationery | 1,920 | 0.027×0.093×0.027 | PASS | Y/Y | PASS | Y | Y | 2210 KB | **PASS** |
 | `gold-byobu-screen` | hinamatsuri | 1,960 | 0.525×0.210×0.029 | PASS | Y/Y | PASS | Y | Y | 2771 KB | **PASS** |
@@ -97,6 +100,7 @@
 | `kadomatsu-new-year` | seasonal | 4,998 | 0.324×0.613×0.305 | PASS | Y/Y | PASS | Y | Y | 3384 KB | **PASS** |
 | `kagami-mochi-sanbo` | seasonal | 2,000 | 0.216×0.260×0.216 | PASS | Y/Y | PASS | Y | Y | 1538 KB | **PASS** |
 | `karuta-deck` | new-year | 1,910 | 0.150×0.042×0.103 | PASS | Y/Y | PASS | Y | Y | 2855 KB | **PASS** |
+| `kirimochi-grill` | new-year | 1,996 | 0.180×0.083×0.130 | PASS | Y/Y | PASS | Y | Y | 2708 KB | **PASS** |
 | `laboratory-mortar` | laboratory | 1,920 | 0.123×0.069×0.112 | PASS | Y/Y | PASS | Y | Y | 960 KB | **PASS** |
 | `lacquer-zoni-bowl` | new-year | 1,984 | 0.122×0.114×0.122 | PASS | Y/Y | PASS | Y | Y | 1337 KB | **PASS** |
 | `landline-office-phone` | office | 1,928 | 0.210×0.118×0.184 | PASS | Y/Y | PASS | Y | Y | 2485 KB | **PASS** |
@@ -138,6 +142,7 @@
 | `paper-floor-lamp` | lighting | 4,966 | 0.280×1.180×0.363 | PASS | Y/Y | PASS | Y | Y | 7862 KB | **PASS** |
 | `paper-floor-lamp-walnut` | lighting | 4,966 | 0.280×1.180×0.363 | PASS | Y/Y | PASS | Y | Y | 10825 KB | **PASS** |
 | `park-bench-cast-iron` | furniture | 7,994 | 1.520×0.800×0.620 | PASS | Y/Y | PASS | Y | Y | 10754 KB | **PASS** |
+| `parking-wheel-stop` | vehicle-props | 1,956 | 0.600×0.115×0.160 | PASS | Y/Y | PASS | Y | Y | 4021 KB | **PASS** |
 | `peach-blossom-sprig` | hinamatsuri | 1,906 | 0.174×0.020×0.235 | PASS | Y/Y | PASS | Y | Y | 1517 KB | **PASS** |
 | `pepper-mill` | kitchen | 1,980 | 0.068×0.200×0.068 | PASS | Y/Y | PASS | Y | Y | 1321 KB | **PASS** |
 | `pine-chopstick-rest` | new-year | 1,848 | 0.054×0.018×0.022 | PASS | Y/Y | PASS | Y | Y | 1160 KB | **PASS** |

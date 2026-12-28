@@ -1,7 +1,7 @@
 {
-  "generated_at_utc": "2026-12-28T05:03:50.866884+00:00",
+  "generated_at_utc": "2026-12-28T12:30:58.965645+00:00",
   "license": "CC0-1.0",
-  "total_props": 204,
+  "total_props": 209,
   "categories": [
     {
       "id": "furniture",
@@ -28,20 +28,20 @@
       "name_ja": "キッチン・食器",
       "name_en": "Kitchen & Tableware",
       "order": 3,
-      "count": 11,
-      "pack_zip_file": "https://cc0-assets.nayuengin.dev/packs/kitchen/f6e0641c/cc0-props-kitchen.zip",
-      "pack_zip_bytes": 139467107,
-      "pack_zip_sha256": "096add1e7cf8c23fe99f996061cd15e6e40ef57412e05bc8ba1aded92014685f"
+      "count": 12,
+      "pack_zip_file": "https://cc0-assets.nayuengin.dev/packs/kitchen/18b87a8d/cc0-props-kitchen.zip",
+      "pack_zip_bytes": 149519906,
+      "pack_zip_sha256": "0db189af07cda04f086e2cbfca4d03af4c6564812d08fe51e19a15ce7cbbddb9"
     },
     {
       "id": "food",
       "name_ja": "食品",
       "name_en": "Food & Drink",
       "order": 4,
-      "count": 4,
-      "pack_zip_file": "https://cc0-assets.nayuengin.dev/packs/food/c1c75ec4/cc0-props-food.zip",
-      "pack_zip_bytes": 40619433,
-      "pack_zip_sha256": "0af0af477205e91850abf1959ad33792320d30d8b9ec6f2e05275f33f4249275"
+      "count": 5,
+      "pack_zip_file": "https://cc0-assets.nayuengin.dev/packs/food/5c722b05/cc0-props-food.zip",
+      "pack_zip_bytes": 50197582,
+      "pack_zip_sha256": "a3f5d74e698a9e310afbd8c5591ae685643df320b21dab3887e3f8e20e40e684"
     },
     {
       "id": "books-stationery",
@@ -88,10 +88,10 @@
       "name_ja": "乗り物小物",
       "name_en": "Vehicle & Street Props",
       "order": 9,
-      "count": 7,
-      "pack_zip_file": "https://cc0-assets.nayuengin.dev/packs/vehicle-props/50890b17/cc0-props-vehicle-props.zip",
-      "pack_zip_bytes": 63621720,
-      "pack_zip_sha256": "adb115a1fa42a583a06e90c39331fb052e66d58e346ddb884ef01ba7e29bc78a"
+      "count": 8,
+      "pack_zip_file": "https://cc0-assets.nayuengin.dev/packs/vehicle-props/493d4a65/cc0-props-vehicle-props.zip",
+      "pack_zip_bytes": 76589928,
+      "pack_zip_sha256": "f3201675a503fb382e35ac7436c0b245c1b4d3e11bde0c5f95f0576ef6a05cba"
     },
     {
       "id": "fantasy",
@@ -138,10 +138,10 @@
       "name_ja": "正月",
       "name_en": "Japanese New Year",
       "order": 14,
-      "count": 19,
-      "pack_zip_file": "https://cc0-assets.nayuengin.dev/packs/new-year/8da8b7a5/cc0-props-new-year.zip",
-      "pack_zip_bytes": 156079923,
-      "pack_zip_sha256": "74fd1054f29a9ca72cfce7401745e5d23c82d1688e99f10299f3e42ec37c134f"
+      "count": 20,
+      "pack_zip_file": "https://cc0-assets.nayuengin.dev/packs/new-year/8008eb59/cc0-props-new-year.zip",
+      "pack_zip_bytes": 164912201,
+      "pack_zip_sha256": "881027950a7fd681a523a344bd986fea7e80e725101ead4bdb02fd66a79a27c3"
     },
     {
       "id": "setsubun",
@@ -178,10 +178,10 @@
       "name_ja": "アウトドア",
       "name_en": "Outdoors",
       "order": 18,
-      "count": 7,
-      "pack_zip_file": "https://cc0-assets.nayuengin.dev/packs/outdoors/2ca8c0ec/cc0-props-outdoors.zip",
-      "pack_zip_bytes": 85814912,
-      "pack_zip_sha256": "98812b21132ead322bdac82454a408c5ccdcdd586ec8872130c4f8862ccd915a"
+      "count": 8,
+      "pack_zip_file": "https://cc0-assets.nayuengin.dev/packs/outdoors/f7c4bbf6/cc0-props-outdoors.zip",
+      "pack_zip_bytes": 95100804,
+      "pack_zip_sha256": "b7dd0ca46353aa63132ca40667af9959bb0794ee188d70bc0bf07ed89e8d8bb1"
     },
     {
       "id": "leisure",
@@ -3869,6 +3869,117 @@
       "bundle_zip_url": "https://cc0-assets.nayuengin.dev/props/christmas-gift-boxes/fdc7a97d/christmas-gift-boxes.zip"
     },
     {
+      "id": "citrus-reamer",
+      "name_ja": "木製のレモン絞り",
+      "name_en": "Beech Citrus Reamer",
+      "category": "kitchen",
+      "budget_tier": "small",
+      "tags": [
+        "絞り器",
+        "レモン",
+        "果汁",
+        "柑橘",
+        "ブナ",
+        "木製",
+        "調理器具",
+        "台所",
+        "citrus",
+        "juicer",
+        "lemon",
+        "reamer",
+        "beech",
+        "wood",
+        "kitchen"
+      ],
+      "description_ja": "ブナの木から削り出した手持ちの果汁絞り。先端に十二本の溝があり、持ち手を下にして立てられる。",
+      "description_en": "A hand reamer carved from one piece of beech, with twelve flutes and a flat heel for standing it upright.",
+      "license": "CC0-1.0",
+      "triangles": 1968,
+      "lod1_triangles": 1392,
+      "collider_triangles": 656,
+      "dimensions_m": [
+        0.052,
+        0.052,
+        0.151
+      ],
+      "texture_resolution": 1024,
+      "pbr_maps": [
+        "albedo",
+        "ao",
+        "metallic",
+        "metallic_smoothness",
+        "normal",
+        "roughness"
+      ],
+      "has_lod1": true,
+      "has_glass": false,
+      "has_emission": false,
+      "formats": [
+        "collider",
+        "fbx",
+        "glb",
+        "lod1",
+        "unitypackage"
+      ],
+      "files": {
+        "fbx": {
+          "file": "citrus-reamer.fbx",
+          "bytes": 153596,
+          "sha256": "85d1c4a9e2737043afffe74a2e81573c76f8c6c2436b6d426073f326ff0f2b12",
+          "url": "https://cc0-assets.nayuengin.dev/props/citrus-reamer/2d42dcd7/citrus-reamer.fbx"
+        },
+        "lod1": {
+          "file": "citrus-reamer_lod1.fbx",
+          "bytes": 117548,
+          "sha256": "14d4253e186b3a9075f1aca80bc8e25845abc4c1027d677a4412b515abc47296",
+          "url": "https://cc0-assets.nayuengin.dev/props/citrus-reamer/2d42dcd7/citrus-reamer_lod1.fbx"
+        },
+        "collider": {
+          "file": "citrus-reamer_collider.fbx",
+          "bytes": 25948,
+          "sha256": "19c4e10a82fa7ca03349ecf15a16e46205c2a6d12227983672887f4c471727a0",
+          "url": "https://cc0-assets.nayuengin.dev/props/citrus-reamer/2d42dcd7/citrus-reamer_collider.fbx"
+        },
+        "glb": {
+          "file": "citrus-reamer.glb",
+          "bytes": 3278948,
+          "sha256": "1bf2ce3209017259dfd11d247153ab61afd128caa7dcb0b87031841c7b5b3917",
+          "url": "https://cc0-assets.nayuengin.dev/props/citrus-reamer/2d42dcd7/citrus-reamer.glb"
+        },
+        "unitypackage": {
+          "file": "citrus-reamer.unitypackage",
+          "bytes": 3183275,
+          "sha256": "9897cc674681bf66b2678df1585fa866c5cc528097d35f1e30abef2840cc8722",
+          "url": "https://cc0-assets.nayuengin.dev/props/citrus-reamer/2d42dcd7/citrus-reamer.unitypackage"
+        }
+      },
+      "previews": [
+        "hero",
+        "front",
+        "back",
+        "side",
+        "top",
+        "closeup"
+      ],
+      "provenance": {
+        "origin": "Original procedural geometry & Cycles-baked procedural PBR textures",
+        "license": "CC0-1.0",
+        "verified_date": "2026-12-28",
+        "script": "scripts/props/kitchen/citrus-reamer.py"
+      },
+      "preview_urls": {
+        "back": "https://cc0-assets.nayuengin.dev/props/citrus-reamer/2d42dcd7/previews/back.webp",
+        "closeup": "https://cc0-assets.nayuengin.dev/props/citrus-reamer/2d42dcd7/previews/closeup.webp",
+        "front": "https://cc0-assets.nayuengin.dev/props/citrus-reamer/2d42dcd7/previews/front.webp",
+        "hero": "https://cc0-assets.nayuengin.dev/props/citrus-reamer/2d42dcd7/previews/hero.webp",
+        "side": "https://cc0-assets.nayuengin.dev/props/citrus-reamer/2d42dcd7/previews/side.webp",
+        "top": "https://cc0-assets.nayuengin.dev/props/citrus-reamer/2d42dcd7/previews/top.webp"
+      },
+      "bundle_zip_bytes": 10052571,
+      "bundle_zip_sha256": "f8d70fda8e16e506bd186b5d372bac342533b36a19d87a16e2316299c184bc17",
+      "bundle_zip_url": "https://cc0-assets.nayuengin.dev/props/citrus-reamer/2d42dcd7/citrus-reamer.zip"
+    },
+    {
       "id": "clam-shell-game",
       "name_ja": "松と桜の貝合わせ",
       "name_en": "Painted Shell Pair with Pine and Cherry",
@@ -6407,6 +6518,117 @@
       "bundle_zip_url": "https://cc0-assets.nayuengin.dev/props/floor-coat-rack/5a4fad4a/floor-coat-rack.zip"
     },
     {
+      "id": "folding-stove-windscreen",
+      "name_ja": "折り畳み式の風防",
+      "name_en": "Folding Camp Stove Windscreen",
+      "category": "outdoors",
+      "budget_tier": "small",
+      "tags": [
+        "風防",
+        "ウインドスクリーン",
+        "風よけ",
+        "コンロ",
+        "焚き火",
+        "キャンプ",
+        "野外",
+        "アウトドア",
+        "camping",
+        "windshield",
+        "windscreen",
+        "stove",
+        "folding",
+        "outdoors",
+        "cooking"
+      ],
+      "description_ja": "キャンプ用のコンロを三方から囲む風防。下端に半円形の通気口が並ぶ。",
+      "description_en": "A three-panel camp stove windscreen with a row of arched vents. Static model in the open position.",
+      "license": "CC0-1.0",
+      "triangles": 1984,
+      "lod1_triangles": 1456,
+      "collider_triangles": 584,
+      "dimensions_m": [
+        0.31926,
+        0.11938,
+        0.185
+      ],
+      "texture_resolution": 1024,
+      "pbr_maps": [
+        "albedo",
+        "ao",
+        "metallic",
+        "metallic_smoothness",
+        "normal",
+        "roughness"
+      ],
+      "has_lod1": true,
+      "has_glass": false,
+      "has_emission": false,
+      "formats": [
+        "collider",
+        "fbx",
+        "glb",
+        "lod1",
+        "unitypackage"
+      ],
+      "files": {
+        "fbx": {
+          "file": "folding-stove-windscreen.fbx",
+          "bytes": 173068,
+          "sha256": "8628144192d2d396d7003d571c1b949ea05752497934bb44e82d7fe5afd80d03",
+          "url": "https://cc0-assets.nayuengin.dev/props/folding-stove-windscreen/05072e8f/folding-stove-windscreen.fbx"
+        },
+        "lod1": {
+          "file": "folding-stove-windscreen_lod1.fbx",
+          "bytes": 132732,
+          "sha256": "44b3c6a75284eef31b0181d1f538ee0d50cc3db8e7fce72d31a2965682ecbf98",
+          "url": "https://cc0-assets.nayuengin.dev/props/folding-stove-windscreen/05072e8f/folding-stove-windscreen_lod1.fbx"
+        },
+        "collider": {
+          "file": "folding-stove-windscreen_collider.fbx",
+          "bytes": 51404,
+          "sha256": "4d4c94910e37e784ba1cfd53369b10778fb5e2950f963f00b0848097501df804",
+          "url": "https://cc0-assets.nayuengin.dev/props/folding-stove-windscreen/05072e8f/folding-stove-windscreen_collider.fbx"
+        },
+        "glb": {
+          "file": "folding-stove-windscreen.glb",
+          "bytes": 2936740,
+          "sha256": "6fe83770018bd29f9f2498dbb9bbfd4fbd9b7f754c4f90012c028036fc40bdeb",
+          "url": "https://cc0-assets.nayuengin.dev/props/folding-stove-windscreen/05072e8f/folding-stove-windscreen.glb"
+        },
+        "unitypackage": {
+          "file": "folding-stove-windscreen.unitypackage",
+          "bytes": 2931560,
+          "sha256": "9d7e5fb629845580d8ab7033ee986eccce2e1dff05f8b96d0d3229f99affed2d",
+          "url": "https://cc0-assets.nayuengin.dev/props/folding-stove-windscreen/05072e8f/folding-stove-windscreen.unitypackage"
+        }
+      },
+      "previews": [
+        "hero",
+        "front",
+        "back",
+        "side",
+        "top",
+        "closeup"
+      ],
+      "provenance": {
+        "origin": "Original procedural geometry & Cycles-baked procedural PBR textures",
+        "license": "CC0-1.0",
+        "verified_date": "2026-12-28",
+        "script": "scripts/props/outdoors/folding-stove-windscreen.py"
+      },
+      "preview_urls": {
+        "back": "https://cc0-assets.nayuengin.dev/props/folding-stove-windscreen/05072e8f/previews/back.webp",
+        "closeup": "https://cc0-assets.nayuengin.dev/props/folding-stove-windscreen/05072e8f/previews/closeup.webp",
+        "front": "https://cc0-assets.nayuengin.dev/props/folding-stove-windscreen/05072e8f/previews/front.webp",
+        "hero": "https://cc0-assets.nayuengin.dev/props/folding-stove-windscreen/05072e8f/previews/hero.webp",
+        "side": "https://cc0-assets.nayuengin.dev/props/folding-stove-windscreen/05072e8f/previews/side.webp",
+        "top": "https://cc0-assets.nayuengin.dev/props/folding-stove-windscreen/05072e8f/previews/top.webp"
+      },
+      "bundle_zip_bytes": 9285630,
+      "bundle_zip_sha256": "4c73473272849182d99cf59d8ee793134135c025ba1eebe5440621dae08b49d4",
+      "bundle_zip_url": "https://cc0-assets.nayuengin.dev/props/folding-stove-windscreen/05072e8f/folding-stove-windscreen.zip"
+    },
+    {
       "id": "fortune-bean-packets",
       "name_ja": "梅柄の福豆の三角袋",
       "name_en": "Plum Blossom Setsubun Bean Packets",
@@ -6739,6 +6961,118 @@
       "bundle_zip_bytes": 22402506,
       "bundle_zip_sha256": "1a2e83bcd751e42335629a58133082783e0b47b06f5ce4c70f3e2d1dc9cccfc3",
       "bundle_zip_url": "https://cc0-assets.nayuengin.dev/props/freestanding-whiteboard/4919c5a3/freestanding-whiteboard.zip"
+    },
+    {
+      "id": "fried-egg-toast",
+      "name_ja": "目玉焼きトースト",
+      "name_en": "Fried Egg Toast",
+      "category": "food",
+      "budget_tier": "small",
+      "tags": [
+        "目玉焼き",
+        "食パン",
+        "朝食",
+        "トースト",
+        "パン",
+        "卵",
+        "軽食",
+        "カフェ",
+        "egg",
+        "toast",
+        "breakfast",
+        "bread",
+        "brunch",
+        "cafe",
+        "fried",
+        "yolk"
+      ],
+      "description_ja": "こんがり焼いた厚切りの山型食パンに、縁がカリッとした目玉焼きが一つのっている。",
+      "description_en": "A thick slice of toasted milk bread with two rounded shoulders and a crisp-edged fried egg.",
+      "license": "CC0-1.0",
+      "triangles": 1988,
+      "lod1_triangles": 1166,
+      "collider_triangles": 338,
+      "dimensions_m": [
+        0.111,
+        0.117,
+        0.046
+      ],
+      "texture_resolution": 1024,
+      "pbr_maps": [
+        "albedo",
+        "ao",
+        "metallic",
+        "metallic_smoothness",
+        "normal",
+        "roughness"
+      ],
+      "has_lod1": true,
+      "has_glass": false,
+      "has_emission": false,
+      "formats": [
+        "collider",
+        "fbx",
+        "glb",
+        "lod1",
+        "unitypackage"
+      ],
+      "files": {
+        "fbx": {
+          "file": "fried-egg-toast.fbx",
+          "bytes": 187452,
+          "sha256": "355fbc93591ef32b0599fcb4f6439aa55d008cf03768d7987894677bd25ed4a3",
+          "url": "https://cc0-assets.nayuengin.dev/props/fried-egg-toast/b27d4f92/fried-egg-toast.fbx"
+        },
+        "lod1": {
+          "file": "fried-egg-toast_lod1.fbx",
+          "bytes": 132476,
+          "sha256": "2715302721c92c08f5557f887adab852f0c492eef0abf717c14f0a86e511e2b0",
+          "url": "https://cc0-assets.nayuengin.dev/props/fried-egg-toast/b27d4f92/fried-egg-toast_lod1.fbx"
+        },
+        "collider": {
+          "file": "fried-egg-toast_collider.fbx",
+          "bytes": 21244,
+          "sha256": "78f81a485cf10acc15ba29202984e3f0dc2ff62fad78d4ca1be6c6617a3d78cd",
+          "url": "https://cc0-assets.nayuengin.dev/props/fried-egg-toast/b27d4f92/fried-egg-toast_collider.fbx"
+        },
+        "glb": {
+          "file": "fried-egg-toast.glb",
+          "bytes": 3054412,
+          "sha256": "a9f16cd424e2103a2449c944578062b8974822b3e083cd64f0eb7f47ac20e757",
+          "url": "https://cc0-assets.nayuengin.dev/props/fried-egg-toast/b27d4f92/fried-egg-toast.glb"
+        },
+        "unitypackage": {
+          "file": "fried-egg-toast.unitypackage",
+          "bytes": 3081277,
+          "sha256": "df1323ac1f74a634849513a49bbe90b7c3a3b7a71b730ff62ed951496d8349b5",
+          "url": "https://cc0-assets.nayuengin.dev/props/fried-egg-toast/b27d4f92/fried-egg-toast.unitypackage"
+        }
+      },
+      "previews": [
+        "hero",
+        "front",
+        "back",
+        "side",
+        "top",
+        "closeup"
+      ],
+      "provenance": {
+        "origin": "Original procedural geometry & Cycles-baked procedural PBR textures",
+        "license": "CC0-1.0",
+        "verified_date": "2026-12-28",
+        "script": "scripts/props/food/fried-egg-toast.py"
+      },
+      "preview_urls": {
+        "back": "https://cc0-assets.nayuengin.dev/props/fried-egg-toast/b27d4f92/previews/back.webp",
+        "closeup": "https://cc0-assets.nayuengin.dev/props/fried-egg-toast/b27d4f92/previews/closeup.webp",
+        "front": "https://cc0-assets.nayuengin.dev/props/fried-egg-toast/b27d4f92/previews/front.webp",
+        "hero": "https://cc0-assets.nayuengin.dev/props/fried-egg-toast/b27d4f92/previews/hero.webp",
+        "side": "https://cc0-assets.nayuengin.dev/props/fried-egg-toast/b27d4f92/previews/side.webp",
+        "top": "https://cc0-assets.nayuengin.dev/props/fried-egg-toast/b27d4f92/previews/top.webp"
+      },
+      "bundle_zip_bytes": 9577997,
+      "bundle_zip_sha256": "38638b0d9604fd9e0126c5f786ddb7df67f1d96fd3b8d660e2f95c6f16516638",
+      "bundle_zip_url": "https://cc0-assets.nayuengin.dev/props/fried-egg-toast/b27d4f92/fried-egg-toast.zip"
     },
     {
       "id": "fukubukuro-lucky-bag",
@@ -10302,6 +10636,119 @@
       "bundle_zip_bytes": 9348623,
       "bundle_zip_sha256": "3959bbb205b63d53b8e67aecac53ea7f905575a905ed050881498c6d54c34334",
       "bundle_zip_url": "https://cc0-assets.nayuengin.dev/props/karuta-deck/50ac316d/karuta-deck.zip"
+    },
+    {
+      "id": "kirimochi-grill",
+      "name_ja": "切り餅の焼き網",
+      "name_en": "Kirimochi Grill",
+      "category": "new-year",
+      "budget_tier": "small",
+      "tags": [
+        "餅",
+        "おもち",
+        "焼き餅",
+        "切り餅",
+        "焼き網",
+        "正月",
+        "和食",
+        "網",
+        "ステンレス",
+        "mochi",
+        "rice cake",
+        "grill",
+        "mesh",
+        "rack",
+        "Japanese",
+        "new year",
+        "food"
+      ],
+      "description_ja": "脚付きの小さな焼き網。ふっくら膨らんだ切り餅二つにこんがり焼き色がついている。",
+      "description_en": "Two puffed, golden-brown rice cakes on a small stainless steel rack with bent loop legs.",
+      "license": "CC0-1.0",
+      "triangles": 1996,
+      "lod1_triangles": 1580,
+      "collider_triangles": 1538,
+      "dimensions_m": [
+        0.18,
+        0.13,
+        0.08295
+      ],
+      "texture_resolution": 1024,
+      "pbr_maps": [
+        "albedo",
+        "ao",
+        "metallic",
+        "metallic_smoothness",
+        "normal",
+        "roughness"
+      ],
+      "has_lod1": true,
+      "has_glass": false,
+      "has_emission": false,
+      "formats": [
+        "collider",
+        "fbx",
+        "glb",
+        "lod1",
+        "unitypackage"
+      ],
+      "files": {
+        "fbx": {
+          "file": "kirimochi-grill.fbx",
+          "bytes": 149628,
+          "sha256": "1544a624d074db1a89f1269b630a52b071b762b60a9dc155cf5c28e896dae2e1",
+          "url": "https://cc0-assets.nayuengin.dev/props/kirimochi-grill/0830cf1a/kirimochi-grill.fbx"
+        },
+        "lod1": {
+          "file": "kirimochi-grill_lod1.fbx",
+          "bytes": 63916,
+          "sha256": "8a6440335f283b10e2917473b2e096a918928248998fa344bc7afd1a38346386",
+          "url": "https://cc0-assets.nayuengin.dev/props/kirimochi-grill/0830cf1a/kirimochi-grill_lod1.fbx"
+        },
+        "collider": {
+          "file": "kirimochi-grill_collider.fbx",
+          "bytes": 78012,
+          "sha256": "27fdfa4fec5176c902884d2295cdf214e782e0f8ebb4afe843b0930b20bd16bc",
+          "url": "https://cc0-assets.nayuengin.dev/props/kirimochi-grill/0830cf1a/kirimochi-grill_collider.fbx"
+        },
+        "glb": {
+          "file": "kirimochi-grill.glb",
+          "bytes": 2914988,
+          "sha256": "fb68fbc47602afee2602c093617b48f73fa2ea8183bef1d351fbbda2709adab8",
+          "url": "https://cc0-assets.nayuengin.dev/props/kirimochi-grill/0830cf1a/kirimochi-grill.glb"
+        },
+        "unitypackage": {
+          "file": "kirimochi-grill.unitypackage",
+          "bytes": 2773494,
+          "sha256": "412de3e2b7f794c9f857bc0d44e4facfe08ebd328b6bc0f2cfeef13e3f7544c9",
+          "url": "https://cc0-assets.nayuengin.dev/props/kirimochi-grill/0830cf1a/kirimochi-grill.unitypackage"
+        }
+      },
+      "previews": [
+        "hero",
+        "front",
+        "back",
+        "side",
+        "top",
+        "closeup"
+      ],
+      "provenance": {
+        "origin": "Original procedural geometry & Cycles-baked procedural PBR textures",
+        "license": "CC0-1.0",
+        "verified_date": "2026-12-28",
+        "script": "scripts/props/new-year/kirimochi-grill.py"
+      },
+      "preview_urls": {
+        "back": "https://cc0-assets.nayuengin.dev/props/kirimochi-grill/0830cf1a/previews/back.webp",
+        "closeup": "https://cc0-assets.nayuengin.dev/props/kirimochi-grill/0830cf1a/previews/closeup.webp",
+        "front": "https://cc0-assets.nayuengin.dev/props/kirimochi-grill/0830cf1a/previews/front.webp",
+        "hero": "https://cc0-assets.nayuengin.dev/props/kirimochi-grill/0830cf1a/previews/hero.webp",
+        "side": "https://cc0-assets.nayuengin.dev/props/kirimochi-grill/0830cf1a/previews/side.webp",
+        "top": "https://cc0-assets.nayuengin.dev/props/kirimochi-grill/0830cf1a/previews/top.webp"
+      },
+      "bundle_zip_bytes": 8832026,
+      "bundle_zip_sha256": "77c7adb00c97af6c8551edbc04eaa0b5c07a0ba340f84c8ffe9b68fb3869e414",
+      "bundle_zip_url": "https://cc0-assets.nayuengin.dev/props/kirimochi-grill/0830cf1a/kirimochi-grill.zip"
     },
     {
       "id": "laboratory-mortar",
@@ -14912,6 +15359,118 @@
       "bundle_zip_bytes": 35048105,
       "bundle_zip_sha256": "c5fde5202fc6355afadcb9570334b99e87c5f475a9e1b4f54733e9d3398ed06e",
       "bundle_zip_url": "https://cc0-assets.nayuengin.dev/props/park-bench-cast-iron/054afeb7/park-bench-cast-iron.zip"
+    },
+    {
+      "id": "parking-wheel-stop",
+      "name_ja": "コンクリートの車止め",
+      "name_en": "Concrete Parking Stop",
+      "category": "vehicle-props",
+      "budget_tier": "small",
+      "tags": [
+        "車止め",
+        "輪止め",
+        "駐車場",
+        "反射板",
+        "駐車",
+        "コンクリート",
+        "外構",
+        "アンカー",
+        "concrete",
+        "parking",
+        "wheel",
+        "stop",
+        "kerb",
+        "reflector",
+        "anchor",
+        "garage"
+      ],
+      "description_ja": "正面に琥珀色の反射板が二枚ついた駐車場用の車止め。上面に固定用の穴が二つある。",
+      "description_en": "A precast parking stop with two recessed amber reflectors and a pair of counterbored anchor holes.",
+      "license": "CC0-1.0",
+      "triangles": 1956,
+      "lod1_triangles": 1148,
+      "collider_triangles": 156,
+      "dimensions_m": [
+        0.6,
+        0.16,
+        0.115
+      ],
+      "texture_resolution": 1024,
+      "pbr_maps": [
+        "albedo",
+        "ao",
+        "metallic",
+        "metallic_smoothness",
+        "normal",
+        "roughness"
+      ],
+      "has_lod1": true,
+      "has_glass": false,
+      "has_emission": false,
+      "formats": [
+        "collider",
+        "fbx",
+        "glb",
+        "lod1",
+        "unitypackage"
+      ],
+      "files": {
+        "fbx": {
+          "file": "parking-wheel-stop.fbx",
+          "bytes": 160620,
+          "sha256": "00a8df499c0d872de37cdbf38f7d0c798472c4ed1096b2fea7a543c204bdc081",
+          "url": "https://cc0-assets.nayuengin.dev/props/parking-wheel-stop/f7fe665f/parking-wheel-stop.fbx"
+        },
+        "lod1": {
+          "file": "parking-wheel-stop_lod1.fbx",
+          "bytes": 52956,
+          "sha256": "d2927a99efca53be2f8209e9309aed5e4a4eac4b0861eb7c5ad668aec14ef3b3",
+          "url": "https://cc0-assets.nayuengin.dev/props/parking-wheel-stop/f7fe665f/parking-wheel-stop_lod1.fbx"
+        },
+        "collider": {
+          "file": "parking-wheel-stop_collider.fbx",
+          "bytes": 14076,
+          "sha256": "90cad94a23df1186cea3375e77816d04a126750fdda05665be93dddf3f1b678b",
+          "url": "https://cc0-assets.nayuengin.dev/props/parking-wheel-stop/f7fe665f/parking-wheel-stop_collider.fbx"
+        },
+        "glb": {
+          "file": "parking-wheel-stop.glb",
+          "bytes": 4234056,
+          "sha256": "403f0f18a794a4eb3bce07398a1227a2bea9e163c8ef90610785a6022844fa71",
+          "url": "https://cc0-assets.nayuengin.dev/props/parking-wheel-stop/f7fe665f/parking-wheel-stop.glb"
+        },
+        "unitypackage": {
+          "file": "parking-wheel-stop.unitypackage",
+          "bytes": 4117367,
+          "sha256": "93a5cb46816118614908d063ca8ee6b62766788cf34de649c68570bfacc9ba61",
+          "url": "https://cc0-assets.nayuengin.dev/props/parking-wheel-stop/f7fe665f/parking-wheel-stop.unitypackage"
+        }
+      },
+      "previews": [
+        "hero",
+        "front",
+        "back",
+        "side",
+        "top",
+        "closeup"
+      ],
+      "provenance": {
+        "origin": "Original procedural geometry & Cycles-baked procedural PBR textures",
+        "license": "CC0-1.0",
+        "verified_date": "2026-12-28",
+        "script": "scripts/props/vehicle-props/parking-wheel-stop.py"
+      },
+      "preview_urls": {
+        "back": "https://cc0-assets.nayuengin.dev/props/parking-wheel-stop/f7fe665f/previews/back.webp",
+        "closeup": "https://cc0-assets.nayuengin.dev/props/parking-wheel-stop/f7fe665f/previews/closeup.webp",
+        "front": "https://cc0-assets.nayuengin.dev/props/parking-wheel-stop/f7fe665f/previews/front.webp",
+        "hero": "https://cc0-assets.nayuengin.dev/props/parking-wheel-stop/f7fe665f/previews/hero.webp",
+        "side": "https://cc0-assets.nayuengin.dev/props/parking-wheel-stop/f7fe665f/previews/side.webp",
+        "top": "https://cc0-assets.nayuengin.dev/props/parking-wheel-stop/f7fe665f/previews/top.webp"
+      },
+      "bundle_zip_bytes": 12967825,
+      "bundle_zip_sha256": "d14dd2b1896778d8d4e8f05cdff5426c5a31ff2e1eb73d823a930d17227aa039",
+      "bundle_zip_url": "https://cc0-assets.nayuengin.dev/props/parking-wheel-stop/f7fe665f/parking-wheel-stop.zip"
     },
     {
       "id": "peach-blossom-sprig",

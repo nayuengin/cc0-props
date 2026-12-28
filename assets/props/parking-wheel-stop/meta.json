@@ -1,0 +1,59 @@
+{
+  "id": "parking-wheel-stop",
+  "name_ja": "コンクリートの車止め",
+  "name_en": "Concrete Parking Stop",
+  "category": "vehicle-props",
+  "budget_tier": "small",
+  "tags": [
+    "車止め",
+    "輪止め",
+    "駐車場",
+    "反射板",
+    "駐車",
+    "コンクリート",
+    "外構",
+    "アンカー",
+    "concrete",
+    "parking",
+    "wheel",
+    "stop",
+    "kerb",
+    "reflector",
+    "anchor",
+    "garage"
+  ],
+  "description_ja": "正面に琥珀色の反射板が二枚ついた駐車場用の車止め。上面に固定用の穴が二つある。",
+  "description_en": "A precast parking stop with two recessed amber reflectors and a pair of counterbored anchor holes.",
+  "license": "CC0-1.0",
+  "triangles": 1956,
+  "lod1_triangles": 1148,
+  "collider_triangles": 156,
+  "dimensions_m": [
+    0.6,
+    0.16,
+    0.115
+  ],
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "has_glass": false,
+  "has_emission": false,
+  "formats": [
+    "fbx",
+    "glb",
+    "collider",
+    "lod1",
+    "unitypackage"
+  ],
+  "pbr_maps": [
+    "albedo",
+    "ao",
+    "metallic",
+    "metallic_smoothness",
+    "normal",
+    "roughness"
+  ],
+  "script_path": "scripts/props/vehicle-props/parking-wheel-stop.py",
+  "hard_gate_pass": true,
+  "unity_verified": true,
+  "unity_version": "2022.3.22f1"
+}

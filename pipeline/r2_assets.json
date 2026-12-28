@@ -2609,6 +2609,85 @@
         "url": "https://cc0-assets.nayuengin.dev/props/christmas-gift-boxes/fdc7a97d/christmas-gift-boxes.zip"
       }
     },
+    "citrus-reamer": {
+      "hash": "2d42dcd7",
+      "files": {
+        "fbx": {
+          "file": "citrus-reamer.fbx",
+          "bytes": 153596,
+          "sha256": "85d1c4a9e2737043afffe74a2e81573c76f8c6c2436b6d426073f326ff0f2b12",
+          "url": "https://cc0-assets.nayuengin.dev/props/citrus-reamer/2d42dcd7/citrus-reamer.fbx"
+        },
+        "lod1": {
+          "file": "citrus-reamer_lod1.fbx",
+          "bytes": 117548,
+          "sha256": "14d4253e186b3a9075f1aca80bc8e25845abc4c1027d677a4412b515abc47296",
+          "url": "https://cc0-assets.nayuengin.dev/props/citrus-reamer/2d42dcd7/citrus-reamer_lod1.fbx"
+        },
+        "collider": {
+          "file": "citrus-reamer_collider.fbx",
+          "bytes": 25948,
+          "sha256": "19c4e10a82fa7ca03349ecf15a16e46205c2a6d12227983672887f4c471727a0",
+          "url": "https://cc0-assets.nayuengin.dev/props/citrus-reamer/2d42dcd7/citrus-reamer_collider.fbx"
+        },
+        "glb": {
+          "file": "citrus-reamer.glb",
+          "bytes": 3278948,
+          "sha256": "1bf2ce3209017259dfd11d247153ab61afd128caa7dcb0b87031841c7b5b3917",
+          "url": "https://cc0-assets.nayuengin.dev/props/citrus-reamer/2d42dcd7/citrus-reamer.glb"
+        },
+        "unitypackage": {
+          "file": "citrus-reamer.unitypackage",
+          "bytes": 3183275,
+          "sha256": "9897cc674681bf66b2678df1585fa866c5cc528097d35f1e30abef2840cc8722",
+          "url": "https://cc0-assets.nayuengin.dev/props/citrus-reamer/2d42dcd7/citrus-reamer.unitypackage"
+        }
+      },
+      "previews": {
+        "back": {
+          "file": "back.webp",
+          "bytes": 3954,
+          "sha256": "020fee1bc2298432c06cb6fa17eeb51ce1fbe49294f43bd70e168a3909faaf9a",
+          "url": "https://cc0-assets.nayuengin.dev/props/citrus-reamer/2d42dcd7/previews/back.webp"
+        },
+        "closeup": {
+          "file": "closeup.webp",
+          "bytes": 8648,
+          "sha256": "7cd5b701f99b7cc624786e8333fd9393ae2020a0eae616109902904cf624427b",
+          "url": "https://cc0-assets.nayuengin.dev/props/citrus-reamer/2d42dcd7/previews/closeup.webp"
+        },
+        "front": {
+          "file": "front.webp",
+          "bytes": 3946,
+          "sha256": "6a4efdff28700f1f825c5e08e3cfd61b9efd4dcf17ae767188ab76e5eea91d78",
+          "url": "https://cc0-assets.nayuengin.dev/props/citrus-reamer/2d42dcd7/previews/front.webp"
+        },
+        "hero": {
+          "file": "hero.webp",
+          "bytes": 7018,
+          "sha256": "3d51526af750f32f20b687f6205f49b4ae58ccfb91fb39763938d5a28f7364bb",
+          "url": "https://cc0-assets.nayuengin.dev/props/citrus-reamer/2d42dcd7/previews/hero.webp"
+        },
+        "side": {
+          "file": "side.webp",
+          "bytes": 3884,
+          "sha256": "f1ed8742bf86b2317c8ada790c18aa9a2ad89b2c99ef8e7d3e05c72b8da06c3d",
+          "url": "https://cc0-assets.nayuengin.dev/props/citrus-reamer/2d42dcd7/previews/side.webp"
+        },
+        "top": {
+          "file": "top.webp",
+          "bytes": 2906,
+          "sha256": "dd7fa76483e27b7f006751a64670982738deb4a056e3c863c6ed78e43e52b372",
+          "url": "https://cc0-assets.nayuengin.dev/props/citrus-reamer/2d42dcd7/previews/top.webp"
+        }
+      },
+      "bundle_zip": {
+        "file": "citrus-reamer.zip",
+        "bytes": 10052571,
+        "sha256": "f8d70fda8e16e506bd186b5d372bac342533b36a19d87a16e2316299c184bc17",
+        "url": "https://cc0-assets.nayuengin.dev/props/citrus-reamer/2d42dcd7/citrus-reamer.zip"
+      }
+    },
     "clam-shell-game": {
       "hash": "070431cf",
       "files": {
@@ -4426,6 +4505,85 @@
         "url": "https://cc0-assets.nayuengin.dev/props/floor-coat-rack/5a4fad4a/floor-coat-rack.zip"
       }
     },
+    "folding-stove-windscreen": {
+      "hash": "05072e8f",
+      "files": {
+        "fbx": {
+          "file": "folding-stove-windscreen.fbx",
+          "bytes": 173068,
+          "sha256": "8628144192d2d396d7003d571c1b949ea05752497934bb44e82d7fe5afd80d03",
+          "url": "https://cc0-assets.nayuengin.dev/props/folding-stove-windscreen/05072e8f/folding-stove-windscreen.fbx"
+        },
+        "lod1": {
+          "file": "folding-stove-windscreen_lod1.fbx",
+          "bytes": 132732,
+          "sha256": "44b3c6a75284eef31b0181d1f538ee0d50cc3db8e7fce72d31a2965682ecbf98",
+          "url": "https://cc0-assets.nayuengin.dev/props/folding-stove-windscreen/05072e8f/folding-stove-windscreen_lod1.fbx"
+        },
+        "collider": {
+          "file": "folding-stove-windscreen_collider.fbx",
+          "bytes": 51404,
+          "sha256": "4d4c94910e37e784ba1cfd53369b10778fb5e2950f963f00b0848097501df804",
+          "url": "https://cc0-assets.nayuengin.dev/props/folding-stove-windscreen/05072e8f/folding-stove-windscreen_collider.fbx"
+        },
+        "glb": {
+          "file": "folding-stove-windscreen.glb",
+          "bytes": 2936740,
+          "sha256": "6fe83770018bd29f9f2498dbb9bbfd4fbd9b7f754c4f90012c028036fc40bdeb",
+          "url": "https://cc0-assets.nayuengin.dev/props/folding-stove-windscreen/05072e8f/folding-stove-windscreen.glb"
+        },
+        "unitypackage": {
+          "file": "folding-stove-windscreen.unitypackage",
+          "bytes": 2931560,
+          "sha256": "9d7e5fb629845580d8ab7033ee986eccce2e1dff05f8b96d0d3229f99affed2d",
+          "url": "https://cc0-assets.nayuengin.dev/props/folding-stove-windscreen/05072e8f/folding-stove-windscreen.unitypackage"
+        }
+      },
+      "previews": {
+        "back": {
+          "file": "back.webp",
+          "bytes": 3120,
+          "sha256": "3db15e3b487b4218a34cf840b8aa341e43a42b61029ec035340fae87c1c9f55f",
+          "url": "https://cc0-assets.nayuengin.dev/props/folding-stove-windscreen/05072e8f/previews/back.webp"
+        },
+        "closeup": {
+          "file": "closeup.webp",
+          "bytes": 5062,
+          "sha256": "38eef32d69cea17789d13718167a0b439680d29edf2430d06706b1c0900ca2a5",
+          "url": "https://cc0-assets.nayuengin.dev/props/folding-stove-windscreen/05072e8f/previews/closeup.webp"
+        },
+        "front": {
+          "file": "front.webp",
+          "bytes": 3464,
+          "sha256": "f4137a97095c9c5d6137dd20b92110c5b0559359cc7103416ae51a898faee2e6",
+          "url": "https://cc0-assets.nayuengin.dev/props/folding-stove-windscreen/05072e8f/previews/front.webp"
+        },
+        "hero": {
+          "file": "hero.webp",
+          "bytes": 6400,
+          "sha256": "b1916c54e40ef448dacc52cf343a93ba157f45ac5eaa2c0d451211ce55277a76",
+          "url": "https://cc0-assets.nayuengin.dev/props/folding-stove-windscreen/05072e8f/previews/hero.webp"
+        },
+        "side": {
+          "file": "side.webp",
+          "bytes": 2368,
+          "sha256": "52d24d3dbac1755442ef872317e7c8119ff9461a5e41fa8f6e326615c586fc4c",
+          "url": "https://cc0-assets.nayuengin.dev/props/folding-stove-windscreen/05072e8f/previews/side.webp"
+        },
+        "top": {
+          "file": "top.webp",
+          "bytes": 3560,
+          "sha256": "4d2530f073c400b2533eb86a84614dedf53ae63bab4cb5277f44a627a72d7dac",
+          "url": "https://cc0-assets.nayuengin.dev/props/folding-stove-windscreen/05072e8f/previews/top.webp"
+        }
+      },
+      "bundle_zip": {
+        "file": "folding-stove-windscreen.zip",
+        "bytes": 9285630,
+        "sha256": "4c73473272849182d99cf59d8ee793134135c025ba1eebe5440621dae08b49d4",
+        "url": "https://cc0-assets.nayuengin.dev/props/folding-stove-windscreen/05072e8f/folding-stove-windscreen.zip"
+      }
+    },
     "fortune-bean-packets": {
       "hash": "c5d0b0cd",
       "files": {
@@ -4661,6 +4819,85 @@
         "bytes": 22402506,
         "sha256": "1a2e83bcd751e42335629a58133082783e0b47b06f5ce4c70f3e2d1dc9cccfc3",
         "url": "https://cc0-assets.nayuengin.dev/props/freestanding-whiteboard/4919c5a3/freestanding-whiteboard.zip"
+      }
+    },
+    "fried-egg-toast": {
+      "hash": "b27d4f92",
+      "files": {
+        "fbx": {
+          "file": "fried-egg-toast.fbx",
+          "bytes": 187452,
+          "sha256": "355fbc93591ef32b0599fcb4f6439aa55d008cf03768d7987894677bd25ed4a3",
+          "url": "https://cc0-assets.nayuengin.dev/props/fried-egg-toast/b27d4f92/fried-egg-toast.fbx"
+        },
+        "lod1": {
+          "file": "fried-egg-toast_lod1.fbx",
+          "bytes": 132476,
+          "sha256": "2715302721c92c08f5557f887adab852f0c492eef0abf717c14f0a86e511e2b0",
+          "url": "https://cc0-assets.nayuengin.dev/props/fried-egg-toast/b27d4f92/fried-egg-toast_lod1.fbx"
+        },
+        "collider": {
+          "file": "fried-egg-toast_collider.fbx",
+          "bytes": 21244,
+          "sha256": "78f81a485cf10acc15ba29202984e3f0dc2ff62fad78d4ca1be6c6617a3d78cd",
+          "url": "https://cc0-assets.nayuengin.dev/props/fried-egg-toast/b27d4f92/fried-egg-toast_collider.fbx"
+        },
+        "glb": {
+          "file": "fried-egg-toast.glb",
+          "bytes": 3054412,
+          "sha256": "a9f16cd424e2103a2449c944578062b8974822b3e083cd64f0eb7f47ac20e757",
+          "url": "https://cc0-assets.nayuengin.dev/props/fried-egg-toast/b27d4f92/fried-egg-toast.glb"
+        },
+        "unitypackage": {
+          "file": "fried-egg-toast.unitypackage",
+          "bytes": 3081277,
+          "sha256": "df1323ac1f74a634849513a49bbe90b7c3a3b7a71b730ff62ed951496d8349b5",
+          "url": "https://cc0-assets.nayuengin.dev/props/fried-egg-toast/b27d4f92/fried-egg-toast.unitypackage"
+        }
+      },
+      "previews": {
+        "back": {
+          "file": "back.webp",
+          "bytes": 5548,
+          "sha256": "8c570a62cf5a97c4688178cd463e739cef69c1e3a9a6f8fda50d0a283c081000",
+          "url": "https://cc0-assets.nayuengin.dev/props/fried-egg-toast/b27d4f92/previews/back.webp"
+        },
+        "closeup": {
+          "file": "closeup.webp",
+          "bytes": 10066,
+          "sha256": "0f7f109cffb6aec7c4797c6e3eb39d896e80599e80087085976c696a57b6cafd",
+          "url": "https://cc0-assets.nayuengin.dev/props/fried-egg-toast/b27d4f92/previews/closeup.webp"
+        },
+        "front": {
+          "file": "front.webp",
+          "bytes": 5680,
+          "sha256": "6c471c5cff8d7903afed8ffc9114ae2523a24c594df6173760189c389a83da3a",
+          "url": "https://cc0-assets.nayuengin.dev/props/fried-egg-toast/b27d4f92/previews/front.webp"
+        },
+        "hero": {
+          "file": "hero.webp",
+          "bytes": 13648,
+          "sha256": "04967e497e02703f95628c372d23b6f6f2b3b10d0f13211aa3a8fca167318006",
+          "url": "https://cc0-assets.nayuengin.dev/props/fried-egg-toast/b27d4f92/previews/hero.webp"
+        },
+        "side": {
+          "file": "side.webp",
+          "bytes": 5584,
+          "sha256": "c7f262a6a5d61cec77f4cddecb5025326ba3c47ce17ed1d1eac890d7250d1d3d",
+          "url": "https://cc0-assets.nayuengin.dev/props/fried-egg-toast/b27d4f92/previews/side.webp"
+        },
+        "top": {
+          "file": "top.webp",
+          "bytes": 7850,
+          "sha256": "085fe1c6a1eabcaa264bd4f9c09940024cc601a762495c774124bee8d2091fcc",
+          "url": "https://cc0-assets.nayuengin.dev/props/fried-egg-toast/b27d4f92/previews/top.webp"
+        }
+      },
+      "bundle_zip": {
+        "file": "fried-egg-toast.zip",
+        "bytes": 9577997,
+        "sha256": "38638b0d9604fd9e0126c5f786ddb7df67f1d96fd3b8d660e2f95c6f16516638",
+        "url": "https://cc0-assets.nayuengin.dev/props/fried-egg-toast/b27d4f92/fried-egg-toast.zip"
       }
     },
     "fukubukuro-lucky-bag": {
@@ -7183,6 +7420,85 @@
         "bytes": 9348623,
         "sha256": "3959bbb205b63d53b8e67aecac53ea7f905575a905ed050881498c6d54c34334",
         "url": "https://cc0-assets.nayuengin.dev/props/karuta-deck/50ac316d/karuta-deck.zip"
+      }
+    },
+    "kirimochi-grill": {
+      "hash": "0830cf1a",
+      "files": {
+        "fbx": {
+          "file": "kirimochi-grill.fbx",
+          "bytes": 149628,
+          "sha256": "1544a624d074db1a89f1269b630a52b071b762b60a9dc155cf5c28e896dae2e1",
+          "url": "https://cc0-assets.nayuengin.dev/props/kirimochi-grill/0830cf1a/kirimochi-grill.fbx"
+        },
+        "lod1": {
+          "file": "kirimochi-grill_lod1.fbx",
+          "bytes": 63916,
+          "sha256": "8a6440335f283b10e2917473b2e096a918928248998fa344bc7afd1a38346386",
+          "url": "https://cc0-assets.nayuengin.dev/props/kirimochi-grill/0830cf1a/kirimochi-grill_lod1.fbx"
+        },
+        "collider": {
+          "file": "kirimochi-grill_collider.fbx",
+          "bytes": 78012,
+          "sha256": "27fdfa4fec5176c902884d2295cdf214e782e0f8ebb4afe843b0930b20bd16bc",
+          "url": "https://cc0-assets.nayuengin.dev/props/kirimochi-grill/0830cf1a/kirimochi-grill_collider.fbx"
+        },
+        "glb": {
+          "file": "kirimochi-grill.glb",
+          "bytes": 2914988,
+          "sha256": "fb68fbc47602afee2602c093617b48f73fa2ea8183bef1d351fbbda2709adab8",
+          "url": "https://cc0-assets.nayuengin.dev/props/kirimochi-grill/0830cf1a/kirimochi-grill.glb"
+        },
+        "unitypackage": {
+          "file": "kirimochi-grill.unitypackage",
+          "bytes": 2773494,
+          "sha256": "412de3e2b7f794c9f857bc0d44e4facfe08ebd328b6bc0f2cfeef13e3f7544c9",
+          "url": "https://cc0-assets.nayuengin.dev/props/kirimochi-grill/0830cf1a/kirimochi-grill.unitypackage"
+        }
+      },
+      "previews": {
+        "back": {
+          "file": "back.webp",
+          "bytes": 5318,
+          "sha256": "3cb65bc060d6a72d5720deace5848a884de6240f9655c83590e22c73ceb25deb",
+          "url": "https://cc0-assets.nayuengin.dev/props/kirimochi-grill/0830cf1a/previews/back.webp"
+        },
+        "closeup": {
+          "file": "closeup.webp",
+          "bytes": 24494,
+          "sha256": "9e4640c63ebb2093623701ad1aac97b83db82ac510ca917cde04d9be2373e7f3",
+          "url": "https://cc0-assets.nayuengin.dev/props/kirimochi-grill/0830cf1a/previews/closeup.webp"
+        },
+        "front": {
+          "file": "front.webp",
+          "bytes": 5544,
+          "sha256": "e53f08422b32b904f2f8ab54d34c4afca60a1c541e475a67f29c754991d24bea",
+          "url": "https://cc0-assets.nayuengin.dev/props/kirimochi-grill/0830cf1a/previews/front.webp"
+        },
+        "hero": {
+          "file": "hero.webp",
+          "bytes": 17998,
+          "sha256": "affe90411eeb6aaf699dac186c2a5688e0921453abacbcedbf324eddb70e0500",
+          "url": "https://cc0-assets.nayuengin.dev/props/kirimochi-grill/0830cf1a/previews/hero.webp"
+        },
+        "side": {
+          "file": "side.webp",
+          "bytes": 4932,
+          "sha256": "564378c475ac9ea49b7f7dee7342bcedd651d30aa050573ddcd5462059dc0e51",
+          "url": "https://cc0-assets.nayuengin.dev/props/kirimochi-grill/0830cf1a/previews/side.webp"
+        },
+        "top": {
+          "file": "top.webp",
+          "bytes": 11060,
+          "sha256": "abd073270ec386505e7742454dd21eb9535d94fc2414d9784991fff6116945e1",
+          "url": "https://cc0-assets.nayuengin.dev/props/kirimochi-grill/0830cf1a/previews/top.webp"
+        }
+      },
+      "bundle_zip": {
+        "file": "kirimochi-grill.zip",
+        "bytes": 8832026,
+        "sha256": "77c7adb00c97af6c8551edbc04eaa0b5c07a0ba340f84c8ffe9b68fb3869e414",
+        "url": "https://cc0-assets.nayuengin.dev/props/kirimochi-grill/0830cf1a/kirimochi-grill.zip"
       }
     },
     "laboratory-mortar": {
@@ -10422,6 +10738,85 @@
         "bytes": 35048105,
         "sha256": "c5fde5202fc6355afadcb9570334b99e87c5f475a9e1b4f54733e9d3398ed06e",
         "url": "https://cc0-assets.nayuengin.dev/props/park-bench-cast-iron/054afeb7/park-bench-cast-iron.zip"
+      }
+    },
+    "parking-wheel-stop": {
+      "hash": "f7fe665f",
+      "files": {
+        "fbx": {
+          "file": "parking-wheel-stop.fbx",
+          "bytes": 160620,
+          "sha256": "00a8df499c0d872de37cdbf38f7d0c798472c4ed1096b2fea7a543c204bdc081",
+          "url": "https://cc0-assets.nayuengin.dev/props/parking-wheel-stop/f7fe665f/parking-wheel-stop.fbx"
+        },
+        "lod1": {
+          "file": "parking-wheel-stop_lod1.fbx",
+          "bytes": 52956,
+          "sha256": "d2927a99efca53be2f8209e9309aed5e4a4eac4b0861eb7c5ad668aec14ef3b3",
+          "url": "https://cc0-assets.nayuengin.dev/props/parking-wheel-stop/f7fe665f/parking-wheel-stop_lod1.fbx"
+        },
+        "collider": {
+          "file": "parking-wheel-stop_collider.fbx",
+          "bytes": 14076,
+          "sha256": "90cad94a23df1186cea3375e77816d04a126750fdda05665be93dddf3f1b678b",
+          "url": "https://cc0-assets.nayuengin.dev/props/parking-wheel-stop/f7fe665f/parking-wheel-stop_collider.fbx"
+        },
+        "glb": {
+          "file": "parking-wheel-stop.glb",
+          "bytes": 4234056,
+          "sha256": "403f0f18a794a4eb3bce07398a1227a2bea9e163c8ef90610785a6022844fa71",
+          "url": "https://cc0-assets.nayuengin.dev/props/parking-wheel-stop/f7fe665f/parking-wheel-stop.glb"
+        },
+        "unitypackage": {
+          "file": "parking-wheel-stop.unitypackage",
+          "bytes": 4117367,
+          "sha256": "93a5cb46816118614908d063ca8ee6b62766788cf34de649c68570bfacc9ba61",
+          "url": "https://cc0-assets.nayuengin.dev/props/parking-wheel-stop/f7fe665f/parking-wheel-stop.unitypackage"
+        }
+      },
+      "previews": {
+        "back": {
+          "file": "back.webp",
+          "bytes": 3488,
+          "sha256": "29522444fd5940e02d9041d619cfcc44306be8e7eebcd0955da984e5c42d879c",
+          "url": "https://cc0-assets.nayuengin.dev/props/parking-wheel-stop/f7fe665f/previews/back.webp"
+        },
+        "closeup": {
+          "file": "closeup.webp",
+          "bytes": 11252,
+          "sha256": "27d9a9c0f06c05bbc3d6979df4285dc6afe9598679e331c57ff5afeaabc69e07",
+          "url": "https://cc0-assets.nayuengin.dev/props/parking-wheel-stop/f7fe665f/previews/closeup.webp"
+        },
+        "front": {
+          "file": "front.webp",
+          "bytes": 3690,
+          "sha256": "0f6a94c80b3a71038505eee32e941e04f4dd02bdc3cfb3816c8b4e7b94420436",
+          "url": "https://cc0-assets.nayuengin.dev/props/parking-wheel-stop/f7fe665f/previews/front.webp"
+        },
+        "hero": {
+          "file": "hero.webp",
+          "bytes": 9906,
+          "sha256": "46669366eac761c09ab9a6e9c6c0bbbbf04a486d81678be3970337c17b26d0aa",
+          "url": "https://cc0-assets.nayuengin.dev/props/parking-wheel-stop/f7fe665f/previews/hero.webp"
+        },
+        "side": {
+          "file": "side.webp",
+          "bytes": 2164,
+          "sha256": "d47e715ab4f911799c8f5b9707b42082fc0a863f074d1c87f63a4158f1d72a5a",
+          "url": "https://cc0-assets.nayuengin.dev/props/parking-wheel-stop/f7fe665f/previews/side.webp"
+        },
+        "top": {
+          "file": "top.webp",
+          "bytes": 3414,
+          "sha256": "bf0c7e2a53429c6478f6f7d8dcfc0e97360f59bd127ae78fb09ea3bcc71bda2a",
+          "url": "https://cc0-assets.nayuengin.dev/props/parking-wheel-stop/f7fe665f/previews/top.webp"
+        }
+      },
+      "bundle_zip": {
+        "file": "parking-wheel-stop.zip",
+        "bytes": 12967825,
+        "sha256": "d14dd2b1896778d8d4e8f05cdff5426c5a31ff2e1eb73d823a930d17227aa039",
+        "url": "https://cc0-assets.nayuengin.dev/props/parking-wheel-stop/f7fe665f/parking-wheel-stop.zip"
       }
     },
     "peach-blossom-sprig": {
@@ -16129,18 +16524,18 @@
       "url": "https://cc0-assets.nayuengin.dev/packs/lighting/41a6b020/cc0-props-lighting.zip"
     },
     "kitchen": {
-      "hash": "f6e0641c",
+      "hash": "18b87a8d",
       "file": "cc0-props-kitchen.zip",
-      "bytes": 139467107,
-      "sha256": "096add1e7cf8c23fe99f996061cd15e6e40ef57412e05bc8ba1aded92014685f",
-      "url": "https://cc0-assets.nayuengin.dev/packs/kitchen/f6e0641c/cc0-props-kitchen.zip"
+      "bytes": 149519906,
+      "sha256": "0db189af07cda04f086e2cbfca4d03af4c6564812d08fe51e19a15ce7cbbddb9",
+      "url": "https://cc0-assets.nayuengin.dev/packs/kitchen/18b87a8d/cc0-props-kitchen.zip"
     },
     "food": {
-      "hash": "c1c75ec4",
+      "hash": "5c722b05",
       "file": "cc0-props-food.zip",
-      "bytes": 40619433,
-      "sha256": "0af0af477205e91850abf1959ad33792320d30d8b9ec6f2e05275f33f4249275",
-      "url": "https://cc0-assets.nayuengin.dev/packs/food/c1c75ec4/cc0-props-food.zip"
+      "bytes": 50197582,
+      "sha256": "a3f5d74e698a9e310afbd8c5591ae685643df320b21dab3887e3f8e20e40e684",
+      "url": "https://cc0-assets.nayuengin.dev/packs/food/5c722b05/cc0-props-food.zip"
     },
     "books-stationery": {
       "hash": "08ecedc6",
@@ -16171,11 +16566,11 @@
       "url": "https://cc0-assets.nayuengin.dev/packs/electronics/e4e498e9/cc0-props-electronics.zip"
     },
     "vehicle-props": {
-      "hash": "50890b17",
+      "hash": "493d4a65",
       "file": "cc0-props-vehicle-props.zip",
-      "bytes": 63621720,
-      "sha256": "adb115a1fa42a583a06e90c39331fb052e66d58e346ddb884ef01ba7e29bc78a",
-      "url": "https://cc0-assets.nayuengin.dev/packs/vehicle-props/50890b17/cc0-props-vehicle-props.zip"
+      "bytes": 76589928,
+      "sha256": "f3201675a503fb382e35ac7436c0b245c1b4d3e11bde0c5f95f0576ef6a05cba",
+      "url": "https://cc0-assets.nayuengin.dev/packs/vehicle-props/493d4a65/cc0-props-vehicle-props.zip"
     },
     "fantasy": {
       "hash": "f29d3e2d",
@@ -16206,11 +16601,11 @@
       "url": "https://cc0-assets.nayuengin.dev/packs/office/68e7ce01/cc0-props-office.zip"
     },
     "new-year": {
-      "hash": "8da8b7a5",
+      "hash": "8008eb59",
       "file": "cc0-props-new-year.zip",
-      "bytes": 156079923,
-      "sha256": "74fd1054f29a9ca72cfce7401745e5d23c82d1688e99f10299f3e42ec37c134f",
-      "url": "https://cc0-assets.nayuengin.dev/packs/new-year/8da8b7a5/cc0-props-new-year.zip"
+      "bytes": 164912201,
+      "sha256": "881027950a7fd681a523a344bd986fea7e80e725101ead4bdb02fd66a79a27c3",
+      "url": "https://cc0-assets.nayuengin.dev/packs/new-year/8008eb59/cc0-props-new-year.zip"
     },
     "setsubun": {
       "hash": "e90de698",
@@ -16234,11 +16629,11 @@
       "url": "https://cc0-assets.nayuengin.dev/packs/wellness/8d5c50ad/cc0-props-wellness.zip"
     },
     "outdoors": {
-      "hash": "2ca8c0ec",
+      "hash": "f7c4bbf6",
       "file": "cc0-props-outdoors.zip",
-      "bytes": 85814912,
-      "sha256": "98812b21132ead322bdac82454a408c5ccdcdd586ec8872130c4f8862ccd915a",
-      "url": "https://cc0-assets.nayuengin.dev/packs/outdoors/2ca8c0ec/cc0-props-outdoors.zip"
+      "bytes": 95100804,
+      "sha256": "b7dd0ca46353aa63132ca40667af9959bb0794ee188d70bc0bf07ed89e8d8bb1",
+      "url": "https://cc0-assets.nayuengin.dev/packs/outdoors/f7c4bbf6/cc0-props-outdoors.zip"
     },
     "leisure": {
       "hash": "0149f533",

@@ -1,0 +1,215 @@
+{
+  "prop_id": "fried-egg-toast",
+  "budget_tier": "small",
+  "budget_range_tris": [
+    150,
+    2000
+  ],
+  "triangles": 1988,
+  "polygons": 1176,
+  "vertices": 996,
+  "invalid_vertices": 0,
+  "degenerate_faces": 0,
+  "zero_length_edges": 0,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "loose_vertices": 0,
+  "missing_material_faces": 0,
+  "uv_layers_min": 2,
+  "bbox_min_m": [
+    -0.0555,
+    -0.0585,
+    0.0
+  ],
+  "bbox_max_m": [
+    0.0555,
+    0.0585,
+    0.046
+  ],
+  "dimensions_m": [
+    0.111,
+    0.117,
+    0.046
+  ],
+  "center_of_mass_m": [
+    0.00035,
+    -0.00213,
+    0.01542
+  ],
+  "stability_margin_m": 0.05485,
+  "wall_mounted": false,
+  "grounded_ok": true,
+  "centered_ok": true,
+  "stable_ok": true,
+  "within_budget": true,
+  "hard_gate_pass": true,
+  "hard_gate_errors": [],
+  "parts": [
+    {
+      "name": "Sunny side up",
+      "triangles": 1988,
+      "vertices": 996,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_fried-egg-toast"
+      ],
+      "bbox_min_m": [
+        -0.0555,
+        -0.0585,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.0555,
+        0.0585,
+        0.046
+      ]
+    }
+  ],
+  "built_at_utc": "2026-12-28T10:48:36.957024+00:00",
+  "blender_version": "4.5.13 LTS",
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "lod1_triangles": 1166,
+  "collider_triangles": 338,
+  "collider_mode": "compound",
+  "has_glass": false,
+  "has_emission": false,
+  "files": {
+    "fbx": {
+      "name": "fried-egg-toast.fbx",
+      "bytes": 187452,
+      "sha256": "355fbc93591ef32b0599fcb4f6439aa55d008cf03768d7987894677bd25ed4a3"
+    },
+    "glb": {
+      "name": "fried-egg-toast.glb",
+      "bytes": 3054412,
+      "sha256": "a9f16cd424e2103a2449c944578062b8974822b3e083cd64f0eb7f47ac20e757"
+    },
+    "collider": {
+      "name": "fried-egg-toast_collider.fbx",
+      "bytes": 21244,
+      "sha256": "78f81a485cf10acc15ba29202984e3f0dc2ff62fad78d4ca1be6c6617a3d78cd"
+    },
+    "lod1": {
+      "name": "fried-egg-toast_lod1.fbx",
+      "bytes": 132476,
+      "sha256": "2715302721c92c08f5557f887adab852f0c492eef0abf717c14f0a86e511e2b0"
+    }
+  },
+  "textures": {
+    "albedo": {
+      "name": "albedo.png",
+      "bytes": 940231
+    },
+    "roughness": {
+      "name": "roughness.png",
+      "bytes": 407139
+    },
+    "metallic": {
+      "name": "metallic.png",
+      "bytes": 1097
+    },
+    "normal": {
+      "name": "normal.png",
+      "bytes": 977931
+    },
+    "ao": {
+      "name": "ao.png",
+      "bytes": 312046
+    },
+    "metallic_smoothness": {
+      "name": "metallic_smoothness.png",
+      "bytes": 576152
+    }
+  },
+  "reimport": {
+    "fbx": {
+      "ok": true,
+      "file": "fried-egg-toast.fbx",
+      "file_bytes": 187452,
+      "mesh_objects": 1,
+      "vertices": 996,
+      "triangles": 1988,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_fried-egg-toast"
+      ],
+      "bbox_min_m": [
+        -0.0555,
+        -0.0585,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.0555,
+        0.0585,
+        0.046
+      ],
+      "dimensions_m": [
+        0.111,
+        0.117,
+        0.046
+      ]
+    },
+    "lod1": {
+      "ok": true,
+      "file": "fried-egg-toast_lod1.fbx",
+      "file_bytes": 132476,
+      "mesh_objects": 1,
+      "vertices": 585,
+      "triangles": 1166,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_fried-egg-toast"
+      ],
+      "bbox_min_m": [
+        -0.0555,
+        -0.0585,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.0555,
+        0.0585,
+        0.046
+      ],
+      "dimensions_m": [
+        0.111,
+        0.117,
+        0.046
+      ]
+    },
+    "glb": {
+      "ok": true,
+      "file": "fried-egg-toast.glb",
+      "file_bytes": 3054412,
+      "mesh_objects": 1,
+      "vertices": 1233,
+      "triangles": 1988,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_fried-egg-toast"
+      ],
+      "bbox_min_m": [
+        -0.0555,
+        -0.0585,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.0555,
+        0.0585,
+        0.046
+      ],
+      "dimensions_m": [
+        0.111,
+        0.117,
+        0.046
+      ]
+    }
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "id": "kirimochi-grill",
+  "name_ja": "切り餅の焼き網",
+  "name_en": "Kirimochi Grill",
+  "category": "new-year",
+  "budget_tier": "small",
+  "tags": [
+    "餅",
+    "おもち",
+    "焼き餅",
+    "切り餅",
+    "焼き網",
+    "正月",
+    "和食",
+    "網",
+    "ステンレス",
+    "mochi",
+    "rice cake",
+    "grill",
+    "mesh",
+    "rack",
+    "Japanese",
+    "new year",
+    "food"
+  ],
+  "description_ja": "脚付きの小さな焼き網。ふっくら膨らんだ切り餅二つにこんがり焼き色がついている。",
+  "description_en": "Two puffed, golden-brown rice cakes on a small stainless steel rack with bent loop legs.",
+  "license": "CC0-1.0",
+  "triangles": 1996,
+  "lod1_triangles": 1580,
+  "collider_triangles": 1538,
+  "dimensions_m": [
+    0.18,
+    0.13,
+    0.08295
+  ],
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "has_glass": false,
+  "has_emission": false,
+  "formats": [
+    "fbx",
+    "glb",
+    "collider",
+    "lod1",
+    "unitypackage"
+  ],
+  "pbr_maps": [
+    "albedo",
+    "ao",
+    "metallic",
+    "metallic_smoothness",
+    "normal",
+    "roughness"
+  ],
+  "script_path": "scripts/props/new-year/kirimochi-grill.py",
+  "hard_gate_pass": true,
+  "unity_verified": true,
+  "unity_version": "2022.3.22f1"
+}

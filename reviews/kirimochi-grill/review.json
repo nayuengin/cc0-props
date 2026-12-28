@@ -1,0 +1,1469 @@
+{
+  "prop_id": "kirimochi-grill",
+  "round": 4,
+  "reviewed_at": "2026-12-28T07:31:45Z",
+  "verdict": "PASS",
+  "blind_identification": "cc8645eb96.png　卓上の脚付き焼き網に、ふくらんで焼き色のついた角餅が二つ載っているように見える。網の下に熱源を置いてあぶるか、焼き上がりを置く道具。左右の角丸の枠と格子は銀色の金属、餅は白く柔らかそうで上面に茶色い焦げがある。全体で明らかな破綻は見えない。格子の短い棒の端が外周から少し出て見え、縦横の棒がつながっているか、餅の底が棒に載っているか、奥の脚まで接地しているかはこの角度では判別できない。",
+  "independent_review": {
+    "skill": "3d-adversarial-review",
+    "anonymous_image": "cc8645eb96.png",
+    "first_impression": "cc8645eb96.png　卓上の脚付き焼き網に、ふくらんで焼き色のついた角餅が二つ載っているように見える。網の下に熱源を置いてあぶるか、焼き上がりを置く道具。左右の角丸の枠と格子は銀色の金属、餅は白く柔らかそうで上面に茶色い焦げがある。全体で明らかな破綻は見えない。格子の短い棒の端が外周から少し出て見え、縦横の棒がつながっているか、餅の底が棒に載っているか、奥の脚まで接地しているかはこの角度では判別できない。",
+    "blind_first": true,
+    "export_sha256": {
+      "kirimochi-grill.fbx": "1544a624d074db1a89f1269b630a52b071b762b60a9dc155cf5c28e896dae2e1",
+      "kirimochi-grill.glb": "fb68fbc47602afee2602c093617b48f73fa2ea8183bef1d351fbbda2709adab8",
+      "kirimochi-grill_lod1.fbx": "8a6440335f283b10e2917473b2e096a918928248998fa344bc7afd1a38346386",
+      "kirimochi-grill_collider.fbx": "27fdfa4fec5176c902884d2295cdf214e782e0f8ebb4afe843b0930b20bd16bc"
+    },
+    "scope": "卓上に置く静止小物。使用時・置いた時とも脚枠の長い底桟を水平面に置き、餅は網の上に載せる。転動部・可動部はない。熱源は含まれない。",
+    "coordinates": "FBXの軸はUp=1、Front=2、Coord=0、符号は全て正。UnitScaleFactor=100で1単位1 m。GLBもY上、ルート変換なし。両形式とも(X,−Z,Y)を1000倍したZ上・正面−Yのmm座標で以下を記載。実境界は(−90,−65,0)～(90,65,82.95)。原点は底面中央。画像の床の高さ−0.2 mmは接地判定に使っていない。",
+    "geometry": [
+      "FBXは1008頂点、三角面508と四角面744で1996 tris。小物の上限2000まで4 tris。GLBは属性分割後1540頂点で1996 tris、1材質。LOD1は800頂点1580 tris。両端が閉じた縦線12本、下段9本、脚枠、餅2個を維持。",
+      "表示用各形式で開放辺・非多様体辺・重複面・面積ゼロ・逆向きの面を検出せず。各閉殻の符号付き体積は正。最小三角形面積はFBX 0.35080、LOD1 0.54126 mm²。隅法線と面法線の内積最小値はFBX 0.795339、GLB 0.795325、LOD1 0.708933。法線画像でも外面の反転表示なし。",
+      "網の有効な隙間はX方向8.444、Y方向9.013 mm。交点の共通部はZ=50.650～50.900 mmに限定。Z=50.775の断面積は各2.3375 mm²。上段線の端面24か所は閉じており、張り出しから反対側へ突き抜ける形状は見えない。餅同士のX離隔は最低21.1826 mm、下段横線までの鉛直離隔は2.050 mm。"
+    ],
+    "stability_measurement": {
+      "method": "Z=0の実接地領域の凸包と各閉殻の体積重心の水平投影を比較。値の順はX、Y、Z、最短の縁距離で単位はmm。交点の小さな重なりは各閉殻に算入。全15閉殻の個別重心も支持域内。",
+      "support_bounds_mm": [
+        -89.65,
+        -52.0,
+        89.65,
+        52.0
+      ],
+      "ground_area_mm2": 1518.39939,
+      "fbx_equal_density": [
+        -1.903927,
+        -0.610931,
+        54.018716,
+        51.38907
+      ],
+      "lod1_equal_density": [
+        -1.899002,
+        -0.624957,
+        53.988259,
+        51.375044
+      ],
+      "metal_to_food_density_7_8_to_1": {
+        "both": [
+          -0.604088,
+          -0.193839,
+          39.471315,
+          51.806162
+        ],
+        "left_only": [
+          -4.475943,
+          -0.716228,
+          36.874934,
+          51.283773
+        ],
+        "right_only": [
+          3.880841,
+          0.510921,
+          36.121834,
+          51.48908
+        ],
+        "empty": [
+          -0.0,
+          -0.0,
+          32.71055,
+          52.000001
+        ]
+      },
+      "discrepancy": "metrics.jsonの中心(−0.33,−0.15,46.06) mmは表面積重心(−0.330,−0.148,46.050)に近い。記載の余裕59.96 mmは、接地端がY=±52 mmの実接地面では再現しない。支持判定には実測値を採用。密度比は感度確認用の仮定。"
+    },
+    "collider": "807頂点1538 tris、凸体19個。C05、C14の接地面と表示形状の対称差0 mm²。C18は網目を塞ぐ包絡体。各三角形の全頂点が同じ凸体に入るかを32面ずつ照合し、FBX 1996/1996、LOD1 1580/1580を確認。境界平面からの最大超過は順に0.000005122、0.000004984 mmで数値丸めの範囲。",
+    "uv": "FBX・GLB・LOD1のUV0、UV1を各々三角形の面積で検査。正の面積を持つ重複、退化、反転はいずれも0。両層一致、範囲0.009765625～0.990234375、51島、1024換算の最短間隔13 px。伸縮比の最大はFBXの面20付近(−82,−63.687,43.841)で10.90、LOD1で10.93。比5超は幅0.35 mmの縁取りに限られ、FBXでは328面、672.946/57339.742 mm²。餅の最大は2.14。面の広い箇所で目立つ引き伸ばしは見えない。",
+    "texture": "1024角。GLB内のベースカラー・法線、および格納チャンネルを分離した金属度・粗さ・AOは外部画像と最大差0。金属度と平滑度の合成画像もRと反転Aで一致。面中心の金属度は網243/255、餅0、粗さの中央値は枠79、縦線77.5、餅118と117。左は偏った斑点、右は帯状の焦げ。高さの異なる膨らみ、白い生地と金属の反射を識別できる。",
+    "near_views": {
+      "method": "04の各領域と一致するcu_00～03の640×480原寸を等倍で確認。OpenCVのグレー変換、Gaussian 3×3 σ0.7、Canny L2 14/42。エッジ数は画像照合用で、接触は形状断面で照合。",
+      "gray_min_max": [
+        [
+          17,
+          157
+        ],
+        [
+          36,
+          214
+        ],
+        [
+          40,
+          217
+        ],
+        [
+          0,
+          206
+        ]
+      ],
+      "edge_pixels": [
+        2611,
+        27495,
+        14519,
+        13373
+      ],
+      "observations": [
+        "脚の曲がりに沿って陰影が続き、下桟からの段差・裂けは見えない。",
+        "焦げの濃淡が膨らみの上に残り、角の白い生地に途切れや黒い筋は見えない。",
+        "横線根元と縦線の端を別々に追える。先端は外列から少し張り出す。切断面の欠落なし。",
+        "裏からも交点の上下関係が読め、貫通した先端は見えない。画素(419,244)のみ2チャンネルが0で広い黒潰れはない。"
+      ],
+      "context": "全景・多方向・クレイ・ワイヤー・法線・断面・明るい再読込画像を照合。反復10個では同じ焦げの位置が繰り返す。グレーの輝度を0.68、1、1.30倍にした比較でも餅2個と網の隙間を判別できる。"
+    },
+    "reimport": "書き出しファイルを直接再読込。FBXとGLBの向きを含む1996三角形の座標は一致。法線成分差の最大5.6863e−5、UV両層差の最大2.98e−8。GLBで法線と接線の内積絶対値が1e−4を超える隅は8、最大0.000120088。比較画像で対応する陰影の破綻なし。06の440×380同一構図でFBXとの差の最大はGLB 7/255、LOD1 51/255。差が25を超える画素は各0、395/167200。LOD1も線・枠の代表断面と支持位置を維持。",
+    "limits": "静止モデルの書き出し実物と提示画像に対する判定。エンジンでの動的衝突・リアルタイム照明、実物の溶接強度・耐熱性は未検証。",
+    "session_sha256": "5f44ae1332a8531c2f8a85563ea9600d67f693ebab21518eb4f3fe1bcdfaf45f"
+  },
+  "evidence_inspected": [
+    "01_hero_blind.png",
+    "02_multiview_sheet.png",
+    "03_clay_wire_sheet.png",
+    "04_closeup_joints.png",
+    "05_cross_section.png",
+    "06_export_reimport_compare.png",
+    "metrics.json",
+    "reimport_metrics.json"
+  ],
+  "parts_checked": [
+    {
+      "id": "FL",
+      "name": "脚枠 X=-86 mm。外寸130×52、実開口116×38、直線部8×7 mm。Y=30.123の上下桟断面55.878 mm²。",
+      "status": "PASS"
+    },
+    {
+      "id": "FR",
+      "name": "脚枠 X=86 mm。外寸130×52、実開口116×38、直線部8×7 mm。Y=30.123の上下桟断面55.878 mm²。",
+      "status": "PASS"
+    },
+    {
+      "id": "R01",
+      "name": "下段横線 Y=-47.60、X=±82、Z=48.400～50.900 mm。六角断面5.413 mm²。",
+      "status": "PASS"
+    },
+    {
+      "id": "R02",
+      "name": "下段横線 Y=-35.70、X=±82、Z=48.400～50.900 mm。六角断面5.413 mm²。",
+      "status": "PASS"
+    },
+    {
+      "id": "R03",
+      "name": "下段横線 Y=-23.80、X=±82、Z=48.400～50.900 mm。六角断面5.413 mm²。",
+      "status": "PASS"
+    },
+    {
+      "id": "R04",
+      "name": "下段横線 Y=-11.90、X=±82、Z=48.400～50.900 mm。六角断面5.413 mm²。",
+      "status": "PASS"
+    },
+    {
+      "id": "R05",
+      "name": "下段横線 Y=-0.00、X=±82、Z=48.400～50.900 mm。六角断面5.413 mm²。",
+      "status": "PASS"
+    },
+    {
+      "id": "R06",
+      "name": "下段横線 Y=11.90、X=±82、Z=48.400～50.900 mm。六角断面5.413 mm²。",
+      "status": "PASS"
+    },
+    {
+      "id": "R07",
+      "name": "下段横線 Y=23.80、X=±82、Z=48.400～50.900 mm。六角断面5.413 mm²。",
+      "status": "PASS"
+    },
+    {
+      "id": "R08",
+      "name": "下段横線 Y=35.70、X=±82、Z=48.400～50.900 mm。六角断面5.413 mm²。",
+      "status": "PASS"
+    },
+    {
+      "id": "R09",
+      "name": "下段横線 Y=47.60、X=±82、Z=48.400～50.900 mm。六角断面5.413 mm²。",
+      "status": "PASS"
+    },
+    {
+      "id": "B01",
+      "name": "上段縦線 X=-61.05、Z=50.650～52.950 mm。Y=±50.250の両端とも4三角形で閉鎖、端面4.581 mm²。外列からの張り出し各1.207 mm。",
+      "status": "PASS"
+    },
+    {
+      "id": "B02",
+      "name": "上段縦線 X=-49.95、Z=50.650～52.950 mm。Y=±50.250の両端とも4三角形で閉鎖、端面4.581 mm²。外列からの張り出し各1.207 mm。",
+      "status": "PASS"
+    },
+    {
+      "id": "B03",
+      "name": "上段縦線 X=-38.85、Z=50.650～52.950 mm。Y=±50.250の両端とも4三角形で閉鎖、端面4.581 mm²。外列からの張り出し各1.207 mm。",
+      "status": "PASS"
+    },
+    {
+      "id": "B04",
+      "name": "上段縦線 X=-27.75、Z=50.650～52.950 mm。Y=±50.250の両端とも4三角形で閉鎖、端面4.581 mm²。外列からの張り出し各1.207 mm。",
+      "status": "PASS"
+    },
+    {
+      "id": "B05",
+      "name": "上段縦線 X=-16.65、Z=50.650～52.950 mm。Y=±50.250の両端とも4三角形で閉鎖、端面4.581 mm²。外列からの張り出し各1.207 mm。",
+      "status": "PASS"
+    },
+    {
+      "id": "B06",
+      "name": "上段縦線 X=-5.55、Z=50.650～52.950 mm。Y=±50.250の両端とも4三角形で閉鎖、端面4.581 mm²。外列からの張り出し各1.207 mm。",
+      "status": "PASS"
+    },
+    {
+      "id": "B07",
+      "name": "上段縦線 X=5.55、Z=50.650～52.950 mm。Y=±50.250の両端とも4三角形で閉鎖、端面4.581 mm²。外列からの張り出し各1.207 mm。",
+      "status": "PASS"
+    },
+    {
+      "id": "B08",
+      "name": "上段縦線 X=16.65、Z=50.650～52.950 mm。Y=±50.250の両端とも4三角形で閉鎖、端面4.581 mm²。外列からの張り出し各1.207 mm。",
+      "status": "PASS"
+    },
+    {
+      "id": "B09",
+      "name": "上段縦線 X=27.75、Z=50.650～52.950 mm。Y=±50.250の両端とも4三角形で閉鎖、端面4.581 mm²。外列からの張り出し各1.207 mm。",
+      "status": "PASS"
+    },
+    {
+      "id": "B10",
+      "name": "上段縦線 X=38.85、Z=50.650～52.950 mm。Y=±50.250の両端とも4三角形で閉鎖、端面4.581 mm²。外列からの張り出し各1.207 mm。",
+      "status": "PASS"
+    },
+    {
+      "id": "B11",
+      "name": "上段縦線 X=49.95、Z=50.650～52.950 mm。Y=±50.250の両端とも4三角形で閉鎖、端面4.581 mm²。外列からの張り出し各1.207 mm。",
+      "status": "PASS"
+    },
+    {
+      "id": "B12",
+      "name": "上段縦線 X=61.05、Z=50.650～52.950 mm。Y=±50.250の両端とも4三角形で閉鎖、端面4.581 mm²。外列からの張り出し各1.207 mm。",
+      "status": "PASS"
+    },
+    {
+      "id": "ML",
+      "name": "焼き餅左。上端Z=82.95 mm、体積重心(-34.373, -5.500, 64.691) mm。支持面211.005 mm²、支持域の縁まで原寸16.241 / LOD1 16.224 mm。",
+      "status": "PASS"
+    },
+    {
+      "id": "MR",
+      "name": "焼き餅右。上端Z=78.45 mm、体積重心(34.380, 4.526, 62.931) mm。支持面211.005 mm²、支持域の縁まで原寸16.234 / LOD1 16.217 mm。",
+      "status": "PASS"
+    },
+    {
+      "id": "C00",
+      "name": "複合コライダー 左枠奥上曲部、X=-86±4 mm。",
+      "status": "PASS"
+    },
+    {
+      "id": "C01",
+      "name": "複合コライダー 左枠上桟、X=-86±4 mm。",
+      "status": "PASS"
+    },
+    {
+      "id": "C02",
+      "name": "複合コライダー 左枠手前上曲部、X=-86±4 mm。",
+      "status": "PASS"
+    },
+    {
+      "id": "C03",
+      "name": "複合コライダー 左枠手前支柱、X=-86±4 mm。",
+      "status": "PASS"
+    },
+    {
+      "id": "C04",
+      "name": "複合コライダー 左枠手前下曲部、X=-86±4 mm。",
+      "status": "PASS"
+    },
+    {
+      "id": "C05",
+      "name": "複合コライダー 左枠底桟、X=-86±4 mm。",
+      "status": "PASS"
+    },
+    {
+      "id": "C06",
+      "name": "複合コライダー 左枠奥下曲部、X=-86±4 mm。",
+      "status": "PASS"
+    },
+    {
+      "id": "C07",
+      "name": "複合コライダー 左枠奥支柱、X=-86±4 mm。",
+      "status": "PASS"
+    },
+    {
+      "id": "C08",
+      "name": "複合コライダー 左の餅、底Z=52.950 mm。",
+      "status": "PASS"
+    },
+    {
+      "id": "C09",
+      "name": "複合コライダー 右枠奥上曲部、X=86±4 mm。",
+      "status": "PASS"
+    },
+    {
+      "id": "C10",
+      "name": "複合コライダー 右枠上桟、X=86±4 mm。",
+      "status": "PASS"
+    },
+    {
+      "id": "C11",
+      "name": "複合コライダー 右枠手前上曲部、X=86±4 mm。",
+      "status": "PASS"
+    },
+    {
+      "id": "C12",
+      "name": "複合コライダー 右枠手前支柱、X=86±4 mm。",
+      "status": "PASS"
+    },
+    {
+      "id": "C13",
+      "name": "複合コライダー 右枠手前下曲部、X=86±4 mm。",
+      "status": "PASS"
+    },
+    {
+      "id": "C14",
+      "name": "複合コライダー 右枠底桟、X=86±4 mm。",
+      "status": "PASS"
+    },
+    {
+      "id": "C15",
+      "name": "複合コライダー 右枠奥下曲部、X=86±4 mm。",
+      "status": "PASS"
+    },
+    {
+      "id": "C16",
+      "name": "複合コライダー 右枠奥支柱、X=86±4 mm。",
+      "status": "PASS"
+    },
+    {
+      "id": "C17",
+      "name": "複合コライダー 右の餅、底Z=52.950 mm。",
+      "status": "PASS"
+    },
+    {
+      "id": "C18",
+      "name": "網の複合コライダー。X=±82、Y=±50.25、Z=48.40～52.95 mmの板状包絡体。個々の網目は通らない。",
+      "status": "PASS"
+    }
+  ],
+  "joints_checked": [
+    {
+      "id": "J001",
+      "pair": "FL <-> Z=0",
+      "intent": "grounding",
+      "status": "PASS",
+      "note": "X=-86±3.65、Y=−52～52 mm。全長104 mmで離隔0、接地759.200 mm²。曲がり部は接地面に加算せず。"
+    },
+    {
+      "id": "J002",
+      "pair": "FR <-> Z=0",
+      "intent": "grounding",
+      "status": "PASS",
+      "note": "X=86±3.65、Y=−52～52 mm。全長104 mmで離隔0、接地759.200 mm²。曲がり部は接地面に加算せず。"
+    },
+    {
+      "id": "J003",
+      "pair": "R01 <-> FL",
+      "intent": "continuous metal",
+      "status": "PASS",
+      "note": "X=-82.00、Y=-47.60、軸高49.65 mm。全周6辺共有、根元断面5.4127 mm²、内部端蓋0。枠上端まで1.10 mm。"
+    },
+    {
+      "id": "J004",
+      "pair": "R01 <-> FR",
+      "intent": "continuous metal",
+      "status": "PASS",
+      "note": "X=82.00、Y=-47.60、軸高49.65 mm。全周6辺共有、根元断面5.4127 mm²、内部端蓋0。枠上端まで1.10 mm。"
+    },
+    {
+      "id": "J005",
+      "pair": "R02 <-> FL",
+      "intent": "continuous metal",
+      "status": "PASS",
+      "note": "X=-82.00、Y=-35.70、軸高49.65 mm。全周6辺共有、根元断面5.4127 mm²、内部端蓋0。枠上端まで1.10 mm。"
+    },
+    {
+      "id": "J006",
+      "pair": "R02 <-> FR",
+      "intent": "continuous metal",
+      "status": "PASS",
+      "note": "X=82.00、Y=-35.70、軸高49.65 mm。全周6辺共有、根元断面5.4127 mm²、内部端蓋0。枠上端まで1.10 mm。"
+    },
+    {
+      "id": "J007",
+      "pair": "R03 <-> FL",
+      "intent": "continuous metal",
+      "status": "PASS",
+      "note": "X=-82.00、Y=-23.80、軸高49.65 mm。全周6辺共有、根元断面5.4127 mm²、内部端蓋0。枠上端まで1.10 mm。"
+    },
+    {
+      "id": "J008",
+      "pair": "R03 <-> FR",
+      "intent": "continuous metal",
+      "status": "PASS",
+      "note": "X=82.00、Y=-23.80、軸高49.65 mm。全周6辺共有、根元断面5.4127 mm²、内部端蓋0。枠上端まで1.10 mm。"
+    },
+    {
+      "id": "J009",
+      "pair": "R04 <-> FL",
+      "intent": "continuous metal",
+      "status": "PASS",
+      "note": "X=-82.00、Y=-11.90、軸高49.65 mm。全周6辺共有、根元断面5.4127 mm²、内部端蓋0。枠上端まで1.10 mm。"
+    },
+    {
+      "id": "J010",
+      "pair": "R04 <-> FR",
+      "intent": "continuous metal",
+      "status": "PASS",
+      "note": "X=82.00、Y=-11.90、軸高49.65 mm。全周6辺共有、根元断面5.4127 mm²、内部端蓋0。枠上端まで1.10 mm。"
+    },
+    {
+      "id": "J011",
+      "pair": "R05 <-> FL",
+      "intent": "continuous metal",
+      "status": "PASS",
+      "note": "X=-82.00、Y=-0.00、軸高49.65 mm。全周6辺共有、根元断面5.4127 mm²、内部端蓋0。枠上端まで1.10 mm。"
+    },
+    {
+      "id": "J012",
+      "pair": "R05 <-> FR",
+      "intent": "continuous metal",
+      "status": "PASS",
+      "note": "X=82.00、Y=-0.00、軸高49.65 mm。全周6辺共有、根元断面5.4127 mm²、内部端蓋0。枠上端まで1.10 mm。"
+    },
+    {
+      "id": "J013",
+      "pair": "R06 <-> FL",
+      "intent": "continuous metal",
+      "status": "PASS",
+      "note": "X=-82.00、Y=11.90、軸高49.65 mm。全周6辺共有、根元断面5.4127 mm²、内部端蓋0。枠上端まで1.10 mm。"
+    },
+    {
+      "id": "J014",
+      "pair": "R06 <-> FR",
+      "intent": "continuous metal",
+      "status": "PASS",
+      "note": "X=82.00、Y=11.90、軸高49.65 mm。全周6辺共有、根元断面5.4127 mm²、内部端蓋0。枠上端まで1.10 mm。"
+    },
+    {
+      "id": "J015",
+      "pair": "R07 <-> FL",
+      "intent": "continuous metal",
+      "status": "PASS",
+      "note": "X=-82.00、Y=23.80、軸高49.65 mm。全周6辺共有、根元断面5.4127 mm²、内部端蓋0。枠上端まで1.10 mm。"
+    },
+    {
+      "id": "J016",
+      "pair": "R07 <-> FR",
+      "intent": "continuous metal",
+      "status": "PASS",
+      "note": "X=82.00、Y=23.80、軸高49.65 mm。全周6辺共有、根元断面5.4127 mm²、内部端蓋0。枠上端まで1.10 mm。"
+    },
+    {
+      "id": "J017",
+      "pair": "R08 <-> FL",
+      "intent": "continuous metal",
+      "status": "PASS",
+      "note": "X=-82.00、Y=35.70、軸高49.65 mm。全周6辺共有、根元断面5.4127 mm²、内部端蓋0。枠上端まで1.10 mm。"
+    },
+    {
+      "id": "J018",
+      "pair": "R08 <-> FR",
+      "intent": "continuous metal",
+      "status": "PASS",
+      "note": "X=82.00、Y=35.70、軸高49.65 mm。全周6辺共有、根元断面5.4127 mm²、内部端蓋0。枠上端まで1.10 mm。"
+    },
+    {
+      "id": "J019",
+      "pair": "R09 <-> FL",
+      "intent": "continuous metal",
+      "status": "PASS",
+      "note": "X=-82.00、Y=47.60、軸高49.65 mm。全周6辺共有、根元断面5.4127 mm²、内部端蓋0。枠上端まで1.10 mm。"
+    },
+    {
+      "id": "J020",
+      "pair": "R09 <-> FR",
+      "intent": "continuous metal",
+      "status": "PASS",
+      "note": "X=82.00、Y=47.60、軸高49.65 mm。全周6辺共有、根元断面5.4127 mm²、内部端蓋0。枠上端まで1.10 mm。"
+    },
+    {
+      "id": "J021",
+      "pair": "B01 <-> R01",
+      "intent": "cross-wire spot weld representation",
+      "status": "PASS",
+      "note": "(-61.05, -47.60) mm。Z=50.650～50.900、離隔-0.250 mm。中間断面1.472×1.588 mm、重なり0.5826 mm³。"
+    },
+    {
+      "id": "J022",
+      "pair": "B01 <-> R02",
+      "intent": "cross-wire spot weld representation",
+      "status": "PASS",
+      "note": "(-61.05, -35.70) mm。Z=50.650～50.900、離隔-0.250 mm。中間断面1.472×1.588 mm、重なり0.5826 mm³。"
+    },
+    {
+      "id": "J023",
+      "pair": "B01 <-> R03",
+      "intent": "cross-wire spot weld representation",
+      "status": "PASS",
+      "note": "(-61.05, -23.80) mm。Z=50.650～50.900、離隔-0.250 mm。中間断面1.472×1.588 mm、重なり0.5826 mm³。"
+    },
+    {
+      "id": "J024",
+      "pair": "B01 <-> R04",
+      "intent": "cross-wire spot weld representation",
+      "status": "PASS",
+      "note": "(-61.05, -11.90) mm。Z=50.650～50.900、離隔-0.250 mm。中間断面1.472×1.588 mm、重なり0.5826 mm³。"
+    },
+    {
+      "id": "J025",
+      "pair": "B01 <-> R05",
+      "intent": "cross-wire spot weld representation",
+      "status": "PASS",
+      "note": "(-61.05, -0.00) mm。Z=50.650～50.900、離隔-0.250 mm。中間断面1.472×1.588 mm、重なり0.5826 mm³。"
+    },
+    {
+      "id": "J026",
+      "pair": "B01 <-> R06",
+      "intent": "cross-wire spot weld representation",
+      "status": "PASS",
+      "note": "(-61.05, 11.90) mm。Z=50.650～50.900、離隔-0.250 mm。中間断面1.472×1.588 mm、重なり0.5826 mm³。"
+    },
+    {
+      "id": "J027",
+      "pair": "B01 <-> R07",
+      "intent": "cross-wire spot weld representation",
+      "status": "PASS",
+      "note": "(-61.05, 23.80) mm。Z=50.650～50.900、離隔-0.250 mm。中間断面1.472×1.588 mm、重なり0.5826 mm³。"
+    },
+    {
+      "id": "J028",
+      "pair": "B01 <-> R08",
+      "intent": "cross-wire spot weld representation",
+      "status": "PASS",
+      "note": "(-61.05, 35.70) mm。Z=50.650～50.900、離隔-0.250 mm。中間断面1.472×1.588 mm、重なり0.5826 mm³。"
+    },
+    {
+      "id": "J029",
+      "pair": "B01 <-> R09",
+      "intent": "cross-wire spot weld representation",
+      "status": "PASS",
+      "note": "(-61.05, 47.60) mm。Z=50.650～50.900、離隔-0.250 mm。中間断面1.472×1.588 mm、重なり0.5826 mm³。"
+    },
+    {
+      "id": "J030",
+      "pair": "B02 <-> R01",
+      "intent": "cross-wire spot weld representation",
+      "status": "PASS",
+      "note": "(-49.95, -47.60) mm。Z=50.650～50.900、離隔-0.250 mm。中間断面1.472×1.588 mm、重なり0.5826 mm³。"
+    },
+    {
+      "id": "J031",
+      "pair": "B02 <-> R02",
+      "intent": "cross-wire spot weld representation",
+      "status": "PASS",
+      "note": "(-49.95, -35.70) mm。Z=50.650～50.900、離隔-0.250 mm。中間断面1.472×1.588 mm、重なり0.5826 mm³。"
+    },
+    {
+      "id": "J032",
+      "pair": "B02 <-> R03",
+      "intent": "cross-wire spot weld representation",
+      "status": "PASS",
+      "note": "(-49.95, -23.80) mm。Z=50.650～50.900、離隔-0.250 mm。中間断面1.472×1.588 mm、重なり0.5826 mm³。"
+    },
+    {
+      "id": "J033",
+      "pair": "B02 <-> R04",
+      "intent": "cross-wire spot weld representation",
+      "status": "PASS",
+      "note": "(-49.95, -11.90) mm。Z=50.650～50.900、離隔-0.250 mm。中間断面1.472×1.588 mm、重なり0.5826 mm³。"
+    },
+    {
+      "id": "J034",
+      "pair": "B02 <-> R05",
+      "intent": "cross-wire spot weld representation",
+      "status": "PASS",
+      "note": "(-49.95, -0.00) mm。Z=50.650～50.900、離隔-0.250 mm。中間断面1.472×1.588 mm、重なり0.5826 mm³。"
+    },
+    {
+      "id": "J035",
+      "pair": "B02 <-> R06",
+      "intent": "cross-wire spot weld representation",
+      "status": "PASS",
+      "note": "(-49.95, 11.90) mm。Z=50.650～50.900、離隔-0.250 mm。中間断面1.472×1.588 mm、重なり0.5826 mm³。"
+    },
+    {
+      "id": "J036",
+      "pair": "B02 <-> R07",
+      "intent": "cross-wire spot weld representation",
+      "status": "PASS",
+      "note": "(-49.95, 23.80) mm。Z=50.650～50.900、離隔-0.250 mm。中間断面1.472×1.588 mm、重なり0.5826 mm³。"
+    },
+    {
+      "id": "J037",
+      "pair": "B02 <-> R08",
+      "intent": "cross-wire spot weld representation",
+      "status": "PASS",
+      "note": "(-49.95, 35.70) mm。Z=50.650～50.900、離隔-0.250 mm。中間断面1.472×1.588 mm、重なり0.5826 mm³。"
+    },
+    {
+      "id": "J038",
+      "pair": "B02 <-> R09",
+      "intent": "cross-wire spot weld representation",
+      "status": "PASS",
+      "note": "(-49.95, 47.60) mm。Z=50.650～50.900、離隔-0.250 mm。中間断面1.472×1.588 mm、重なり0.5826 mm³。"
+    },
+    {
+      "id": "J039",
+      "pair": "B03 <-> R01",
+      "intent": "cross-wire spot weld representation",
+      "status": "PASS",
+      "note": "(-38.85, -47.60) mm。Z=50.650～50.900、離隔-0.250 mm。中間断面1.472×1.588 mm、重なり0.5826 mm³。"
+    },
+    {
+      "id": "J040",
+      "pair": "B03 <-> R02",
+      "intent": "cross-wire spot weld representation",
+      "status": "PASS",
+      "note": "(-38.85, -35.70) mm。Z=50.650～50.900、離隔-0.250 mm。中間断面1.472×1.588 mm、重なり0.5826 mm³。"
+    },
+    {
+      "id": "J041",
+      "pair": "B03 <-> R03",
+      "intent": "cross-wire spot weld representation",
+      "status": "PASS",
+      "note": "(-38.85, -23.80) mm。Z=50.650～50.900、離隔-0.250 mm。中間断面1.472×1.588 mm、重なり0.5826 mm³。"
+    },
+    {
+      "id": "J042",
+      "pair": "B03 <-> R04",
+      "intent": "cross-wire spot weld representation",
+      "status": "PASS",
+      "note": "(-38.85, -11.90) mm。Z=50.650～50.900、離隔-0.250 mm。中間断面1.472×1.588 mm、重なり0.5826 mm³。"
+    },
+    {
+      "id": "J043",
+      "pair": "B03 <-> R05",
+      "intent": "cross-wire spot weld representation",
+      "status": "PASS",
+      "note": "(-38.85, -0.00) mm。Z=50.650～50.900、離隔-0.250 mm。中間断面1.472×1.588 mm、重なり0.5826 mm³。"
+    },
+    {
+      "id": "J044",
+      "pair": "B03 <-> R06",
+      "intent": "cross-wire spot weld representation",
+      "status": "PASS",
+      "note": "(-38.85, 11.90) mm。Z=50.650～50.900、離隔-0.250 mm。中間断面1.472×1.588 mm、重なり0.5826 mm³。"
+    },
+    {
+      "id": "J045",
+      "pair": "B03 <-> R07",
+      "intent": "cross-wire spot weld representation",
+      "status": "PASS",
+      "note": "(-38.85, 23.80) mm。Z=50.650～50.900、離隔-0.250 mm。中間断面1.472×1.588 mm、重なり0.5826 mm³。"
+    },
+    {
+      "id": "J046",
+      "pair": "B03 <-> R08",
+      "intent": "cross-wire spot weld representation",
+      "status": "PASS",
+      "note": "(-38.85, 35.70) mm。Z=50.650～50.900、離隔-0.250 mm。中間断面1.472×1.588 mm、重なり0.5826 mm³。"
+    },
+    {
+      "id": "J047",
+      "pair": "B03 <-> R09",
+      "intent": "cross-wire spot weld representation",
+      "status": "PASS",
+      "note": "(-38.85, 47.60) mm。Z=50.650～50.900、離隔-0.250 mm。中間断面1.472×1.588 mm、重なり0.5826 mm³。"
+    },
+    {
+      "id": "J048",
+      "pair": "B04 <-> R01",
+      "intent": "cross-wire spot weld representation",
+      "status": "PASS",
+      "note": "(-27.75, -47.60) mm。Z=50.650～50.900、離隔-0.250 mm。中間断面1.472×1.588 mm、重なり0.5826 mm³。"
+    },
+    {
+      "id": "J049",
+      "pair": "B04 <-> R02",
+      "intent": "cross-wire spot weld representation",
+      "status": "PASS",
+      "note": "(-27.75, -35.70) mm。Z=50.650～50.900、離隔-0.250 mm。中間断面1.472×1.588 mm、重なり0.5826 mm³。"
+    },
+    {
+      "id": "J050",
+      "pair": "B04 <-> R03",
+      "intent": "cross-wire spot weld representation",
+      "status": "PASS",
+      "note": "(-27.75, -23.80) mm。Z=50.650～50.900、離隔-0.250 mm。中間断面1.472×1.588 mm、重なり0.5826 mm³。"
+    },
+    {
+      "id": "J051",
+      "pair": "B04 <-> R04",
+      "intent": "cross-wire spot weld representation",
+      "status": "PASS",
+      "note": "(-27.75, -11.90) mm。Z=50.650～50.900、離隔-0.250 mm。中間断面1.472×1.588 mm、重なり0.5826 mm³。"
+    },
+    {
+      "id": "J052",
+      "pair": "B04 <-> R05",
+      "intent": "cross-wire spot weld representation",
+      "status": "PASS",
+      "note": "(-27.75, -0.00) mm。Z=50.650～50.900、離隔-0.250 mm。中間断面1.472×1.588 mm、重なり0.5826 mm³。"
+    },
+    {
+      "id": "J053",
+      "pair": "B04 <-> R06",
+      "intent": "cross-wire spot weld representation",
+      "status": "PASS",
+      "note": "(-27.75, 11.90) mm。Z=50.650～50.900、離隔-0.250 mm。中間断面1.472×1.588 mm、重なり0.5826 mm³。"
+    },
+    {
+      "id": "J054",
+      "pair": "B04 <-> R07",
+      "intent": "cross-wire spot weld representation",
+      "status": "PASS",
+      "note": "(-27.75, 23.80) mm。Z=50.650～50.900、離隔-0.250 mm。中間断面1.472×1.588 mm、重なり0.5826 mm³。"
+    },
+    {
+      "id": "J055",
+      "pair": "B04 <-> R08",
+      "intent": "cross-wire spot weld representation",
+      "status": "PASS",
+      "note": "(-27.75, 35.70) mm。Z=50.650～50.900、離隔-0.250 mm。中間断面1.472×1.588 mm、重なり0.5826 mm³。"
+    },
+    {
+      "id": "J056",
+      "pair": "B04 <-> R09",
+      "intent": "cross-wire spot weld representation",
+      "status": "PASS",
+      "note": "(-27.75, 47.60) mm。Z=50.650～50.900、離隔-0.250 mm。中間断面1.472×1.588 mm、重なり0.5826 mm³。"
+    },
+    {
+      "id": "J057",
+      "pair": "B05 <-> R01",
+      "intent": "cross-wire spot weld representation",
+      "status": "PASS",
+      "note": "(-16.65, -47.60) mm。Z=50.650～50.900、離隔-0.250 mm。中間断面1.472×1.588 mm、重なり0.5826 mm³。"
+    },
+    {
+      "id": "J058",
+      "pair": "B05 <-> R02",
+      "intent": "cross-wire spot weld representation",
+      "status": "PASS",
+      "note": "(-16.65, -35.70) mm。Z=50.650～50.900、離隔-0.250 mm。中間断面1.472×1.588 mm、重なり0.5826 mm³。"
+    },
+    {
+      "id": "J059",
+      "pair": "B05 <-> R03",
+      "intent": "cross-wire spot weld representation",
+      "status": "PASS",
+      "note": "(-16.65, -23.80) mm。Z=50.650～50.900、離隔-0.250 mm。中間断面1.472×1.588 mm、重なり0.5826 mm³。"
+    },
+    {
+      "id": "J060",
+      "pair": "B05 <-> R04",
+      "intent": "cross-wire spot weld representation",
+      "status": "PASS",
+      "note": "(-16.65, -11.90) mm。Z=50.650～50.900、離隔-0.250 mm。中間断面1.472×1.588 mm、重なり0.5826 mm³。"
+    },
+    {
+      "id": "J061",
+      "pair": "B05 <-> R05",
+      "intent": "cross-wire spot weld representation",
+      "status": "PASS",
+      "note": "(-16.65, -0.00) mm。Z=50.650～50.900、離隔-0.250 mm。中間断面1.472×1.588 mm、重なり0.5826 mm³。"
+    },
+    {
+      "id": "J062",
+      "pair": "B05 <-> R06",
+      "intent": "cross-wire spot weld representation",
+      "status": "PASS",
+      "note": "(-16.65, 11.90) mm。Z=50.650～50.900、離隔-0.250 mm。中間断面1.472×1.588 mm、重なり0.5826 mm³。"
+    },
+    {
+      "id": "J063",
+      "pair": "B05 <-> R07",
+      "intent": "cross-wire spot weld representation",
+      "status": "PASS",
+      "note": "(-16.65, 23.80) mm。Z=50.650～50.900、離隔-0.250 mm。中間断面1.472×1.588 mm、重なり0.5826 mm³。"
+    },
+    {
+      "id": "J064",
+      "pair": "B05 <-> R08",
+      "intent": "cross-wire spot weld representation",
+      "status": "PASS",
+      "note": "(-16.65, 35.70) mm。Z=50.650～50.900、離隔-0.250 mm。中間断面1.472×1.588 mm、重なり0.5826 mm³。"
+    },
+    {
+      "id": "J065",
+      "pair": "B05 <-> R09",
+      "intent": "cross-wire spot weld representation",
+      "status": "PASS",
+      "note": "(-16.65, 47.60) mm。Z=50.650～50.900、離隔-0.250 mm。中間断面1.472×1.588 mm、重なり0.5826 mm³。"
+    },
+    {
+      "id": "J066",
+      "pair": "B06 <-> R01",
+      "intent": "cross-wire spot weld representation",
+      "status": "PASS",
+      "note": "(-5.55, -47.60) mm。Z=50.650～50.900、離隔-0.250 mm。中間断面1.472×1.588 mm、重なり0.5826 mm³。"
+    },
+    {
+      "id": "J067",
+      "pair": "B06 <-> R02",
+      "intent": "cross-wire spot weld representation",
+      "status": "PASS",
+      "note": "(-5.55, -35.70) mm。Z=50.650～50.900、離隔-0.250 mm。中間断面1.472×1.588 mm、重なり0.5826 mm³。"
+    },
+    {
+      "id": "J068",
+      "pair": "B06 <-> R03",
+      "intent": "cross-wire spot weld representation",
+      "status": "PASS",
+      "note": "(-5.55, -23.80) mm。Z=50.650～50.900、離隔-0.250 mm。中間断面1.472×1.588 mm、重なり0.5826 mm³。"
+    },
+    {
+      "id": "J069",
+      "pair": "B06 <-> R04",
+      "intent": "cross-wire spot weld representation",
+      "status": "PASS",
+      "note": "(-5.55, -11.90) mm。Z=50.650～50.900、離隔-0.250 mm。中間断面1.472×1.588 mm、重なり0.5826 mm³。"
+    },
+    {
+      "id": "J070",
+      "pair": "B06 <-> R05",
+      "intent": "cross-wire spot weld representation",
+      "status": "PASS",
+      "note": "(-5.55, -0.00) mm。Z=50.650～50.900、離隔-0.250 mm。中間断面1.472×1.588 mm、重なり0.5826 mm³。"
+    },
+    {
+      "id": "J071",
+      "pair": "B06 <-> R06",
+      "intent": "cross-wire spot weld representation",
+      "status": "PASS",
+      "note": "(-5.55, 11.90) mm。Z=50.650～50.900、離隔-0.250 mm。中間断面1.472×1.588 mm、重なり0.5826 mm³。"
+    },
+    {
+      "id": "J072",
+      "pair": "B06 <-> R07",
+      "intent": "cross-wire spot weld representation",
+      "status": "PASS",
+      "note": "(-5.55, 23.80) mm。Z=50.650～50.900、離隔-0.250 mm。中間断面1.472×1.588 mm、重なり0.5826 mm³。"
+    },
+    {
+      "id": "J073",
+      "pair": "B06 <-> R08",
+      "intent": "cross-wire spot weld representation",
+      "status": "PASS",
+      "note": "(-5.55, 35.70) mm。Z=50.650～50.900、離隔-0.250 mm。中間断面1.472×1.588 mm、重なり0.5826 mm³。"
+    },
+    {
+      "id": "J074",
+      "pair": "B06 <-> R09",
+      "intent": "cross-wire spot weld representation",
+      "status": "PASS",
+      "note": "(-5.55, 47.60) mm。Z=50.650～50.900、離隔-0.250 mm。中間断面1.472×1.588 mm、重なり0.5826 mm³。"
+    },
+    {
+      "id": "J075",
+      "pair": "B07 <-> R01",
+      "intent": "cross-wire spot weld representation",
+      "status": "PASS",
+      "note": "(5.55, -47.60) mm。Z=50.650～50.900、離隔-0.250 mm。中間断面1.472×1.588 mm、重なり0.5826 mm³。"
+    },
+    {
+      "id": "J076",
+      "pair": "B07 <-> R02",
+      "intent": "cross-wire spot weld representation",
+      "status": "PASS",
+      "note": "(5.55, -35.70) mm。Z=50.650～50.900、離隔-0.250 mm。中間断面1.472×1.588 mm、重なり0.5826 mm³。"
+    },
+    {
+      "id": "J077",
+      "pair": "B07 <-> R03",
+      "intent": "cross-wire spot weld representation",
+      "status": "PASS",
+      "note": "(5.55, -23.80) mm。Z=50.650～50.900、離隔-0.250 mm。中間断面1.472×1.588 mm、重なり0.5826 mm³。"
+    },
+    {
+      "id": "J078",
+      "pair": "B07 <-> R04",
+      "intent": "cross-wire spot weld representation",
+      "status": "PASS",
+      "note": "(5.55, -11.90) mm。Z=50.650～50.900、離隔-0.250 mm。中間断面1.472×1.588 mm、重なり0.5826 mm³。"
+    },
+    {
+      "id": "J079",
+      "pair": "B07 <-> R05",
+      "intent": "cross-wire spot weld representation",
+      "status": "PASS",
+      "note": "(5.55, -0.00) mm。Z=50.650～50.900、離隔-0.250 mm。中間断面1.472×1.588 mm、重なり0.5826 mm³。"
+    },
+    {
+      "id": "J080",
+      "pair": "B07 <-> R06",
+      "intent": "cross-wire spot weld representation",
+      "status": "PASS",
+      "note": "(5.55, 11.90) mm。Z=50.650～50.900、離隔-0.250 mm。中間断面1.472×1.588 mm、重なり0.5826 mm³。"
+    },
+    {
+      "id": "J081",
+      "pair": "B07 <-> R07",
+      "intent": "cross-wire spot weld representation",
+      "status": "PASS",
+      "note": "(5.55, 23.80) mm。Z=50.650～50.900、離隔-0.250 mm。中間断面1.472×1.588 mm、重なり0.5826 mm³。"
+    },
+    {
+      "id": "J082",
+      "pair": "B07 <-> R08",
+      "intent": "cross-wire spot weld representation",
+      "status": "PASS",
+      "note": "(5.55, 35.70) mm。Z=50.650～50.900、離隔-0.250 mm。中間断面1.472×1.588 mm、重なり0.5826 mm³。"
+    },
+    {
+      "id": "J083",
+      "pair": "B07 <-> R09",
+      "intent": "cross-wire spot weld representation",
+      "status": "PASS",
+      "note": "(5.55, 47.60) mm。Z=50.650～50.900、離隔-0.250 mm。中間断面1.472×1.588 mm、重なり0.5826 mm³。"
+    },
+    {
+      "id": "J084",
+      "pair": "B08 <-> R01",
+      "intent": "cross-wire spot weld representation",
+      "status": "PASS",
+      "note": "(16.65, -47.60) mm。Z=50.650～50.900、離隔-0.250 mm。中間断面1.472×1.588 mm、重なり0.5826 mm³。"
+    },
+    {
+      "id": "J085",
+      "pair": "B08 <-> R02",
+      "intent": "cross-wire spot weld representation",
+      "status": "PASS",
+      "note": "(16.65, -35.70) mm。Z=50.650～50.900、離隔-0.250 mm。中間断面1.472×1.588 mm、重なり0.5826 mm³。"
+    },
+    {
+      "id": "J086",
+      "pair": "B08 <-> R03",
+      "intent": "cross-wire spot weld representation",
+      "status": "PASS",
+      "note": "(16.65, -23.80) mm。Z=50.650～50.900、離隔-0.250 mm。中間断面1.472×1.588 mm、重なり0.5826 mm³。"
+    },
+    {
+      "id": "J087",
+      "pair": "B08 <-> R04",
+      "intent": "cross-wire spot weld representation",
+      "status": "PASS",
+      "note": "(16.65, -11.90) mm。Z=50.650～50.900、離隔-0.250 mm。中間断面1.472×1.588 mm、重なり0.5826 mm³。"
+    },
+    {
+      "id": "J088",
+      "pair": "B08 <-> R05",
+      "intent": "cross-wire spot weld representation",
+      "status": "PASS",
+      "note": "(16.65, -0.00) mm。Z=50.650～50.900、離隔-0.250 mm。中間断面1.472×1.588 mm、重なり0.5826 mm³。"
+    },
+    {
+      "id": "J089",
+      "pair": "B08 <-> R06",
+      "intent": "cross-wire spot weld representation",
+      "status": "PASS",
+      "note": "(16.65, 11.90) mm。Z=50.650～50.900、離隔-0.250 mm。中間断面1.472×1.588 mm、重なり0.5826 mm³。"
+    },
+    {
+      "id": "J090",
+      "pair": "B08 <-> R07",
+      "intent": "cross-wire spot weld representation",
+      "status": "PASS",
+      "note": "(16.65, 23.80) mm。Z=50.650～50.900、離隔-0.250 mm。中間断面1.472×1.588 mm、重なり0.5826 mm³。"
+    },
+    {
+      "id": "J091",
+      "pair": "B08 <-> R08",
+      "intent": "cross-wire spot weld representation",
+      "status": "PASS",
+      "note": "(16.65, 35.70) mm。Z=50.650～50.900、離隔-0.250 mm。中間断面1.472×1.588 mm、重なり0.5826 mm³。"
+    },
+    {
+      "id": "J092",
+      "pair": "B08 <-> R09",
+      "intent": "cross-wire spot weld representation",
+      "status": "PASS",
+      "note": "(16.65, 47.60) mm。Z=50.650～50.900、離隔-0.250 mm。中間断面1.472×1.588 mm、重なり0.5826 mm³。"
+    },
+    {
+      "id": "J093",
+      "pair": "B09 <-> R01",
+      "intent": "cross-wire spot weld representation",
+      "status": "PASS",
+      "note": "(27.75, -47.60) mm。Z=50.650～50.900、離隔-0.250 mm。中間断面1.472×1.588 mm、重なり0.5826 mm³。"
+    },
+    {
+      "id": "J094",
+      "pair": "B09 <-> R02",
+      "intent": "cross-wire spot weld representation",
+      "status": "PASS",
+      "note": "(27.75, -35.70) mm。Z=50.650～50.900、離隔-0.250 mm。中間断面1.472×1.588 mm、重なり0.5826 mm³。"
+    },
+    {
+      "id": "J095",
+      "pair": "B09 <-> R03",
+      "intent": "cross-wire spot weld representation",
+      "status": "PASS",
+      "note": "(27.75, -23.80) mm。Z=50.650～50.900、離隔-0.250 mm。中間断面1.472×1.588 mm、重なり0.5826 mm³。"
+    },
+    {
+      "id": "J096",
+      "pair": "B09 <-> R04",
+      "intent": "cross-wire spot weld representation",
+      "status": "PASS",
+      "note": "(27.75, -11.90) mm。Z=50.650～50.900、離隔-0.250 mm。中間断面1.472×1.588 mm、重なり0.5826 mm³。"
+    },
+    {
+      "id": "J097",
+      "pair": "B09 <-> R05",
+      "intent": "cross-wire spot weld representation",
+      "status": "PASS",
+      "note": "(27.75, -0.00) mm。Z=50.650～50.900、離隔-0.250 mm。中間断面1.472×1.588 mm、重なり0.5826 mm³。"
+    },
+    {
+      "id": "J098",
+      "pair": "B09 <-> R06",
+      "intent": "cross-wire spot weld representation",
+      "status": "PASS",
+      "note": "(27.75, 11.90) mm。Z=50.650～50.900、離隔-0.250 mm。中間断面1.472×1.588 mm、重なり0.5826 mm³。"
+    },
+    {
+      "id": "J099",
+      "pair": "B09 <-> R07",
+      "intent": "cross-wire spot weld representation",
+      "status": "PASS",
+      "note": "(27.75, 23.80) mm。Z=50.650～50.900、離隔-0.250 mm。中間断面1.472×1.588 mm、重なり0.5826 mm³。"
+    },
+    {
+      "id": "J100",
+      "pair": "B09 <-> R08",
+      "intent": "cross-wire spot weld representation",
+      "status": "PASS",
+      "note": "(27.75, 35.70) mm。Z=50.650～50.900、離隔-0.250 mm。中間断面1.472×1.588 mm、重なり0.5826 mm³。"
+    },
+    {
+      "id": "J101",
+      "pair": "B09 <-> R09",
+      "intent": "cross-wire spot weld representation",
+      "status": "PASS",
+      "note": "(27.75, 47.60) mm。Z=50.650～50.900、離隔-0.250 mm。中間断面1.472×1.588 mm、重なり0.5826 mm³。"
+    },
+    {
+      "id": "J102",
+      "pair": "B10 <-> R01",
+      "intent": "cross-wire spot weld representation",
+      "status": "PASS",
+      "note": "(38.85, -47.60) mm。Z=50.650～50.900、離隔-0.250 mm。中間断面1.472×1.588 mm、重なり0.5826 mm³。"
+    },
+    {
+      "id": "J103",
+      "pair": "B10 <-> R02",
+      "intent": "cross-wire spot weld representation",
+      "status": "PASS",
+      "note": "(38.85, -35.70) mm。Z=50.650～50.900、離隔-0.250 mm。中間断面1.472×1.588 mm、重なり0.5826 mm³。"
+    },
+    {
+      "id": "J104",
+      "pair": "B10 <-> R03",
+      "intent": "cross-wire spot weld representation",
+      "status": "PASS",
+      "note": "(38.85, -23.80) mm。Z=50.650～50.900、離隔-0.250 mm。中間断面1.472×1.588 mm、重なり0.5826 mm³。"
+    },
+    {
+      "id": "J105",
+      "pair": "B10 <-> R04",
+      "intent": "cross-wire spot weld representation",
+      "status": "PASS",
+      "note": "(38.85, -11.90) mm。Z=50.650～50.900、離隔-0.250 mm。中間断面1.472×1.588 mm、重なり0.5826 mm³。"
+    },
+    {
+      "id": "J106",
+      "pair": "B10 <-> R05",
+      "intent": "cross-wire spot weld representation",
+      "status": "PASS",
+      "note": "(38.85, -0.00) mm。Z=50.650～50.900、離隔-0.250 mm。中間断面1.472×1.588 mm、重なり0.5826 mm³。"
+    },
+    {
+      "id": "J107",
+      "pair": "B10 <-> R06",
+      "intent": "cross-wire spot weld representation",
+      "status": "PASS",
+      "note": "(38.85, 11.90) mm。Z=50.650～50.900、離隔-0.250 mm。中間断面1.472×1.588 mm、重なり0.5826 mm³。"
+    },
+    {
+      "id": "J108",
+      "pair": "B10 <-> R07",
+      "intent": "cross-wire spot weld representation",
+      "status": "PASS",
+      "note": "(38.85, 23.80) mm。Z=50.650～50.900、離隔-0.250 mm。中間断面1.472×1.588 mm、重なり0.5826 mm³。"
+    },
+    {
+      "id": "J109",
+      "pair": "B10 <-> R08",
+      "intent": "cross-wire spot weld representation",
+      "status": "PASS",
+      "note": "(38.85, 35.70) mm。Z=50.650～50.900、離隔-0.250 mm。中間断面1.472×1.588 mm、重なり0.5826 mm³。"
+    },
+    {
+      "id": "J110",
+      "pair": "B10 <-> R09",
+      "intent": "cross-wire spot weld representation",
+      "status": "PASS",
+      "note": "(38.85, 47.60) mm。Z=50.650～50.900、離隔-0.250 mm。中間断面1.472×1.588 mm、重なり0.5826 mm³。"
+    },
+    {
+      "id": "J111",
+      "pair": "B11 <-> R01",
+      "intent": "cross-wire spot weld representation",
+      "status": "PASS",
+      "note": "(49.95, -47.60) mm。Z=50.650～50.900、離隔-0.250 mm。中間断面1.472×1.588 mm、重なり0.5826 mm³。"
+    },
+    {
+      "id": "J112",
+      "pair": "B11 <-> R02",
+      "intent": "cross-wire spot weld representation",
+      "status": "PASS",
+      "note": "(49.95, -35.70) mm。Z=50.650～50.900、離隔-0.250 mm。中間断面1.472×1.588 mm、重なり0.5826 mm³。"
+    },
+    {
+      "id": "J113",
+      "pair": "B11 <-> R03",
+      "intent": "cross-wire spot weld representation",
+      "status": "PASS",
+      "note": "(49.95, -23.80) mm。Z=50.650～50.900、離隔-0.250 mm。中間断面1.472×1.588 mm、重なり0.5826 mm³。"
+    },
+    {
+      "id": "J114",
+      "pair": "B11 <-> R04",
+      "intent": "cross-wire spot weld representation",
+      "status": "PASS",
+      "note": "(49.95, -11.90) mm。Z=50.650～50.900、離隔-0.250 mm。中間断面1.472×1.588 mm、重なり0.5826 mm³。"
+    },
+    {
+      "id": "J115",
+      "pair": "B11 <-> R05",
+      "intent": "cross-wire spot weld representation",
+      "status": "PASS",
+      "note": "(49.95, -0.00) mm。Z=50.650～50.900、離隔-0.250 mm。中間断面1.472×1.588 mm、重なり0.5826 mm³。"
+    },
+    {
+      "id": "J116",
+      "pair": "B11 <-> R06",
+      "intent": "cross-wire spot weld representation",
+      "status": "PASS",
+      "note": "(49.95, 11.90) mm。Z=50.650～50.900、離隔-0.250 mm。中間断面1.472×1.588 mm、重なり0.5826 mm³。"
+    },
+    {
+      "id": "J117",
+      "pair": "B11 <-> R07",
+      "intent": "cross-wire spot weld representation",
+      "status": "PASS",
+      "note": "(49.95, 23.80) mm。Z=50.650～50.900、離隔-0.250 mm。中間断面1.472×1.588 mm、重なり0.5826 mm³。"
+    },
+    {
+      "id": "J118",
+      "pair": "B11 <-> R08",
+      "intent": "cross-wire spot weld representation",
+      "status": "PASS",
+      "note": "(49.95, 35.70) mm。Z=50.650～50.900、離隔-0.250 mm。中間断面1.472×1.588 mm、重なり0.5826 mm³。"
+    },
+    {
+      "id": "J119",
+      "pair": "B11 <-> R09",
+      "intent": "cross-wire spot weld representation",
+      "status": "PASS",
+      "note": "(49.95, 47.60) mm。Z=50.650～50.900、離隔-0.250 mm。中間断面1.472×1.588 mm、重なり0.5826 mm³。"
+    },
+    {
+      "id": "J120",
+      "pair": "B12 <-> R01",
+      "intent": "cross-wire spot weld representation",
+      "status": "PASS",
+      "note": "(61.05, -47.60) mm。Z=50.650～50.900、離隔-0.250 mm。中間断面1.472×1.588 mm、重なり0.5826 mm³。"
+    },
+    {
+      "id": "J121",
+      "pair": "B12 <-> R02",
+      "intent": "cross-wire spot weld representation",
+      "status": "PASS",
+      "note": "(61.05, -35.70) mm。Z=50.650～50.900、離隔-0.250 mm。中間断面1.472×1.588 mm、重なり0.5826 mm³。"
+    },
+    {
+      "id": "J122",
+      "pair": "B12 <-> R03",
+      "intent": "cross-wire spot weld representation",
+      "status": "PASS",
+      "note": "(61.05, -23.80) mm。Z=50.650～50.900、離隔-0.250 mm。中間断面1.472×1.588 mm、重なり0.5826 mm³。"
+    },
+    {
+      "id": "J123",
+      "pair": "B12 <-> R04",
+      "intent": "cross-wire spot weld representation",
+      "status": "PASS",
+      "note": "(61.05, -11.90) mm。Z=50.650～50.900、離隔-0.250 mm。中間断面1.472×1.588 mm、重なり0.5826 mm³。"
+    },
+    {
+      "id": "J124",
+      "pair": "B12 <-> R05",
+      "intent": "cross-wire spot weld representation",
+      "status": "PASS",
+      "note": "(61.05, -0.00) mm。Z=50.650～50.900、離隔-0.250 mm。中間断面1.472×1.588 mm、重なり0.5826 mm³。"
+    },
+    {
+      "id": "J125",
+      "pair": "B12 <-> R06",
+      "intent": "cross-wire spot weld representation",
+      "status": "PASS",
+      "note": "(61.05, 11.90) mm。Z=50.650～50.900、離隔-0.250 mm。中間断面1.472×1.588 mm、重なり0.5826 mm³。"
+    },
+    {
+      "id": "J126",
+      "pair": "B12 <-> R07",
+      "intent": "cross-wire spot weld representation",
+      "status": "PASS",
+      "note": "(61.05, 23.80) mm。Z=50.650～50.900、離隔-0.250 mm。中間断面1.472×1.588 mm、重なり0.5826 mm³。"
+    },
+    {
+      "id": "J127",
+      "pair": "B12 <-> R08",
+      "intent": "cross-wire spot weld representation",
+      "status": "PASS",
+      "note": "(61.05, 35.70) mm。Z=50.650～50.900、離隔-0.250 mm。中間断面1.472×1.588 mm、重なり0.5826 mm³。"
+    },
+    {
+      "id": "J128",
+      "pair": "B12 <-> R09",
+      "intent": "cross-wire spot weld representation",
+      "status": "PASS",
+      "note": "(61.05, 47.60) mm。Z=50.650～50.900、離隔-0.250 mm。中間断面1.472×1.588 mm、重なり0.5826 mm³。"
+    },
+    {
+      "id": "J129",
+      "pair": "ML <-> B02",
+      "intent": "gravity",
+      "status": "PASS",
+      "note": "Z=52.950 mmで接触。接触域の外接範囲X=-50.614～-49.286、Y=-25.570～15.570 mm、実面積47.908 mm²。曲面を含む投影共通域の離隔0～10.747 mm。"
+    },
+    {
+      "id": "J130",
+      "pair": "ML <-> B03",
+      "intent": "gravity",
+      "status": "PASS",
+      "note": "Z=52.950 mmで接触。接触域の外接範囲X=-39.514～-38.186、Y=-29.387～19.387 mm、実面積64.725 mm²。曲面を含む投影共通域の離隔0～10.641 mm。"
+    },
+    {
+      "id": "J131",
+      "pair": "ML <-> B04",
+      "intent": "gravity",
+      "status": "PASS",
+      "note": "Z=52.950 mmで接触。接触域の外接範囲X=-28.414～-27.086、Y=-29.354～19.354 mm、実面積64.637 mm²。曲面を含む投影共通域の離隔0～9.812 mm。"
+    },
+    {
+      "id": "J132",
+      "pair": "ML <-> B05",
+      "intent": "gravity",
+      "status": "PASS",
+      "note": "Z=52.950 mmで接触。接触域の外接範囲X=-17.314～-15.986、Y=-20.233～10.233 mm、実面積33.734 mm²。曲面を含む投影共通域の離隔0～10.293 mm。"
+    },
+    {
+      "id": "J133",
+      "pair": "MR <-> B08",
+      "intent": "gravity",
+      "status": "PASS",
+      "note": "Z=52.950 mmで接触。接触域の外接範囲X=15.986～17.314、Y=-10.233～20.233 mm、実面積33.734 mm²。曲面を含む投影共通域の離隔0～8.932 mm。"
+    },
+    {
+      "id": "J134",
+      "pair": "MR <-> B09",
+      "intent": "gravity",
+      "status": "PASS",
+      "note": "Z=52.950 mmで接触。接触域の外接範囲X=27.086～28.414、Y=-19.354～29.354 mm、実面積64.637 mm²。曲面を含む投影共通域の離隔0～8.462 mm。"
+    },
+    {
+      "id": "J135",
+      "pair": "MR <-> B10",
+      "intent": "gravity",
+      "status": "PASS",
+      "note": "Z=52.950 mmで接触。接触域の外接範囲X=38.186～39.514、Y=-19.387～29.387 mm、実面積64.725 mm²。曲面を含む投影共通域の離隔0～9.297 mm。"
+    },
+    {
+      "id": "J136",
+      "pair": "MR <-> B11",
+      "intent": "gravity",
+      "status": "PASS",
+      "note": "Z=52.950 mmで接触。接触域の外接範囲X=49.286～50.614、Y=-15.570～25.570 mm、実面積47.908 mm²。曲面を含む投影共通域の離隔0～9.394 mm。"
+    },
+    {
+      "id": "J137",
+      "pair": "C00 <-> C01",
+      "intent": "collider boundary",
+      "status": "PASS",
+      "note": "左枠 Y=52 mmで隣接する凸体の境界。共有面は非描画。"
+    },
+    {
+      "id": "J138",
+      "pair": "C01 <-> C02",
+      "intent": "collider boundary",
+      "status": "PASS",
+      "note": "左枠 Y=−52 mmで隣接する凸体の境界。共有面は非描画。"
+    },
+    {
+      "id": "J139",
+      "pair": "C02 <-> C03",
+      "intent": "collider boundary",
+      "status": "PASS",
+      "note": "左枠 Z=39 mmで隣接する凸体の境界。共有面は非描画。"
+    },
+    {
+      "id": "J140",
+      "pair": "C03 <-> C04",
+      "intent": "collider boundary",
+      "status": "PASS",
+      "note": "左枠 Z=13 mmで隣接する凸体の境界。共有面は非描画。"
+    },
+    {
+      "id": "J141",
+      "pair": "C04 <-> C05",
+      "intent": "collider boundary",
+      "status": "PASS",
+      "note": "左枠 Y=−52 mmで隣接する凸体の境界。共有面は非描画。"
+    },
+    {
+      "id": "J142",
+      "pair": "C05 <-> C06",
+      "intent": "collider boundary",
+      "status": "PASS",
+      "note": "左枠 Y=52 mmで隣接する凸体の境界。共有面は非描画。"
+    },
+    {
+      "id": "J143",
+      "pair": "C06 <-> C07",
+      "intent": "collider boundary",
+      "status": "PASS",
+      "note": "左枠 Z=13 mmで隣接する凸体の境界。共有面は非描画。"
+    },
+    {
+      "id": "J144",
+      "pair": "C07 <-> C00",
+      "intent": "collider boundary",
+      "status": "PASS",
+      "note": "左枠 Z=39 mmで隣接する凸体の境界。共有面は非描画。"
+    },
+    {
+      "id": "J145",
+      "pair": "C05 <-> Z=0",
+      "intent": "collider grounding",
+      "status": "PASS",
+      "note": "Y=±52 mm、759.200 mm²。左脚の描画面と一致、隣の曲部は端線のみ。"
+    },
+    {
+      "id": "J146",
+      "pair": "C01 <-> C18",
+      "intent": "collider boundary",
+      "status": "PASS",
+      "note": "X=-82 mmで上桟と網の包絡体が接する。"
+    },
+    {
+      "id": "J147",
+      "pair": "C08 <-> C18",
+      "intent": "collider support",
+      "status": "PASS",
+      "note": "餅の底と網の包絡体上端の離隔0 mm、底面2316.007 mm²。"
+    },
+    {
+      "id": "J148",
+      "pair": "C09 <-> C10",
+      "intent": "collider boundary",
+      "status": "PASS",
+      "note": "右枠 Y=52 mmで隣接する凸体の境界。共有面は非描画。"
+    },
+    {
+      "id": "J149",
+      "pair": "C10 <-> C11",
+      "intent": "collider boundary",
+      "status": "PASS",
+      "note": "右枠 Y=−52 mmで隣接する凸体の境界。共有面は非描画。"
+    },
+    {
+      "id": "J150",
+      "pair": "C11 <-> C12",
+      "intent": "collider boundary",
+      "status": "PASS",
+      "note": "右枠 Z=39 mmで隣接する凸体の境界。共有面は非描画。"
+    },
+    {
+      "id": "J151",
+      "pair": "C12 <-> C13",
+      "intent": "collider boundary",
+      "status": "PASS",
+      "note": "右枠 Z=13 mmで隣接する凸体の境界。共有面は非描画。"
+    },
+    {
+      "id": "J152",
+      "pair": "C13 <-> C14",
+      "intent": "collider boundary",
+      "status": "PASS",
+      "note": "右枠 Y=−52 mmで隣接する凸体の境界。共有面は非描画。"
+    },
+    {
+      "id": "J153",
+      "pair": "C14 <-> C15",
+      "intent": "collider boundary",
+      "status": "PASS",
+      "note": "右枠 Y=52 mmで隣接する凸体の境界。共有面は非描画。"
+    },
+    {
+      "id": "J154",
+      "pair": "C15 <-> C16",
+      "intent": "collider boundary",
+      "status": "PASS",
+      "note": "右枠 Z=13 mmで隣接する凸体の境界。共有面は非描画。"
+    },
+    {
+      "id": "J155",
+      "pair": "C16 <-> C09",
+      "intent": "collider boundary",
+      "status": "PASS",
+      "note": "右枠 Z=39 mmで隣接する凸体の境界。共有面は非描画。"
+    },
+    {
+      "id": "J156",
+      "pair": "C14 <-> Z=0",
+      "intent": "collider grounding",
+      "status": "PASS",
+      "note": "Y=±52 mm、759.200 mm²。右脚の描画面と一致、隣の曲部は端線のみ。"
+    },
+    {
+      "id": "J157",
+      "pair": "C10 <-> C18",
+      "intent": "collider boundary",
+      "status": "PASS",
+      "note": "X=82 mmで上桟と網の包絡体が接する。"
+    },
+    {
+      "id": "J158",
+      "pair": "C17 <-> C18",
+      "intent": "collider support",
+      "status": "PASS",
+      "note": "餅の底と網の包絡体上端の離隔0 mm、底面2316.007 mm²。"
+    }
+  ],
+  "structural_review": {
+    "fastening": "PASS - 横線の両端18か所は枠と各6辺を共有。縦線は別の閉殻で、全108交点に深さ0.250 mm、体積約0.5826 mm³ずつの局所的な重なりがある。金網の点溶接を表す構造と判断した。餅は自重で載る。",
+    "load_path": "PASS - 左の餅はB02～05、右はB08～11に各約211.005 mm²で載る。縦線から横線9本、左右の脚枠と底桟へ荷重を伝える。餅の重心投影から接触域の凸包の縁まで左右とも16.2 mm以上ある。",
+    "stability": "PASS - 底桟は左右ともZ=0、合計1518.4 mm²で接地。等密度での支持余裕はFBX・GLB 51.389 mm、LOD1 51.375 mm。金属と餅の密度比を7.8対1とした両載せ・左右片載せ・空の4条件でも最小51.28 mm。",
+    "material_grain_direction": "N/A - 金属線材と餅に荷重方向を制約する木目はない。"
+  },
+  "severity_counts": {
+    "S0": 0,
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+  },
+  "findings": [],
+  "summary": "PASS。脚付き焼き網と焼き餅2個を初見で判別できた。横線の両端と縦横の全交点に接合があり、餅の支持と左右の脚の接地を各表示形式で確認した。"
+}

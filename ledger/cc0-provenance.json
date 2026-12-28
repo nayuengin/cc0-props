@@ -1,8 +1,8 @@
 {
   "license": "CC0-1.0",
   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
-  "updated_at_utc": "2026-12-28T05:03:50.861849+00:00",
-  "total_verified_assets": 204,
+  "updated_at_utc": "2026-12-28T12:30:58.961144+00:00",
+  "total_verified_assets": 209,
   "policy": "All assets are 100% original procedural 3D geometry and procedural Cycles-baked PBR textures dedicated to CC0 1.0 Public Domain. No non-CC0 material, copyrighted designs, or trademarks are included.",
   "entries": [
     {
@@ -567,6 +567,23 @@
       "adversarial_review_rounds": 3
     },
     {
+      "id": "citrus-reamer",
+      "name_en": "Beech Citrus Reamer",
+      "category": "kitchen",
+      "license": "CC0-1.0",
+      "geometry_source": "Original procedural Blender Python script (zero third-party meshes)",
+      "texture_source": "Original procedural Blender shader nodes baked in Cycles (zero external images)",
+      "source_url": "https://github.com/nayuengin/cc0-props/blob/main/scripts/props/kitchen/citrus-reamer.py",
+      "license_verified_date": "2026-12-28",
+      "modifications": "Modeled from primitives, UV unwrapped, procedural shaders baked to PBR maps, exported as FBX and GLB. No third-party inputs.",
+      "trademark_ip_check": "PASS (generic real-world / original design, no third-party trademarks or IP)",
+      "script_path": "scripts/props/kitchen/citrus-reamer.py",
+      "fbx_sha256": "85d1c4a9e2737043afffe74a2e81573c76f8c6c2436b6d426073f326ff0f2b12",
+      "glb_sha256": "1bf2ce3209017259dfd11d247153ab61afd128caa7dcb0b87031841c7b5b3917",
+      "adversarial_review_verdict": "PASS",
+      "adversarial_review_rounds": 3
+    },
+    {
       "id": "clam-shell-game",
       "name_en": "Painted Shell Pair with Pine and Cherry",
       "category": "hinamatsuri",
@@ -958,6 +975,23 @@
       "adversarial_review_rounds": 2
     },
     {
+      "id": "folding-stove-windscreen",
+      "name_en": "Folding Camp Stove Windscreen",
+      "category": "outdoors",
+      "license": "CC0-1.0",
+      "geometry_source": "Original procedural Blender Python script (zero third-party meshes)",
+      "texture_source": "Original procedural Blender shader nodes baked in Cycles (zero external images)",
+      "source_url": "https://github.com/nayuengin/cc0-props/blob/main/scripts/props/outdoors/folding-stove-windscreen.py",
+      "license_verified_date": "2026-12-28",
+      "modifications": "Modeled from primitives, UV unwrapped, procedural shaders baked to PBR maps, exported as FBX and GLB. No third-party inputs.",
+      "trademark_ip_check": "PASS (generic real-world / original design, no third-party trademarks or IP)",
+      "script_path": "scripts/props/outdoors/folding-stove-windscreen.py",
+      "fbx_sha256": "8628144192d2d396d7003d571c1b949ea05752497934bb44e82d7fe5afd80d03",
+      "glb_sha256": "6fe83770018bd29f9f2498dbb9bbfd4fbd9b7f754c4f90012c028036fc40bdeb",
+      "adversarial_review_verdict": "PASS",
+      "adversarial_review_rounds": 5
+    },
+    {
       "id": "fortune-bean-packets",
       "name_en": "Plum Blossom Setsubun Bean Packets",
       "category": "setsubun",
@@ -1007,6 +1041,23 @@
       "glb_sha256": "1487cda99ee75b8f6e3e80dc2f94d5dada39a26894c170e46d15fa6792a74370",
       "adversarial_review_verdict": "PASS",
       "adversarial_review_rounds": 1
+    },
+    {
+      "id": "fried-egg-toast",
+      "name_en": "Fried Egg Toast",
+      "category": "food",
+      "license": "CC0-1.0",
+      "geometry_source": "Original procedural Blender Python script (zero third-party meshes)",
+      "texture_source": "Original procedural Blender shader nodes baked in Cycles (zero external images)",
+      "source_url": "https://github.com/nayuengin/cc0-props/blob/main/scripts/props/food/fried-egg-toast.py",
+      "license_verified_date": "2026-12-28",
+      "modifications": "Modeled from primitives, UV unwrapped, procedural shaders baked to PBR maps, exported as FBX and GLB. No third-party inputs.",
+      "trademark_ip_check": "PASS (generic real-world / original design, no third-party trademarks or IP)",
+      "script_path": "scripts/props/food/fried-egg-toast.py",
+      "fbx_sha256": "355fbc93591ef32b0599fcb4f6439aa55d008cf03768d7987894677bd25ed4a3",
+      "glb_sha256": "a9f16cd424e2103a2449c944578062b8974822b3e083cd64f0eb7f47ac20e757",
+      "adversarial_review_verdict": "PASS",
+      "adversarial_review_rounds": 2
     },
     {
       "id": "fukubukuro-lucky-bag",
@@ -1551,6 +1602,23 @@
       "glb_sha256": "162094ec10bce44ac183fbb0a3589bb874232803ce4f97684653c6208328e136",
       "adversarial_review_verdict": "PASS",
       "adversarial_review_rounds": 1
+    },
+    {
+      "id": "kirimochi-grill",
+      "name_en": "Kirimochi Grill",
+      "category": "new-year",
+      "license": "CC0-1.0",
+      "geometry_source": "Original procedural Blender Python script (zero third-party meshes)",
+      "texture_source": "Original procedural Blender shader nodes baked in Cycles (zero external images)",
+      "source_url": "https://github.com/nayuengin/cc0-props/blob/main/scripts/props/new-year/kirimochi-grill.py",
+      "license_verified_date": "2026-12-28",
+      "modifications": "Modeled from primitives, UV unwrapped, procedural shaders baked to PBR maps, exported as FBX and GLB. No third-party inputs.",
+      "trademark_ip_check": "PASS (generic real-world / original design, no third-party trademarks or IP)",
+      "script_path": "scripts/props/new-year/kirimochi-grill.py",
+      "fbx_sha256": "1544a624d074db1a89f1269b630a52b071b762b60a9dc155cf5c28e896dae2e1",
+      "glb_sha256": "fb68fbc47602afee2602c093617b48f73fa2ea8183bef1d351fbbda2709adab8",
+      "adversarial_review_verdict": "PASS",
+      "adversarial_review_rounds": 4
     },
     {
       "id": "laboratory-mortar",
@@ -2248,6 +2316,23 @@
       "glb_sha256": "b26d51c5f05d7d154b0d09b8fd0814a4c354df44e4aa7e226e7d4324cde8a561",
       "adversarial_review_verdict": "PASS",
       "adversarial_review_rounds": 3
+    },
+    {
+      "id": "parking-wheel-stop",
+      "name_en": "Concrete Parking Stop",
+      "category": "vehicle-props",
+      "license": "CC0-1.0",
+      "geometry_source": "Original procedural Blender Python script (zero third-party meshes)",
+      "texture_source": "Original procedural Blender shader nodes baked in Cycles (zero external images)",
+      "source_url": "https://github.com/nayuengin/cc0-props/blob/main/scripts/props/vehicle-props/parking-wheel-stop.py",
+      "license_verified_date": "2026-12-28",
+      "modifications": "Modeled from primitives, UV unwrapped, procedural shaders baked to PBR maps, exported as FBX and GLB. No third-party inputs.",
+      "trademark_ip_check": "PASS (generic real-world / original design, no third-party trademarks or IP)",
+      "script_path": "scripts/props/vehicle-props/parking-wheel-stop.py",
+      "fbx_sha256": "00a8df499c0d872de37cdbf38f7d0c798472c4ed1096b2fea7a543c204bdc081",
+      "glb_sha256": "403f0f18a794a4eb3bce07398a1227a2bea9e163c8ef90610785a6022844fa71",
+      "adversarial_review_verdict": "PASS",
+      "adversarial_review_rounds": 2
     },
     {
       "id": "peach-blossom-sprig",

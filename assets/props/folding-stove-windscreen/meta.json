@@ -1,0 +1,58 @@
+{
+  "id": "folding-stove-windscreen",
+  "name_ja": "折り畳み式の風防",
+  "name_en": "Folding Camp Stove Windscreen",
+  "category": "outdoors",
+  "budget_tier": "small",
+  "tags": [
+    "風防",
+    "ウインドスクリーン",
+    "風よけ",
+    "コンロ",
+    "焚き火",
+    "キャンプ",
+    "野外",
+    "アウトドア",
+    "camping",
+    "windshield",
+    "windscreen",
+    "stove",
+    "folding",
+    "outdoors",
+    "cooking"
+  ],
+  "description_ja": "キャンプ用のコンロを三方から囲む風防。下端に半円形の通気口が並ぶ。",
+  "description_en": "A three-panel camp stove windscreen with a row of arched vents. Static model in the open position.",
+  "license": "CC0-1.0",
+  "triangles": 1984,
+  "lod1_triangles": 1456,
+  "collider_triangles": 584,
+  "dimensions_m": [
+    0.31926,
+    0.11938,
+    0.185
+  ],
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "has_glass": false,
+  "has_emission": false,
+  "formats": [
+    "fbx",
+    "glb",
+    "collider",
+    "lod1",
+    "unitypackage"
+  ],
+  "pbr_maps": [
+    "albedo",
+    "ao",
+    "metallic",
+    "metallic_smoothness",
+    "normal",
+    "roughness"
+  ],
+  "script_path": "scripts/props/outdoors/folding-stove-windscreen.py",
+  "hard_gate_pass": true,
+  "unity_verified": true,
+  "unity_version": "2022.3.22f1"
+}

@@ -1,0 +1,215 @@
+{
+  "prop_id": "citrus-reamer",
+  "budget_tier": "small",
+  "budget_range_tris": [
+    150,
+    2000
+  ],
+  "triangles": 1968,
+  "polygons": 1080,
+  "vertices": 986,
+  "invalid_vertices": 0,
+  "degenerate_faces": 0,
+  "zero_length_edges": 0,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "loose_vertices": 0,
+  "missing_material_faces": 0,
+  "uv_layers_min": 2,
+  "bbox_min_m": [
+    -0.026,
+    -0.026,
+    0.0
+  ],
+  "bbox_max_m": [
+    0.026,
+    0.026,
+    0.151
+  ],
+  "dimensions_m": [
+    0.052,
+    0.052,
+    0.151
+  ],
+  "center_of_mass_m": [
+    0.0,
+    -0.0,
+    0.07496
+  ],
+  "stability_margin_m": 0.02031,
+  "wall_mounted": false,
+  "grounded_ok": true,
+  "centered_ok": true,
+  "stable_ok": true,
+  "within_budget": true,
+  "hard_gate_pass": true,
+  "hard_gate_errors": [],
+  "parts": [
+    {
+      "name": "Reamer",
+      "triangles": 1968,
+      "vertices": 986,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_citrus-reamer"
+      ],
+      "bbox_min_m": [
+        -0.026,
+        -0.026,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.026,
+        0.026,
+        0.151
+      ]
+    }
+  ],
+  "built_at_utc": "2026-12-28T10:12:06.646999+00:00",
+  "blender_version": "4.5.13 LTS",
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "lod1_triangles": 1392,
+  "collider_triangles": 656,
+  "collider_mode": "compound",
+  "has_glass": false,
+  "has_emission": false,
+  "files": {
+    "fbx": {
+      "name": "citrus-reamer.fbx",
+      "bytes": 153596,
+      "sha256": "85d1c4a9e2737043afffe74a2e81573c76f8c6c2436b6d426073f326ff0f2b12"
+    },
+    "glb": {
+      "name": "citrus-reamer.glb",
+      "bytes": 3278948,
+      "sha256": "1bf2ce3209017259dfd11d247153ab61afd128caa7dcb0b87031841c7b5b3917"
+    },
+    "collider": {
+      "name": "citrus-reamer_collider.fbx",
+      "bytes": 25948,
+      "sha256": "19c4e10a82fa7ca03349ecf15a16e46205c2a6d12227983672887f4c471727a0"
+    },
+    "lod1": {
+      "name": "citrus-reamer_lod1.fbx",
+      "bytes": 117548,
+      "sha256": "14d4253e186b3a9075f1aca80bc8e25845abc4c1027d677a4412b515abc47296"
+    }
+  },
+  "textures": {
+    "albedo": {
+      "name": "albedo.png",
+      "bytes": 908313
+    },
+    "roughness": {
+      "name": "roughness.png",
+      "bytes": 474424
+    },
+    "metallic": {
+      "name": "metallic.png",
+      "bytes": 1097
+    },
+    "normal": {
+      "name": "normal.png",
+      "bytes": 1115468
+    },
+    "ao": {
+      "name": "ao.png",
+      "bytes": 294989
+    },
+    "metallic_smoothness": {
+      "name": "metallic_smoothness.png",
+      "bytes": 669187
+    }
+  },
+  "reimport": {
+    "fbx": {
+      "ok": true,
+      "file": "citrus-reamer.fbx",
+      "file_bytes": 153596,
+      "mesh_objects": 1,
+      "vertices": 986,
+      "triangles": 1968,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_citrus-reamer"
+      ],
+      "bbox_min_m": [
+        -0.026,
+        -0.026,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.026,
+        0.026,
+        0.151
+      ],
+      "dimensions_m": [
+        0.052,
+        0.052,
+        0.151
+      ]
+    },
+    "lod1": {
+      "ok": true,
+      "file": "citrus-reamer_lod1.fbx",
+      "file_bytes": 117548,
+      "mesh_objects": 1,
+      "vertices": 698,
+      "triangles": 1392,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_citrus-reamer"
+      ],
+      "bbox_min_m": [
+        -0.026,
+        -0.026,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.026,
+        0.026,
+        0.151
+      ],
+      "dimensions_m": [
+        0.052,
+        0.052,
+        0.151
+      ]
+    },
+    "glb": {
+      "ok": true,
+      "file": "citrus-reamer.glb",
+      "file_bytes": 3278948,
+      "mesh_objects": 1,
+      "vertices": 1246,
+      "triangles": 1968,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_citrus-reamer"
+      ],
+      "bbox_min_m": [
+        -0.026,
+        -0.026,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.026,
+        0.026,
+        0.151
+      ],
+      "dimensions_m": [
+        0.052,
+        0.052,
+        0.151
+      ]
+    }
+  }
+}
