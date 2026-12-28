@@ -1,0 +1,60 @@
+{
+  "id": "hina-mirror-stand",
+  "name_ja": "雛飾りの鏡台",
+  "name_en": "Hina Doll Dressing Mirror",
+  "category": "hinamatsuri",
+  "budget_tier": "small",
+  "tags": [
+    "雛祭り",
+    "雛道具",
+    "鏡台",
+    "鏡",
+    "梅",
+    "漆",
+    "蒔絵",
+    "ひな祭り",
+    "和風",
+    "ミニチュア",
+    "mirror",
+    "vanity",
+    "japan",
+    "hinamatsuri",
+    "plum",
+    "lacquer",
+    "miniature"
+  ],
+  "description_ja": "黒漆の台に金縁の丸い鏡を据えた雛道具。鏡の裏には金色の梅の枝をあしらった。",
+  "description_en": "A palm-sized mirror on a lacquered pedestal. A branch of plum blossoms in gold decorates the back of the tilted frame. The silver face uses a metallic surface.",
+  "license": "CC0-1.0",
+  "triangles": 1982,
+  "lod1_triangles": 1510,
+  "collider_triangles": 248,
+  "dimensions_m": [
+    0.083,
+    0.054,
+    0.13176
+  ],
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "has_glass": false,
+  "has_emission": false,
+  "formats": [
+    "fbx",
+    "glb",
+    "collider",
+    "lod1",
+    "unitypackage"
+  ],
+  "pbr_maps": [
+    "albedo",
+    "ao",
+    "metallic",
+    "metallic_smoothness",
+    "normal",
+    "roughness"
+  ],
+  "script_path": "scripts/props/hinamatsuri/hina-mirror-stand.py",
+  "hard_gate_pass": true,
+  "unity_verified": true,
+  "unity_version": "2022.3.22f1"
+}

@@ -1,0 +1,215 @@
+{
+  "prop_id": "billiard-triangle",
+  "budget_tier": "small",
+  "budget_range_tris": [
+    150,
+    2000
+  ],
+  "triangles": 1952,
+  "polygons": 976,
+  "vertices": 976,
+  "invalid_vertices": 0,
+  "degenerate_faces": 0,
+  "zero_length_edges": 0,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "loose_vertices": 0,
+  "missing_material_faces": 0,
+  "uv_layers_min": 2,
+  "bbox_min_m": [
+    -0.15513,
+    -0.017,
+    0.0
+  ],
+  "bbox_max_m": [
+    0.15513,
+    0.017,
+    0.27962
+  ],
+  "dimensions_m": [
+    0.31025,
+    0.034,
+    0.27962
+  ],
+  "center_of_mass_m": [
+    -0.0,
+    0.0,
+    0.10681
+  ],
+  "stability_margin_m": 0.017,
+  "wall_mounted": false,
+  "grounded_ok": true,
+  "centered_ok": true,
+  "stable_ok": true,
+  "within_budget": true,
+  "hard_gate_pass": true,
+  "hard_gate_errors": [],
+  "parts": [
+    {
+      "name": "Bent ash",
+      "triangles": 1952,
+      "vertices": 976,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_billiard-triangle"
+      ],
+      "bbox_min_m": [
+        -0.1551,
+        -0.017,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.1551,
+        0.017,
+        0.2796
+      ]
+    }
+  ],
+  "built_at_utc": "2026-12-28T02:49:43.924568+00:00",
+  "blender_version": "4.5.13 LTS",
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "lod1_triangles": 936,
+  "collider_triangles": 612,
+  "collider_mode": "compound",
+  "has_glass": false,
+  "has_emission": false,
+  "files": {
+    "fbx": {
+      "name": "billiard-triangle.fbx",
+      "bytes": 140348,
+      "sha256": "897ff544c74bbc9e9e10c200fe20cc7d0bfe67e7ddc4c5a8570a2590da59196e"
+    },
+    "glb": {
+      "name": "billiard-triangle.glb",
+      "bytes": 2197576,
+      "sha256": "c99b9d9a848fa3fb69c09a3cf11d768cc44bdb8bbd15e4aa1a7246b586ccdff5"
+    },
+    "collider": {
+      "name": "billiard-triangle_collider.fbx",
+      "bytes": 91244,
+      "sha256": "beeca78aa41e938885b740337b8948c803120e15a2e772b0916c0fe768857dac"
+    },
+    "lod1": {
+      "name": "billiard-triangle_lod1.fbx",
+      "bytes": 79628,
+      "sha256": "075451b78a1cf460b13d3d706c0cb10ca716af0ae5bd400112314744eb27e6f8"
+    }
+  },
+  "textures": {
+    "albedo": {
+      "name": "albedo.png",
+      "bytes": 867617
+    },
+    "roughness": {
+      "name": "roughness.png",
+      "bytes": 457362
+    },
+    "metallic": {
+      "name": "metallic.png",
+      "bytes": 1097
+    },
+    "normal": {
+      "name": "normal.png",
+      "bytes": 266333
+    },
+    "ao": {
+      "name": "ao.png",
+      "bytes": 151745
+    },
+    "metallic_smoothness": {
+      "name": "metallic_smoothness.png",
+      "bytes": 637622
+    }
+  },
+  "reimport": {
+    "fbx": {
+      "ok": true,
+      "file": "billiard-triangle.fbx",
+      "file_bytes": 140348,
+      "mesh_objects": 1,
+      "vertices": 976,
+      "triangles": 1952,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_billiard-triangle"
+      ],
+      "bbox_min_m": [
+        -0.15513,
+        -0.017,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.15513,
+        0.017,
+        0.27962
+      ],
+      "dimensions_m": [
+        0.31025,
+        0.034,
+        0.27962
+      ]
+    },
+    "lod1": {
+      "ok": true,
+      "file": "billiard-triangle_lod1.fbx",
+      "file_bytes": 79628,
+      "mesh_objects": 1,
+      "vertices": 468,
+      "triangles": 936,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_billiard-triangle"
+      ],
+      "bbox_min_m": [
+        -0.15513,
+        -0.017,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.15513,
+        0.017,
+        0.27962
+      ],
+      "dimensions_m": [
+        0.31025,
+        0.034,
+        0.27962
+      ]
+    },
+    "glb": {
+      "ok": true,
+      "file": "billiard-triangle.glb",
+      "file_bytes": 2197576,
+      "mesh_objects": 1,
+      "vertices": 1088,
+      "triangles": 1952,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_billiard-triangle"
+      ],
+      "bbox_min_m": [
+        -0.15513,
+        -0.017,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.15513,
+        0.017,
+        0.27962
+      ],
+      "dimensions_m": [
+        0.31025,
+        0.034,
+        0.27962
+      ]
+    }
+  }
+}

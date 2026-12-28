@@ -1,0 +1,60 @@
+{
+  "id": "wooden-yoyo",
+  "name_ja": "木のヨーヨー",
+  "name_en": "Wooden Yo-Yo",
+  "category": "leisure",
+  "budget_tier": "small",
+  "tags": [
+    "ヨーヨー",
+    "玩具",
+    "おもちゃ",
+    "木製",
+    "木工",
+    "糸",
+    "遊び",
+    "昔遊び",
+    "レトロ",
+    "yo-yo",
+    "yoyo",
+    "wooden",
+    "maple",
+    "toy",
+    "spool",
+    "string",
+    "vintage"
+  ],
+  "description_ja": "ふっくらと丸みを帯びた木製のヨーヨー。赤い線を引いた二枚の円盤の間に生成りの糸を巻いた。",
+  "description_en": "A turned maple yo-yo with a scarlet stripe on each cheek and a cotton string wound snugly between the rims.",
+  "license": "CC0-1.0",
+  "triangles": 1996,
+  "lod1_triangles": 1732,
+  "collider_triangles": 556,
+  "dimensions_m": [
+    0.058,
+    0.058,
+    0.037
+  ],
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "has_glass": false,
+  "has_emission": false,
+  "formats": [
+    "fbx",
+    "glb",
+    "collider",
+    "lod1",
+    "unitypackage"
+  ],
+  "pbr_maps": [
+    "albedo",
+    "ao",
+    "metallic",
+    "metallic_smoothness",
+    "normal",
+    "roughness"
+  ],
+  "script_path": "scripts/props/leisure/wooden-yoyo.py",
+  "hard_gate_pass": true,
+  "unity_verified": true,
+  "unity_version": "2022.3.22f1"
+}

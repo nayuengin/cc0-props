@@ -1,0 +1,235 @@
+{
+  "prop_id": "alcohol-burner",
+  "budget_tier": "small",
+  "budget_range_tris": [
+    150,
+    2000
+  ],
+  "triangles": 1980,
+  "polygons": 1065,
+  "vertices": 994,
+  "invalid_vertices": 0,
+  "degenerate_faces": 0,
+  "zero_length_edges": 0,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "loose_vertices": 0,
+  "missing_material_faces": 0,
+  "uv_layers_min": 2,
+  "bbox_min_m": [
+    -0.04028,
+    -0.0405,
+    0.0
+  ],
+  "bbox_max_m": [
+    0.04028,
+    0.0405,
+    0.1132
+  ],
+  "dimensions_m": [
+    0.08056,
+    0.081,
+    0.1132
+  ],
+  "center_of_mass_m": [
+    3e-05,
+    -0.0,
+    0.0366
+  ],
+  "stability_margin_m": 0.0303,
+  "wall_mounted": false,
+  "grounded_ok": true,
+  "centered_ok": true,
+  "stable_ok": true,
+  "within_budget": true,
+  "hard_gate_pass": true,
+  "hard_gate_errors": [],
+  "parts": [
+    {
+      "name": "Reservoir",
+      "triangles": 1770,
+      "vertices": 887,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_alcohol-burner"
+      ],
+      "bbox_min_m": [
+        -0.0403,
+        -0.0405,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.0403,
+        0.0405,
+        0.094
+      ]
+    },
+    {
+      "name": "Cotton",
+      "triangles": 210,
+      "vertices": 107,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_alcohol-burner"
+      ],
+      "bbox_min_m": [
+        -0.0056,
+        -0.0057,
+        0.008
+      ],
+      "bbox_max_m": [
+        0.0086,
+        0.0056,
+        0.1132
+      ]
+    }
+  ],
+  "built_at_utc": "2026-12-28T04:46:22.243554+00:00",
+  "blender_version": "4.5.13 LTS",
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "lod1_triangles": 1584,
+  "collider_triangles": 440,
+  "collider_mode": "compound",
+  "has_glass": false,
+  "has_emission": false,
+  "files": {
+    "fbx": {
+      "name": "alcohol-burner.fbx",
+      "bytes": 154316,
+      "sha256": "9a349d4ac981f410e1a931e093e0938b887d04db21a3ebbc52c07d3d53d95c8d"
+    },
+    "glb": {
+      "name": "alcohol-burner.glb",
+      "bytes": 3744692,
+      "sha256": "6ae76042d2b932b209e3f879aa004f43130c02fb1d99bfec95e541839595db10"
+    },
+    "collider": {
+      "name": "alcohol-burner_collider.fbx",
+      "bytes": 20988,
+      "sha256": "ef241b2bbbeb1d05387ef0a57a4e1036c6d86cb5aff9795d652710a887928adc"
+    },
+    "lod1": {
+      "name": "alcohol-burner_lod1.fbx",
+      "bytes": 126556,
+      "sha256": "19355a827b2620703bc2a7556c669d0d78932350032dcffe35211645fc5370b2"
+    }
+  },
+  "textures": {
+    "albedo": {
+      "name": "albedo.png",
+      "bytes": 1109077
+    },
+    "roughness": {
+      "name": "roughness.png",
+      "bytes": 591827
+    },
+    "metallic": {
+      "name": "metallic.png",
+      "bytes": 70313
+    },
+    "normal": {
+      "name": "normal.png",
+      "bytes": 1115295
+    },
+    "ao": {
+      "name": "ao.png",
+      "bytes": 286990
+    },
+    "metallic_smoothness": {
+      "name": "metallic_smoothness.png",
+      "bytes": 978296
+    }
+  },
+  "reimport": {
+    "fbx": {
+      "ok": true,
+      "file": "alcohol-burner.fbx",
+      "file_bytes": 154316,
+      "mesh_objects": 1,
+      "vertices": 994,
+      "triangles": 1980,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_alcohol-burner"
+      ],
+      "bbox_min_m": [
+        -0.04028,
+        -0.0405,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.04028,
+        0.0405,
+        0.1132
+      ],
+      "dimensions_m": [
+        0.08056,
+        0.081,
+        0.1132
+      ]
+    },
+    "lod1": {
+      "ok": true,
+      "file": "alcohol-burner_lod1.fbx",
+      "file_bytes": 126556,
+      "mesh_objects": 1,
+      "vertices": 796,
+      "triangles": 1584,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_alcohol-burner"
+      ],
+      "bbox_min_m": [
+        -0.0405,
+        -0.0405,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.0405,
+        0.0405,
+        0.11289
+      ],
+      "dimensions_m": [
+        0.081,
+        0.081,
+        0.11289
+      ]
+    },
+    "glb": {
+      "ok": true,
+      "file": "alcohol-burner.glb",
+      "file_bytes": 3744692,
+      "mesh_objects": 1,
+      "vertices": 1453,
+      "triangles": 1980,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_alcohol-burner"
+      ],
+      "bbox_min_m": [
+        -0.04028,
+        -0.0405,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.04028,
+        0.0405,
+        0.1132
+      ],
+      "dimensions_m": [
+        0.08056,
+        0.081,
+        0.1132
+      ]
+    }
+  }
+}

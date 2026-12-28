@@ -1,0 +1,62 @@
+{
+  "id": "bamboo-water-ladle",
+  "name_ja": "竹のひしゃく",
+  "name_en": "Bamboo Water Ladle",
+  "category": "japanese",
+  "budget_tier": "small",
+  "tags": [
+    "ひしゃく",
+    "柄杓",
+    "竹",
+    "筒",
+    "竹細工",
+    "手水",
+    "和風",
+    "茶道",
+    "神社",
+    "水",
+    "庭",
+    "bamboo",
+    "ladle",
+    "dipper",
+    "water",
+    "japan",
+    "hishaku",
+    "tea",
+    "garden"
+  ],
+  "description_ja": "太い竹を筒状に切り出し、長い柄を差し込んだひしゃく。底には節が残る。",
+  "description_en": "A bamboo dipper with a hollow cup, a raised node at the base and a long tapered handle fitted into the side.",
+  "license": "CC0-1.0",
+  "triangles": 1978,
+  "lod1_triangles": 1498,
+  "collider_triangles": 504,
+  "dimensions_m": [
+    0.33467,
+    0.096,
+    0.092
+  ],
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "has_glass": false,
+  "has_emission": false,
+  "formats": [
+    "fbx",
+    "glb",
+    "collider",
+    "lod1",
+    "unitypackage"
+  ],
+  "pbr_maps": [
+    "albedo",
+    "ao",
+    "metallic",
+    "metallic_smoothness",
+    "normal",
+    "roughness"
+  ],
+  "script_path": "scripts/props/japanese/bamboo-water-ladle.py",
+  "hard_gate_pass": true,
+  "unity_verified": true,
+  "unity_version": "2022.3.22f1"
+}

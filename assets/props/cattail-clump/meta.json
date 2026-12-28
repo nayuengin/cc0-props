@@ -1,0 +1,59 @@
+{
+  "id": "cattail-clump",
+  "name_ja": "ガマの群生",
+  "name_en": "Cattail Clump",
+  "category": "plants",
+  "budget_tier": "small",
+  "tags": [
+    "ガマ",
+    "蒲",
+    "水草",
+    "水辺",
+    "湿地",
+    "沼",
+    "穂",
+    "湖",
+    "植物",
+    "cattail",
+    "bulrush",
+    "marsh",
+    "pond",
+    "wetland",
+    "plant",
+    "reeds"
+  ],
+  "description_ja": "水辺に生えるガマの株。細長い葉の間から、高さの違う茶色い穂が三本伸びる。",
+  "description_en": "Three brown seed heads rise through a fan of narrow green leaves. The root ball can be set into a pond bank.",
+  "license": "CC0-1.0",
+  "triangles": 1998,
+  "lod1_triangles": 1480,
+  "collider_triangles": 488,
+  "dimensions_m": [
+    1.0394,
+    0.68687,
+    1.11
+  ],
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "has_glass": false,
+  "has_emission": false,
+  "formats": [
+    "fbx",
+    "glb",
+    "collider",
+    "lod1",
+    "unitypackage"
+  ],
+  "pbr_maps": [
+    "albedo",
+    "ao",
+    "metallic",
+    "metallic_smoothness",
+    "normal",
+    "roughness"
+  ],
+  "script_path": "scripts/props/plants/cattail-clump.py",
+  "hard_gate_pass": true,
+  "unity_verified": true,
+  "unity_version": "2022.3.22f1"
+}

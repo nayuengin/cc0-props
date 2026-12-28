@@ -1,0 +1,58 @@
+{
+  "id": "shrine-offering-box",
+  "name_ja": "神社の賽銭箱",
+  "name_en": "Shrine Offering Box",
+  "category": "new-year",
+  "budget_tier": "furniture",
+  "tags": [
+    "神社",
+    "初詣",
+    "賽銭箱",
+    "お賽銭",
+    "正月",
+    "参拝",
+    "桧",
+    "和風",
+    "shrine",
+    "offering",
+    "chest",
+    "saisen",
+    "cypress",
+    "slats",
+    "iron"
+  ],
+  "description_ja": "重ねた台座に木目の美しい箱を載せ、四隅を黒い金具で留めた。上面には硬貨を落とす斜め格子が並ぶ。",
+  "description_en": "Thirteen pitched wooden slats span the opening of this shrine offering box. Iron fittings with brass studs wrap around the front corners.",
+  "license": "CC0-1.0",
+  "triangles": 7276,
+  "lod1_triangles": 5708,
+  "collider_triangles": 20,
+  "dimensions_m": [
+    0.68,
+    0.38,
+    0.42
+  ],
+  "texture_resolution": 2048,
+  "has_lod1": true,
+  "has_glass": false,
+  "has_emission": false,
+  "formats": [
+    "fbx",
+    "glb",
+    "collider",
+    "lod1",
+    "unitypackage"
+  ],
+  "pbr_maps": [
+    "albedo",
+    "ao",
+    "metallic",
+    "metallic_smoothness",
+    "normal",
+    "roughness"
+  ],
+  "script_path": "scripts/props/new-year/shrine-offering-box.py",
+  "hard_gate_pass": true,
+  "unity_verified": true,
+  "unity_version": "2022.3.22f1"
+}

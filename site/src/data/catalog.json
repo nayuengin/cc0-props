@@ -1,7 +1,7 @@
 {
-  "generated_at_utc": "2026-12-27T22:20:24.813062+00:00",
+  "generated_at_utc": "2026-12-28T05:03:50.866884+00:00",
   "license": "CC0-1.0",
-  "total_props": 195,
+  "total_props": 204,
   "categories": [
     {
       "id": "furniture",
@@ -28,10 +28,10 @@
       "name_ja": "キッチン・食器",
       "name_en": "Kitchen & Tableware",
       "order": 3,
-      "count": 10,
-      "pack_zip_file": "https://cc0-assets.nayuengin.dev/packs/kitchen/9914a86c/cc0-props-kitchen.zip",
-      "pack_zip_bytes": 131183965,
-      "pack_zip_sha256": "c8d42ff8fe84281a3b7e609896e45dd66eadfb791f0dbb50f7fb1b7f2cd7ed15"
+      "count": 11,
+      "pack_zip_file": "https://cc0-assets.nayuengin.dev/packs/kitchen/f6e0641c/cc0-props-kitchen.zip",
+      "pack_zip_bytes": 139467107,
+      "pack_zip_sha256": "096add1e7cf8c23fe99f996061cd15e6e40ef57412e05bc8ba1aded92014685f"
     },
     {
       "id": "food",
@@ -58,10 +58,10 @@
       "name_ja": "植物",
       "name_en": "Plants & Greenery",
       "order": 6,
-      "count": 4,
-      "pack_zip_file": "https://cc0-assets.nayuengin.dev/packs/plants/7f1192ac/cc0-props-plants.zip",
-      "pack_zip_bytes": 94900504,
-      "pack_zip_sha256": "4e770a7ae5a8d99e8cff8cb75cfd1f0dcaf98b19be668e2f1445213c8f6584fb"
+      "count": 5,
+      "pack_zip_file": "https://cc0-assets.nayuengin.dev/packs/plants/02d74df5/cc0-props-plants.zip",
+      "pack_zip_bytes": 105877118,
+      "pack_zip_sha256": "bb9a8356ede2d1cb0c4a025df4617dbbe3eb7de410b99fc5bbb32932770683f2"
     },
     {
       "id": "tools",
@@ -108,10 +108,10 @@
       "name_ja": "和風",
       "name_en": "Japanese & Traditional",
       "order": 11,
-      "count": 7,
-      "pack_zip_file": "https://cc0-assets.nayuengin.dev/packs/japanese/5cf09f24/cc0-props-japanese.zip",
-      "pack_zip_bytes": 158238602,
-      "pack_zip_sha256": "06167e21c50521dbb44036adf1ea262c660fba9f565e3b23fd94ef7511215fe9"
+      "count": 8,
+      "pack_zip_file": "https://cc0-assets.nayuengin.dev/packs/japanese/1d6b5f95/cc0-props-japanese.zip",
+      "pack_zip_bytes": 167439028,
+      "pack_zip_sha256": "3f95c0e4a69d910cf74f9c026e78abc84a9d1f1ea57e3c8eb25e2481b9c1b5e2"
     },
     {
       "id": "seasonal",
@@ -138,10 +138,10 @@
       "name_ja": "正月",
       "name_en": "Japanese New Year",
       "order": 14,
-      "count": 18,
-      "pack_zip_file": "https://cc0-assets.nayuengin.dev/packs/new-year/c636390f/cc0-props-new-year.zip",
-      "pack_zip_bytes": 119709941,
-      "pack_zip_sha256": "264aa5dc5661d0ebb4f2bb044a9a977bd91256f7a472e5982a90eb0a97f29c6b"
+      "count": 19,
+      "pack_zip_file": "https://cc0-assets.nayuengin.dev/packs/new-year/8da8b7a5/cc0-props-new-year.zip",
+      "pack_zip_bytes": 156079923,
+      "pack_zip_sha256": "74fd1054f29a9ca72cfce7401745e5d23c82d1688e99f10299f3e42ec37c134f"
     },
     {
       "id": "setsubun",
@@ -158,10 +158,10 @@
       "name_ja": "ひな祭り",
       "name_en": "Hinamatsuri",
       "order": 16,
-      "count": 15,
-      "pack_zip_file": "https://cc0-assets.nayuengin.dev/packs/hinamatsuri/1aec2671/cc0-props-hinamatsuri.zip",
-      "pack_zip_bytes": 98267201,
-      "pack_zip_sha256": "88b9688c9c5a1a5a05d8b47297f0f7fe14eed858ea332e812804ce72f2ed7c7e"
+      "count": 16,
+      "pack_zip_file": "https://cc0-assets.nayuengin.dev/packs/hinamatsuri/e128ef4f/cc0-props-hinamatsuri.zip",
+      "pack_zip_bytes": 104504542,
+      "pack_zip_sha256": "d0191d6c74b736e8aaf94c2700cd165ef0db9febd321be0807fbb95b03c28b24"
     },
     {
       "id": "wellness",
@@ -188,30 +188,30 @@
       "name_ja": "スポーツ・楽器",
       "name_en": "Sports & Music",
       "order": 19,
-      "count": 7,
-      "pack_zip_file": "https://cc0-assets.nayuengin.dev/packs/leisure/064d790d/cc0-props-leisure.zip",
-      "pack_zip_bytes": 47749670,
-      "pack_zip_sha256": "56f77bdcf688de4adba9cfeab63cc9f811afba18fad9d941cc146bd811a7a935"
+      "count": 9,
+      "pack_zip_file": "https://cc0-assets.nayuengin.dev/packs/leisure/0149f533/cc0-props-leisure.zip",
+      "pack_zip_bytes": 63368151,
+      "pack_zip_sha256": "1748a8b16a95dc4cf7d4e00751445022088f19db947989cd3f2d36583a6d2560"
     },
     {
       "id": "laboratory",
       "name_ja": "実験器具",
       "name_en": "Laboratory",
       "order": 20,
-      "count": 4,
-      "pack_zip_file": "https://cc0-assets.nayuengin.dev/packs/laboratory/7049a8c2/cc0-props-laboratory.zip",
-      "pack_zip_bytes": 13087154,
-      "pack_zip_sha256": "80bcc887f410a03abc250bdd098305aa77eaf95041e0d63059f4863a3d44ed2b"
+      "count": 5,
+      "pack_zip_file": "https://cc0-assets.nayuengin.dev/packs/laboratory/6fdb4577/cc0-props-laboratory.zip",
+      "pack_zip_bytes": 24862624,
+      "pack_zip_sha256": "c420a119c41b75fe6f26531500d4d8f4916517b6bb11487a592717e72770cabb"
     },
     {
       "id": "unko",
       "name_ja": "うんこ",
       "name_en": "Poop",
       "order": 21,
-      "count": 5,
-      "pack_zip_file": "https://cc0-assets.nayuengin.dev/packs/unko/37df3a31/cc0-props-unko.zip",
-      "pack_zip_bytes": 36630246,
-      "pack_zip_sha256": "739d8fc2584ace010769f399a24b6e9703b825c1732bd2672e8569d4b70c00a7"
+      "count": 6,
+      "pack_zip_file": "https://cc0-assets.nayuengin.dev/packs/unko/7aa57587/cc0-props-unko.zip",
+      "pack_zip_bytes": 50063147,
+      "pack_zip_sha256": "d4e9eb47a422dcfb63f6f172029e1f4afeedb9b2c2b6fb83cf337e07ae2c7bf0"
     }
   ],
   "props": [
@@ -547,6 +547,116 @@
       "bundle_zip_url": "https://cc0-assets.nayuengin.dev/props/airpot-coffee-server/10394f59/airpot-coffee-server.zip"
     },
     {
+      "id": "alcohol-burner",
+      "name_ja": "真鍮のアルコールランプ",
+      "name_en": "Brass Spirit Lamp",
+      "category": "laboratory",
+      "budget_tier": "small",
+      "tags": [
+        "アルコールランプ",
+        "実験",
+        "真鍮",
+        "木綿芯",
+        "理科室",
+        "化学",
+        "実験器具",
+        "alcohol",
+        "burner",
+        "brass",
+        "wick",
+        "laboratory",
+        "lamp",
+        "spirit"
+      ],
+      "description_ja": "丸い真鍮タンクの口金から編み目のある木綿の芯がのぞく。芯の先には黒い焦げ跡が残る。",
+      "description_en": "An unlit laboratory spirit lamp with a spun brass reservoir, a grooved collar and a charred cotton wick.",
+      "license": "CC0-1.0",
+      "triangles": 1980,
+      "lod1_triangles": 1584,
+      "collider_triangles": 440,
+      "dimensions_m": [
+        0.08056,
+        0.081,
+        0.1132
+      ],
+      "texture_resolution": 1024,
+      "pbr_maps": [
+        "albedo",
+        "ao",
+        "metallic",
+        "metallic_smoothness",
+        "normal",
+        "roughness"
+      ],
+      "has_lod1": true,
+      "has_glass": false,
+      "has_emission": false,
+      "formats": [
+        "collider",
+        "fbx",
+        "glb",
+        "lod1",
+        "unitypackage"
+      ],
+      "files": {
+        "fbx": {
+          "file": "alcohol-burner.fbx",
+          "bytes": 154316,
+          "sha256": "9a349d4ac981f410e1a931e093e0938b887d04db21a3ebbc52c07d3d53d95c8d",
+          "url": "https://cc0-assets.nayuengin.dev/props/alcohol-burner/994ec959/alcohol-burner.fbx"
+        },
+        "lod1": {
+          "file": "alcohol-burner_lod1.fbx",
+          "bytes": 126556,
+          "sha256": "19355a827b2620703bc2a7556c669d0d78932350032dcffe35211645fc5370b2",
+          "url": "https://cc0-assets.nayuengin.dev/props/alcohol-burner/994ec959/alcohol-burner_lod1.fbx"
+        },
+        "collider": {
+          "file": "alcohol-burner_collider.fbx",
+          "bytes": 20988,
+          "sha256": "ef241b2bbbeb1d05387ef0a57a4e1036c6d86cb5aff9795d652710a887928adc",
+          "url": "https://cc0-assets.nayuengin.dev/props/alcohol-burner/994ec959/alcohol-burner_collider.fbx"
+        },
+        "glb": {
+          "file": "alcohol-burner.glb",
+          "bytes": 3744692,
+          "sha256": "6ae76042d2b932b209e3f879aa004f43130c02fb1d99bfec95e541839595db10",
+          "url": "https://cc0-assets.nayuengin.dev/props/alcohol-burner/994ec959/alcohol-burner.glb"
+        },
+        "unitypackage": {
+          "file": "alcohol-burner.unitypackage",
+          "bytes": 3719693,
+          "sha256": "988af6f6ff014873065109cad2652400dd47d143b590f81e35e0f8ce2ef38a7e",
+          "url": "https://cc0-assets.nayuengin.dev/props/alcohol-burner/994ec959/alcohol-burner.unitypackage"
+        }
+      },
+      "previews": [
+        "hero",
+        "front",
+        "back",
+        "side",
+        "top",
+        "closeup"
+      ],
+      "provenance": {
+        "origin": "Original procedural geometry & Cycles-baked procedural PBR textures",
+        "license": "CC0-1.0",
+        "verified_date": "2026-12-28",
+        "script": "scripts/props/laboratory/alcohol-burner.py"
+      },
+      "preview_urls": {
+        "back": "https://cc0-assets.nayuengin.dev/props/alcohol-burner/994ec959/previews/back.webp",
+        "closeup": "https://cc0-assets.nayuengin.dev/props/alcohol-burner/994ec959/previews/closeup.webp",
+        "front": "https://cc0-assets.nayuengin.dev/props/alcohol-burner/994ec959/previews/front.webp",
+        "hero": "https://cc0-assets.nayuengin.dev/props/alcohol-burner/994ec959/previews/hero.webp",
+        "side": "https://cc0-assets.nayuengin.dev/props/alcohol-burner/994ec959/previews/side.webp",
+        "top": "https://cc0-assets.nayuengin.dev/props/alcohol-burner/994ec959/previews/top.webp"
+      },
+      "bundle_zip_bytes": 11775154,
+      "bundle_zip_sha256": "3adcc1f385dac2c18ecd649f9d08269ef2687ae279ca9bed41f1380b428d869b",
+      "bundle_zip_url": "https://cc0-assets.nayuengin.dev/props/alcohol-burner/994ec959/alcohol-burner.zip"
+    },
+    {
       "id": "alloy-wheel-tire",
       "name_ja": "5本スポークアルミホイール付きタイヤ",
       "name_en": "5-Spoke Alloy Wheel & Radial Tire",
@@ -764,6 +874,121 @@
       "bundle_zip_bytes": 6601563,
       "bundle_zip_sha256": "67829f038d767be6c18ece0b2ecdf6c68ae67d1a0a2dbbc09634b40427ace4f6",
       "bundle_zip_url": "https://cc0-assets.nayuengin.dev/props/andon-floor-lantern/a4c7a1db/andon-floor-lantern.zip"
+    },
+    {
+      "id": "bamboo-water-ladle",
+      "name_ja": "竹のひしゃく",
+      "name_en": "Bamboo Water Ladle",
+      "category": "japanese",
+      "budget_tier": "small",
+      "tags": [
+        "ひしゃく",
+        "柄杓",
+        "竹",
+        "筒",
+        "竹細工",
+        "手水",
+        "和風",
+        "茶道",
+        "神社",
+        "水",
+        "庭",
+        "bamboo",
+        "ladle",
+        "dipper",
+        "water",
+        "japan",
+        "hishaku",
+        "tea",
+        "garden"
+      ],
+      "description_ja": "太い竹を筒状に切り出し、長い柄を差し込んだひしゃく。底には節が残る。",
+      "description_en": "A bamboo dipper with a hollow cup, a raised node at the base and a long tapered handle fitted into the side.",
+      "license": "CC0-1.0",
+      "triangles": 1978,
+      "lod1_triangles": 1498,
+      "collider_triangles": 504,
+      "dimensions_m": [
+        0.33467,
+        0.096,
+        0.092
+      ],
+      "texture_resolution": 1024,
+      "pbr_maps": [
+        "albedo",
+        "ao",
+        "metallic",
+        "metallic_smoothness",
+        "normal",
+        "roughness"
+      ],
+      "has_lod1": true,
+      "has_glass": false,
+      "has_emission": false,
+      "formats": [
+        "collider",
+        "fbx",
+        "glb",
+        "lod1",
+        "unitypackage"
+      ],
+      "files": {
+        "fbx": {
+          "file": "bamboo-water-ladle.fbx",
+          "bytes": 154860,
+          "sha256": "120b9e9bfaa63cc495e79ea0617f86aa27448419528aad2296a7242307c861f6",
+          "url": "https://cc0-assets.nayuengin.dev/props/bamboo-water-ladle/62411aea/bamboo-water-ladle.fbx"
+        },
+        "lod1": {
+          "file": "bamboo-water-ladle_lod1.fbx",
+          "bytes": 124972,
+          "sha256": "b9d2ee80eda76de1d3f4127d778f51167dd7d922287bbca2d6c4a987c283587c",
+          "url": "https://cc0-assets.nayuengin.dev/props/bamboo-water-ladle/62411aea/bamboo-water-ladle_lod1.fbx"
+        },
+        "collider": {
+          "file": "bamboo-water-ladle_collider.fbx",
+          "bytes": 51612,
+          "sha256": "578cc8a7540933223bb4f3088f0118d5c939ca44b0b9107fae68b0145720af1e",
+          "url": "https://cc0-assets.nayuengin.dev/props/bamboo-water-ladle/62411aea/bamboo-water-ladle_collider.fbx"
+        },
+        "glb": {
+          "file": "bamboo-water-ladle.glb",
+          "bytes": 3006532,
+          "sha256": "c34350d86dba2503ffbee69b299ced68f0d4ff8c10a065fd3d6927017c2e5c80",
+          "url": "https://cc0-assets.nayuengin.dev/props/bamboo-water-ladle/62411aea/bamboo-water-ladle.glb"
+        },
+        "unitypackage": {
+          "file": "bamboo-water-ladle.unitypackage",
+          "bytes": 2921100,
+          "sha256": "7559d7af5f219b7ae8da73007e69b8d4e99aa24a523ff993bcba8d0d203ea512",
+          "url": "https://cc0-assets.nayuengin.dev/props/bamboo-water-ladle/62411aea/bamboo-water-ladle.unitypackage"
+        }
+      },
+      "previews": [
+        "hero",
+        "front",
+        "back",
+        "side",
+        "top",
+        "closeup"
+      ],
+      "provenance": {
+        "origin": "Original procedural geometry & Cycles-baked procedural PBR textures",
+        "license": "CC0-1.0",
+        "verified_date": "2026-12-28",
+        "script": "scripts/props/japanese/bamboo-water-ladle.py"
+      },
+      "preview_urls": {
+        "back": "https://cc0-assets.nayuengin.dev/props/bamboo-water-ladle/62411aea/previews/back.webp",
+        "closeup": "https://cc0-assets.nayuengin.dev/props/bamboo-water-ladle/62411aea/previews/closeup.webp",
+        "front": "https://cc0-assets.nayuengin.dev/props/bamboo-water-ladle/62411aea/previews/front.webp",
+        "hero": "https://cc0-assets.nayuengin.dev/props/bamboo-water-ladle/62411aea/previews/hero.webp",
+        "side": "https://cc0-assets.nayuengin.dev/props/bamboo-water-ladle/62411aea/previews/side.webp",
+        "top": "https://cc0-assets.nayuengin.dev/props/bamboo-water-ladle/62411aea/previews/top.webp"
+      },
+      "bundle_zip_bytes": 9200178,
+      "bundle_zip_sha256": "8a733390ee7412f0a0d10b3e8b5b7ea0de6e30ad542d1e8777cd1eb24533ae9f",
+      "bundle_zip_url": "https://cc0-assets.nayuengin.dev/props/bamboo-water-ladle/62411aea/bamboo-water-ladle.zip"
     },
     {
       "id": "bath-salts-jar",
@@ -1433,6 +1658,118 @@
       "bundle_zip_bytes": 1912974,
       "bundle_zip_sha256": "26e9735316092893ff77ed9f2e7db60c654331a4b8c25b74f96c90d9f99c8e9e",
       "bundle_zip_url": "https://cc0-assets.nayuengin.dev/props/bicycle-wheel-rack/c904bc13/bicycle-wheel-rack.zip"
+    },
+    {
+      "id": "billiard-triangle",
+      "name_ja": "ビリヤードの三角ラック",
+      "name_en": "Wooden Billiard Triangle",
+      "category": "leisure",
+      "budget_tier": "small",
+      "tags": [
+        "ビリヤード",
+        "ラック",
+        "三角ラック",
+        "トライアングル",
+        "木製",
+        "球",
+        "台",
+        "ゲーム",
+        "遊戯",
+        "pool",
+        "billiards",
+        "triangle",
+        "rack",
+        "snooker",
+        "wood",
+        "game"
+      ],
+      "description_ja": "ビリヤードの球を三角形に並べる木製のラック。外周に濃い色の木を細くはめ込んだ。",
+      "description_en": "A freestanding ash rack with walnut stringing. Lay it flat on the table to arrange fifteen 57.15 mm pool balls.",
+      "license": "CC0-1.0",
+      "triangles": 1952,
+      "lod1_triangles": 936,
+      "collider_triangles": 612,
+      "dimensions_m": [
+        0.31025,
+        0.034,
+        0.27962
+      ],
+      "texture_resolution": 1024,
+      "pbr_maps": [
+        "albedo",
+        "ao",
+        "metallic",
+        "metallic_smoothness",
+        "normal",
+        "roughness"
+      ],
+      "has_lod1": true,
+      "has_glass": false,
+      "has_emission": false,
+      "formats": [
+        "collider",
+        "fbx",
+        "glb",
+        "lod1",
+        "unitypackage"
+      ],
+      "files": {
+        "fbx": {
+          "file": "billiard-triangle.fbx",
+          "bytes": 140348,
+          "sha256": "897ff544c74bbc9e9e10c200fe20cc7d0bfe67e7ddc4c5a8570a2590da59196e",
+          "url": "https://cc0-assets.nayuengin.dev/props/billiard-triangle/c566d4a0/billiard-triangle.fbx"
+        },
+        "lod1": {
+          "file": "billiard-triangle_lod1.fbx",
+          "bytes": 79628,
+          "sha256": "075451b78a1cf460b13d3d706c0cb10ca716af0ae5bd400112314744eb27e6f8",
+          "url": "https://cc0-assets.nayuengin.dev/props/billiard-triangle/c566d4a0/billiard-triangle_lod1.fbx"
+        },
+        "collider": {
+          "file": "billiard-triangle_collider.fbx",
+          "bytes": 91244,
+          "sha256": "beeca78aa41e938885b740337b8948c803120e15a2e772b0916c0fe768857dac",
+          "url": "https://cc0-assets.nayuengin.dev/props/billiard-triangle/c566d4a0/billiard-triangle_collider.fbx"
+        },
+        "glb": {
+          "file": "billiard-triangle.glb",
+          "bytes": 2197576,
+          "sha256": "c99b9d9a848fa3fb69c09a3cf11d768cc44bdb8bbd15e4aa1a7246b586ccdff5",
+          "url": "https://cc0-assets.nayuengin.dev/props/billiard-triangle/c566d4a0/billiard-triangle.glb"
+        },
+        "unitypackage": {
+          "file": "billiard-triangle.unitypackage",
+          "bytes": 2099902,
+          "sha256": "b40f1ed279d8a7477beb65dc14e0e7c56cedcf77932c3b913ea5d27a8c31a140",
+          "url": "https://cc0-assets.nayuengin.dev/props/billiard-triangle/c566d4a0/billiard-triangle.unitypackage"
+        }
+      },
+      "previews": [
+        "hero",
+        "front",
+        "back",
+        "side",
+        "top",
+        "closeup"
+      ],
+      "provenance": {
+        "origin": "Original procedural geometry & Cycles-baked procedural PBR textures",
+        "license": "CC0-1.0",
+        "verified_date": "2026-12-28",
+        "script": "scripts/props/leisure/billiard-triangle.py"
+      },
+      "preview_urls": {
+        "back": "https://cc0-assets.nayuengin.dev/props/billiard-triangle/c566d4a0/previews/back.webp",
+        "closeup": "https://cc0-assets.nayuengin.dev/props/billiard-triangle/c566d4a0/previews/closeup.webp",
+        "front": "https://cc0-assets.nayuengin.dev/props/billiard-triangle/c566d4a0/previews/front.webp",
+        "hero": "https://cc0-assets.nayuengin.dev/props/billiard-triangle/c566d4a0/previews/hero.webp",
+        "side": "https://cc0-assets.nayuengin.dev/props/billiard-triangle/c566d4a0/previews/side.webp",
+        "top": "https://cc0-assets.nayuengin.dev/props/billiard-triangle/c566d4a0/previews/top.webp"
+      },
+      "bundle_zip_bytes": 6785077,
+      "bundle_zip_sha256": "6def04a5c51eb4ce1b56ce628aaf1f9a14ddc56da7cafb7b41b5f401ee02a733",
+      "bundle_zip_url": "https://cc0-assets.nayuengin.dev/props/billiard-triangle/c566d4a0/billiard-triangle.zip"
     },
     {
       "id": "bonbori-lantern",
@@ -2979,6 +3316,118 @@
       "bundle_zip_bytes": 13504121,
       "bundle_zip_sha256": "cae2fc9be67662731ea6f4ea09f0969f7b8c373d462f8201e7edd156e84ecdbb",
       "bundle_zip_url": "https://cc0-assets.nayuengin.dev/props/cast-iron-skillet-enameled/be8f6262/cast-iron-skillet-enameled.zip"
+    },
+    {
+      "id": "cattail-clump",
+      "name_ja": "ガマの群生",
+      "name_en": "Cattail Clump",
+      "category": "plants",
+      "budget_tier": "small",
+      "tags": [
+        "ガマ",
+        "蒲",
+        "水草",
+        "水辺",
+        "湿地",
+        "沼",
+        "穂",
+        "湖",
+        "植物",
+        "cattail",
+        "bulrush",
+        "marsh",
+        "pond",
+        "wetland",
+        "plant",
+        "reeds"
+      ],
+      "description_ja": "水辺に生えるガマの株。細長い葉の間から、高さの違う茶色い穂が三本伸びる。",
+      "description_en": "Three brown seed heads rise through a fan of narrow green leaves. The root ball can be set into a pond bank.",
+      "license": "CC0-1.0",
+      "triangles": 1998,
+      "lod1_triangles": 1480,
+      "collider_triangles": 488,
+      "dimensions_m": [
+        1.0394,
+        0.68687,
+        1.11
+      ],
+      "texture_resolution": 1024,
+      "pbr_maps": [
+        "albedo",
+        "ao",
+        "metallic",
+        "metallic_smoothness",
+        "normal",
+        "roughness"
+      ],
+      "has_lod1": true,
+      "has_glass": false,
+      "has_emission": false,
+      "formats": [
+        "collider",
+        "fbx",
+        "glb",
+        "lod1",
+        "unitypackage"
+      ],
+      "files": {
+        "fbx": {
+          "file": "cattail-clump.fbx",
+          "bytes": 213308,
+          "sha256": "33e7e635fc5968550227377db2157f5b260fa4a009f271ddde517a491793f846",
+          "url": "https://cc0-assets.nayuengin.dev/props/cattail-clump/4dd9a32a/cattail-clump.fbx"
+        },
+        "lod1": {
+          "file": "cattail-clump_lod1.fbx",
+          "bytes": 75292,
+          "sha256": "4248fdeb1628aff34f0e2e632bbcd714929e29c9a92e3119c4d826be21cce2eb",
+          "url": "https://cc0-assets.nayuengin.dev/props/cattail-clump/4dd9a32a/cattail-clump_lod1.fbx"
+        },
+        "collider": {
+          "file": "cattail-clump_collider.fbx",
+          "bytes": 60028,
+          "sha256": "8026449f7375749f598480fa760a813cf8c0d575ed9921889e89b097b5db7a6a",
+          "url": "https://cc0-assets.nayuengin.dev/props/cattail-clump/4dd9a32a/cattail-clump_collider.fbx"
+        },
+        "glb": {
+          "file": "cattail-clump.glb",
+          "bytes": 3596804,
+          "sha256": "14ba308774c96e2f5309bd3dd27fd8828ca907757c62221c6c5e3a548f3bf3d6",
+          "url": "https://cc0-assets.nayuengin.dev/props/cattail-clump/4dd9a32a/cattail-clump.glb"
+        },
+        "unitypackage": {
+          "file": "cattail-clump.unitypackage",
+          "bytes": 3518647,
+          "sha256": "d7df40f3e22d4ff9de77a1baa14bf118b31f71b28e7b3a014acf7abd9c375894",
+          "url": "https://cc0-assets.nayuengin.dev/props/cattail-clump/4dd9a32a/cattail-clump.unitypackage"
+        }
+      },
+      "previews": [
+        "hero",
+        "front",
+        "back",
+        "side",
+        "top",
+        "closeup"
+      ],
+      "provenance": {
+        "origin": "Original procedural geometry & Cycles-baked procedural PBR textures",
+        "license": "CC0-1.0",
+        "verified_date": "2026-12-28",
+        "script": "scripts/props/plants/cattail-clump.py"
+      },
+      "preview_urls": {
+        "back": "https://cc0-assets.nayuengin.dev/props/cattail-clump/4dd9a32a/previews/back.webp",
+        "closeup": "https://cc0-assets.nayuengin.dev/props/cattail-clump/4dd9a32a/previews/closeup.webp",
+        "front": "https://cc0-assets.nayuengin.dev/props/cattail-clump/4dd9a32a/previews/front.webp",
+        "hero": "https://cc0-assets.nayuengin.dev/props/cattail-clump/4dd9a32a/previews/hero.webp",
+        "side": "https://cc0-assets.nayuengin.dev/props/cattail-clump/4dd9a32a/previews/side.webp",
+        "top": "https://cc0-assets.nayuengin.dev/props/cattail-clump/4dd9a32a/previews/top.webp"
+      },
+      "bundle_zip_bytes": 10976416,
+      "bundle_zip_sha256": "a573a7e3778b7a710f33afc71c6445c68bbc95a9d6fcbb48707a8ce8ea684b8a",
+      "bundle_zip_url": "https://cc0-assets.nayuengin.dev/props/cattail-clump/4dd9a32a/cattail-clump.zip"
     },
     {
       "id": "ceramic-mug-speckled",
@@ -6071,6 +6520,117 @@
       "bundle_zip_url": "https://cc0-assets.nayuengin.dev/props/fortune-bean-packets/c5d0b0cd/fortune-bean-packets.zip"
     },
     {
+      "id": "fossil-coprolite",
+      "name_ja": "らせん状の糞石",
+      "name_en": "Spiral Coprolite",
+      "category": "unko",
+      "budget_tier": "small",
+      "tags": [
+        "糞石",
+        "化石",
+        "らせん",
+        "石",
+        "標本",
+        "古生物",
+        "地学",
+        "ふん石",
+        "うんこ",
+        "coprolite",
+        "fossil",
+        "stone",
+        "specimen",
+        "mineral",
+        "spiral"
+      ],
+      "description_ja": "らせん状のひだが残る糞の化石。こげ茶の地に黄土色の小さな粒が混じる。",
+      "description_en": "A small dark coprolite with winding folds, patches of ochre and a narrow tip curling off the ground.",
+      "license": "CC0-1.0",
+      "triangles": 1960,
+      "lod1_triangles": 1400,
+      "collider_triangles": 202,
+      "dimensions_m": [
+        0.0998,
+        0.04343,
+        0.03975
+      ],
+      "texture_resolution": 1024,
+      "pbr_maps": [
+        "albedo",
+        "ao",
+        "metallic",
+        "metallic_smoothness",
+        "normal",
+        "roughness"
+      ],
+      "has_lod1": true,
+      "has_glass": false,
+      "has_emission": false,
+      "formats": [
+        "collider",
+        "fbx",
+        "glb",
+        "lod1",
+        "unitypackage"
+      ],
+      "files": {
+        "fbx": {
+          "file": "fossil-coprolite.fbx",
+          "bytes": 160124,
+          "sha256": "eddeb6c9df7935b2b4547a8f220a6efe95ae198dae49a4e9129511b357dae9ae",
+          "url": "https://cc0-assets.nayuengin.dev/props/fossil-coprolite/7d58f241/fossil-coprolite.fbx"
+        },
+        "lod1": {
+          "file": "fossil-coprolite_lod1.fbx",
+          "bytes": 124188,
+          "sha256": "d9f21f8326b53b5cd7bcc58111e4647c572fb327cf0fcc2426f9c53be48daa9f",
+          "url": "https://cc0-assets.nayuengin.dev/props/fossil-coprolite/7d58f241/fossil-coprolite_lod1.fbx"
+        },
+        "collider": {
+          "file": "fossil-coprolite_collider.fbx",
+          "bytes": 16172,
+          "sha256": "3dac061d8639c793f5b0b512ba23645f8d074d367570778fa8cbaa429ad190eb",
+          "url": "https://cc0-assets.nayuengin.dev/props/fossil-coprolite/7d58f241/fossil-coprolite_collider.fbx"
+        },
+        "glb": {
+          "file": "fossil-coprolite.glb",
+          "bytes": 4355148,
+          "sha256": "122b1d07018120177e49f9c79e304eac845c14f48d989df129707cab041bbd32",
+          "url": "https://cc0-assets.nayuengin.dev/props/fossil-coprolite/7d58f241/fossil-coprolite.glb"
+        },
+        "unitypackage": {
+          "file": "fossil-coprolite.unitypackage",
+          "bytes": 4272437,
+          "sha256": "d3dca3c3011c6113f0b4bb7ec5d078541b3fed272e16dee8f650ea1f8eaa7e61",
+          "url": "https://cc0-assets.nayuengin.dev/props/fossil-coprolite/7d58f241/fossil-coprolite.unitypackage"
+        }
+      },
+      "previews": [
+        "hero",
+        "front",
+        "back",
+        "side",
+        "top",
+        "closeup"
+      ],
+      "provenance": {
+        "origin": "Original procedural geometry & Cycles-baked procedural PBR textures",
+        "license": "CC0-1.0",
+        "verified_date": "2026-12-27",
+        "script": "scripts/props/unko/fossil-coprolite.py"
+      },
+      "preview_urls": {
+        "back": "https://cc0-assets.nayuengin.dev/props/fossil-coprolite/7d58f241/previews/back.webp",
+        "closeup": "https://cc0-assets.nayuengin.dev/props/fossil-coprolite/7d58f241/previews/closeup.webp",
+        "front": "https://cc0-assets.nayuengin.dev/props/fossil-coprolite/7d58f241/previews/front.webp",
+        "hero": "https://cc0-assets.nayuengin.dev/props/fossil-coprolite/7d58f241/previews/hero.webp",
+        "side": "https://cc0-assets.nayuengin.dev/props/fossil-coprolite/7d58f241/previews/side.webp",
+        "top": "https://cc0-assets.nayuengin.dev/props/fossil-coprolite/7d58f241/previews/top.webp"
+      },
+      "bundle_zip_bytes": 13432751,
+      "bundle_zip_sha256": "e42f167b4aadc6c64a6775bf2c7666c70582b888920ca0327da5f09c8423b83c",
+      "bundle_zip_url": "https://cc0-assets.nayuengin.dev/props/fossil-coprolite/7d58f241/fossil-coprolite.zip"
+    },
+    {
       "id": "freestanding-whiteboard",
       "name_ja": "キャスター付き両面ホワイトボード",
       "name_en": "Double-Sided Mobile Whiteboard",
@@ -7633,6 +8193,119 @@
       "bundle_zip_bytes": 6660759,
       "bundle_zip_sha256": "e48c4e1cf92ea64389614a09a46cb466d4109ea35c541a2c62eee61af2872b8d",
       "bundle_zip_url": "https://cc0-assets.nayuengin.dev/props/hina-imperial-pair/7dbb6128/hina-imperial-pair.zip"
+    },
+    {
+      "id": "hina-mirror-stand",
+      "name_ja": "雛飾りの鏡台",
+      "name_en": "Hina Doll Dressing Mirror",
+      "category": "hinamatsuri",
+      "budget_tier": "small",
+      "tags": [
+        "雛祭り",
+        "雛道具",
+        "鏡台",
+        "鏡",
+        "梅",
+        "漆",
+        "蒔絵",
+        "ひな祭り",
+        "和風",
+        "ミニチュア",
+        "mirror",
+        "vanity",
+        "japan",
+        "hinamatsuri",
+        "plum",
+        "lacquer",
+        "miniature"
+      ],
+      "description_ja": "黒漆の台に金縁の丸い鏡を据えた雛道具。鏡の裏には金色の梅の枝をあしらった。",
+      "description_en": "A palm-sized mirror on a lacquered pedestal. A branch of plum blossoms in gold decorates the back of the tilted frame. The silver face uses a metallic surface.",
+      "license": "CC0-1.0",
+      "triangles": 1982,
+      "lod1_triangles": 1510,
+      "collider_triangles": 248,
+      "dimensions_m": [
+        0.083,
+        0.054,
+        0.13176
+      ],
+      "texture_resolution": 1024,
+      "pbr_maps": [
+        "albedo",
+        "ao",
+        "metallic",
+        "metallic_smoothness",
+        "normal",
+        "roughness"
+      ],
+      "has_lod1": true,
+      "has_glass": false,
+      "has_emission": false,
+      "formats": [
+        "collider",
+        "fbx",
+        "glb",
+        "lod1",
+        "unitypackage"
+      ],
+      "files": {
+        "fbx": {
+          "file": "hina-mirror-stand.fbx",
+          "bytes": 168332,
+          "sha256": "ee9c7359078734dfa8ecc241fc17fce20ac3d0544e5d122f1c2bea53aedb6525",
+          "url": "https://cc0-assets.nayuengin.dev/props/hina-mirror-stand/117a9bfc/hina-mirror-stand.fbx"
+        },
+        "lod1": {
+          "file": "hina-mirror-stand_lod1.fbx",
+          "bytes": 134908,
+          "sha256": "21eba9dd45f074d4e68838c0f0ee3fdc26bb2f8958dc94424f350566d274f5be",
+          "url": "https://cc0-assets.nayuengin.dev/props/hina-mirror-stand/117a9bfc/hina-mirror-stand_lod1.fbx"
+        },
+        "collider": {
+          "file": "hina-mirror-stand_collider.fbx",
+          "bytes": 17388,
+          "sha256": "751931b12a18a4d790ec3c55e8dc5b471d8bc9bc566c887e5b3d11f988aa0819",
+          "url": "https://cc0-assets.nayuengin.dev/props/hina-mirror-stand/117a9bfc/hina-mirror-stand_collider.fbx"
+        },
+        "glb": {
+          "file": "hina-mirror-stand.glb",
+          "bytes": 1971380,
+          "sha256": "2b4ce8ef4c6738244912cd740482b62ff4f4a343d0bd0085f0b6035ac658b57e",
+          "url": "https://cc0-assets.nayuengin.dev/props/hina-mirror-stand/117a9bfc/hina-mirror-stand.glb"
+        },
+        "unitypackage": {
+          "file": "hina-mirror-stand.unitypackage",
+          "bytes": 1968172,
+          "sha256": "d06b3e657a4761001519ceae4d70c3411153c84651f8bea59317d92481b295f7",
+          "url": "https://cc0-assets.nayuengin.dev/props/hina-mirror-stand/117a9bfc/hina-mirror-stand.unitypackage"
+        }
+      },
+      "previews": [
+        "hero",
+        "front",
+        "back",
+        "side",
+        "top",
+        "closeup"
+      ],
+      "provenance": {
+        "origin": "Original procedural geometry & Cycles-baked procedural PBR textures",
+        "license": "CC0-1.0",
+        "verified_date": "2026-12-28",
+        "script": "scripts/props/hinamatsuri/hina-mirror-stand.py"
+      },
+      "preview_urls": {
+        "back": "https://cc0-assets.nayuengin.dev/props/hina-mirror-stand/117a9bfc/previews/back.webp",
+        "closeup": "https://cc0-assets.nayuengin.dev/props/hina-mirror-stand/117a9bfc/previews/closeup.webp",
+        "front": "https://cc0-assets.nayuengin.dev/props/hina-mirror-stand/117a9bfc/previews/front.webp",
+        "hero": "https://cc0-assets.nayuengin.dev/props/hina-mirror-stand/117a9bfc/previews/hero.webp",
+        "side": "https://cc0-assets.nayuengin.dev/props/hina-mirror-stand/117a9bfc/previews/side.webp",
+        "top": "https://cc0-assets.nayuengin.dev/props/hina-mirror-stand/117a9bfc/previews/top.webp"
+      },
+      "bundle_zip_bytes": 6237020,
+      "bundle_zip_sha256": "106ad5641be423b2be1c5c75ac6e119b6493d35d32089769cacb189965a2ea8f",
+      "bundle_zip_url": "https://cc0-assets.nayuengin.dev/props/hina-mirror-stand/117a9bfc/hina-mirror-stand.zip"
     },
     {
       "id": "hina-ox-cart",
@@ -15799,6 +16472,121 @@
       "bundle_zip_url": "https://cc0-assets.nayuengin.dev/props/rubber-eraser/ddfd7a1c/rubber-eraser.zip"
     },
     {
+      "id": "salt-shaker",
+      "name_ja": "陶器の塩入れ",
+      "name_en": "Porcelain Salt Shaker",
+      "category": "kitchen",
+      "budget_tier": "small",
+      "tags": [
+        "塩入れ",
+        "卓上塩",
+        "塩",
+        "調味料",
+        "塩振り",
+        "調味料入れ",
+        "台所",
+        "食卓",
+        "テーブル",
+        "食器",
+        "陶器",
+        "水色",
+        "ふた",
+        "salt",
+        "shaker",
+        "kitchen",
+        "porcelain",
+        "condiment",
+        "tableware"
+      ],
+      "description_ja": "丸みを帯びた淡い水色の塩入れ。銀色のふたに小さな穴が五つ並び、底の近くに藍色の線が入っている。",
+      "description_en": "A pale blue ceramic salt shaker with a cobalt stripe above the foot and five holes in its domed silver cap.",
+      "license": "CC0-1.0",
+      "triangles": 1992,
+      "lod1_triangles": 1608,
+      "collider_triangles": 492,
+      "dimensions_m": [
+        0.052,
+        0.052,
+        0.088
+      ],
+      "texture_resolution": 1024,
+      "pbr_maps": [
+        "albedo",
+        "ao",
+        "metallic",
+        "metallic_smoothness",
+        "normal",
+        "roughness"
+      ],
+      "has_lod1": true,
+      "has_glass": false,
+      "has_emission": false,
+      "formats": [
+        "collider",
+        "fbx",
+        "glb",
+        "lod1",
+        "unitypackage"
+      ],
+      "files": {
+        "fbx": {
+          "file": "salt-shaker.fbx",
+          "bytes": 153900,
+          "sha256": "f3dfe35011bd0ca65a5cd26642a6d824cf241f2dc55c57cf592f657e3c68a86e",
+          "url": "https://cc0-assets.nayuengin.dev/props/salt-shaker/e61b5316/salt-shaker.fbx"
+        },
+        "lod1": {
+          "file": "salt-shaker_lod1.fbx",
+          "bytes": 132092,
+          "sha256": "4a7cf3be292078d2c52fff9d13c0f117a71441c1d089e68969378f127e0048e4",
+          "url": "https://cc0-assets.nayuengin.dev/props/salt-shaker/e61b5316/salt-shaker_lod1.fbx"
+        },
+        "collider": {
+          "file": "salt-shaker_collider.fbx",
+          "bytes": 20428,
+          "sha256": "a8b97d70129f4a257a9bbf98d9feac0835a8f0855315755b525a3513ffe07afc",
+          "url": "https://cc0-assets.nayuengin.dev/props/salt-shaker/e61b5316/salt-shaker_collider.fbx"
+        },
+        "glb": {
+          "file": "salt-shaker.glb",
+          "bytes": 2651448,
+          "sha256": "f43bf06b2bf0e4b898941a0319e9b6134fd32785a999f8a71fe5006e7cc38f8b",
+          "url": "https://cc0-assets.nayuengin.dev/props/salt-shaker/e61b5316/salt-shaker.glb"
+        },
+        "unitypackage": {
+          "file": "salt-shaker.unitypackage",
+          "bytes": 2596733,
+          "sha256": "816a7373571403a5db40d09ca5aa7d9d8e4deca6788c286d49dfe97be9148c5b",
+          "url": "https://cc0-assets.nayuengin.dev/props/salt-shaker/e61b5316/salt-shaker.unitypackage"
+        }
+      },
+      "previews": [
+        "hero",
+        "front",
+        "back",
+        "side",
+        "top",
+        "closeup"
+      ],
+      "provenance": {
+        "origin": "Original procedural geometry & Cycles-baked procedural PBR textures",
+        "license": "CC0-1.0",
+        "verified_date": "2026-12-28",
+        "script": "scripts/props/kitchen/salt-shaker.py"
+      },
+      "preview_urls": {
+        "back": "https://cc0-assets.nayuengin.dev/props/salt-shaker/e61b5316/previews/back.webp",
+        "closeup": "https://cc0-assets.nayuengin.dev/props/salt-shaker/e61b5316/previews/closeup.webp",
+        "front": "https://cc0-assets.nayuengin.dev/props/salt-shaker/e61b5316/previews/front.webp",
+        "hero": "https://cc0-assets.nayuengin.dev/props/salt-shaker/e61b5316/previews/hero.webp",
+        "side": "https://cc0-assets.nayuengin.dev/props/salt-shaker/e61b5316/previews/side.webp",
+        "top": "https://cc0-assets.nayuengin.dev/props/salt-shaker/e61b5316/previews/top.webp"
+      },
+      "bundle_zip_bytes": 8282922,
+      "bundle_zip_sha256": "9b0e3e4dcc1a818b5abf035c42ed88da4029a5e484d62c0497e4728e240ed98b",
+      "bundle_zip_url": "https://cc0-assets.nayuengin.dev/props/salt-shaker/e61b5316/salt-shaker.zip"
+    },
+    {
       "id": "sardine-platter",
       "name_ja": "鰯の塩焼きと長皿",
       "name_en": "Grilled Sardines on a Stoneware Platter",
@@ -16472,6 +17260,117 @@
       "bundle_zip_bytes": 7112630,
       "bundle_zip_sha256": "a0372ada08e4427193fa94efc490a9011700d2f9e9bba622d1e39b1089ae81a6",
       "bundle_zip_url": "https://cc0-assets.nayuengin.dev/props/shirozake-service/c6639262/shirozake-service.zip"
+    },
+    {
+      "id": "shrine-offering-box",
+      "name_ja": "神社の賽銭箱",
+      "name_en": "Shrine Offering Box",
+      "category": "new-year",
+      "budget_tier": "furniture",
+      "tags": [
+        "神社",
+        "初詣",
+        "賽銭箱",
+        "お賽銭",
+        "正月",
+        "参拝",
+        "桧",
+        "和風",
+        "shrine",
+        "offering",
+        "chest",
+        "saisen",
+        "cypress",
+        "slats",
+        "iron"
+      ],
+      "description_ja": "重ねた台座に木目の美しい箱を載せ、四隅を黒い金具で留めた。上面には硬貨を落とす斜め格子が並ぶ。",
+      "description_en": "Thirteen pitched wooden slats span the opening of this shrine offering box. Iron fittings with brass studs wrap around the front corners.",
+      "license": "CC0-1.0",
+      "triangles": 7276,
+      "lod1_triangles": 5708,
+      "collider_triangles": 20,
+      "dimensions_m": [
+        0.68,
+        0.38,
+        0.42
+      ],
+      "texture_resolution": 2048,
+      "pbr_maps": [
+        "albedo",
+        "ao",
+        "metallic",
+        "metallic_smoothness",
+        "normal",
+        "roughness"
+      ],
+      "has_lod1": true,
+      "has_glass": false,
+      "has_emission": false,
+      "formats": [
+        "collider",
+        "fbx",
+        "glb",
+        "lod1",
+        "unitypackage"
+      ],
+      "files": {
+        "fbx": {
+          "file": "shrine-offering-box.fbx",
+          "bytes": 454412,
+          "sha256": "6c3c7b2c60b7a7b8b5960473f44c5be0495cd894af1d59154d7544ac6b9306c7",
+          "url": "https://cc0-assets.nayuengin.dev/props/shrine-offering-box/fa0627cc/shrine-offering-box.fbx"
+        },
+        "lod1": {
+          "file": "shrine-offering-box_lod1.fbx",
+          "bytes": 349788,
+          "sha256": "1919af102779cfa377922236688625bdbb582e25287a3510e8ed070ef339eb15",
+          "url": "https://cc0-assets.nayuengin.dev/props/shrine-offering-box/fa0627cc/shrine-offering-box_lod1.fbx"
+        },
+        "collider": {
+          "file": "shrine-offering-box_collider.fbx",
+          "bytes": 11836,
+          "sha256": "184753cfe4038d3e9494e4fe2d4a3fe740e5b71150a89758ad2d14c4e452dcf6",
+          "url": "https://cc0-assets.nayuengin.dev/props/shrine-offering-box/fa0627cc/shrine-offering-box_collider.fbx"
+        },
+        "glb": {
+          "file": "shrine-offering-box.glb",
+          "bytes": 11870852,
+          "sha256": "7afad4f10a76776d6eb66a33e0ad9fdcb8c2b223ca77d484570405ad4c8849eb",
+          "url": "https://cc0-assets.nayuengin.dev/props/shrine-offering-box/fa0627cc/shrine-offering-box.glb"
+        },
+        "unitypackage": {
+          "file": "shrine-offering-box.unitypackage",
+          "bytes": 11462939,
+          "sha256": "f90cb88160bc107b52fd63980a19175458349889a85c9564180adf9c1ead779c",
+          "url": "https://cc0-assets.nayuengin.dev/props/shrine-offering-box/fa0627cc/shrine-offering-box.unitypackage"
+        }
+      },
+      "previews": [
+        "hero",
+        "front",
+        "back",
+        "side",
+        "top",
+        "closeup"
+      ],
+      "provenance": {
+        "origin": "Original procedural geometry & Cycles-baked procedural PBR textures",
+        "license": "CC0-1.0",
+        "verified_date": "2026-12-27",
+        "script": "scripts/props/new-year/shrine-offering-box.py"
+      },
+      "preview_urls": {
+        "back": "https://cc0-assets.nayuengin.dev/props/shrine-offering-box/fa0627cc/previews/back.webp",
+        "closeup": "https://cc0-assets.nayuengin.dev/props/shrine-offering-box/fa0627cc/previews/closeup.webp",
+        "front": "https://cc0-assets.nayuengin.dev/props/shrine-offering-box/fa0627cc/previews/front.webp",
+        "hero": "https://cc0-assets.nayuengin.dev/props/shrine-offering-box/fa0627cc/previews/hero.webp",
+        "side": "https://cc0-assets.nayuengin.dev/props/shrine-offering-box/fa0627cc/previews/side.webp",
+        "top": "https://cc0-assets.nayuengin.dev/props/shrine-offering-box/fa0627cc/previews/top.webp"
+      },
+      "bundle_zip_bytes": 36369728,
+      "bundle_zip_sha256": "ef90434e250dec42690d3e96a693d89f5d79ba4e010e5ef096468e82d3478f7f",
+      "bundle_zip_url": "https://cc0-assets.nayuengin.dev/props/shrine-offering-box/fa0627cc/shrine-offering-box.zip"
     },
     {
       "id": "soap-pump-bottle",
@@ -21419,6 +22318,119 @@
       "bundle_zip_bytes": 7796485,
       "bundle_zip_sha256": "9d165105e2c8a748934809b7684b70ee9af98d0241ef84c64c8c6ab389f63f51",
       "bundle_zip_url": "https://cc0-assets.nayuengin.dev/props/wooden-mallet-chisel/ac41d1e4/wooden-mallet-chisel.zip"
+    },
+    {
+      "id": "wooden-yoyo",
+      "name_ja": "木のヨーヨー",
+      "name_en": "Wooden Yo-Yo",
+      "category": "leisure",
+      "budget_tier": "small",
+      "tags": [
+        "ヨーヨー",
+        "玩具",
+        "おもちゃ",
+        "木製",
+        "木工",
+        "糸",
+        "遊び",
+        "昔遊び",
+        "レトロ",
+        "yo-yo",
+        "yoyo",
+        "wooden",
+        "maple",
+        "toy",
+        "spool",
+        "string",
+        "vintage"
+      ],
+      "description_ja": "ふっくらと丸みを帯びた木製のヨーヨー。赤い線を引いた二枚の円盤の間に生成りの糸を巻いた。",
+      "description_en": "A turned maple yo-yo with a scarlet stripe on each cheek and a cotton string wound snugly between the rims.",
+      "license": "CC0-1.0",
+      "triangles": 1996,
+      "lod1_triangles": 1732,
+      "collider_triangles": 556,
+      "dimensions_m": [
+        0.058,
+        0.058,
+        0.037
+      ],
+      "texture_resolution": 1024,
+      "pbr_maps": [
+        "albedo",
+        "ao",
+        "metallic",
+        "metallic_smoothness",
+        "normal",
+        "roughness"
+      ],
+      "has_lod1": true,
+      "has_glass": false,
+      "has_emission": false,
+      "formats": [
+        "collider",
+        "fbx",
+        "glb",
+        "lod1",
+        "unitypackage"
+      ],
+      "files": {
+        "fbx": {
+          "file": "wooden-yoyo.fbx",
+          "bytes": 152348,
+          "sha256": "1e95a5a9895b3df9ed14249027dfb4e843f4714cca7752804475bd2f5c060239",
+          "url": "https://cc0-assets.nayuengin.dev/props/wooden-yoyo/836a7e74/wooden-yoyo.fbx"
+        },
+        "lod1": {
+          "file": "wooden-yoyo_lod1.fbx",
+          "bytes": 136892,
+          "sha256": "c6f6a262c1ec1ca9ee2f4b54fc5b572d4627465afb2e196ca86df8650a2e1420",
+          "url": "https://cc0-assets.nayuengin.dev/props/wooden-yoyo/836a7e74/wooden-yoyo_lod1.fbx"
+        },
+        "collider": {
+          "file": "wooden-yoyo_collider.fbx",
+          "bytes": 25676,
+          "sha256": "8283c6b92c2d8e2edfe37b69b1729ec22a3dccd22cda71a32508a9ed3f884edb",
+          "url": "https://cc0-assets.nayuengin.dev/props/wooden-yoyo/836a7e74/wooden-yoyo_collider.fbx"
+        },
+        "glb": {
+          "file": "wooden-yoyo.glb",
+          "bytes": 2870972,
+          "sha256": "a8f53bea567a5c8db8e1a1d64ef5171edfd9955174b506465485506a3d428888",
+          "url": "https://cc0-assets.nayuengin.dev/props/wooden-yoyo/836a7e74/wooden-yoyo.glb"
+        },
+        "unitypackage": {
+          "file": "wooden-yoyo.unitypackage",
+          "bytes": 2811733,
+          "sha256": "d54349b54cf7caff4cdcf66c708e9a0de1578577613b545d7f57a05a0d24e486",
+          "url": "https://cc0-assets.nayuengin.dev/props/wooden-yoyo/836a7e74/wooden-yoyo.unitypackage"
+        }
+      },
+      "previews": [
+        "hero",
+        "front",
+        "back",
+        "side",
+        "top",
+        "closeup"
+      ],
+      "provenance": {
+        "origin": "Original procedural geometry & Cycles-baked procedural PBR textures",
+        "license": "CC0-1.0",
+        "verified_date": "2026-12-28",
+        "script": "scripts/props/leisure/wooden-yoyo.py"
+      },
+      "preview_urls": {
+        "back": "https://cc0-assets.nayuengin.dev/props/wooden-yoyo/836a7e74/previews/back.webp",
+        "closeup": "https://cc0-assets.nayuengin.dev/props/wooden-yoyo/836a7e74/previews/closeup.webp",
+        "front": "https://cc0-assets.nayuengin.dev/props/wooden-yoyo/836a7e74/previews/front.webp",
+        "hero": "https://cc0-assets.nayuengin.dev/props/wooden-yoyo/836a7e74/previews/hero.webp",
+        "side": "https://cc0-assets.nayuengin.dev/props/wooden-yoyo/836a7e74/previews/side.webp",
+        "top": "https://cc0-assets.nayuengin.dev/props/wooden-yoyo/836a7e74/previews/top.webp"
+      },
+      "bundle_zip_bytes": 8832961,
+      "bundle_zip_sha256": "5534dc8792601206ca73d2db0f74bba528d00bf94db62588ea4c9b2be4e61cf6",
+      "bundle_zip_url": "https://cc0-assets.nayuengin.dev/props/wooden-yoyo/836a7e74/wooden-yoyo.zip"
     },
     {
       "id": "work-sawhorse",

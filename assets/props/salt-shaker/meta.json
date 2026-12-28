@@ -1,0 +1,62 @@
+{
+  "id": "salt-shaker",
+  "name_ja": "陶器の塩入れ",
+  "name_en": "Porcelain Salt Shaker",
+  "category": "kitchen",
+  "budget_tier": "small",
+  "tags": [
+    "塩入れ",
+    "卓上塩",
+    "塩",
+    "調味料",
+    "塩振り",
+    "調味料入れ",
+    "台所",
+    "食卓",
+    "テーブル",
+    "食器",
+    "陶器",
+    "水色",
+    "ふた",
+    "salt",
+    "shaker",
+    "kitchen",
+    "porcelain",
+    "condiment",
+    "tableware"
+  ],
+  "description_ja": "丸みを帯びた淡い水色の塩入れ。銀色のふたに小さな穴が五つ並び、底の近くに藍色の線が入っている。",
+  "description_en": "A pale blue ceramic salt shaker with a cobalt stripe above the foot and five holes in its domed silver cap.",
+  "license": "CC0-1.0",
+  "triangles": 1992,
+  "lod1_triangles": 1608,
+  "collider_triangles": 492,
+  "dimensions_m": [
+    0.052,
+    0.052,
+    0.088
+  ],
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "has_glass": false,
+  "has_emission": false,
+  "formats": [
+    "fbx",
+    "glb",
+    "collider",
+    "lod1",
+    "unitypackage"
+  ],
+  "pbr_maps": [
+    "albedo",
+    "ao",
+    "metallic",
+    "metallic_smoothness",
+    "normal",
+    "roughness"
+  ],
+  "script_path": "scripts/props/kitchen/salt-shaker.py",
+  "hard_gate_pass": true,
+  "unity_verified": true,
+  "unity_version": "2022.3.22f1"
+}

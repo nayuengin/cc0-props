@@ -1,0 +1,215 @@
+{
+  "prop_id": "wooden-yoyo",
+  "budget_tier": "small",
+  "budget_range_tris": [
+    150,
+    2000
+  ],
+  "triangles": 1996,
+  "polygons": 1161,
+  "vertices": 998,
+  "invalid_vertices": 0,
+  "degenerate_faces": 0,
+  "zero_length_edges": 0,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "loose_vertices": 0,
+  "missing_material_faces": 0,
+  "uv_layers_min": 2,
+  "bbox_min_m": [
+    -0.029,
+    -0.029,
+    0.0
+  ],
+  "bbox_max_m": [
+    0.029,
+    0.029,
+    0.037
+  ],
+  "dimensions_m": [
+    0.058,
+    0.058,
+    0.037
+  ],
+  "center_of_mass_m": [
+    -1e-05,
+    -0.00012,
+    0.0185
+  ],
+  "stability_margin_m": 0.02551,
+  "wall_mounted": false,
+  "grounded_ok": true,
+  "centered_ok": true,
+  "stable_ok": true,
+  "within_budget": true,
+  "hard_gate_pass": true,
+  "hard_gate_errors": [],
+  "parts": [
+    {
+      "name": "Spool",
+      "triangles": 1996,
+      "vertices": 998,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_wooden-yoyo"
+      ],
+      "bbox_min_m": [
+        -0.029,
+        -0.029,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.029,
+        0.029,
+        0.037
+      ]
+    }
+  ],
+  "built_at_utc": "2026-12-28T03:33:22.170759+00:00",
+  "blender_version": "4.5.13 LTS",
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "lod1_triangles": 1732,
+  "collider_triangles": 556,
+  "collider_mode": "compound",
+  "has_glass": false,
+  "has_emission": false,
+  "files": {
+    "fbx": {
+      "name": "wooden-yoyo.fbx",
+      "bytes": 152348,
+      "sha256": "1e95a5a9895b3df9ed14249027dfb4e843f4714cca7752804475bd2f5c060239"
+    },
+    "glb": {
+      "name": "wooden-yoyo.glb",
+      "bytes": 2870972,
+      "sha256": "a8f53bea567a5c8db8e1a1d64ef5171edfd9955174b506465485506a3d428888"
+    },
+    "collider": {
+      "name": "wooden-yoyo_collider.fbx",
+      "bytes": 25676,
+      "sha256": "8283c6b92c2d8e2edfe37b69b1729ec22a3dccd22cda71a32508a9ed3f884edb"
+    },
+    "lod1": {
+      "name": "wooden-yoyo_lod1.fbx",
+      "bytes": 136892,
+      "sha256": "c6f6a262c1ec1ca9ee2f4b54fc5b572d4627465afb2e196ca86df8650a2e1420"
+    }
+  },
+  "textures": {
+    "albedo": {
+      "name": "albedo.png",
+      "bytes": 953521
+    },
+    "roughness": {
+      "name": "roughness.png",
+      "bytes": 400694
+    },
+    "metallic": {
+      "name": "metallic.png",
+      "bytes": 1097
+    },
+    "normal": {
+      "name": "normal.png",
+      "bytes": 828360
+    },
+    "ao": {
+      "name": "ao.png",
+      "bytes": 221861
+    },
+    "metallic_smoothness": {
+      "name": "metallic_smoothness.png",
+      "bytes": 566836
+    }
+  },
+  "reimport": {
+    "fbx": {
+      "ok": true,
+      "file": "wooden-yoyo.fbx",
+      "file_bytes": 152348,
+      "mesh_objects": 1,
+      "vertices": 998,
+      "triangles": 1996,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_wooden-yoyo"
+      ],
+      "bbox_min_m": [
+        -0.029,
+        -0.029,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.029,
+        0.029,
+        0.037
+      ],
+      "dimensions_m": [
+        0.058,
+        0.058,
+        0.037
+      ]
+    },
+    "lod1": {
+      "ok": true,
+      "file": "wooden-yoyo_lod1.fbx",
+      "file_bytes": 136892,
+      "mesh_objects": 1,
+      "vertices": 866,
+      "triangles": 1732,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_wooden-yoyo"
+      ],
+      "bbox_min_m": [
+        -0.029,
+        -0.029,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.029,
+        0.029,
+        0.037
+      ],
+      "dimensions_m": [
+        0.058,
+        0.058,
+        0.037
+      ]
+    },
+    "glb": {
+      "ok": true,
+      "file": "wooden-yoyo.glb",
+      "file_bytes": 2870972,
+      "mesh_objects": 1,
+      "vertices": 1161,
+      "triangles": 1996,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_wooden-yoyo"
+      ],
+      "bbox_min_m": [
+        -0.029,
+        -0.029,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.029,
+        0.029,
+        0.037
+      ],
+      "dimensions_m": [
+        0.058,
+        0.058,
+        0.037
+      ]
+    }
+  }
+}

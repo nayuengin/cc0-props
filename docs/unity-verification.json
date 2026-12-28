@@ -1,8 +1,8 @@
 {
   "unityVersion": "2022.3.22f1",
-  "verifiedAtUtc": "2026-12-27T22:15:02.8999214Z",
-  "totalProps": 195,
-  "passedProps": 195,
+  "verifiedAtUtc": "2026-12-28T04:57:16.3128245Z",
+  "totalProps": 204,
+  "passedProps": 204,
   "results": [
     {
       "propId": "acoustic-desk-divider",
@@ -126,6 +126,50 @@
       "unityPackageBytes": 1176055
     },
     {
+      "propId": "alcohol-burner",
+      "category": "laboratory",
+      "ok": true,
+      "error": "",
+      "vertexCount": 1453,
+      "triangleCount": 1980,
+      "subMeshCount": 1,
+      "hasUV0": true,
+      "hasUV2": true,
+      "hasValidNormals": true,
+      "boundsMin": [
+        -0.04027999937534332,
+        0.0,
+        -0.04050000011920929
+      ],
+      "boundsMax": [
+        0.04027999937534332,
+        0.11320000141859055,
+        0.04050000011920929
+      ],
+      "dimensionsM": [
+        0.08055999875068665,
+        0.11320000141859055,
+        0.08100000023841858
+      ],
+      "groundedOk": true,
+      "hasLod1": true,
+      "hasCollider": true,
+      "colliderCount": 3,
+      "colliderMin": [
+        -0.04112999886274338,
+        0.0,
+        -0.04112999886274338
+      ],
+      "colliderMax": [
+        0.04112999886274338,
+        0.11339999735355377,
+        0.04112999886274338
+      ],
+      "materialsBound": true,
+      "unityPackageExported": true,
+      "unityPackageBytes": 3719693
+    },
+    {
       "propId": "alloy-wheel-tire",
       "category": "vehicle-props",
       "ok": true,
@@ -190,6 +234,50 @@
       "unityPackageExported": true,
       "unityPackageBytes": 2217517,
       "materialsBound": true
+    },
+    {
+      "propId": "bamboo-water-ladle",
+      "category": "japanese",
+      "ok": true,
+      "error": "",
+      "vertexCount": 1165,
+      "triangleCount": 1978,
+      "subMeshCount": 1,
+      "hasUV0": true,
+      "hasUV2": true,
+      "hasValidNormals": true,
+      "boundsMin": [
+        -0.1673399955034256,
+        0.0,
+        -0.04800000041723251
+      ],
+      "boundsMax": [
+        0.1673399955034256,
+        0.09200000017881393,
+        0.04800000041723251
+      ],
+      "dimensionsM": [
+        0.3346700072288513,
+        0.09200000017881393,
+        0.09600000083446503
+      ],
+      "groundedOk": true,
+      "hasLod1": true,
+      "hasCollider": true,
+      "colliderCount": 18,
+      "colliderMin": [
+        -0.1673370897769928,
+        0.0,
+        -0.04800000041723251
+      ],
+      "colliderMax": [
+        0.16733720898628235,
+        0.09200000017881393,
+        0.04800000041723251
+      ],
+      "materialsBound": true,
+      "unityPackageExported": true,
+      "unityPackageBytes": 2921100
     },
     {
       "propId": "bath-salts-jar",
@@ -432,6 +520,50 @@
       "unityPackageExported": true,
       "unityPackageBytes": 712932,
       "materialsBound": true
+    },
+    {
+      "propId": "billiard-triangle",
+      "category": "leisure",
+      "ok": true,
+      "error": "",
+      "vertexCount": 1088,
+      "triangleCount": 1952,
+      "subMeshCount": 1,
+      "hasUV0": true,
+      "hasUV2": true,
+      "hasValidNormals": true,
+      "boundsMin": [
+        -0.15512999892234802,
+        0.0,
+        -0.017000000923871994
+      ],
+      "boundsMax": [
+        0.15512999892234802,
+        0.2796199917793274,
+        0.017000000923871994
+      ],
+      "dimensionsM": [
+        0.31025001406669617,
+        0.2796199917793274,
+        0.03400000184774399
+      ],
+      "groundedOk": true,
+      "hasLod1": true,
+      "hasCollider": true,
+      "colliderCount": 39,
+      "colliderMin": [
+        -0.15512500703334808,
+        0.0,
+        -0.017000000923871994
+      ],
+      "colliderMax": [
+        0.15512500703334808,
+        0.279623419046402,
+        0.017000000923871994
+      ],
+      "materialsBound": true,
+      "unityPackageExported": true,
+      "unityPackageBytes": 2099902
     },
     {
       "propId": "bonbori-lantern",
@@ -1004,6 +1136,50 @@
       "unityPackageExported": true,
       "unityPackageBytes": 4144935,
       "materialsBound": true
+    },
+    {
+      "propId": "cattail-clump",
+      "category": "plants",
+      "ok": true,
+      "error": "",
+      "vertexCount": 1780,
+      "triangleCount": 1998,
+      "subMeshCount": 1,
+      "hasUV0": true,
+      "hasUV2": true,
+      "hasValidNormals": true,
+      "boundsMin": [
+        -0.5196999907493591,
+        0.0,
+        -0.3434300124645233
+      ],
+      "boundsMax": [
+        0.5196999907493591,
+        1.1100000143051147,
+        0.3434300124645233
+      ],
+      "dimensionsM": [
+        1.0393999814987183,
+        1.1100000143051147,
+        0.6868699789047241
+      ],
+      "groundedOk": true,
+      "hasLod1": true,
+      "hasCollider": true,
+      "colliderCount": 20,
+      "colliderMin": [
+        -0.5553048253059387,
+        0.0,
+        -0.3498214781284332
+      ],
+      "colliderMax": [
+        0.5581755042076111,
+        1.1100000143051147,
+        0.35221537947654724
+      ],
+      "materialsBound": true,
+      "unityPackageExported": true,
+      "unityPackageBytes": 3518647
     },
     {
       "propId": "ceramic-mug-speckled",
@@ -2117,6 +2293,50 @@
       "unityPackageBytes": 2586084
     },
     {
+      "propId": "fossil-coprolite",
+      "category": "unko",
+      "ok": true,
+      "error": "",
+      "vertexCount": 1102,
+      "triangleCount": 1960,
+      "subMeshCount": 1,
+      "hasUV0": true,
+      "hasUV2": true,
+      "hasValidNormals": true,
+      "boundsMin": [
+        -0.04989999905228615,
+        0.0,
+        -0.021719999611377716
+      ],
+      "boundsMax": [
+        0.04989999905228615,
+        0.03974999859929085,
+        0.021719999611377716
+      ],
+      "dimensionsM": [
+        0.0997999981045723,
+        0.03974999859929085,
+        0.04343000054359436
+      ],
+      "groundedOk": true,
+      "hasLod1": true,
+      "hasCollider": true,
+      "colliderCount": 1,
+      "colliderMin": [
+        -0.04989999905228615,
+        0.0,
+        -0.023776570335030556
+      ],
+      "colliderMax": [
+        0.04989999905228615,
+        0.040750931948423386,
+        0.023179179057478905
+      ],
+      "materialsBound": true,
+      "unityPackageExported": true,
+      "unityPackageBytes": 4272437
+    },
+    {
       "propId": "freestanding-whiteboard",
       "category": "office",
       "ok": true,
@@ -2720,6 +2940,50 @@
       "materialsBound": true,
       "unityPackageExported": true,
       "unityPackageBytes": 2123814
+    },
+    {
+      "propId": "hina-mirror-stand",
+      "category": "hinamatsuri",
+      "ok": true,
+      "error": "",
+      "vertexCount": 1450,
+      "triangleCount": 1982,
+      "subMeshCount": 1,
+      "hasUV0": true,
+      "hasUV2": true,
+      "hasValidNormals": true,
+      "boundsMin": [
+        -0.04149999842047691,
+        0.0,
+        -0.027000000700354576
+      ],
+      "boundsMax": [
+        0.04149999842047691,
+        0.13176000118255615,
+        0.027000000700354576
+      ],
+      "dimensionsM": [
+        0.08299999684095383,
+        0.13176000118255615,
+        0.05400000140070915
+      ],
+      "groundedOk": true,
+      "hasLod1": true,
+      "hasCollider": true,
+      "colliderCount": 2,
+      "colliderMin": [
+        -0.041999999433755875,
+        0.0,
+        -0.028224000707268715
+      ],
+      "colliderMax": [
+        0.041999999433755875,
+        0.1323567032814026,
+        0.028224004432559013
+      ],
+      "materialsBound": true,
+      "unityPackageExported": true,
+      "unityPackageBytes": 1968172
     },
     {
       "propId": "hina-ox-cart",
@@ -5637,6 +5901,50 @@
       "unityPackageBytes": 3684141
     },
     {
+      "propId": "salt-shaker",
+      "category": "kitchen",
+      "ok": true,
+      "error": "",
+      "vertexCount": 1310,
+      "triangleCount": 1992,
+      "subMeshCount": 1,
+      "hasUV0": true,
+      "hasUV2": true,
+      "hasValidNormals": true,
+      "boundsMin": [
+        -0.026000000536441803,
+        0.0,
+        -0.026000000536441803
+      ],
+      "boundsMax": [
+        0.026000000536441803,
+        0.08799999952316284,
+        0.026000000536441803
+      ],
+      "dimensionsM": [
+        0.052000001072883606,
+        0.08799999952316284,
+        0.052000001072883606
+      ],
+      "groundedOk": true,
+      "hasLod1": true,
+      "hasCollider": true,
+      "colliderCount": 2,
+      "colliderMin": [
+        -0.026401091367006302,
+        0.0,
+        -0.026000000536441803
+      ],
+      "colliderMax": [
+        0.026401091367006302,
+        0.08799999952316284,
+        0.026000000536441803
+      ],
+      "materialsBound": true,
+      "unityPackageExported": true,
+      "unityPackageBytes": 2596733
+    },
+    {
       "propId": "sardine-platter",
       "category": "setsubun",
       "ok": true,
@@ -5899,6 +6207,50 @@
       "materialsBound": true,
       "unityPackageExported": true,
       "unityPackageBytes": 2222020
+    },
+    {
+      "propId": "shrine-offering-box",
+      "category": "new-year",
+      "ok": true,
+      "error": "",
+      "vertexCount": 4769,
+      "triangleCount": 7276,
+      "subMeshCount": 1,
+      "hasUV0": true,
+      "hasUV2": true,
+      "hasValidNormals": true,
+      "boundsMin": [
+        -0.3400000035762787,
+        0.0,
+        -0.1899999976158142
+      ],
+      "boundsMax": [
+        0.3400000035762787,
+        0.41999998688697815,
+        0.1899999976158142
+      ],
+      "dimensionsM": [
+        0.6800000071525574,
+        0.41999998688697815,
+        0.3799999952316284
+      ],
+      "groundedOk": true,
+      "hasLod1": true,
+      "hasCollider": true,
+      "colliderCount": 1,
+      "colliderMin": [
+        -0.3400000035762787,
+        0.0,
+        -0.1899999976158142
+      ],
+      "colliderMax": [
+        0.3400000035762787,
+        0.41999998688697815,
+        0.1899999976158142
+      ],
+      "materialsBound": true,
+      "unityPackageExported": true,
+      "unityPackageBytes": 11462939
     },
     {
       "propId": "soap-pump-bottle",
@@ -7659,6 +8011,50 @@
       "unityPackageExported": true,
       "unityPackageBytes": 2474985,
       "materialsBound": true
+    },
+    {
+      "propId": "wooden-yoyo",
+      "category": "leisure",
+      "ok": true,
+      "error": "",
+      "vertexCount": 1161,
+      "triangleCount": 1996,
+      "subMeshCount": 1,
+      "hasUV0": true,
+      "hasUV2": true,
+      "hasValidNormals": true,
+      "boundsMin": [
+        -0.028999999165534973,
+        0.0,
+        -0.028999999165534973
+      ],
+      "boundsMax": [
+        0.028999999165534973,
+        0.03700000047683716,
+        0.028999999165534973
+      ],
+      "dimensionsM": [
+        0.057999998331069946,
+        0.03700000047683716,
+        0.057999998331069946
+      ],
+      "groundedOk": true,
+      "hasLod1": true,
+      "hasCollider": true,
+      "colliderCount": 3,
+      "colliderMin": [
+        -0.028999999165534973,
+        0.0,
+        -0.028999999165534973
+      ],
+      "colliderMax": [
+        0.028999999165534973,
+        0.03700000047683716,
+        0.028999999165534973
+      ],
+      "materialsBound": true,
+      "unityPackageExported": true,
+      "unityPackageBytes": 2811733
     },
     {
       "propId": "work-sawhorse",

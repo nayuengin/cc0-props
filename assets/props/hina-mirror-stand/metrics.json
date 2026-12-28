@@ -1,0 +1,215 @@
+{
+  "prop_id": "hina-mirror-stand",
+  "budget_tier": "small",
+  "budget_range_tris": [
+    150,
+    2000
+  ],
+  "triangles": 1982,
+  "polygons": 1156,
+  "vertices": 993,
+  "invalid_vertices": 0,
+  "degenerate_faces": 0,
+  "zero_length_edges": 0,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "loose_vertices": 0,
+  "missing_material_faces": 0,
+  "uv_layers_min": 2,
+  "bbox_min_m": [
+    -0.0415,
+    -0.027,
+    0.0
+  ],
+  "bbox_max_m": [
+    0.0415,
+    0.027,
+    0.13176
+  ],
+  "dimensions_m": [
+    0.083,
+    0.054,
+    0.13176
+  ],
+  "center_of_mass_m": [
+    0.0,
+    0.0005,
+    0.05589
+  ],
+  "stability_margin_m": 0.02645,
+  "wall_mounted": false,
+  "grounded_ok": true,
+  "centered_ok": true,
+  "stable_ok": true,
+  "within_budget": true,
+  "hard_gate_pass": true,
+  "hard_gate_errors": [],
+  "parts": [
+    {
+      "name": "Plum mirror",
+      "triangles": 1982,
+      "vertices": 993,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_hina-mirror-stand"
+      ],
+      "bbox_min_m": [
+        -0.0415,
+        -0.027,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.0415,
+        0.027,
+        0.1318
+      ]
+    }
+  ],
+  "built_at_utc": "2026-12-28T00:49:12.402704+00:00",
+  "blender_version": "4.5.13 LTS",
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "lod1_triangles": 1510,
+  "collider_triangles": 248,
+  "collider_mode": "grounded_convex",
+  "has_glass": false,
+  "has_emission": false,
+  "files": {
+    "fbx": {
+      "name": "hina-mirror-stand.fbx",
+      "bytes": 168332,
+      "sha256": "ee9c7359078734dfa8ecc241fc17fce20ac3d0544e5d122f1c2bea53aedb6525"
+    },
+    "glb": {
+      "name": "hina-mirror-stand.glb",
+      "bytes": 1971380,
+      "sha256": "2b4ce8ef4c6738244912cd740482b62ff4f4a343d0bd0085f0b6035ac658b57e"
+    },
+    "collider": {
+      "name": "hina-mirror-stand_collider.fbx",
+      "bytes": 17388,
+      "sha256": "751931b12a18a4d790ec3c55e8dc5b471d8bc9bc566c887e5b3d11f988aa0819"
+    },
+    "lod1": {
+      "name": "hina-mirror-stand_lod1.fbx",
+      "bytes": 134908,
+      "sha256": "21eba9dd45f074d4e68838c0f0ee3fdc26bb2f8958dc94424f350566d274f5be"
+    }
+  },
+  "textures": {
+    "albedo": {
+      "name": "albedo.png",
+      "bytes": 437046
+    },
+    "roughness": {
+      "name": "roughness.png",
+      "bytes": 378725
+    },
+    "metallic": {
+      "name": "metallic.png",
+      "bytes": 20108
+    },
+    "normal": {
+      "name": "normal.png",
+      "bytes": 446531
+    },
+    "ao": {
+      "name": "ao.png",
+      "bytes": 244199
+    },
+    "metallic_smoothness": {
+      "name": "metallic_smoothness.png",
+      "bytes": 588140
+    }
+  },
+  "reimport": {
+    "fbx": {
+      "ok": true,
+      "file": "hina-mirror-stand.fbx",
+      "file_bytes": 168332,
+      "mesh_objects": 1,
+      "vertices": 993,
+      "triangles": 1982,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_hina-mirror-stand"
+      ],
+      "bbox_min_m": [
+        -0.0415,
+        -0.027,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.0415,
+        0.027,
+        0.13176
+      ],
+      "dimensions_m": [
+        0.083,
+        0.054,
+        0.13176
+      ]
+    },
+    "lod1": {
+      "ok": true,
+      "file": "hina-mirror-stand_lod1.fbx",
+      "file_bytes": 134908,
+      "mesh_objects": 1,
+      "vertices": 757,
+      "triangles": 1510,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_hina-mirror-stand"
+      ],
+      "bbox_min_m": [
+        -0.0415,
+        -0.027,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.0415,
+        0.027,
+        0.13176
+      ],
+      "dimensions_m": [
+        0.083,
+        0.054,
+        0.13176
+      ]
+    },
+    "glb": {
+      "ok": true,
+      "file": "hina-mirror-stand.glb",
+      "file_bytes": 1971380,
+      "mesh_objects": 1,
+      "vertices": 1450,
+      "triangles": 1982,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_hina-mirror-stand"
+      ],
+      "bbox_min_m": [
+        -0.0415,
+        -0.027,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.0415,
+        0.027,
+        0.13176
+      ],
+      "dimensions_m": [
+        0.083,
+        0.054,
+        0.13176
+      ]
+    }
+  }
+}

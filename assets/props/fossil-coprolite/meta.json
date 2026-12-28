@@ -1,0 +1,58 @@
+{
+  "id": "fossil-coprolite",
+  "name_ja": "らせん状の糞石",
+  "name_en": "Spiral Coprolite",
+  "category": "unko",
+  "budget_tier": "small",
+  "tags": [
+    "糞石",
+    "化石",
+    "らせん",
+    "石",
+    "標本",
+    "古生物",
+    "地学",
+    "ふん石",
+    "うんこ",
+    "coprolite",
+    "fossil",
+    "stone",
+    "specimen",
+    "mineral",
+    "spiral"
+  ],
+  "description_ja": "らせん状のひだが残る糞の化石。こげ茶の地に黄土色の小さな粒が混じる。",
+  "description_en": "A small dark coprolite with winding folds, patches of ochre and a narrow tip curling off the ground.",
+  "license": "CC0-1.0",
+  "triangles": 1960,
+  "lod1_triangles": 1400,
+  "collider_triangles": 202,
+  "dimensions_m": [
+    0.0998,
+    0.04343,
+    0.03975
+  ],
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "has_glass": false,
+  "has_emission": false,
+  "formats": [
+    "fbx",
+    "glb",
+    "collider",
+    "lod1",
+    "unitypackage"
+  ],
+  "pbr_maps": [
+    "albedo",
+    "ao",
+    "metallic",
+    "metallic_smoothness",
+    "normal",
+    "roughness"
+  ],
+  "script_path": "scripts/props/unko/fossil-coprolite.py",
+  "hard_gate_pass": true,
+  "unity_verified": true,
+  "unity_version": "2022.3.22f1"
+}

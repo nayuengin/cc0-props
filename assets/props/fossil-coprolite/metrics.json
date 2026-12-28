@@ -1,0 +1,215 @@
+{
+  "prop_id": "fossil-coprolite",
+  "budget_tier": "small",
+  "budget_range_tris": [
+    150,
+    2000
+  ],
+  "triangles": 1960,
+  "polygons": 1008,
+  "vertices": 982,
+  "invalid_vertices": 0,
+  "degenerate_faces": 0,
+  "zero_length_edges": 0,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "loose_vertices": 0,
+  "missing_material_faces": 0,
+  "uv_layers_min": 2,
+  "bbox_min_m": [
+    -0.0499,
+    -0.02172,
+    0.0
+  ],
+  "bbox_max_m": [
+    0.0499,
+    0.02172,
+    0.03975
+  ],
+  "dimensions_m": [
+    0.0998,
+    0.04343,
+    0.03975
+  ],
+  "center_of_mass_m": [
+    -0.01042,
+    -0.00148,
+    0.01653
+  ],
+  "stability_margin_m": 0.01445,
+  "wall_mounted": false,
+  "grounded_ok": true,
+  "centered_ok": true,
+  "stable_ok": true,
+  "within_budget": true,
+  "hard_gate_pass": true,
+  "hard_gate_errors": [],
+  "parts": [
+    {
+      "name": "Spiral",
+      "triangles": 1960,
+      "vertices": 982,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_fossil-coprolite"
+      ],
+      "bbox_min_m": [
+        -0.0499,
+        -0.0217,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.0499,
+        0.0217,
+        0.0397
+      ]
+    }
+  ],
+  "built_at_utc": "2026-12-27T23:21:39.660781+00:00",
+  "blender_version": "4.5.13 LTS",
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "lod1_triangles": 1400,
+  "collider_triangles": 202,
+  "collider_mode": "grounded_convex",
+  "has_glass": false,
+  "has_emission": false,
+  "files": {
+    "fbx": {
+      "name": "fossil-coprolite.fbx",
+      "bytes": 160124,
+      "sha256": "eddeb6c9df7935b2b4547a8f220a6efe95ae198dae49a4e9129511b357dae9ae"
+    },
+    "glb": {
+      "name": "fossil-coprolite.glb",
+      "bytes": 4355148,
+      "sha256": "122b1d07018120177e49f9c79e304eac845c14f48d989df129707cab041bbd32"
+    },
+    "collider": {
+      "name": "fossil-coprolite_collider.fbx",
+      "bytes": 16172,
+      "sha256": "3dac061d8639c793f5b0b512ba23645f8d074d367570778fa8cbaa429ad190eb"
+    },
+    "lod1": {
+      "name": "fossil-coprolite_lod1.fbx",
+      "bytes": 124188,
+      "sha256": "d9f21f8326b53b5cd7bcc58111e4647c572fb327cf0fcc2426f9c53be48daa9f"
+    }
+  },
+  "textures": {
+    "albedo": {
+      "name": "albedo.png",
+      "bytes": 1293195
+    },
+    "roughness": {
+      "name": "roughness.png",
+      "bytes": 569418
+    },
+    "metallic": {
+      "name": "metallic.png",
+      "bytes": 1097
+    },
+    "normal": {
+      "name": "normal.png",
+      "bytes": 1597206
+    },
+    "ao": {
+      "name": "ao.png",
+      "bytes": 387380
+    },
+    "metallic_smoothness": {
+      "name": "metallic_smoothness.png",
+      "bytes": 793793
+    }
+  },
+  "reimport": {
+    "fbx": {
+      "ok": true,
+      "file": "fossil-coprolite.fbx",
+      "file_bytes": 160124,
+      "mesh_objects": 1,
+      "vertices": 982,
+      "triangles": 1960,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_fossil-coprolite"
+      ],
+      "bbox_min_m": [
+        -0.0499,
+        -0.02172,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.0499,
+        0.02172,
+        0.03975
+      ],
+      "dimensions_m": [
+        0.0998,
+        0.04343,
+        0.03975
+      ]
+    },
+    "lod1": {
+      "ok": true,
+      "file": "fossil-coprolite_lod1.fbx",
+      "file_bytes": 124188,
+      "mesh_objects": 1,
+      "vertices": 702,
+      "triangles": 1400,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_fossil-coprolite"
+      ],
+      "bbox_min_m": [
+        -0.0499,
+        -0.02172,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.0499,
+        0.02172,
+        0.03959
+      ],
+      "dimensions_m": [
+        0.0998,
+        0.04343,
+        0.03959
+      ]
+    },
+    "glb": {
+      "ok": true,
+      "file": "fossil-coprolite.glb",
+      "file_bytes": 4355148,
+      "mesh_objects": 1,
+      "vertices": 1102,
+      "triangles": 1960,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_fossil-coprolite"
+      ],
+      "bbox_min_m": [
+        -0.0499,
+        -0.02172,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.0499,
+        0.02172,
+        0.03975
+      ],
+      "dimensions_m": [
+        0.0998,
+        0.04343,
+        0.03975
+      ]
+    }
+  }
+}

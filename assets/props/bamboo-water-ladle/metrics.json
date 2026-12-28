@@ -1,0 +1,215 @@
+{
+  "prop_id": "bamboo-water-ladle",
+  "budget_tier": "small",
+  "budget_range_tris": [
+    150,
+    2000
+  ],
+  "triangles": 1978,
+  "polygons": 1072,
+  "vertices": 991,
+  "invalid_vertices": 0,
+  "degenerate_faces": 0,
+  "zero_length_edges": 0,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "loose_vertices": 0,
+  "missing_material_faces": 0,
+  "uv_layers_min": 2,
+  "bbox_min_m": [
+    -0.16734,
+    -0.048,
+    0.0
+  ],
+  "bbox_max_m": [
+    0.16734,
+    0.048,
+    0.092
+  ],
+  "dimensions_m": [
+    0.33467,
+    0.096,
+    0.092
+  ],
+  "center_of_mass_m": [
+    -0.09604,
+    -0.0,
+    0.04599
+  ],
+  "stability_margin_m": 0.02264,
+  "wall_mounted": false,
+  "grounded_ok": true,
+  "centered_ok": true,
+  "stable_ok": true,
+  "within_budget": true,
+  "hard_gate_pass": true,
+  "hard_gate_errors": [],
+  "parts": [
+    {
+      "name": "Dipper",
+      "triangles": 1978,
+      "vertices": 991,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_bamboo-water-ladle"
+      ],
+      "bbox_min_m": [
+        -0.1673,
+        -0.048,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.1673,
+        0.048,
+        0.092
+      ]
+    }
+  ],
+  "built_at_utc": "2026-12-28T03:53:16.403714+00:00",
+  "blender_version": "4.5.13 LTS",
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "lod1_triangles": 1498,
+  "collider_triangles": 504,
+  "collider_mode": "compound",
+  "has_glass": false,
+  "has_emission": false,
+  "files": {
+    "fbx": {
+      "name": "bamboo-water-ladle.fbx",
+      "bytes": 154860,
+      "sha256": "120b9e9bfaa63cc495e79ea0617f86aa27448419528aad2296a7242307c861f6"
+    },
+    "glb": {
+      "name": "bamboo-water-ladle.glb",
+      "bytes": 3006532,
+      "sha256": "c34350d86dba2503ffbee69b299ced68f0d4ff8c10a065fd3d6927017c2e5c80"
+    },
+    "collider": {
+      "name": "bamboo-water-ladle_collider.fbx",
+      "bytes": 51612,
+      "sha256": "578cc8a7540933223bb4f3088f0118d5c939ca44b0b9107fae68b0145720af1e"
+    },
+    "lod1": {
+      "name": "bamboo-water-ladle_lod1.fbx",
+      "bytes": 124972,
+      "sha256": "b9d2ee80eda76de1d3f4127d778f51167dd7d922287bbca2d6c4a987c283587c"
+    }
+  },
+  "textures": {
+    "albedo": {
+      "name": "albedo.png",
+      "bytes": 907832
+    },
+    "roughness": {
+      "name": "roughness.png",
+      "bytes": 413576
+    },
+    "metallic": {
+      "name": "metallic.png",
+      "bytes": 1097
+    },
+    "normal": {
+      "name": "normal.png",
+      "bytes": 935131
+    },
+    "ao": {
+      "name": "ao.png",
+      "bytes": 280703
+    },
+    "metallic_smoothness": {
+      "name": "metallic_smoothness.png",
+      "bytes": 582987
+    }
+  },
+  "reimport": {
+    "fbx": {
+      "ok": true,
+      "file": "bamboo-water-ladle.fbx",
+      "file_bytes": 154860,
+      "mesh_objects": 1,
+      "vertices": 991,
+      "triangles": 1978,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_bamboo-water-ladle"
+      ],
+      "bbox_min_m": [
+        -0.16734,
+        -0.048,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.16734,
+        0.048,
+        0.092
+      ],
+      "dimensions_m": [
+        0.33467,
+        0.096,
+        0.092
+      ]
+    },
+    "lod1": {
+      "ok": true,
+      "file": "bamboo-water-ladle_lod1.fbx",
+      "file_bytes": 124972,
+      "mesh_objects": 1,
+      "vertices": 751,
+      "triangles": 1498,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_bamboo-water-ladle"
+      ],
+      "bbox_min_m": [
+        -0.16734,
+        -0.048,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.16734,
+        0.048,
+        0.092
+      ],
+      "dimensions_m": [
+        0.33467,
+        0.096,
+        0.092
+      ]
+    },
+    "glb": {
+      "ok": true,
+      "file": "bamboo-water-ladle.glb",
+      "file_bytes": 3006532,
+      "mesh_objects": 1,
+      "vertices": 1165,
+      "triangles": 1978,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_bamboo-water-ladle"
+      ],
+      "bbox_min_m": [
+        -0.16734,
+        -0.048,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.16734,
+        0.048,
+        0.092
+      ],
+      "dimensions_m": [
+        0.33467,
+        0.096,
+        0.092
+      ]
+    }
+  }
+}

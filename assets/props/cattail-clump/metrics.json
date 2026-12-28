@@ -1,0 +1,215 @@
+{
+  "prop_id": "cattail-clump",
+  "budget_tier": "small",
+  "budget_range_tris": [
+    150,
+    2000
+  ],
+  "triangles": 1998,
+  "polygons": 1080,
+  "vertices": 1001,
+  "invalid_vertices": 0,
+  "degenerate_faces": 0,
+  "zero_length_edges": 0,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "loose_vertices": 0,
+  "missing_material_faces": 0,
+  "uv_layers_min": 2,
+  "bbox_min_m": [
+    -0.5197,
+    -0.34343,
+    0.0
+  ],
+  "bbox_max_m": [
+    0.5197,
+    0.34343,
+    1.11
+  ],
+  "dimensions_m": [
+    1.0394,
+    0.68687,
+    1.11
+  ],
+  "center_of_mass_m": [
+    -0.00563,
+    0.00677,
+    0.35928
+  ],
+  "stability_margin_m": 0.10543,
+  "wall_mounted": false,
+  "grounded_ok": true,
+  "centered_ok": true,
+  "stable_ok": true,
+  "within_budget": true,
+  "hard_gate_pass": true,
+  "hard_gate_errors": [],
+  "parts": [
+    {
+      "name": "Bulrushes",
+      "triangles": 1998,
+      "vertices": 1001,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_cattail-clump"
+      ],
+      "bbox_min_m": [
+        -0.5197,
+        -0.3434,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.5197,
+        0.3434,
+        1.11
+      ]
+    }
+  ],
+  "built_at_utc": "2026-12-28T02:21:07.984855+00:00",
+  "blender_version": "4.5.13 LTS",
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "lod1_triangles": 1480,
+  "collider_triangles": 488,
+  "collider_mode": "compound",
+  "has_glass": false,
+  "has_emission": false,
+  "files": {
+    "fbx": {
+      "name": "cattail-clump.fbx",
+      "bytes": 213308,
+      "sha256": "33e7e635fc5968550227377db2157f5b260fa4a009f271ddde517a491793f846"
+    },
+    "glb": {
+      "name": "cattail-clump.glb",
+      "bytes": 3596804,
+      "sha256": "14ba308774c96e2f5309bd3dd27fd8828ca907757c62221c6c5e3a548f3bf3d6"
+    },
+    "collider": {
+      "name": "cattail-clump_collider.fbx",
+      "bytes": 60028,
+      "sha256": "8026449f7375749f598480fa760a813cf8c0d575ed9921889e89b097b5db7a6a"
+    },
+    "lod1": {
+      "name": "cattail-clump_lod1.fbx",
+      "bytes": 75292,
+      "sha256": "4248fdeb1628aff34f0e2e632bbcd714929e29c9a92e3119c4d826be21cce2eb"
+    }
+  },
+  "textures": {
+    "albedo": {
+      "name": "albedo.png",
+      "bytes": 1193496
+    },
+    "roughness": {
+      "name": "roughness.png",
+      "bytes": 404922
+    },
+    "metallic": {
+      "name": "metallic.png",
+      "bytes": 1097
+    },
+    "normal": {
+      "name": "normal.png",
+      "bytes": 1059254
+    },
+    "ao": {
+      "name": "ao.png",
+      "bytes": 424708
+    },
+    "metallic_smoothness": {
+      "name": "metallic_smoothness.png",
+      "bytes": 583206
+    }
+  },
+  "reimport": {
+    "fbx": {
+      "ok": true,
+      "file": "cattail-clump.fbx",
+      "file_bytes": 213308,
+      "mesh_objects": 1,
+      "vertices": 1001,
+      "triangles": 1998,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_cattail-clump"
+      ],
+      "bbox_min_m": [
+        -0.5197,
+        -0.34343,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.5197,
+        0.34343,
+        1.11
+      ],
+      "dimensions_m": [
+        1.0394,
+        0.68687,
+        1.11
+      ]
+    },
+    "lod1": {
+      "ok": true,
+      "file": "cattail-clump_lod1.fbx",
+      "file_bytes": 75292,
+      "mesh_objects": 1,
+      "vertices": 742,
+      "triangles": 1480,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_cattail-clump"
+      ],
+      "bbox_min_m": [
+        -0.5197,
+        -0.34343,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.5197,
+        0.34343,
+        1.11
+      ],
+      "dimensions_m": [
+        1.0394,
+        0.68687,
+        1.11
+      ]
+    },
+    "glb": {
+      "ok": true,
+      "file": "cattail-clump.glb",
+      "file_bytes": 3596804,
+      "mesh_objects": 1,
+      "vertices": 1788,
+      "triangles": 1998,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_cattail-clump"
+      ],
+      "bbox_min_m": [
+        -0.5197,
+        -0.34343,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.5197,
+        0.34343,
+        1.11
+      ],
+      "dimensions_m": [
+        1.0394,
+        0.68687,
+        1.11
+      ]
+    }
+  }
+}

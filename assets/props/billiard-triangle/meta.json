@@ -1,0 +1,59 @@
+{
+  "id": "billiard-triangle",
+  "name_ja": "ビリヤードの三角ラック",
+  "name_en": "Wooden Billiard Triangle",
+  "category": "leisure",
+  "budget_tier": "small",
+  "tags": [
+    "ビリヤード",
+    "ラック",
+    "三角ラック",
+    "トライアングル",
+    "木製",
+    "球",
+    "台",
+    "ゲーム",
+    "遊戯",
+    "pool",
+    "billiards",
+    "triangle",
+    "rack",
+    "snooker",
+    "wood",
+    "game"
+  ],
+  "description_ja": "ビリヤードの球を三角形に並べる木製のラック。外周に濃い色の木を細くはめ込んだ。",
+  "description_en": "A freestanding ash rack with walnut stringing. Lay it flat on the table to arrange fifteen 57.15 mm pool balls.",
+  "license": "CC0-1.0",
+  "triangles": 1952,
+  "lod1_triangles": 936,
+  "collider_triangles": 612,
+  "dimensions_m": [
+    0.31025,
+    0.034,
+    0.27962
+  ],
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "has_glass": false,
+  "has_emission": false,
+  "formats": [
+    "fbx",
+    "glb",
+    "collider",
+    "lod1",
+    "unitypackage"
+  ],
+  "pbr_maps": [
+    "albedo",
+    "ao",
+    "metallic",
+    "metallic_smoothness",
+    "normal",
+    "roughness"
+  ],
+  "script_path": "scripts/props/leisure/billiard-triangle.py",
+  "hard_gate_pass": true,
+  "unity_verified": true,
+  "unity_version": "2022.3.22f1"
+}

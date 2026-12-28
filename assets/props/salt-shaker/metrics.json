@@ -1,0 +1,215 @@
+{
+  "prop_id": "salt-shaker",
+  "budget_tier": "small",
+  "budget_range_tris": [
+    150,
+    2000
+  ],
+  "triangles": 1992,
+  "polygons": 1084,
+  "vertices": 990,
+  "invalid_vertices": 0,
+  "degenerate_faces": 0,
+  "zero_length_edges": 0,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "loose_vertices": 0,
+  "missing_material_faces": 0,
+  "uv_layers_min": 2,
+  "bbox_min_m": [
+    -0.026,
+    -0.026,
+    0.0
+  ],
+  "bbox_max_m": [
+    0.026,
+    0.026,
+    0.088
+  ],
+  "dimensions_m": [
+    0.052,
+    0.052,
+    0.088
+  ],
+  "center_of_mass_m": [
+    -0.0,
+    -0.0,
+    0.03869
+  ],
+  "stability_margin_m": 0.01791,
+  "wall_mounted": false,
+  "grounded_ok": true,
+  "centered_ok": true,
+  "stable_ok": true,
+  "within_budget": true,
+  "hard_gate_pass": true,
+  "hard_gate_errors": [],
+  "parts": [
+    {
+      "name": "Celadon",
+      "triangles": 1992,
+      "vertices": 990,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_salt-shaker"
+      ],
+      "bbox_min_m": [
+        -0.026,
+        -0.026,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.026,
+        0.026,
+        0.088
+      ]
+    }
+  ],
+  "built_at_utc": "2026-12-28T04:19:13.683100+00:00",
+  "blender_version": "4.5.13 LTS",
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "lod1_triangles": 1608,
+  "collider_triangles": 492,
+  "collider_mode": "compound",
+  "has_glass": false,
+  "has_emission": false,
+  "files": {
+    "fbx": {
+      "name": "salt-shaker.fbx",
+      "bytes": 153900,
+      "sha256": "f3dfe35011bd0ca65a5cd26642a6d824cf241f2dc55c57cf592f657e3c68a86e"
+    },
+    "glb": {
+      "name": "salt-shaker.glb",
+      "bytes": 2651448,
+      "sha256": "f43bf06b2bf0e4b898941a0319e9b6134fd32785a999f8a71fe5006e7cc38f8b"
+    },
+    "collider": {
+      "name": "salt-shaker_collider.fbx",
+      "bytes": 20428,
+      "sha256": "a8b97d70129f4a257a9bbf98d9feac0835a8f0855315755b525a3513ffe07afc"
+    },
+    "lod1": {
+      "name": "salt-shaker_lod1.fbx",
+      "bytes": 132092,
+      "sha256": "4a7cf3be292078d2c52fff9d13c0f117a71441c1d089e68969378f127e0048e4"
+    }
+  },
+  "textures": {
+    "albedo": {
+      "name": "albedo.png",
+      "bytes": 810720
+    },
+    "roughness": {
+      "name": "roughness.png",
+      "bytes": 496594
+    },
+    "metallic": {
+      "name": "metallic.png",
+      "bytes": 7121
+    },
+    "normal": {
+      "name": "normal.png",
+      "bytes": 702719
+    },
+    "ao": {
+      "name": "ao.png",
+      "bytes": 140865
+    },
+    "metallic_smoothness": {
+      "name": "metallic_smoothness.png",
+      "bytes": 708872
+    }
+  },
+  "reimport": {
+    "fbx": {
+      "ok": true,
+      "file": "salt-shaker.fbx",
+      "file_bytes": 153900,
+      "mesh_objects": 1,
+      "vertices": 990,
+      "triangles": 1992,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_salt-shaker"
+      ],
+      "bbox_min_m": [
+        -0.026,
+        -0.026,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.026,
+        0.026,
+        0.088
+      ],
+      "dimensions_m": [
+        0.052,
+        0.052,
+        0.088
+      ]
+    },
+    "lod1": {
+      "ok": true,
+      "file": "salt-shaker_lod1.fbx",
+      "file_bytes": 132092,
+      "mesh_objects": 1,
+      "vertices": 798,
+      "triangles": 1608,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_salt-shaker"
+      ],
+      "bbox_min_m": [
+        -0.026,
+        -0.026,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.026,
+        0.026,
+        0.088
+      ],
+      "dimensions_m": [
+        0.052,
+        0.052,
+        0.088
+      ]
+    },
+    "glb": {
+      "ok": true,
+      "file": "salt-shaker.glb",
+      "file_bytes": 2651448,
+      "mesh_objects": 1,
+      "vertices": 1310,
+      "triangles": 1992,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_salt-shaker"
+      ],
+      "bbox_min_m": [
+        -0.026,
+        -0.026,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.026,
+        0.026,
+        0.088
+      ],
+      "dimensions_m": [
+        0.052,
+        0.052,
+        0.088
+      ]
+    }
+  }
+}

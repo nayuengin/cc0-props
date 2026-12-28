@@ -1,0 +1,57 @@
+{
+  "id": "alcohol-burner",
+  "name_ja": "真鍮のアルコールランプ",
+  "name_en": "Brass Spirit Lamp",
+  "category": "laboratory",
+  "budget_tier": "small",
+  "tags": [
+    "アルコールランプ",
+    "実験",
+    "真鍮",
+    "木綿芯",
+    "理科室",
+    "化学",
+    "実験器具",
+    "alcohol",
+    "burner",
+    "brass",
+    "wick",
+    "laboratory",
+    "lamp",
+    "spirit"
+  ],
+  "description_ja": "丸い真鍮タンクの口金から編み目のある木綿の芯がのぞく。芯の先には黒い焦げ跡が残る。",
+  "description_en": "An unlit laboratory spirit lamp with a spun brass reservoir, a grooved collar and a charred cotton wick.",
+  "license": "CC0-1.0",
+  "triangles": 1980,
+  "lod1_triangles": 1584,
+  "collider_triangles": 440,
+  "dimensions_m": [
+    0.08056,
+    0.081,
+    0.1132
+  ],
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "has_glass": false,
+  "has_emission": false,
+  "formats": [
+    "fbx",
+    "glb",
+    "collider",
+    "lod1",
+    "unitypackage"
+  ],
+  "pbr_maps": [
+    "albedo",
+    "ao",
+    "metallic",
+    "metallic_smoothness",
+    "normal",
+    "roughness"
+  ],
+  "script_path": "scripts/props/laboratory/alcohol-burner.py",
+  "hard_gate_pass": true,
+  "unity_verified": true,
+  "unity_version": "2022.3.22f1"
+}

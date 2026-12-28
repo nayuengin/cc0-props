@@ -1,8 +1,8 @@
 {
   "license": "CC0-1.0",
   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
-  "updated_at_utc": "2026-12-27T22:20:24.808051+00:00",
-  "total_verified_assets": 195,
+  "updated_at_utc": "2026-12-28T05:03:50.861849+00:00",
+  "total_verified_assets": 204,
   "policy": "All assets are 100% original procedural 3D geometry and procedural Cycles-baked PBR textures dedicated to CC0 1.0 Public Domain. No non-CC0 material, copyrighted designs, or trademarks are included.",
   "entries": [
     {
@@ -57,6 +57,23 @@
       "adversarial_review_rounds": 1
     },
     {
+      "id": "alcohol-burner",
+      "name_en": "Brass Spirit Lamp",
+      "category": "laboratory",
+      "license": "CC0-1.0",
+      "geometry_source": "Original procedural Blender Python script (zero third-party meshes)",
+      "texture_source": "Original procedural Blender shader nodes baked in Cycles (zero external images)",
+      "source_url": "https://github.com/nayuengin/cc0-props/blob/main/scripts/props/laboratory/alcohol-burner.py",
+      "license_verified_date": "2026-12-28",
+      "modifications": "Modeled from primitives, UV unwrapped, procedural shaders baked to PBR maps, exported as FBX and GLB. No third-party inputs.",
+      "trademark_ip_check": "PASS (generic real-world / original design, no third-party trademarks or IP)",
+      "script_path": "scripts/props/laboratory/alcohol-burner.py",
+      "fbx_sha256": "9a349d4ac981f410e1a931e093e0938b887d04db21a3ebbc52c07d3d53d95c8d",
+      "glb_sha256": "6ae76042d2b932b209e3f879aa004f43130c02fb1d99bfec95e541839595db10",
+      "adversarial_review_verdict": "PASS",
+      "adversarial_review_rounds": 6
+    },
+    {
       "id": "alloy-wheel-tire",
       "name_en": "5-Spoke Alloy Wheel & Radial Tire",
       "category": "vehicle-props",
@@ -89,6 +106,23 @@
       "glb_sha256": "533670aeea25cd515da788793b37452a5889bbeee49e69f7a7291fd33e36916f",
       "adversarial_review_verdict": "PASS",
       "adversarial_review_rounds": 1
+    },
+    {
+      "id": "bamboo-water-ladle",
+      "name_en": "Bamboo Water Ladle",
+      "category": "japanese",
+      "license": "CC0-1.0",
+      "geometry_source": "Original procedural Blender Python script (zero third-party meshes)",
+      "texture_source": "Original procedural Blender shader nodes baked in Cycles (zero external images)",
+      "source_url": "https://github.com/nayuengin/cc0-props/blob/main/scripts/props/japanese/bamboo-water-ladle.py",
+      "license_verified_date": "2026-12-28",
+      "modifications": "Modeled from primitives, UV unwrapped, procedural shaders baked to PBR maps, exported as FBX and GLB. No third-party inputs.",
+      "trademark_ip_check": "PASS (generic real-world / original design, no third-party trademarks or IP)",
+      "script_path": "scripts/props/japanese/bamboo-water-ladle.py",
+      "fbx_sha256": "120b9e9bfaa63cc495e79ea0617f86aa27448419528aad2296a7242307c861f6",
+      "glb_sha256": "c34350d86dba2503ffbee69b299ced68f0d4ff8c10a065fd3d6927017c2e5c80",
+      "adversarial_review_verdict": "PASS",
+      "adversarial_review_rounds": 3
     },
     {
       "id": "bath-salts-jar",
@@ -189,6 +223,23 @@
       "script_path": "scripts/props/vehicle-props/bicycle-wheel-rack.py",
       "fbx_sha256": "513c2bf399c6afa4460e24bcf056f38f91d1f28c747206e8c03f84ea40bf8f39",
       "glb_sha256": "6ca981ae32659e9faff52406e24be3230ca2ba86d018a2fa401b6d8e33b9e080",
+      "adversarial_review_verdict": "PASS",
+      "adversarial_review_rounds": 2
+    },
+    {
+      "id": "billiard-triangle",
+      "name_en": "Wooden Billiard Triangle",
+      "category": "leisure",
+      "license": "CC0-1.0",
+      "geometry_source": "Original procedural Blender Python script (zero third-party meshes)",
+      "texture_source": "Original procedural Blender shader nodes baked in Cycles (zero external images)",
+      "source_url": "https://github.com/nayuengin/cc0-props/blob/main/scripts/props/leisure/billiard-triangle.py",
+      "license_verified_date": "2026-12-28",
+      "modifications": "Modeled from primitives, UV unwrapped, procedural shaders baked to PBR maps, exported as FBX and GLB. No third-party inputs.",
+      "trademark_ip_check": "PASS (generic real-world / original design, no third-party trademarks or IP)",
+      "script_path": "scripts/props/leisure/billiard-triangle.py",
+      "fbx_sha256": "897ff544c74bbc9e9e10c200fe20cc7d0bfe67e7ddc4c5a8570a2590da59196e",
+      "glb_sha256": "c99b9d9a848fa3fb69c09a3cf11d768cc44bdb8bbd15e4aa1a7246b586ccdff5",
       "adversarial_review_verdict": "PASS",
       "adversarial_review_rounds": 2
     },
@@ -429,6 +480,23 @@
       "glb_sha256": "e6cc9ff511c82826b80765358dc009f7d833fa544b6765209180f8c708f26c4b",
       "adversarial_review_verdict": "PASS",
       "adversarial_review_rounds": 1
+    },
+    {
+      "id": "cattail-clump",
+      "name_en": "Cattail Clump",
+      "category": "plants",
+      "license": "CC0-1.0",
+      "geometry_source": "Original procedural Blender Python script (zero third-party meshes)",
+      "texture_source": "Original procedural Blender shader nodes baked in Cycles (zero external images)",
+      "source_url": "https://github.com/nayuengin/cc0-props/blob/main/scripts/props/plants/cattail-clump.py",
+      "license_verified_date": "2026-12-28",
+      "modifications": "Modeled from primitives, UV unwrapped, procedural shaders baked to PBR maps, exported as FBX and GLB. No third-party inputs.",
+      "trademark_ip_check": "PASS (generic real-world / original design, no third-party trademarks or IP)",
+      "script_path": "scripts/props/plants/cattail-clump.py",
+      "fbx_sha256": "33e7e635fc5968550227377db2157f5b260fa4a009f271ddde517a491793f846",
+      "glb_sha256": "14ba308774c96e2f5309bd3dd27fd8828ca907757c62221c6c5e3a548f3bf3d6",
+      "adversarial_review_verdict": "PASS",
+      "adversarial_review_rounds": 6
     },
     {
       "id": "ceramic-mug-speckled",
@@ -907,6 +975,23 @@
       "adversarial_review_rounds": 2
     },
     {
+      "id": "fossil-coprolite",
+      "name_en": "Spiral Coprolite",
+      "category": "unko",
+      "license": "CC0-1.0",
+      "geometry_source": "Original procedural Blender Python script (zero third-party meshes)",
+      "texture_source": "Original procedural Blender shader nodes baked in Cycles (zero external images)",
+      "source_url": "https://github.com/nayuengin/cc0-props/blob/main/scripts/props/unko/fossil-coprolite.py",
+      "license_verified_date": "2026-12-27",
+      "modifications": "Modeled from primitives, UV unwrapped, procedural shaders baked to PBR maps, exported as FBX and GLB. No third-party inputs.",
+      "trademark_ip_check": "PASS (generic real-world / original design, no third-party trademarks or IP)",
+      "script_path": "scripts/props/unko/fossil-coprolite.py",
+      "fbx_sha256": "eddeb6c9df7935b2b4547a8f220a6efe95ae198dae49a4e9129511b357dae9ae",
+      "glb_sha256": "122b1d07018120177e49f9c79e304eac845c14f48d989df129707cab041bbd32",
+      "adversarial_review_verdict": "PASS",
+      "adversarial_review_rounds": 3
+    },
+    {
       "id": "freestanding-whiteboard",
       "name_en": "Double-Sided Mobile Whiteboard",
       "category": "office",
@@ -1143,6 +1228,23 @@
       "glb_sha256": "06bed17e880f1b91253f321aae60a3033affdeaa8833462c09272a8c1fcf1e4a",
       "adversarial_review_verdict": "PASS",
       "adversarial_review_rounds": 2
+    },
+    {
+      "id": "hina-mirror-stand",
+      "name_en": "Hina Doll Dressing Mirror",
+      "category": "hinamatsuri",
+      "license": "CC0-1.0",
+      "geometry_source": "Original procedural Blender Python script (zero third-party meshes)",
+      "texture_source": "Original procedural Blender shader nodes baked in Cycles (zero external images)",
+      "source_url": "https://github.com/nayuengin/cc0-props/blob/main/scripts/props/hinamatsuri/hina-mirror-stand.py",
+      "license_verified_date": "2026-12-28",
+      "modifications": "Modeled from primitives, UV unwrapped, procedural shaders baked to PBR maps, exported as FBX and GLB. No third-party inputs.",
+      "trademark_ip_check": "PASS (generic real-world / original design, no third-party trademarks or IP)",
+      "script_path": "scripts/props/hinamatsuri/hina-mirror-stand.py",
+      "fbx_sha256": "ee9c7359078734dfa8ecc241fc17fce20ac3d0544e5d122f1c2bea53aedb6525",
+      "glb_sha256": "2b4ce8ef4c6738244912cd740482b62ff4f4a343d0bd0085f0b6035ac658b57e",
+      "adversarial_review_verdict": "PASS",
+      "adversarial_review_rounds": 3
     },
     {
       "id": "hina-ox-cart",
@@ -2386,6 +2488,23 @@
       "adversarial_review_rounds": 2
     },
     {
+      "id": "salt-shaker",
+      "name_en": "Porcelain Salt Shaker",
+      "category": "kitchen",
+      "license": "CC0-1.0",
+      "geometry_source": "Original procedural Blender Python script (zero third-party meshes)",
+      "texture_source": "Original procedural Blender shader nodes baked in Cycles (zero external images)",
+      "source_url": "https://github.com/nayuengin/cc0-props/blob/main/scripts/props/kitchen/salt-shaker.py",
+      "license_verified_date": "2026-12-28",
+      "modifications": "Modeled from primitives, UV unwrapped, procedural shaders baked to PBR maps, exported as FBX and GLB. No third-party inputs.",
+      "trademark_ip_check": "PASS (generic real-world / original design, no third-party trademarks or IP)",
+      "script_path": "scripts/props/kitchen/salt-shaker.py",
+      "fbx_sha256": "f3dfe35011bd0ca65a5cd26642a6d824cf241f2dc55c57cf592f657e3c68a86e",
+      "glb_sha256": "f43bf06b2bf0e4b898941a0319e9b6134fd32785a999f8a71fe5006e7cc38f8b",
+      "adversarial_review_verdict": "PASS",
+      "adversarial_review_rounds": 3
+    },
+    {
       "id": "sardine-platter",
       "name_en": "Grilled Sardines on a Stoneware Platter",
       "category": "setsubun",
@@ -2486,6 +2605,23 @@
       "glb_sha256": "120d7e3d27e6c7f30e0d7b56e7ba78da9b146a668469c97df2101b5c11ac5086",
       "adversarial_review_verdict": "PASS",
       "adversarial_review_rounds": 2
+    },
+    {
+      "id": "shrine-offering-box",
+      "name_en": "Shrine Offering Box",
+      "category": "new-year",
+      "license": "CC0-1.0",
+      "geometry_source": "Original procedural Blender Python script (zero third-party meshes)",
+      "texture_source": "Original procedural Blender shader nodes baked in Cycles (zero external images)",
+      "source_url": "https://github.com/nayuengin/cc0-props/blob/main/scripts/props/new-year/shrine-offering-box.py",
+      "license_verified_date": "2026-12-27",
+      "modifications": "Modeled from primitives, UV unwrapped, procedural shaders baked to PBR maps, exported as FBX and GLB. No third-party inputs.",
+      "trademark_ip_check": "PASS (generic real-world / original design, no third-party trademarks or IP)",
+      "script_path": "scripts/props/new-year/shrine-offering-box.py",
+      "fbx_sha256": "6c3c7b2c60b7a7b8b5960473f44c5be0495cd894af1d59154d7544ac6b9306c7",
+      "glb_sha256": "7afad4f10a76776d6eb66a33e0ad9fdcb8c2b223ca77d484570405ad4c8849eb",
+      "adversarial_review_verdict": "PASS",
+      "adversarial_review_rounds": 3
     },
     {
       "id": "soap-pump-bottle",
@@ -3234,6 +3370,23 @@
       "glb_sha256": "bd1a873c85074e1ba6092e414d9cd3f9a6db7fad28d0f0e6c83e9707f6c92a0c",
       "adversarial_review_verdict": "PASS",
       "adversarial_review_rounds": 2
+    },
+    {
+      "id": "wooden-yoyo",
+      "name_en": "Wooden Yo-Yo",
+      "category": "leisure",
+      "license": "CC0-1.0",
+      "geometry_source": "Original procedural Blender Python script (zero third-party meshes)",
+      "texture_source": "Original procedural Blender shader nodes baked in Cycles (zero external images)",
+      "source_url": "https://github.com/nayuengin/cc0-props/blob/main/scripts/props/leisure/wooden-yoyo.py",
+      "license_verified_date": "2026-12-28",
+      "modifications": "Modeled from primitives, UV unwrapped, procedural shaders baked to PBR maps, exported as FBX and GLB. No third-party inputs.",
+      "trademark_ip_check": "PASS (generic real-world / original design, no third-party trademarks or IP)",
+      "script_path": "scripts/props/leisure/wooden-yoyo.py",
+      "fbx_sha256": "1e95a5a9895b3df9ed14249027dfb4e843f4714cca7752804475bd2f5c060239",
+      "glb_sha256": "a8f53bea567a5c8db8e1a1d64ef5171edfd9955174b506465485506a3d428888",
+      "adversarial_review_verdict": "PASS",
+      "adversarial_review_rounds": 5
     },
     {
       "id": "work-sawhorse",

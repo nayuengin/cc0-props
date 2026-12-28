@@ -1,0 +1,215 @@
+{
+  "prop_id": "shrine-offering-box",
+  "budget_tier": "furniture",
+  "budget_range_tris": [
+    600,
+    8000
+  ],
+  "triangles": 7276,
+  "polygons": 4136,
+  "vertices": 3614,
+  "invalid_vertices": 0,
+  "degenerate_faces": 0,
+  "zero_length_edges": 0,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "loose_vertices": 0,
+  "missing_material_faces": 0,
+  "uv_layers_min": 2,
+  "bbox_min_m": [
+    -0.34,
+    -0.19,
+    0.0
+  ],
+  "bbox_max_m": [
+    0.34,
+    0.19,
+    0.42
+  ],
+  "dimensions_m": [
+    0.68,
+    0.38,
+    0.42
+  ],
+  "center_of_mass_m": [
+    0.0,
+    -0.00025,
+    0.21924
+  ],
+  "stability_margin_m": 0.18875,
+  "wall_mounted": false,
+  "grounded_ok": true,
+  "centered_ok": true,
+  "stable_ok": true,
+  "within_budget": true,
+  "hard_gate_pass": true,
+  "hard_gate_errors": [],
+  "parts": [
+    {
+      "name": "Offering chest",
+      "triangles": 7276,
+      "vertices": 3614,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_shrine-offering-box"
+      ],
+      "bbox_min_m": [
+        -0.34,
+        -0.19,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.34,
+        0.19,
+        0.42
+      ]
+    }
+  ],
+  "built_at_utc": "2026-12-27T23:39:50.901523+00:00",
+  "blender_version": "4.5.13 LTS",
+  "texture_resolution": 2048,
+  "has_lod1": true,
+  "lod1_triangles": 5708,
+  "collider_triangles": 20,
+  "collider_mode": "grounded_convex",
+  "has_glass": false,
+  "has_emission": false,
+  "files": {
+    "fbx": {
+      "name": "shrine-offering-box.fbx",
+      "bytes": 454412,
+      "sha256": "6c3c7b2c60b7a7b8b5960473f44c5be0495cd894af1d59154d7544ac6b9306c7"
+    },
+    "glb": {
+      "name": "shrine-offering-box.glb",
+      "bytes": 11870852,
+      "sha256": "7afad4f10a76776d6eb66a33e0ad9fdcb8c2b223ca77d484570405ad4c8849eb"
+    },
+    "collider": {
+      "name": "shrine-offering-box_collider.fbx",
+      "bytes": 11836,
+      "sha256": "184753cfe4038d3e9494e4fe2d4a3fe740e5b71150a89758ad2d14c4e452dcf6"
+    },
+    "lod1": {
+      "name": "shrine-offering-box_lod1.fbx",
+      "bytes": 349788,
+      "sha256": "1919af102779cfa377922236688625bdbb582e25287a3510e8ed070ef339eb15"
+    }
+  },
+  "textures": {
+    "albedo": {
+      "name": "albedo.png",
+      "bytes": 3679900
+    },
+    "roughness": {
+      "name": "roughness.png",
+      "bytes": 1807295
+    },
+    "metallic": {
+      "name": "metallic.png",
+      "bytes": 16867
+    },
+    "normal": {
+      "name": "normal.png",
+      "bytes": 3446763
+    },
+    "ao": {
+      "name": "ao.png",
+      "bytes": 1086838
+    },
+    "metallic_smoothness": {
+      "name": "metallic_smoothness.png",
+      "bytes": 2594139
+    }
+  },
+  "reimport": {
+    "fbx": {
+      "ok": true,
+      "file": "shrine-offering-box.fbx",
+      "file_bytes": 454412,
+      "mesh_objects": 1,
+      "vertices": 3614,
+      "triangles": 7276,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_shrine-offering-box"
+      ],
+      "bbox_min_m": [
+        -0.34,
+        -0.19,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.34,
+        0.19,
+        0.42
+      ],
+      "dimensions_m": [
+        0.68,
+        0.38,
+        0.42
+      ]
+    },
+    "lod1": {
+      "ok": true,
+      "file": "shrine-offering-box_lod1.fbx",
+      "file_bytes": 349788,
+      "mesh_objects": 1,
+      "vertices": 2830,
+      "triangles": 5708,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_shrine-offering-box"
+      ],
+      "bbox_min_m": [
+        -0.34,
+        -0.19,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.34,
+        0.19,
+        0.42
+      ],
+      "dimensions_m": [
+        0.68,
+        0.38,
+        0.42
+      ]
+    },
+    "glb": {
+      "ok": true,
+      "file": "shrine-offering-box.glb",
+      "file_bytes": 11870852,
+      "mesh_objects": 1,
+      "vertices": 4769,
+      "triangles": 7276,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_shrine-offering-box"
+      ],
+      "bbox_min_m": [
+        -0.34,
+        -0.19,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.34,
+        0.19,
+        0.42
+      ],
+      "dimensions_m": [
+        0.68,
+        0.38,
+        0.42
+      ]
+    }
+  }
+}
