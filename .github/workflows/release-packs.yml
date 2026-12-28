@@ -94,11 +94,34 @@ jobs:
             })
             if (!draft.draft || !draft.id || draft.tag_name !== tag) throw new Error('Unexpected draft')
             const release = { ...repo, release_id: draft.id }
+            async function verifyDraft() {
+              const { data: current } = await api.getRelease(release)
+              if (current.id !== draft.id || current.draft !== true || current.tag_name !== tag) {
+                throw new Error('Release draft changed')
+              }
+            }
+            function matches(asset, name) {
+              return asset?.state === 'uploaded' && asset.size === manifest[name].bytes &&
+                asset.digest === 'sha256:' + manifest[name].sha256
+            }
             for (const name of names) {
-              await api.uploadReleaseAsset({
+              const upload = () => api.uploadReleaseAsset({
                 ...release, name, data: fs.readFileSync(dir + name),
                 headers: { 'content-type': 'application/zip', 'content-length': manifest[name].bytes }
               })
+              try {
+                await upload()
+              } catch (error) {
+                // Losing the response does not tell us whether GitHub stored the ZIP.
+                if (error.status !== 500 || error.message !== 'fetch failed') throw error
+                await new Promise(resolve => setTimeout(resolve, 15000))
+                const assets = await github.paginate(api.listReleaseAssets, { ...release, per_page: 100 })
+                await verifyTag()
+                await verifyDraft()
+                const found = assets.filter(a => a.name === name)
+                if (!found.length) await upload()
+                else if (found.length !== 1 || !matches(found[0], name)) throw error
+              }
             }
             async function verifyAssets() {
               const assets = await github.paginate(api.listReleaseAssets, { ...release, per_page: 100 })
@@ -106,8 +129,7 @@ jobs:
               if (assets.length !== names.length) throw new Error('Unexpected asset count')
               for (const name of names) {
                 const asset = byName.get(name)
-                if (asset?.state !== 'uploaded' || asset.size !== manifest[name].bytes ||
-                    asset.digest !== 'sha256:' + manifest[name].sha256) {
+                if (!matches(asset, name)) {
                   throw new Error('Missing or inconsistent asset: ' + name)
                 }
               }
@@ -116,8 +138,5 @@ jobs:
             await verifyTag()
             // The draft can change while the tag is checked. Re-read every page, then the draft itself.
             await verifyAssets()
-            const { data: current } = await api.getRelease(release)
-            if (current.id !== draft.id || current.draft !== true || current.tag_name !== tag) {
-              throw new Error('Release draft changed')
-            }
+            await verifyDraft()
             await api.updateRelease({ ...release, draft: false })

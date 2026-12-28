@@ -4,7 +4,7 @@
 > Repository: https://github.com/nayuengin/cc0-props
 > License: CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/) — Commercial use OK, modification & redistribution OK, no credit/attribution required.
 > Curator: nayuengin (https://github.com/nayuengin)
-> Total Models: 195 across 21 categories (Release v1.6.3)
+> Total Models: 195 across 21 categories (Release v1.6.4)
 
 ## 1. Technical Standards Unified Across All Models
 
