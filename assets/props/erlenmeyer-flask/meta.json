@@ -1,0 +1,57 @@
+{
+  "id": "erlenmeyer-flask",
+  "name_ja": "三角フラスコ",
+  "name_en": "Erlenmeyer Flask",
+  "category": "laboratory",
+  "budget_tier": "small",
+  "tags": [
+    "三角フラスコ",
+    "フラスコ",
+    "実験器具",
+    "ガラス",
+    "目盛り",
+    "理科室",
+    "化学",
+    "erlenmeyer",
+    "flask",
+    "conical flask",
+    "glassware",
+    "graduations",
+    "laboratory",
+    "chemistry"
+  ],
+  "description_ja": "口を丸く仕上げた細口の三角フラスコ。側面に青い目盛りと書き込み用の白い楕円がある。",
+  "description_en": "A narrow-necked glass flask with a rolled rim, nine blue graduations and a white oval for labeling.",
+  "license": "CC0-1.0",
+  "triangles": 1944,
+  "lod1_triangles": 1296,
+  "collider_triangles": 468,
+  "dimensions_m": [
+    0.086,
+    0.086,
+    0.144
+  ],
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "has_glass": false,
+  "has_emission": false,
+  "formats": [
+    "fbx",
+    "glb",
+    "collider",
+    "lod1",
+    "unitypackage"
+  ],
+  "pbr_maps": [
+    "albedo",
+    "ao",
+    "metallic",
+    "metallic_smoothness",
+    "normal",
+    "roughness"
+  ],
+  "script_path": "scripts/props/laboratory/erlenmeyer-flask.py",
+  "hard_gate_pass": true,
+  "unity_verified": true,
+  "unity_version": "2022.3.22f1"
+}

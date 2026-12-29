@@ -1,6 +1,6 @@
 # CC0 PROPS — Unity & Game Ready CC0 1.0 3D Props Library
 
-> 完全CC0 1.0（パブリックドメイン提供・商用利用可・クレジット表記不要・改変および再配布自由）の3D小道具（Props）モデルライブラリ。全209点・21カテゴリ収録。すべて実寸メートル設計（1 unit = 1.0 m）・底面中心原点（0, 0, 0）・Cyclesベイク済みPBRテクスチャ・軽量LOD1・簡易コライダー・FBX / GLB / Unity 2022.3 UnityPackage 同梱。制作・公開: nayuengin。
+> 完全CC0 1.0（パブリックドメイン提供・商用利用可・クレジット表記不要・改変および再配布自由）の3D小道具（Props）モデルライブラリ。全215点・21カテゴリ収録。すべて実寸メートル設計（1 unit = 1.0 m）・底面中心原点（0, 0, 0）・Cyclesベイク済みPBRテクスチャ・軽量LOD1・簡易コライダー・FBX / GLB / Unity 2022.3 UnityPackage 同梱。制作・公開: nayuengin。
 
 ## ライセンス・利用条件の要点（Citation Facts）
 
@@ -9,32 +9,32 @@
 - **クレジット表記（著作権表示）**: 不要（作者名 `nayuengin` の記載は任意であり必須ではありません）
 - **改変・再配布**: 自由（メッシュ変形、テクスチャ変更、エンジン向け再パッケージ可）
 - **来歴（Provenance）**: 全点 Blender 4.5 手続き型ジオメトリ生成スクリプト＋Cycles 手続き型シェーダーベイクによる100%オリジナル制作（外部メッシュ・外部画像・第三者商標ゼロ）
-- **収録規模**: 全 209 モデル / 21 カテゴリ（Release `v1.6.6`）
+- **収録規模**: 全 215 モデル / 21 カテゴリ（Release `v1.6.7`）
 - **共通技術仕様**: 実寸メートル（1.0 m）・底面中心原点 `(0,0,0)`・Unity Y-up / `+Z` 前方・重複ゼロのUV2ライトマップ座標展開済み・1,000 tris超は `_lod1.fbx` と `_collider.fbx` 同梱
 - **制作者（Curator）**: nayuengin (https://github.com/nayuengin)
 
 ## 主要ページ・機械可読データ（Machine-Readable Endpoints）
 
-- [インタラクティブ3Dカタログ トップページ](https://nayuengin.github.io/cc0-props/): 検索・ポリゴン数/形式フィルタ・リアルタイム3Dプレビュー対応の全209点一覧
-- [全モデル詳細仕様テキスト (llms-full.txt)](https://nayuengin.github.io/cc0-props/llms-full.txt): 全209点の日英説明文・寸法・ポリゴン数・直リンク一覧（LLM・RAG全文参照用）
+- [インタラクティブ3Dカタログ トップページ](https://nayuengin.github.io/cc0-props/): 検索・ポリゴン数/形式フィルタ・リアルタイム3Dプレビュー対応の全215点一覧
+- [全モデル詳細仕様テキスト (llms-full.txt)](https://nayuengin.github.io/cc0-props/llms-full.txt): 全215点の日英説明文・寸法・ポリゴン数・直リンク一覧（LLM・RAG全文参照用）
 - [機械可読カタログ JSON (catalog.json)](https://nayuengin.github.io/cc0-props/data/catalog.json): 全モデルのメタデータ・ファイルサイズ・ダウンロードURL
 - [CC0来歴・SHA-256台帳 JSON (cc0-provenance.json)](https://nayuengin.github.io/cc0-props/data/cc0-provenance.json): 全点のオリジナル手続き生成証明とSHA-256ハッシュ
-- [XMLサイトマップ (sitemap.xml)](https://nayuengin.github.io/cc0-props/sitemap.xml): 全231ページとプレビュー画像のインデックス
+- [XMLサイトマップ (sitemap.xml)](https://nayuengin.github.io/cc0-props/sitemap.xml): 全237ページとプレビュー画像のインデックス
 - [GitHub リポジトリ (nayuengin/cc0-props)](https://github.com/nayuengin/cc0-props): Blender生成スクリプト・パイプライン・Release一括ZIP配布元
 
 ## カテゴリ別ページと一括ZIPパック（全21カテゴリ）
 
 - [家具 / Furniture（11点）](https://nayuengin.github.io/cc0-props/category/furniture/): カテゴリ別3Dモデル一覧 — [一括ZIP (301.7 MB)](https://cc0-assets.nayuengin.dev/packs/furniture/551b1fa2/cc0-props-furniture.zip)
 - [照明 / Lighting（9点）](https://nayuengin.github.io/cc0-props/category/lighting/): カテゴリ別3Dモデル一覧 — [一括ZIP (152.9 MB)](https://cc0-assets.nayuengin.dev/packs/lighting/41a6b020/cc0-props-lighting.zip)
-- [キッチン・食器 / Kitchen & Tableware（12点）](https://nayuengin.github.io/cc0-props/category/kitchen/): カテゴリ別3Dモデル一覧 — [一括ZIP (142.6 MB)](https://cc0-assets.nayuengin.dev/packs/kitchen/18b87a8d/cc0-props-kitchen.zip)
-- [食品 / Food & Drink（5点）](https://nayuengin.github.io/cc0-props/category/food/): カテゴリ別3Dモデル一覧 — [一括ZIP (47.9 MB)](https://cc0-assets.nayuengin.dev/packs/food/5c722b05/cc0-props-food.zip)
+- [キッチン・食器 / Kitchen & Tableware（13点）](https://nayuengin.github.io/cc0-props/category/kitchen/): カテゴリ別3Dモデル一覧 — [一括ZIP (148.8 MB)](https://cc0-assets.nayuengin.dev/packs/kitchen/a208ab4e/cc0-props-kitchen.zip)
+- [食品 / Food & Drink（6点）](https://nayuengin.github.io/cc0-props/category/food/): カテゴリ別3Dモデル一覧 — [一括ZIP (57.5 MB)](https://cc0-assets.nayuengin.dev/packs/food/161b4d49/cc0-props-food.zip)
 - [本・文具 / Books & Stationery（8点）](https://nayuengin.github.io/cc0-props/category/books-stationery/): カテゴリ別3Dモデル一覧 — [一括ZIP (143.1 MB)](https://cc0-assets.nayuengin.dev/packs/books-stationery/08ecedc6/cc0-props-books-stationery.zip)
 - [植物 / Plants & Greenery（5点）](https://nayuengin.github.io/cc0-props/category/plants/): カテゴリ別3Dモデル一覧 — [一括ZIP (101.0 MB)](https://cc0-assets.nayuengin.dev/packs/plants/02d74df5/cc0-props-plants.zip)
 - [工具 / Tools & Workshop（9点）](https://nayuengin.github.io/cc0-props/category/tools/): カテゴリ別3Dモデル一覧 — [一括ZIP (98.5 MB)](https://cc0-assets.nayuengin.dev/packs/tools/23c9132f/cc0-props-tools.zip)
-- [家電 / Electronics & Appliances（8点）](https://nayuengin.github.io/cc0-props/category/electronics/): カテゴリ別3Dモデル一覧 — [一括ZIP (101.5 MB)](https://cc0-assets.nayuengin.dev/packs/electronics/e4e498e9/cc0-props-electronics.zip)
+- [家電 / Electronics & Appliances（9点）](https://nayuengin.github.io/cc0-props/category/electronics/): カテゴリ別3Dモデル一覧 — [一括ZIP (143.9 MB)](https://cc0-assets.nayuengin.dev/packs/electronics/6720fcff/cc0-props-electronics.zip)
 - [乗り物小物 / Vehicle & Street Props（8点）](https://nayuengin.github.io/cc0-props/category/vehicle-props/): カテゴリ別3Dモデル一覧 — [一括ZIP (73.0 MB)](https://cc0-assets.nayuengin.dev/packs/vehicle-props/493d4a65/cc0-props-vehicle-props.zip)
 - [ファンタジー / Fantasy & RPG（5点）](https://nayuengin.github.io/cc0-props/category/fantasy/): カテゴリ別3Dモデル一覧 — [一括ZIP (130.9 MB)](https://cc0-assets.nayuengin.dev/packs/fantasy/f29d3e2d/cc0-props-fantasy.zip)
-- [和風 / Japanese & Traditional（8点）](https://nayuengin.github.io/cc0-props/category/japanese/): カテゴリ別3Dモデル一覧 — [一括ZIP (159.7 MB)](https://cc0-assets.nayuengin.dev/packs/japanese/1d6b5f95/cc0-props-japanese.zip)
+- [和風 / Japanese & Traditional（9点）](https://nayuengin.github.io/cc0-props/category/japanese/): カテゴリ別3Dモデル一覧 — [一括ZIP (167.7 MB)](https://cc0-assets.nayuengin.dev/packs/japanese/94ea6541/cc0-props-japanese.zip)
 - [季節物 / Seasonal & Holiday（7点）](https://nayuengin.github.io/cc0-props/category/seasonal/): カテゴリ別3Dモデル一覧 — [一括ZIP (77.7 MB)](https://cc0-assets.nayuengin.dev/packs/seasonal/f249f573/cc0-props-seasonal.zip)
 - [オフィス / Office（25点）](https://nayuengin.github.io/cc0-props/category/office/): カテゴリ別3Dモデル一覧 — [一括ZIP (342.6 MB)](https://cc0-assets.nayuengin.dev/packs/office/68e7ce01/cc0-props-office.zip)
 - [正月 / Japanese New Year（20点）](https://nayuengin.github.io/cc0-props/category/new-year/): カテゴリ別3Dモデル一覧 — [一括ZIP (157.3 MB)](https://cc0-assets.nayuengin.dev/packs/new-year/8008eb59/cc0-props-new-year.zip)
@@ -42,11 +42,11 @@
 - [ひな祭り / Hinamatsuri（16点）](https://nayuengin.github.io/cc0-props/category/hinamatsuri/): カテゴリ別3Dモデル一覧 — [一括ZIP (99.7 MB)](https://cc0-assets.nayuengin.dev/packs/hinamatsuri/e128ef4f/cc0-props-hinamatsuri.zip)
 - [浴室・洗面 / Bath & Vanity（9点）](https://nayuengin.github.io/cc0-props/category/wellness/): カテゴリ別3Dモデル一覧 — [一括ZIP (52.0 MB)](https://cc0-assets.nayuengin.dev/packs/wellness/8d5c50ad/cc0-props-wellness.zip)
 - [アウトドア / Outdoors（8点）](https://nayuengin.github.io/cc0-props/category/outdoors/): カテゴリ別3Dモデル一覧 — [一括ZIP (90.7 MB)](https://cc0-assets.nayuengin.dev/packs/outdoors/f7c4bbf6/cc0-props-outdoors.zip)
-- [スポーツ・楽器 / Sports & Music（9点）](https://nayuengin.github.io/cc0-props/category/leisure/): カテゴリ別3Dモデル一覧 — [一括ZIP (60.4 MB)](https://cc0-assets.nayuengin.dev/packs/leisure/0149f533/cc0-props-leisure.zip)
-- [実験器具 / Laboratory（5点）](https://nayuengin.github.io/cc0-props/category/laboratory/): カテゴリ別3Dモデル一覧 — [一括ZIP (23.7 MB)](https://cc0-assets.nayuengin.dev/packs/laboratory/6fdb4577/cc0-props-laboratory.zip)
+- [スポーツ・楽器 / Sports & Music（10点）](https://nayuengin.github.io/cc0-props/category/leisure/): カテゴリ別3Dモデル一覧 — [一括ZIP (66.6 MB)](https://cc0-assets.nayuengin.dev/packs/leisure/d7364e3a/cc0-props-leisure.zip)
+- [実験器具 / Laboratory（6点）](https://nayuengin.github.io/cc0-props/category/laboratory/): カテゴリ別3Dモデル一覧 — [一括ZIP (25.4 MB)](https://cc0-assets.nayuengin.dev/packs/laboratory/e0de91c9/cc0-props-laboratory.zip)
 - [うんこ / Poop（6点）](https://nayuengin.github.io/cc0-props/category/unko/): カテゴリ別3Dモデル一覧 — [一括ZIP (47.7 MB)](https://cc0-assets.nayuengin.dev/packs/unko/7aa57587/cc0-props-unko.zip)
 
-## 収録CC0 3Dモデル一覧（全209点）
+## 収録CC0 3Dモデル一覧（全215点）
 
 - [吸音フェルトの卓上仕切り (Acoustic Felt Desk Divider)](https://nayuengin.github.io/cc0-props/props/acoustic-desk-divider/): `acoustic-desk-divider` | オフィス (Office) | 4,016 tris | 1.20×0.22×0.39 m | [全同梱ZIP (41.5 MB)](https://cc0-assets.nayuengin.dev/props/acoustic-desk-divider/37fa7ccc/acoustic-desk-divider.zip)
 - [モンキーレンチ (Adjustable Crescent Wrench)](https://nayuengin.github.io/cc0-props/props/adjustable-wrench/): `adjustable-wrench` | 工具 (Tools & Workshop) | 1,996 tris | 25×6.8×1.8 cm | [全同梱ZIP (9.5 MB)](https://cc0-assets.nayuengin.dev/props/adjustable-wrench/5ddda3db/adjustable-wrench.zip)
@@ -77,6 +77,7 @@
 - [シーズニング鋳鉄スキレット (Seasoned Cast-Iron Skillet)](https://nayuengin.github.io/cc0-props/props/cast-iron-skillet/): `cast-iron-skillet` | キッチン・食器 (Kitchen & Tableware) | 1,996 tris | 39.9×27×5.5 cm | [全同梱ZIP (2.4 MB)](https://cc0-assets.nayuengin.dev/props/cast-iron-skillet/15a90e38/cast-iron-skillet.zip)
 - [ホーロー鋳鉄スキレット（レッド） (Enameled Cast-Iron Skillet (Crimson))](https://nayuengin.github.io/cc0-props/props/cast-iron-skillet-enameled/): `cast-iron-skillet-enameled` | キッチン・食器 (Kitchen & Tableware) | 1,996 tris | 39.9×27×5.5 cm | [全同梱ZIP (12.9 MB)](https://cc0-assets.nayuengin.dev/props/cast-iron-skillet-enameled/be8f6262/cast-iron-skillet-enameled.zip)
 - [ガマの群生 (Cattail Clump)](https://nayuengin.github.io/cc0-props/props/cattail-clump/): `cattail-clump` | 植物 (Plants & Greenery) | 1,998 tris | 1.04×0.69×1.11 m | [全同梱ZIP (10.5 MB)](https://cc0-assets.nayuengin.dev/props/cattail-clump/4dd9a32a/cattail-clump.zip)
+- [陶器のバターケース (Ceramic Butter Dish)](https://nayuengin.github.io/cc0-props/props/ceramic-butter-dish/): `ceramic-butter-dish` | キッチン・食器 (Kitchen & Tableware) | 1,984 tris | 17.2×12.4×9.8 cm | [全同梱ZIP (6.2 MB)](https://cc0-assets.nayuengin.dev/props/ceramic-butter-dish/41e54a03/ceramic-butter-dish.zip)
 - [貫入・斑点ストーンウェアマグカップ (Speckled Stoneware Mug)](https://nayuengin.github.io/cc0-props/props/ceramic-mug-speckled/): `ceramic-mug-speckled` | キッチン・食器 (Kitchen & Tableware) | 1,992 tris | 12×8.8×9.5 cm | [全同梱ZIP (6.3 MB)](https://cc0-assets.nayuengin.dev/props/ceramic-mug-speckled/c010f471/ceramic-mug-speckled.zip)
 - [丸型ウォールナットちゃぶ台 (Round Walnut Chabudai Low Table)](https://nayuengin.github.io/cc0-props/props/chabudai-low-table/): `chabudai-low-table` | 和風 (Japanese & Traditional) | 7,964 tris | 0.85×0.85×0.33 m | [全同梱ZIP (30.3 MB)](https://cc0-assets.nayuengin.dev/props/chabudai-low-table/303a2551/chabudai-low-table.zip)
 - [熟成チーズホイール＆ボード (Aged Cheese Wheel & Knife Board)](https://nayuengin.github.io/cc0-props/props/cheese-wheel-board/): `cheese-wheel-board` | 食品 (Food & Drink) | 1,996 tris | 36×25×7.4 cm | [全同梱ZIP (14.1 MB)](https://cc0-assets.nayuengin.dev/props/cheese-wheel-board/9c849975/cheese-wheel-board.zip)
@@ -97,6 +98,7 @@
 - [ラバー六角ダンベル (Rubber Hex Dumbbell)](https://nayuengin.github.io/cc0-props/props/dumbbell-rubber/): `dumbbell-rubber` | スポーツ・楽器 (Sports & Music) | 1,920 tris | 26.6×12.2×10.8 cm | [全同梱ZIP (6.2 MB)](https://cc0-assets.nayuengin.dev/props/dumbbell-rubber/68c09a8c/dumbbell-rubber.zip)
 - [七種の具の恵方巻き (Seven-Filling Ehomaki)](https://nayuengin.github.io/cc0-props/props/ehomaki-roll/): `ehomaki-roll` | 節分 (Setsubun) | 1,974 tris | 5.5×5.5×10 cm | [全同梱ZIP (9.5 MB)](https://cc0-assets.nayuengin.dev/props/ehomaki-roll/9ab4d9b3/ehomaki-roll.zip)
 - [革ベルトのほうろう水筒 (Enamel Canteen in a Leather Sling)](https://nayuengin.github.io/cc0-props/props/enamel-canteen/): `enamel-canteen` | アウトドア (Outdoors) | 1,960 tris | 19.2×7.2×15.2 cm | [全同梱ZIP (7.7 MB)](https://cc0-assets.nayuengin.dev/props/enamel-canteen/d0653e52/enamel-canteen.zip)
+- [三角フラスコ (Erlenmeyer Flask)](https://nayuengin.github.io/cc0-props/props/erlenmeyer-flask/): `erlenmeyer-flask` | 実験器具 (Laboratory) | 1,944 tris | 8.6×8.6×14.4 cm | [全同梱ZIP (1.7 MB)](https://cc0-assets.nayuengin.dev/props/erlenmeyer-flask/10f051f5/erlenmeyer-flask.zip)
 - [ステンレス・コンパクトエスプレッソマシン (Compact Stainless Espresso Machine)](https://nayuengin.github.io/cc0-props/props/espresso-machine-compact/): `espresso-machine-compact` | 家電 (Electronics & Appliances) | 4,988 tris | 24×28×34 cm | [全同梱ZIP (19.3 MB)](https://cc0-assets.nayuengin.dev/props/espresso-machine-compact/493d2432/espresso-machine-compact.zip)
 - [コンパクトエスプレッソマシン（クリーム） (Compact Espresso Machine (Cream))](https://nayuengin.github.io/cc0-props/props/espresso-machine-compact-cream/): `espresso-machine-compact-cream` | 家電 (Electronics & Appliances) | 4,998 tris | 24×28×34 cm | [全同梱ZIP (16.0 MB)](https://cc0-assets.nayuengin.dev/props/espresso-machine-compact-cream/a05f59d5/espresso-machine-compact-cream.zip)
 - [精油の遮光瓶 (Amber Essential Oil Bottle)](https://nayuengin.github.io/cc0-props/props/essential-oil-bottle/): `essential-oil-bottle` | 浴室・洗面 (Bath & Vanity) | 1,984 tris | 3×3×7.5 cm | [全同梱ZIP (4.5 MB)](https://cc0-assets.nayuengin.dev/props/essential-oil-bottle/dd7f29d7/essential-oil-bottle.zip)
@@ -105,6 +107,7 @@
 - [朱の穂先の釣りウキ (Vermilion Fishing Float)](https://nayuengin.github.io/cc0-props/props/fishing-float/): `fishing-float` | アウトドア (Outdoors) | 1,928 tris | 12.8×2.6×2.5 cm | [全同梱ZIP (1.9 MB)](https://cc0-assets.nayuengin.dev/props/fishing-float/77cfe994/fishing-float.zip)
 - [ゴムグリップのマイナスドライバー (Flathead Screwdriver)](https://nayuengin.github.io/cc0-props/props/flathead-screwdriver/): `flathead-screwdriver` | 工具 (Tools & Workshop) | 1,984 tris | 3.6×3.6×16.4 cm | [全同梱ZIP (10.3 MB)](https://cc0-assets.nayuengin.dev/props/flathead-screwdriver/7d86aca3/flathead-screwdriver.zip)
 - [木製のポールハンガー (Walnut Coat Stand)](https://nayuengin.github.io/cc0-props/props/floor-coat-rack/): `floor-coat-rack` | オフィス (Office) | 7,944 tris | 0.59×0.59×1.74 m | [全同梱ZIP (29.6 MB)](https://cc0-assets.nayuengin.dev/props/floor-coat-rack/5a4fad4a/floor-coat-rack.zip)
+- [フライングディスク (Shooting Star Flying Disc)](https://nayuengin.github.io/cc0-props/props/flying-disc/): `flying-disc` | スポーツ・楽器 (Sports & Music) | 2,000 tris | 27×27×3.2 cm | [全同梱ZIP (6.2 MB)](https://cc0-assets.nayuengin.dev/props/flying-disc/3d3c2c4b/flying-disc.zip)
 - [折り畳み式の風防 (Folding Camp Stove Windscreen)](https://nayuengin.github.io/cc0-props/props/folding-stove-windscreen/): `folding-stove-windscreen` | アウトドア (Outdoors) | 1,984 tris | 31.9×11.9×18.5 cm | [全同梱ZIP (8.9 MB)](https://cc0-assets.nayuengin.dev/props/folding-stove-windscreen/05072e8f/folding-stove-windscreen.zip)
 - [梅柄の福豆の三角袋 (Plum Blossom Setsubun Bean Packets)](https://nayuengin.github.io/cc0-props/props/fortune-bean-packets/): `fortune-bean-packets` | 節分 (Setsubun) | 1,920 tris | 10.6×3.8×5.5 cm | [全同梱ZIP (7.8 MB)](https://cc0-assets.nayuengin.dev/props/fortune-bean-packets/c5d0b0cd/fortune-bean-packets.zip)
 - [らせん状の糞石 (Spiral Coprolite)](https://nayuengin.github.io/cc0-props/props/fossil-coprolite/): `fossil-coprolite` | うんこ (Poop) | 1,960 tris | 10×4.3×4 cm | [全同梱ZIP (12.8 MB)](https://cc0-assets.nayuengin.dev/props/fossil-coprolite/7d58f241/fossil-coprolite.zip)
@@ -189,6 +192,7 @@
 - [クルミ材のペッパーミル (Walnut Pepper Mill)](https://nayuengin.github.io/cc0-props/props/pepper-mill/): `pepper-mill` | キッチン・食器 (Kitchen & Tableware) | 1,980 tris | 6.8×6.8×20 cm | [全同梱ZIP (4.1 MB)](https://cc0-assets.nayuengin.dev/props/pepper-mill/f7c02577/pepper-mill.zip)
 - [松の絵の白磁箸置き (Pine Motif Porcelain Chopstick Rest)](https://nayuengin.github.io/cc0-props/props/pine-chopstick-rest/): `pine-chopstick-rest` | 正月 (Japanese New Year) | 1,848 tris | 5.4×2.2×1.8 cm | [全同梱ZIP (3.8 MB)](https://cc0-assets.nayuengin.dev/props/pine-chopstick-rest/e038ab6c/pine-chopstick-rest.zip)
 - [白磁急須・ティーポット (Porcelain Teapot with Bamboo Handle)](https://nayuengin.github.io/cc0-props/props/porcelain-teapot/): `porcelain-teapot` | キッチン・食器 (Kitchen & Tableware) | 4,972 tris | 19.1×13.8×18.9 cm | [全同梱ZIP (10.3 MB)](https://cc0-assets.nayuengin.dev/props/porcelain-teapot/65f42f92/porcelain-teapot.zip)
+- [円筒形のワイヤレススピーカー (Portable Bluetooth Speaker)](https://nayuengin.github.io/cc0-props/props/portable-bluetooth-speaker/): `portable-bluetooth-speaker` | 家電 (Electronics & Appliances) | 1,988 tris | 9.2×9.2×13 cm | [全同梱ZIP (42.4 MB)](https://cc0-assets.nayuengin.dev/props/portable-bluetooth-speaker/e151ff4f/portable-bluetooth-speaker.zip)
 - [ドリップ用グースネックケトル (Matte Black Gooseneck Kettle)](https://nayuengin.github.io/cc0-props/props/pour-over-kettle/): `pour-over-kettle` | キッチン・食器 (Kitchen & Tableware) | 4,992 tris | 27×14.5×17 cm | [全同梱ZIP (22.1 MB)](https://cc0-assets.nayuengin.dev/props/pour-over-kettle/ca0cac25/pour-over-kettle.zip)
 - [銅製ドリップケトル (Brushed Copper Pour-Over Kettle)](https://nayuengin.github.io/cc0-props/props/pour-over-kettle-copper/): `pour-over-kettle-copper` | キッチン・食器 (Kitchen & Tableware) | 4,992 tris | 27×14.5×16.4 cm | [全同梱ZIP (20.9 MB)](https://cc0-assets.nayuengin.dev/props/pour-over-kettle-copper/abe17623/pour-over-kettle-copper.zip)
 - [虹色の木琴 (Rainbow Xylophone)](https://nayuengin.github.io/cc0-props/props/rainbow-xylophone/): `rainbow-xylophone` | スポーツ・楽器 (Sports & Music) | 1,988 tris | 26.5×19×10 cm | [全同梱ZIP (6.6 MB)](https://cc0-assets.nayuengin.dev/props/rainbow-xylophone/42ff15c6/rainbow-xylophone.zip)
@@ -200,6 +204,7 @@
 - [一本脚の丸テーブル (Walnut Pedestal Table)](https://nayuengin.github.io/cc0-props/props/round-pedestal-table/): `round-pedestal-table` | 家具 (Furniture) | 7,920 tris | 0.85×0.85×0.72 m | [全同梱ZIP (36.5 MB)](https://cc0-assets.nayuengin.dev/props/round-pedestal-table/d3c4852a/round-pedestal-table.zip)
 - [ツートンの砂消しゴム (Two-tone Ink and Pencil Eraser)](https://nayuengin.github.io/cc0-props/props/rubber-eraser/): `rubber-eraser` | 本・文具 (Books & Stationery) | 1,452 tris | 5.3×0.9×2.1 cm | [全同梱ZIP (11.1 MB)](https://cc0-assets.nayuengin.dev/props/rubber-eraser/ddfd7a1c/rubber-eraser.zip)
 - [陶器の塩入れ (Porcelain Salt Shaker)](https://nayuengin.github.io/cc0-props/props/salt-shaker/): `salt-shaker` | キッチン・食器 (Kitchen & Tableware) | 1,992 tris | 5.2×5.2×8.8 cm | [全同梱ZIP (7.9 MB)](https://cc0-assets.nayuengin.dev/props/salt-shaker/e61b5316/salt-shaker.zip)
+- [塩むすび (Salted Onigiri)](https://nayuengin.github.io/cc0-props/props/salted-onigiri/): `salted-onigiri` | 食品 (Food & Drink) | 1,932 tris | 8.4×4.8×7.9 cm | [全同梱ZIP (9.6 MB)](https://cc0-assets.nayuengin.dev/props/salted-onigiri/e534d449/salted-onigiri.zip)
 - [鰯の塩焼きと長皿 (Grilled Sardines on a Stoneware Platter)](https://nayuengin.github.io/cc0-props/props/sardine-platter/): `sardine-platter` | 節分 (Setsubun) | 1,968 tris | 28.5×10.6×3.8 cm | [全同梱ZIP (11.2 MB)](https://cc0-assets.nayuengin.dev/props/sardine-platter/8c9e06be/sardine-platter.zip)
 - [柊鰯の戸口札 (Holly and Sardine Door Charm)](https://nayuengin.github.io/cc0-props/props/setsubun-door-plaque/): `setsubun-door-plaque` | 節分 (Setsubun) | 1,860 tris | 11×2.6×17.4 cm | [全同梱ZIP (8.0 MB)](https://cc0-assets.nayuengin.dev/props/setsubun-door-plaque/218e4c6f/setsubun-door-plaque.zip)
 - [節分の吊るし飾り (Setsubun Garland)](https://nayuengin.github.io/cc0-props/props/setsubun-garland/): `setsubun-garland` | 節分 (Setsubun) | 1,972 tris | 42×2.8×21.5 cm | [全同梱ZIP (7.8 MB)](https://cc0-assets.nayuengin.dev/props/setsubun-garland/ec1ed0fd/setsubun-garland.zip)
@@ -229,6 +234,7 @@
 - [染付の歯ブラシ立て (Cobalt Porcelain Toothbrush Holder)](https://nayuengin.github.io/cc0-props/props/toothbrush-holder/): `toothbrush-holder` | 浴室・洗面 (Bath & Vanity) | 1,984 tris | 8.4×8.4×9.3 cm | [全同梱ZIP (1.9 MB)](https://cc0-assets.nayuengin.dev/props/toothbrush-holder/8da64db2/toothbrush-holder.zip)
 - [松と梅の朱塗りの屠蘇器 (Pine and Plum Lacquer Toso Pot)](https://nayuengin.github.io/cc0-props/props/toso-sake-set/): `toso-sake-set` | 正月 (Japanese New Year) | 2,000 tris | 16×10.5×15.7 cm | [全同梱ZIP (4.1 MB)](https://cc0-assets.nayuengin.dev/props/toso-sake-set/2547c429/toso-sake-set.zip)
 - [反射帯付き三角コーン（パイロン） (Reflective Safety Traffic Cone)](https://nayuengin.github.io/cc0-props/props/traffic-cone-reflective/): `traffic-cone-reflective` | 乗り物小物 (Vehicle & Street Props) | 1,936 tris | 0.36×0.36×0.70 m | [全同梱ZIP (14.8 MB)](https://cc0-assets.nayuengin.dev/props/traffic-cone-reflective/671e2526/traffic-cone-reflective.zip)
+- [梅の花のこけし (Plum Blossom Kokeshi)](https://nayuengin.github.io/cc0-props/props/turned-kokeshi/): `turned-kokeshi` | 和風 (Japanese & Traditional) | 1,988 tris | 6.6×6.6×16.5 cm | [全同梱ZIP (8.0 MB)](https://cc0-assets.nayuengin.dev/props/turned-kokeshi/fd0d9b67/turned-kokeshi.zip)
 - [赤い二穴パンチ (Red Two-Hole Punch)](https://nayuengin.github.io/cc0-props/props/two-hole-punch/): `two-hole-punch` | オフィス (Office) | 1,978 tris | 13.5×7.6×8.6 cm | [全同梱ZIP (5.5 MB)](https://cc0-assets.nayuengin.dev/props/two-hole-punch/8f4d068c/two-hole-punch.zip)
 - [びっくりしずくうんこ (Surprised Drop Poop)](https://nayuengin.github.io/cc0-props/props/unko-drop/): `unko-drop` | うんこ (Poop) | 1,840 tris | 11×9.9×10.8 cm | [全同梱ZIP (6.8 MB)](https://cc0-assets.nayuengin.dev/props/unko-drop/1f833055/unko-drop.zip)
 - [ウインク山盛りうんこ (Winking Heap Poop)](https://nayuengin.github.io/cc0-props/props/unko-heap/): `unko-heap` | うんこ (Poop) | 1,920 tris | 15.7×11.6×13.6 cm | [全同梱ZIP (7.1 MB)](https://cc0-assets.nayuengin.dev/props/unko-heap/cac0ef57/unko-heap.zip)

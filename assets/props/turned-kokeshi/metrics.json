@@ -1,0 +1,215 @@
+{
+  "prop_id": "turned-kokeshi",
+  "budget_tier": "small",
+  "budget_range_tris": [
+    150,
+    2000
+  ],
+  "triangles": 1988,
+  "polygons": 1036,
+  "vertices": 996,
+  "invalid_vertices": 0,
+  "degenerate_faces": 0,
+  "zero_length_edges": 0,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "loose_vertices": 0,
+  "missing_material_faces": 0,
+  "uv_layers_min": 2,
+  "bbox_min_m": [
+    -0.033,
+    -0.033,
+    0.0
+  ],
+  "bbox_max_m": [
+    0.033,
+    0.033,
+    0.165
+  ],
+  "dimensions_m": [
+    0.066,
+    0.066,
+    0.165
+  ],
+  "center_of_mass_m": [
+    -0.0,
+    0.0,
+    0.08481
+  ],
+  "stability_margin_m": 0.02584,
+  "wall_mounted": false,
+  "grounded_ok": true,
+  "centered_ok": true,
+  "stable_ok": true,
+  "within_budget": true,
+  "hard_gate_pass": true,
+  "hard_gate_errors": [],
+  "parts": [
+    {
+      "name": "Plum doll",
+      "triangles": 1988,
+      "vertices": 996,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_turned-kokeshi"
+      ],
+      "bbox_min_m": [
+        -0.033,
+        -0.033,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.033,
+        0.033,
+        0.165
+      ]
+    }
+  ],
+  "built_at_utc": "2026-12-28T23:53:08.210115+00:00",
+  "blender_version": "4.5.13 LTS",
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "lod1_triangles": 1136,
+  "collider_triangles": 864,
+  "collider_mode": "compound",
+  "has_glass": false,
+  "has_emission": false,
+  "files": {
+    "fbx": {
+      "name": "turned-kokeshi.fbx",
+      "bytes": 142572,
+      "sha256": "9dc7a19fccbf061c1dfb073f71ee81face40acdb903065309a6f0840daab940a"
+    },
+    "glb": {
+      "name": "turned-kokeshi.glb",
+      "bytes": 2774772,
+      "sha256": "ed695023960ff252eb40ba3d73cba36dd9feab9b03f4a5cdc1961f53af4994b1"
+    },
+    "collider": {
+      "name": "turned-kokeshi_collider.fbx",
+      "bytes": 28700,
+      "sha256": "485f0a6f13837ec37fb886cd1d8ceb39b8d652dd842c29ad5f58eb9546120860"
+    },
+    "lod1": {
+      "name": "turned-kokeshi_lod1.fbx",
+      "bytes": 92716,
+      "sha256": "4d72c586f685ac146811a36a887749f52903179fc3275d3c27d408a79cbea403"
+    }
+  },
+  "textures": {
+    "albedo": {
+      "name": "albedo.png",
+      "bytes": 949006
+    },
+    "roughness": {
+      "name": "roughness.png",
+      "bytes": 399314
+    },
+    "metallic": {
+      "name": "metallic.png",
+      "bytes": 1097
+    },
+    "normal": {
+      "name": "normal.png",
+      "bytes": 812953
+    },
+    "ao": {
+      "name": "ao.png",
+      "bytes": 154782
+    },
+    "metallic_smoothness": {
+      "name": "metallic_smoothness.png",
+      "bytes": 567815
+    }
+  },
+  "reimport": {
+    "fbx": {
+      "ok": true,
+      "file": "turned-kokeshi.fbx",
+      "file_bytes": 142572,
+      "mesh_objects": 1,
+      "vertices": 996,
+      "triangles": 1988,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_turned-kokeshi"
+      ],
+      "bbox_min_m": [
+        -0.033,
+        -0.033,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.033,
+        0.033,
+        0.165
+      ],
+      "dimensions_m": [
+        0.066,
+        0.066,
+        0.165
+      ]
+    },
+    "lod1": {
+      "ok": true,
+      "file": "turned-kokeshi_lod1.fbx",
+      "file_bytes": 92716,
+      "mesh_objects": 1,
+      "vertices": 570,
+      "triangles": 1136,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_turned-kokeshi"
+      ],
+      "bbox_min_m": [
+        -0.033,
+        -0.033,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.033,
+        0.033,
+        0.165
+      ],
+      "dimensions_m": [
+        0.066,
+        0.066,
+        0.165
+      ]
+    },
+    "glb": {
+      "ok": true,
+      "file": "turned-kokeshi.glb",
+      "file_bytes": 2774772,
+      "mesh_objects": 1,
+      "vertices": 1104,
+      "triangles": 1988,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_turned-kokeshi"
+      ],
+      "bbox_min_m": [
+        -0.033,
+        -0.033,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.033,
+        0.033,
+        0.165
+      ],
+      "dimensions_m": [
+        0.066,
+        0.066,
+        0.165
+      ]
+    }
+  }
+}

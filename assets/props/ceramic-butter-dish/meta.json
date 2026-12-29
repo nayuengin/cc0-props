@@ -1,0 +1,59 @@
+{
+  "id": "ceramic-butter-dish",
+  "name_ja": "陶器のバターケース",
+  "name_en": "Ceramic Butter Dish",
+  "category": "kitchen",
+  "budget_tier": "small",
+  "tags": [
+    "バターケース",
+    "バター皿",
+    "バター",
+    "陶器",
+    "食器",
+    "ふた",
+    "キッチン",
+    "朝食",
+    "butter dish",
+    "butter keeper",
+    "ceramic",
+    "stoneware",
+    "tray",
+    "lid",
+    "kitchen",
+    "breakfast"
+  ],
+  "description_ja": "生成りの受け皿と、つまみの付いたふたの組み合わせ。ふたの裾に青い線が一本入っている。",
+  "description_en": "A cream stoneware tray and a domed lid with a sculpted grip. A single blue line circles the base of the lid.",
+  "license": "CC0-1.0",
+  "triangles": 1984,
+  "lod1_triangles": 840,
+  "collider_triangles": 436,
+  "dimensions_m": [
+    0.172,
+    0.124,
+    0.098
+  ],
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "has_glass": false,
+  "has_emission": false,
+  "formats": [
+    "fbx",
+    "glb",
+    "collider",
+    "lod1",
+    "unitypackage"
+  ],
+  "pbr_maps": [
+    "albedo",
+    "ao",
+    "metallic",
+    "metallic_smoothness",
+    "normal",
+    "roughness"
+  ],
+  "script_path": "scripts/props/kitchen/ceramic-butter-dish.py",
+  "hard_gate_pass": true,
+  "unity_verified": true,
+  "unity_version": "2022.3.22f1"
+}

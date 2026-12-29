@@ -2293,6 +2293,85 @@
         "url": "https://cc0-assets.nayuengin.dev/props/cattail-clump/4dd9a32a/cattail-clump.zip"
       }
     },
+    "ceramic-butter-dish": {
+      "hash": "41e54a03",
+      "files": {
+        "fbx": {
+          "file": "ceramic-butter-dish.fbx",
+          "bytes": 166908,
+          "sha256": "dd18aa4a6b6f9ef94dd242b6c2b39a5bf8f423105254c0478770f3c934074a8d",
+          "url": "https://cc0-assets.nayuengin.dev/props/ceramic-butter-dish/41e54a03/ceramic-butter-dish.fbx"
+        },
+        "lod1": {
+          "file": "ceramic-butter-dish_lod1.fbx",
+          "bytes": 86988,
+          "sha256": "b1a8be6a1ccaf872a8fba976454640134e97c76dea84d487820647582c756297",
+          "url": "https://cc0-assets.nayuengin.dev/props/ceramic-butter-dish/41e54a03/ceramic-butter-dish_lod1.fbx"
+        },
+        "collider": {
+          "file": "ceramic-butter-dish_collider.fbx",
+          "bytes": 25948,
+          "sha256": "bf25d367edf9faff4916db98ec31ce352c0e423fc05d995267c6226c591c96fd",
+          "url": "https://cc0-assets.nayuengin.dev/props/ceramic-butter-dish/41e54a03/ceramic-butter-dish_collider.fbx"
+        },
+        "glb": {
+          "file": "ceramic-butter-dish.glb",
+          "bytes": 2144124,
+          "sha256": "28b6e6b57f3522da78ba1a228097fdda379cbb651c228af78f36f99547343a92",
+          "url": "https://cc0-assets.nayuengin.dev/props/ceramic-butter-dish/41e54a03/ceramic-butter-dish.glb"
+        },
+        "unitypackage": {
+          "file": "ceramic-butter-dish.unitypackage",
+          "bytes": 2002959,
+          "sha256": "d1eded584c21a471b05731881cfb1d270b9700161c514188ee456e3a60aa79b8",
+          "url": "https://cc0-assets.nayuengin.dev/props/ceramic-butter-dish/41e54a03/ceramic-butter-dish.unitypackage"
+        }
+      },
+      "previews": {
+        "back": {
+          "file": "back.webp",
+          "bytes": 4030,
+          "sha256": "1b68ab2f0dbd927913f26527c8930a9f398181054774c8ffedc6bcc8785a6a79",
+          "url": "https://cc0-assets.nayuengin.dev/props/ceramic-butter-dish/41e54a03/previews/back.webp"
+        },
+        "closeup": {
+          "file": "closeup.webp",
+          "bytes": 4540,
+          "sha256": "1a6bf412658904dd737ebd1e2befe47d9212e8eb92636736ec6369a502d0afb5",
+          "url": "https://cc0-assets.nayuengin.dev/props/ceramic-butter-dish/41e54a03/previews/closeup.webp"
+        },
+        "front": {
+          "file": "front.webp",
+          "bytes": 3866,
+          "sha256": "806497a3c678ab586658ae2001007b6f6502498b0a8f7bda6aa308c600c1b0af",
+          "url": "https://cc0-assets.nayuengin.dev/props/ceramic-butter-dish/41e54a03/previews/front.webp"
+        },
+        "hero": {
+          "file": "hero.webp",
+          "bytes": 9560,
+          "sha256": "daeaeda07fa397c0b26b1573059e858da575256421ee0b2e5750276717b9bc49",
+          "url": "https://cc0-assets.nayuengin.dev/props/ceramic-butter-dish/41e54a03/previews/hero.webp"
+        },
+        "side": {
+          "file": "side.webp",
+          "bytes": 3498,
+          "sha256": "2a9e04321eb35f79cea57db5b072f246933a505456ac9e39fc67b10fa96f6947",
+          "url": "https://cc0-assets.nayuengin.dev/props/ceramic-butter-dish/41e54a03/previews/side.webp"
+        },
+        "top": {
+          "file": "top.webp",
+          "bytes": 4260,
+          "sha256": "0aa589bf71cf81236dce66a225bef4562db11d7baab5013597005092440cd4b8",
+          "url": "https://cc0-assets.nayuengin.dev/props/ceramic-butter-dish/41e54a03/previews/top.webp"
+        }
+      },
+      "bundle_zip": {
+        "file": "ceramic-butter-dish.zip",
+        "bytes": 6494342,
+        "sha256": "65be5233c2b43fe0e4a274428b1318a21c8c24fd12aac45042e1a64304aafb8b",
+        "url": "https://cc0-assets.nayuengin.dev/props/ceramic-butter-dish/41e54a03/ceramic-butter-dish.zip"
+      }
+    },
     "ceramic-mug-speckled": {
       "hash": "c010f471",
       "files": {
@@ -3873,6 +3952,85 @@
         "url": "https://cc0-assets.nayuengin.dev/props/enamel-canteen/d0653e52/enamel-canteen.zip"
       }
     },
+    "erlenmeyer-flask": {
+      "hash": "10f051f5",
+      "files": {
+        "fbx": {
+          "file": "erlenmeyer-flask.fbx",
+          "bytes": 206636,
+          "sha256": "4e2a9a72223f968017d85ad007006fd0042063f4814a3a93d7da8acee3f40cee",
+          "url": "https://cc0-assets.nayuengin.dev/props/erlenmeyer-flask/10f051f5/erlenmeyer-flask.fbx"
+        },
+        "lod1": {
+          "file": "erlenmeyer-flask_lod1.fbx",
+          "bytes": 145164,
+          "sha256": "6a092367ef9a721824a2bc8721446c1aaf42a43016ba44b9931504f1898f59a5",
+          "url": "https://cc0-assets.nayuengin.dev/props/erlenmeyer-flask/10f051f5/erlenmeyer-flask_lod1.fbx"
+        },
+        "collider": {
+          "file": "erlenmeyer-flask_collider.fbx",
+          "bytes": 21164,
+          "sha256": "20f7bc39a3daeab645aca03097f3dcbb1bc6ad6542f36bd604230dbc48c4283e",
+          "url": "https://cc0-assets.nayuengin.dev/props/erlenmeyer-flask/10f051f5/erlenmeyer-flask_collider.fbx"
+        },
+        "glb": {
+          "file": "erlenmeyer-flask.glb",
+          "bytes": 625212,
+          "sha256": "3124d88946963df2b169445a4e27d4263810f6f2e5777512488a7b3bdafda54f",
+          "url": "https://cc0-assets.nayuengin.dev/props/erlenmeyer-flask/10f051f5/erlenmeyer-flask.glb"
+        },
+        "unitypackage": {
+          "file": "erlenmeyer-flask.unitypackage",
+          "bytes": 599319,
+          "sha256": "0c418afa7f0a0f9790db29365ffda3028186b4e154ade548cc3fe9b6a9cdf477",
+          "url": "https://cc0-assets.nayuengin.dev/props/erlenmeyer-flask/10f051f5/erlenmeyer-flask.unitypackage"
+        }
+      },
+      "previews": {
+        "back": {
+          "file": "back.webp",
+          "bytes": 2540,
+          "sha256": "d7aae1a608c6d9d222b2a5a436942329ad5996a04f074dc12e1c33163e522eb9",
+          "url": "https://cc0-assets.nayuengin.dev/props/erlenmeyer-flask/10f051f5/previews/back.webp"
+        },
+        "closeup": {
+          "file": "closeup.webp",
+          "bytes": 3164,
+          "sha256": "2f7dad0940f3b44fb43832e8cade009cd94faa11da72586e8b615673aaa46a7a",
+          "url": "https://cc0-assets.nayuengin.dev/props/erlenmeyer-flask/10f051f5/previews/closeup.webp"
+        },
+        "front": {
+          "file": "front.webp",
+          "bytes": 2838,
+          "sha256": "b731ed1120f800821b9cfdcbf1483fd931947cff5d10a3f5da7fcc2a52f7a61e",
+          "url": "https://cc0-assets.nayuengin.dev/props/erlenmeyer-flask/10f051f5/previews/front.webp"
+        },
+        "hero": {
+          "file": "hero.webp",
+          "bytes": 4714,
+          "sha256": "2566a6a9a2b776bc7123a40fe62f184ef8d29a0be2cbda71014d38e669cbbee1",
+          "url": "https://cc0-assets.nayuengin.dev/props/erlenmeyer-flask/10f051f5/previews/hero.webp"
+        },
+        "side": {
+          "file": "side.webp",
+          "bytes": 2040,
+          "sha256": "ef62c205a8bb9c24224066f99c038bf8450f402ad9de896b196750c3e8feaf3d",
+          "url": "https://cc0-assets.nayuengin.dev/props/erlenmeyer-flask/10f051f5/previews/side.webp"
+        },
+        "top": {
+          "file": "top.webp",
+          "bytes": 2324,
+          "sha256": "39e4e98888cc9013eccdd3d560173cae2ccd8b7743a5f17e3b655871f323b752",
+          "url": "https://cc0-assets.nayuengin.dev/props/erlenmeyer-flask/10f051f5/previews/top.webp"
+        }
+      },
+      "bundle_zip": {
+        "file": "erlenmeyer-flask.zip",
+        "bytes": 1791069,
+        "sha256": "f45984738eaa674cce0401502d943c5c3867ec96d3b34509496793010fb7123b",
+        "url": "https://cc0-assets.nayuengin.dev/props/erlenmeyer-flask/10f051f5/erlenmeyer-flask.zip"
+      }
+    },
     "espresso-machine-compact": {
       "hash": "493d2432",
       "files": {
@@ -4503,6 +4661,85 @@
         "bytes": 31078998,
         "sha256": "51295873d543013196897a9b519d6e0e83e42b2335bf3e128205bae663f8efc2",
         "url": "https://cc0-assets.nayuengin.dev/props/floor-coat-rack/5a4fad4a/floor-coat-rack.zip"
+      }
+    },
+    "flying-disc": {
+      "hash": "3d3c2c4b",
+      "files": {
+        "fbx": {
+          "file": "flying-disc.fbx",
+          "bytes": 174556,
+          "sha256": "d05f1f01a7b6c24569cf431e41e4b79d54ede42ba6e5107c419a0fd64141a75f",
+          "url": "https://cc0-assets.nayuengin.dev/props/flying-disc/3d3c2c4b/flying-disc.fbx"
+        },
+        "lod1": {
+          "file": "flying-disc_lod1.fbx",
+          "bytes": 91868,
+          "sha256": "96eb433d459cb20e723fea701eb1ce85a1f02fdcca440d19b57c51b1f38f8e7d",
+          "url": "https://cc0-assets.nayuengin.dev/props/flying-disc/3d3c2c4b/flying-disc_lod1.fbx"
+        },
+        "collider": {
+          "file": "flying-disc_collider.fbx",
+          "bytes": 49228,
+          "sha256": "52856adec3955944fb46496c0cd35dac7eca29e39513f0d753cbee93778e7af4",
+          "url": "https://cc0-assets.nayuengin.dev/props/flying-disc/3d3c2c4b/flying-disc_collider.fbx"
+        },
+        "glb": {
+          "file": "flying-disc.glb",
+          "bytes": 2055872,
+          "sha256": "700c380e0f9d938089e38405f1b78970e7c2c2907ad11451bdd7c419fd6fd367",
+          "url": "https://cc0-assets.nayuengin.dev/props/flying-disc/3d3c2c4b/flying-disc.glb"
+        },
+        "unitypackage": {
+          "file": "flying-disc.unitypackage",
+          "bytes": 2046889,
+          "sha256": "c2649280bba501b3234b9b452d0e581bf5465321f0c970c4829e541bfdc6420a",
+          "url": "https://cc0-assets.nayuengin.dev/props/flying-disc/3d3c2c4b/flying-disc.unitypackage"
+        }
+      },
+      "previews": {
+        "back": {
+          "file": "back.webp",
+          "bytes": 3860,
+          "sha256": "3f27b42e511f698f8e7d9815d01f36043dd82aa8d8aa5e2f54bc937fb8dce49f",
+          "url": "https://cc0-assets.nayuengin.dev/props/flying-disc/3d3c2c4b/previews/back.webp"
+        },
+        "closeup": {
+          "file": "closeup.webp",
+          "bytes": 7826,
+          "sha256": "e43822a5b4141bafb013aab673dfdf3e3da0ef8a8c20324ac59e39b0086cb988",
+          "url": "https://cc0-assets.nayuengin.dev/props/flying-disc/3d3c2c4b/previews/closeup.webp"
+        },
+        "front": {
+          "file": "front.webp",
+          "bytes": 3804,
+          "sha256": "7bd865f68ea35c1eb7046e7c089fec4f2dde918f7da2fdb1b82f9ad73dce1dd3",
+          "url": "https://cc0-assets.nayuengin.dev/props/flying-disc/3d3c2c4b/previews/front.webp"
+        },
+        "hero": {
+          "file": "hero.webp",
+          "bytes": 9228,
+          "sha256": "4419653cb58ed3952b31eb3636c49c9eb8182ea90a1b1323a26ed20b54f84d3b",
+          "url": "https://cc0-assets.nayuengin.dev/props/flying-disc/3d3c2c4b/previews/hero.webp"
+        },
+        "side": {
+          "file": "side.webp",
+          "bytes": 3802,
+          "sha256": "453d5ae8854fcccfac4d35aed18363139c7c38f2643b0ed1e58b3b3312504690",
+          "url": "https://cc0-assets.nayuengin.dev/props/flying-disc/3d3c2c4b/previews/side.webp"
+        },
+        "top": {
+          "file": "top.webp",
+          "bytes": 9274,
+          "sha256": "87b2a4eabcaa5e05f21ef0e1f6a69ef2c2d42b2e23d00f20f7500c6f91ffe0be",
+          "url": "https://cc0-assets.nayuengin.dev/props/flying-disc/3d3c2c4b/previews/top.webp"
+        }
+      },
+      "bundle_zip": {
+        "file": "flying-disc.zip",
+        "bytes": 6462720,
+        "sha256": "92f8af8bf26079cf4a696ed5994bdf551e04b865743788de235b7813acaee0d9",
+        "url": "https://cc0-assets.nayuengin.dev/props/flying-disc/3d3c2c4b/flying-disc.zip"
       }
     },
     "folding-stove-windscreen": {
@@ -11135,6 +11372,85 @@
         "url": "https://cc0-assets.nayuengin.dev/props/porcelain-teapot/65f42f92/porcelain-teapot.zip"
       }
     },
+    "portable-bluetooth-speaker": {
+      "hash": "e151ff4f",
+      "files": {
+        "fbx": {
+          "file": "portable-bluetooth-speaker.fbx",
+          "bytes": 163036,
+          "sha256": "8b72dfeb1406987229f47a166f0da349685e8f5586283052a4921ba7c167a3ac",
+          "url": "https://cc0-assets.nayuengin.dev/props/portable-bluetooth-speaker/e151ff4f/portable-bluetooth-speaker.fbx"
+        },
+        "lod1": {
+          "file": "portable-bluetooth-speaker_lod1.fbx",
+          "bytes": 98252,
+          "sha256": "9d8e95c9909394c913152ea65e5aeeee87eaa353e1ce6638e17c28586aad792b",
+          "url": "https://cc0-assets.nayuengin.dev/props/portable-bluetooth-speaker/e151ff4f/portable-bluetooth-speaker_lod1.fbx"
+        },
+        "collider": {
+          "file": "portable-bluetooth-speaker_collider.fbx",
+          "bytes": 23900,
+          "sha256": "8858ee29cbab015a6deedc978c093dd1fd7720e0a372bcb363be814dd035ba27",
+          "url": "https://cc0-assets.nayuengin.dev/props/portable-bluetooth-speaker/e151ff4f/portable-bluetooth-speaker_collider.fbx"
+        },
+        "glb": {
+          "file": "portable-bluetooth-speaker.glb",
+          "bytes": 14569888,
+          "sha256": "f5949aefab3cf589c6923504d0b8935ffa794ac8b25621fdb07f6cc9e9db0176",
+          "url": "https://cc0-assets.nayuengin.dev/props/portable-bluetooth-speaker/e151ff4f/portable-bluetooth-speaker.glb"
+        },
+        "unitypackage": {
+          "file": "portable-bluetooth-speaker.unitypackage",
+          "bytes": 13837556,
+          "sha256": "6357e25a4f43563db76f399d8ed655d14f1917c0ded4f318da7280506a02d56a",
+          "url": "https://cc0-assets.nayuengin.dev/props/portable-bluetooth-speaker/e151ff4f/portable-bluetooth-speaker.unitypackage"
+        }
+      },
+      "previews": {
+        "back": {
+          "file": "back.webp",
+          "bytes": 10772,
+          "sha256": "6ab04ae6263e4cb8c82c0604c295e086a349046bce8bfdcc9f77636288575e78",
+          "url": "https://cc0-assets.nayuengin.dev/props/portable-bluetooth-speaker/e151ff4f/previews/back.webp"
+        },
+        "closeup": {
+          "file": "closeup.webp",
+          "bytes": 12024,
+          "sha256": "399d3cb6a3876276646fd9b4f66d55ec229e85cdddfb5b4703a45e24f43ae7c2",
+          "url": "https://cc0-assets.nayuengin.dev/props/portable-bluetooth-speaker/e151ff4f/previews/closeup.webp"
+        },
+        "front": {
+          "file": "front.webp",
+          "bytes": 10684,
+          "sha256": "57e325daa922ff5fe9a4f529c4836a1aa1f7057beb445c7ce95eca415a401ded",
+          "url": "https://cc0-assets.nayuengin.dev/props/portable-bluetooth-speaker/e151ff4f/previews/front.webp"
+        },
+        "hero": {
+          "file": "hero.webp",
+          "bytes": 21182,
+          "sha256": "4b5bb77f02a9f44738d8609b5f27e56070c23fee57e7f9c1376e803b5773da35",
+          "url": "https://cc0-assets.nayuengin.dev/props/portable-bluetooth-speaker/e151ff4f/previews/hero.webp"
+        },
+        "side": {
+          "file": "side.webp",
+          "bytes": 10244,
+          "sha256": "ab9363de8098f532cb68bbc4bf305cade46d8ad75c5e9ce60c5b96e8a7677b46",
+          "url": "https://cc0-assets.nayuengin.dev/props/portable-bluetooth-speaker/e151ff4f/previews/side.webp"
+        },
+        "top": {
+          "file": "top.webp",
+          "bytes": 4286,
+          "sha256": "dfb24253d2b6cec3b0815587d6716aeb4907d1cfbb3c0908df93f5db3f646493",
+          "url": "https://cc0-assets.nayuengin.dev/props/portable-bluetooth-speaker/e151ff4f/previews/top.webp"
+        }
+      },
+      "bundle_zip": {
+        "file": "portable-bluetooth-speaker.zip",
+        "bytes": 44443880,
+        "sha256": "af6adf50fdebb0dadce57468e1ccf0accb014af10c2cf210231354b0204aad32",
+        "url": "https://cc0-assets.nayuengin.dev/props/portable-bluetooth-speaker/e151ff4f/portable-bluetooth-speaker.zip"
+      }
+    },
     "pour-over-kettle": {
       "hash": "ca0cac25",
       "files": {
@@ -12002,6 +12318,85 @@
         "bytes": 8282922,
         "sha256": "9b0e3e4dcc1a818b5abf035c42ed88da4029a5e484d62c0497e4728e240ed98b",
         "url": "https://cc0-assets.nayuengin.dev/props/salt-shaker/e61b5316/salt-shaker.zip"
+      }
+    },
+    "salted-onigiri": {
+      "hash": "e534d449",
+      "files": {
+        "fbx": {
+          "file": "salted-onigiri.fbx",
+          "bytes": 190268,
+          "sha256": "4f66bff3aa4291e872d6265af2c9b1432a608f34021cfa7b3db1c05cd4fa2c4f",
+          "url": "https://cc0-assets.nayuengin.dev/props/salted-onigiri/e534d449/salted-onigiri.fbx"
+        },
+        "lod1": {
+          "file": "salted-onigiri_lod1.fbx",
+          "bytes": 81564,
+          "sha256": "61bd2cb3df136c79fd7d32b67ccc922a889055adb05d9831e2d53ac18a57853e",
+          "url": "https://cc0-assets.nayuengin.dev/props/salted-onigiri/e534d449/salted-onigiri_lod1.fbx"
+        },
+        "collider": {
+          "file": "salted-onigiri_collider.fbx",
+          "bytes": 16284,
+          "sha256": "09591c1d38e089eb19494289c4762da36be6294ce94093b61af6c7f62cb0459a",
+          "url": "https://cc0-assets.nayuengin.dev/props/salted-onigiri/e534d449/salted-onigiri_collider.fbx"
+        },
+        "glb": {
+          "file": "salted-onigiri.glb",
+          "bytes": 3357060,
+          "sha256": "00fc3c66bee470e3da9c81cb6829786fe2e3bd102ac86a50db97c629a44b8c21",
+          "url": "https://cc0-assets.nayuengin.dev/props/salted-onigiri/e534d449/salted-onigiri.glb"
+        },
+        "unitypackage": {
+          "file": "salted-onigiri.unitypackage",
+          "bytes": 3243920,
+          "sha256": "c85ca4b795ab51ac66ad2498728260f995c3593be7ffc09f839950463e973bc7",
+          "url": "https://cc0-assets.nayuengin.dev/props/salted-onigiri/e534d449/salted-onigiri.unitypackage"
+        }
+      },
+      "previews": {
+        "back": {
+          "file": "back.webp",
+          "bytes": 7020,
+          "sha256": "be10b8566c0861ad337ddbbdb9c9f71220ec8ff0111f761152d9d6d59cf2d80f",
+          "url": "https://cc0-assets.nayuengin.dev/props/salted-onigiri/e534d449/previews/back.webp"
+        },
+        "closeup": {
+          "file": "closeup.webp",
+          "bytes": 12704,
+          "sha256": "88543141b66cc712123a0fa6bd45cf829caab8a5a39d3768fc29922a866a383b",
+          "url": "https://cc0-assets.nayuengin.dev/props/salted-onigiri/e534d449/previews/closeup.webp"
+        },
+        "front": {
+          "file": "front.webp",
+          "bytes": 7100,
+          "sha256": "bf0f46a8e7e1c94d4e2b6f13dd1c41271d5766b11b6e5b9dae1af60bb8f2d87b",
+          "url": "https://cc0-assets.nayuengin.dev/props/salted-onigiri/e534d449/previews/front.webp"
+        },
+        "hero": {
+          "file": "hero.webp",
+          "bytes": 13358,
+          "sha256": "332d17fb86a036a4cd38201f149b5bb0548219f27694440443cded3c64fd141d",
+          "url": "https://cc0-assets.nayuengin.dev/props/salted-onigiri/e534d449/previews/hero.webp"
+        },
+        "side": {
+          "file": "side.webp",
+          "bytes": 6354,
+          "sha256": "ab7fe6e030c383d1e78988ae89fd940c4e583e1ce1dc4c04131d5f6d26068955",
+          "url": "https://cc0-assets.nayuengin.dev/props/salted-onigiri/e534d449/previews/side.webp"
+        },
+        "top": {
+          "file": "top.webp",
+          "bytes": 5702,
+          "sha256": "152bcc78204393d8402142e7bf0a65393cc4946d3465b223472f351e98494bfb",
+          "url": "https://cc0-assets.nayuengin.dev/props/salted-onigiri/e534d449/previews/top.webp"
+        }
+      },
+      "bundle_zip": {
+        "file": "salted-onigiri.zip",
+        "bytes": 10114087,
+        "sha256": "1c990b62fc16c0b102f6a374f7ffc3e5a188a8b25798cebaf5569f76e49abfa4",
+        "url": "https://cc0-assets.nayuengin.dev/props/salted-onigiri/e534d449/salted-onigiri.zip"
       }
     },
     "sardine-platter": {
@@ -14295,6 +14690,85 @@
         "url": "https://cc0-assets.nayuengin.dev/props/traffic-cone-reflective/671e2526/traffic-cone-reflective.zip"
       }
     },
+    "turned-kokeshi": {
+      "hash": "fd0d9b67",
+      "files": {
+        "fbx": {
+          "file": "turned-kokeshi.fbx",
+          "bytes": 142572,
+          "sha256": "9dc7a19fccbf061c1dfb073f71ee81face40acdb903065309a6f0840daab940a",
+          "url": "https://cc0-assets.nayuengin.dev/props/turned-kokeshi/fd0d9b67/turned-kokeshi.fbx"
+        },
+        "lod1": {
+          "file": "turned-kokeshi_lod1.fbx",
+          "bytes": 92716,
+          "sha256": "4d72c586f685ac146811a36a887749f52903179fc3275d3c27d408a79cbea403",
+          "url": "https://cc0-assets.nayuengin.dev/props/turned-kokeshi/fd0d9b67/turned-kokeshi_lod1.fbx"
+        },
+        "collider": {
+          "file": "turned-kokeshi_collider.fbx",
+          "bytes": 28700,
+          "sha256": "485f0a6f13837ec37fb886cd1d8ceb39b8d652dd842c29ad5f58eb9546120860",
+          "url": "https://cc0-assets.nayuengin.dev/props/turned-kokeshi/fd0d9b67/turned-kokeshi_collider.fbx"
+        },
+        "glb": {
+          "file": "turned-kokeshi.glb",
+          "bytes": 2774772,
+          "sha256": "ed695023960ff252eb40ba3d73cba36dd9feab9b03f4a5cdc1961f53af4994b1",
+          "url": "https://cc0-assets.nayuengin.dev/props/turned-kokeshi/fd0d9b67/turned-kokeshi.glb"
+        },
+        "unitypackage": {
+          "file": "turned-kokeshi.unitypackage",
+          "bytes": 2655197,
+          "sha256": "bc94ca41c3f54f4cf036bb841527c5357aaeecc54f2799c0f6fc33857f95bea4",
+          "url": "https://cc0-assets.nayuengin.dev/props/turned-kokeshi/fd0d9b67/turned-kokeshi.unitypackage"
+        }
+      },
+      "previews": {
+        "back": {
+          "file": "back.webp",
+          "bytes": 4244,
+          "sha256": "9dfe668b86f370cbfaa9a6e1f308027c7cae07946582aa09daa7d4a7d4b51472",
+          "url": "https://cc0-assets.nayuengin.dev/props/turned-kokeshi/fd0d9b67/previews/back.webp"
+        },
+        "closeup": {
+          "file": "closeup.webp",
+          "bytes": 7286,
+          "sha256": "dc3408d6ad96a4b32cca15667abf97bc77c7300d4e68453a4e7cd3fe6cb00f8d",
+          "url": "https://cc0-assets.nayuengin.dev/props/turned-kokeshi/fd0d9b67/previews/closeup.webp"
+        },
+        "front": {
+          "file": "front.webp",
+          "bytes": 7250,
+          "sha256": "963bad05d409dbd114159ebf22c72212fa18e09c6af4cdd0fe0b76444a5f560f",
+          "url": "https://cc0-assets.nayuengin.dev/props/turned-kokeshi/fd0d9b67/previews/front.webp"
+        },
+        "hero": {
+          "file": "hero.webp",
+          "bytes": 11142,
+          "sha256": "a9e26c6b29bbb0aa677a8aa3f5730b63c18e4fa2772099e63dbc6db727e385f0",
+          "url": "https://cc0-assets.nayuengin.dev/props/turned-kokeshi/fd0d9b67/previews/hero.webp"
+        },
+        "side": {
+          "file": "side.webp",
+          "bytes": 4824,
+          "sha256": "8cab29fc669867dffba2431ba600a923aef081a46814d0ac2742f859fdf5f25b",
+          "url": "https://cc0-assets.nayuengin.dev/props/turned-kokeshi/fd0d9b67/previews/side.webp"
+        },
+        "top": {
+          "file": "top.webp",
+          "bytes": 3694,
+          "sha256": "faf18b9367f8bbf614eace7bd68bb4d9525c931708953e2051ad09d29d6708f6",
+          "url": "https://cc0-assets.nayuengin.dev/props/turned-kokeshi/fd0d9b67/previews/top.webp"
+        }
+      },
+      "bundle_zip": {
+        "file": "turned-kokeshi.zip",
+        "bytes": 8422425,
+        "sha256": "1fdac78eb84bbc773837cb54c8bea514136a9ad42dc73fd94e2ec84ea3b57e08",
+        "url": "https://cc0-assets.nayuengin.dev/props/turned-kokeshi/fd0d9b67/turned-kokeshi.zip"
+      }
+    },
     "two-hole-punch": {
       "hash": "8f4d068c",
       "files": {
@@ -16524,18 +16998,18 @@
       "url": "https://cc0-assets.nayuengin.dev/packs/lighting/41a6b020/cc0-props-lighting.zip"
     },
     "kitchen": {
-      "hash": "18b87a8d",
+      "hash": "a208ab4e",
       "file": "cc0-props-kitchen.zip",
-      "bytes": 149519906,
-      "sha256": "0db189af07cda04f086e2cbfca4d03af4c6564812d08fe51e19a15ce7cbbddb9",
-      "url": "https://cc0-assets.nayuengin.dev/packs/kitchen/18b87a8d/cc0-props-kitchen.zip"
+      "bytes": 156014472,
+      "sha256": "aee2b5eb846a25b51b7e40306e8fc5a62b318fbcdb05bdccefc74fc719910a06",
+      "url": "https://cc0-assets.nayuengin.dev/packs/kitchen/a208ab4e/cc0-props-kitchen.zip"
     },
     "food": {
-      "hash": "5c722b05",
+      "hash": "161b4d49",
       "file": "cc0-props-food.zip",
-      "bytes": 50197582,
-      "sha256": "a3f5d74e698a9e310afbd8c5591ae685643df320b21dab3887e3f8e20e40e684",
-      "url": "https://cc0-assets.nayuengin.dev/packs/food/5c722b05/cc0-props-food.zip"
+      "bytes": 60311813,
+      "sha256": "7f2dddc8133018739323b135391b20bbad891e2328795289e51b9d7150c6bb4f",
+      "url": "https://cc0-assets.nayuengin.dev/packs/food/161b4d49/cc0-props-food.zip"
     },
     "books-stationery": {
       "hash": "08ecedc6",
@@ -16559,11 +17033,11 @@
       "url": "https://cc0-assets.nayuengin.dev/packs/tools/23c9132f/cc0-props-tools.zip"
     },
     "electronics": {
-      "hash": "e4e498e9",
+      "hash": "6720fcff",
       "file": "cc0-props-electronics.zip",
-      "bytes": 106477434,
-      "sha256": "76f7699165daf00324c6897f970b74eca816a7da3c44e6a59357218350b56ee2",
-      "url": "https://cc0-assets.nayuengin.dev/packs/electronics/e4e498e9/cc0-props-electronics.zip"
+      "bytes": 150921656,
+      "sha256": "5a313d77ae43a4ef024690cab9902d180240387ce59ff53b6dcec04faf9776ca",
+      "url": "https://cc0-assets.nayuengin.dev/packs/electronics/6720fcff/cc0-props-electronics.zip"
     },
     "vehicle-props": {
       "hash": "493d4a65",
@@ -16580,11 +17054,11 @@
       "url": "https://cc0-assets.nayuengin.dev/packs/fantasy/f29d3e2d/cc0-props-fantasy.zip"
     },
     "japanese": {
-      "hash": "1d6b5f95",
+      "hash": "94ea6541",
       "file": "cc0-props-japanese.zip",
-      "bytes": 167439028,
-      "sha256": "3f95c0e4a69d910cf74f9c026e78abc84a9d1f1ea57e3c8eb25e2481b9c1b5e2",
-      "url": "https://cc0-assets.nayuengin.dev/packs/japanese/1d6b5f95/cc0-props-japanese.zip"
+      "bytes": 175861708,
+      "sha256": "922faa1c5c48c812a88c93f966823e2001dc3df8b7e217d4ebc26e6ec734cce9",
+      "url": "https://cc0-assets.nayuengin.dev/packs/japanese/94ea6541/cc0-props-japanese.zip"
     },
     "seasonal": {
       "hash": "f249f573",
@@ -16636,18 +17110,18 @@
       "url": "https://cc0-assets.nayuengin.dev/packs/outdoors/f7c4bbf6/cc0-props-outdoors.zip"
     },
     "leisure": {
-      "hash": "0149f533",
+      "hash": "d7364e3a",
       "file": "cc0-props-leisure.zip",
-      "bytes": 63368151,
-      "sha256": "1748a8b16a95dc4cf7d4e00751445022088f19db947989cd3f2d36583a6d2560",
-      "url": "https://cc0-assets.nayuengin.dev/packs/leisure/0149f533/cc0-props-leisure.zip"
+      "bytes": 69831103,
+      "sha256": "da6152c64a00a9ab6cd6dcd9260a4925ad3f73012349ea7e3d99e025239161d4",
+      "url": "https://cc0-assets.nayuengin.dev/packs/leisure/d7364e3a/cc0-props-leisure.zip"
     },
     "laboratory": {
-      "hash": "6fdb4577",
+      "hash": "e0de91c9",
       "file": "cc0-props-laboratory.zip",
-      "bytes": 24862624,
-      "sha256": "c420a119c41b75fe6f26531500d4d8f4916517b6bb11487a592717e72770cabb",
-      "url": "https://cc0-assets.nayuengin.dev/packs/laboratory/6fdb4577/cc0-props-laboratory.zip"
+      "bytes": 26653998,
+      "sha256": "9be19d3275da8d0461a4d14363e3540a7bef0e78aec6d0786fe5799ab73cf14f",
+      "url": "https://cc0-assets.nayuengin.dev/packs/laboratory/e0de91c9/cc0-props-laboratory.zip"
     },
     "unko": {
       "hash": "7aa57587",

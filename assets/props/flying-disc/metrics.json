@@ -1,0 +1,215 @@
+{
+  "prop_id": "flying-disc",
+  "budget_tier": "small",
+  "budget_range_tris": [
+    150,
+    2000
+  ],
+  "triangles": 2000,
+  "polygons": 1656,
+  "vertices": 1002,
+  "invalid_vertices": 0,
+  "degenerate_faces": 0,
+  "zero_length_edges": 0,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "loose_vertices": 0,
+  "missing_material_faces": 0,
+  "uv_layers_min": 2,
+  "bbox_min_m": [
+    -0.135,
+    -0.135,
+    0.0
+  ],
+  "bbox_max_m": [
+    0.135,
+    0.135,
+    0.032
+  ],
+  "dimensions_m": [
+    0.27,
+    0.27,
+    0.032
+  ],
+  "center_of_mass_m": [
+    0.0,
+    -0.0,
+    0.02203
+  ],
+  "stability_margin_m": 0.13422,
+  "wall_mounted": false,
+  "grounded_ok": true,
+  "centered_ok": true,
+  "stable_ok": true,
+  "within_budget": true,
+  "hard_gate_pass": true,
+  "hard_gate_errors": [],
+  "parts": [
+    {
+      "name": "Disc",
+      "triangles": 2000,
+      "vertices": 1002,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_flying-disc"
+      ],
+      "bbox_min_m": [
+        -0.135,
+        -0.135,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.135,
+        0.135,
+        0.032
+      ]
+    }
+  ],
+  "built_at_utc": "2026-12-29T00:18:55.704158+00:00",
+  "blender_version": "4.5.13 LTS",
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "lod1_triangles": 1064,
+  "collider_triangles": 768,
+  "collider_mode": "compound",
+  "has_glass": false,
+  "has_emission": false,
+  "files": {
+    "fbx": {
+      "name": "flying-disc.fbx",
+      "bytes": 174556,
+      "sha256": "d05f1f01a7b6c24569cf431e41e4b79d54ede42ba6e5107c419a0fd64141a75f"
+    },
+    "glb": {
+      "name": "flying-disc.glb",
+      "bytes": 2055872,
+      "sha256": "700c380e0f9d938089e38405f1b78970e7c2c2907ad11451bdd7c419fd6fd367"
+    },
+    "collider": {
+      "name": "flying-disc_collider.fbx",
+      "bytes": 49228,
+      "sha256": "52856adec3955944fb46496c0cd35dac7eca29e39513f0d753cbee93778e7af4"
+    },
+    "lod1": {
+      "name": "flying-disc_lod1.fbx",
+      "bytes": 91868,
+      "sha256": "96eb433d459cb20e723fea701eb1ce85a1f02fdcca440d19b57c51b1f38f8e7d"
+    }
+  },
+  "textures": {
+    "albedo": {
+      "name": "albedo.png",
+      "bytes": 464860
+    },
+    "roughness": {
+      "name": "roughness.png",
+      "bytes": 372224
+    },
+    "metallic": {
+      "name": "metallic.png",
+      "bytes": 1097
+    },
+    "normal": {
+      "name": "normal.png",
+      "bytes": 690628
+    },
+    "ao": {
+      "name": "ao.png",
+      "bytes": 130522
+    },
+    "metallic_smoothness": {
+      "name": "metallic_smoothness.png",
+      "bytes": 545913
+    }
+  },
+  "reimport": {
+    "fbx": {
+      "ok": true,
+      "file": "flying-disc.fbx",
+      "file_bytes": 174556,
+      "mesh_objects": 1,
+      "vertices": 1002,
+      "triangles": 2000,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_flying-disc"
+      ],
+      "bbox_min_m": [
+        -0.135,
+        -0.135,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.135,
+        0.135,
+        0.032
+      ],
+      "dimensions_m": [
+        0.27,
+        0.27,
+        0.032
+      ]
+    },
+    "lod1": {
+      "ok": true,
+      "file": "flying-disc_lod1.fbx",
+      "file_bytes": 91868,
+      "mesh_objects": 1,
+      "vertices": 534,
+      "triangles": 1064,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_flying-disc"
+      ],
+      "bbox_min_m": [
+        -0.135,
+        -0.135,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.135,
+        0.135,
+        0.032
+      ],
+      "dimensions_m": [
+        0.27,
+        0.27,
+        0.032
+      ]
+    },
+    "glb": {
+      "ok": true,
+      "file": "flying-disc.glb",
+      "file_bytes": 2055872,
+      "mesh_objects": 1,
+      "vertices": 1066,
+      "triangles": 2000,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_flying-disc"
+      ],
+      "bbox_min_m": [
+        -0.135,
+        -0.135,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.135,
+        0.135,
+        0.032
+      ],
+      "dimensions_m": [
+        0.27,
+        0.27,
+        0.032
+      ]
+    }
+  }
+}

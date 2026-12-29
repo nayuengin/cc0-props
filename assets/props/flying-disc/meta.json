@@ -1,0 +1,59 @@
+{
+  "id": "flying-disc",
+  "name_ja": "フライングディスク",
+  "name_en": "Shooting Star Flying Disc",
+  "category": "leisure",
+  "budget_tier": "small",
+  "tags": [
+    "flying disc",
+    "throw",
+    "catch",
+    "park",
+    "outdoor",
+    "toy",
+    "teal",
+    "star",
+    "フライングディスク",
+    "円盤",
+    "キャッチ",
+    "公園",
+    "外遊び",
+    "おもちゃ",
+    "青緑",
+    "流れ星"
+  ],
+  "description_ja": "深い青緑色のフライングディスク。表には尾を引くオレンジ色の星を描き、縁には指を掛ける浅い溝を刻んだ。",
+  "description_en": "A teal flying disc with a rolled grip, a cream stripe and an orange shooting star.",
+  "license": "CC0-1.0",
+  "triangles": 2000,
+  "lod1_triangles": 1064,
+  "collider_triangles": 768,
+  "dimensions_m": [
+    0.27,
+    0.27,
+    0.032
+  ],
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "has_glass": false,
+  "has_emission": false,
+  "formats": [
+    "fbx",
+    "glb",
+    "collider",
+    "lod1",
+    "unitypackage"
+  ],
+  "pbr_maps": [
+    "albedo",
+    "ao",
+    "metallic",
+    "metallic_smoothness",
+    "normal",
+    "roughness"
+  ],
+  "script_path": "scripts/props/leisure/flying-disc.py",
+  "hard_gate_pass": true,
+  "unity_verified": true,
+  "unity_version": "2022.3.22f1"
+}

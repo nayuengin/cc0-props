@@ -1,0 +1,225 @@
+{
+  "prop_id": "turned-kokeshi",
+  "round": 4,
+  "reviewed_at": "2026-12-29T00:15:31Z",
+  "verdict": "PASS",
+  "blind_identification": "79ffd2de0b.png　こけしに見える。丸い頭に笑顔を描き、くびれた胴の裾を広げて立てて飾る木の人形。淡い縦木目に赤い梅と二本の帯、黒褐色の髪に塗膜の艶がある。頭と赤い襟の間は暗く、固定の仕方は見えない。目立つ浮きや形の崩れは見当たらない。",
+  "independent_review": {
+    "skill": "3d-adversarial-review",
+    "anonymous_image": "79ffd2de0b.png",
+    "first_impression": "79ffd2de0b.png　こけしに見える。丸い頭に笑顔を描き、くびれた胴の裾を広げて立てて飾る木の人形。淡い縦木目に赤い梅と二本の帯、黒褐色の髪に塗膜の艶がある。頭と赤い襟の間は暗く、固定の仕方は見えない。目立つ浮きや形の崩れは見当たらない。",
+    "blind_first": true,
+    "scope": "r4の自立する木製置物。水平面に正立、自重のみ。座標は右手系、+Z上、−Y正面に換算し、距離は特記以外mm。原点は底面中心。折畳、伸縮、転動作業、開閉、可動接合、別体の線材はない。制作コードと過去版は参照せず、現物と当該版の記録を照合した。",
+    "observations": {
+      "geometry": "FBXのUpAxis=1、FrontAxis=2、CoordAxis=0、符号は各+、UnitScaleFactor=100。GLBも変換のない単一メッシュ。両形式で(x,−z,y)へ座標変換。外接範囲は(−0.033,−0.033,0)～(0.033,0.033,0.165) m。顔と梅の枝が−Y側、背の小枝が+Y側。FBX 996頂点、GLB 1104頂点、向き込みで全1988三角形が一致し、小物上限2000以内。LOD1は570頂点、1136三角形で同寸。",
+      "topology": "FBX、LOD1は各1連結、Euler数2。境界・非多様体辺・頂点のリンク異常、同一面、共有辺と頂点だけの接触を除くSAT交差は各0件。最小面積は2.849、4.910 mm²。GLBでも重複面・交差0件。面法線と頂点法線の内積最小はFBX 0.91560、GLB 0.91559、LOD1 0.91014。裏面診断に赤優勢画素0。首の折れ線だけで隣接法線の内積が0.9999未満。GLBの接線と法線の内積絶対値は最大0.0000823。",
+      "uv": "FBX、GLB、LOD1それぞれのUV0とUV1を全三角形で2D多角形交差検査。全6組で面積を持つ重複・縮退・負の行列式は各0。各4島、1024換算の最小島間隔30.72 px。FBXとGLBのUV成分差は最大でも2.99×10⁻⁸未満。特異値比の最大はFBX 3.42、LOD1 3.56で頭頂近くのz=163.385～165。正面の顔付近は最大2.65、胴中央は1.94。チェッカーの横長化はあるが、実柄で目や花芯の潰れや線切れは見えない。",
+      "surface": "1024²の木地、髪、襟をテクスチャ左上起点(x,y,w,h)=(85,215,64,270)、(606,167,50,365)、(40,26,385,34)で比較。粗さの平均は順に97.14、72.93、79.07 /255。金属度は全域0。木地と塗りの艶が分かれ、固定の白い映り込みは色画像にない。頭飾りは左右の赤い粒まで、胴前の枝は根から花とつぼみまで、背の二股は両端まで追える。すべて絵付けで、輪郭や穴の代用はない。",
+      "seams": "UV境界を端点込みで最長0.5 texel刻みに走査。背の縦継ぎ目は胴13辺1535点、頭23辺1552点で、両側のRGB最大差は各1.24、0.57以下 /255。z=102.35の首は赤い襟との色の切り替わり。裾2本と襟の中心線はz=6.980、11.013、99.398で全周閉鎖。各線FBX 2296点、LOD1 1312点でR−G最小165超。背面の小枝と帯にずれなし。",
+      "closeups": "cu_00～03を各640×480等倍で確認。左上原点で00の前髪(184,219)と両目、01の首左端(145,261)から右端(535,261)、02の花芯(283,190)、03の帯(295,259)と底縁(290,400)を追った。襟の陰に背景の抜けなし。グレー範囲は順に30～172、15～162、55～162、80～162。RGBの0/255到達は各0。Canny 14/42の輪郭画素数は7216、2346、5388、3860。床の有無と撮影用床の−0.2 mmは接地判定から除外。",
+      "views": "原本の前後左右、頭頂、底側、中央と襟の断面、無彩色、ワイヤー、UV、表裏を照合。追加でFBXとLOD1を同じ正投影3 px/mm、中心高82.5、背面カリングありで比較し、正面マスクIoU 0.99964。斜光を左右から当てた無彩色診断で首以外に折れ筋なし。36度刻みの10体を1.45 px/mmで並べ、背や側面も確認。頭頂と真下は4.8 px/mm、背の裾は7 px/mm。診断投影は実機描画と区別した。",
+      "reimport": "r4再読込数値とmetrics.reimportが一致。再読込画像の同一画角440×380でHSV彩度>32の最大外輪郭を塗ったマスクを使用。FBX対GLBのIoU 0.99980、最大チャンネル差1 /255。対LOD1のIoU 0.98632、差25超は124画素で輪郭・裾の帯などに集中。軽量化で周方向28→16分割、頭頂側14→8分割。首、裾、表情と支持が残る。配布プレビューの全景と首も照合。",
+      "maps": "FBXとLOD1はM_turned-kokeshiに色、法線、粗さ、金属度の4画像が結線され、相対参照先が存在。GLB内の色・法線、結合画像のR=AO、G=粗さ、B=金属度は対応PNGと画素一致。金属度・平滑度画像のRは金属度、Aは255−粗さに一致。",
+      "limits": "対象は指定の保存済み証跡と書き出し実物。DCC・エンジンの新規起動、実機の描画・物理挙動、実木材の強度保証は対象外。"
+    },
+    "evidence_root": "reviews/turned-kokeshi/evidence_raw/r4/",
+    "asset_root": "assets/props/turned-kokeshi/",
+    "export_sha256": {
+      "turned-kokeshi.fbx": "9dc7a19fccbf061c1dfb073f71ee81face40acdb903065309a6f0840daab940a",
+      "turned-kokeshi.glb": "ed695023960ff252eb40ba3d73cba36dd9feab9b03f4a5cdc1961f53af4994b1",
+      "turned-kokeshi_collider.fbx": "485f0a6f13837ec37fb886cd1d8ceb39b8d652dd842c29ad5f58eb9546120860",
+      "turned-kokeshi_lod1.fbx": "4d72c586f685ac146811a36a887749f52903179fc3275d3c27d408a79cbea403"
+    },
+    "evidence_sha256": {
+      "01_hero_blind.png": "05c54b4ca3a4f66c5cf99fc8d8a75d872aa750cfe61030cb35520bee9546b3a6",
+      "02_multiview_sheet.png": "b0da0dfd146f1cfa803929965f95b77154553221b07ddce9bad81ccd61c3fb89",
+      "03_clay_wire_sheet.png": "3cb18a713f0bd88ecc1ea2fa30cd30414f8b394180e774c9698a05b24d211c16",
+      "04_closeup_joints.png": "f9bcbbe60d0d31e93f9d025cacd39138f26d06390f4ab0b7adf4280093621267",
+      "05_cross_section.png": "baec8a86adb8dd5fd66300ce625d4340119e1218763da421c2a0831012c187f7",
+      "06_export_reimport_compare.png": "7f483fd9943a23bd827cba070d252729beb4b66a1ebcc66a84ec8260ab054eee",
+      "_tiles/cu_00.png": "3dc6e6bbe52c10e970e8e38ae5ebe9c04f4cd37285bbcf649eb23452ed8301e9",
+      "_tiles/cu_01.png": "4ce3a0f41731ae474acb50479b5b9a015e0f00d67e48392d3dd86b46f97dba9a",
+      "_tiles/cu_02.png": "07ec8ea73ad55fefd5cd00fd640da03b66cb987dbf6c723e541738d1884cb25a",
+      "_tiles/cu_03.png": "e534f8ea8493641416d0a53b5a453669093a3a2df5daa970f2ffd0de8a841f19"
+    },
+    "session_sha256": "f525ffce1f59bafa5237b7e7412cd39df83badca71109810214fbc819adc49f3"
+  },
+  "evidence_inspected": [
+    "01_hero_blind.png",
+    "02_multiview_sheet.png",
+    "03_clay_wire_sheet.png",
+    "04_closeup_joints.png",
+    "05_cross_section.png",
+    "06_export_reimport_compare.png",
+    "_tiles/cu_00.png",
+    "_tiles/cu_01.png",
+    "_tiles/cu_02.png",
+    "_tiles/cu_03.png",
+    "metrics.json",
+    "reimport_metrics.json",
+    "_tiles/diag_backface.png",
+    "_reimp_tiles/reimp_fbx.png",
+    "_reimp_tiles/reimp_lod1.png",
+    "_reimp_tiles/reimp_glb.png",
+    "turned-kokeshi.fbx",
+    "turned-kokeshi.glb",
+    "turned-kokeshi_lod1.fbx",
+    "turned-kokeshi_collider.fbx",
+    "textures/albedo.png",
+    "textures/roughness.png",
+    "textures/normal.png",
+    "textures/ao.png",
+    "textures/metallic.png",
+    "textures/metallic_smoothness.png",
+    "previews/hero.webp",
+    "previews/closeup.webp",
+    ".tmp/cat100/rka04-eyes.png",
+    ".tmp/cat100/rka04-sections.png",
+    ".tmp/cat100/rka04-detail.png"
+  ],
+  "parts_checked": [
+    {
+      "id": "P01",
+      "name": "頭部、顔、髪と梅の絵付け",
+      "status": "PASS"
+    },
+    {
+      "id": "P02",
+      "name": "一体の首と赤い襟",
+      "status": "PASS"
+    },
+    {
+      "id": "P03",
+      "name": "くびれた胴、正面の梅と背面の小枝",
+      "status": "PASS"
+    },
+    {
+      "id": "P04",
+      "name": "裾の二本帯、面取りと底面",
+      "status": "PASS"
+    },
+    {
+      "id": "P05",
+      "name": "FBX・GLBの本体、UVと材質",
+      "status": "PASS"
+    },
+    {
+      "id": "P06",
+      "name": "LOD1の形状、支持と絵付け",
+      "status": "PASS"
+    },
+    {
+      "id": "P07",
+      "name": "下胴コライダー z=0～55",
+      "status": "PASS"
+    },
+    {
+      "id": "P08",
+      "name": "上胴コライダー z=55～102.35",
+      "status": "PASS"
+    },
+    {
+      "id": "P09",
+      "name": "頭下部コライダー z=102.35～132",
+      "status": "PASS"
+    },
+    {
+      "id": "P10",
+      "name": "頭上部コライダー z=132～165",
+      "status": "PASS"
+    }
+  ],
+  "joints_checked": [
+    {
+      "id": "J01",
+      "pair": "P01 ↔ P02",
+      "intent": "integral",
+      "status": "PASS",
+      "note": "z=102.35の半径14.50の環で上下が同じ28辺を共有。上下各56面が環に達し、水平な内部蓋は0。最小対辺距離28.818、断面654.990 mm²。"
+    },
+    {
+      "id": "J02",
+      "pair": "P02 ↔ P03",
+      "intent": "integral",
+      "status": "PASS",
+      "note": "z=98.80で対辺33.130、z=95.10で36.648。一材の肩が連続し、赤い部分は塗装。"
+    },
+    {
+      "id": "J03",
+      "pair": "P03 ↔ P04",
+      "intent": "integral",
+      "status": "PASS",
+      "note": "z=55の半径17.00から裾へ広がり、z=1.47で半径26.00、z=0.40で25.56、z=0で24.60。外周と底面が閉じる。"
+    },
+    {
+      "id": "J04",
+      "pair": "P04 ↔ 水平面",
+      "intent": "grounding",
+      "status": "PASS",
+      "note": "(0,0,0)中心。z=0の28面の和集合1885.251 mm²は凸包と一致。全面で離隔0、負の高さなし。GLBも同形。"
+    },
+    {
+      "id": "J05",
+      "pair": "P06 頭 ↔ 胴",
+      "intent": "integral",
+      "status": "PASS",
+      "note": "z=102.35の16辺を共有、上下各32面、内部蓋0。対辺28.443、断面643.674 mm²。"
+    },
+    {
+      "id": "J06",
+      "pair": "P06 ↔ 水平面",
+      "intent": "grounding",
+      "status": "PASS",
+      "note": "z=0の16面で1852.678 mm²。中心(0,0)、全域で離隔0、床下への突き抜けなし。"
+    },
+    {
+      "id": "J07",
+      "pair": "P07 ↔ 水平面",
+      "intent": "grounding",
+      "status": "PASS",
+      "note": "底面18三角形、面積1932.575 mm²、中心(0,0,0)、支持余裕24.700。表示形状と同じ高さで接地。"
+    },
+    {
+      "id": "J08",
+      "pair": "P07 ↔ P08",
+      "intent": "compound",
+      "status": "PASS",
+      "note": "z=55。上下端面926.264 mm²が全面一致、軸方向離隔0。"
+    },
+    {
+      "id": "J09",
+      "pair": "P08 ↔ P09",
+      "intent": "compound",
+      "status": "PASS",
+      "note": "z=102.35。上下端面675.225 mm²が全面一致、軸方向離隔0。"
+    },
+    {
+      "id": "J10",
+      "pair": "P09 ↔ P10",
+      "intent": "compound",
+      "status": "PASS",
+      "note": "z=132。上下端面3569.811 mm²が全面一致、軸方向離隔0。"
+    },
+    {
+      "id": "J11",
+      "pair": "P05・P06 ↔ P07～P10",
+      "intent": "enclosure",
+      "status": "PASS",
+      "note": "4体は196、236、196、236三角形。各凸体の面外偏差最大0.00000274 mm未満。隣同士各188組のSAT接触は共有端面のみで体積交差なし。高さ境界で切った頂点を32点ずつ、共有環を各区間に含め本体225+196+308+351=1080点、LOD1は129+112+176+201=618点すべて照合。半空間からの最大突出0。各頂点高さでのXY外張り最大は本体2.426、LOD1 2.816、共にz=163.927。"
+    }
+  ],
+  "structural_review": {
+    "fastening": "PASS - 中央と襟の切断図および頂点・辺の接続から、一本の木を軸回りに削り出して彩色できる中実形状と判断。首の上と下に向かい合う端面はなく、荷重を表面接着に頼る箇所はない。",
+    "load_path": "PASS - 頭部の自重は(0,0,102.35)を通る首の実断面、肩、胴、裾から底面へ連続する。内部空洞や差込み用の別体なし。首を切り離すと支持も失われる。全高で独立した装飾部材なし。",
+    "stability": "PASS - 均質な中実材と仮定し符号付き四面体体積で計算。FBX・GLBの体積270398.18 mm³、重心(0,0,92.712)、支持縁まで24.445。LOD1は265648.94 mm³、(0,0,92.692)、24.127。最寄りの底辺を支点にした静的な限界角は各14.77°、14.59°。metrics.jsonの重心高84.81と余裕25.84は実底面による体積計算値とは異なる。表面積加重の高さは84.788、z=1.47まで含めた凸包の余裕は25.837。判定にはz=0だけを使った。",
+    "material_grain_direction": "PASS - 頭と胴の側面は軸方向の木目、底面には弧状の木口が見える。木地パッチの平均絶対輝度差は横2.55、縦1.67。肩とくびれで繊維が大きく横切る箇所はない。"
+  },
+  "severity_counts": {
+    "S0": 0,
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+  },
+  "findings": [],
+  "summary": "匿名画像から木のこけしと用途が読み取れ、頭から底まで一体で自立する。実底面で支持余裕を再計算し、書き出し3種とコライダー、近接の絵付けに差し戻し事項は認めなかった。"
+}

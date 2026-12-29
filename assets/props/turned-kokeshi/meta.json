@@ -1,0 +1,60 @@
+{
+  "id": "turned-kokeshi",
+  "name_ja": "梅の花のこけし",
+  "name_en": "Plum Blossom Kokeshi",
+  "category": "japanese",
+  "budget_tier": "small",
+  "tags": [
+    "こけし",
+    "木地",
+    "民芸品",
+    "置物",
+    "木製",
+    "人形",
+    "梅",
+    "花",
+    "和室",
+    "kokeshi",
+    "doll",
+    "wood",
+    "ornament",
+    "plum",
+    "blossom",
+    "japan",
+    "maple"
+  ],
+  "description_ja": "木目を生かしたこけし。胴に赤い梅の枝を描き、襟と裾に朱色の線を引いた。",
+  "description_en": "A smiling wooden doll with a flowering plum branch, a vermilion collar and two rings around the base.",
+  "license": "CC0-1.0",
+  "triangles": 1988,
+  "lod1_triangles": 1136,
+  "collider_triangles": 864,
+  "dimensions_m": [
+    0.066,
+    0.066,
+    0.165
+  ],
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "has_glass": false,
+  "has_emission": false,
+  "formats": [
+    "fbx",
+    "glb",
+    "collider",
+    "lod1",
+    "unitypackage"
+  ],
+  "pbr_maps": [
+    "albedo",
+    "ao",
+    "metallic",
+    "metallic_smoothness",
+    "normal",
+    "roughness"
+  ],
+  "script_path": "scripts/props/japanese/turned-kokeshi.py",
+  "hard_gate_pass": true,
+  "unity_verified": true,
+  "unity_version": "2022.3.22f1"
+}

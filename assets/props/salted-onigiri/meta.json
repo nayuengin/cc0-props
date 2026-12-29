@@ -1,0 +1,60 @@
+{
+  "id": "salted-onigiri",
+  "name_ja": "塩むすび",
+  "name_en": "Salted Onigiri",
+  "category": "food",
+  "budget_tier": "small",
+  "tags": [
+    "塩むすび",
+    "おにぎり",
+    "おむすび",
+    "塩おにぎり",
+    "ご飯",
+    "米",
+    "海苔",
+    "和食",
+    "弁当",
+    "onigiri",
+    "omusubi",
+    "rice ball",
+    "salted rice",
+    "nori",
+    "seaweed",
+    "Japanese food",
+    "bento"
+  ],
+  "description_ja": "丸みのある三角形に握った塩むすび。底から表と裏にかけて海苔が一枚巻かれている。",
+  "description_en": "A salted rice ball pressed into a soft triangle. A single strip of toasted nori folds under the base and up both faces.",
+  "license": "CC0-1.0",
+  "triangles": 1932,
+  "lod1_triangles": 728,
+  "collider_triangles": 252,
+  "dimensions_m": [
+    0.084,
+    0.048,
+    0.079
+  ],
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "has_glass": false,
+  "has_emission": false,
+  "formats": [
+    "fbx",
+    "glb",
+    "collider",
+    "lod1",
+    "unitypackage"
+  ],
+  "pbr_maps": [
+    "albedo",
+    "ao",
+    "metallic",
+    "metallic_smoothness",
+    "normal",
+    "roughness"
+  ],
+  "script_path": "scripts/props/food/salted-onigiri.py",
+  "hard_gate_pass": true,
+  "unity_verified": true,
+  "unity_version": "2022.3.22f1"
+}

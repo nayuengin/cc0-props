@@ -1,0 +1,261 @@
+{
+  "prop_id": "erlenmeyer-flask",
+  "round": 3,
+  "verdict": "PASS",
+  "independent_review": {
+    "skill": "3d-adversarial-review",
+    "anonymous_image": "baabea4297.png",
+    "blind_first": true,
+    "first_impression": "baabea4297.png　口縁の厚い細首と円錐形の胴、広い平底から、液体を入れて振り混ぜ、青い目盛りでおおよその量を見る三角フラスコに見える。淡い水色の透明ガラスに青い印刷と白い楕円の記名欄らしきものがある。首の右側と胴の輪郭が背景に溶け、目盛りの数値は読めない。明白な割れや部品の浮きは見えず、口の開通と底の厚さはこの一枚では判別しにくい。",
+    "session_sha256": "5641f1ed4ea90eccad5f252118f52504a71393aeea6c7aa4894b0877b0884866"
+  },
+  "evidence_inspected": [
+    "01_hero_blind.png",
+    "02_multiview_sheet.png",
+    "03_clay_wire_sheet.png",
+    "04_closeup_joints.png",
+    "05_cross_section.png",
+    "06_export_reimport_compare.png",
+    "_tiles/cu_00.png",
+    "_tiles/cu_01.png",
+    "_tiles/cu_02.png",
+    "_tiles/cu_03.png",
+    "metrics.json",
+    "reimport_metrics.json",
+    "erlenmeyer-flask.fbx",
+    "erlenmeyer-flask.glb",
+    "erlenmeyer-flask_lod1.fbx",
+    "erlenmeyer-flask_collider.fbx",
+    "textures/albedo.png",
+    "textures/normal.png",
+    "textures/ao.png",
+    "textures/metallic.png",
+    "textures/roughness.png",
+    "textures/metallic_smoothness.png",
+    "previews/front.webp",
+    "previews/back.webp",
+    "previews/side.webp",
+    "previews/top.webp",
+    "previews/hero.webp",
+    "previews/closeup.webp",
+    "rkc03-eyes.png",
+    "rkc03-preview.png"
+  ],
+  "parts_checked": [
+    {
+      "id": "P01",
+      "name": "底板・底の丸み",
+      "status": "PASS",
+      "note": "05両断面とcu_00。内底中心(0,0,3)、外底中心(0,0,0)。平底半径35、最大半径43はz=8。欠けや二重の底板なし。"
+    },
+    {
+      "id": "P02",
+      "name": "円錐胴・肩",
+      "status": "PASS",
+      "note": "z=47の外半径30.474〜30.590、内半径28.191〜28.299。z=92の最小水平肉厚2.095。断面で底から肩まで連続。"
+    },
+    {
+      "id": "P03",
+      "name": "首・巻き口・内腔",
+      "status": "PASS",
+      "note": "cu_01と05。z=120の外径最大30、z=140.1〜142で外径最大34。口の頂点は半径15、z=144。口から内底へ軸を塞ぐ面なし。首の最小対辺内径は通常版25.901、LOD1 25.860。"
+    },
+    {
+      "id": "P04",
+      "name": "外面の青い目盛り9本",
+      "status": "PASS",
+      "note": "cu_02で全9本の両端を確認。実測した容量の間隔はほぼ一定。絶対量の読み取りはF01参照。"
+    },
+    {
+      "id": "P05",
+      "name": "楕円の記名面",
+      "status": "PASS",
+      "note": "cu_03の中央。表面上の画素重心(14.894,-24.727,50.217)、高さ15.354。青線と離れた低光沢の印刷域。"
+    },
+    {
+      "id": "P06",
+      "name": "LOD1とGLBの形状・材質",
+      "status": "PASS",
+      "note": "06とバイナリ再読込を照合。口、底、青線、記名面を保持。"
+    },
+    {
+      "id": "P07",
+      "name": "胴・首・口の凸コライダー3体",
+      "status": "PASS",
+      "note": "外形近似用。互いの境界面は共通の高さ。口を含め内部は充填され、器内への物理的な挿入には使えない。"
+    }
+  ],
+  "joints_checked": [
+    {
+      "id": "J01",
+      "pair": "P01 ↔ z=0",
+      "intent": "grounding",
+      "status": "PASS",
+      "note": "通常版・GLBは底面36三角形で3828.942 mm²、LOD1は24三角形で3804.640 mm²。底面の全域で隙間0。凸包から欠ける面積0、全頂点の最小z=0。02の撮影床はz=-0.2なので接地判定から除外。"
+    },
+    {
+      "id": "J02",
+      "pair": "P01 ↔ P02",
+      "intent": "integral glass",
+      "status": "PASS",
+      "note": "外周(r,z)=(43,8)から(42.59,10.53)、内周(40.75,8)から(40.5,9.84)で全周を共有。一つの閉じたガラスで、別部品を突き合わせた箇所なし。"
+    },
+    {
+      "id": "J03",
+      "pair": "P02 ↔ P03",
+      "intent": "integral shoulder",
+      "status": "PASS",
+      "note": "外壁z=91.2〜97.8、内壁90.55〜97.7で首へ移行。通常版とLOD1の27周の各環を追跡。隣接環の接続辺は各72本と48本で脱落なし。"
+    },
+    {
+      "id": "J04",
+      "pair": "P03 外首 ↔ 巻き口 ↔ 内首",
+      "intent": "continuous rolled lip",
+      "status": "PASS",
+      "note": "通常版のz=140で最小水平肉厚3.950、LOD1は3.890。頂部を経由し内壁に連続する。cu_01内周に亀裂なし。"
+    },
+    {
+      "id": "J05",
+      "pair": "P04 ↔ P02",
+      "intent": "surface print",
+      "status": "PASS",
+      "note": "青色の抽出画素3458/3458をFBXとLOD1の外壁UVに対応付けた。内側向き0。別体の棒や浮いた板なし。"
+    },
+    {
+      "id": "J06",
+      "pair": "P05 ↔ P02",
+      "intent": "surface print",
+      "status": "PASS",
+      "note": "白色の抽出画素9174/9174をFBXとLOD1の外壁に対応付けた。内側向き0。材質の境界で同一面の重複なし。"
+    },
+    {
+      "id": "J07",
+      "pair": "P07 胴 ↔ z=0",
+      "intent": "grounding",
+      "status": "PASS",
+      "note": "20頂点・18三角形が同じ平面z=0。接地面積3902.624 mm²、中心から辺まで35.100。"
+    },
+    {
+      "id": "J08",
+      "pair": "P07 胴 ↔ 首",
+      "intent": "compound collider",
+      "status": "PASS",
+      "note": "z=91.2、共通端面823.138 mm²、軸方向の隙間0。SAT検出188組は両体のz範囲がこの平面でのみ重なる。"
+    },
+    {
+      "id": "J09",
+      "pair": "P07 首 ↔ 口",
+      "intent": "compound collider",
+      "status": "PASS",
+      "note": "z=137.65、共通端面753.202 mm²、軸方向の隙間0。SAT検出188組は共通端面に限定。体積貫通なし。"
+    }
+  ],
+  "structural_review": {
+    "fastening": "PASS - 底・胴・首・巻き口・内底が連続した成形ガラス。両側の壁を頂部でつなぐ単一の閉殻。印刷は成形後に外面へ施せる。機械固定を要する別体部品なし。",
+    "load_path": "PASS - 直立時は内底と側壁から丸みを経て平底へ荷重を伝える。外径30の直線部がz=97.8〜136.6にあり、持ち上げて混ぜ、傾けて注ぐ際も首から胴へ連続。可動部、収納、伸縮、転走は対象外。",
+    "stability": "PASS - 一様密度の空容器で重心は通常版(0,0,43.721)、LOD1(0,0,43.760)。接地凸包の最小余裕34.867/34.701。ガラス密度2.2 g/cm³を仮定し、225 gを内腔外縁より外の半径41に集中させた保守的な鉛直偏荷重でも余裕9.382/8.891。静的な幾何評価に限定。",
+    "material_grain_direction": "N/A - 等方性のガラスと表面印刷。木取り・繊維方向なし。"
+  },
+  "measurements": {
+    "coordinates": "書き出しはメートル、FBX Up=+Y、Front=+Z、Coord=+X、UnitScaleFactor=100。GLBの唯一のメッシュノードとFBXに追加変換なし。以下は(X,-Z,Y)へ変換したmm、底面中心原点、目盛り側は-Y。画像座標は左上からpx。",
+    "dimensions_m": [
+      0.086,
+      0.086,
+      0.144
+    ],
+    "bounds_mm": [
+      [
+        -43,
+        -43,
+        0
+      ],
+      [
+        43,
+        43,
+        144
+      ]
+    ],
+    "geometry": "小物上限2000 tris。実読込の頂点/三角形はFBX 974/1944、GLB 1147/1944、LOD1 650/1296、コライダー240/468。FBXとGLBの向き付き三角形1944/1944が位置まで一致。分割頂点を含むGLBの法線成分最大差0.00005618、UV両層の最大差2.99e-8未満。reimport_metricsとmetrics内の再読込記録が一致。",
+    "topology": "通常版・LOD1は各1連結。対応を欠く辺、非多様体、重複面、縮退、共有点・辺だけの接触を除く自己交差は各0。面と頂点法線の内積最小はFBX 0.920826、GLB 0.920841、LOD1 0.907154。GLBの接線と法線の内積絶対値は最大0.00008933。最小面積は通常版1.451、LOD1 2.171 mm²。",
+    "sections": "各環の頂点方向と辺中間方向を微小角ずらし、通常版72方向、LOD1 48方向を切断。z=136以下の内外輪郭間の最短距離はそれぞれ約1.959、1.908。口縁折返し部は別検査。内腔を上端まで積分すると264.593/264.588 mL。ガラス実体積62.265/60.195 cm³とは区別。",
+    "scale_z_mm": [
+      8.168,
+      13.11,
+      18.448,
+      24.402,
+      30.985,
+      38.715,
+      47.949,
+      59.635,
+      77.231
+    ],
+    "scale_volume_ml": [
+      25.254,
+      50.198,
+      75,
+      100.065,
+      124.76,
+      149.961,
+      175.107,
+      199.974,
+      224.988
+    ],
+    "scale_method": "青色画素中心をUV三角形の重心座標で外壁に戻し、各線の平均高さまで内壁三角形を切り、水平面を基準に符号付き体積を積分。LOD1も目盛り位置で小数第3位まで一致。刻印された公称値や実器の校正値ではない。",
+    "collider": "各体の面外への最大逸脱は0.000002 mm未満。通常版974頂点とLOD1 650頂点について最も近い包含凸体の最大面外符号距離の上限0。頂点検査であり、中空精密衝突の証明には用いない。",
+    "uv": "FBX・GLB・LOD1のUV0とUV1すべてで、全三角形の2D多角形交差面積>0の組は0。反転0、縮退0、範囲約0.013328〜0.984375。各5島、1024換算で島間最短17.648 px。特異値比最大1.535/1.539（通常/LOD1）、通常版の最大は面249の肩寄り。03のチェッカーと実印刷で断裂なし。",
+    "materials": "両FBXとGLBは単一のM_erlenmeyer-flask_GlassPBR。FBXはalbedoをDiffuseColorとTransparencyFactorに接続しOpacity=0.141176、normal・roughness・metallicも参照。GLBはBLEND、両面、IOR 1.47。埋込albedo/normalは画素一致、ORMのRGBは外部AO/roughness/metallicと全画素一致。別添smoothnessのα=255-roughness。ガラス/青/白でα中央値36/255/255、粗さ中央値14/70/132。GLBの透過マップR中央値は各領域の代表画素で245/0/0。印刷の不透明度を保持。",
+    "binding": "metrics.has_glass=false は実スロットの透過を表していない。UsesGlassは名前のglassを検出し、BindMaterialsから当該IDのUsesAtlasGlass分岐で表面材質を複製する。テクスチャが一様な透明色に置換される経路には該当しない。コード照合のみ。",
+    "closeups": "cu_00〜03を各640×480原寸とOpenCVで確認。順に輝度域73–207、154–196、72–191、74–194。0/255に飽和した色チャンネルは各0。Canny(14,42)で2475/3219/1623/1853画素。cu_00の背景境界y=138は物体外にも連続。cu_01のy=175で中央187、左右内縁165/166。cu_02のB−R>48の連結成分9個、幅63〜67。cu_03のy=240で記名面中央189、左右外側182/178。淡い記名面と反射を混同しないようテクスチャとも照合。",
+    "visibility": "02で左右の目盛りは斜視で短く、背面では透ける。正面では9本を分離。無彩色・斜視・上・底・断面・再読込とプレビュー6方向を照合。正面縮小像を無彩色で10個並べた際、共通の汚れや傷の反復なし。透明部の背景との低コントラストはあるが、匿名像で形と用途を識別。"
+  },
+  "scope": "r3の静止小物としての独立技術審査。部品7/7、接合9/9を検査。失格・保留は対象内に各0。エンジン実行、動的な透過順と反射、ライトマップ実焼成、物理挙動、強度保証、美的採否、他版比較は対象外。",
+  "severity_counts": {
+    "S0": 0,
+    "S1": 0,
+    "S2": 0,
+    "S3": 1
+  },
+  "findings": [
+    {
+      "id": "F01",
+      "severity": "S3",
+      "location": "02正面、cu_02の9本の目盛り。下から4本目の中心(-5.108,-37.445,24.402) mm、画像左上(245,257)付近。",
+      "observed": "4本目までの内腔は約100.065 mL。9本とも青線のみで、albedoにも数字や単位がない。",
+      "impact": "増減は読めるが、1本分の容量は見ただけでは決まらない。静止小物としての識別と構造は成立する。",
+      "fix_instruction": "絶対量を読ませる用途では、4本目の脇に小さく「100 mL」と印刷し、正面とLOD1で判読性を確認する。任意。"
+    }
+  ],
+  "summary": "PASS。底から巻き口までの構造、接地、目盛り位置、書き出し後の透過情報にS0〜S2の欠陥は確認されなかった。容量の基準表示を任意の改善として1件記録した。",
+  "blind_identification": "baabea4297.png　口縁の厚い細首と円錐形の胴、広い平底から、液体を入れて振り混ぜ、青い目盛りでおおよその量を見る三角フラスコに見える。淡い水色の透明ガラスに青い印刷と白い楕円の記名欄らしきものがある。首の右側と胴の輪郭が背景に溶け、目盛りの数値は読めない。明白な割れや部品の浮きは見えず、口の開通と底の厚さはこの一枚では判別しにくい。",
+  "reviewed_at": "2026-12-29T02:20:53Z",
+  "evidence_sha256": {
+    "reviews/erlenmeyer-flask/evidence_raw/r3/01_hero_blind.png": "657554432a4fd1de028200089aace39db2b700a84f7122d41bf969faaa7fe4be",
+    "reviews/erlenmeyer-flask/evidence_raw/r3/02_multiview_sheet.png": "bb6de7d00a7a23cece0f7caa0b1e0e7ab77fe55ccb3745762db99e40bada22a1",
+    "reviews/erlenmeyer-flask/evidence_raw/r3/03_clay_wire_sheet.png": "a070a7a52e72de3eebb667cca19d149e12185b9eb7bc1da06c8ab7c17ac99441",
+    "reviews/erlenmeyer-flask/evidence_raw/r3/04_closeup_joints.png": "df947d67983a7e99bc4d9db676a2534b5fdb8960afcab32738f45b5a61b5313d",
+    "reviews/erlenmeyer-flask/evidence_raw/r3/05_cross_section.png": "85bb9d2b11afc9e50fee38bb3938198716ea9e1a9ae5b803d854be2e55cd38b7",
+    "reviews/erlenmeyer-flask/evidence_raw/r3/06_export_reimport_compare.png": "4a7d775e143e08b6418717a89219b429cdba4d322e3bf738e09517e9b88ac16f",
+    "reviews/erlenmeyer-flask/evidence_raw/r3/_tiles/cu_00.png": "4ce6a99e2ac2867a038a65a7686d8553a2aa9ee653f060b2090414762d3a50fa",
+    "reviews/erlenmeyer-flask/evidence_raw/r3/_tiles/cu_01.png": "0e5111c501319573ff918782fcf0bc5b4ab6ea9bb7175fcf13132cebb50342c7",
+    "reviews/erlenmeyer-flask/evidence_raw/r3/_tiles/cu_02.png": "11e56f272d3663f55e5c74bd1a7ed1a2315dc2409d8fe392900c43828c20e8ea",
+    "reviews/erlenmeyer-flask/evidence_raw/r3/_tiles/cu_03.png": "12b46351fcb72b122f6c1f6f935bae1a2743920d268c8019297d1c62ce861d48",
+    "assets/props/erlenmeyer-flask/metrics.json": "519ab6f2eb2c137a9107a14d8b0e21433b4aed6f8f8a04ae632ade1c8d75e49c",
+    "reviews/erlenmeyer-flask/evidence_raw/r3/reimport_metrics.json": "66b7a8235b97733dbb8266b4a458f6f3941267a29b5647c3197770752f6b57ff",
+    "assets/props/erlenmeyer-flask/erlenmeyer-flask.fbx": "4e2a9a72223f968017d85ad007006fd0042063f4814a3a93d7da8acee3f40cee",
+    "assets/props/erlenmeyer-flask/erlenmeyer-flask.glb": "3124d88946963df2b169445a4e27d4263810f6f2e5777512488a7b3bdafda54f",
+    "assets/props/erlenmeyer-flask/erlenmeyer-flask_lod1.fbx": "6a092367ef9a721824a2bc8721446c1aaf42a43016ba44b9931504f1898f59a5",
+    "assets/props/erlenmeyer-flask/erlenmeyer-flask_collider.fbx": "20f7bc39a3daeab645aca03097f3dcbb1bc6ad6542f36bd604230dbc48c4283e",
+    "assets/props/erlenmeyer-flask/textures/albedo.png": "415bcfdf5c292274fe2f2d2068bc0cab65e346a2418890317ba37c4757c01f48",
+    "assets/props/erlenmeyer-flask/textures/normal.png": "ec5ed12619a067d50ce9d6dc5988faa5cd184c222366e5298bc3169576cfc5e9",
+    "assets/props/erlenmeyer-flask/textures/ao.png": "8815277149a676caa6695cc705f89c52e377fa682b9846311ea9d369fa0f186c",
+    "assets/props/erlenmeyer-flask/textures/metallic.png": "1eb50a3ee3fcac0adc60c0e90baa6d051c642f3a930330ac9aec9dd92996f3f7",
+    "assets/props/erlenmeyer-flask/textures/roughness.png": "5d2dbf9ba7a46aa6be6a803478cbb8c3f8fb62e4a7f5b936c92e379c45a99d5f",
+    "assets/props/erlenmeyer-flask/textures/metallic_smoothness.png": "c1fca7122f1b166625d4ef9d47055e809415c40fb49313f0bff9a8874667468b",
+    "assets/props/erlenmeyer-flask/previews/front.webp": "b731ed1120f800821b9cfdcbf1483fd931947cff5d10a3f5da7fcc2a52f7a61e",
+    "assets/props/erlenmeyer-flask/previews/back.webp": "d7aae1a608c6d9d222b2a5a436942329ad5996a04f074dc12e1c33163e522eb9",
+    "assets/props/erlenmeyer-flask/previews/side.webp": "ef62c205a8bb9c24224066f99c038bf8450f402ad9de896b196750c3e8feaf3d",
+    "assets/props/erlenmeyer-flask/previews/top.webp": "39e4e98888cc9013eccdd3d560173cae2ccd8b7743a5f17e3b655871f323b752",
+    "assets/props/erlenmeyer-flask/previews/hero.webp": "2566a6a9a2b776bc7123a40fe62f184ef8d29a0be2cbda71014d38e669cbbee1",
+    "assets/props/erlenmeyer-flask/previews/closeup.webp": "2f7dad0940f3b44fb43832e8cade009cd94faa11da72586e8b615673aaa46a7a"
+  }
+}

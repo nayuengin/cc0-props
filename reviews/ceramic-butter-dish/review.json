@@ -1,0 +1,140 @@
+{
+  "prop_id": "ceramic-butter-dish",
+  "round": 2,
+  "reviewed_at": "2026-12-29T02:46:10Z",
+  "verdict": "PASS",
+  "blind_identification": "8f8f83ba7c.png　バターを載せて覆う、受け皿付きの角形バターケースに見える。上のつまみを持って蓋を外す構造。細かい斑点のある乳白色の釉薬と紺の一本線、底の茶色い高台から陶器に見える。外形に明らかな破綻は見えない。蓋の下端が皿の縁に隠れ、内側の空洞と座りはこの角度では判断できない。",
+  "independent_review": {
+    "skill": "3d-adversarial-review",
+    "anonymous_image": "8f8f83ba7c.png",
+    "first_impression": "8f8f83ba7c.png　バターを載せて覆う、受け皿付きの角形バターケースに見える。上のつまみを持って蓋を外す構造。細かい斑点のある乳白色の釉薬と紺の一本線、底の茶色い高台から陶器に見える。外形に明らかな破綻は見えない。蓋の下端が皿の縁に隠れ、内側の空洞と座りはこの角度では判断できない。",
+    "blind_first": true,
+    "inspection_notes": "All six r2 originals and four 640x480 closeups viewed. OpenCV grayscale ranges in cu_00..03 order 2-182, 127-203, 66-190, 84-180. Zero clipped BGR channels. Canny 14/42 after 3x3 blur gives 4560, 2341, 4096, 4802 edge pixels. Reviewed edge overlay and grayscale exposure variants. In 06 equal 440x380 panels, mean absolute channel deltas against FBX are 0.380 LOD1 and 0.147 GLB. Reread all four binaries, verified file digests against metrics and checked reimport_metrics equality. This review excludes engine execution, artistic approval, earlier rounds and physical material strength.",
+    "session_sha256": "68cc61051180773a0ec0395889360edcff93cd839426de2f22bcd1d43ba1fa83"
+  },
+  "evidence_inspected": [
+    "01_hero_blind.png",
+    "02_multiview_sheet.png",
+    "03_clay_wire_sheet.png",
+    "04_closeup_joints.png",
+    "05_cross_section.png",
+    "06_export_reimport_compare.png",
+    "metrics.json",
+    "reimport_metrics.json",
+    "_tiles/cu_00.png",
+    "_tiles/cu_01.png",
+    "_tiles/cu_02.png",
+    "_tiles/cu_03.png",
+    "ceramic-butter-dish.fbx",
+    "ceramic-butter-dish.glb",
+    "ceramic-butter-dish_lod1.fbx",
+    "ceramic-butter-dish_collider.fbx",
+    "textures/albedo.png",
+    "textures/normal.png",
+    "textures/roughness.png",
+    "textures/metallic.png",
+    "textures/ao.png",
+    "textures/metallic_smoothness.png"
+  ],
+  "parts_checked": [
+    {
+      "id": "P01",
+      "name": "Tray and raised rim",
+      "status": "PASS",
+      "note": "Solid 0, 920 / 408 triangles in full / LOD1. In Z-up mm the rim reaches z=24, with overall half extents 86 and 62. Centre material spans z=3 to 12. Removing the lid exposes a real flat serving bed."
+    },
+    {
+      "id": "P02",
+      "name": "Recessed underside and integral foot ring",
+      "status": "PASS",
+      "note": "02 underside, 05 both cuts and cu_00 near (475,334). At z=2.5 the horizontal ring has minimum width 6.866 / 7.025 mm. Centre underside clears the table by 3 mm."
+    },
+    {
+      "id": "P03",
+      "name": "Removable hollow cover and crown",
+      "status": "PASS",
+      "note": "Solid 1, 1064 / 432 triangles, z=12 to 98. At z=30.1 the interior reaches x=±63.927 and y=±39.927 mm. Minimum in-plane wall widths at z=16.1,30.1,62.1 are 4.478 / 4.158 mm. Crown away from grip spans 77.5 to 82 mm. Both cuts in 05 show the open underside."
+    },
+    {
+      "id": "P04",
+      "name": "Pinch grip",
+      "status": "PASS",
+      "note": "cu_01 and 05. The grip rises 16 mm above the roof. Its z=90.1 section is 46.86 by 16 mm, with free approach on both long sides. Removing the pinch would remove the top lifting purchase."
+    },
+    {
+      "id": "P05",
+      "name": "Glaze, dark blue band and contrasting foot",
+      "status": "PASS",
+      "note": "cu_02 near (215,260), cu_03 near (480,220). Sampled outer triangle sections every 0.2 mm in height from z=24.05 to 39.85, along each segment at <=0.25 mm including both seam edges. Blue exceeds red all around at 16 consecutive heights from 27.25 to 30.25 mm. At z=28.85 the full and LOD1 loops have 1824/1824 and 1744/1744 blue samples over 428.142 and 426.039 mm. The speckling does not obscure the band or form a repeated large stain in a ten-copy grayscale strip."
+    },
+    {
+      "id": "P06",
+      "name": "Full FBX, GLB and LOD1 geometry and shading",
+      "status": "PASS",
+      "note": "01-03, 06 and binary reads. Full FBX / GLB 1984 triangles within 2000, LOD1 840. One mesh each with two separate closed shells. Minimum areas 1.355 / 3.292 mm² for full / LOD1. No unpaired edges, split vertex fans, self intersections or inverted corner normals. Minimum face to corner dot 0.5332 / 0.5903. All 1984 oriented GLB triangles match FBX exactly, normal component delta <=0.000060, tangent absolute dot with normal <=0.000094. Each of UV0 and UV1 on all three exports has zero positive-area triangle intersections by polygon intersection, zero collapsed or flipped triangles, nine islands and 28 px minimum gap at 1024. Peak UV0 anisotropy 2.90 on the tray near (-80.5,46,21.25) and 3.02 at the LOD1 grip transition near (20,12,82). No corresponding broken band or severe checker distortion."
+    },
+    {
+      "id": "P07",
+      "name": "Opaque material and texture references",
+      "status": "PASS",
+      "note": "Full and LOD1 FBX each use slot 0 M_ceramic-butter-dish with diffuse, normal, shininess and reflection references to albedo, normal, roughness and metallic. No transparency connection. GLB uses the same name and default OPAQUE with RGB albedo. Embedded albedo, normal and packed AO/roughness/metallic channels match external 1024 maps pixel for pixel. GLB adds a separate clearcoat mask. That layer is not explicit in the FBX slots. Static UsesGlass returns false for this name and BindMaterials selects the ordinary surface using albedo, normal, metallic_smoothness and AO. No opacity-dependent feature. No engine shader equivalence claimed."
+    },
+    {
+      "id": "P08",
+      "name": "Compound collision envelope for closed prop",
+      "status": "PASS",
+      "note": "436 triangles, three solids with z intervals [0,24], [24,82], [82,98] mm. Intersections across adjacent pieces lie on their end planes. All 996 full and 424 LOD1 vertices have minimum per-hull maximum signed plane excess <=1.5e-14 mm. Solid envelope fills the interior and does not simulate independent lid motion."
+    }
+  ],
+  "joints_checked": [
+    {
+      "id": "J01",
+      "pair": "P04 grip <-> P03 crown",
+      "intent": "integral ceramic",
+      "status": "PASS",
+      "note": "Shared closed shell with no intervening caps. At z=85.1 the single solid section measures 778.03 mm² on both versions. On axis the material runs uninterrupted from 77.5 to 98 mm. cu_01 shows a blended root around (144,252)."
+    },
+    {
+      "id": "J02",
+      "pair": "P03 lower lip <-> P01 bed",
+      "intent": "removable gravity seat",
+      "status": "PASS",
+      "note": "cu_03 near (463,326) and section 05. At z=12 mm the lip has bounds ±69.30 by ±45.30 mm. All 40 full / 24 LOD1 coincident triangle pairs face opposite directions and form one concealed annulus of 1314.23 / 1297.25 mm². Uncovered area 0 mm², gap 0 throughout. No other triangle interference. Projecting the entire lid against all tray faces rising above the seat gives 1.985 / 2.000 mm minimum horizontal separation. For vertical travel h>0 the bed clearance is h and the rim is fully below the lip for h>12 mm. Reversal and stops retrace the same clear path. This is geometric separability within one mesh, not an animated object."
+    },
+    {
+      "id": "J03",
+      "pair": "P01 tray <-> P02 foot",
+      "intent": "integral ceramic",
+      "status": "PASS",
+      "note": "05 and 02 underside. Continuous single tray shell from the bed through the underside shoulder into the closed ring, no internal contact faces or separate glued base."
+    },
+    {
+      "id": "J04",
+      "pair": "P02 foot <-> table",
+      "intent": "grounding",
+      "status": "PASS",
+      "note": "Actual floor z=0, independent of the photographic floor at -0.2 mm. Union of all coplanar sole triangles is one complete ring with one hole in each version. Areas 2097.80 / 2069.78 mm², total inner plus outer boundary lengths 905.38 / 902.28 mm. Zero gap on the ring, no vertex below the plane."
+    },
+    {
+      "id": "J05",
+      "pair": "P08 collision base <-> table",
+      "intent": "grounding",
+      "status": "PASS",
+      "note": "Bottom z=0, projected contact patch 14540.78 mm² and central support margin 50.25 mm. The compound approximates the outline rather than the recessed underside."
+    }
+  ],
+  "structural_review": {
+    "fastening": "PASS - Form tray with foot and lid with grip as two ceramic bodies. Fixed features are continuous material. Only the removable cover rests on matching surfaces. No sliding or folding hardware required.",
+    "load_path": "PASS - Grip to crown to skirt to tray to foot. Lid-off service and storage share the same upright tray orientation. A test block x=±52, y=±28, z=12..57 mm has zero unsupported area, >=7.47 mm lateral clearance to projected wall triangles and 20.5 mm overhead. A straight lift above 45 mm clears that block for sideways removal.",
+    "stability": "PASS - FBX axes +Y up, +Z front, +X coordinate, UnitScaleFactor 100 cm per unit. GLB metres. In (X,-Z,Y) inspection coordinates the bottom centre is (0,0,0) and dimensions are 0.172 by 0.124 by 0.098 m. Equal density solid volumes give centre heights 30.425 / 30.469 mm and support margins 50.25 mm. Full tray and lid centres lie on axis at 9.373 and 55.138 mm. The lid centre projects 45.30 mm inside its seat hull. A vertical point load anywhere on the test footprint remains >=21.25 mm inside the foot hull. The metrics height 34.66 mm matches the area-weighted centre 34.661 mm. Its reported 51 mm margin exceeds the actual sole margin by 0.75 mm. Neither difference changes stability.",
+    "material_grain_direction": "N/A - Ceramic bodies have no structural timber grain."
+  },
+  "severity_counts": {
+    "S0": 0,
+    "S1": 0,
+    "S2": 0,
+    "S3": 0
+  },
+  "findings": [],
+  "summary": "The tray, hollow cover and integral grip retain support, clearance and the continuous blue band in both detail levels. The static exports pass the technical review within the small-prop budget."
+}

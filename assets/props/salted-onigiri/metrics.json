@@ -1,0 +1,215 @@
+{
+  "prop_id": "salted-onigiri",
+  "budget_tier": "small",
+  "budget_range_tris": [
+    150,
+    2000
+  ],
+  "triangles": 1932,
+  "polygons": 1932,
+  "vertices": 968,
+  "invalid_vertices": 0,
+  "degenerate_faces": 0,
+  "zero_length_edges": 0,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "loose_vertices": 0,
+  "missing_material_faces": 0,
+  "uv_layers_min": 2,
+  "bbox_min_m": [
+    -0.042,
+    -0.024,
+    0.0
+  ],
+  "bbox_max_m": [
+    0.042,
+    0.024,
+    0.079
+  ],
+  "dimensions_m": [
+    0.084,
+    0.048,
+    0.079
+  ],
+  "center_of_mass_m": [
+    -0.0,
+    0.0,
+    0.03168
+  ],
+  "stability_margin_m": 0.02013,
+  "wall_mounted": false,
+  "grounded_ok": true,
+  "centered_ok": true,
+  "stable_ok": true,
+  "within_budget": true,
+  "hard_gate_pass": true,
+  "hard_gate_errors": [],
+  "parts": [
+    {
+      "name": "Salted rice",
+      "triangles": 1932,
+      "vertices": 968,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_salted-onigiri"
+      ],
+      "bbox_min_m": [
+        -0.042,
+        -0.024,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.042,
+        0.024,
+        0.079
+      ]
+    }
+  ],
+  "built_at_utc": "2026-12-29T00:22:50.901800+00:00",
+  "blender_version": "4.5.13 LTS",
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "lod1_triangles": 728,
+  "collider_triangles": 252,
+  "collider_mode": "convex",
+  "has_glass": false,
+  "has_emission": false,
+  "files": {
+    "fbx": {
+      "name": "salted-onigiri.fbx",
+      "bytes": 190268,
+      "sha256": "4f66bff3aa4291e872d6265af2c9b1432a608f34021cfa7b3db1c05cd4fa2c4f"
+    },
+    "glb": {
+      "name": "salted-onigiri.glb",
+      "bytes": 3357060,
+      "sha256": "00fc3c66bee470e3da9c81cb6829786fe2e3bd102ac86a50db97c629a44b8c21"
+    },
+    "collider": {
+      "name": "salted-onigiri_collider.fbx",
+      "bytes": 16284,
+      "sha256": "09591c1d38e089eb19494289c4762da36be6294ce94093b61af6c7f62cb0459a"
+    },
+    "lod1": {
+      "name": "salted-onigiri_lod1.fbx",
+      "bytes": 81564,
+      "sha256": "61bd2cb3df136c79fd7d32b67ccc922a889055adb05d9831e2d53ac18a57853e"
+    }
+  },
+  "textures": {
+    "albedo": {
+      "name": "albedo.png",
+      "bytes": 780649
+    },
+    "roughness": {
+      "name": "roughness.png",
+      "bytes": 322111
+    },
+    "metallic": {
+      "name": "metallic.png",
+      "bytes": 1097
+    },
+    "normal": {
+      "name": "normal.png",
+      "bytes": 1411228
+    },
+    "ao": {
+      "name": "ao.png",
+      "bytes": 395441
+    },
+    "metallic_smoothness": {
+      "name": "metallic_smoothness.png",
+      "bytes": 447768
+    }
+  },
+  "reimport": {
+    "fbx": {
+      "ok": true,
+      "file": "salted-onigiri.fbx",
+      "file_bytes": 190268,
+      "mesh_objects": 1,
+      "vertices": 968,
+      "triangles": 1932,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_salted-onigiri"
+      ],
+      "bbox_min_m": [
+        -0.042,
+        -0.024,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.042,
+        0.024,
+        0.079
+      ],
+      "dimensions_m": [
+        0.084,
+        0.048,
+        0.079
+      ]
+    },
+    "lod1": {
+      "ok": true,
+      "file": "salted-onigiri_lod1.fbx",
+      "file_bytes": 81564,
+      "mesh_objects": 1,
+      "vertices": 366,
+      "triangles": 728,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_salted-onigiri"
+      ],
+      "bbox_min_m": [
+        -0.042,
+        -0.024,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.042,
+        0.024,
+        0.079
+      ],
+      "dimensions_m": [
+        0.084,
+        0.048,
+        0.079
+      ]
+    },
+    "glb": {
+      "ok": true,
+      "file": "salted-onigiri.glb",
+      "file_bytes": 3357060,
+      "mesh_objects": 1,
+      "vertices": 1157,
+      "triangles": 1932,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_salted-onigiri"
+      ],
+      "bbox_min_m": [
+        -0.042,
+        -0.024,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.042,
+        0.024,
+        0.079
+      ],
+      "dimensions_m": [
+        0.084,
+        0.048,
+        0.079
+      ]
+    }
+  }
+}

@@ -1,0 +1,235 @@
+{
+  "prop_id": "ceramic-butter-dish",
+  "budget_tier": "small",
+  "budget_range_tris": [
+    150,
+    2000
+  ],
+  "triangles": 1984,
+  "polygons": 1984,
+  "vertices": 996,
+  "invalid_vertices": 0,
+  "degenerate_faces": 0,
+  "zero_length_edges": 0,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "loose_vertices": 0,
+  "missing_material_faces": 0,
+  "uv_layers_min": 2,
+  "bbox_min_m": [
+    -0.086,
+    -0.062,
+    0.0
+  ],
+  "bbox_max_m": [
+    0.086,
+    0.062,
+    0.098
+  ],
+  "dimensions_m": [
+    0.172,
+    0.124,
+    0.098
+  ],
+  "center_of_mass_m": [
+    -0.0,
+    -0.0,
+    0.03466
+  ],
+  "stability_margin_m": 0.051,
+  "wall_mounted": false,
+  "grounded_ok": true,
+  "centered_ok": true,
+  "stable_ok": true,
+  "within_budget": true,
+  "hard_gate_pass": true,
+  "hard_gate_errors": [],
+  "parts": [
+    {
+      "name": "Tray",
+      "triangles": 920,
+      "vertices": 462,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_ceramic-butter-dish"
+      ],
+      "bbox_min_m": [
+        -0.086,
+        -0.062,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.086,
+        0.062,
+        0.024
+      ]
+    },
+    {
+      "name": "Cloche",
+      "triangles": 1064,
+      "vertices": 534,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_ceramic-butter-dish"
+      ],
+      "bbox_min_m": [
+        -0.07,
+        -0.046,
+        0.012
+      ],
+      "bbox_max_m": [
+        0.07,
+        0.046,
+        0.098
+      ]
+    }
+  ],
+  "built_at_utc": "2026-12-29T00:40:29.834840+00:00",
+  "blender_version": "4.5.13 LTS",
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "lod1_triangles": 840,
+  "collider_triangles": 436,
+  "collider_mode": "compound",
+  "has_glass": false,
+  "has_emission": false,
+  "files": {
+    "fbx": {
+      "name": "ceramic-butter-dish.fbx",
+      "bytes": 166908,
+      "sha256": "dd18aa4a6b6f9ef94dd242b6c2b39a5bf8f423105254c0478770f3c934074a8d"
+    },
+    "glb": {
+      "name": "ceramic-butter-dish.glb",
+      "bytes": 2144124,
+      "sha256": "28b6e6b57f3522da78ba1a228097fdda379cbb651c228af78f36f99547343a92"
+    },
+    "collider": {
+      "name": "ceramic-butter-dish_collider.fbx",
+      "bytes": 25948,
+      "sha256": "bf25d367edf9faff4916db98ec31ce352c0e423fc05d995267c6226c591c96fd"
+    },
+    "lod1": {
+      "name": "ceramic-butter-dish_lod1.fbx",
+      "bytes": 86988,
+      "sha256": "b1a8be6a1ccaf872a8fba976454640134e97c76dea84d487820647582c756297"
+    }
+  },
+  "textures": {
+    "albedo": {
+      "name": "albedo.png",
+      "bytes": 737957
+    },
+    "roughness": {
+      "name": "roughness.png",
+      "bytes": 421871
+    },
+    "metallic": {
+      "name": "metallic.png",
+      "bytes": 1097
+    },
+    "normal": {
+      "name": "normal.png",
+      "bytes": 292317
+    },
+    "ao": {
+      "name": "ao.png",
+      "bytes": 203471
+    },
+    "metallic_smoothness": {
+      "name": "metallic_smoothness.png",
+      "bytes": 585697
+    }
+  },
+  "reimport": {
+    "fbx": {
+      "ok": true,
+      "file": "ceramic-butter-dish.fbx",
+      "file_bytes": 166908,
+      "mesh_objects": 1,
+      "vertices": 996,
+      "triangles": 1984,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_ceramic-butter-dish"
+      ],
+      "bbox_min_m": [
+        -0.086,
+        -0.062,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.086,
+        0.062,
+        0.098
+      ],
+      "dimensions_m": [
+        0.172,
+        0.124,
+        0.098
+      ]
+    },
+    "lod1": {
+      "ok": true,
+      "file": "ceramic-butter-dish_lod1.fbx",
+      "file_bytes": 86988,
+      "mesh_objects": 1,
+      "vertices": 424,
+      "triangles": 840,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_ceramic-butter-dish"
+      ],
+      "bbox_min_m": [
+        -0.086,
+        -0.062,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.086,
+        0.062,
+        0.098
+      ],
+      "dimensions_m": [
+        0.172,
+        0.124,
+        0.098
+      ]
+    },
+    "glb": {
+      "ok": true,
+      "file": "ceramic-butter-dish.glb",
+      "file_bytes": 2144124,
+      "mesh_objects": 1,
+      "vertices": 1173,
+      "triangles": 1984,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_ceramic-butter-dish"
+      ],
+      "bbox_min_m": [
+        -0.086,
+        -0.062,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.086,
+        0.062,
+        0.098
+      ],
+      "dimensions_m": [
+        0.172,
+        0.124,
+        0.098
+      ]
+    }
+  }
+}

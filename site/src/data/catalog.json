@@ -1,7 +1,7 @@
 {
-  "generated_at_utc": "2026-12-28T12:30:58.965645+00:00",
+  "generated_at_utc": "2026-12-29T04:03:07.634187+00:00",
   "license": "CC0-1.0",
-  "total_props": 209,
+  "total_props": 215,
   "categories": [
     {
       "id": "furniture",
@@ -28,20 +28,20 @@
       "name_ja": "キッチン・食器",
       "name_en": "Kitchen & Tableware",
       "order": 3,
-      "count": 12,
-      "pack_zip_file": "https://cc0-assets.nayuengin.dev/packs/kitchen/18b87a8d/cc0-props-kitchen.zip",
-      "pack_zip_bytes": 149519906,
-      "pack_zip_sha256": "0db189af07cda04f086e2cbfca4d03af4c6564812d08fe51e19a15ce7cbbddb9"
+      "count": 13,
+      "pack_zip_file": "https://cc0-assets.nayuengin.dev/packs/kitchen/a208ab4e/cc0-props-kitchen.zip",
+      "pack_zip_bytes": 156014472,
+      "pack_zip_sha256": "aee2b5eb846a25b51b7e40306e8fc5a62b318fbcdb05bdccefc74fc719910a06"
     },
     {
       "id": "food",
       "name_ja": "食品",
       "name_en": "Food & Drink",
       "order": 4,
-      "count": 5,
-      "pack_zip_file": "https://cc0-assets.nayuengin.dev/packs/food/5c722b05/cc0-props-food.zip",
-      "pack_zip_bytes": 50197582,
-      "pack_zip_sha256": "a3f5d74e698a9e310afbd8c5591ae685643df320b21dab3887e3f8e20e40e684"
+      "count": 6,
+      "pack_zip_file": "https://cc0-assets.nayuengin.dev/packs/food/161b4d49/cc0-props-food.zip",
+      "pack_zip_bytes": 60311813,
+      "pack_zip_sha256": "7f2dddc8133018739323b135391b20bbad891e2328795289e51b9d7150c6bb4f"
     },
     {
       "id": "books-stationery",
@@ -78,10 +78,10 @@
       "name_ja": "家電",
       "name_en": "Electronics & Appliances",
       "order": 8,
-      "count": 8,
-      "pack_zip_file": "https://cc0-assets.nayuengin.dev/packs/electronics/e4e498e9/cc0-props-electronics.zip",
-      "pack_zip_bytes": 106477434,
-      "pack_zip_sha256": "76f7699165daf00324c6897f970b74eca816a7da3c44e6a59357218350b56ee2"
+      "count": 9,
+      "pack_zip_file": "https://cc0-assets.nayuengin.dev/packs/electronics/6720fcff/cc0-props-electronics.zip",
+      "pack_zip_bytes": 150921656,
+      "pack_zip_sha256": "5a313d77ae43a4ef024690cab9902d180240387ce59ff53b6dcec04faf9776ca"
     },
     {
       "id": "vehicle-props",
@@ -108,10 +108,10 @@
       "name_ja": "和風",
       "name_en": "Japanese & Traditional",
       "order": 11,
-      "count": 8,
-      "pack_zip_file": "https://cc0-assets.nayuengin.dev/packs/japanese/1d6b5f95/cc0-props-japanese.zip",
-      "pack_zip_bytes": 167439028,
-      "pack_zip_sha256": "3f95c0e4a69d910cf74f9c026e78abc84a9d1f1ea57e3c8eb25e2481b9c1b5e2"
+      "count": 9,
+      "pack_zip_file": "https://cc0-assets.nayuengin.dev/packs/japanese/94ea6541/cc0-props-japanese.zip",
+      "pack_zip_bytes": 175861708,
+      "pack_zip_sha256": "922faa1c5c48c812a88c93f966823e2001dc3df8b7e217d4ebc26e6ec734cce9"
     },
     {
       "id": "seasonal",
@@ -188,20 +188,20 @@
       "name_ja": "スポーツ・楽器",
       "name_en": "Sports & Music",
       "order": 19,
-      "count": 9,
-      "pack_zip_file": "https://cc0-assets.nayuengin.dev/packs/leisure/0149f533/cc0-props-leisure.zip",
-      "pack_zip_bytes": 63368151,
-      "pack_zip_sha256": "1748a8b16a95dc4cf7d4e00751445022088f19db947989cd3f2d36583a6d2560"
+      "count": 10,
+      "pack_zip_file": "https://cc0-assets.nayuengin.dev/packs/leisure/d7364e3a/cc0-props-leisure.zip",
+      "pack_zip_bytes": 69831103,
+      "pack_zip_sha256": "da6152c64a00a9ab6cd6dcd9260a4925ad3f73012349ea7e3d99e025239161d4"
     },
     {
       "id": "laboratory",
       "name_ja": "実験器具",
       "name_en": "Laboratory",
       "order": 20,
-      "count": 5,
-      "pack_zip_file": "https://cc0-assets.nayuengin.dev/packs/laboratory/6fdb4577/cc0-props-laboratory.zip",
-      "pack_zip_bytes": 24862624,
-      "pack_zip_sha256": "c420a119c41b75fe6f26531500d4d8f4916517b6bb11487a592717e72770cabb"
+      "count": 6,
+      "pack_zip_file": "https://cc0-assets.nayuengin.dev/packs/laboratory/e0de91c9/cc0-props-laboratory.zip",
+      "pack_zip_bytes": 26653998,
+      "pack_zip_sha256": "9be19d3275da8d0461a4d14363e3540a7bef0e78aec6d0786fe5799ab73cf14f"
     },
     {
       "id": "unko",
@@ -3430,6 +3430,118 @@
       "bundle_zip_url": "https://cc0-assets.nayuengin.dev/props/cattail-clump/4dd9a32a/cattail-clump.zip"
     },
     {
+      "id": "ceramic-butter-dish",
+      "name_ja": "陶器のバターケース",
+      "name_en": "Ceramic Butter Dish",
+      "category": "kitchen",
+      "budget_tier": "small",
+      "tags": [
+        "バターケース",
+        "バター皿",
+        "バター",
+        "陶器",
+        "食器",
+        "ふた",
+        "キッチン",
+        "朝食",
+        "butter dish",
+        "butter keeper",
+        "ceramic",
+        "stoneware",
+        "tray",
+        "lid",
+        "kitchen",
+        "breakfast"
+      ],
+      "description_ja": "生成りの受け皿と、つまみの付いたふたの組み合わせ。ふたの裾に青い線が一本入っている。",
+      "description_en": "A cream stoneware tray and a domed lid with a sculpted grip. A single blue line circles the base of the lid.",
+      "license": "CC0-1.0",
+      "triangles": 1984,
+      "lod1_triangles": 840,
+      "collider_triangles": 436,
+      "dimensions_m": [
+        0.172,
+        0.124,
+        0.098
+      ],
+      "texture_resolution": 1024,
+      "pbr_maps": [
+        "albedo",
+        "ao",
+        "metallic",
+        "metallic_smoothness",
+        "normal",
+        "roughness"
+      ],
+      "has_lod1": true,
+      "has_glass": false,
+      "has_emission": false,
+      "formats": [
+        "collider",
+        "fbx",
+        "glb",
+        "lod1",
+        "unitypackage"
+      ],
+      "files": {
+        "fbx": {
+          "file": "ceramic-butter-dish.fbx",
+          "bytes": 166908,
+          "sha256": "dd18aa4a6b6f9ef94dd242b6c2b39a5bf8f423105254c0478770f3c934074a8d",
+          "url": "https://cc0-assets.nayuengin.dev/props/ceramic-butter-dish/41e54a03/ceramic-butter-dish.fbx"
+        },
+        "lod1": {
+          "file": "ceramic-butter-dish_lod1.fbx",
+          "bytes": 86988,
+          "sha256": "b1a8be6a1ccaf872a8fba976454640134e97c76dea84d487820647582c756297",
+          "url": "https://cc0-assets.nayuengin.dev/props/ceramic-butter-dish/41e54a03/ceramic-butter-dish_lod1.fbx"
+        },
+        "collider": {
+          "file": "ceramic-butter-dish_collider.fbx",
+          "bytes": 25948,
+          "sha256": "bf25d367edf9faff4916db98ec31ce352c0e423fc05d995267c6226c591c96fd",
+          "url": "https://cc0-assets.nayuengin.dev/props/ceramic-butter-dish/41e54a03/ceramic-butter-dish_collider.fbx"
+        },
+        "glb": {
+          "file": "ceramic-butter-dish.glb",
+          "bytes": 2144124,
+          "sha256": "28b6e6b57f3522da78ba1a228097fdda379cbb651c228af78f36f99547343a92",
+          "url": "https://cc0-assets.nayuengin.dev/props/ceramic-butter-dish/41e54a03/ceramic-butter-dish.glb"
+        },
+        "unitypackage": {
+          "file": "ceramic-butter-dish.unitypackage",
+          "bytes": 2002959,
+          "sha256": "d1eded584c21a471b05731881cfb1d270b9700161c514188ee456e3a60aa79b8",
+          "url": "https://cc0-assets.nayuengin.dev/props/ceramic-butter-dish/41e54a03/ceramic-butter-dish.unitypackage"
+        }
+      },
+      "previews": [
+        "hero",
+        "front",
+        "back",
+        "side",
+        "top",
+        "closeup"
+      ],
+      "provenance": {
+        "origin": "Original procedural geometry & Cycles-baked procedural PBR textures",
+        "license": "CC0-1.0",
+        "verified_date": "2026-12-29",
+        "script": "scripts/props/kitchen/ceramic-butter-dish.py"
+      },
+      "preview_urls": {
+        "back": "https://cc0-assets.nayuengin.dev/props/ceramic-butter-dish/41e54a03/previews/back.webp",
+        "closeup": "https://cc0-assets.nayuengin.dev/props/ceramic-butter-dish/41e54a03/previews/closeup.webp",
+        "front": "https://cc0-assets.nayuengin.dev/props/ceramic-butter-dish/41e54a03/previews/front.webp",
+        "hero": "https://cc0-assets.nayuengin.dev/props/ceramic-butter-dish/41e54a03/previews/hero.webp",
+        "side": "https://cc0-assets.nayuengin.dev/props/ceramic-butter-dish/41e54a03/previews/side.webp",
+        "top": "https://cc0-assets.nayuengin.dev/props/ceramic-butter-dish/41e54a03/previews/top.webp"
+      },
+      "bundle_zip_bytes": 6494342,
+      "bundle_zip_sha256": "65be5233c2b43fe0e4a274428b1318a21c8c24fd12aac45042e1a64304aafb8b",
+      "bundle_zip_url": "https://cc0-assets.nayuengin.dev/props/ceramic-butter-dish/41e54a03/ceramic-butter-dish.zip"
+    },
+    {
       "id": "ceramic-mug-speckled",
       "name_ja": "貫入・斑点ストーンウェアマグカップ",
       "name_en": "Speckled Stoneware Mug",
@@ -5638,6 +5750,116 @@
       "bundle_zip_url": "https://cc0-assets.nayuengin.dev/props/enamel-canteen/d0653e52/enamel-canteen.zip"
     },
     {
+      "id": "erlenmeyer-flask",
+      "name_ja": "三角フラスコ",
+      "name_en": "Erlenmeyer Flask",
+      "category": "laboratory",
+      "budget_tier": "small",
+      "tags": [
+        "三角フラスコ",
+        "フラスコ",
+        "実験器具",
+        "ガラス",
+        "目盛り",
+        "理科室",
+        "化学",
+        "erlenmeyer",
+        "flask",
+        "conical flask",
+        "glassware",
+        "graduations",
+        "laboratory",
+        "chemistry"
+      ],
+      "description_ja": "口を丸く仕上げた細口の三角フラスコ。側面に青い目盛りと書き込み用の白い楕円がある。",
+      "description_en": "A narrow-necked glass flask with a rolled rim, nine blue graduations and a white oval for labeling.",
+      "license": "CC0-1.0",
+      "triangles": 1944,
+      "lod1_triangles": 1296,
+      "collider_triangles": 468,
+      "dimensions_m": [
+        0.086,
+        0.086,
+        0.144
+      ],
+      "texture_resolution": 1024,
+      "pbr_maps": [
+        "albedo",
+        "ao",
+        "metallic",
+        "metallic_smoothness",
+        "normal",
+        "roughness"
+      ],
+      "has_lod1": true,
+      "has_glass": false,
+      "has_emission": false,
+      "formats": [
+        "collider",
+        "fbx",
+        "glb",
+        "lod1",
+        "unitypackage"
+      ],
+      "files": {
+        "fbx": {
+          "file": "erlenmeyer-flask.fbx",
+          "bytes": 206636,
+          "sha256": "4e2a9a72223f968017d85ad007006fd0042063f4814a3a93d7da8acee3f40cee",
+          "url": "https://cc0-assets.nayuengin.dev/props/erlenmeyer-flask/10f051f5/erlenmeyer-flask.fbx"
+        },
+        "lod1": {
+          "file": "erlenmeyer-flask_lod1.fbx",
+          "bytes": 145164,
+          "sha256": "6a092367ef9a721824a2bc8721446c1aaf42a43016ba44b9931504f1898f59a5",
+          "url": "https://cc0-assets.nayuengin.dev/props/erlenmeyer-flask/10f051f5/erlenmeyer-flask_lod1.fbx"
+        },
+        "collider": {
+          "file": "erlenmeyer-flask_collider.fbx",
+          "bytes": 21164,
+          "sha256": "20f7bc39a3daeab645aca03097f3dcbb1bc6ad6542f36bd604230dbc48c4283e",
+          "url": "https://cc0-assets.nayuengin.dev/props/erlenmeyer-flask/10f051f5/erlenmeyer-flask_collider.fbx"
+        },
+        "glb": {
+          "file": "erlenmeyer-flask.glb",
+          "bytes": 625212,
+          "sha256": "3124d88946963df2b169445a4e27d4263810f6f2e5777512488a7b3bdafda54f",
+          "url": "https://cc0-assets.nayuengin.dev/props/erlenmeyer-flask/10f051f5/erlenmeyer-flask.glb"
+        },
+        "unitypackage": {
+          "file": "erlenmeyer-flask.unitypackage",
+          "bytes": 599319,
+          "sha256": "0c418afa7f0a0f9790db29365ffda3028186b4e154ade548cc3fe9b6a9cdf477",
+          "url": "https://cc0-assets.nayuengin.dev/props/erlenmeyer-flask/10f051f5/erlenmeyer-flask.unitypackage"
+        }
+      },
+      "previews": [
+        "hero",
+        "front",
+        "back",
+        "side",
+        "top",
+        "closeup"
+      ],
+      "provenance": {
+        "origin": "Original procedural geometry & Cycles-baked procedural PBR textures",
+        "license": "CC0-1.0",
+        "verified_date": "2026-12-29",
+        "script": "scripts/props/laboratory/erlenmeyer-flask.py"
+      },
+      "preview_urls": {
+        "back": "https://cc0-assets.nayuengin.dev/props/erlenmeyer-flask/10f051f5/previews/back.webp",
+        "closeup": "https://cc0-assets.nayuengin.dev/props/erlenmeyer-flask/10f051f5/previews/closeup.webp",
+        "front": "https://cc0-assets.nayuengin.dev/props/erlenmeyer-flask/10f051f5/previews/front.webp",
+        "hero": "https://cc0-assets.nayuengin.dev/props/erlenmeyer-flask/10f051f5/previews/hero.webp",
+        "side": "https://cc0-assets.nayuengin.dev/props/erlenmeyer-flask/10f051f5/previews/side.webp",
+        "top": "https://cc0-assets.nayuengin.dev/props/erlenmeyer-flask/10f051f5/previews/top.webp"
+      },
+      "bundle_zip_bytes": 1791069,
+      "bundle_zip_sha256": "f45984738eaa674cce0401502d943c5c3867ec96d3b34509496793010fb7123b",
+      "bundle_zip_url": "https://cc0-assets.nayuengin.dev/props/erlenmeyer-flask/10f051f5/erlenmeyer-flask.zip"
+    },
+    {
       "id": "espresso-machine-compact",
       "name_ja": "ステンレス・コンパクトエスプレッソマシン",
       "name_en": "Compact Stainless Espresso Machine",
@@ -6516,6 +6738,118 @@
       "bundle_zip_bytes": 31078998,
       "bundle_zip_sha256": "51295873d543013196897a9b519d6e0e83e42b2335bf3e128205bae663f8efc2",
       "bundle_zip_url": "https://cc0-assets.nayuengin.dev/props/floor-coat-rack/5a4fad4a/floor-coat-rack.zip"
+    },
+    {
+      "id": "flying-disc",
+      "name_ja": "フライングディスク",
+      "name_en": "Shooting Star Flying Disc",
+      "category": "leisure",
+      "budget_tier": "small",
+      "tags": [
+        "flying disc",
+        "throw",
+        "catch",
+        "park",
+        "outdoor",
+        "toy",
+        "teal",
+        "star",
+        "フライングディスク",
+        "円盤",
+        "キャッチ",
+        "公園",
+        "外遊び",
+        "おもちゃ",
+        "青緑",
+        "流れ星"
+      ],
+      "description_ja": "深い青緑色のフライングディスク。表には尾を引くオレンジ色の星を描き、縁には指を掛ける浅い溝を刻んだ。",
+      "description_en": "A teal flying disc with a rolled grip, a cream stripe and an orange shooting star.",
+      "license": "CC0-1.0",
+      "triangles": 2000,
+      "lod1_triangles": 1064,
+      "collider_triangles": 768,
+      "dimensions_m": [
+        0.27,
+        0.27,
+        0.032
+      ],
+      "texture_resolution": 1024,
+      "pbr_maps": [
+        "albedo",
+        "ao",
+        "metallic",
+        "metallic_smoothness",
+        "normal",
+        "roughness"
+      ],
+      "has_lod1": true,
+      "has_glass": false,
+      "has_emission": false,
+      "formats": [
+        "collider",
+        "fbx",
+        "glb",
+        "lod1",
+        "unitypackage"
+      ],
+      "files": {
+        "fbx": {
+          "file": "flying-disc.fbx",
+          "bytes": 174556,
+          "sha256": "d05f1f01a7b6c24569cf431e41e4b79d54ede42ba6e5107c419a0fd64141a75f",
+          "url": "https://cc0-assets.nayuengin.dev/props/flying-disc/3d3c2c4b/flying-disc.fbx"
+        },
+        "lod1": {
+          "file": "flying-disc_lod1.fbx",
+          "bytes": 91868,
+          "sha256": "96eb433d459cb20e723fea701eb1ce85a1f02fdcca440d19b57c51b1f38f8e7d",
+          "url": "https://cc0-assets.nayuengin.dev/props/flying-disc/3d3c2c4b/flying-disc_lod1.fbx"
+        },
+        "collider": {
+          "file": "flying-disc_collider.fbx",
+          "bytes": 49228,
+          "sha256": "52856adec3955944fb46496c0cd35dac7eca29e39513f0d753cbee93778e7af4",
+          "url": "https://cc0-assets.nayuengin.dev/props/flying-disc/3d3c2c4b/flying-disc_collider.fbx"
+        },
+        "glb": {
+          "file": "flying-disc.glb",
+          "bytes": 2055872,
+          "sha256": "700c380e0f9d938089e38405f1b78970e7c2c2907ad11451bdd7c419fd6fd367",
+          "url": "https://cc0-assets.nayuengin.dev/props/flying-disc/3d3c2c4b/flying-disc.glb"
+        },
+        "unitypackage": {
+          "file": "flying-disc.unitypackage",
+          "bytes": 2046889,
+          "sha256": "c2649280bba501b3234b9b452d0e581bf5465321f0c970c4829e541bfdc6420a",
+          "url": "https://cc0-assets.nayuengin.dev/props/flying-disc/3d3c2c4b/flying-disc.unitypackage"
+        }
+      },
+      "previews": [
+        "hero",
+        "front",
+        "back",
+        "side",
+        "top",
+        "closeup"
+      ],
+      "provenance": {
+        "origin": "Original procedural geometry & Cycles-baked procedural PBR textures",
+        "license": "CC0-1.0",
+        "verified_date": "2026-12-29",
+        "script": "scripts/props/leisure/flying-disc.py"
+      },
+      "preview_urls": {
+        "back": "https://cc0-assets.nayuengin.dev/props/flying-disc/3d3c2c4b/previews/back.webp",
+        "closeup": "https://cc0-assets.nayuengin.dev/props/flying-disc/3d3c2c4b/previews/closeup.webp",
+        "front": "https://cc0-assets.nayuengin.dev/props/flying-disc/3d3c2c4b/previews/front.webp",
+        "hero": "https://cc0-assets.nayuengin.dev/props/flying-disc/3d3c2c4b/previews/hero.webp",
+        "side": "https://cc0-assets.nayuengin.dev/props/flying-disc/3d3c2c4b/previews/side.webp",
+        "top": "https://cc0-assets.nayuengin.dev/props/flying-disc/3d3c2c4b/previews/top.webp"
+      },
+      "bundle_zip_bytes": 6462720,
+      "bundle_zip_sha256": "92f8af8bf26079cf4a696ed5994bdf551e04b865743788de235b7813acaee0d9",
+      "bundle_zip_url": "https://cc0-assets.nayuengin.dev/props/flying-disc/3d3c2c4b/flying-disc.zip"
     },
     {
       "id": "folding-stove-windscreen",
@@ -15919,6 +16253,114 @@
       "bundle_zip_url": "https://cc0-assets.nayuengin.dev/props/porcelain-teapot/65f42f92/porcelain-teapot.zip"
     },
     {
+      "id": "portable-bluetooth-speaker",
+      "name_ja": "円筒形のワイヤレススピーカー",
+      "name_en": "Portable Bluetooth Speaker",
+      "category": "electronics",
+      "budget_tier": "small",
+      "tags": [
+        "スピーカー",
+        "ポータブル",
+        "ワイヤレス",
+        "オーディオ",
+        "布",
+        "紺色",
+        "speaker",
+        "portable",
+        "bluetooth",
+        "audio",
+        "woven",
+        "blue"
+      ],
+      "description_ja": "側面を紺色の布で覆った小型スピーカー。上面に音量と再生を操作する三つのボタンが並ぶ。",
+      "description_en": "A cylindrical portable speaker with a blue woven grille, three ivory buttons and an amber indicator.",
+      "license": "CC0-1.0",
+      "triangles": 1988,
+      "lod1_triangles": 1024,
+      "collider_triangles": 468,
+      "dimensions_m": [
+        0.092,
+        0.092,
+        0.13
+      ],
+      "texture_resolution": 2048,
+      "pbr_maps": [
+        "albedo",
+        "ao",
+        "metallic",
+        "metallic_smoothness",
+        "normal",
+        "roughness"
+      ],
+      "has_lod1": true,
+      "has_glass": false,
+      "has_emission": false,
+      "formats": [
+        "collider",
+        "fbx",
+        "glb",
+        "lod1",
+        "unitypackage"
+      ],
+      "files": {
+        "fbx": {
+          "file": "portable-bluetooth-speaker.fbx",
+          "bytes": 163036,
+          "sha256": "8b72dfeb1406987229f47a166f0da349685e8f5586283052a4921ba7c167a3ac",
+          "url": "https://cc0-assets.nayuengin.dev/props/portable-bluetooth-speaker/e151ff4f/portable-bluetooth-speaker.fbx"
+        },
+        "lod1": {
+          "file": "portable-bluetooth-speaker_lod1.fbx",
+          "bytes": 98252,
+          "sha256": "9d8e95c9909394c913152ea65e5aeeee87eaa353e1ce6638e17c28586aad792b",
+          "url": "https://cc0-assets.nayuengin.dev/props/portable-bluetooth-speaker/e151ff4f/portable-bluetooth-speaker_lod1.fbx"
+        },
+        "collider": {
+          "file": "portable-bluetooth-speaker_collider.fbx",
+          "bytes": 23900,
+          "sha256": "8858ee29cbab015a6deedc978c093dd1fd7720e0a372bcb363be814dd035ba27",
+          "url": "https://cc0-assets.nayuengin.dev/props/portable-bluetooth-speaker/e151ff4f/portable-bluetooth-speaker_collider.fbx"
+        },
+        "glb": {
+          "file": "portable-bluetooth-speaker.glb",
+          "bytes": 14569888,
+          "sha256": "f5949aefab3cf589c6923504d0b8935ffa794ac8b25621fdb07f6cc9e9db0176",
+          "url": "https://cc0-assets.nayuengin.dev/props/portable-bluetooth-speaker/e151ff4f/portable-bluetooth-speaker.glb"
+        },
+        "unitypackage": {
+          "file": "portable-bluetooth-speaker.unitypackage",
+          "bytes": 13837556,
+          "sha256": "6357e25a4f43563db76f399d8ed655d14f1917c0ded4f318da7280506a02d56a",
+          "url": "https://cc0-assets.nayuengin.dev/props/portable-bluetooth-speaker/e151ff4f/portable-bluetooth-speaker.unitypackage"
+        }
+      },
+      "previews": [
+        "hero",
+        "front",
+        "back",
+        "side",
+        "top",
+        "closeup"
+      ],
+      "provenance": {
+        "origin": "Original procedural geometry & Cycles-baked procedural PBR textures",
+        "license": "CC0-1.0",
+        "verified_date": "2026-12-29",
+        "script": "scripts/props/electronics/portable-bluetooth-speaker.py"
+      },
+      "preview_urls": {
+        "back": "https://cc0-assets.nayuengin.dev/props/portable-bluetooth-speaker/e151ff4f/previews/back.webp",
+        "closeup": "https://cc0-assets.nayuengin.dev/props/portable-bluetooth-speaker/e151ff4f/previews/closeup.webp",
+        "front": "https://cc0-assets.nayuengin.dev/props/portable-bluetooth-speaker/e151ff4f/previews/front.webp",
+        "hero": "https://cc0-assets.nayuengin.dev/props/portable-bluetooth-speaker/e151ff4f/previews/hero.webp",
+        "side": "https://cc0-assets.nayuengin.dev/props/portable-bluetooth-speaker/e151ff4f/previews/side.webp",
+        "top": "https://cc0-assets.nayuengin.dev/props/portable-bluetooth-speaker/e151ff4f/previews/top.webp"
+      },
+      "bundle_zip_bytes": 44443880,
+      "bundle_zip_sha256": "af6adf50fdebb0dadce57468e1ccf0accb014af10c2cf210231354b0204aad32",
+      "bundle_zip_url": "https://cc0-assets.nayuengin.dev/props/portable-bluetooth-speaker/e151ff4f/portable-bluetooth-speaker.zip"
+    },
+    {
       "id": "pour-over-kettle",
       "name_ja": "ドリップ用グースネックケトル",
       "name_en": "Matte Black Gooseneck Kettle",
@@ -17144,6 +17586,119 @@
       "bundle_zip_bytes": 8282922,
       "bundle_zip_sha256": "9b0e3e4dcc1a818b5abf035c42ed88da4029a5e484d62c0497e4728e240ed98b",
       "bundle_zip_url": "https://cc0-assets.nayuengin.dev/props/salt-shaker/e61b5316/salt-shaker.zip"
+    },
+    {
+      "id": "salted-onigiri",
+      "name_ja": "塩むすび",
+      "name_en": "Salted Onigiri",
+      "category": "food",
+      "budget_tier": "small",
+      "tags": [
+        "塩むすび",
+        "おにぎり",
+        "おむすび",
+        "塩おにぎり",
+        "ご飯",
+        "米",
+        "海苔",
+        "和食",
+        "弁当",
+        "onigiri",
+        "omusubi",
+        "rice ball",
+        "salted rice",
+        "nori",
+        "seaweed",
+        "Japanese food",
+        "bento"
+      ],
+      "description_ja": "丸みのある三角形に握った塩むすび。底から表と裏にかけて海苔が一枚巻かれている。",
+      "description_en": "A salted rice ball pressed into a soft triangle. A single strip of toasted nori folds under the base and up both faces.",
+      "license": "CC0-1.0",
+      "triangles": 1932,
+      "lod1_triangles": 728,
+      "collider_triangles": 252,
+      "dimensions_m": [
+        0.084,
+        0.048,
+        0.079
+      ],
+      "texture_resolution": 1024,
+      "pbr_maps": [
+        "albedo",
+        "ao",
+        "metallic",
+        "metallic_smoothness",
+        "normal",
+        "roughness"
+      ],
+      "has_lod1": true,
+      "has_glass": false,
+      "has_emission": false,
+      "formats": [
+        "collider",
+        "fbx",
+        "glb",
+        "lod1",
+        "unitypackage"
+      ],
+      "files": {
+        "fbx": {
+          "file": "salted-onigiri.fbx",
+          "bytes": 190268,
+          "sha256": "4f66bff3aa4291e872d6265af2c9b1432a608f34021cfa7b3db1c05cd4fa2c4f",
+          "url": "https://cc0-assets.nayuengin.dev/props/salted-onigiri/e534d449/salted-onigiri.fbx"
+        },
+        "lod1": {
+          "file": "salted-onigiri_lod1.fbx",
+          "bytes": 81564,
+          "sha256": "61bd2cb3df136c79fd7d32b67ccc922a889055adb05d9831e2d53ac18a57853e",
+          "url": "https://cc0-assets.nayuengin.dev/props/salted-onigiri/e534d449/salted-onigiri_lod1.fbx"
+        },
+        "collider": {
+          "file": "salted-onigiri_collider.fbx",
+          "bytes": 16284,
+          "sha256": "09591c1d38e089eb19494289c4762da36be6294ce94093b61af6c7f62cb0459a",
+          "url": "https://cc0-assets.nayuengin.dev/props/salted-onigiri/e534d449/salted-onigiri_collider.fbx"
+        },
+        "glb": {
+          "file": "salted-onigiri.glb",
+          "bytes": 3357060,
+          "sha256": "00fc3c66bee470e3da9c81cb6829786fe2e3bd102ac86a50db97c629a44b8c21",
+          "url": "https://cc0-assets.nayuengin.dev/props/salted-onigiri/e534d449/salted-onigiri.glb"
+        },
+        "unitypackage": {
+          "file": "salted-onigiri.unitypackage",
+          "bytes": 3243920,
+          "sha256": "c85ca4b795ab51ac66ad2498728260f995c3593be7ffc09f839950463e973bc7",
+          "url": "https://cc0-assets.nayuengin.dev/props/salted-onigiri/e534d449/salted-onigiri.unitypackage"
+        }
+      },
+      "previews": [
+        "hero",
+        "front",
+        "back",
+        "side",
+        "top",
+        "closeup"
+      ],
+      "provenance": {
+        "origin": "Original procedural geometry & Cycles-baked procedural PBR textures",
+        "license": "CC0-1.0",
+        "verified_date": "2026-12-29",
+        "script": "scripts/props/food/salted-onigiri.py"
+      },
+      "preview_urls": {
+        "back": "https://cc0-assets.nayuengin.dev/props/salted-onigiri/e534d449/previews/back.webp",
+        "closeup": "https://cc0-assets.nayuengin.dev/props/salted-onigiri/e534d449/previews/closeup.webp",
+        "front": "https://cc0-assets.nayuengin.dev/props/salted-onigiri/e534d449/previews/front.webp",
+        "hero": "https://cc0-assets.nayuengin.dev/props/salted-onigiri/e534d449/previews/hero.webp",
+        "side": "https://cc0-assets.nayuengin.dev/props/salted-onigiri/e534d449/previews/side.webp",
+        "top": "https://cc0-assets.nayuengin.dev/props/salted-onigiri/e534d449/previews/top.webp"
+      },
+      "bundle_zip_bytes": 10114087,
+      "bundle_zip_sha256": "1c990b62fc16c0b102f6a374f7ffc3e5a188a8b25798cebaf5569f76e49abfa4",
+      "bundle_zip_url": "https://cc0-assets.nayuengin.dev/props/salted-onigiri/e534d449/salted-onigiri.zip"
     },
     {
       "id": "sardine-platter",
@@ -20378,6 +20933,119 @@
       "bundle_zip_bytes": 15498466,
       "bundle_zip_sha256": "09da99ea2206b92df598f719d5566a97ba7aaf3c808d5a64ee26967c35309c02",
       "bundle_zip_url": "https://cc0-assets.nayuengin.dev/props/traffic-cone-reflective/671e2526/traffic-cone-reflective.zip"
+    },
+    {
+      "id": "turned-kokeshi",
+      "name_ja": "梅の花のこけし",
+      "name_en": "Plum Blossom Kokeshi",
+      "category": "japanese",
+      "budget_tier": "small",
+      "tags": [
+        "こけし",
+        "木地",
+        "民芸品",
+        "置物",
+        "木製",
+        "人形",
+        "梅",
+        "花",
+        "和室",
+        "kokeshi",
+        "doll",
+        "wood",
+        "ornament",
+        "plum",
+        "blossom",
+        "japan",
+        "maple"
+      ],
+      "description_ja": "木目を生かしたこけし。胴に赤い梅の枝を描き、襟と裾に朱色の線を引いた。",
+      "description_en": "A smiling wooden doll with a flowering plum branch, a vermilion collar and two rings around the base.",
+      "license": "CC0-1.0",
+      "triangles": 1988,
+      "lod1_triangles": 1136,
+      "collider_triangles": 864,
+      "dimensions_m": [
+        0.066,
+        0.066,
+        0.165
+      ],
+      "texture_resolution": 1024,
+      "pbr_maps": [
+        "albedo",
+        "ao",
+        "metallic",
+        "metallic_smoothness",
+        "normal",
+        "roughness"
+      ],
+      "has_lod1": true,
+      "has_glass": false,
+      "has_emission": false,
+      "formats": [
+        "collider",
+        "fbx",
+        "glb",
+        "lod1",
+        "unitypackage"
+      ],
+      "files": {
+        "fbx": {
+          "file": "turned-kokeshi.fbx",
+          "bytes": 142572,
+          "sha256": "9dc7a19fccbf061c1dfb073f71ee81face40acdb903065309a6f0840daab940a",
+          "url": "https://cc0-assets.nayuengin.dev/props/turned-kokeshi/fd0d9b67/turned-kokeshi.fbx"
+        },
+        "lod1": {
+          "file": "turned-kokeshi_lod1.fbx",
+          "bytes": 92716,
+          "sha256": "4d72c586f685ac146811a36a887749f52903179fc3275d3c27d408a79cbea403",
+          "url": "https://cc0-assets.nayuengin.dev/props/turned-kokeshi/fd0d9b67/turned-kokeshi_lod1.fbx"
+        },
+        "collider": {
+          "file": "turned-kokeshi_collider.fbx",
+          "bytes": 28700,
+          "sha256": "485f0a6f13837ec37fb886cd1d8ceb39b8d652dd842c29ad5f58eb9546120860",
+          "url": "https://cc0-assets.nayuengin.dev/props/turned-kokeshi/fd0d9b67/turned-kokeshi_collider.fbx"
+        },
+        "glb": {
+          "file": "turned-kokeshi.glb",
+          "bytes": 2774772,
+          "sha256": "ed695023960ff252eb40ba3d73cba36dd9feab9b03f4a5cdc1961f53af4994b1",
+          "url": "https://cc0-assets.nayuengin.dev/props/turned-kokeshi/fd0d9b67/turned-kokeshi.glb"
+        },
+        "unitypackage": {
+          "file": "turned-kokeshi.unitypackage",
+          "bytes": 2655197,
+          "sha256": "bc94ca41c3f54f4cf036bb841527c5357aaeecc54f2799c0f6fc33857f95bea4",
+          "url": "https://cc0-assets.nayuengin.dev/props/turned-kokeshi/fd0d9b67/turned-kokeshi.unitypackage"
+        }
+      },
+      "previews": [
+        "hero",
+        "front",
+        "back",
+        "side",
+        "top",
+        "closeup"
+      ],
+      "provenance": {
+        "origin": "Original procedural geometry & Cycles-baked procedural PBR textures",
+        "license": "CC0-1.0",
+        "verified_date": "2026-12-29",
+        "script": "scripts/props/japanese/turned-kokeshi.py"
+      },
+      "preview_urls": {
+        "back": "https://cc0-assets.nayuengin.dev/props/turned-kokeshi/fd0d9b67/previews/back.webp",
+        "closeup": "https://cc0-assets.nayuengin.dev/props/turned-kokeshi/fd0d9b67/previews/closeup.webp",
+        "front": "https://cc0-assets.nayuengin.dev/props/turned-kokeshi/fd0d9b67/previews/front.webp",
+        "hero": "https://cc0-assets.nayuengin.dev/props/turned-kokeshi/fd0d9b67/previews/hero.webp",
+        "side": "https://cc0-assets.nayuengin.dev/props/turned-kokeshi/fd0d9b67/previews/side.webp",
+        "top": "https://cc0-assets.nayuengin.dev/props/turned-kokeshi/fd0d9b67/previews/top.webp"
+      },
+      "bundle_zip_bytes": 8422425,
+      "bundle_zip_sha256": "1fdac78eb84bbc773837cb54c8bea514136a9ad42dc73fd94e2ec84ea3b57e08",
+      "bundle_zip_url": "https://cc0-assets.nayuengin.dev/props/turned-kokeshi/fd0d9b67/turned-kokeshi.zip"
     },
     {
       "id": "two-hole-punch",

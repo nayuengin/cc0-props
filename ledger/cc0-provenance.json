@@ -1,8 +1,8 @@
 {
   "license": "CC0-1.0",
   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
-  "updated_at_utc": "2026-12-28T12:30:58.961144+00:00",
-  "total_verified_assets": 209,
+  "updated_at_utc": "2026-12-29T04:03:07.628652+00:00",
+  "total_verified_assets": 215,
   "policy": "All assets are 100% original procedural 3D geometry and procedural Cycles-baked PBR textures dedicated to CC0 1.0 Public Domain. No non-CC0 material, copyrighted designs, or trademarks are included.",
   "entries": [
     {
@@ -499,6 +499,23 @@
       "adversarial_review_rounds": 6
     },
     {
+      "id": "ceramic-butter-dish",
+      "name_en": "Ceramic Butter Dish",
+      "category": "kitchen",
+      "license": "CC0-1.0",
+      "geometry_source": "Original procedural Blender Python script (zero third-party meshes)",
+      "texture_source": "Original procedural Blender shader nodes baked in Cycles (zero external images)",
+      "source_url": "https://github.com/nayuengin/cc0-props/blob/main/scripts/props/kitchen/ceramic-butter-dish.py",
+      "license_verified_date": "2026-12-29",
+      "modifications": "Modeled from primitives, UV unwrapped, procedural shaders baked to PBR maps, exported as FBX and GLB. No third-party inputs.",
+      "trademark_ip_check": "PASS (generic real-world / original design, no third-party trademarks or IP)",
+      "script_path": "scripts/props/kitchen/ceramic-butter-dish.py",
+      "fbx_sha256": "dd18aa4a6b6f9ef94dd242b6c2b39a5bf8f423105254c0478770f3c934074a8d",
+      "glb_sha256": "28b6e6b57f3522da78ba1a228097fdda379cbb651c228af78f36f99547343a92",
+      "adversarial_review_verdict": "PASS",
+      "adversarial_review_rounds": 2
+    },
+    {
       "id": "ceramic-mug-speckled",
       "name_en": "Speckled Stoneware Mug",
       "category": "kitchen",
@@ -839,6 +856,23 @@
       "adversarial_review_rounds": 1
     },
     {
+      "id": "erlenmeyer-flask",
+      "name_en": "Erlenmeyer Flask",
+      "category": "laboratory",
+      "license": "CC0-1.0",
+      "geometry_source": "Original procedural Blender Python script (zero third-party meshes)",
+      "texture_source": "Original procedural Blender shader nodes baked in Cycles (zero external images)",
+      "source_url": "https://github.com/nayuengin/cc0-props/blob/main/scripts/props/laboratory/erlenmeyer-flask.py",
+      "license_verified_date": "2026-12-29",
+      "modifications": "Modeled from primitives, UV unwrapped, procedural shaders baked to PBR maps, exported as FBX and GLB. No third-party inputs.",
+      "trademark_ip_check": "PASS (generic real-world / original design, no third-party trademarks or IP)",
+      "script_path": "scripts/props/laboratory/erlenmeyer-flask.py",
+      "fbx_sha256": "4e2a9a72223f968017d85ad007006fd0042063f4814a3a93d7da8acee3f40cee",
+      "glb_sha256": "3124d88946963df2b169445a4e27d4263810f6f2e5777512488a7b3bdafda54f",
+      "adversarial_review_verdict": "PASS",
+      "adversarial_review_rounds": 3
+    },
+    {
       "id": "espresso-machine-compact",
       "name_en": "Compact Stainless Espresso Machine",
       "category": "electronics",
@@ -971,6 +1005,23 @@
       "script_path": "scripts/props/office/floor-coat-rack.py",
       "fbx_sha256": "9d75b63d460da5fea69c5c7d1e95c1f3ca196eee999c541dec718a0a35d3e79a",
       "glb_sha256": "ce478c49ae5f81a857e0fc2740dfb3048668b9d07325c90b53220084b1823738",
+      "adversarial_review_verdict": "PASS",
+      "adversarial_review_rounds": 2
+    },
+    {
+      "id": "flying-disc",
+      "name_en": "Shooting Star Flying Disc",
+      "category": "leisure",
+      "license": "CC0-1.0",
+      "geometry_source": "Original procedural Blender Python script (zero third-party meshes)",
+      "texture_source": "Original procedural Blender shader nodes baked in Cycles (zero external images)",
+      "source_url": "https://github.com/nayuengin/cc0-props/blob/main/scripts/props/leisure/flying-disc.py",
+      "license_verified_date": "2026-12-29",
+      "modifications": "Modeled from primitives, UV unwrapped, procedural shaders baked to PBR maps, exported as FBX and GLB. No third-party inputs.",
+      "trademark_ip_check": "PASS (generic real-world / original design, no third-party trademarks or IP)",
+      "script_path": "scripts/props/leisure/flying-disc.py",
+      "fbx_sha256": "d05f1f01a7b6c24569cf431e41e4b79d54ede42ba6e5107c419a0fd64141a75f",
+      "glb_sha256": "700c380e0f9d938089e38405f1b78970e7c2c2907ad11451bdd7c419fd6fd367",
       "adversarial_review_verdict": "PASS",
       "adversarial_review_rounds": 2
     },
@@ -2403,6 +2454,23 @@
       "adversarial_review_rounds": 3
     },
     {
+      "id": "portable-bluetooth-speaker",
+      "name_en": "Portable Bluetooth Speaker",
+      "category": "electronics",
+      "license": "CC0-1.0",
+      "geometry_source": "Original procedural Blender Python script (zero third-party meshes)",
+      "texture_source": "Original procedural Blender shader nodes baked in Cycles (zero external images)",
+      "source_url": "https://github.com/nayuengin/cc0-props/blob/main/scripts/props/electronics/portable-bluetooth-speaker.py",
+      "license_verified_date": "2026-12-29",
+      "modifications": "Modeled from primitives, UV unwrapped, procedural shaders baked to PBR maps, exported as FBX and GLB. No third-party inputs.",
+      "trademark_ip_check": "PASS (generic real-world / original design, no third-party trademarks or IP)",
+      "script_path": "scripts/props/electronics/portable-bluetooth-speaker.py",
+      "fbx_sha256": "8b72dfeb1406987229f47a166f0da349685e8f5586283052a4921ba7c167a3ac",
+      "glb_sha256": "f5949aefab3cf589c6923504d0b8935ffa794ac8b25621fdb07f6cc9e9db0176",
+      "adversarial_review_verdict": "PASS",
+      "adversarial_review_rounds": 1
+    },
+    {
       "id": "pour-over-kettle",
       "name_en": "Matte Black Gooseneck Kettle",
       "category": "kitchen",
@@ -2588,6 +2656,23 @@
       "glb_sha256": "f43bf06b2bf0e4b898941a0319e9b6134fd32785a999f8a71fe5006e7cc38f8b",
       "adversarial_review_verdict": "PASS",
       "adversarial_review_rounds": 3
+    },
+    {
+      "id": "salted-onigiri",
+      "name_en": "Salted Onigiri",
+      "category": "food",
+      "license": "CC0-1.0",
+      "geometry_source": "Original procedural Blender Python script (zero third-party meshes)",
+      "texture_source": "Original procedural Blender shader nodes baked in Cycles (zero external images)",
+      "source_url": "https://github.com/nayuengin/cc0-props/blob/main/scripts/props/food/salted-onigiri.py",
+      "license_verified_date": "2026-12-29",
+      "modifications": "Modeled from primitives, UV unwrapped, procedural shaders baked to PBR maps, exported as FBX and GLB. No third-party inputs.",
+      "trademark_ip_check": "PASS (generic real-world / original design, no third-party trademarks or IP)",
+      "script_path": "scripts/props/food/salted-onigiri.py",
+      "fbx_sha256": "4f66bff3aa4291e872d6265af2c9b1432a608f34021cfa7b3db1c05cd4fa2c4f",
+      "glb_sha256": "00fc3c66bee470e3da9c81cb6829786fe2e3bd102ac86a50db97c629a44b8c21",
+      "adversarial_review_verdict": "PASS",
+      "adversarial_review_rounds": 1
     },
     {
       "id": "sardine-platter",
@@ -3081,6 +3166,23 @@
       "glb_sha256": "66504f750ed821c0fbfe02db04b33597f22fcd7eec53a21f7ba11f2198460402",
       "adversarial_review_verdict": "PASS",
       "adversarial_review_rounds": 2
+    },
+    {
+      "id": "turned-kokeshi",
+      "name_en": "Plum Blossom Kokeshi",
+      "category": "japanese",
+      "license": "CC0-1.0",
+      "geometry_source": "Original procedural Blender Python script (zero third-party meshes)",
+      "texture_source": "Original procedural Blender shader nodes baked in Cycles (zero external images)",
+      "source_url": "https://github.com/nayuengin/cc0-props/blob/main/scripts/props/japanese/turned-kokeshi.py",
+      "license_verified_date": "2026-12-29",
+      "modifications": "Modeled from primitives, UV unwrapped, procedural shaders baked to PBR maps, exported as FBX and GLB. No third-party inputs.",
+      "trademark_ip_check": "PASS (generic real-world / original design, no third-party trademarks or IP)",
+      "script_path": "scripts/props/japanese/turned-kokeshi.py",
+      "fbx_sha256": "9dc7a19fccbf061c1dfb073f71ee81face40acdb903065309a6f0840daab940a",
+      "glb_sha256": "ed695023960ff252eb40ba3d73cba36dd9feab9b03f4a5cdc1961f53af4994b1",
+      "adversarial_review_verdict": "PASS",
+      "adversarial_review_rounds": 4
     },
     {
       "id": "two-hole-punch",

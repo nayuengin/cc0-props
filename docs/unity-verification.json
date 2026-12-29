@@ -1,8 +1,8 @@
 {
   "unityVersion": "2022.3.22f1",
-  "verifiedAtUtc": "2026-12-28T12:07:35.1010442Z",
-  "totalProps": 209,
-  "passedProps": 209,
+  "verifiedAtUtc": "2026-12-29T02:50:32.1360041Z",
+  "totalProps": 215,
+  "passedProps": 215,
   "results": [
     {
       "propId": "acoustic-desk-divider",
@@ -1182,6 +1182,50 @@
       "unityPackageBytes": 3518647
     },
     {
+      "propId": "ceramic-butter-dish",
+      "category": "kitchen",
+      "ok": true,
+      "error": "",
+      "vertexCount": 1173,
+      "triangleCount": 1984,
+      "subMeshCount": 1,
+      "hasUV0": true,
+      "hasUV2": true,
+      "hasValidNormals": true,
+      "boundsMin": [
+        -0.0860000029206276,
+        0.0,
+        -0.06199999898672104
+      ],
+      "boundsMax": [
+        0.0860000029206276,
+        0.09799999743700027,
+        0.06199999898672104
+      ],
+      "dimensionsM": [
+        0.1720000058412552,
+        0.09799999743700027,
+        0.12399999797344208
+      ],
+      "groundedOk": true,
+      "hasLod1": true,
+      "hasCollider": true,
+      "colliderCount": 3,
+      "colliderMin": [
+        -0.0860000029206276,
+        0.0,
+        -0.06199999898672104
+      ],
+      "colliderMax": [
+        0.0860000029206276,
+        0.09799999743700027,
+        0.06199999898672104
+      ],
+      "materialsBound": true,
+      "unityPackageExported": true,
+      "unityPackageBytes": 2002959
+    },
+    {
       "propId": "ceramic-mug-speckled",
       "category": "kitchen",
       "ok": true,
@@ -1963,6 +2007,50 @@
       "unityPackageBytes": 2519724
     },
     {
+      "propId": "erlenmeyer-flask",
+      "category": "laboratory",
+      "ok": true,
+      "error": "",
+      "vertexCount": 1147,
+      "triangleCount": 1944,
+      "subMeshCount": 1,
+      "hasUV0": true,
+      "hasUV2": true,
+      "hasValidNormals": true,
+      "boundsMin": [
+        -0.0430000014603138,
+        0.0,
+        -0.0430000014603138
+      ],
+      "boundsMax": [
+        0.0430000014603138,
+        0.14399999380111694,
+        0.0430000014603138
+      ],
+      "dimensionsM": [
+        0.0860000029206276,
+        0.14399999380111694,
+        0.0860000029206276
+      ],
+      "groundedOk": true,
+      "hasLod1": true,
+      "hasCollider": true,
+      "colliderCount": 3,
+      "colliderMin": [
+        -0.043596748262643814,
+        0.0,
+        -0.043596748262643814
+      ],
+      "colliderMax": [
+        0.043596748262643814,
+        0.14399999380111694,
+        0.04359675571322441
+      ],
+      "materialsBound": true,
+      "unityPackageExported": true,
+      "unityPackageBytes": 599319
+    },
+    {
       "propId": "espresso-machine-compact",
       "category": "electronics",
       "ok": true,
@@ -2291,6 +2379,50 @@
       "materialsBound": true,
       "unityPackageExported": true,
       "unityPackageBytes": 9726887
+    },
+    {
+      "propId": "flying-disc",
+      "category": "leisure",
+      "ok": true,
+      "error": "",
+      "vertexCount": 1066,
+      "triangleCount": 2000,
+      "subMeshCount": 1,
+      "hasUV0": true,
+      "hasUV2": true,
+      "hasValidNormals": true,
+      "boundsMin": [
+        -0.13500000536441803,
+        0.0,
+        -0.13500000536441803
+      ],
+      "boundsMax": [
+        0.13500000536441803,
+        0.03200000151991844,
+        0.13500000536441803
+      ],
+      "dimensionsM": [
+        0.27000001072883606,
+        0.03200000151991844,
+        0.27000001072883606
+      ],
+      "groundedOk": true,
+      "hasLod1": true,
+      "hasCollider": true,
+      "colliderCount": 13,
+      "colliderMin": [
+        -0.13561606407165527,
+        0.0,
+        -0.13561606407165527
+      ],
+      "colliderMax": [
+        0.13561606407165527,
+        0.03200000151991844,
+        0.13561606407165527
+      ],
+      "materialsBound": true,
+      "unityPackageExported": true,
+      "unityPackageBytes": 2046889
     },
     {
       "propId": "folding-stove-windscreen",
@@ -5714,6 +5846,50 @@
       "materialsBound": true
     },
     {
+      "propId": "portable-bluetooth-speaker",
+      "category": "electronics",
+      "ok": true,
+      "error": "",
+      "vertexCount": 1343,
+      "triangleCount": 1988,
+      "subMeshCount": 1,
+      "hasUV0": true,
+      "hasUV2": true,
+      "hasValidNormals": true,
+      "boundsMin": [
+        -0.04600000008940697,
+        0.0,
+        -0.04600000008940697
+      ],
+      "boundsMax": [
+        0.04600000008940697,
+        0.12999999523162842,
+        0.04600000008940697
+      ],
+      "dimensionsM": [
+        0.09200000017881393,
+        0.12999999523162842,
+        0.09200000017881393
+      ],
+      "groundedOk": true,
+      "hasLod1": true,
+      "hasCollider": true,
+      "colliderCount": 4,
+      "colliderMin": [
+        -0.04675024002790451,
+        0.0,
+        -0.04603999853134155
+      ],
+      "colliderMax": [
+        0.04675024002790451,
+        0.12999999523162842,
+        0.04603999853134155
+      ],
+      "materialsBound": true,
+      "unityPackageExported": true,
+      "unityPackageBytes": 13837556
+    },
+    {
       "propId": "pour-over-kettle",
       "category": "kitchen",
       "ok": true,
@@ -6163,6 +6339,50 @@
       "materialsBound": true,
       "unityPackageExported": true,
       "unityPackageBytes": 2596733
+    },
+    {
+      "propId": "salted-onigiri",
+      "category": "food",
+      "ok": true,
+      "error": "",
+      "vertexCount": 1153,
+      "triangleCount": 1932,
+      "subMeshCount": 1,
+      "hasUV0": true,
+      "hasUV2": true,
+      "hasValidNormals": true,
+      "boundsMin": [
+        -0.041999999433755875,
+        0.0,
+        -0.024000000208616257
+      ],
+      "boundsMax": [
+        0.041999999433755875,
+        0.07900000363588333,
+        0.024000000208616257
+      ],
+      "dimensionsM": [
+        0.08399999886751175,
+        0.07900000363588333,
+        0.04800000041723251
+      ],
+      "groundedOk": true,
+      "hasLod1": true,
+      "hasCollider": true,
+      "colliderCount": 1,
+      "colliderMin": [
+        -0.04278000071644783,
+        0.0,
+        -0.024159999564290047
+      ],
+      "colliderMax": [
+        0.04278000071644783,
+        0.07900001108646393,
+        0.024159999564290047
+      ],
+      "materialsBound": true,
+      "unityPackageExported": true,
+      "unityPackageBytes": 3243920
     },
     {
       "propId": "sardine-platter",
@@ -7351,6 +7571,50 @@
       "unityPackageExported": true,
       "unityPackageBytes": 4868270,
       "materialsBound": true
+    },
+    {
+      "propId": "turned-kokeshi",
+      "category": "japanese",
+      "ok": true,
+      "error": "",
+      "vertexCount": 1104,
+      "triangleCount": 1988,
+      "subMeshCount": 1,
+      "hasUV0": true,
+      "hasUV2": true,
+      "hasValidNormals": true,
+      "boundsMin": [
+        -0.032999999821186066,
+        0.0,
+        -0.032999999821186066
+      ],
+      "boundsMax": [
+        0.032999999821186066,
+        0.16500000655651093,
+        0.032999999821186066
+      ],
+      "dimensionsM": [
+        0.06599999964237213,
+        0.16500000655651093,
+        0.06599999964237213
+      ],
+      "groundedOk": true,
+      "hasLod1": true,
+      "hasCollider": true,
+      "colliderCount": 4,
+      "colliderMin": [
+        -0.033988453447818756,
+        0.0,
+        -0.033988453447818756
+      ],
+      "colliderMax": [
+        0.033988453447818756,
+        0.16500000655651093,
+        0.033988453447818756
+      ],
+      "materialsBound": true,
+      "unityPackageExported": true,
+      "unityPackageBytes": 2655197
     },
     {
       "propId": "two-hole-punch",

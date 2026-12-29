@@ -1,0 +1,55 @@
+{
+  "id": "portable-bluetooth-speaker",
+  "name_ja": "円筒形のワイヤレススピーカー",
+  "name_en": "Portable Bluetooth Speaker",
+  "category": "electronics",
+  "budget_tier": "small",
+  "tags": [
+    "スピーカー",
+    "ポータブル",
+    "ワイヤレス",
+    "オーディオ",
+    "布",
+    "紺色",
+    "speaker",
+    "portable",
+    "bluetooth",
+    "audio",
+    "woven",
+    "blue"
+  ],
+  "description_ja": "側面を紺色の布で覆った小型スピーカー。上面に音量と再生を操作する三つのボタンが並ぶ。",
+  "description_en": "A cylindrical portable speaker with a blue woven grille, three ivory buttons and an amber indicator.",
+  "license": "CC0-1.0",
+  "triangles": 1988,
+  "lod1_triangles": 1024,
+  "collider_triangles": 468,
+  "dimensions_m": [
+    0.092,
+    0.092,
+    0.13
+  ],
+  "texture_resolution": 2048,
+  "has_lod1": true,
+  "has_glass": false,
+  "has_emission": false,
+  "formats": [
+    "fbx",
+    "glb",
+    "collider",
+    "lod1",
+    "unitypackage"
+  ],
+  "pbr_maps": [
+    "albedo",
+    "ao",
+    "metallic",
+    "metallic_smoothness",
+    "normal",
+    "roughness"
+  ],
+  "script_path": "scripts/props/electronics/portable-bluetooth-speaker.py",
+  "hard_gate_pass": true,
+  "unity_verified": true,
+  "unity_version": "2022.3.22f1"
+}

@@ -3,7 +3,7 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://nayuengin.github.io/cc0-props/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image>
@@ -33,22 +33,22 @@
   </url>
   <url>
     <loc>https://nayuengin.github.io/cc0-props/category/kitchen/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
       <image:loc>https://nayuengin.github.io/cc0-props/og/categories/kitchen.png</image:loc>
-      <image:title>キッチン・食器（Kitchen &amp; Tableware）— CC0 3Dモデル一覧（全12点）</image:title>
+      <image:title>キッチン・食器（Kitchen &amp; Tableware）— CC0 3Dモデル一覧（全13点）</image:title>
     </image:image>
   </url>
   <url>
     <loc>https://nayuengin.github.io/cc0-props/category/food/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
       <image:loc>https://nayuengin.github.io/cc0-props/og/categories/food.png</image:loc>
-      <image:title>食品（Food &amp; Drink）— CC0 3Dモデル一覧（全5点）</image:title>
+      <image:title>食品（Food &amp; Drink）— CC0 3Dモデル一覧（全6点）</image:title>
     </image:image>
   </url>
   <url>
@@ -83,12 +83,12 @@
   </url>
   <url>
     <loc>https://nayuengin.github.io/cc0-props/category/electronics/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
       <image:loc>https://nayuengin.github.io/cc0-props/og/categories/electronics.png</image:loc>
-      <image:title>家電（Electronics &amp; Appliances）— CC0 3Dモデル一覧（全8点）</image:title>
+      <image:title>家電（Electronics &amp; Appliances）— CC0 3Dモデル一覧（全9点）</image:title>
     </image:image>
   </url>
   <url>
@@ -113,12 +113,12 @@
   </url>
   <url>
     <loc>https://nayuengin.github.io/cc0-props/category/japanese/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
       <image:loc>https://nayuengin.github.io/cc0-props/og/categories/japanese.png</image:loc>
-      <image:title>和風（Japanese &amp; Traditional）— CC0 3Dモデル一覧（全8点）</image:title>
+      <image:title>和風（Japanese &amp; Traditional）— CC0 3Dモデル一覧（全9点）</image:title>
     </image:image>
   </url>
   <url>
@@ -193,22 +193,22 @@
   </url>
   <url>
     <loc>https://nayuengin.github.io/cc0-props/category/leisure/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
       <image:loc>https://nayuengin.github.io/cc0-props/og/categories/leisure.png</image:loc>
-      <image:title>スポーツ・楽器（Sports &amp; Music）— CC0 3Dモデル一覧（全9点）</image:title>
+      <image:title>スポーツ・楽器（Sports &amp; Music）— CC0 3Dモデル一覧（全10点）</image:title>
     </image:image>
   </url>
   <url>
     <loc>https://nayuengin.github.io/cc0-props/category/laboratory/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
       <image:loc>https://nayuengin.github.io/cc0-props/og/categories/laboratory.png</image:loc>
-      <image:title>実験器具（Laboratory）— CC0 3Dモデル一覧（全5点）</image:title>
+      <image:title>実験器具（Laboratory）— CC0 3Dモデル一覧（全6点）</image:title>
     </image:image>
   </url>
   <url>
@@ -541,6 +541,17 @@
     </image:image>
   </url>
   <url>
+    <loc>https://nayuengin.github.io/cc0-props/props/ceramic-butter-dish/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://cc0-assets.nayuengin.dev/props/ceramic-butter-dish/41e54a03/previews/hero.webp</image:loc>
+      <image:title>陶器のバターケース (Ceramic Butter Dish) — CC0 1.0 3D Model (キッチン・食器)</image:title>
+      <image:caption>生成りの受け皿と、つまみの付いたふたの組み合わせ。ふたの裾に青い線が一本入っている。</image:caption>
+    </image:image>
+  </url>
+  <url>
     <loc>https://nayuengin.github.io/cc0-props/props/ceramic-mug-speckled/</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
@@ -761,6 +772,17 @@
     </image:image>
   </url>
   <url>
+    <loc>https://nayuengin.github.io/cc0-props/props/erlenmeyer-flask/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://cc0-assets.nayuengin.dev/props/erlenmeyer-flask/10f051f5/previews/hero.webp</image:loc>
+      <image:title>三角フラスコ (Erlenmeyer Flask) — CC0 1.0 3D Model (実験器具)</image:title>
+      <image:caption>口を丸く仕上げた細口の三角フラスコ。側面に青い目盛りと書き込み用の白い楕円がある。</image:caption>
+    </image:image>
+  </url>
+  <url>
     <loc>https://nayuengin.github.io/cc0-props/props/espresso-machine-compact/</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
@@ -846,6 +868,17 @@
       <image:loc>https://cc0-assets.nayuengin.dev/props/floor-coat-rack/5a4fad4a/previews/hero.webp</image:loc>
       <image:title>木製のポールハンガー (Walnut Coat Stand) — CC0 1.0 3D Model (オフィス)</image:title>
       <image:caption>高さ174cmのポールハンガーです。直径59cmの黒い鉄製台座にくるみ材の丸柱を立て、真鍮のフック4本を3段に分けて取り付けました。</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nayuengin.github.io/cc0-props/props/flying-disc/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://cc0-assets.nayuengin.dev/props/flying-disc/3d3c2c4b/previews/hero.webp</image:loc>
+      <image:title>フライングディスク (Shooting Star Flying Disc) — CC0 1.0 3D Model (スポーツ・楽器)</image:title>
+      <image:caption>深い青緑色のフライングディスク。表には尾を引くオレンジ色の星を描き、縁には指を掛ける浅い溝を刻んだ。</image:caption>
     </image:image>
   </url>
   <url>
@@ -1773,6 +1806,17 @@
     </image:image>
   </url>
   <url>
+    <loc>https://nayuengin.github.io/cc0-props/props/portable-bluetooth-speaker/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://cc0-assets.nayuengin.dev/props/portable-bluetooth-speaker/e151ff4f/previews/hero.webp</image:loc>
+      <image:title>円筒形のワイヤレススピーカー (Portable Bluetooth Speaker) — CC0 1.0 3D Model (家電)</image:title>
+      <image:caption>側面を紺色の布で覆った小型スピーカー。上面に音量と再生を操作する三つのボタンが並ぶ。</image:caption>
+    </image:image>
+  </url>
+  <url>
     <loc>https://nayuengin.github.io/cc0-props/props/pour-over-kettle/</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
@@ -1891,6 +1935,17 @@
       <image:loc>https://cc0-assets.nayuengin.dev/props/salt-shaker/e61b5316/previews/hero.webp</image:loc>
       <image:title>陶器の塩入れ (Porcelain Salt Shaker) — CC0 1.0 3D Model (キッチン・食器)</image:title>
       <image:caption>丸みを帯びた淡い水色の塩入れ。銀色のふたに小さな穴が五つ並び、底の近くに藍色の線が入っている。</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nayuengin.github.io/cc0-props/props/salted-onigiri/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://cc0-assets.nayuengin.dev/props/salted-onigiri/e534d449/previews/hero.webp</image:loc>
+      <image:title>塩むすび (Salted Onigiri) — CC0 1.0 3D Model (食品)</image:title>
+      <image:caption>丸みのある三角形に握った塩むすび。底から表と裏にかけて海苔が一枚巻かれている。</image:caption>
     </image:image>
   </url>
   <url>
@@ -2210,6 +2265,17 @@
       <image:loc>https://cc0-assets.nayuengin.dev/props/traffic-cone-reflective/671e2526/previews/hero.webp</image:loc>
       <image:title>反射帯付き三角コーン（パイロン） (Reflective Safety Traffic Cone) — CC0 1.0 3D Model (乗り物小物)</image:title>
       <image:caption>黒いゴム製の重り台座に、オレンジ色の中空コーンをはめ込んだ高さ70cmの三角コーンです。広がった裾は台座の縁の下に収まり、上部の開口には本物の肉厚があります。2本の白い反射帯は本体より1.5mm盛り上がったスリーブで、六角形のプリズム模様が光を受けて輝きます。</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://nayuengin.github.io/cc0-props/props/turned-kokeshi/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://cc0-assets.nayuengin.dev/props/turned-kokeshi/fd0d9b67/previews/hero.webp</image:loc>
+      <image:title>梅の花のこけし (Plum Blossom Kokeshi) — CC0 1.0 3D Model (和風)</image:title>
+      <image:caption>木目を生かしたこけし。胴に赤い梅の枝を描き、襟と裾に朱色の線を引いた。</image:caption>
     </image:image>
   </url>
   <url>

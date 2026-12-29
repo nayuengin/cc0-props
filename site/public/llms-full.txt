@@ -4,7 +4,7 @@
 > Repository: https://github.com/nayuengin/cc0-props
 > License: CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/) — Commercial use OK, modification & redistribution OK, no credit/attribution required.
 > Curator: nayuengin (https://github.com/nayuengin)
-> Total Models: 209 across 21 categories (Release v1.6.6)
+> Total Models: 215 across 21 categories (Release v1.6.7)
 
 ## 1. Technical Standards Unified Across All Models
 
@@ -45,15 +45,15 @@
 
 - **家具 (Furniture)** (`furniture`): 11 models | Page: https://nayuengin.github.io/cc0-props/category/furniture/ | Bulk ZIP (301.7 MB): https://cc0-assets.nayuengin.dev/packs/furniture/551b1fa2/cc0-props-furniture.zip
 - **照明 (Lighting)** (`lighting`): 9 models | Page: https://nayuengin.github.io/cc0-props/category/lighting/ | Bulk ZIP (152.9 MB): https://cc0-assets.nayuengin.dev/packs/lighting/41a6b020/cc0-props-lighting.zip
-- **キッチン・食器 (Kitchen & Tableware)** (`kitchen`): 12 models | Page: https://nayuengin.github.io/cc0-props/category/kitchen/ | Bulk ZIP (142.6 MB): https://cc0-assets.nayuengin.dev/packs/kitchen/18b87a8d/cc0-props-kitchen.zip
-- **食品 (Food & Drink)** (`food`): 5 models | Page: https://nayuengin.github.io/cc0-props/category/food/ | Bulk ZIP (47.9 MB): https://cc0-assets.nayuengin.dev/packs/food/5c722b05/cc0-props-food.zip
+- **キッチン・食器 (Kitchen & Tableware)** (`kitchen`): 13 models | Page: https://nayuengin.github.io/cc0-props/category/kitchen/ | Bulk ZIP (148.8 MB): https://cc0-assets.nayuengin.dev/packs/kitchen/a208ab4e/cc0-props-kitchen.zip
+- **食品 (Food & Drink)** (`food`): 6 models | Page: https://nayuengin.github.io/cc0-props/category/food/ | Bulk ZIP (57.5 MB): https://cc0-assets.nayuengin.dev/packs/food/161b4d49/cc0-props-food.zip
 - **本・文具 (Books & Stationery)** (`books-stationery`): 8 models | Page: https://nayuengin.github.io/cc0-props/category/books-stationery/ | Bulk ZIP (143.1 MB): https://cc0-assets.nayuengin.dev/packs/books-stationery/08ecedc6/cc0-props-books-stationery.zip
 - **植物 (Plants & Greenery)** (`plants`): 5 models | Page: https://nayuengin.github.io/cc0-props/category/plants/ | Bulk ZIP (101.0 MB): https://cc0-assets.nayuengin.dev/packs/plants/02d74df5/cc0-props-plants.zip
 - **工具 (Tools & Workshop)** (`tools`): 9 models | Page: https://nayuengin.github.io/cc0-props/category/tools/ | Bulk ZIP (98.5 MB): https://cc0-assets.nayuengin.dev/packs/tools/23c9132f/cc0-props-tools.zip
-- **家電 (Electronics & Appliances)** (`electronics`): 8 models | Page: https://nayuengin.github.io/cc0-props/category/electronics/ | Bulk ZIP (101.5 MB): https://cc0-assets.nayuengin.dev/packs/electronics/e4e498e9/cc0-props-electronics.zip
+- **家電 (Electronics & Appliances)** (`electronics`): 9 models | Page: https://nayuengin.github.io/cc0-props/category/electronics/ | Bulk ZIP (143.9 MB): https://cc0-assets.nayuengin.dev/packs/electronics/6720fcff/cc0-props-electronics.zip
 - **乗り物小物 (Vehicle & Street Props)** (`vehicle-props`): 8 models | Page: https://nayuengin.github.io/cc0-props/category/vehicle-props/ | Bulk ZIP (73.0 MB): https://cc0-assets.nayuengin.dev/packs/vehicle-props/493d4a65/cc0-props-vehicle-props.zip
 - **ファンタジー (Fantasy & RPG)** (`fantasy`): 5 models | Page: https://nayuengin.github.io/cc0-props/category/fantasy/ | Bulk ZIP (130.9 MB): https://cc0-assets.nayuengin.dev/packs/fantasy/f29d3e2d/cc0-props-fantasy.zip
-- **和風 (Japanese & Traditional)** (`japanese`): 8 models | Page: https://nayuengin.github.io/cc0-props/category/japanese/ | Bulk ZIP (159.7 MB): https://cc0-assets.nayuengin.dev/packs/japanese/1d6b5f95/cc0-props-japanese.zip
+- **和風 (Japanese & Traditional)** (`japanese`): 9 models | Page: https://nayuengin.github.io/cc0-props/category/japanese/ | Bulk ZIP (167.7 MB): https://cc0-assets.nayuengin.dev/packs/japanese/94ea6541/cc0-props-japanese.zip
 - **季節物 (Seasonal & Holiday)** (`seasonal`): 7 models | Page: https://nayuengin.github.io/cc0-props/category/seasonal/ | Bulk ZIP (77.7 MB): https://cc0-assets.nayuengin.dev/packs/seasonal/f249f573/cc0-props-seasonal.zip
 - **オフィス (Office)** (`office`): 25 models | Page: https://nayuengin.github.io/cc0-props/category/office/ | Bulk ZIP (342.6 MB): https://cc0-assets.nayuengin.dev/packs/office/68e7ce01/cc0-props-office.zip
 - **正月 (Japanese New Year)** (`new-year`): 20 models | Page: https://nayuengin.github.io/cc0-props/category/new-year/ | Bulk ZIP (157.3 MB): https://cc0-assets.nayuengin.dev/packs/new-year/8008eb59/cc0-props-new-year.zip
@@ -61,11 +61,11 @@
 - **ひな祭り (Hinamatsuri)** (`hinamatsuri`): 16 models | Page: https://nayuengin.github.io/cc0-props/category/hinamatsuri/ | Bulk ZIP (99.7 MB): https://cc0-assets.nayuengin.dev/packs/hinamatsuri/e128ef4f/cc0-props-hinamatsuri.zip
 - **浴室・洗面 (Bath & Vanity)** (`wellness`): 9 models | Page: https://nayuengin.github.io/cc0-props/category/wellness/ | Bulk ZIP (52.0 MB): https://cc0-assets.nayuengin.dev/packs/wellness/8d5c50ad/cc0-props-wellness.zip
 - **アウトドア (Outdoors)** (`outdoors`): 8 models | Page: https://nayuengin.github.io/cc0-props/category/outdoors/ | Bulk ZIP (90.7 MB): https://cc0-assets.nayuengin.dev/packs/outdoors/f7c4bbf6/cc0-props-outdoors.zip
-- **スポーツ・楽器 (Sports & Music)** (`leisure`): 9 models | Page: https://nayuengin.github.io/cc0-props/category/leisure/ | Bulk ZIP (60.4 MB): https://cc0-assets.nayuengin.dev/packs/leisure/0149f533/cc0-props-leisure.zip
-- **実験器具 (Laboratory)** (`laboratory`): 5 models | Page: https://nayuengin.github.io/cc0-props/category/laboratory/ | Bulk ZIP (23.7 MB): https://cc0-assets.nayuengin.dev/packs/laboratory/6fdb4577/cc0-props-laboratory.zip
+- **スポーツ・楽器 (Sports & Music)** (`leisure`): 10 models | Page: https://nayuengin.github.io/cc0-props/category/leisure/ | Bulk ZIP (66.6 MB): https://cc0-assets.nayuengin.dev/packs/leisure/d7364e3a/cc0-props-leisure.zip
+- **実験器具 (Laboratory)** (`laboratory`): 6 models | Page: https://nayuengin.github.io/cc0-props/category/laboratory/ | Bulk ZIP (25.4 MB): https://cc0-assets.nayuengin.dev/packs/laboratory/e0de91c9/cc0-props-laboratory.zip
 - **うんこ (Poop)** (`unko`): 6 models | Page: https://nayuengin.github.io/cc0-props/category/unko/ | Bulk ZIP (47.7 MB): https://cc0-assets.nayuengin.dev/packs/unko/7aa57587/cc0-props-unko.zip
 
-## 4. Complete 3D Props Specifications (209 Models)
+## 4. Complete 3D Props Specifications (215 Models)
 
 ### 吸音フェルトの卓上仕切り / Acoustic Felt Desk Divider (`acoustic-desk-divider`)
 - **Canonical Page**: https://nayuengin.github.io/cc0-props/props/acoustic-desk-divider/
@@ -531,6 +531,22 @@
 - **Download GLB (3.4 MB)**: https://cc0-assets.nayuengin.dev/props/cattail-clump/4dd9a32a/cattail-clump.glb
 - **Download FBX (208 KB)**: https://cc0-assets.nayuengin.dev/props/cattail-clump/4dd9a32a/cattail-clump.fbx
 
+### 陶器のバターケース / Ceramic Butter Dish (`ceramic-butter-dish`)
+- **Canonical Page**: https://nayuengin.github.io/cc0-props/props/ceramic-butter-dish/
+- **Category**: キッチン・食器 / Kitchen & Tableware (`kitchen`)
+- **License**: CC0 1.0 Public Domain (Commercial OK, No Attribution Required)
+- **Description (JA)**: 生成りの受け皿と、つまみの付いたふたの組み合わせ。ふたの裾に青い線が一本入っている。
+- **Description (EN)**: A cream stoneware tray and a domed lid with a sculpted grip. A single blue line circles the base of the lid.
+- **Geometry**: LOD0 `1,984 tris` | LOD1 `840 tris` | Collider `436 tris`
+- **Dimensions (W × D × H)**: `0.172 × 0.124 × 0.098 m` (17.2×12.4×9.8 cm)
+- **PBR Textures**: `1024px` (albedo, ao, metallic, metallic_smoothness, normal, roughness)
+- **Tags**: バターケース, バター皿, バター, 陶器, 食器, ふた, キッチン, 朝食, butter dish, butter keeper, ceramic, stoneware, tray, lid, kitchen, breakfast
+- **Preview Image**: https://cc0-assets.nayuengin.dev/props/ceramic-butter-dish/41e54a03/previews/hero.webp
+- **Download Complete ZIP (6.2 MB)**: https://cc0-assets.nayuengin.dev/props/ceramic-butter-dish/41e54a03/ceramic-butter-dish.zip
+- **Download UnityPackage (1.9 MB)**: https://cc0-assets.nayuengin.dev/props/ceramic-butter-dish/41e54a03/ceramic-butter-dish.unitypackage
+- **Download GLB (2.0 MB)**: https://cc0-assets.nayuengin.dev/props/ceramic-butter-dish/41e54a03/ceramic-butter-dish.glb
+- **Download FBX (163 KB)**: https://cc0-assets.nayuengin.dev/props/ceramic-butter-dish/41e54a03/ceramic-butter-dish.fbx
+
 ### 貫入・斑点ストーンウェアマグカップ / Speckled Stoneware Mug (`ceramic-mug-speckled`)
 - **Canonical Page**: https://nayuengin.github.io/cc0-props/props/ceramic-mug-speckled/
 - **Category**: キッチン・食器 / Kitchen & Tableware (`kitchen`)
@@ -851,6 +867,22 @@
 - **Download GLB (2.5 MB)**: https://cc0-assets.nayuengin.dev/props/enamel-canteen/d0653e52/enamel-canteen.glb
 - **Download FBX (147 KB)**: https://cc0-assets.nayuengin.dev/props/enamel-canteen/d0653e52/enamel-canteen.fbx
 
+### 三角フラスコ / Erlenmeyer Flask (`erlenmeyer-flask`)
+- **Canonical Page**: https://nayuengin.github.io/cc0-props/props/erlenmeyer-flask/
+- **Category**: 実験器具 / Laboratory (`laboratory`)
+- **License**: CC0 1.0 Public Domain (Commercial OK, No Attribution Required)
+- **Description (JA)**: 口を丸く仕上げた細口の三角フラスコ。側面に青い目盛りと書き込み用の白い楕円がある。
+- **Description (EN)**: A narrow-necked glass flask with a rolled rim, nine blue graduations and a white oval for labeling.
+- **Geometry**: LOD0 `1,944 tris` | LOD1 `1,296 tris` | Collider `468 tris`
+- **Dimensions (W × D × H)**: `0.086 × 0.086 × 0.144 m` (8.6×8.6×14.4 cm)
+- **PBR Textures**: `1024px` (albedo, ao, metallic, metallic_smoothness, normal, roughness)
+- **Tags**: 三角フラスコ, フラスコ, 実験器具, ガラス, 目盛り, 理科室, 化学, erlenmeyer, flask, conical flask, glassware, graduations, laboratory, chemistry
+- **Preview Image**: https://cc0-assets.nayuengin.dev/props/erlenmeyer-flask/10f051f5/previews/hero.webp
+- **Download Complete ZIP (1.7 MB)**: https://cc0-assets.nayuengin.dev/props/erlenmeyer-flask/10f051f5/erlenmeyer-flask.zip
+- **Download UnityPackage (585 KB)**: https://cc0-assets.nayuengin.dev/props/erlenmeyer-flask/10f051f5/erlenmeyer-flask.unitypackage
+- **Download GLB (611 KB)**: https://cc0-assets.nayuengin.dev/props/erlenmeyer-flask/10f051f5/erlenmeyer-flask.glb
+- **Download FBX (202 KB)**: https://cc0-assets.nayuengin.dev/props/erlenmeyer-flask/10f051f5/erlenmeyer-flask.fbx
+
 ### ステンレス・コンパクトエスプレッソマシン / Compact Stainless Espresso Machine (`espresso-machine-compact`)
 - **Canonical Page**: https://nayuengin.github.io/cc0-props/props/espresso-machine-compact/
 - **Category**: 家電 / Electronics & Appliances (`electronics`)
@@ -978,6 +1010,22 @@
 - **Download UnityPackage (9.3 MB)**: https://cc0-assets.nayuengin.dev/props/floor-coat-rack/5a4fad4a/floor-coat-rack.unitypackage
 - **Download GLB (9.7 MB)**: https://cc0-assets.nayuengin.dev/props/floor-coat-rack/5a4fad4a/floor-coat-rack.glb
 - **Download FBX (545 KB)**: https://cc0-assets.nayuengin.dev/props/floor-coat-rack/5a4fad4a/floor-coat-rack.fbx
+
+### フライングディスク / Shooting Star Flying Disc (`flying-disc`)
+- **Canonical Page**: https://nayuengin.github.io/cc0-props/props/flying-disc/
+- **Category**: スポーツ・楽器 / Sports & Music (`leisure`)
+- **License**: CC0 1.0 Public Domain (Commercial OK, No Attribution Required)
+- **Description (JA)**: 深い青緑色のフライングディスク。表には尾を引くオレンジ色の星を描き、縁には指を掛ける浅い溝を刻んだ。
+- **Description (EN)**: A teal flying disc with a rolled grip, a cream stripe and an orange shooting star.
+- **Geometry**: LOD0 `2,000 tris` | LOD1 `1,064 tris` | Collider `768 tris`
+- **Dimensions (W × D × H)**: `0.270 × 0.270 × 0.032 m` (27×27×3.2 cm)
+- **PBR Textures**: `1024px` (albedo, ao, metallic, metallic_smoothness, normal, roughness)
+- **Tags**: flying disc, throw, catch, park, outdoor, toy, teal, star, フライングディスク, 円盤, キャッチ, 公園, 外遊び, おもちゃ, 青緑, 流れ星
+- **Preview Image**: https://cc0-assets.nayuengin.dev/props/flying-disc/3d3c2c4b/previews/hero.webp
+- **Download Complete ZIP (6.2 MB)**: https://cc0-assets.nayuengin.dev/props/flying-disc/3d3c2c4b/flying-disc.zip
+- **Download UnityPackage (2.0 MB)**: https://cc0-assets.nayuengin.dev/props/flying-disc/3d3c2c4b/flying-disc.unitypackage
+- **Download GLB (2.0 MB)**: https://cc0-assets.nayuengin.dev/props/flying-disc/3d3c2c4b/flying-disc.glb
+- **Download FBX (170 KB)**: https://cc0-assets.nayuengin.dev/props/flying-disc/3d3c2c4b/flying-disc.fbx
 
 ### 折り畳み式の風防 / Folding Camp Stove Windscreen (`folding-stove-windscreen`)
 - **Canonical Page**: https://nayuengin.github.io/cc0-props/props/folding-stove-windscreen/
@@ -2323,6 +2371,22 @@
 - **Download GLB (3.4 MB)**: https://cc0-assets.nayuengin.dev/props/porcelain-teapot/65f42f92/porcelain-teapot.glb
 - **Download FBX (494 KB)**: https://cc0-assets.nayuengin.dev/props/porcelain-teapot/65f42f92/porcelain-teapot.fbx
 
+### 円筒形のワイヤレススピーカー / Portable Bluetooth Speaker (`portable-bluetooth-speaker`)
+- **Canonical Page**: https://nayuengin.github.io/cc0-props/props/portable-bluetooth-speaker/
+- **Category**: 家電 / Electronics & Appliances (`electronics`)
+- **License**: CC0 1.0 Public Domain (Commercial OK, No Attribution Required)
+- **Description (JA)**: 側面を紺色の布で覆った小型スピーカー。上面に音量と再生を操作する三つのボタンが並ぶ。
+- **Description (EN)**: A cylindrical portable speaker with a blue woven grille, three ivory buttons and an amber indicator.
+- **Geometry**: LOD0 `1,988 tris` | LOD1 `1,024 tris` | Collider `468 tris`
+- **Dimensions (W × D × H)**: `0.092 × 0.092 × 0.130 m` (9.2×9.2×13 cm)
+- **PBR Textures**: `2048px` (albedo, ao, metallic, metallic_smoothness, normal, roughness)
+- **Tags**: スピーカー, ポータブル, ワイヤレス, オーディオ, 布, 紺色, speaker, portable, bluetooth, audio, woven, blue
+- **Preview Image**: https://cc0-assets.nayuengin.dev/props/portable-bluetooth-speaker/e151ff4f/previews/hero.webp
+- **Download Complete ZIP (42.4 MB)**: https://cc0-assets.nayuengin.dev/props/portable-bluetooth-speaker/e151ff4f/portable-bluetooth-speaker.zip
+- **Download UnityPackage (13.2 MB)**: https://cc0-assets.nayuengin.dev/props/portable-bluetooth-speaker/e151ff4f/portable-bluetooth-speaker.unitypackage
+- **Download GLB (13.9 MB)**: https://cc0-assets.nayuengin.dev/props/portable-bluetooth-speaker/e151ff4f/portable-bluetooth-speaker.glb
+- **Download FBX (159 KB)**: https://cc0-assets.nayuengin.dev/props/portable-bluetooth-speaker/e151ff4f/portable-bluetooth-speaker.fbx
+
 ### ドリップ用グースネックケトル / Matte Black Gooseneck Kettle (`pour-over-kettle`)
 - **Canonical Page**: https://nayuengin.github.io/cc0-props/props/pour-over-kettle/
 - **Category**: キッチン・食器 / Kitchen & Tableware (`kitchen`)
@@ -2498,6 +2562,22 @@
 - **Download UnityPackage (2.5 MB)**: https://cc0-assets.nayuengin.dev/props/salt-shaker/e61b5316/salt-shaker.unitypackage
 - **Download GLB (2.5 MB)**: https://cc0-assets.nayuengin.dev/props/salt-shaker/e61b5316/salt-shaker.glb
 - **Download FBX (150 KB)**: https://cc0-assets.nayuengin.dev/props/salt-shaker/e61b5316/salt-shaker.fbx
+
+### 塩むすび / Salted Onigiri (`salted-onigiri`)
+- **Canonical Page**: https://nayuengin.github.io/cc0-props/props/salted-onigiri/
+- **Category**: 食品 / Food & Drink (`food`)
+- **License**: CC0 1.0 Public Domain (Commercial OK, No Attribution Required)
+- **Description (JA)**: 丸みのある三角形に握った塩むすび。底から表と裏にかけて海苔が一枚巻かれている。
+- **Description (EN)**: A salted rice ball pressed into a soft triangle. A single strip of toasted nori folds under the base and up both faces.
+- **Geometry**: LOD0 `1,932 tris` | LOD1 `728 tris` | Collider `252 tris`
+- **Dimensions (W × D × H)**: `0.084 × 0.048 × 0.079 m` (8.4×4.8×7.9 cm)
+- **PBR Textures**: `1024px` (albedo, ao, metallic, metallic_smoothness, normal, roughness)
+- **Tags**: 塩むすび, おにぎり, おむすび, 塩おにぎり, ご飯, 米, 海苔, 和食, 弁当, onigiri, omusubi, rice ball, salted rice, nori, seaweed, Japanese food, bento
+- **Preview Image**: https://cc0-assets.nayuengin.dev/props/salted-onigiri/e534d449/previews/hero.webp
+- **Download Complete ZIP (9.6 MB)**: https://cc0-assets.nayuengin.dev/props/salted-onigiri/e534d449/salted-onigiri.zip
+- **Download UnityPackage (3.1 MB)**: https://cc0-assets.nayuengin.dev/props/salted-onigiri/e534d449/salted-onigiri.unitypackage
+- **Download GLB (3.2 MB)**: https://cc0-assets.nayuengin.dev/props/salted-onigiri/e534d449/salted-onigiri.glb
+- **Download FBX (186 KB)**: https://cc0-assets.nayuengin.dev/props/salted-onigiri/e534d449/salted-onigiri.fbx
 
 ### 鰯の塩焼きと長皿 / Grilled Sardines on a Stoneware Platter (`sardine-platter`)
 - **Canonical Page**: https://nayuengin.github.io/cc0-props/props/sardine-platter/
@@ -2962,6 +3042,22 @@
 - **Download UnityPackage (4.6 MB)**: https://cc0-assets.nayuengin.dev/props/traffic-cone-reflective/671e2526/traffic-cone-reflective.unitypackage
 - **Download GLB (5.0 MB)**: https://cc0-assets.nayuengin.dev/props/traffic-cone-reflective/671e2526/traffic-cone-reflective.glb
 - **Download FBX (188 KB)**: https://cc0-assets.nayuengin.dev/props/traffic-cone-reflective/671e2526/traffic-cone-reflective.fbx
+
+### 梅の花のこけし / Plum Blossom Kokeshi (`turned-kokeshi`)
+- **Canonical Page**: https://nayuengin.github.io/cc0-props/props/turned-kokeshi/
+- **Category**: 和風 / Japanese & Traditional (`japanese`)
+- **License**: CC0 1.0 Public Domain (Commercial OK, No Attribution Required)
+- **Description (JA)**: 木目を生かしたこけし。胴に赤い梅の枝を描き、襟と裾に朱色の線を引いた。
+- **Description (EN)**: A smiling wooden doll with a flowering plum branch, a vermilion collar and two rings around the base.
+- **Geometry**: LOD0 `1,988 tris` | LOD1 `1,136 tris` | Collider `864 tris`
+- **Dimensions (W × D × H)**: `0.066 × 0.066 × 0.165 m` (6.6×6.6×16.5 cm)
+- **PBR Textures**: `1024px` (albedo, ao, metallic, metallic_smoothness, normal, roughness)
+- **Tags**: こけし, 木地, 民芸品, 置物, 木製, 人形, 梅, 花, 和室, kokeshi, doll, wood, ornament, plum, blossom, japan, maple
+- **Preview Image**: https://cc0-assets.nayuengin.dev/props/turned-kokeshi/fd0d9b67/previews/hero.webp
+- **Download Complete ZIP (8.0 MB)**: https://cc0-assets.nayuengin.dev/props/turned-kokeshi/fd0d9b67/turned-kokeshi.zip
+- **Download UnityPackage (2.5 MB)**: https://cc0-assets.nayuengin.dev/props/turned-kokeshi/fd0d9b67/turned-kokeshi.unitypackage
+- **Download GLB (2.6 MB)**: https://cc0-assets.nayuengin.dev/props/turned-kokeshi/fd0d9b67/turned-kokeshi.glb
+- **Download FBX (139 KB)**: https://cc0-assets.nayuengin.dev/props/turned-kokeshi/fd0d9b67/turned-kokeshi.fbx
 
 ### 赤い二穴パンチ / Red Two-Hole Punch (`two-hole-punch`)
 - **Canonical Page**: https://nayuengin.github.io/cc0-props/props/two-hole-punch/

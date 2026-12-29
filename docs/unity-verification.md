@@ -1,8 +1,8 @@
 # Unity 2022.3 Real Import Verification Record
 
 - **Unity Version**: `2022.3.22f1`
-- **Verified At (UTC)**: `2026-12-28T12:07:35.1010442Z`
-- **Passed / Total**: `209 / 209`
+- **Verified At (UTC)**: `2026-12-29T02:50:32.1360041Z`
+- **Passed / Total**: `215 / 215`
 
 | Prop ID | Category | Tris | Dimensions (m) | Grounded (`min.y ≈ 0`) | UV0/UV2 | Normals | LOD1 | Collider | `.unitypackage` | Status |
 |---|---|---:|---|---|---|---|---|---|---|---|
@@ -35,6 +35,7 @@
 | `cast-iron-skillet` | kitchen | 1,996 | 0.399×0.055×0.270 | PASS | Y/Y | PASS | Y | Y | 879 KB | **PASS** |
 | `cast-iron-skillet-enameled` | kitchen | 1,996 | 0.399×0.055×0.270 | PASS | Y/Y | PASS | Y | Y | 4048 KB | **PASS** |
 | `cattail-clump` | plants | 1,998 | 1.039×1.110×0.687 | PASS | Y/Y | PASS | Y | Y | 3436 KB | **PASS** |
+| `ceramic-butter-dish` | kitchen | 1,984 | 0.172×0.098×0.124 | PASS | Y/Y | PASS | Y | Y | 1956 KB | **PASS** |
 | `ceramic-mug-speckled` | kitchen | 1,992 | 0.120×0.095×0.088 | PASS | Y/Y | PASS | Y | Y | 2111 KB | **PASS** |
 | `chabudai-low-table` | japanese | 7,964 | 0.850×0.330×0.850 | PASS | Y/Y | PASS | Y | Y | 9822 KB | **PASS** |
 | `cheese-wheel-board` | food | 1,996 | 0.360×0.074×0.250 | PASS | Y/Y | PASS | Y | Y | 4443 KB | **PASS** |
@@ -55,6 +56,7 @@
 | `dumbbell-rubber` | leisure | 1,920 | 0.266×0.108×0.122 | PASS | Y/Y | PASS | Y | Y | 2050 KB | **PASS** |
 | `ehomaki-roll` | setsubun | 1,974 | 0.055×0.100×0.055 | PASS | Y/Y | PASS | Y | Y | 3080 KB | **PASS** |
 | `enamel-canteen` | outdoors | 1,960 | 0.192×0.152×0.072 | PASS | Y/Y | PASS | Y | Y | 2461 KB | **PASS** |
+| `erlenmeyer-flask` | laboratory | 1,944 | 0.086×0.144×0.086 | PASS | Y/Y | PASS | Y | Y | 585 KB | **PASS** |
 | `espresso-machine-compact` | electronics | 4,988 | 0.240×0.340×0.280 | PASS | Y/Y | PASS | Y | Y | 6246 KB | **PASS** |
 | `espresso-machine-compact-cream` | electronics | 4,998 | 0.240×0.340×0.280 | PASS | Y/Y | PASS | Y | Y | 5033 KB | **PASS** |
 | `essential-oil-bottle` | wellness | 1,984 | 0.030×0.075×0.030 | PASS | Y/Y | PASS | Y | Y | 1428 KB | **PASS** |
@@ -63,6 +65,7 @@
 | `fishing-float` | outdoors | 1,928 | 0.128×0.025×0.026 | PASS | Y/Y | PASS | Y | Y | 659 KB | **PASS** |
 | `flathead-screwdriver` | tools | 1,984 | 0.036×0.164×0.036 | PASS | Y/Y | PASS | Y | Y | 3364 KB | **PASS** |
 | `floor-coat-rack` | office | 7,944 | 0.590×1.740×0.590 | PASS | Y/Y | PASS | Y | Y | 9499 KB | **PASS** |
+| `flying-disc` | leisure | 2,000 | 0.270×0.032×0.270 | PASS | Y/Y | PASS | Y | Y | 1999 KB | **PASS** |
 | `folding-stove-windscreen` | outdoors | 1,984 | 0.319×0.185×0.119 | PASS | Y/Y | PASS | Y | Y | 2863 KB | **PASS** |
 | `fortune-bean-packets` | setsubun | 1,920 | 0.106×0.055×0.038 | PASS | Y/Y | PASS | Y | Y | 2525 KB | **PASS** |
 | `fossil-coprolite` | unko | 1,960 | 0.100×0.040×0.043 | PASS | Y/Y | PASS | Y | Y | 4172 KB | **PASS** |
@@ -147,6 +150,7 @@
 | `pepper-mill` | kitchen | 1,980 | 0.068×0.200×0.068 | PASS | Y/Y | PASS | Y | Y | 1321 KB | **PASS** |
 | `pine-chopstick-rest` | new-year | 1,848 | 0.054×0.018×0.022 | PASS | Y/Y | PASS | Y | Y | 1160 KB | **PASS** |
 | `porcelain-teapot` | kitchen | 4,972 | 0.191×0.189×0.138 | PASS | Y/Y | PASS | Y | Y | 3451 KB | **PASS** |
+| `portable-bluetooth-speaker` | electronics | 1,988 | 0.092×0.130×0.092 | PASS | Y/Y | PASS | Y | Y | 13513 KB | **PASS** |
 | `pour-over-kettle` | kitchen | 4,992 | 0.270×0.170×0.145 | PASS | Y/Y | PASS | Y | Y | 7081 KB | **PASS** |
 | `pour-over-kettle-copper` | kitchen | 4,992 | 0.270×0.164×0.145 | PASS | Y/Y | PASS | Y | Y | 6764 KB | **PASS** |
 | `rainbow-xylophone` | leisure | 1,988 | 0.265×0.100×0.190 | PASS | Y/Y | PASS | Y | Y | 2145 KB | **PASS** |
@@ -158,6 +162,7 @@
 | `round-pedestal-table` | furniture | 7,920 | 0.850×0.720×0.850 | PASS | Y/Y | PASS | Y | Y | 11636 KB | **PASS** |
 | `rubber-eraser` | books-stationery | 1,452 | 0.053×0.021×0.009 | PASS | Y/Y | PASS | Y | Y | 3598 KB | **PASS** |
 | `salt-shaker` | kitchen | 1,992 | 0.052×0.088×0.052 | PASS | Y/Y | PASS | Y | Y | 2536 KB | **PASS** |
+| `salted-onigiri` | food | 1,932 | 0.084×0.079×0.048 | PASS | Y/Y | PASS | Y | Y | 3168 KB | **PASS** |
 | `sardine-platter` | setsubun | 1,968 | 0.285×0.038×0.106 | PASS | Y/Y | PASS | Y | Y | 3666 KB | **PASS** |
 | `setsubun-door-plaque` | setsubun | 1,860 | 0.110×0.174×0.026 | PASS | Y/Y | PASS | Y | Y | 2575 KB | **PASS** |
 | `setsubun-garland` | setsubun | 1,972 | 0.420×0.215×0.028 | PASS | Y/Y | PASS | Y | Y | 2562 KB | **PASS** |
@@ -187,6 +192,7 @@
 | `toothbrush-holder` | wellness | 1,984 | 0.084×0.093×0.084 | PASS | Y/Y | PASS | Y | Y | 615 KB | **PASS** |
 | `toso-sake-set` | new-year | 2,000 | 0.160×0.157×0.105 | PASS | Y/Y | PASS | Y | Y | 1281 KB | **PASS** |
 | `traffic-cone-reflective` | vehicle-props | 1,936 | 0.360×0.700×0.360 | PASS | Y/Y | PASS | Y | Y | 4754 KB | **PASS** |
+| `turned-kokeshi` | japanese | 1,988 | 0.066×0.165×0.066 | PASS | Y/Y | PASS | Y | Y | 2593 KB | **PASS** |
 | `two-hole-punch` | office | 1,978 | 0.135×0.086×0.076 | PASS | Y/Y | PASS | Y | Y | 1782 KB | **PASS** |
 | `unko-drop` | unko | 1,840 | 0.110×0.108×0.099 | PASS | Y/Y | PASS | Y | Y | 2155 KB | **PASS** |
 | `unko-heap` | unko | 1,920 | 0.157×0.136×0.116 | PASS | Y/Y | PASS | Y | Y | 2281 KB | **PASS** |

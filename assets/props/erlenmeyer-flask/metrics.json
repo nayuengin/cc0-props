@@ -1,0 +1,215 @@
+{
+  "prop_id": "erlenmeyer-flask",
+  "budget_tier": "small",
+  "budget_range_tris": [
+    150,
+    2000
+  ],
+  "triangles": 1944,
+  "polygons": 1944,
+  "vertices": 974,
+  "invalid_vertices": 0,
+  "degenerate_faces": 0,
+  "zero_length_edges": 0,
+  "non_manifold_edges": 0,
+  "boundary_edges": 0,
+  "loose_vertices": 0,
+  "missing_material_faces": 0,
+  "uv_layers_min": 2,
+  "bbox_min_m": [
+    -0.043,
+    -0.043,
+    0.0
+  ],
+  "bbox_max_m": [
+    0.043,
+    0.043,
+    0.144
+  ],
+  "dimensions_m": [
+    0.086,
+    0.086,
+    0.144
+  ],
+  "center_of_mass_m": [
+    0.0,
+    0.0,
+    0.043720525
+  ],
+  "stability_margin_m": 0.034866814,
+  "wall_mounted": false,
+  "grounded_ok": true,
+  "centered_ok": true,
+  "stable_ok": true,
+  "within_budget": true,
+  "hard_gate_pass": true,
+  "hard_gate_errors": [],
+  "parts": [
+    {
+      "name": "Flask",
+      "triangles": 1944,
+      "vertices": 974,
+      "uv_layers": 2,
+      "smooth_ratio": 1.0,
+      "materials": [
+        "M_erlenmeyer-flask"
+      ],
+      "bbox_min_m": [
+        -0.043,
+        -0.043,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.043,
+        0.043,
+        0.144
+      ]
+    }
+  ],
+  "built_at_utc": "2026-12-29T00:41:41.197003+00:00",
+  "blender_version": "4.5.13 LTS",
+  "texture_resolution": 1024,
+  "has_lod1": true,
+  "lod1_triangles": 1296,
+  "collider_triangles": 468,
+  "collider_mode": "compound",
+  "has_glass": false,
+  "has_emission": false,
+  "files": {
+    "fbx": {
+      "name": "erlenmeyer-flask.fbx",
+      "bytes": 206636,
+      "sha256": "4e2a9a72223f968017d85ad007006fd0042063f4814a3a93d7da8acee3f40cee"
+    },
+    "glb": {
+      "name": "erlenmeyer-flask.glb",
+      "bytes": 625212,
+      "sha256": "3124d88946963df2b169445a4e27d4263810f6f2e5777512488a7b3bdafda54f"
+    },
+    "collider": {
+      "name": "erlenmeyer-flask_collider.fbx",
+      "bytes": 21164,
+      "sha256": "20f7bc39a3daeab645aca03097f3dcbb1bc6ad6542f36bd604230dbc48c4283e"
+    },
+    "lod1": {
+      "name": "erlenmeyer-flask_lod1.fbx",
+      "bytes": 145164,
+      "sha256": "6a092367ef9a721824a2bc8721446c1aaf42a43016ba44b9931504f1898f59a5"
+    }
+  },
+  "textures": {
+    "albedo": {
+      "name": "albedo.png",
+      "bytes": 93955
+    },
+    "roughness": {
+      "name": "roughness.png",
+      "bytes": 47701
+    },
+    "metallic": {
+      "name": "metallic.png",
+      "bytes": 1097
+    },
+    "normal": {
+      "name": "normal.png",
+      "bytes": 25144
+    },
+    "ao": {
+      "name": "ao.png",
+      "bytes": 147611
+    },
+    "metallic_smoothness": {
+      "name": "metallic_smoothness.png",
+      "bytes": 63382
+    }
+  },
+  "reimport": {
+    "fbx": {
+      "ok": true,
+      "file": "erlenmeyer-flask.fbx",
+      "file_bytes": 206636,
+      "mesh_objects": 1,
+      "vertices": 974,
+      "triangles": 1944,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_erlenmeyer-flask_GlassPBR"
+      ],
+      "bbox_min_m": [
+        -0.043,
+        -0.043,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.043,
+        0.043,
+        0.144
+      ],
+      "dimensions_m": [
+        0.086,
+        0.086,
+        0.144
+      ]
+    },
+    "lod1": {
+      "ok": true,
+      "file": "erlenmeyer-flask_lod1.fbx",
+      "file_bytes": 145164,
+      "mesh_objects": 1,
+      "vertices": 650,
+      "triangles": 1296,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_erlenmeyer-flask_GlassPBR"
+      ],
+      "bbox_min_m": [
+        -0.043,
+        -0.043,
+        -0.0
+      ],
+      "bbox_max_m": [
+        0.043,
+        0.043,
+        0.144
+      ],
+      "dimensions_m": [
+        0.086,
+        0.086,
+        0.144
+      ]
+    },
+    "glb": {
+      "ok": true,
+      "file": "erlenmeyer-flask.glb",
+      "file_bytes": 625212,
+      "mesh_objects": 1,
+      "vertices": 1147,
+      "triangles": 1944,
+      "invalid_vertices": 0,
+      "uv_layers_min": 2,
+      "missing_material_faces": 0,
+      "materials": [
+        "M_erlenmeyer-flask_GlassPBR"
+      ],
+      "bbox_min_m": [
+        -0.043,
+        -0.043,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.043,
+        0.043,
+        0.144
+      ],
+      "dimensions_m": [
+        0.086,
+        0.086,
+        0.144
+      ]
+    }
+  }
+}
